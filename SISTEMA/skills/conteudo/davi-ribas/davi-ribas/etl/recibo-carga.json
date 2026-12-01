@@ -1,0 +1,14 @@
+{
+  "destination": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas",
+  "skill_path": "~/.agents/skills/davi-ribas",
+  "skill_realpath": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas",
+  "installed": true,
+  "thematic_notes": 36,
+  "thematic_questions": 315,
+  "source_qa_notes": 144,
+  "source_qa_questions": 389,
+  "total_qa_notes": 180,
+  "total_questions": 704,
+  "raw_files": 1547,
+  "loaded_at": "2026-10-21T18:59:50-03:00"
+}

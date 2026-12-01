@@ -1,0 +1,922 @@
+---
+id: "dr-tratados-transcricoes-yt-xage8xcw3ae"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/XAGe8XcW3AE.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=XAGe8XcW3AE"
+source_path: "brutos/davi/youtube_native/XAGe8XcW3AE.json"
+captured_at: "2026-10-21T18:59:31-03:00"
+sha256: "f0e316970c2c6a476f564ffa71679824fc0cced428d52b43385f2e1e82b7d368"
+trust_status: "unreviewed"
+source_id: "yt:XAGe8XcW3AE"
+source_date: "2023-02-15"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2370
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Líder de Movimento - O Herói do Cotidiano
+
+Fonte: [Líder de Movimento - O Herói do Cotidiano](https://www.youtube.com/watch?v=XAGe8XcW3AE). Publicação: 2023-02-15. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/XAGe8XcW3AE.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/jornada-do-heroi|Jornada do herói]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/grande-ideal|Grande ideal]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/mito-rito-doutrina|Mito, rito e doutrina]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:02.52** dessa nossa sequência de lives no
+- **00:04.86** YouTube
+- **00:06.08** e hoje eu quero descobrir sobre o
+- **00:09.60** assunto extremamente importante sobre
+- **00:11.70** assuntos na mente valoroso algo que pode
+- **00:15.36** ser aplicado para a gente num conceito
+- **00:17.46** muito profundo e que vai nos levar um
+- **00:20.16** estudo muito legal que muito divertido
+- **00:22.26** de um assunto que eu realmente gosto
+- **00:23.52** muito mas que tem também uma virtude
+- **00:26.82** prática a nível de posicionamento
+- **00:28.80** digital liderança de movimento
+- **00:30.12** comunicação branding narrativa e tudo
+- **00:33.54** aquilo que nos faz vender mais enquanto
+- **00:35.40** negócios que é extremamente interessante
+- **00:41.88** conforme a sociedade avança
+- **00:45.66** mesmo que ela avance muito independente
+- **00:48.30** dos avanços que aconteçam sempre existe
+- **00:50.76** aquela mesma figura do Herói ela mesma
+- **00:53.52** figura do Herói a figura do Herói
+- **00:54.84** metológico assim a figura do Herói
+- **00:57.80** mítico né o Hércules o Perseu ou Aquiles
+- **01:02.24** o super-homem Né o homem-aranha O Homem
+- **01:06.30** de Ferro ou Jesus Cristo de certa forma
+- **01:09.24** ou seja sempre existe essa figura do
+- **01:12.30** herói em que Campo Belo depois ele ele
+- **01:14.04** simplifica Isso no monumento do Herói na
+- **01:16.56** jornada única do Herói mas o herói
+- **01:18.78** enquanto figura mitológica o herói
+- **01:20.88** enquanto figurinha de estudo ele é ele é
+- **01:23.16** muito profundo na verdade do que só
+- **01:24.54** aquela construção do campo é o que é uma
+- **01:26.34** construção simplificada para
+- **01:29.24** matematizar uma jornada humana um
+- **01:31.92** caminho de individuação um processo de
+- **01:33.98** ser viver superar e me tornar né que o
+- **01:38.34** herói ele é ele vive ele supera ele se
+- **01:41.28** torna eles quer essa é a jornada do
+- **01:42.90** Herói O Grande rolê da jornada vai tá
+- **01:46.50** justamente nesse processo do ser viver
+- **01:48.84** superar me tornar né é o chamado
+- **01:51.42** Aventura recusa do chamado as superações
+- **01:53.58** que ele vive no caminho e o retorno para
+- **01:55.92** casa e esse retorno para casa é
+- **01:57.84** justamente esse processo em que ele se
+- **02:00.84** torna o novo né E se a gente parar para
+- **02:04.80** olhar essa figura do Herói com pouco
+- **02:06.72** menos de romance e começar a olhar com
+- **02:09.72** um pouco mais de intencionalidade a
+- **02:11.94** gente vai perceber claramente que ela
+- **02:13.92** tem
+- **02:15.14** características
+- **02:17.12** extremamente parecidas com as
+- **02:19.62** características da gente na nossa vida
+- **02:22.20** o senhor olha para jornada do Herói se
+- **02:24.54** você olha para Edge de heroica né para
+- **02:26.82** toda essa essa construção da mitologia
+- **02:28.86** heroica você percebe que na mitologia
+- **02:31.32** heroica na verdade existe um paralelo
+- **02:33.96** com a vida humana existe uma
+- **02:36.12** representação para a vida humana então o
+- **02:38.76** que que os heróis a nível psicológico
+- **02:40.86** eles trazem para a gente eles trazem
+- **02:42.90** para gente uma visão futura daquilo que
+- **02:46.26** devemos ser os heróis mitológicos eles
+- **02:49.62** vão trazer pra gente essa visão futura
+- **02:51.30** daquilo que devemos ser uma visão futura
+- **02:53.52** daquilo de como devemos nos comportar
+- **02:55.56** uma visão futura de como deve ser a vida
+- **02:58.26** na visão ideal humana o herói no final
+- **03:02.10** das contas ele nada mais é nada mais
+- **03:04.14** representa do que o ideal humano é tudo
+- **03:06.72** que o humano ele deve ser para se tornar
+- **03:08.76** aquilo que ele é o herói ele é a versão
+- **03:11.10** final do ser humano ele é a versão justa
+- **03:13.26** que busca por uma causa maior uma causa
+- **03:15.42** justa que luta contra um antagonista que
+- **03:19.20** sabe que tá ali ameaçando a tribo
+- **03:22.62** italiano ameaçando a comunidade dele o
+- **03:24.12** herói ele tem esse caráter que é o
+- **03:27.18** caráter do líder de movimento o líder de
+- **03:29.58** movimento ele é o herói moderno se
+- **03:31.08** separar pensar ele é o herói do
+- **03:32.22** cotidiano por isso que eu quero levantar
+- **03:34.08** esse tema quero levantar essa discussão
+- **03:35.64** do líder de movimento enquanto herói do
+- **03:38.94** cotidiano porque o líder de movimento no
+- **03:41.88** cotidiano o líder de movimento no nosso
+- **03:43.98** dia a dia aquele que faz aquele que haja
+- **03:46.68** aquele que levanta a voz primeiro aquele
+- **03:48.30** que defende uma causa justa no nosso dia
+- **03:51.54** a dia ele é o herói do cotidiano
+- **03:54.66** ele é o herói mitológico Ele carrega os
+- **03:56.76** mesmos símbolos desse herói mitológico
+- **03:58.52** mas ele não necessariamente precisa ter
+- **04:02.70** a virtude da epicidade né naquela coisa
+- **04:05.22** Épica aquela coisa nossa grandiosa
+- **04:07.50** Afinal o grandioso ou não grandioso não
+- **04:10.62** tá não acontecimento em cima não
+- **04:12.36** significa que a gente dá pra ele o
+- **04:14.58** grandioso ou não grandioso está no
+- **04:16.02** significado que a gente dá pra ele anota
+- **04:17.52** isso o grandioso ou não grandioso ele
+- **04:20.10** vai estar no significado que a gente dá
+- **04:21.42** pra ele então no final das contas
+- **04:23.78** Parando para pensar por essa virtude
+- **04:26.28** qualquer coisa pode ser grandiosa
+- **04:28.14** qualquer ata grandioso qualquer visão é
+- **04:30.48** grandiosa qualquer vida é grandiosa
+- **04:32.78** dependendo do significado que seja dado
+- **04:35.34** a ela
+- **04:36.54** Então se como líder de movimento somos
+- **04:39.36** heróis do cotidiano precisamos parar uma
+- **04:43.14** live que seja para estudar Quais são as
+- **04:46.14** características do herói quando tu
+- **04:48.00** quando herói eu não digo do arquétipo do
+- **04:50.04** Herói enquanto o simplificação simbólica
+- **04:52.08** de Nossa eu preciso ser o herói porque
+- **04:54.84** ele é um arquétipo ousado não eu falo do
+- **04:57.66** Herói enquanto figura mitológica o herói
+- **05:00.24** essa figura do justo essa figura do bom
+- **05:02.64** essa figura do Homem Virtuoso da mulher
+- **05:05.10** virtuosa da pessoa que se dedica
+- **05:07.98** socialmente a uma causa maior do que ela
+- **05:10.38** a uma causa justa a uma causa boa
+- **05:12.62** essa essa é a figura do Herói essa
+- **05:15.24** figura que na mitologia descrita como um
+- **05:17.82** escolhido como aquele que é filho de um
+- **05:19.98** Deus com uma mortal essas pessoas
+- **05:21.90** percebem que toda grande história de um
+- **05:25.68** herói normalmente existe essa parábola
+- **05:28.98** do escolhido de que aquele herói teria
+- **05:31.98** vindo de uma profecia do escolhido e ele
+- **05:34.26** seria o fruto de uma deusa com o mortal
+- **05:37.14** então ou de um Deus com uma mortal então
+- **05:39.06** por exemplo o
+- **05:41.30** Perseu ali ele seria filho de uma deusa
+- **05:45.12** como uma mortal Percy Jackson ele é
+- **05:48.06** filho de Poseidon com uma mortal você
+- **05:50.04** vai olhar o Aquaman ele é filho de uma
+- **05:52.44** deusa com Mortal existe sempre essa
+- **05:54.42** coisa de que o herói enquanto figura ele
+- **05:57.66** é sempre filho de algo sobrenatural com
+- **06:00.12** algo material
+- **06:02.82** E aí tu fala assim Davi eu não sou
+- **06:05.22** escolhido então que Poxa pera aí né Eu
+- **06:08.10** sou filho do meu pai e minha mãe
+- **06:10.20** que que você tem a ver com a minha vida
+- **06:11.40** o que que tem a ver com meu
+- **06:12.42** posicionamento na internet enquanto o
+- **06:14.22** empresário enquanto o líder de movimento
+- **06:15.36** muito simples no fundo tu é filho de um
+- **06:18.54** Deus como mortal de uma deusa como
+- **06:20.40** mortal tu é filho do sobrenatural e do
+- **06:22.74** canal
+- **06:23.60** ambas as coisas são
+- **06:26.06** presentes na tua vida
+- **06:28.74** ambas as coisas formam o que deveria
+- **06:31.38** chamar sua identidade
+- **06:33.84** e a identidade daquilo que você acredita
+- **06:35.64** a identidade da sua causa então você
+- **06:37.68** passa a se entender isso deve passar se
+- **06:40.62** entender
+- **06:42.00** como escolhido como filho de um Deus e
+- **06:45.66** uma mortal
+- **06:47.28** porque você é filho de um Deus e uma
+- **06:49.86** Mortal Não só simbolicamente falando
+- **06:53.28** afinal se dizemos que somos todos filhos
+- **06:55.68** de Deus
+- **06:57.78** e somos todos filhos de nossas mães
+- **07:00.60** Então somos filhos de um Deus como amor
+- **07:06.36** não diretamente Mas filho de um Deus e
+- **07:10.14** de uma mortal todo escolhido
+- **07:12.18** heroicamente falando na simbologia do
+- **07:14.16** herói ele é esse filho de Deus do Divino
+- **07:17.64** e do material ele é esse que é capaz de
+- **07:20.70** equilibrar o espiritual e o prático na
+- **07:23.52** verdade é essa é o equilíbrio entre o
+- **07:26.16** espiritual eu prático é aqui que tá o
+- **07:28.14** grande rolê E aí qual que é a parada
+- **07:29.52** cara
+- **07:30.14** quando então eu começo a me apropriar
+- **07:33.24** desses símbolos do Herói Eu percebo que
+- **07:36.18** beleza o herói quando que ele descobre
+- **07:39.18** que ele é o escolhido ele descobre que
+- **07:40.80** ele é o escolhido quando ele se percebe
+- **07:42.32** filho de um divino com Mortal
+- **07:47.82** E aí ele ganha confiança da própria
+- **07:49.92** identidade quando ele ganha é confiança
+- **07:51.90** da própria identidade ele passa a dar a
+- **07:53.88** própria vida para uma causa justa porque
+- **07:55.56** ele entende que ele vive por algo muito
+- **07:57.36** maior que ele já veio a terra viver por
+- **07:59.10** algum e para ela todos nós enquanto
+- **08:01.38** seres humanos também fazemos parte de
+- **08:03.12** uma profecia de viver a terra para fazer
+- **08:04.32** alguma essa profecia já existe na tua
+- **08:07.32** vida
+- **08:08.40** você precisa é agarrar o que você
+- **08:11.82** precisa é entender porque a partir do
+- **08:14.52** momento que eu entendo essa profecia
+- **08:15.96** pessoal essa lenda pessoal Paulo Coelho
+- **08:18.48** no livro Walking mista fala muito bem
+- **08:20.70** sobre esse conceito lenda pessoal quando
+- **08:23.28** eu entendo a minha lenda pessoal
+- **08:25.52** naturalmente eu vou tangibilizar meus
+- **08:29.10** negócios naturalmente eu vou
+- **08:31.02** intencionalizar meus negócios
+- **08:32.70** naturalmente eu vou construir todo o
+- **08:34.74** significado daquilo que eu faço não
+- **08:36.36** simplesmente baseado em uma visão
+- **08:38.10** mercadológica
+- **08:40.68** então deixa de ser simplesmente baseado
+- **08:42.84** numa visão mercadológica da coisa e
+- **08:45.42** passa a ser também baseado numa visão
+- **08:48.26** holística da coisa numa visão de
+- **08:51.30** identidade da coisa não é visão Divina
+- **08:53.88** da coisa porque agora eu vejo aquilo que
+- **08:56.82** eu faço um significado maior do que eu
+- **09:00.18** e esse é o lance do Herói enquanto
+- **09:02.22** figurino mitológica Esse é o lance do
+- **09:04.50** herói dos filmes O Herói das histórias
+- **09:06.42** desde Ulisses até Harry Potter todos
+- **09:09.48** esses heróis mitológicos no final das
+- **09:12.84** contas o que eles fazem é viver
+- **09:16.26** por uma causa maior do que eles no
+- **09:18.72** cotidiano
+- **09:20.28** então o projeto uma causa maior do que
+- **09:23.10** eu e eu construo uma causa maior do que
+- **09:26.34** eu no cotidiano eu tenho essa capacidade
+- **09:28.70** é claro que evidentemente você enquanto
+- **09:31.98** empresário não vai ser um herói
+- **09:34.28** mitológico você não vai derrotar
+- **09:36.74** idrasita e hidras raivosas e dragões e
+- **09:40.94** monstros como Hércules fez como Ulisses
+- **09:44.46** faz mas porém todavia entretanto podemos
+- **09:48.72** vir para a visão simbólica de quais são
+- **09:50.82** as hidras do nosso cotidiano
+- **09:54.60** Quais são as hidras cotidianas da
+- **09:57.42** sociedade
+- **09:58.34** Quais são os monstros cotidianos da
+- **10:01.74** sociedade
+- **10:03.24** o que é que é É monstruoso e precisa ser
+- **10:08.40** tirado do espaço para que eu possa
+- **10:11.04** avançar na minha Jornada Para que a
+- **10:13.26** humanidade possa avançar nessa jornada
+- **10:15.30** enquanto heróis
+- **10:18.50** Essa é a grande equação não é coisa é
+- **10:22.26** você identificar na tua vida e dentro de
+- **10:24.36** você e também no espectro fora Quais são
+- **10:28.08** esses custos
+- **10:29.70** E aí quando eu falo dentro da
+- **10:31.50** metodologia de criação de movimento
+- **10:33.14** sobre o inimigo ameaçador o inimigo
+- **10:37.26** ameaçador nada mais vai ser do que no
+- **10:40.50** final das contas a representação prática
+- **10:43.22** dessa monstruosidade o inimigo ameaçador
+- **10:46.68** ele nada mais é do que a hidra do que a
+- **10:49.26** Medusa
+- **10:51.18** ele nada mais é do que essa
+- **10:52.62** representação filosófica do mal
+- **10:55.74** a qual é culpada
+- **10:57.56** pelas mazelas que vive a minha Aldeia
+- **11:00.24** pelas mazelas que vivem a minha tribo
+- **11:02.16** pelas Mas elas que vive a minha família
+- **11:03.54** pelas Mas elas que vivem a minha
+- **11:04.92** comunidade cara Davi Tu tá contando a
+- **11:07.50** história de todos os filmes que existem
+- **11:09.30** né todos os grandes filmes de Aventura
+- **11:11.82** eles têm essa mesma história existe um
+- **11:13.98** vilão que tá causando as mazelas da
+- **11:15.66** minha tribo e eu enquanto herói eu tenho
+- **11:18.18** que o herói né da história ele vai
+- **11:20.76** derrotar esse vilão
+- **11:23.52** ele vai contra ele ele engata numa
+- **11:26.82** jornada para passar por provações e
+- **11:29.70** estar pronto para derrotar esse vilão
+- **11:36.18** Isso é o quê Isso é uma construção Que
+- **11:39.66** também está presente naquilo que deve
+- **11:42.24** ser morte de como você pensa no seu
+- **11:45.66** negócio
+- **11:47.46** isso é construção daquilo que deve ser o
+- **11:50.46** norte de como você pensa a sua vida
+- **11:52.14** porque a construção do Herói é Nossa
+- **11:55.08** identificação com o herói nada mais é no
+- **11:58.62** final das contas do que a nossa
+- **11:59.82** identificação com a virtude [ __ ] então
+- **12:01.62** o que que eu tô fazendo ali o que eu tô
+- **12:02.88** fazendo ali é ver uma visão do humano
+- **12:05.52** ideal
+- **12:07.68** uma visão daquilo que o ser humano tem
+- **12:09.30** potencial de ser
+- **12:11.76** e eu posso atingir esse lugar que o ser
+- **12:15.18** humano tem potencial de ser se eu tiver
+- **12:17.34** a capacidade
+- **12:22.34** de intuir para minha vida de
+- **12:24.60** comportamentos de maneira intencional e
+- **12:27.18** não de maneira só simbólica
+- **12:32.88** porque o direcionamento que as histórias
+- **12:34.86** de heróis dão para gente são para gente
+- **12:37.08** práticos só quando tu tem uma vida
+- **12:40.34** materialista
+- **12:41.90** só como tem a vida quase que com a sua
+- **12:46.44** visão de mundo ela é muito pequena muito
+- **12:48.24** material você vive no automático sem uma
+- **12:51.78** necessidade de intencionalidade no que
+- **12:54.60** você faz quando você assiste o filme de
+- **12:56.46** heróico que vocês ouve uma história
+- **12:58.14** Épica você se prende só o caráter
+- **13:02.28** fantasioso da coisa e você se esquece
+- **13:04.98** que na maior parte das vezes não é só o
+- **13:07.92** caráter fantasioso que importa e o
+- **13:09.96** caráter prático da coisa o caráter
+- **13:12.48** simbólico da coisa é o que importa
+- **13:16.14** porque se eu modelo as histórias de
+- **13:18.96** herói se eu modela essa simbólica do
+- **13:21.36** Herói para minha vida
+- **13:25.08** você percebe que eu naturalmente começa
+- **13:26.88** a ter um comportamento de líder de
+- **13:28.44** movimento
+- **13:30.18** é quase impossível que eu modele
+- **13:32.28** comportamentos do Herói para minha vida
+- **13:34.02** que eu traga simbólicas das histórias de
+- **13:37.08** herói para minha vida e eu não
+- **13:40.50** passei me comportar como líder de
+- **13:42.12** movimento porque os líderes de
+- **13:44.16** movimentos são os heróis do cotidiano os
+- **13:46.62** heróis do cotidiano os heróis da
+- **13:48.30** sociedade material os heróis da cultura
+- **13:51.32** que não derrotam dragões mas sim
+- **13:54.66** políticos que não derrotam [ __ ] sabe
+- **13:58.74** medusas mas ideologias
+- **14:02.70** que não lutam com espadas mas sim com
+- **14:04.98** ideias com empresas
+- **14:07.32** esses heróis do cotidiano são líderes de
+- **14:09.90** movimento
+- **14:13.52** é esse lugar
+- **14:19.74** entende
+- **14:20.84** é esse lugar
+- **14:30.90** você enquanto sujeito dessa história
+- **14:34.74** porque o herói da história é você não
+- **14:36.84** sou eu o Donald Miller no livro Story
+- **14:40.62** Brand ele fala muito sobre isso eles
+- **14:41.82** assim olha só o herói é teu cliente você
+- **14:44.94** é o guia
+- **14:46.56** na jornada do Herói tu não é herói
+- **14:50.96** você aqui nessa nossa relação enquanto
+- **14:54.24** herói dessa jornada precisa começar a
+- **14:57.90** aprimorar a tua percepção simbólica
+- **15:00.60** sobre as coisas que quando eu aprimoro a
+- **15:03.84** minha percepção simbólica sobre as
+- **15:05.28** coisas eu passo a ver a vida de uma
+- **15:07.14** maneira Épica eu passo a ver a vida de
+- **15:09.60** maneira Épica Então espera aí você tá me
+- **15:11.76** dizendo Davi que a história épica do
+- **15:13.32** Herói
+- **15:15.48** ou a vida épica do guru não é época na
+- **15:19.68** verdade a vida épica do grupo é
+- **15:21.48** cotidiana
+- **15:24.42** só que ele dá um significado épico ao
+- **15:27.12** cotidiano por conta de uma causa forte
+- **15:31.02** então uma causa maior Ou uma causa justa
+- **15:33.96** é o que torna épico cotidiano do Herói
+- **15:37.32** uma causa justa é o que torna épico o
+- **15:40.20** cotidiano o cotidiano do herói ele só se
+- **15:43.08** torna épico se há uma causa justa maior
+- **15:45.18** do que ele se há uma batalha maior
+- **15:48.00** acelerada se há um reino maior a ser
+- **15:50.70** conquistado se há um lugar maior a
+- **15:53.34** chegar
+- **15:55.56** se existe essa causa justa o cotidiano
+- **15:58.44** do Herói se torna épico
+- **16:01.26** ele passa a ser bom de ser assistido ele
+- **16:05.28** passa a ser interessante de ser
+- **16:07.68** assistido ele passa a ser interessante
+- **16:09.42** de ser ouvido de ser modelado Não por
+- **16:13.98** conta dos fatos em si mas por conta do
+- **16:16.62** significado que é dado aos fatos
+- **16:19.62** percebe a nós não por causa dos fatos em
+- **16:24.06** si mas de significados que são Dados a
+- **16:27.24** esses fatos
+- **16:30.78** então é a suma também esse lugar de
+- **16:33.48** herói do cotidiano porque se eu acordo
+- **16:35.64** de manhã para ir para o trabalho se eu
+- **16:37.44** acordo de manhã para falar com o meu
+- **16:39.12** funcionário eu acordo de manhã para
+- **16:40.86** crescer o meu negócio
+- **16:44.46** pensando como um herói do cotidiano
+- **16:50.58** pensando
+- **16:52.68** com essa causa Épica é maior essa causa
+- **16:55.20** justa em defesa do Herói
+- **16:58.02** se eu me posiciono nesse lugar tudo que
+- **17:00.06** eu tô fazendo na verdade é só assumir o
+- **17:02.34** meu lugar de virtude natural porque é
+- **17:04.50** liderança e o heroísmo a justiça e a
+- **17:07.92** virtude estão para o homem assim como a
+- **17:10.26** fotossíntese está para as plantas
+- **17:14.28** então Lembra daquela parábola do
+- **17:16.92** escolhido né de que o herói ele é o
+- **17:18.36** escolhido e tudo que ele faz enquanto
+- **17:20.16** herói na verdade já era uma profecia que
+- **17:22.26** deveria ser cara isso existe na tua vida
+- **17:26.28** porque assim como a natureza pede que as
+- **17:28.44** plantas peguem sol e façam fotossíntese
+- **17:30.54** que os animais mantenham a cadeia
+- **17:33.06** alimentar é natural que se espere do
+- **17:35.16** homem que ele busca em virtude porque o
+- **17:36.60** homem Ele só se destaca do animal por
+- **17:38.82** causa da busca da virtude
+- **17:41.46** sem a virtude o ser humano ele é um
+- **17:43.74** animal
+- **17:45.36** sem a virtude você deixa de ser o que
+- **17:48.30** faz sentido para você enquanto do humano
+- **17:49.68** você não é mais humano você perde o
+- **17:52.14** sentido do que é ser humano
+- **17:54.66** porque a humanidade ela necessita da
+- **17:57.66** intelectualidade da virtude da crença da
+- **18:00.30** causa
+- **18:01.92** o ser humano supera o animal a partir do
+- **18:04.26** momento ele tem a capacidade de dar
+- **18:05.40** significado é o que ele faz [ __ ] é
+- **18:07.74** muito simples o ser humano ele supera o
+- **18:10.14** animal a partir do momento que ele é
+- **18:11.64** capaz de dar significado ao que ele faz
+- **18:13.62** tipo o leão o macaco ele não dá
+- **18:16.62** significado do que ele faz o macaco ele
+- **18:18.84** vai lá e faz só o macaco só vai lá e faz
+- **18:22.76** e come e dorme e trepa e vai e volta
+- **18:26.40** porque ele não dá significado
+- **18:28.86** o ser humano não o ser humano ele é o
+- **18:31.08** primeiro animal da natureza capaz de
+- **18:33.00** significar e simbolizar e mimetizar e
+- **18:36.42** sintetizar tudo aquilo que ele faz
+- **18:39.48** Ou seja a defesa de uma causa justa
+- **18:44.34** nada mais é do que a necessidade básica
+- **18:46.86** do ser humano
+- **18:48.90** só que a gente perde a necessidade
+- **18:50.64** básica a crise na cultura vai
+- **18:53.40** acontecendo e conforme a crise na
+- **18:55.74** cultura se expande mais se perde a
+- **18:57.96** figura dos heróis é por isso que a mídia
+- **18:59.94** ela quer o tempo todo destruir as
+- **19:02.82** figuras dos heróis
+- **19:04.56** é porque as figuras dos heróis antigos
+- **19:07.02** ela vem sendo destruídas e corrompidas
+- **19:09.60** pela mídia corrompidas pelo cinema e
+- **19:12.60** pela música de massa é porque é muito
+- **19:14.10** perigoso é muito perigoso uma sociedade
+- **19:17.66** em que
+- **19:19.92** as pessoas se lembram dessa missão do
+- **19:23.52** homem enquanto sujeito isso é [ __ ] isso
+- **19:26.52** é [ __ ] é muito perigosa uma sociedade em
+- **19:30.06** que os homens ou seja os humanos se
+- **19:33.48** lembram da missão de liderar da missão
+- **19:36.00** do heroísmo cotidiano e quando eu falo
+- **19:38.34** missão de liderar eu não tô dizendo
+- **19:39.96** necessariamente sobre você ter um grande
+- **19:42.18** movimento que mude a humanidade não
+- **19:43.86** muitas vezes a tua empresa vai impactar
+- **19:46.26** o teu bairro
+- **19:48.54** muitas vezes você enquanto Líder vai
+- **19:51.18** liderar sua família
+- **19:53.16** muitas vezes o seu negócio vai impactar
+- **19:55.68** um número pequeno de pessoas porque ele
+- **19:57.42** é para esse número pequeno de pessoas só
+- **19:59.70** que ele tá Cumprindo com a virtude não é
+- **20:02.34** sobre a escala É sobre o ato em si
+- **20:11.34** te buscar a justiça o ato em si de lutar
+- **20:14.28** por uma causa maior a crise cultural a
+- **20:17.52** nossa que que você quer Gold a crise
+- **20:19.14** cultural ela é uma crise de significado
+- **20:27.18** a crise cultural ela é uma crise de
+- **20:31.20** significado
+- **20:33.66** não uma crise ética não uma crise moral
+- **20:36.18** a crise ética que aqueles moral elas são
+- **20:38.34** geradas por uma crise significado [ __ ]
+- **20:40.56** eu perco o significado das coisas as
+- **20:43.26** coisas deixam de significar alguma coisa
+- **20:45.24** para mim quando eu perco o significado
+- **20:47.58** das coisas é natural que eu me perca no
+- **20:50.28** processo porque nós somos o significado
+- **20:51.84** que damos as coisas enquanto os seres
+- **20:54.12** humanos enquanto indivíduos humanos que
+- **20:56.22** são escolhidos para buscar a virtude
+- **20:57.84** enquanto o indivíduos humanos
+- **21:01.08** que tem a necessidade
+- **21:04.50** de viver por algo maior a partir do
+- **21:07.44** momento que eu perco esse significado
+- **21:08.76** existe toda uma destruição da Cultura
+- **21:12.84** Porque sem significado eu fico eclético
+- **21:15.06** no lixo eu vou para tudo quanto é lado
+- **21:16.56** não acaba não indo para lugar nenhum
+- **21:18.00** porque eu perco meu sentido enquanto
+- **21:19.80** humano que é buscar a virtude eu perco
+- **21:22.08** meu sentido enquanto humano que é buscar
+- **21:24.38** a vontade eu perco meu sentido enquanto
+- **21:27.00** humano quer buscar a transcendência
+- **21:31.14** então entenda que defender uma causa
+- **21:33.18** maior aqui na discussão que a gente está
+- **21:34.98** tendo é também uma questão de
+- **21:36.54** sobrevivência
+- **21:38.82** é defender uma causa maior é também uma
+- **21:42.30** questão de sobrevivência
+- **21:46.86** porque se não vivo por uma causa justa
+- **21:50.46** se não vive por acaso não maior seja ela
+- **21:52.50** no micro ou no macro no final das contas
+- **21:54.84** eu estou perdendo o significado daquilo
+- **21:56.22** que deveria ser a vida
+- **21:59.40** eu perco esse significado
+- **22:01.62** E aí o meu marketing não faz sentido aí
+- **22:03.60** as vendas diminuem aí o cara aqui abaixo
+- **22:05.52** aí os números estão errados então
+- **22:07.64** o espectro do marketing enquanto
+- **22:10.86** ferramenta de comunicação ele na verdade
+- **22:12.96** vai ser moldado por esse entendimento
+- **22:16.98** a qualidade do marketing vai ser moldada
+- **22:19.74** por esse entendimento Esse é o
+- **22:22.26** entendimento que molda se tua empresa
+- **22:24.36** vende muito ou vende pouco Esse é o
+- **22:26.52** entendimento de moda se a sua marca tem
+- **22:28.26** muita projeção ou pouca projeção o que
+- **22:30.36** molda isso é justamente o significado
+- **22:32.76** inicial
+- **22:34.74** Jones
+- **22:35.91** [Música]
+- **22:37.82** está partindo do lugar de que a defesa
+- **22:41.10** do nosso negócio é uma causa justa
+- **22:48.60** entende no sentido inconsciente da coisa
+- **22:51.38** mais do que no sentido consciente
+- **22:53.90** conscientemente você fala que causa
+- **22:56.10** justa mano eu quero trabalhar ganhar
+- **22:57.42** dinheiro
+- **22:58.34** conscientemente beleza só que
+- **23:01.14** naturalmente você vai começar a ser
+- **23:03.12** Domado por padrões que existem dentro de
+- **23:05.34** você que dizem Olha só você precisa
+- **23:06.96** transcender uma causa mal do que você
+- **23:09.90** porque isso é natural teu isso é uma
+- **23:12.48** coisa que a natureza espera de você
+- **23:16.26** então é natural que
+- **23:20.34** a busca por essa virtudes do
+- **23:22.20** entendimento dessas virtudes e a busca
+- **23:24.44** constante pelo heroísmo cotidiano
+- **23:29.06** representado pela liderança de movimento
+- **23:31.14** ele seja uma via de vida é por isso que
+- **23:33.72** eu falo que liderança de movimento é um
+- **23:35.16** Life Style
+- **23:36.84** é aí que eu quero chegar
+- **23:40.98** E aí queremos chegar quando eu digo que
+- **23:43.20** liderança de movimento é um Life Style
+- **23:45.50** liderança de movimento é um estilo de
+- **23:47.46** vida porque a prática constante do
+- **23:49.56** heroísmo cotidiano
+- **23:52.26** é a prática constante de viver por uma
+- **23:55.68** causa justa é a causa constante é a
+- **23:59.04** busca constante
+- **24:01.68** pelo significado de tudo aquilo que se
+- **24:04.02** faz
+- **24:05.28** mas que liderança de movimento é um Life
+- **24:07.20** Style e não uma estratégia de marketing
+- **24:09.18** é um estilo de vida é uma forma de ver o
+- **24:11.88** mundo
+- **24:12.90** a nossa forma de ver o mundo aqui é uma
+- **24:16.32** forma de ver o mundo baseada em buscar a
+- **24:18.18** virtude é uma forma de ver o mundo
+- **24:19.74** baseada em a cada dia que passa a sermos
+- **24:22.62** heróis do cotidiano seja no micro Ou
+- **24:24.54** seja no mar
+- **24:27.36** porque é claro que o herói do cotidiano
+- **24:29.82** ele não muda o mundo sem mudar o quarto
+- **24:32.16** ele não muda o quarto sem mudar a sala
+- **24:34.68** ele não muda a sala sem mudar a cama
+- **24:39.54** mas tem que existir essa busca Tem que
+- **24:44.46** existir essa mentalidade esse coachment
+- **24:48.42** falando mais
+- **24:56.46** ele é um processo
+- **25:00.98** de busca desse significado maior para
+- **25:04.80** todas as coisas de ver o espectro da sua
+- **25:07.92** vida com uma jornada em direção a trazer
+- **25:10.44** para o mundo uma virtude maior
+- **25:14.82** essa tem que ser nossa visão esse tem
+- **25:17.76** que ser o jeito que a gente acorda
+- **25:20.76** se a gente acorda desse jeito a vida
+- **25:22.50** passa a ter significado sente Acorda
+- **25:24.66** desse jeito faturamento passa teu outro
+- **25:26.52** significado o lucro passa a ter outro
+- **25:28.38** significado o trabalho passa a ter outro
+- **25:31.32** significado E aí tem empresa prospera
+- **25:34.86** então o seu negócio prosperar pouco é
+- **25:36.72** porque você tá com pouco significado
+- **25:39.00** a crise financeira também é uma crise
+- **25:41.04** significa só que é uma para as pessoas
+- **25:43.26** não está pronta para essa conversa
+- **25:45.84** eu tô falando aqui porque o nível de
+- **25:47.40** consciência da minha audiência alta não
+- **25:49.50** costumo conseguir falar com gente burra
+- **25:51.66** as pessoas que tem um nível de cognição
+- **25:54.00** muito baixo ou uma cabeça muito assim
+- **25:56.16** elas não costumam conseguir me seguir
+- **25:57.72** porque eu começo a fazer volta na cabeça
+- **25:59.70** dela e não necessariamente falar uma
+- **26:02.40** coisinha passam passa dois Passa Três
+- **26:05.10** aquela coisa horrorosa né que que
+- **26:06.72** simplifica aí
+- **26:09.14** extrai prêmio o conhecimento até que ele
+- **26:13.02** se torne um sumo de
+- **26:15.32** ralo né um suquinho ralo é aquela coisa
+- **26:18.86** os os marqueteiros digitais os teóricos
+- **26:21.96** digitais no geral até a galera dos
+- **26:24.06** momentos pessoal inclusive eles têm uma
+- **26:26.34** mania muito filha da [ __ ] que essa mania
+- **26:28.62** de cara eu preciso
+- **26:30.84** sabe sintetizar o conhecimento Eu
+- **26:33.36** Preciso enriquecer o conhecimento não
+- **26:34.92** precisa emagrecer o conhecimento você
+- **26:36.06** precisa educar as pessoas
+- **26:38.04** [ __ ]
+- **26:39.68** Então não precisa emborrecer
+- **26:42.44** o conhecimento é uma coisa [ __ ]
+- **26:46.26** que seja parte do princípio que a pessoa
+- **26:48.12** do teu lado é uma incapaz então eu no
+- **26:51.18** meu lugar eu preciso emborrecer o meu
+- **26:53.22** conhecimento
+- **26:56.48** eu preciso educar as pessoas para que o
+- **26:59.94** conhecimento não precisa ser emborrecido
+- **27:05.70** faz sentido
+- **27:08.16** eu não preciso emborrecer o conhecimento
+- **27:10.56** preciso educar as pessoas para que o
+- **27:12.96** conhecimento não precise sendo casseta
+- **27:17.04** então mínimo
+- **27:19.14** é o mínimo
+- **27:22.02** que a gente pode fazer
+- **27:24.36** é o mínimo
+- **27:26.70** que a gente pode fazer
+- **27:28.86** certo então é sair um pouco dessa hiper
+- **27:33.14** sintetização
+- **27:37.28** Podia começar a Live aqui sete passos
+- **27:40.56** para ser um herói do cotidiano passo um
+- **27:44.28** tenha uma casa passo dois lute contra
+- **27:48.12** Ana passo 3
+- **27:51.98** filosófica que tem coisa
+- **27:54.78** a carga é teórica que tem coisa tu se
+- **27:57.66** perde no meio do caminho que você vai
+- **27:59.16** estar vivendo um personagem que não é
+- **28:00.78** você você vai estar construindo um
+- **28:04.44** significado que é falso porque você não
+- **28:06.24** entendeu nem a base do que é o
+- **28:07.86** significado
+- **28:12.20** você não entendeu nem a base do que é
+- **28:14.64** significado
+- **28:20.22** engraçado né como
+- **28:24.66** a teoria muitas vezes ela é muito mais
+- **28:27.24** importante do que a prática eles
+- **28:28.86** precisam ter essa conversa até para eu
+- **28:31.26** chegar no ponto que eu quero chegar com
+- **28:33.06** essa Live aqui a teoria ela é muito mais
+- **28:36.30** importante do que a prática muitas vezes
+- **28:40.08** porque a prática
+- **28:42.72** na prática ela é só um fragmento
+- **28:47.52** da empiricabilidade da aplicabilidade
+- **28:51.36** da coisa
+- **28:52.92** a prática no fim das contas ela é só uma
+- **28:56.34** aplicação empírica do entendimento do
+- **28:59.22** que já se entendeu
+- **29:04.02** E aí a coisa já se entendeu a teoria e
+- **29:09.12** aí eu trago para
+- **29:12.42** o prático o campo empírico da coisa e
+- **29:15.84** olha que loucura né que coisa
+- **29:17.28** interessante quando eu paro para olhar
+- **29:19.98** isso
+- **29:21.42** quando eu paro para olhar isso eu
+- **29:23.88** percebo que teoria teu Deus
+- **29:30.14** lá na origem grega da coisa teoria
+- **29:39.30** um conglomerado de significados ali que
+- **29:42.90** se parece muito que chega muito próximo
+- **29:45.06** do teos
+- **29:48.48** que é o entendimento do
+- **29:51.24** ser do entendimento de Deus no
+- **29:53.58** entendimento do princípio entendimento
+- **29:55.20** da virtude então quando eu entendo a
+- **29:59.16** Teoria no final das contas que eu tô
+- **30:01.26** fazendo entender virtude da coisa
+- **30:04.62** entendeu o significado por trás da coisa
+- **30:07.04** entendeu o princípio da coisa a
+- **30:09.96** completude da coisa
+- **30:13.44** quando eu entendo o princípio e a
+- **30:16.20** completude da coisa aí fica muito fácil
+- **30:17.82** para mim trazer na prática então a tua
+- **30:20.04** necessidade de aplicar na prática no
+- **30:22.92** fundo vai te fazer não conseguir aplicar
+- **30:24.72** na prática porque você não entendeu a
+- **30:26.22** teoria e você só consegue aplicar na
+- **30:28.20** prática quando você entende a teoria
+- **30:29.40** quando você entende a teoria aplicar na
+- **30:32.22** prática se torna simples
+- **30:35.70** quando você entende a teoria aplicar na
+- **30:37.86** prática se torna simples quando a teoria
+- **30:40.08** não é entendida então naturalmente eu
+- **30:42.18** preciso ter a necessidade de que você me
+- **30:43.62** dê alguma coisa prática Olha que lindo
+- **30:45.54** né esse é o Limbo que o mercado digital
+- **30:47.94** vive hoje de tanto a galera não entender
+- **30:50.76** a teoria
+- **30:53.82** Então eu fico pedindo para você me diz
+- **30:55.80** na prática
+- **30:58.44** porque eu tô com preguiça de entender a
+- **31:00.72** teoria
+- **31:03.33** [Música]
+- **31:04.86** entende
+- **31:05.63** [Música]
+- **31:09.18** entende Esse é isso E aí olha que coisa
+- **31:12.06** massa né
+- **31:14.40** então quando a gente volta essa questão
+- **31:16.74** do Herói mitológico e a gente pega
+- **31:19.32** padrões do horário mitológico como o
+- **31:21.18** fato de que ele é bom E justo e defende
+- **31:22.92** uma causa justa como o fato de que ele
+- **31:25.14** encontra um mentor no meio do caminho
+- **31:26.58** ele precisa ter esse mentor aí precisa
+- **31:28.50** baixar a cabeça e escutar a experiência
+- **31:32.04** de alguém que veio antes naquilo que ele
+- **31:34.14** está se propondo a fazer o herói ele
+- **31:36.00** vive provações e nessas provações ele
+- **31:38.52** aprende o herói ele tem Aliados em
+- **31:40.80** inimigos quando eu começo a criar e e
+- **31:43.14** construir essa simbólicas do herói ele é
+- **31:46.38** um escolhido o filho do céu e da terra
+- **31:48.90** Ele é aquele que vem para fazer algo que
+- **31:50.82** ele já vinha para fazer ele tem um certo
+- **31:53.52** destino
+- **31:55.98** ele vive por uma causa maior do que ele
+- **31:58.08** e ele coloca as necessidades do
+- **32:00.42** individual atrás das necessidades da
+- **32:03.42** tribo
+- **32:04.80** [ __ ] quando eu pego esses padrões
+- **32:07.08** simbólicos eu adapto para minha vida
+- **32:12.08** quando eu pego esses padrões simbólicos
+- **32:14.34** eu adapto para minha vida eu percebo
+- **32:16.68** muito claramente aqui uma um
+- **32:20.88** eu percebo aqui muito claramente um Life
+- **32:23.78** humano que existe e hoje talvez a
+- **32:27.24** projeção do seu negócio não esteja que
+- **32:29.40** você quer justamente porque você não
+- **32:31.08** incorporou esse cara na cultura que você
+- **32:33.60** não incorporou esse leve tela no
+- **32:34.98** Marketing porque você não está se
+- **32:36.48** comunicando com as pessoas a partir que
+- **32:39.00** é coisa natural do ser humano
+- **32:42.54** que é coisa natural da humanidade é
+- **32:44.64** virtude que é verdade que a busca de uma
+- **32:46.98** causa justa maior do que você
+- **32:50.58** como eu não incorpora esse Live Style
+- **32:52.44** então [ __ ] Afinal para que que eu vou
+- **32:58.32** fazer qualquer coisa acho que eles pedem
+- **33:00.54** um sentido aí o faturamento perde o
+- **33:02.76** sentido é o trabalho perde o sentido e
+- **33:04.56** as coisas vão perdendo o sentido uma
+- **33:06.36** atrás da outra de forma que você vai
+- **33:07.86** ficar preso ou atletismo
+- **33:16.38** certo
+- **33:21.12** você fica preso a tolice de procurar
+- **33:23.64** cada vez uma estratégia nova e cada vez
+- **33:26.16** um funil novo e cada vez uma estrutura
+- **33:28.38** nova e cada vez uma nova coisinha Porque
+- **33:31.38** eu não consigo entender o princípio da
+- **33:33.36** coisa
+- **33:35.52** que é a base com que eu construo um
+- **33:37.92** negócio é a base com que o construa a
+- **33:40.32** marca é a base com que eu construo a
+- **33:42.06** comunicação
+- **33:43.74** então se a minha marca se a minha
+- **33:45.30** comunicação se o meu negócio ele é
+- **33:46.62** construído a partir do entendimento de
+- **33:49.14** ser a espada de Um Herói moderno
+- **33:52.62** a espada de um líder cotidiano a espada
+- **33:55.56** da luta por uma causa justa toda a
+- **33:58.92** significação da minha comunicação muda e
+- **34:01.14** a venda fica fácil a venda fica simples
+- **34:03.54** porque o que o ser humano já está
+- **34:05.10** buscando do outro lado é aquela visão
+- **34:07.44** simples de que existem pessoas do outro
+- **34:09.30** lado esperando por você e se existem
+- **34:10.86** pessoas com você então tem que tomar
+- **34:12.84** esse lugar
+- **34:14.82** Então você tem que tomar esse lugar
+- **34:19.02** como é que você toma esse lugar
+- **34:21.32** vivendo isso
+- **34:24.54** construindo cada
+- **34:27.42** centavo e cada sentido do seu negócio
+- **34:30.56** baseado nessa causa justa que é a tua
+- **34:36.42** Então porque você faz o que você faz
+- **34:39.64** [Música]
+- **34:42.12** É porque você faz o que você faz
+- **34:47.16** certo
+- **34:53.76** então o grande sentido
+- **35:02.64** por esse lugar
+- **35:04.50** e quando eu falo de liderança de
+- **35:06.12** movimento eu tô falando desse lugar eu
+- **35:08.22** tô falando do lugar do homem
+- **35:12.12** que simboliza no cotidiano o herói
+- **35:15.00** mitológico
+- **35:20.58** falando desse cara a pessoa que escolhe
+- **35:24.36** simbolizar no cotidiano os heróis
+- **35:26.40** mitológicos Davi o que os heróis
+- **35:29.34** mitológicos simbolizam resuma para mim
+- **35:31.74** que precisa de forma prática Esperança
+- **35:36.36** os heróis mitológicos acima de tudo
+- **35:38.28** representam Esperança
+- **35:45.42** então onde é que a tua marca se torna a
+- **35:47.64** referência absoluta no mercado quando
+- **35:49.02** ela vende essa Esperança
+- **35:55.26** quando ela vem desse sonho coletivo
+- **35:58.62** quem nunca leu Platão não vai entender
+- **36:00.36** esse conceito do sonho coletivo quando o
+- **36:02.34** Platão vem com a república ele vem com
+- **36:03.96** essa visão de Platão dizer como é que
+- **36:05.94** seria a sociedade ideal na visão dele
+- **36:07.50** isso assusta a humanidade quando [ __ ]
+- **36:09.42** que pariu
+- **36:10.62** como é que um cara tem a cara de pau de
+- **36:13.74** dizer
+- **36:17.52** como é a visão dele do mundo dela da
+- **36:19.92** sociedade dela
+- **36:21.96** só que por causa dessa visão da
+- **36:23.88** sociedade ideal que a gente continua
+- **36:25.56** crescendo porque se a gente não tiver
+- **36:31.64** se a gente não tiver
+- **36:34.68** o processo de continuar crescendo
+- **36:38.58** se a gente não tiver
+- **36:41.28** essa necessidade de uma causa justa
+- **36:44.94** maior do que nós
+- **36:48.36** perdeu o seu significado das coisas
+- **36:50.16** então é haja no wi-fi ou de um herói
+- **36:53.28** cotidiano
+- **36:55.68** traga para vida ai simbólicas da vida do
+- **36:58.92** Herói traga para o negócio é simbólicas
+- **37:01.80** da vida do Herói entenda que o herói do
+- **37:05.58** teu negócio é teu cliente
+- **37:06.76** [Música]
+- **37:09.48** ele Tem que completar a jornada para
+- **37:12.84** alcançar esse mundo cotidiano esse mundo
+- **37:16.38** ideal esse mundo o tópico que o seu
+- **37:19.26** negócio traz
+- **37:20.88** Esse é o grande ideal do seu movimento
+- **37:25.14** certo esse é o grande dela o teu
+- **37:27.36** movimento então o seu movimento a sua
+- **37:30.42** marca a sua comunicação o que ela vai
+- **37:33.18** ter que fazer
+- **37:35.28** é manter o sonho vivo
+- **37:38.10** para que os heróis possam completar
+- **37:40.08** Jornada Para chegar nesse sonho vivo
+- **37:41.76** enquanto marca enquanto conceito teu
+- **37:43.92** movimento precisa fazer isso você
+- **37:45.12** enquanto líder
+- **37:50.04** porque o guia já foi herói
+- **37:54.84** entende o guia já passou pela provação
+- **37:57.86** do heroísmo cotidiano
+- **38:00.72** então o líder de movimento ele é o herói
+- **38:02.82** cotidiano ele é esse lugar
+- **38:05.40** da luta para uma causa justa do colocar
+- **38:07.68** necessidades coletivas em cima das
+- **38:09.96** necessidades
+- **38:15.12** e viver para buscar ver tudo em tudo
+- **38:18.54** aquilo que você faz porque aí se dá
+- **38:21.00** sentido a vida de verdade
+- **38:23.88** faz sentido meus queridos
+- **38:34.50** tô ficando boas essas lives
+- **38:42.48** eu gostei desse formato de Live no
+- **38:45.06** YouTube vou manter a Davi a hora que
+- **38:47.16** tiver o Instagram o banco no Instagram
+- **38:48.96** também
+- **38:57.96** eu coloco também no Instagram
+- **39:06.36** fechado
+- **39:08.94** tamo junto Minha gente até amanhã às
+- **39:11.04** 8:08 da manhã revise essa Live depois
+- **39:13.32** todas estão ficando salvas aqui no meu
+- **39:15.06** canal do YouTube
+- **39:17.16** e depois para conseguir aprofundar neste
+- **39:20.40** conceitos que eles são bem importantes
+- **39:21.98** quando aplicado tá bom valeu valeu tamo
+- **39:25.62** junto ou movimento constrói o lucro
+<!-- TRANSCRIPT-END -->

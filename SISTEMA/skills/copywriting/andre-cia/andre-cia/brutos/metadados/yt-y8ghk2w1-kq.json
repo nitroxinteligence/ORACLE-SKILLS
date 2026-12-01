@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-y8ghK2W1-KQ",
+  "video_id": "y8ghK2W1-KQ",
+  "url": "https://www.youtube.com/watch?v=y8ghK2W1-KQ",
+  "title": "Copywriting  - Estratégias para vendas na internet -  Palestra Conapin",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 4356,
+  "priority": 15,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20151007",
+  "caption_files": [
+    "y8ghK2W1-KQ.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:05Z",
+  "platform": "YouTube",
+  "caption_sha256": "cd4e290bb36b8a1ca56775761daf6f68cf8ff44c436c54d84e77c5c1c1ca499d",
+  "transcript_word_count": 11900,
+  "raw_path": "brutos/fontes/yt-y8ghk2w1-kq.md",
+  "treated_path": "tratados/fontes/yt-y8ghk2w1-kq.md",
+  "metadata_path": "brutos/metadados/yt-y8ghk2w1-kq.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

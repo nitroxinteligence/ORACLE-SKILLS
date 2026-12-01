@@ -1,0 +1,469 @@
+---
+id: "dr-tratados-transcricoes-yt-zxkcivzpqzk"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/ZxkcivZPQZk.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=ZxkcivZPQZk"
+source_path: "brutos/davi/youtube_native/ZxkcivZPQZk.json"
+captured_at: "2026-10-21T18:59:32-03:00"
+sha256: "427747cc2894e969d194847857a274185635e23218a4765f8f99b2a1890e22b4"
+trust_status: "unreviewed"
+source_id: "yt:ZxkcivZPQZk"
+source_date: "2024-05-28"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 865
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# É ASSIM QUE A APPLE E A IGREJA CATÓLICA FAZEM SEUS FIÉIS PASSAREM O CARTÃO: O MÉTODO DAS RELIGIÕES
+
+Fonte: [É ASSIM QUE A APPLE E A IGREJA CATÓLICA FAZEM SEUS FIÉIS PASSAREM O CARTÃO: O MÉTODO DAS RELIGIÕES](https://www.youtube.com/watch?v=ZxkcivZPQZk). Publicação: 2024-05-28. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/ZxkcivZPQZk.json`)
+
+Notas de revisão textual: `{"reading_mode": {"type": "entire_available_captions", "selection_rule": "segment.start in [start,end)", "windows_seconds": [[0, 865.001]], "segments_read": 426, "available_segments": 426}}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/estudos-de-caso|Estudos de caso]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/grande-ideal|Grande ideal]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.72** Se você tá me assistindo de um iPhone,
+- **00:02.64** de um MacBook como esse aqui, de um iPad
+- **00:04.64** ou de qualquer produto Apple, mesmo que
+- **00:06.24** você esteja usando AirPods, você segue
+- **00:08.64** uma religião e não sabia disso. Aí eu
+- **00:10.56** vou te mostrar e te explicar um pouco
+- **00:11.80** mais ao longo desse vídeo aqui.
+- **00:13.92** Antes de qualquer coisa, deixa eu me
+- **00:15.00** apresentar. Meu nome é Davi Ribas, eu
+- **00:17.08** sou conhecido como conselheiro dos
+- **00:18.84** idealistas, especialista número um em
+- **00:21.04** criação de movimentos do Brasil, criador
+- **00:23.48** do conceito de marketing ideológico,
+- **00:26.04** cientista social, empresário e gerei nos
+- **00:29.04** últimos três anos mais de 64 milhões de
+- **00:31.40** reais pros nossos clientes. A gente tem
+- **00:33.72** um grupo educacional que ajuda
+- **00:36.08** empresários e experts a a escalarem seus
+- **00:38.68** negócios e se tornarem líderes absolutos
+- **00:41.08** dos seus nichos. Agora, que que afinal a
+- **00:42.92** Apple tem a ver com essa história? Por
+- **00:44.80** que que a Apple é uma religião, Davi?
+- **00:47.08** Bom, acontece que um tempo atrás, quando
+- **00:49.52** eu ainda estava nos bastidores da
+- **00:50.96** política, eu sou ex-marketeiro político,
+- **00:53.52** estive nos bastidores e ali eu comecei a
+- **00:56.00** ganhar verdadeiramente intimidade com a
+- **00:57.60** publicidade, com a propaganda. Afinal, a
+- **01:00.16** política é pura propaganda. A gente
+- **01:01.60** precisava lotar manifestações, a gente
+- **01:03.76** precisava eleger candidatos a vereador e
+- **01:06.56** o ano era justamente 2018, o ano onde o
+- **01:09.20** Bolsonaro veio ao poder e onde a classe
+- **01:13.04** política no geral tava super ovacionada
+- **01:15.88** e super ah, inflamada com aquela coisa
+- **01:18.36** toda acontecendo. E aí eu encontrei uma
+- **01:19.80** matéria muito interessante, um
+- **01:21.68** documentário da BBC chamado The Secret
+- **01:24.24** of Superbrands. Eles falam de uma
+- **01:26.56** pesquisa da Business Insider que
+- **01:28.88** comprovou através de ferramentas de
+- **01:31.16** leitura das sinapses cerebrais que a
+- **01:34.16** Apple, como marca, acendia na mente
+- **01:37.12** humana as mesmas sinapses neurais e a
+- **01:39.48** mesma área do cérebro que a religião.
+- **01:41.64** Então, que a fidelidade à Apple era tão
+- **01:44.28** poderosa quanto a fidelidade a uma
+- **01:46.04** religião. E uma pessoa que troca de
+- **01:48.00** iPhone todo ano tá tendo os mesmos
+- **01:50.24** estímulos que ela tem, por exemplo, em
+- **01:52.12** uma missa, que ela tem, por exemplo, em
+- **01:54.08** um que ela tem, por exemplo, numa roda
+- **01:55.80** de de pai de santo, ou seja qual for a
+- **01:59.24** religião. No ponto ali da pesquisa era o
+- **02:01.36** cristianismo a religião em questão. E
+- **02:03.48** houve uma comparação, mesmo que sutil,
+- **02:05.92** ali da Apple com a igreja católica,
+- **02:09.00** explicando por que a Apple seguia em sua
+- **02:12.12** comunicação o mesmo framework da igreja
+- **02:15.28** católica, ou seja, o mesmo passo a passo
+- **02:17.20** que fazia a igreja católica ser
+- **02:19.48** uma instituição tão poderosa na
+- **02:21.24** sociedade, também fazia com que a Apple
+- **02:24.60** fosse a marca mais valiosa do mundo,
+- **02:26.96** mesmo de acordo com o próprio Reddit
+- **02:29.40** tendo menos fatia de mercado do que
+- **02:32.80** as outras marcas. Se você parar para
+- **02:34.60** olhar, as outras marcas de celular, de
+- **02:36.88** computador e de, enfim, artigos
+- **02:38.92** tecnológicos tem muito mais espaço
+- **02:41.80** no mercado do que a Apple. Só que a
+- **02:43.48** Apple é muito mais valiosa, tem uma
+- **02:45.12** receita muito mais previsível e lucra
+- **02:47.08** muito mais. Isso acontece porque a
+- **02:48.80** fidelidade do cliente é maior e a
+- **02:50.76** narrativa, o discurso da Apple é mais
+- **02:52.84** forte. As outras marcas acendem
+- **02:56.16** áreas do cérebro normais, relacionadas a
+- **02:58.12** soluções práticas do dia a dia, mas a
+- **03:00.12** Apple é a única marca que acende essas
+- **03:01.96** áreas do cérebro relacionadas a
+- **03:03.56** religião. E como é que eu faço, Davi,
+- **03:05.60** então na prática para que a minha marca,
+- **03:07.72** né, que esse é o ponto desse vídeo, como
+- **03:09.48** é que eu faço para minha marca acender
+- **03:11.28** essas mesmas áreas do cérebro que a
+- **03:12.72** religião?
+- **03:13.72** Para que as pessoas sejam fiéis a minha
+- **03:15.72** marca.
+- **03:16.88** Para que as pessoas comprem a minha
+- **03:18.12** marca, não simplesmente pela minha
+- **03:19.88** solução,
+- **03:21.16** mas por pertencimento.
+- **03:23.08** Por acreditar em algo maior. Bom, você
+- **03:24.36** precisa primeiro entender uma pirâmide,
+- **03:26.04** que é a principal tese da nossa
+- **03:27.48** metodologia, onde a gente acredita que
+- **03:29.32** em todo o segmento de mercado, em todo
+- **03:30.84** nicho, independente de qual seja o seu
+- **03:32.44** nicho, existem quatro níveis de
+- **03:34.60** sofisticação de discurso, ou seja, para
+- **03:37.04** ficar simples, o que seriam quatro
+- **03:38.60** níveis de sofisticação de discurso?
+- **03:39.84** Quanto mais para cima
+- **03:41.12** você tiver dessa pirâmide, mais você
+- **03:43.12** toma o mercado, beleza? Quanto mais para
+- **03:44.96** cima você tiver dessa pirâmide, mais
+- **03:46.52** você toma o mercado. Que que é essa
+- **03:48.24** pirâmide? No primeiro nível a gente tem
+- **03:49.84** empresa, empresas que se comunicam
+- **03:51.56** apenas como empresas, ou seja, tem uma
+- **03:53.44** comunicação utilitária. O que seria uma
+- **03:55.56** comunicação utilitária? Comunicação
+- **03:57.52** utilitária é aquela baseada única e
+- **03:59.28** exclusivamente na utilidade do produto.
+- **04:01.52** Então eu digo: "Esse celular serve para
+- **04:03.80** fazer ligações".
+- **04:05.68** Esse celular serve para
+- **04:07.60** mandar mensagens.
+- **04:09.48** Serve para ver informações na tela. Isso
+- **04:11.52** é uma comunicação utilitária. E
+- **04:13.08** comprovadamente as empresas que se
+- **04:15.04** comunicam apenas através de soluções
+- **04:17.44** práticas são as menos valiosas. Esse
+- **04:19.20** primeiro nível de valor, que é o valor
+- **04:21.12** prático, é quando eu simplesmente
+- **04:23.56** entrego e me comunico, ou seja, a
+- **04:25.68** comunicação, o discurso do meu negócio,
+- **04:27.72** ele é só pautado no valor prático, ou
+- **04:29.60** seja, em para que isso serve? Esse
+- **04:31.44** celular serve para ligar, uma gilete
+- **04:33.52** serve para fazer a barba, uma água serve
+- **04:35.88** para matar a sede. Eu tô vendendo uma
+- **04:37.48** commodity.
+- **04:38.72** Eu tô vendendo um produto que não tem
+- **04:39.92** valor.
+- **04:41.16** Que só é usado
+- **04:43.12** e a partir do momento que eu termino de
+- **04:44.64** usar eu jogo fora, como um copinho
+- **04:46.32** descartável, como uma garrafa de água.
+- **04:48.88** Mas o que que faz as pessoas não
+- **04:50.04** comprarem uma garrafa de água comum e
+- **04:52.16** comprarem Voss? É o terceiro nível de
+- **04:54.12** valor. Só que o segundo antes é o valor
+- **04:56.00** lógico.
+- **04:57.24** Então tem coisas que tem valor prático,
+- **04:59.36** enquanto outras tem valor lógico. Qual é
+- **05:01.80** a diferença? Vou dar um exemplo simples,
+- **05:04.00** né? Um relógio.
+- **05:06.12** Um relógio, ele tem um valor lógico. Por
+- **05:08.68** quê? Porque eu preciso ver a hora.
+- **05:11.40** Eu sei que eu preciso ver a hora.
+- **05:13.60** Tem valor prático ver as horas? Sim.
+- **05:16.08** Só que uma pulseira de silicone
+- **05:19.56** tem um valor lógico. Ah, não, ela não
+- **05:21.28** machuca o meu pulso, então eu ainda vejo
+- **05:23.24** as horas e logicamente vai ser mais
+- **05:25.48** confortável. Percebe?
+- **05:27.52** Um
+- **05:28.40** Apple Watch tem um valor lógico. Só que
+- **05:30.96** qualquer outro Smartwatch também tem
+- **05:32.56** valor lógico. O que faz as pessoas
+- **05:34.08** comprarem um Smartwatch ou outro, o que
+- **05:36.56** faz as pessoas escolherem uma marca de
+- **05:38.24** água ou outro, é o terceiro nível de
+- **05:39.88** valor,
+- **05:40.72** o valor emocional.
+- **05:42.64** Então primeiro nível, valor prático,
+- **05:44.32** serve para. Segundo nível, valor lógico,
+- **05:47.84** eu penso e racionalmente isso faz
+- **05:50.00** sentido para mim. Racionalmente faz
+- **05:51.84** sentido para mim. Às vezes não é tão
+- **05:53.16** prático assim. Às vezes não é só pautado
+- **05:55.08** no para que serve. Eu compro porque eu
+- **05:57.20** penso que racionalmente faz sentido para
+- **05:58.96** mim. O terceiro nível é o valor
+- **06:00.60** emocional, quando eu sinto que eu quero,
+- **06:03.04** quando é aspiracional. Só que tem um
+- **06:04.68** nível acima, que é o nível
+- **06:06.88** baseado em identitário. É um nível de
+- **06:10.08** valor intrínseco, quando a coisa tem
+- **06:12.08** valor em si mesma. E quando ela ataca
+- **06:14.32** áreas do cérebro e ela ataca sentimentos
+- **06:17.32** humanos que não são associados só a
+- **06:19.52** emoções diretas, mas a base
+- **06:21.84** antropológica daquilo que é o ser humano
+- **06:23.44** em sociedade. Vamos lá, vou explicar de
+- **06:24.64** maneira simples. Que que o ser humano
+- **06:26.48** quer comprar? O ser humano ele compra
+- **06:28.84** seus desejos e a manifestação da sua
+- **06:31.20** personalidade embalada em ideologias, ou
+- **06:33.72** seja, o ser humano ele compra visões de
+- **06:35.04** mundo.
+- **06:36.32** Ele precisa pertencer para sobreviver.
+- **06:38.36** Existe um mecanismo no nosso cérebro que
+- **06:40.80** faz com que a gente associe diretamente
+- **06:43.16** a falta de amor à morte, tá? Isso existe
+- **06:45.00** no ser humano. Um mecanismo, um gatilho
+- **06:47.72** que faz com que a gente associe
+- **06:48.96** diretamente a falta de amor à morte.
+- **06:50.44** Isso acontece para a gente conseguir
+- **06:52.00** sobreviver, porque um bebê, concorda
+- **06:54.12** comigo que ele não sobrevive sozinho na
+- **06:56.00** sociedade? Então ele precisa ter um
+- **06:57.80** mecanismo que faz com que
+- **07:00.88** libere essas toxinas no cérebro, libere
+- **07:04.44** esses hormônios e existe então esse
+- **07:06.56** mecanismo humano de nós cuidarmos dos
+- **07:08.36** nossos, já que assim a gente pertence,
+- **07:10.48** assim a gente fica seguro. O ser humano
+- **07:12.52** ele precisa ficar seguro para se sentir
+- **07:15.84** vivo e se ele não for aceito,
+- **07:17.44** reconhecido e amado por um grupo de
+- **07:18.96** pessoas parecidas, ele se sente
+- **07:21.20** inconscientemente morto.
+- **07:23.28** Partindo desse princípio, a gente
+- **07:24.60** entende então que antropologicamente
+- **07:27.52** o ser humano ele compra pertencimento.
+- **07:29.28** Ele compra o desejo de pertencer. E
+- **07:31.20** existe um padrão nesse desejo de
+- **07:32.68** pertencer.
+- **07:34.08** Existe um padrão nas comunidades mais
+- **07:36.00** fortes da sociedade, que é o mesmo
+- **07:38.12** padrão que faz as religiões serem tão
+- **07:40.96** fortes.
+- **07:42.12** E esse padrão, ele tem
+- **07:44.80** sete pilares.
+- **07:47.28** Ok? Esse padrão, ele tem sete pilares.
+- **07:50.52** Quais são os sete pilares para esse
+- **07:52.56** padrão funcionar? Padrão esse que é o
+- **07:54.64** mesmo das religiões. Se você for olhar
+- **07:56.56** para a Igreja Católica, ela tem alguns
+- **07:58.32** pilares na sua comunicação. Ela tem um
+- **08:00.48** grande ideal. Que que é o grande ideal?
+- **08:02.96** É a causa maior. Amar a Deus acima de
+- **08:05.40** tudo e ao próximo como a ti mesmo, subir
+- **08:07.24** aos céus, ser um com o criador no
+- **08:09.28** paraíso é o grande ideal. A Igreja
+- **08:11.28** Católica também tem um inimigo, é o
+- **08:12.92** diabo, o pecado contra que a gente luta.
+- **08:15.72** A Igreja Católica tem um líder, Jesus
+- **08:17.52** Cristo, a figura de um líder forte. E a
+- **08:19.76** Igreja Católica tem uma comunidade, os
+- **08:22.12** cristãos. E dentro dessa comunidade, nós
+- **08:24.68** temos três coisas: mito, rito e
+- **08:26.44** doutrina.
+- **08:27.76** Que que é mito? São as histórias.
+- **08:29.76** Que que é rito? São as práticas. Que que
+- **08:31.76** é doutrina? É o código de conduta, as
+- **08:33.64** regras.
+- **08:34.60** Então, se eu tenho um grande ideal, um
+- **08:36.24** inimigo, um líder, uma comunidade e
+- **08:38.28** dentro dessa comunidade, eu tenho
+- **08:39.60** histórias, práticas e regras sempre
+- **08:41.40** repetidas,
+- **08:42.68** eu tenho a estrutura de uma religião.
+- **08:44.72** Se você parar para pensar, a Igreja
+- **08:45.88** Católica tem exatamente isso. Ela tem
+- **08:47.16** uma causa, ela tem um inimigo, ela tem
+- **08:49.16** um líder, ela tem uma comunidade e
+- **08:51.12** dentro dessa comunidade, tem histórias
+- **08:52.88** que são sempre repetidas. Que histórias
+- **08:54.68** são essas, Davi? A Bíblia, bicho. O que
+- **08:56.56** é a Bíblia senão
+- **08:58.48** um
+- **08:59.28** conjunto de histórias que fortalecem uma
+- **09:02.16** crença. Um conjunto de histórias que
+- **09:04.16** fortalecem um credo. É isso que é a
+- **09:05.36** Bíblia. Então, a Bíblia, ela tem uma
+- **09:06.92** história de criação, que é Gênesis.
+- **09:09.32** Ela tem uma jornada do líder, que é o
+- **09:11.64** Novo Testamento, a história de Jesus.
+- **09:13.20** Ela tem uma micronarrativa, ela tem
+- **09:15.04** argumentos da causa, que são as
+- **09:17.20** parábolas, os provérbios e todas as
+- **09:19.36** outras histórias da Bíblia.
+- **09:21.12** Ela tem rito. Ela tem rituais. Passar em
+- **09:23.96** frente à igreja e fazer em nome do Pai,
+- **09:25.24** do Filho e do Espírito Santo, rezar o
+- **09:26.56** terço, rezar antes de comer, passar
+- **09:28.48** cinzas na testa antes da Páscoa, fazer
+- **09:30.84** jejum na Quaresma. Cara, são rituais.
+- **09:33.52** Ela tem símbolos,
+- **09:35.24** o terço, os santos, a cruz. Ela tem
+- **09:38.16** também culto, a missa, domingo sem a
+- **09:40.44** missa, semana sem a graça, é o culto
+- **09:42.48** dessa comunidade que está dentro de
+- **09:44.04** rito. E aí na terceira coluna a gente
+- **09:45.64** tem doutrina, as crenças.
+- **09:47.68** 10 mandamentos, sete pecados, o que pode
+- **09:50.12** e o que não pode. A gente tem
+- **09:52.04** o dialeto.
+- **09:53.48** Tanto que um católico quando começa a
+- **09:55.16** chover, ele vai lá e fala o quê? Ele vai
+- **09:56.72** lá e fala é São Pedro, é São Pedro, é o
+- **09:59.24** dialeto. E eles têm também uma
+- **10:01.44** identidade da comunidade, roupas
+- **10:03.28** parecidas, formas parecidas de ver o
+- **10:04.92** mundo, quem somos nós, os cristãos, os
+- **10:07.36** católicos. Davi, o que que isso tem a
+- **10:08.72** ver com a Apple? Percebe que a Apple
+- **10:10.08** segue o mesmo framework? A Apple tem a
+- **10:11.64** mesma estrutura.
+- **10:12.88** A Apple tem um grande ideal, qual o
+- **10:14.16** grande ideal da Apple? Pense diferente.
+- **10:16.16** Então a Apple ela não vende celular. E
+- **10:18.84** uma prova disso é que o comercial que
+- **10:21.08** mais fez a Apple explodir,
+- **10:23.40** que mais fez a Apple vender na história
+- **10:25.16** da marca, lá em 1984,
+- **10:28.44** não foi um comercial que falava do
+- **10:30.20** quanto o novo iPhone era bom, mas sim um
+- **10:32.96** comercial, vou passar ele, um pedaço
+- **10:35.20** dele aqui na tela,
+- **10:36.60** que dizia isso é para os loucos.
+- **10:47.32** Para aqueles loucos o suficiente que
+- **10:48.88** acreditam que podem mudar o mundo, para
+- **10:50.52** os desajustados. O que eles estavam
+- **10:52.36** fazendo? Estavam unindo uma tribo. Pense
+- **10:54.20** diferente, é isso que a Apple vende, ela
+- **10:55.68** vende o pensar diferente.
+- **10:57.80** O inimigo da Apple quem é? O status quo.
+- **11:00.52** O líder da Apple, o líder forte quem é?
+- **11:02.40** O Steve Jobs.
+- **11:03.64** Então pera aí, grande ideal, líder e
+- **11:05.24** inimigo, hum, mesmo framework da Igreja
+- **11:07.52** Católica, comunidade, os Apple lovers,
+- **11:09.96** que tem histórias.
+- **11:11.96** Todo mundo conhece a história de criação
+- **11:13.60** da Apple, como nasceu a Apple. Todo
+- **11:15.44** mundo conhece a jornada do líder, do
+- **11:17.28** Steve Jobs. Todo mundo conhece os
+- **11:19.00** argumentos da causa, de que eles vieram
+- **11:21.36** transformar o mundo em um lugar melhor
+- **11:22.76** através da diferenciação, do
+- **11:24.52** empreendedorismo, da criatividade, de
+- **11:26.36** que eles são uma empresa que vende
+- **11:27.64** criatividade e não
+- **11:29.48** celular. A Apple tem rituais, tira uma
+- **11:31.76** foto e bota "shot on iPhone".
+- **11:34.00** Isso foi uma das maiores campanhas da
+- **11:35.76** Apple foi essa, "shot on iPhone".
+- **11:38.36** Tirado em um iPhone. É um ritual muito
+- **11:40.96** forte, baseado em quê? Baseado
+- **11:44.04** em uma crença.
+- **11:45.64** A Apple tem um símbolo, a maçã mordida,
+- **11:47.92** que remete ao pecado, Adão e Eva, o
+- **11:50.68** conhecimento do bem e do mal. A Apple
+- **11:52.56** tem um culto, tem um encontro, um santo,
+- **11:54.68** um evento que mostra os novos produtos
+- **11:56.80** Apple todo ano. A Apple tem crenças
+- **11:59.36** claras sobre a vida, a Apple tem um
+- **12:00.68** dialeto claro. Então, a Apple ela segue
+- **12:04.20** em sua comunicação de marca a mesma
+- **12:06.40** estrutura da Igreja Católica. É a mesma
+- **12:08.72** estrutura, por exemplo, da eleição do
+- **12:09.92** Bolsonaro também, se você for parar para
+- **12:11.52** pensar. Então, o que que a gente
+- **12:12.88** entendeu? Que toda religião, todo
+- **12:14.96** partido político, toda revolução e
+- **12:17.20** também as empresas de maior sucesso,
+- **12:19.20** principalmente no mercado digital, elas
+- **12:20.96** se comunicam de uma mesma forma, como se
+- **12:23.16** formassem uma pirâmide perfeita, em que
+- **12:25.28** a gente tem quatro níveis. Empresa, que
+- **12:26.84** é o primeiro nível,
+- **12:28.32** valor prático,
+- **12:29.60** segundo nível marca, terceiro nível
+- **12:31.32** comunidade, terceiro nível quarto nível
+- **12:33.40** movimento. Então, o quarto nível,
+- **12:35.48** movimento, é onde a Apple se enquadra. A
+- **12:37.96** Apple ela tem um movimento forte,
+- **12:40.04** percebe? A Apple ela tem um movimento
+- **12:42.96** forte. E esse movimento forte é o que
+- **12:45.52** torna a marca tão valiosa.
+- **12:47.68** Porque ela não vende um produto, ela
+- **12:49.48** vende um movimento.
+- **12:51.20** E quando eu passo a vender um movimento,
+- **12:53.88** eu vou ativar essas mesmas áreas do
+- **12:55.64** cérebro
+- **12:56.88** associadas à religião. Isso vai fazer
+- **12:59.04** com que eu não tenha só clientes,
+- **13:01.08** mas fiéis e evangelizadores do meu
+- **13:03.40** produto, da minha marca. E é exatamente
+- **13:05.68** isso que a gente ensina os nossos
+- **13:07.40** clientes a fazerem. Nós ajudamos
+- **13:10.32** empresários da área da educação ou que
+- **13:12.92** querem estar na área da educação a criar
+- **13:15.00** movimentos,
+- **13:16.68** se tornando líderes absolutos dos seus
+- **13:18.52** mercados
+- **13:19.68** e conseguindo criar uma comunidade de
+- **13:21.16** fiéis e evangelizadores. Nós temos uma
+- **13:23.24** metodologia, isso que eu mostrei para
+- **13:24.68** você ao vivo
+- **13:25.76** aqui, nesse vídeo, é um pedaço da nossa
+- **13:28.24** metodologia que sistematizou
+- **13:31.16** esse mesmo segredo que forma as
+- **13:32.64** religiões, os partidos políticos, as
+- **13:34.16** revoluções
+- **13:35.64** e que também explica o sucesso ou
+- **13:37.44** fracasso
+- **13:38.76** das marcas mais valiosas ou menos
+- **13:40.52** valiosas do mundo.
+- **13:42.08** E se você quiser
+- **13:43.56** receber
+- **13:44.68** quatro aulas gratuitas, uma trilha
+- **13:47.20** prática sobre essa metodologia
+- **13:50.16** tudo que você precisa é ir lá no meu
+- **13:51.52** direct do Instagram @soldaviribas
+- **13:54.56** e escrever a palavra
+- **13:56.00** presente. Vai lá e escreve a palavra
+- **13:58.20** presente que eu vou te entregar de
+- **14:00.28** presente
+- **14:01.72** essa trilha gratuita para você
+- **14:03.56** aprofundar um pouco mais na nossa
+- **14:05.20** metodologia e se fizer sentido ao final
+- **14:07.56** avançar para um dos nossos programas
+- **14:09.92** personalizados para aplicar isso no seu
+- **14:11.60** negócio. Fechou? Tamo junto, conta
+- **14:13.92** comigo, é um prazer tá vindo aqui fazer
+- **14:15.68** esses vídeos e lembra
+- **14:17.68** as pessoas não compram produtos, elas
+- **14:19.20** compram visões de mundo, então
+- **14:21.40** o cliente que você atrai é definido pela
+- **14:23.20** sua ideologia. Tchau para você.
+<!-- TRANSCRIPT-END -->

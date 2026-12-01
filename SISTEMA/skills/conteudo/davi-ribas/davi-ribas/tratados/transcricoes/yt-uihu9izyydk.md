@@ -1,0 +1,615 @@
+---
+id: "dr-tratados-transcricoes-yt-uihu9izyydk"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/UIhu9IZyYdk.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=UIhu9IZyYdk"
+source_path: "brutos/davi/youtube_native/UIhu9IZyYdk.json"
+captured_at: "2026-10-21T18:59:31-03:00"
+sha256: "a755933b41831d01693c1380023dab795d84f7785765193d1b99af23e5aac005"
+trust_status: "unreviewed"
+source_id: "yt:UIhu9IZyYdk"
+source_date: "2024-04-29"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 1328
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# A verdade INDIGESTA sobre os CASSINOS ONLINE | Casas de Aposta
+
+Fonte: [A verdade INDIGESTA sobre os CASSINOS ONLINE | Casas de Aposta](https://www.youtube.com/watch?v=UIhu9IZyYdk). Publicação: 2024-04-29. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/UIhu9IZyYdk.json`)
+
+Notas de revisão textual: `{"speaker_attribution": "Narração principal atribuível ao apresentador do canal. Há depoimentos e vozes inseridos, sem diarização; relatos de sofrimento no início não foram atribuídos a Davi.", "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio", "reading_ranges_seconds": [[0, 210], [350, 520], [755, 935], [1130, 1320]]}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/identidade-e-pertencimento|Identidade e pertencimento]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.00** Olha esse vídeo aqui ele vai incomodar
+- **00:01.28** muita gente Afinal a verdade e a moral e
+- **00:03.60** aquilo que é certo incomoda não é
+- **00:05.36** mistério para ninguém que os vendedores
+- **00:07.64** de casa de aposta eles são o verdadeiro
+- **00:09.88** câncer pra sociedade o verdadeiro câncer
+- **00:11.96** pro Brasil e principalmente pra evolução
+- **00:14.56** da educação digital do empreendedorismo
+- **00:17.48** digital essas empresas que ganham
+- **00:21.00** dinheiro em cima de golpe que ganham
+- **00:22.88** dinheiro em cima de fazer com que
+- **00:24.68** famílias com que pais com que pais de
+- **00:27.40** família realmente [ __ ] aqui estão ali
+- **00:29.08** trabalhando no dia dia a dia sejam
+- **00:32.04** enganados tudo começou como uma
+- **00:34.08** brincadeira
+- **00:35.40** né Eu entrei em depressão eu tive crise
+- **00:38.60** de pânico de ansiedade ganham dinheiro
+- **00:41.32** em cima de enganar Gente Pobre gente
+- **00:43.12** burra gente ignorante gente que não tem
+- **00:45.24** o mínimo de instrução Esses caras são no
+- **00:47.88** mínimo malvados mesmo que eles digam que
+- **00:49.68** não tá porque sen eu eu outro dia fui
+- **00:51.64** num evento onde a maior parte dos
+- **00:54.64** patrocinadores de um evento enorme
+- **00:57.72** milhões de reais movimentados eram um
+- **01:00.08** casas de aposta
+- **01:01.72** e a maior parte dos caras são até bem
+- **01:05.68** intencionados entendam as aspas do que
+- **01:07.96** eu tô dizendo São pessoas que não vem a
+- **01:10.12** gravidade do que elas estão fazendo
+- **01:11.88** então é importante a gente fazer esse
+- **01:13.40** vídeo aqui para mostrar que a maneira
+- **01:15.88** com que o jogo de azar a maneira com que
+- **01:17.72** os cassinos e a maneira com que as
+- **01:19.44** apostas principalmente no Brasil são
+- **01:21.16** tratadas não deveria existir e é um
+- **01:24.04** verdadeiro câncer pro empreendedorismo é
+- **01:26.40** algo que não só destina os sujeitos ao
+- **01:29.08** inferno mas também faz com que eles
+- **01:32.48** atrapalhem de maneira sistemática de
+- **01:34.92** fato o crescimento da nossa sociedade
+- **01:36.80** pra gente entender Por que que existe
+- **01:39.44** essa epidemia de casa de aposta essa
+- **01:42.28** epidemia de censos online A primeira
+- **01:44.40** coisa que a gente tem que entender é a
+- **01:45.56** história dessa coisa toda de onde
+- **01:47.36** nasceram os jogos de azar de onde nasceu
+- **01:49.80** a aposta desde o começo se gente olhar
+- **01:52.36** cara os jogos de azar eles fazem parte
+- **01:54.52** do funcionamento da sociedade desde que
+- **01:56.40** o mundo é mundo desde lá do começo do
+- **01:57.84** Egito antigo a gente já tem o protótipo
+- **02:01.56** inicial das margens do rio Nilo do que
+- **02:04.04** seriam dados né as pessoas os pescadores
+- **02:06.52** e os e os e os cidadãos ali às margens
+- **02:09.64** do rio Nilo já jogavam objetos pedras e
+- **02:14.52** e protótipos daquil que seriam dados já
+- **02:17.16** existiam né acerta a flecha lá que eu te
+- **02:19.84** dou um porco acerta lá se tu ganhar de
+- **02:22.20** mim você ganha minha terra a apost ela
+- **02:24.08** faz parte do ser humano e é legal a
+- **02:25.88** gente destacar uma coisa muito
+- **02:27.08** importante o problema ele não tá na casa
+- **02:30.04** de aposta em si o problema não tá no
+- **02:32.84** jogo de azar em si o problema tá na
+- **02:35.72** maneira com que isso é tratado na
+- **02:38.36** maneira com que o marketing é feito da
+- **02:40.72** maneira com que é comunicado o jogo de
+- **02:43.60** azar que é jogo de azar jogo de sorte ou
+- **02:47.52** azar as pessoas vêm com argumento Chulo
+- **02:49.84** argumento idiota de que por exemplo Davi
+- **02:51.96** qual que é o problema de eu rodar uma
+- **02:54.16** casa de aposta as pessoas apostam no
+- **02:56.40** poker elas jogam Carol coroa você mesmo
+- **02:59.20** não joga P apostando eu digo joga o
+- **03:01.00** poker apostando mas eu não sou o seu
+- **03:03.72** Jeremias lá do Nordeste que tem um
+- **03:06.20** emprego que o paga muito pouco que tem
+- **03:08.12** uma vida muito pouco digna que foi
+- **03:10.00** explorado a vida toda e que recebe um
+- **03:12.72** anúncio na internet dizendo que ele vai
+- **03:15.00** ganhar de 1000 a R 3.000 por dia apenas
+- **03:19.20** jogando um joguinho no celular é um
+- **03:20.92** sujeito que não tem escolaridade nenhuma
+- **03:22.32** é um sujeito que não tem a menor
+- **03:23.44** formação intelectual é um sujeito que é
+- **03:25.64** um pobre coitado social que sempre teve
+- **03:28.40** na classe mais inconsciente da sociedade
+- **03:30.52** e os crápulas dos filhos da [ __ ] ainda
+- **03:32.96** segmentam o anúncio para esse cara Eu já
+- **03:34.84** sentei numa mesa com um desses
+- **03:37.16** vendedores de casa de Apóstolos deses
+- **03:39.28** criminosos sistemáticos e o sujeito vira
+- **03:41.60** para mim e diz assim não pô a gente
+- **03:43.28** segmenta o anúncio norte nordeste que lá
+- **03:45.40** o povo é mais ignorante cara
+- **03:47.64** Sinceramente se um sujeito desse não tem
+- **03:49.40** que queimar no raio do mar do inferno eu
+- **03:51.92** não sei o que que tem então assim ó a
+- **03:53.92** primeira coisa que a gente tem que
+- **03:54.92** entender é o seguinte Isso aqui é uma
+- **03:56.24** análise social a aposta o ato de apostar
+- **03:58.76** ele é antropol logicamente faz parte da
+- **04:00.88** sociedade desde que o mundo é mundo
+- **04:02.32** desde o começo existe competitividade
+- **04:04.64** entre os seres humanos desde o começo
+- **04:07.32** existe uma ideia do ganhar de você e
+- **04:10.20** ganhar algo em troca premiações
+- **04:12.20** campeonatos tudo sempre funcionou assim
+- **04:14.44** mas a grande coisa que vai est sendo
+- **04:15.96** discutida aqui não é o ato de apostar em
+- **04:19.88** si ou o ato de criar jogos entre amigos
+- **04:22.24** entre família Onde existem premiações
+- **04:24.56** Onde existem apostas mas tá na ilusão
+- **04:27.56** completa de achar que essa [ __ ] é um
+- **04:30.24** modelo de negócio de achar que casa de
+- **04:32.88** aposta de achar que vender casa de
+- **04:34.80** aposta de achar que rodar anúncio para
+- **04:36.88** casa de aposta é negócio isoa [ __ ] não
+- **04:38.76** é um negócio porque vamos lá para que
+- **04:40.68** que serve um negócio vamos entender uma
+- **04:42.20** coisa para que que serve uma empresa uma
+- **04:44.48** empresa ela serve objetivamente para
+- **04:46.92** gerar valor pra sociedade uma empresa
+- **04:49.44** ela serve única e exclusivamente para
+- **04:51.28** ajudar as pessoas única e exclusivamente
+- **04:53.96** para fazer a vida das pessoas nesse
+- **04:55.88** Mundo injusto ser um pouco melhor
+- **04:57.60** resolver problemas sejam eles ob e
+- **05:00.08** práticos ou sejam eles subjetivos e
+- **05:01.80** pessoais empresas servem para tornar o
+- **05:04.28** mundo um pouco melhor empresas servem
+- **05:06.92** para ajudar as pessoas a alcançar coisas
+- **05:08.88** que elas não alcançariam sozinhas então
+- **05:11.20** casa de aposta não é empresa [ __ ] você
+- **05:13.16** tá ajudando a pessoa a alcançar o quê
+- **05:14.48** mais uma dívida você tá ajudando o cara
+- **05:16.24** a fazer o quê a pegar o dinheiro que ele
+- **05:17.84** poderia estar comprando comida e botando
+- **05:19.36** na mesa a pegar o dinheiro que ele ralou
+- **05:21.36** pegou ônibus lotado a semana toda para
+- **05:24.40** ganhar e no final das contas ele vai lá
+- **05:26.80** e joga com a esperança de que aquilo
+- **05:28.56** seja alguma espécie de dinheiro fácil
+- **05:30.40** alguma espécie de salvação pra vida
+- **05:32.16** Medíocre que ele tá vivendo você vai
+- **05:33.96** dizer assim ó não Davi mas o cara aposta
+- **05:35.92** porque ele quer será que ele aposta
+- **05:37.32** porque ele quer ele não aposta porque
+- **05:38.76** ele quer porque nós como marqueteiros
+- **05:40.64** nós como especialistas em marketing em
+- **05:43.36** branding em persuasão em construção de
+- **05:45.96** movimentos e narrativas a gente sabe
+- **05:47.84** [ __ ] que os vídeos as vss e e todo o
+- **05:51.24** sistema de marketing feito para
+- **05:52.56** convencer esses sujeitos é extremamente
+- **05:54.44** bom então a gente tá falando de
+- **05:56.04** manipulação e a gente tá falando de
+- **05:58.08** manipulação em prol
+- **06:00.16** de enganar uma pessoa Olha sinceramente
+- **06:03.40** se você faz esse tipo de coisa você não
+- **06:05.48** deveria ter o direito de chamar esta
+- **06:07.08** merda que você tem de empresa Você não
+- **06:08.96** tem o direito de se chamar de
+- **06:10.20** empreendedor porque uma empresa ela tem
+- **06:13.08** que gerar lucro para a sociedade Eu
+- **06:15.84** costumo dizer que todo negócio ele tem
+- **06:17.92** três níveis de relevância que ele pode
+- **06:21.44** ter o primeiro nível é o nível de
+- **06:23.00** relevância material segundo nível é o
+- **06:25.88** nível de relevância social e o terceiro
+- **06:28.96** nível seria relevância espiritual Então
+- **06:30.64** imagina que essa coisa forma uma
+- **06:31.84** pirâmide né relevância material é quando
+- **06:35.00** o meu negócio gera dinheiro quando ele
+- **06:36.72** gera
+- **06:37.80** bens relevância social é quando esses
+- **06:41.16** bens geram valor para a sociedade e o
+- **06:44.24** terceiro nível seria relevância
+- **06:45.76** espiritual que é quando eu Gero valor
+- **06:48.44** pra sociedade gerações após a minha é
+- **06:52.00** quando eu de fato dou lucro pra história
+- **06:53.80** da humanidade Então antes de você pensar
+- **06:55.72** se o seu negócio É lucrativo pro teu
+- **06:57.44** bolso talvez você Dev pensar meu negócio
+- **07:01.36** Ele É lucrativo pra história da
+- **07:03.20** humanidade Olha que profundo isso olha
+- **07:05.76** que forte isso a história da humanidade
+- **07:08.64** tá lucrando com essa [ __ ] que eu tô
+- **07:10.16** fazendo isso aqui serve a alguém isso
+- **07:12.60** aqui serve a algo Isso aqui faz bem pro
+- **07:15.56** mundo porque senão não serve para [ __ ]
+- **07:18.76** nenhuma e deveria fechar ah Davi mas
+- **07:20.80** isso me dá dinheiro [ __ ] você é um
+- **07:22.56** hipócrita Vate a merda você é um
+- **07:24.52** cúmplice da maldade cúmplice da maldade
+- **07:27.16** se o seu negócio hoje ele serve única
+- **07:29.68** exclusivamente para gerar dinheiro você
+- **07:32.08** é um cúmplice da maldade na sociedade e
+- **07:34.80** eu vou te explicar porque de maneira
+- **07:36.20** muito simples o mundo não tá do jeito
+- **07:38.32** que a gente quer né a sociedade ela não
+- **07:40.28** tá do jeito que a gente quer as coisas
+- **07:41.80** não estão perfeitamente funcionando a
+- **07:43.40** gente não tá vivendo uma Utopia tem
+- **07:46.12** problema para [ __ ] na
+- **07:48.24** sociedade se a sua empresa não tá
+- **07:50.52** resolvendo de fato um desses problemas
+- **07:52.96** se a sua empresa não tá de fato servindo
+- **07:56.20** como agente de mudança na vida das
+- **07:58.28** pessoas como agente de transformação
+- **08:00.32** social você é um cúmplice da maldade por
+- **08:03.00** isso que eu costumo dizer que no jogo do
+- **08:04.40** empreendedorismo Ou você escolhe ser um
+- **08:06.68** empreendedor cúmplice Ou você escolhe
+- **08:08.64** ser um empreendedor revolucionário e se
+- **08:11.20** você não é um empreendedor
+- **08:12.44** revolucionário se você não é de fato
+- **08:14.24** alguém que quer transformar o mundo
+- **08:16.92** através do seu negócio automaticamente
+- **08:18.48** você é um cúmplice do mal seu negócio
+- **08:20.08** não deveria existir você é um câncer pra
+- **08:22.00** sociedade porque a gente vive numa
+- **08:24.20** ilusão muito engraçada e muito
+- **08:25.92** confortável de que o dinheiro pelo
+- **08:28.16** dinheiro
+- **08:29.88** ele é fim e nesse evento onde a maior
+- **08:32.60** parte dos patrocinadores eram casas de
+- **08:34.44** aposta eu fiz questão de subir no palco
+- **08:36.36** dizer que eles eram os hipócritas filhos
+- **08:38.28** da [ __ ] com essas exatas palavras e
+- **08:40.12** explicar o seguinte o dinheiro pelo
+- **08:41.96** dinheiro só é fim quando você não tem
+- **08:43.32** dinheiro a partir do momento que você
+- **08:44.68** faz dinheiro você percebe que fazer
+- **08:46.80** dinheiro não é tão difícil assim você
+- **08:48.12** percebe que ganhar dinheiro não é a
+- **08:49.40** dificuldade se você gera valor pra
+- **08:50.88** sociedade se você serve se você tem algo
+- **08:52.92** que de fato ajuda as pessoas você vai
+- **08:54.76** fazer dinheiro [ __ ] tem um monte de
+- **08:56.60** gente precisando de um monte de coisa o
+- **08:57.84** tempo todo o ponto é para que que esse
+- **08:59.40** esse dinheiro tá sendo feito por que que
+- **09:00.64** esse dinheiro tá sendo feito ele tá
+- **09:02.16** sendo feito porque quanto mais rico eu
+- **09:03.92** ficar mais gente eu vou ajudar mais eu
+- **09:05.56** vou fazer o nosso país poder ter uma
+- **09:07.92** vida um pouco melhor um pouco mais digna
+- **09:10.08** um pouco mais justa através sim do
+- **09:12.40** capitalismo até porque o capitalismo Ele
+- **09:14.00** é a única forma de superar o capitalismo
+- **09:16.12** H ai os comunistinha viram pra gente
+- **09:18.72** falar ai Mas tudo isso é por causa de
+- **09:21.00** mundo capitalista e já que o seu Zé lá
+- **09:24.28** do nordeste ele é refém do mundo
+- **09:27.00** capitalista do seu patrão burguês ele
+- **09:29.40** tem o direito de perder o dinheiro dele
+- **09:30.88** em casa de aposta afinal ele já é fruto
+- **09:34.16** do capitalismo ele já tá Oprimido como
+- **09:36.72** um todo se um discurso de uma esquerda
+- **09:40.40** sem sentido nenhum que não percebe que é
+- **09:44.28** justamente o dono do Capital que tem
+- **09:47.24** poder de transformação na
+- **09:49.48** sociedade é justamente a pessoa que tem
+- **09:52.08** dinheiro e usa esse dinheiro para educar
+- **09:54.60** nossa nação que tem poder de
+- **09:56.96** transformação na sociedade então não é
+- **09:58.96** uma questão de você dizer não Davi e
+- **10:02.52** essa é uma justificativa que os caras da
+- **10:04.00** casa de aposta usam né eu vim de baixo
+- **10:06.64** eu já fui pobre eu já fui [ __ ] Se tu
+- **10:09.36** visse a minha vida você ia ver o que eu
+- **10:11.88** precisei fazer até aqui [ __ ] que
+- **10:14.64** continuasse passando fome mas não
+- **10:15.92** enganasse as outras pessoas porque senão
+- **10:17.60** o sujeito ele acaba sendo um egoísta
+- **10:19.24** maior ainda ele acaba sendo um egoísta
+- **10:21.84** maior ainda porque ele acha o seguinte
+- **10:23.88** já que eu tô em sofrimento Então tudo
+- **10:26.92** bem para suprir o meu sofrimento causar
+- **10:29.56** o sofrimento do outro que que isso é
+- **10:31.04** diferente do cara que mata para
+- **10:32.84** comer que que isso é diferente do cara
+- **10:35.04** que rouba uma
+- **10:37.08** casa mata uma uma mãe de família e vai
+- **10:40.16** lá não mas ele tava com fome não
+- **10:41.64** justifica
+- **10:42.88** [ __ ] não justifica pode explicar mas
+- **10:45.56** não justifica então não adianta você que
+- **10:47.96** faz esse tipo de traquinagem esse tipo
+- **10:49.88** de de de de lixo
+- **10:52.68** pensar que isso é um um caminho para
+- **10:55.60** aposentar tua família para Ai meu Deus
+- **10:58.44** do céu eu estou aqui saindo da
+- **11:00.64** dificuldade fazendo bem pra minha
+- **11:02.44** família tu tá pensando só em você tu é
+- **11:04.08** um tremendo de um
+- **11:05.72** egoísta então a sua empresa ela deve sim
+- **11:09.04** ter relevância espiritual e se ela não
+- **11:11.32** tem relevância espiritual ela deve no
+- **11:13.00** mínimo ter relevância social se ela não
+- **11:16.12** tem nem relevância social a tua
+- **11:17.80** relevância a tua relevância material É
+- **11:20.12** uma relevância
+- **11:22.36** materialista e a gente vive uma espécie
+- **11:24.84** de espectro da caverna de Platão se a
+- **11:27.16** gente olhar para Platão a repúbl a gente
+- **11:29.96** vai perceber claramente essa ideia de
+- **11:31.68** que os sujeitos que eles estão lá
+- **11:33.64** Acorrentados frente à parede eles estão
+- **11:36.88** olhando aquelas sombras na caverna e
+- **11:38.88** eles têm plena convicção de que aquelas
+- **11:41.40** sombras na caverna são a
+- **11:44.80** realidade isso é o sujeito que acha que
+- **11:49.16** vender Cassino que acha que vender
+- **11:51.52** aposta
+- **11:53.24** esportiva que acha que vender qualquer
+- **11:55.60** coisa que não de fato ajude as pessoas
+- **11:58.04** tá tudo bem
+- **11:59.88** porque afinal eu tô melhorando a minha
+- **12:03.28** vida tu tá olhando é pr sombras na
+- **12:06.52** caverna e pensando que essas sombras são
+- **12:08.92** a realidade dento de uma ilusão do
+- **12:10.72** dinheiro pelo
+- **12:11.92** dinheiro e do e da da satisfação
+- **12:15.12** material como fim e não como meio e é
+- **12:19.64** por isso que essas pessoas são cobradas
+- **12:21.60** na saúde conheço vários tá cara de casa
+- **12:24.64** de aposta que perdeu filho cara de casa
+- **12:27.04** de aposta que ficou doente cara de casa
+- **12:29.40** de aposta que não consegue levantar da
+- **12:30.68** cama se não toma um
+- **12:32.52** venvance mesmo mostrando uma vida
+- **12:34.52** extremamente luxuosa no Instagram é um
+- **12:36.84** teatro de máscaras de um monte de gente
+- **12:38.36** que não tem a menor felicidade de um
+- **12:40.44** monte de gente que não tem o menor amor
+- **12:41.88** no
+- **12:43.20** coração porque sabe lá no fundo que a
+- **12:46.24** tua empresa não tem valor pra sociedade
+- **12:48.88** sabe lá no fundo que não não deita a a
+- **12:52.80** cabeça no travesseiro e fique em paz é
+- **12:56.28** só você ver você acha que um sujeito
+- **12:58.56** desse mesmo aposentando os pais né
+- **13:00.52** porque eles TM essa esse discurso pifo
+- **13:02.52** adolescente de aposentei meus pais minha
+- **13:05.60** mãe que sofria tanto agora tá aposentada
+- **13:07.44** É mas tu senta na mesa do almoço de
+- **13:09.48** domingo com a sua mãe e conta para ela o
+- **13:11.28** que você faz não mãe eu comprei esse
+- **13:14.12** carro da senhora enganando
+- **13:16.20** gente eu comprei esse carro da senhora
+- **13:18.76** pegando outros pais de família e fazendo
+- **13:21.08** eles se endividar para jogar o meu
+- **13:22.84** joguinho não Davi mas é só uma
+- **13:24.76** brincadeira as pessoas não se endividam
+- **13:26.60** The House always wins
+- **13:30.32** o funcionamento das casas de aposta ele
+- **13:32.72** é feito para quem tá jogando perder o
+- **13:35.48** dono da casa ganhar e o afiliado ganhar
+- **13:37.68** junto quanto mais o sujeito perde mais
+- **13:40.88** as pessoas ganham dinheiro então ele é
+- **13:43.20** um mecanismo totalmente pautado na
+- **13:45.24** exploração a sem vergonhice completa que
+- **13:47.76** deveria ser instinta da sociedade eu tô
+- **13:50.12** fazendo esse vídeo para que nós possamos
+- **13:51.80** agir como tiradores das pessoas da
+- **13:54.28** caverna porque no mito da caverna de
+- **13:55.92** Platão se a gente olhar ele funciona
+- **13:57.24** assim tem pessoas que estão ACR
+- **13:59.56** na C olas sombras na caverna e pensando
+- **14:02.32** que essas sombras são
+- **14:03.84** realidade enquanto outras
+- **14:06.28** pessoas já perceberam que há uma saída
+- **14:09.04** da Caver elas saem da Caver passam por
+- **14:12.36** dificuldades a gente chama esse processo
+- **14:14.08** de pist né que é despertar da
+- **14:15.72** consciência eu me torno consciente de
+- **14:17.96** mim saio da Caver e no que eu saio da
+- **14:21.12** caverna eu vejo a realidade como ela é
+- **14:24.92** agora eu sei agora eu tenho estado de
+- **14:28.08** sabedoria
+- **14:29.80** só que o trabalho de quem saiu da
+- **14:31.32** caverna o trabalho de quem tá desperto
+- **14:32.92** nessa [ __ ] é voltar para dentro da
+- **14:34.76** caverna e
+- **14:36.60** buscar quem ainda tá olhando pra
+- **14:39.72** realidade achando que ela
+- **14:41.88** é a realidade porque na verdade é queela
+- **14:45.24** sombra na Caver tem nada a ver com a
+- **14:46.76** realidade ela tá sendo Projetada por
+- **14:48.28** gente
+- **14:49.76** segurando elementos frente a uma
+- **14:53.28** fogueira então se você vai hoje 2024 no
+- **14:57.88** aeroporto de Congonha no aeroporto de
+- **14:59.68** Guarulhos uma das coisas que você mais
+- **15:01.68** vai ver vai ser o qu anúncio de casa de
+- **15:03.92** aposta no aeroporto cara a coisa tá se
+- **15:08.12** tornando tão normalizada que estão
+- **15:09.68** achando que aquela merda é
+- **15:11.84** empresa como é que fica uma sociedade
+- **15:14.36** onde as empresas que mais tem dinheiro
+- **15:16.32** para pagar por
+- **15:18.44** publicidade são mecanismos sistemáticos
+- **15:21.92** de
+- **15:24.40** extor porque as empresas modam a cultura
+- **15:30.12** correto Como assim as empresas modam a
+- **15:32.56** cultura é só você olhar pra Base
+- **15:34.44** sociológica do consumo como é que
+- **15:36.08** funciona a base sociológica da consumo
+- **15:37.84** as pessoas Elas
+- **15:40.44** compram manifestações de suas
+- **15:43.24** personalidades as pessoas não compram
+- **15:44.96** produtos Elas compram seus desejos mais
+- **15:47.56** profundos embalados em vitrines
+- **15:49.88** simbólicas e ideológicas então o que que
+- **15:52.28** Elas compram Elas compram manifestações
+- **15:54.52** da sua
+- **15:55.68** identidade embaladas em soluções mas na
+- **15:59.16** verdade o que elas estão comprando é
+- **16:01.12** pertencimento ideológico o que elas
+- **16:03.52** estão comprando é
+- **16:04.72** identificação elas expressam a própria
+- **16:07.24** personalidade a própria identidade
+- **16:08.64** através do consumo Olha a sua volta
+- **16:10.40** todas as coisas que você comprou todas
+- **16:12.56** as coisas que você comprou são
+- **16:13.60** manifestações diretas da sua
+- **16:15.76** personalidade o fato de no meu
+- **16:18.24** apartamento aqui terem ávores ali atrás
+- **16:20.44** e não prédios é uma expressão direta da
+- **16:23.20** minha personalidade da maneira com que
+- **16:24.48** eu gosto de viver a vida o ponto é se as
+- **16:27.24** pessoas
+- **16:30.24** expressam a sua personalidade através do
+- **16:32.56** consumo então a publicidade molda a
+- **16:36.76** cultura a publicidade define a cultura
+- **16:40.20** ela tem um papel essencial na formação
+- **16:43.84** da cultura ou seja o que tá sendo
+- **16:45.64** vendido o que tá sendo propagado
+- **16:49.12** publicitariamente tem um papel essencial
+- **16:51.84** na formação do indivíduo e na formação
+- **16:53.96** do Imaginário do indivíduo já que o
+- **16:55.88** Imaginário do indivíduo forma o
+- **16:57.40** Imaginário coletivo e o imaginário
+- **16:58.92** coletivo forma as decisões da
+- **17:01.08** sociedade em quem vota um país que tem
+- **17:05.04** casas de aposta no
+- **17:08.92** aeroporto que presidente esse pa esse
+- **17:11.72** país
+- **17:12.76** escolhe que deputados esse país escolhe
+- **17:15.80** que religião esse país
+- **17:17.84** escolhe você percebe como é muito fácil
+- **17:20.32** você [ __ ] um país a nível moral e
+- **17:24.36** cultural quando você permite que esse
+- **17:27.32** tipo de sujeira seja considerado uma
+- **17:29.48** empresa séria e possa por exemplo est no
+- **17:32.48** aeroporto então o problema ele é muito
+- **17:34.72** mais estrutural e percebam eu não tô
+- **17:36.64** falando sobre jogo de
+- **17:39.16** azar eu não tô falando sobre você
+- **17:41.72** apostar jogando porker com seus amigos
+- **17:43.36** em uma festa no final de semana eu tô
+- **17:45.28** falando sobre sistemas de extorsão em
+- **17:49.44** massa poderem ser considerados empresas
+- **17:52.36** e Ninguém está falando [ __ ] nenhuma
+- **17:55.16** isso é a crise na cultura e é uma crise
+- **17:58.20** in na cultura porque se eu causo uma
+- **18:00.84** crise na cultura Eu causo uma crise no
+- **18:03.12** Imaginário do indivíduo se eu causo uma
+- **18:05.28** crise no Imaginário do indivíduo esse
+- **18:07.12** indivíduo vota em quem eu quiser esse
+- **18:09.12** indivíduo compra a merda que eu quiser
+- **18:11.08** esse indivíduo é controlado porque ele
+- **18:13.36** não é um indivíduo consciente ele é um
+- **18:15.52** indivíduo que tá só numa vigília
+- **18:17.88** constante tá ali vivendo de maneira
+- **18:20.56** automática e caindo em tudo quanto é
+- **18:21.96** mensagem publicitária Então existe um
+- **18:23.92** plano por trás
+- **18:25.20** disso existe um porquê por trás disso
+- **18:28.20** diso tá sendo tão aceito e difundido
+- **18:30.88** Davi como é que a gente combate isso de
+- **18:33.48** fato falando assim como eu se
+- **18:36.20** posicionando assim como eu como líder de
+- **18:40.00** movimento pegando a tua empresa sua
+- **18:42.84** solução seu negócio e usando ele
+- **18:47.40** como motor de transformação da
+- **18:50.28** sociedade usar o seu negócio como motor
+- **18:53.24** de transformação positiva da sociedade é
+- **18:55.16** a melhor forma de combater o mal porque
+- **18:56.88** ou você é um cúmplice ou um revolucioná
+- **18:59.04** se você escolhe ser um revolucionário a
+- **19:01.00** melhor forma de fazer isso é através do
+- **19:03.36** seu negócio e principalmente do seu
+- **19:05.08** negócio de educação Você que é um Expert
+- **19:07.80** Você que é um empresário você que
+- **19:09.56** entrega ensina algo às pessoas o Brasil
+- **19:12.00** só vai ser resolvido por educação quando
+- **19:14.52** os educadores aprenderem a se posicionar
+- **19:16.56** como líderes de
+- **19:18.40** movimento e começarem a se ver como
+- **19:23.24** responsáveis pela libertação e pelo
+- **19:26.36** alinhamento pela pelo ordenar cultural
+- **19:29.40** desse país os educadores digitais eles
+- **19:32.80** são responsáveis pelo ordenar cultural
+- **19:34.84** desse país só que para isso é preciso
+- **19:37.24** método para isso é preciso técnica e eu
+- **19:39.44** sou o maior especialista nisso no Brasil
+- **19:41.96** criação de movimentos sou cou de uma
+- **19:45.48** companhia chamada ether Company onde nós
+- **19:48.32** ajudamos empresários e experts pessoas
+- **19:51.72** que ensinam coisas empresários da
+- **19:54.24** educação a se tornarem líderes absolutos
+- **19:57.76** dos seus mercados
+- **19:59.36** nós desenvolvemos uma tese chamada
+- **20:00.96** marketing ideológico onde nós vamos
+- **20:03.56** literalmente transformar o Brasil em um
+- **20:05.80** país de primeiro
+- **20:06.92** mundo trazendo pra publicidade trazendo
+- **20:09.72** pro marketing trazendo para aquilo que
+- **20:12.92** molda o
+- **20:14.24** consumo boas mensagens boas empresas
+- **20:16.96** gente bem intencionada e tudo isso
+- **20:19.04** começa em uma metodologia se você quiser
+- **20:21.04** receber quatro aulas gratuitas sobre
+- **20:23.64** essa metodologia sobre como transformar
+- **20:26.92** sua empresa e um motor de transformação
+- **20:30.24** da sociedade que gera sim muito lucro
+- **20:32.20** pro seu bolso que aumenta assim
+- **20:33.96** exponencialmente o teu faturamento tuas
+- **20:35.64** taas de conversão que move Multidões mas
+- **20:38.64** que acima de tudo tem relevância
+- **20:40.08** espitual e d lucro PR hisa da
+- **20:43.76** humanidade vai lá no Direct do meu
+- **20:46.04** Instagram @av vai aparecer aqui e manda
+- **20:49.96** a palavra presente envia lá a palavra
+- **20:53.08** presente enviando a palavra presente
+- **20:55.08** você vai receber uma trilha gratuita de
+- **20:58.92** quatro aulas extremamente aprofundadas
+- **21:00.92** sobre a nossa metodologia sobre como
+- **21:02.88** você vai tirar o seu negócio de um platô
+- **21:04.84** de
+- **21:05.56** faturamento sobre como você vai
+- **21:08.80** escalar teu mercado vai crescer o teu
+- **21:11.96** negócio vai liderar várias pessoas vai
+- **21:13.88** se posicionar como líder de movimento e
+- **21:15.68** vai conseguir de fato fazer muito
+- **21:17.28** dinheiro ajudando a sociedade porque não
+- **21:19.52** existe sensação melhor do que
+- **21:22.52** essa Davi como isso nos ajuda a vencer
+- **21:26.80** as casas de aposta aqui a crise na
+- **21:29.32** cultura no
+- **21:30.48** geral Como dizia Luther King o que me
+- **21:33.12** incomoda não é o barulho dos maus é O
+- **21:37.12** Silêncio dos bons se os bons tiverem
+- **21:39.48** fazendo barulho os maus calar a boca
+- **21:41.92** Afinal eles só estão falando
+- **21:43.96** merda tamos junto até o próximo vídeo se
+- **21:46.76** você gostou deixa o like aqui comenta
+- **21:48.40** qual sua opinião sobre isso você acha
+- **21:50.52** que casa de aposta é empresa séria Ou
+- **21:53.48** acha que essa merda devia ser expurgada
+- **21:55.12** na nossa
+- **21:56.24** sociedade que leve aqui embaixo vai ser
+- **21:59.00** a gente abrir essa discussão e a gente
+- **22:01.24** falar de uma maneira um pouco mais
+- **22:02.48** aprofundada e não tão sensacionalista
+- **22:04.60** sobre isso estamos junos tchau tchau até
+- **22:06.64** o próximo vídeo
+<!-- TRANSCRIPT-END -->

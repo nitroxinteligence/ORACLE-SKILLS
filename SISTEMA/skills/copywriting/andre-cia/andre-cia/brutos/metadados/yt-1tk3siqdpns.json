@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-1tK3SiQdPns",
+  "video_id": "1tK3SiQdPns",
+  "url": "https://www.youtube.com/watch?v=1tK3SiQdPns",
+  "title": "Usar a Dor ou o Prazer na Copy?",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 213,
+  "priority": 66,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160410",
+  "caption_files": [
+    "1tK3SiQdPns.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:56Z",
+  "platform": "YouTube",
+  "caption_sha256": "19dcd6e29c56830ca9fc18cd8a150816d550a70f64f73f3bf32c2dd05c93fcc6",
+  "transcript_word_count": 573,
+  "raw_path": "brutos/fontes/yt-1tk3siqdpns.md",
+  "treated_path": "tratados/fontes/yt-1tk3siqdpns.md",
+  "metadata_path": "brutos/metadados/yt-1tk3siqdpns.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

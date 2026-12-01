@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-6ZJD0fXnLiI",
+  "video_id": "6ZJD0fXnLiI",
+  "url": "https://www.youtube.com/watch?v=6ZJD0fXnLiI",
+  "title": "O uso da INTELIGÊNCIA ARTIFICIAL em COPYS: ANDRÉ CIA no Hotmart Fire 2024 | Hotmart Cast",
+  "channel": "Hotmart",
+  "channel_id": "UCtHpJ-e56w6ATVUeoEBJWDg",
+  "duration_seconds": 2839,
+  "priority": 3,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20240830",
+  "caption_files": [
+    "6ZJD0fXnLiI.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:34:51Z",
+  "platform": "YouTube",
+  "caption_sha256": "434fc0870f432f2100768b2e0d610a895eb1b195d72811acf44b01a7b6d1c184",
+  "transcript_word_count": 9083,
+  "raw_path": "brutos/fontes/yt-6zjd0fxnlii.md",
+  "treated_path": "tratados/fontes/yt-6zjd0fxnlii.md",
+  "metadata_path": "brutos/metadados/yt-6zjd0fxnlii.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

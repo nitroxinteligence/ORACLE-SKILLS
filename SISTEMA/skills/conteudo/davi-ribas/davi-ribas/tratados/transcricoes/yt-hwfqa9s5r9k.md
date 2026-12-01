@@ -1,0 +1,1535 @@
+---
+id: "dr-tratados-transcricoes-yt-hwfqa9s5r9k"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/HWfQa9s5R9k.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=HWfQa9s5R9k"
+source_path: "brutos/davi/youtube_native/HWfQa9s5R9k.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "3b00008fab20e2a255e8883719dbf9300bd5b889c16f4c8c9faccda4e47125f9"
+trust_status: "unreviewed"
+source_id: "yt:HWfQa9s5R9k"
+source_date: "2023-03-08"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 4015
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# As tendências do marketing para os próximos 10 anos
+
+Fonte: [As tendências do marketing para os próximos 10 anos](https://www.youtube.com/watch?v=HWfQa9s5R9k). Publicação: 2023-03-08. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/HWfQa9s5R9k.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/grande-ideal|Grande ideal]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/identidade-e-pertencimento|Identidade e pertencimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/ia-e-soberania-cognitiva|IA e soberania cognitiva]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:01.70** como é que vocês estão nessa de hoje
+- **00:05.88** terça-feira né
+- **00:08.22** nessa terça-feira
+- **00:11.52** terça-feira terça-feira é muito bom dia
+- **00:13.74** para todos vocês mais uma live diária
+- **00:16.82** hoje trazer alguns conceitos
+- **00:20.46** interessantes aqui ontem eu falei nos
+- **00:22.80** Stories sobre falência do capitalismo
+- **00:25.80** sobre tendências globais da comunicação
+- **00:27.84** dos próximos 10 15 anos e muita gente
+- **00:31.26** pediu que eu fizesse uma live que eu
+- **00:33.78** aprofundasse esse tema e eu achei
+- **00:35.76** sinceramente extremamente válido na
+- **00:38.34** verdade é uma só a gente vem vivendo uma
+- **00:40.98** época em que cada vez mais o tempo
+- **00:43.02** acelera cada vez mais a história acelera
+- **00:45.18** cada vez mais as coisas acontecem de um
+- **00:47.88** jeito rápido e a gente muitas vezes não
+- **00:50.10** tem tempo de parar e perceber Justamente
+- **00:53.04** por isso as lives diárias aqui
+- **00:54.42** Justamente por isso eu tô sempre atento
+- **00:56.58** às mudanças e sempre atento a trazer
+- **00:58.62** para vocês visões não tão convencionais
+- **01:02.10** das mudanças porque na hora que aparece
+- **01:03.48** por exemplo a notícia que eu dei ontem
+- **01:05.46** né inclusive o Instagram eles vão dar
+- **01:07.92** notícia eles vão dizer olha só o
+- **01:09.78** Instagram vai lançar o sistema de tr
+- **01:11.46** aqui o sistema de comunidades e a gente
+- **01:13.68** vai conseguir criar nossos próprios
+- **01:15.06** comunidades e vender nossos próprios
+- **01:16.44** comunidade pera aí velho que que isso
+- **01:18.72** tem
+- **01:20.06** de influência direta na sociologia da
+- **01:24.24** coisa que que isso tem de influência
+- **01:26.46** direta no modelo de consumo da coisa
+- **01:29.78** que que isso tem de influência direta no
+- **01:32.76** ser humano que tá do outro lado nos
+- **01:35.04** seres humanos que estão do outro lado o
+- **01:36.42** que que isso tem de Infância direto na
+- **01:38.04** nossa vida é isso que eu quero trazer
+- **01:40.20** para gente Quero trazer essa visão um
+- **01:42.30** pouco mais profunda um pouco mais
+- **01:43.92** simbólica dá mais uma dessas aulas
+- **01:46.28** maravilhosas que a gente tem toda manhã
+- **01:48.12** aqui no YouTube trazendo uma visão um
+- **01:51.18** pouco mais aprofundada um pouco mais
+- **01:54.90** retórica uma visão um pouco mais quase
+- **01:57.72** que vertical da coisa eu digo que eles
+- **02:00.66** vão no mercado ela é horizontal no
+- **02:03.00** mercado horizontal Lisa as coisas ele
+- **02:04.86** pega as coisas assim ó e só olha no
+- **02:07.44** campo horizontal mercado tem uma
+- **02:11.34** tendência a só olhar para o campo
+- **02:13.76** horizontal da coisa enquanto a gente vai
+- **02:17.28** muito para o campo
+- **02:20.84** até pegar inclusive o tripé não segundo
+- **02:29.70** vou pegar o meu tripé
+- **02:37.50** opa vou pegar um tripé aqui e vou
+- **02:40.58** transmitir ao mesmo tempo
+- **02:43.40** no Tik Tok
+- **02:46.86** Davi separa no meio da Live para você
+- **02:48.96** falar que vai pegar em outra plataforma
+- **02:51.78** o que que as pessoas vão achar disso não
+- **02:53.82** tô nem aí para as pessoas
+- **02:55.46** mas é basicamente isso então certo eu
+- **02:58.98** quero trazer uma visão mais profunda
+- **03:00.72** mais simbólica mais complexa dessa
+- **03:04.38** história verdade é o seguinte desde que
+- **03:05.76** o chat de Piti chegou
+- **03:07.46** o mundo mudou a forma de consumo das
+- **03:10.98** pessoas mudou a forma de entrega das
+- **03:13.74** pessoas mudou a forma de entendimento
+- **03:15.84** das pessoas mudou o chefe de Pitty ele
+- **03:20.28** realmente mudou a forma como que as
+- **03:23.22** pessoas
+- **03:23.90** pensam com que as pessoas veem com que
+- **03:27.06** as pessoas sentem
+- **03:33.66** dá para botar título nessa [ __ ] aqui
+- **03:37.68** não dá para botar título né então a
+- **03:39.66** galera do Tik Tok nunca vai saber qual é
+- **03:42.00** a o tema da Live já que não dá para
+- **03:45.90** botar título Olha isso né não dá para
+- **03:48.00** usar título é bom vai entrar galera ali
+- **03:50.16** que eu Tik Tok engajado então
+- **03:51.30** Possivelmente vai entrar um monte de
+- **03:53.52** gente ali só como não dá para botar
+- **03:55.26** título eles não vão saber do que que eu
+- **03:56.94** tô falando e vão só ter que parar para
+- **03:59.28** me ouvir né o seguinte Olha só vamos
+- **04:02.70** focar aqui Tik Tok você é para fazer
+- **04:05.58** tráfego eu estou ao vivo no YouTube tá
+- **04:07.34** negócio é o seguinte então com o chat de
+- **04:10.08** Piti e com a construção da Inteligência
+- **04:12.72** Artificial o que acontece é que isso
+- **04:14.70** abriu a porta
+- **04:16.20** para algo que já estava destinado
+- **04:20.24** destinado e quase que previsto de
+- **04:23.52** acontecer nos próximos 10 anos e o que
+- **04:26.28** Inteligência Artificial o que novas
+- **04:29.34** tendência de marketing o que empresas
+- **04:31.38** investindo em comunidade tá fazendo é
+- **04:33.84** basicamente só abrir a porta para que
+- **04:37.14** isso aconteça é basicamente só abrir a
+- **04:39.24** porta criar
+- **04:43.32** a narrativa e a porta para que isso
+- **04:45.60** aconteça
+- **04:47.10** Qual que é a grande tendência a grande
+- **04:49.80** tendência da coisa é a gente agora entra
+- **04:54.78** em uma era
+- **04:56.34** em que a comunicação
+- **04:58.62** a venda o marketing o consumo não são
+- **05:03.90** mais fatores
+- **05:05.84** uni dimensionais e passam a ser fatores
+- **05:09.56** multidimensionais totalmente movidos à
+- **05:12.84** comunidade o ser humano está começando a
+- **05:15.54** entender que se ele não for para aquilo
+- **05:18.18** que existe de mais profundo na psique
+- **05:20.34** humana que é a identidade e é o
+- **05:22.98** pertencimento
+- **05:24.08** naturalmente ele não consegue ser
+- **05:27.06** suficiente
+- **05:28.98** com as criptomoedas o sistema financeiro
+- **05:32.54** unidimensional se provou não ser
+- **05:35.34** suficiente isso está acontecendo o que
+- **05:38.64** está acontecendo é que o sistema
+- **05:39.60** financeiro tá olhando para
+- **05:41.72** unidimensionalidade do seu financeiro
+- **05:43.68** para o sistema financeiro voltado a você
+- **05:46.74** bota o dinheiro no sistema e outro
+- **05:49.14** sistema guarda o dinheiro para você você
+- **05:51.06** vai lá e depende do sistema para ter
+- **05:52.80** dinheiro eles também que essa [ __ ] vai
+- **05:54.72** dar merda por que que vai dar merda
+- **05:55.74** porque agora com programação agora com
+- **05:58.92** iar eu posso criar minha própria moeda e
+- **06:02.40** a hora que eu criei a própria moeda
+- **06:03.54** fodeu porque eu não dependo mais de ter
+- **06:05.76** uma bancário E aí eu começo a criar
+- **06:08.22** minha própria moeda e tem gente com essa
+- **06:10.56** colher
+- **06:11.82** o fato de eu ter minha própria moeda Tem
+- **06:14.16** lugares tem Tem lugares que começam a
+- **06:16.20** aceitar que eu compro em Bitcoin que eu
+- **06:18.54** comprei ethereum que eu comprei sei lá
+- **06:20.28** qual for Então espera aí olha que eu
+- **06:21.78** olha que começa a acontecer o que começa
+- **06:22.92** a acontecer é que eu ganho o poder sobre
+- **06:25.32** o sistema
+- **06:27.30** e agora não dá mais para se ter uma
+- **06:30.12** mídia baseada no indivíduo não dá mais
+- **06:32.52** para se ter uma comunicação baseada no
+- **06:34.68** indivíduo porque o indivíduo ganhou
+- **06:37.80** poder para falar de igual para igual com
+- **06:41.82** sistema já que agora ele tem
+- **06:44.10** Inteligência Artificial já que agora ele
+- **06:46.20** tem [ __ ] cheat GPT já que agora ele tem
+- **06:49.74** criptomoeda mais fácil do que nunca
+- **06:53.10** e n ferramentas que vão surgindo a cada
+- **06:56.04** dia que nos dão capacidade de estar como
+- **06:59.22** eu falei na Live de ontem acima de
+- **07:00.96** Cronos ou seja nos dão capacidade de
+- **07:04.62** acelerar Nossa sabedoria de estar acima
+- **07:07.32** do tempo de estar as regras do tempo
+- **07:10.62** é que a coisa acontece
+- **07:12.78** Então o que é que o market dockerberg
+- **07:15.90** fala e bota ênfase que agora o Instagram
+- **07:20.04** vai investir em canais e comunidades e
+- **07:24.00** os canais de comunidades eles vão ter
+- **07:26.28** muito foco e vão praticamente de estar
+- **07:29.34** como Afinal o novo algoritmo é porque é
+- **07:31.26** uma tendência Global as marcas começarem
+- **07:33.60** a olhar para esse lugar as marcas
+- **07:35.70** começaram a olhar para o bugado para aí
+- **07:36.96** velho se eu soube comunicar com o
+- **07:38.82** indivíduo enquanto o indivíduo vai
+- **07:41.34** existir quase que Obrigatoriamente uma
+- **07:44.16** falência do sistema capitalista
+- **07:46.32** tradicional
+- **07:49.02** Já que as pessoas ganharam poder sobre o
+- **07:51.54** dinheiro agora eu consigo fazer dinheiro
+- **07:53.88** gerar dinheiro mandar uma e a criar uma
+- **07:56.70** moeda
+- **07:57.50** prever o mercado financeiro se eu for
+- **07:59.94** [ __ ] se eu me dedicar aprender eu
+- **08:02.52** consegui ensinar uma inteligência
+- **08:04.38** artificial a prever o mercado financeiro
+- **08:07.80** e me dizer quais vão ser as oscilações
+- **08:10.44** da bolsa
+- **08:13.14** quais vão ser as estações do dólar
+- **08:16.98** baseado em estatística
+- **08:18.98** baseada em matemática
+- **08:24.06** entende então passa a conseguir fazer
+- **08:28.02** isso passa a ser algo possível fazer
+- **08:31.92** isso ele passa cego possível fazer isso
+- **08:34.26** o que que o sistema capitalista entende
+- **08:35.70** Espera aí velho
+- **08:37.80** eu preciso construir uma variação do
+- **08:41.10** capitalismo baseado em comunidade
+- **08:43.74** eu preciso construir uma variação do
+- **08:46.02** capitalismo baseada em pertencimento
+- **08:49.86** Então as marcas começam a olhar para o
+- **08:51.72** lugar de Pera aí eu vou investir em
+- **08:53.28** criação de comunidade eu vou investir em
+- **08:55.92** construção de tribo Porque aí as pessoas
+- **08:58.26** compram o mesmo produto sempre e compra
+- **09:01.20** um de mim quanto marca sempre não pela
+- **09:03.60** utilidade do produto porque elas podem
+- **09:05.28** criar um produto igual a gente vive a
+- **09:08.16** era da criação Olha o que eu tô dizendo
+- **09:09.72** é como se a gente tivesse entrado
+- **09:12.78** [ __ ] simbolicamente aqui dizendo Tá mas
+- **09:15.20** organizacionalmente no arquétipo do
+- **09:17.16** Criador agora criações são limitadas eu
+- **09:20.04** não se viesse o ano do Mago e do Criador
+- **09:21.96** a década a década do Mago e do Criador
+- **09:24.78** se a gente olhar por exemplo para as
+- **09:27.00** cartas do tarô né as lâminas do tarô que
+- **09:30.48** nos trazem uma simbólica importante
+- **09:31.92** entende entenda que as lâminas nos
+- **09:35.58** trazem uma simbólica importante se a
+- **09:37.44** gente olha a lâmina do Mago do tarô tá a
+- **09:41.76** lâmina do Mago do tarô a gente percebe
+- **09:44.34** que que existe na lâmina do Mago do tarô
+- **09:47.64** a lâmina do Mago é basicamente o
+- **09:49.56** seguinte ó ele tem um chapéu com símbolo
+- **09:52.08** do infinito
+- **09:54.06** ele Segura uma ferramenta e Mexe coisas
+- **09:56.70** na mesa aqui só que ele é tão bom no que
+- **09:59.16** ele faz Que [ __ ] ele faz a parada aqui
+- **10:02.22** ele tentou as ferramentas na mesa ele tá
+- **10:03.84** olhando para lá vislumbrando o futuro
+- **10:05.82** vislumbrando o outro lado e ele já tem
+- **10:08.70** todas as ferramentas na minha mesa para
+- **10:10.02** executar o que ele precisa E domínio
+- **10:12.38** dessas ferramentas certo
+- **10:18.02** futuro amigo tarot é uma ferramenta de
+- **10:21.54** entendimento da intuição
+- **10:23.64** mapeamento da intuição é a ferramenta de
+- **10:26.46** simbólica e nada a ver
+- **10:29.58** nada a ver
+- **10:32.04** então a simbólica do tarô ela vai trazer
+- **10:35.64** para gente na lâmina do Mago Essa visão
+- **10:38.58** e é como se a gente estiver se entrando
+- **10:40.58** no Império do Arcano do mago no Império
+- **10:44.90** da lâmina do Mago do tarô que vai dizer
+- **10:47.94** para a gente espera aí velho tu tem
+- **10:49.38** todas as ferramentas na mesa fazer o que
+- **10:50.70** você quiser
+- **10:52.14** só que como mago passa a imperar perceba
+- **10:54.78** eu estou falando a visão simbólica você
+- **10:57.30** tem que interpretar isso como metáfora
+- **10:58.44** como simbólica para a vida certo não
+- **11:01.44** caia na loucura holística ai Estamos
+- **11:05.04** dando no mago Então vamos ser Mago e dá
+- **11:07.62** e aí você entra numa loucuragem e não
+- **11:09.90** faz dinheiro não cresce tem um negócio
+- **11:11.16** num prospera que você fica viciado em
+- **11:13.86** mais uma Matrix na Matrix parte amando
+- **11:15.84** Não é isso não é isso que eu estou
+- **11:17.28** dizendo mas assim espera aí
+- **11:20.46** se a gente entende essa simbólica de que
+- **11:23.10** agora a gente tá numa era tá numa década
+- **11:25.74** em que as ferramentas são infinitas e
+- **11:29.10** que as possibilidades são infinitas é
+- **11:31.44** uma década em que a gente já tem todas
+- **11:34.44** as ferramentas na mesa certo
+- **11:38.34** para criar o que a gente quiser porque
+- **11:41.76** vem Inteligência Artificial vem chat GPT
+- **11:45.56** vem [ __ ] tá ligado
+- **11:48.38** Agora o negócio que escreve cópia eu
+- **11:51.36** acho que é livre sozinho negócio que faz
+- **11:53.04** dinheiro sozinho você cria uma moeda com
+- **11:55.44** medo de programação [ __ ] eu consigo
+- **11:57.06** então com um indivíduo me tornar mais
+- **12:00.18** poderoso que o sistema tradicional então
+- **12:01.74** o sistema tem que se moldar
+- **12:04.20** aí como é que as empresas fazem para
+- **12:06.36** continuar vendendo né como é que as
+- **12:08.58** empresas fazem para continuar vendendo
+- **12:10.20** em um momento em que eu tenho poder
+- **12:12.06** sobre o sistema em um momento em que eu
+- **12:14.58** tenho o poder sobre a ferramenta em que
+- **12:16.32** todo mundo é criador e todo mundo quer
+- **12:18.42** postar os próprios vídeos e todo mundo
+- **12:20.64** quer postar os próprios conteúdos em
+- **12:23.76** todo mundo agora é ativo antes Todo
+- **12:26.64** mundo era consumidor passivo percebe
+- **12:28.16** antes todos éramos consumidores
+- **12:31.88** passivos Como assim [ __ ] a gente parada
+- **12:34.26** enfrente na televisão com as nossas
+- **12:36.06** famílias e assistia televisão
+- **12:40.34** e assistir à televisão agora não mais
+- **12:43.80** agora a gente cria tá o tempo inteiro
+- **12:47.52** postando Stories compartilhando salvando
+- **12:50.46** comentando interagindo
+- **12:53.60** mudou o tecido
+- **12:55.98** e agora com inteligência artificial
+- **12:58.02** qualquer filha da [ __ ] é um criador de
+- **12:59.70** conteúdo porque eu não preciso nem ter o
+- **13:01.32** conhecimento
+- **13:02.64** eu vou lá no chat GVT e falo me dê
+- **13:05.06** escreva para mim 10 conteúdos
+- **13:09.48** Carrossel de Instagram
+- **13:12.08** roteiros sobre tal tal tal tema para
+- **13:16.56** resolver tal dor de tal público de tal e
+- **13:19.74** ele vem
+- **13:22.04** Então espera aí [ __ ]
+- **13:24.96** a ferramenta
+- **13:27.00** me faz nem precisar ter o conhecimento e
+- **13:30.12** o que era barra antes a barreira de
+- **13:32.04** entrada antes era preciso até o
+- **13:33.78** conhecimento agora nem precisar ter
+- **13:35.04** conhecimento eu preciso mais eu não
+- **13:36.84** preciso mais nem ter o conhecimento
+- **13:38.34** porque agora eu consigo enquanto o
+- **13:41.52** indivíduo tem uma ferramenta que me dá o
+- **13:43.50** conhecimento e eu passo ele para frente
+- **13:44.70** então qualquer pessoa vira um criador de
+- **13:46.44** conteúdo qualquer pessoa tem capacidade
+- **13:48.30** de criar conteúdo é por isso que eu falo
+- **13:49.68** inclusive que só vai sobrar no mercado
+- **13:52.02** digital falando agora de marketing
+- **13:54.48** digital Só vai sobrar no marketing
+- **13:56.70** digital que foi líder de movimento
+- **13:58.98** Só vai sobrar Quem foi líder do
+- **14:00.96** movimento porque porque criador de
+- **14:02.82** conteúdo porque é idiota vira velho
+- **14:04.04** criador de conteúdo qualquer idiota com
+- **14:06.30** canva chat GPT tem uma narraçãozinha de
+- **14:08.52** Google vira criador de conteúdo
+- **14:11.28** qualquer idiota consegue criar conteúdo
+- **14:12.90** sabe o Tik Tok você posta qualquer merda
+- **14:15.18** qualquer merda viraliza [ __ ] então
+- **14:16.68** espera aí então eu preciso de algo a
+- **14:18.48** mais liderança de movimento condição de
+- **14:20.10** comunidade pera aí eu preciso ser o cara
+- **14:21.60** que representa uma causa para uma
+- **14:24.00** comunidade Onde existe identidade
+- **14:25.50** pertencimento
+- **14:28.32** sacou é essa coisa você olha que é para
+- **14:30.84** isso que as empresas estão investindo o
+- **14:32.70** Instagram já virou eu quero o Instagram
+- **14:34.26** vai virar uma plataforma de comunidades
+- **14:36.20** de vídeos e comunidade
+- **14:39.96** e principalmente tá acorda porque eu tô
+- **14:43.20** dizendo o Instagram o YouTube o Tik Tok
+- **14:46.14** em pouco tempo vão virar plataforma de
+- **14:48.96** Live
+- **14:51.06** só assim Como assim da vida Live pô que
+- **14:53.10** que tem a ver Live cara pensa comigo
+- **14:55.08** velho pensa
+- **14:56.54** prever o futuro digamos assim não é tão
+- **14:59.46** difícil é só você pensar
+- **15:01.50** agora que existe uma inteligência
+- **15:03.00** artificial que cria o texto ou tem
+- **15:05.82** Inteligência Artificial que grava o
+- **15:07.26** vídeo outra Inteligência Artificial que
+- **15:09.72** narra o bagulho a tua voz
+- **15:13.80** outra Inteligência Artificial que velho
+- **15:17.72** posta o bagulho para você com a cópia
+- **15:19.98** perfeita
+- **15:22.44** que que sobra Afinal que que passa a
+- **15:26.52** sobrar passa quem domina o ao vivo
+- **15:31.32** sobra quem domina o ao vivo porque o ao
+- **15:33.72** vivo é de verdade aqui você não tem como
+- **15:35.52** saber
+- **15:37.68** se é uma inteligência artificial sou eu
+- **15:39.48** [ __ ] [ __ ] a hora que criar a
+- **15:42.06** inteligência artificial que faz Live
+- **15:43.08** fodeu não é bem assim entendeu porque na
+- **15:45.90** Live É imprevisível não tem um texto
+- **15:49.14** entende
+- **15:50.94** Então quem domina Live domina sobre a
+- **15:53.52** verdade domina sobre autenticidade
+- **15:55.02** domina sobre liderança de movimento eu
+- **15:58.26** faço aqui e sou bloqueado no Instagram
+- **16:00.84** Puxa aqui puxa o Tik Tok já tem mais 100
+- **16:03.72** pessoas mexendo nas plataformas [ __ ]
+- **16:05.28** do nada Velho abriu a Live [ __ ]
+- **16:08.28** você é a mínima divulgação divulguei só
+- **16:10.14** um telegram quietinho uma vez lá no
+- **16:11.70** Instagram falando um assunto que não é
+- **16:14.10** um assunto Hype
+- **16:15.96** certo eu não tô querendo muita gente nas
+- **16:18.48** minhas lives Por incrível que pareça eu
+- **16:19.92** quero falar de assunto que eu quero
+- **16:21.06** falar eu não tô aqui para ficar falando
+- **16:23.42** com [ __ ] a gente ai Hips
+- **16:27.42** começaram o movimento três dicas que eu
+- **16:29.82** não quero velho eu tô aqui para falar
+- **16:31.50** coisas simbólica coisa profunda conectar
+- **16:33.90** a lâmina do Mago do tarô com o mundo que
+- **16:37.74** a gente está vivendo e as próximas
+- **16:39.30** tendências globais associadas
+- **16:41.72** a todo um contexto sociopolítico que é o
+- **16:44.88** que tá acontecendo o processo é pensa
+- **16:47.40** comigo velho pensa comigo que que isso
+- **16:49.86** que eu tô dizendo para você é lógico
+- **16:51.84** isso que eu tô dizendo pra vocês é
+- **16:53.16** lógica não é nada sabe não é nada
+- **16:55.14** complexo é lógica Qual é a lógica aqui é
+- **16:58.74** lógico que sim vamos lá
+- **17:04.26** todos viramos criadores entramos em uma
+- **17:07.62** espécie de lâmina do Mago e que temos
+- **17:09.72** todas as ferramentas da mão porque agora
+- **17:11.94** existe Inteligência Artificial porque
+- **17:14.04** agora existe [ __ ] plataforma de
+- **17:16.44** múltiplas porque agora é muito simples
+- **17:18.68** eu criar qualquer coisa então todos
+- **17:21.90** viramos criadores de certa forma certo
+- **17:23.76** errado certo Acompanha comigo todos
+- **17:26.64** vivemos criadores se todos viramos
+- **17:29.10** criadores a mídia unidimensional perde
+- **17:33.24** força Concorda porque agora não quero
+- **17:35.58** mais consumir
+- **17:38.40** não quero mais consumir Agora eu quero
+- **17:41.04** fazer eu quero criar eu não quero mais
+- **17:44.22** ser o cara que consome da coca-cola eu
+- **17:47.46** quero ter o meu refri
+- **17:49.58** eu era empreendedora eu não sou mais o
+- **17:52.56** cara agora que assiste o Netflix eu vou
+- **17:55.44** criar um filme com inteligência
+- **17:56.94** artificial eu vou criar no Tik Tok os
+- **17:59.40** meus conteúdos cinematográficos como se
+- **18:01.38** fosse um filme
+- **18:03.00** eu quero interagir com o conteúdo dos
+- **18:05.76** outros e criar o meu próprio conteúdo
+- **18:07.26** Mas eu não quero mais ser um consumidor
+- **18:08.94** passivo nasce uma era de atividade faz
+- **18:12.12** sentido percebe que é uma coisa lógica
+- **18:14.52** porque eu tô dizendo não é difícil
+- **18:16.14** entender é uma coisa lógica estamos aqui
+- **18:19.34** a coisa deixa de ser unidimensional
+- **18:23.04** estou ao vivo no YouTube minha gente a
+- **18:24.96** coisa deixa de ser unidimensional
+- **18:28.38** todo mundo pode criar qualquer momento
+- **18:31.16** todo mundo com um celular um acesso à
+- **18:33.84** internet consegue criar
+- **18:36.48** massa
+- **18:40.80** isso cria a necessidade de uma conexão
+- **18:44.34** multidimensional
+- **18:47.76** tanto capitalismo tradicional quanto o
+- **18:51.66** modelo de consumo em marketing
+- **18:53.64** entretenimento e informação tradicional
+- **18:56.06** vão a falência agora que qualquer um
+- **18:58.62** pode criar Porque qualquer um pode
+- **19:00.42** publicar uma notícia não só mais o
+- **19:02.10** jornal e a notícia chega no Tik Tok
+- **19:04.32** antes de chegar no jornal
+- **19:08.22** qualquer um pode comprar uma moeda que
+- **19:10.86** não faz parte do Banco Central e esse
+- **19:13.14** cara por causa de cartões de crédito com
+- **19:15.72** conversão ele vai conseguir fazer as
+- **19:17.94** compras dele com uma moeda que não
+- **19:19.38** pertence ao Banco Central
+- **19:22.20** qualquer pessoa consegue criar o
+- **19:24.30** conteúdo dar a opinião
+- **19:26.88** Olha o que eu tô dizendo percebe ou seja
+- **19:30.12** não dependemos mais da mídia tradicional
+- **19:33.00** não dependemos mais
+- **19:37.80** da mídia tradicional
+- **19:40.98** não dependemos mais
+- **19:43.62** dá grande massa da grande super
+- **19:47.82** estrutura para nos informar percebe a
+- **19:51.78** gente não depende mais da estrutura para
+- **19:55.32** se informar a gente não depende mais do
+- **19:57.96** que tá na frente para saber das coisas o
+- **20:01.08** contexto agora é multidimensional
+- **20:03.56** globalizou a gente tem toda a ferramenta
+- **20:06.30** da mão
+- **20:08.40** E aí quando a gente tem toda ferramenta
+- **20:10.50** na mão o que que sobra para gente né que
+- **20:13.44** que sobra para gente Sobra para gente
+- **20:15.60** aquilo que é mais antropológico do ser
+- **20:18.48** humano e nunca vai acabar
+- **20:23.58** entende o que que nunca vai acabar
+- **20:29.22** identidade pertencimento que que nunca
+- **20:32.16** vai acabar construção de comunidade
+- **20:35.46** isso nunca vai acabar criação de
+- **20:38.16** movimentos
+- **20:41.52** entende
+- **20:44.10** isso nunca vai acabar
+- **20:47.34** isso é assim desde os homens das
+- **20:49.80** cavernas e vai ser assim até as últimas
+- **20:52.68** máquinas dominaram o mundo caso vamos
+- **20:55.38** para a Matrix
+- **20:57.24** caso estejamos indo para matriz percebe
+- **20:59.78** criação de movimento uma comunidade se
+- **21:03.72** unir por uma causa lutar por essa causa
+- **21:06.62** comprar deles mesmos viver por eles
+- **21:09.36** mesmos
+- **21:10.86** uma comunidade que é autossuficiente é
+- **21:13.86** algo tão intrínseco na antropologia do
+- **21:16.68** ser humano que não sai independente da
+- **21:20.10** virtude tecnológica independente da
+- **21:21.90** mudança que a gente tem na economia a
+- **21:24.90** criação de comunidade a construção de
+- **21:26.46** movimenta ela sempre vai começar e
+- **21:28.74** continuar como sendo a principal busca
+- **21:31.08** do ser humano então quando as marcas
+- **21:33.60** olham para esse cenário agora pera aí
+- **21:36.00** deixamos de ser o ser humano normal né
+- **21:37.80** deixando e passando assim a marca eu sou
+- **21:41.34** a coca-cola eu sou
+- **21:43.64** o Instagram eu sou o
+- **21:48.14** lá [ __ ] o Facebook o Tik Tok eu sou a
+- **21:52.32** Apple certo eu sou a marca eu olho para
+- **21:55.20** esse cenário
+- **21:57.18** olha para esse cenário
+- **22:01.10** em que tá tudo globalizando em que
+- **22:04.02** qualquer pessoa agora é criadora e no
+- **22:05.70** que eu olho para esse cenário eu percebo
+- **22:07.56** Espera aí eu preciso me resguardar
+- **22:11.06** investir em alguma coisa que me dê poder
+- **22:14.16** de continuar vendendo para essa galera
+- **22:16.08** meu agora que eles podem criar um
+- **22:18.06** produto igual o meu como inteligência
+- **22:19.38** artificial em 10 segundos [ __ ] olha o
+- **22:22.32** susto olha como é que isso assusta os
+- **22:24.54** grandes monopólios olha como é que
+- **22:26.16** assusta o capitalismo assusta o
+- **22:28.98** capitalismo tradicional a capacidade de
+- **22:31.14** qualquer pessoa é uma fonte geradora de
+- **22:33.00** renda qualquer pessoa tem na mão no
+- **22:35.64** celular que ela usa para fazer ligação
+- **22:37.02** agora ela tem uma máquina de imprimir
+- **22:38.94** dinheiro [ __ ] que pariu [ __ ] percebe
+- **22:41.16** que eu tô dizendo cara
+- **22:42.84** percebe percebendo agora qualquer pessoa
+- **22:45.48** tem uma fonte de impressão de dinheiro
+- **22:47.88** na mão então a grande economia olha para
+- **22:51.48** isso e fala [ __ ] então o que que ela
+- **22:54.06** começa a investir ela começa a investir
+- **22:55.68** em construção de comunidade ela começa a
+- **22:58.20** investir em criação de movimento ela
+- **22:59.88** começa a investir em pertencimento para
+- **23:02.28** manter os clientes ali por uma coisa
+- **23:04.14** mais profunda do que o próprio produto
+- **23:07.50** antes a gente viver economia do produto
+- **23:09.24** só que o problema da economia do produto
+- **23:11.16** Qual é a economia é pautada no produto
+- **23:13.44** ele é pautada na utilidade e agora a
+- **23:16.20** gente tem Inteligência Artificial que
+- **23:18.12** faz a utilidade para você então a gente
+- **23:21.66** não precisa mais do produto
+- **23:27.12** e cada vez mais quanto mais a
+- **23:31.32** inteligência artificial
+- **23:33.84** acelerar Quanto mais a globalização da
+- **23:36.54** informação acelerar menos a gente vai
+- **23:38.70** precisar de uma empresa para fornecer um
+- **23:41.10** produto que se você tem domínio da
+- **23:43.08** ferramenta você cria o que o produto
+- **23:44.28** cria percebe isso vai chegar vai chegar
+- **23:48.06** esse momento vai chegar rápido esse
+- **23:49.44** momento acho que é rápido esse momento
+- **23:51.90** quando chega rápido
+- **23:54.78** as empresas olham e fala e pensam [ __ ]
+- **23:57.06** que pariu espera aí que eu tenho que
+- **23:58.20** investir comunidade porque quando eu
+- **24:00.06** tenho uma comunidade forte independente
+- **24:05.22** do processo
+- **24:07.98** de
+- **24:10.08** compra independente da Necessidade ou
+- **24:13.50** não do produto se existe a construção de
+- **24:16.32** uma comunidade forte
+- **24:18.54** existe a perpetuação do pertencimento
+- **24:20.94** Então existe um conceito que até tão
+- **24:24.06** trazendo nos Estados Unidos me chamaram
+- **24:25.44** para ser esse amor de algumas marcas lá
+- **24:27.96** fora justamente por causa desse conceito
+- **24:29.94** que é comum de LED grof
+- **24:33.66** comendo ele LED Groove Ou seja a
+- **24:37.74** construção do grosso de uma empresa a
+- **24:40.50** partir de criação de comunidade
+- **24:44.46** a construção de todo o grosso de
+- **24:47.46** branding de toda a construção de marca
+- **24:49.44** de toda a construção de venda de toda a
+- **24:52.26** escala da empresa a partir da construção
+- **24:54.18** de uma comunidade então primeiro a gente
+- **24:56.28** cria uma comunidade cria um movimento
+- **24:58.56** para essa comunidade com uma causa forte
+- **25:00.90** com o inimigo forte com uma defesa forte
+- **25:03.42** a ser feita na sociedade então agora
+- **25:05.58** espera aí não somos mais consumidores
+- **25:07.14** aleatórios agora somos membros da
+- **25:09.24** comunidade X
+- **25:11.28** somos dois visionários porque são sei lá
+- **25:13.86** os os membros da Apple os membros da
+- **25:17.04** comunidade da Apple são sei lá homens
+- **25:18.36** que pensam diferente hoje visionários e
+- **25:20.94** hoje de visionários só compram produtos
+- **25:23.46** Apple e não só produtos Apple celular
+- **25:26.94** computador mas compram água Apple roupa
+- **25:29.88** Apple alugam os apartamentos Apple
+- **25:32.70** porque é pouco se torna uma casca
+- **25:35.76** uma sociedade e aí eu consigo manter o
+- **25:38.52** meu capitalismo funcionando ali
+- **25:41.34** mesmo cara ganhando cada vez mais com a
+- **25:44.22** e a poder de multidimensionalidade se eu
+- **25:46.92** creio pertencimento a uma causa a causa
+- **25:48.72** toca numa coisa que a inteligência
+- **25:50.22** artificial não consegue tocar que é no
+- **25:52.68** inconsciente a causa toca numa coisa que
+- **25:56.70** olha que eu tô falando um hora aqui ó a
+- **26:00.24** causa uma causa forte uma Filosofia de
+- **26:03.30** vida algo
+- **26:05.48** transcendental para defendermos toca em
+- **26:08.04** um lugar
+- **26:10.16** que o chat GPT nunca vai tocar que é o
+- **26:14.46** lugar da alma humana
+- **26:16.86** a causa ela toca o espírito humano ela
+- **26:19.86** toca a alma humana Então por ela tocar
+- **26:22.32** alma humana é impossível que eu faça o
+- **26:25.86** chat GPT reproduzir [ __ ] Então se eu
+- **26:28.56** invisto em identidade pertencimento seu
+- **26:30.90** lixo na construção de uma comunidade
+- **26:32.40** forte eu toco naquilo que existe mais
+- **26:35.34** profundo o ser humano que é identidade
+- **26:36.72** que é alma que é o caminho de
+- **26:39.36** individuação daquele ser humano
+- **26:42.96** então mesmo que aquele ser humano ele
+- **26:45.06** seja totalmente Independente de mim
+- **26:48.24** mesmo que aquele ser humano seja
+- **26:50.04** totalmente Independente de mim
+- **26:53.46** Em algum momento ele vai
+- **26:57.42** querer estar ali porque aquilo toca ele
+- **27:00.54** lá atrás
+- **27:02.88** acho que a gente cria uma nova forma de
+- **27:05.88** ver capitalismo
+- **27:07.98** que é o capitalismo baseado em
+- **27:09.54** comunidades
+- **27:14.16** é um movimento for ECT guarde esse nome
+- **27:17.72** movimento for equity guarde isso não
+- **27:22.92** a gente vai ter uma construção de
+- **27:25.70** pensamento Empresarial toda pautada em
+- **27:29.16** construção de movimento
+- **27:37.68** totalmente pautado em Constituição em
+- **27:39.42** movimento porque a única coisa que sobra
+- **27:41.58** quando o ser humano está totalmente
+- **27:42.84** empoderado de criar o que ele quiser a
+- **27:45.48** única coisa que impede ele de ser
+- **27:47.40** independente do capitalismo
+- **27:51.66** é o pertencimento a uma comunidade Então
+- **27:54.30** esse mecanismo ele vai ser usado pelo
+- **27:56.10** capitalismo para manter o capitalismo
+- **27:57.72** capitalismo acaba
+- **27:59.88** até vida
+- **28:10.38** o capitalismo ele não aguenta a
+- **28:13.50** capacidade criadora do ser humano Então
+- **28:15.24** vamos lá para quem não estudou [ __ ]
+- **28:16.62** nenhuma de sociologia e fica vendo sabe
+- **28:19.44** videozinho de comunista na internet ou
+- **28:22.38** videozinho de de
+- **28:23.96** mbl na internet achando que aquilo ali é
+- **28:26.28** a realidade vamos lá entendo o que é o
+- **28:29.10** capitalismo
+- **28:33.00** Você tem os meios de produção
+- **28:40.20** os meios de produção
+- **28:41.78** eles estão na mão de quem tem o capital
+- **28:46.38** porque o valor financeiro ou seja o
+- **28:48.84** capital o capital ele é o quê ele é a
+- **28:55.14** dominação
+- **28:56.88** certo capital é o que vale no
+- **28:59.06** capitalismo né capitalismo Beleza então
+- **29:02.64** os meios de produção estão na mão de
+- **29:04.86** quem tem o capital e o capital daquele
+- **29:07.86** país normalmente vai ser um só então a
+- **29:10.86** gente vai centralizar o capital nós
+- **29:13.50** vamos ter uma moeda
+- **29:15.66** essa moeda Vai representar o capital
+- **29:18.96** então quanto mais dinheiros você tem
+- **29:22.14** daquela Moeda mais de Capital você tem
+- **29:24.72** mas você é dono dos meios de produção
+- **29:27.06** cada vez como é que as pessoas comem e
+- **29:29.16** como é que as pessoas vivem nesse modelo
+- **29:30.54** muito simples [ __ ] eu que sou o dono
+- **29:34.02** do Capital não tem o tempo nem vida útil
+- **29:38.22** para fazer o mundo andar então o
+- **29:41.40** contrato pessoas
+- **29:43.80** para que essas pessoas trabalhem sejam
+- **29:46.74** remuneradas por isso
+- **29:49.44** e gerem mais capital e quanto mais elas
+- **29:52.08** geram capital Mais Capital gera uma
+- **29:54.00** capital em vista beleza
+- **29:57.78** entende essa é a lógica do capitalismo a
+- **30:02.22** Davi
+- **30:05.46** Acorda que eu tô dizendo acorda acorda
+- **30:08.18** lógico
+- **30:11.84** empresário aqui acorda
+- **30:15.96** o capitalismo ele é essa lógica
+- **30:21.54** ele é essa lógica a lógica do
+- **30:24.42** capitalismo é essa
+- **30:26.94** quem detém Mais Capital
+- **30:31.38** contrata quem detém menos capital
+- **30:34.92** para que a grana pode e as coisas
+- **30:39.84** aconteçam certo beleza
+- **30:44.52** aí qual que é o problema disso nenhum
+- **30:47.28** tem muito lugar que funciona hoje
+- **30:49.56** Sinceramente eu já fui um cara como um
+- **30:52.86** espaço tá sei que o capitalismo é a
+- **30:55.32** única o único formato de né
+- **30:59.64** economia que realmente tem sentido até o
+- **31:03.78** final
+- **31:05.16** que a coisa se roda sozinha
+- **31:07.58** não chora não criança beleza vamos lá aí
+- **31:11.10** qual é a parada tá Por que que o
+- **31:12.90** capitalismo tradicional que é esse
+- **31:14.52** modelo em que nós né ou capital é dono
+- **31:17.94** do meio de produção e ele contrata
+- **31:20.34** pessoas para trabalhar em live e assim
+- **31:22.68** vai beleza e gera o dinheiro e o mercado
+- **31:25.14** regula essa loja capitalista beleza Qual
+- **31:28.08** é a questão tá
+- **31:30.24** E por que que isso é falível com a
+- **31:32.40** inteligência artificial e com esse
+- **31:33.72** processo vamos lá
+- **31:35.64** a coisa é falível a coisa infalível
+- **31:39.08** porque a coisa é falível porque agora o
+- **31:43.98** capital não é mais um dinheiro único
+- **31:48.12** agora eu consigo criar criptomoedas
+- **31:50.90** começou a cripto consigo criar
+- **31:54.06** criptomoedas moedas completamente
+- **31:57.74** completamente descentralizadas
+- **32:04.64** mascaradas por uma coisa chamada
+- **32:06.36** blockchain em que eu não consigo nem
+- **32:08.04** saber do que que é feita aquela moeda e
+- **32:10.14** ela é uma moeda que dentro de um mercado
+- **32:11.70** específico Vale alguma coisa mas olha a
+- **32:14.58** merda aqui aqui que vem a merda a merda
+- **32:17.16** é a seguinte antes a cripto era uma
+- **32:19.80** brincadeirinha em que as pessoas
+- **32:21.60** compravam com uma coisa alternativa ao
+- **32:23.76** real alternativa ao dólar mas não tinha
+- **32:25.92** muita prática já que você tinha
+- **32:27.72** converter em real do mesmo jeito
+- **32:29.82** era um investimento meio nada a ver mas
+- **32:32.70** agora cada vez mais a gente tem bancos a
+- **32:35.28** gente tem carteiras a gente tem até
+- **32:37.62** cartões de crédito que estão começando a
+- **32:39.48** aceitar criptomoedas e aí que fodeu
+- **32:42.24** porque pera aí se eu aceito a
+- **32:46.02** criptomoeda num país capitalista
+- **32:50.28** em que o real é o capital
+- **32:53.82** eu dou a capacidade
+- **32:57.54** de uma pessoa não dona do Capital passar
+- **33:00.54** a ser dona do Capital por uma moeda
+- **33:02.58** alternativa
+- **33:04.14** E aí que vem a treta
+- **33:07.02** aí que vem a treta isso com a cripto aí
+- **33:10.26** vem aí a
+- **33:12.18** aí vem a inteligência artificial e a
+- **33:15.36** inteligência artificial diz assim para a
+- **33:16.98** gente ó você tem a capacidade criadora
+- **33:20.22** de qualquer merda inclusive da nova
+- **33:22.14** moeda
+- **33:23.46** se tu manjar um pouco de programação se
+- **33:25.50** você se dedicar aprender essa [ __ ] tu
+- **33:26.94** consegue criar uma nova moeda e quanto
+- **33:29.22** mais a economia descentraliza mais
+- **33:31.38** capacidade dessa moeda se aceitar pela
+- **33:34.20** economia
+- **33:35.94** percebe Olha que loucura
+- **33:39.84** então agora quem é dono do Capital todo
+- **33:41.82** mundo até porque o capital Deixa de ser
+- **33:44.46** a moeda e com a descentralização da
+- **33:47.28** informação com essa [ __ ] desse Tik Tok
+- **33:50.52** que criou aqui
+- **33:53.28** a moeda não é mais o dinheiro a moeda
+- **33:55.08** agora é a atenção então todos podem ser
+- **33:58.80** donos do Capital igual
+- **34:03.42** cara isso é do [ __ ] velho
+- **34:07.08** Isso é do [ __ ]
+- **34:08.36** todos agora tem a mesma capacidade de
+- **34:11.82** ser donos do Capital porque o capital
+- **34:14.10** não é mais o dinheiro o capital é a
+- **34:16.44** atenção das pessoas
+- **34:19.68** porque o dinheiro só tá onde a atenção
+- **34:22.08** das pessoas não
+- **34:29.10** [ __ ]
+- **34:30.92** consegue perceber isso o dinheiro ele tá
+- **34:33.78** onde a atenção das pessoas está
+- **34:37.80** se o dinheiro está onde a tensão das
+- **34:39.78** pessoas tá então quem é dono do dinheiro
+- **34:41.76** é quem é dono da atenção
+- **34:45.06** e agora quem que é dono do Capital quem
+- **34:46.98** é dono da maior parte de atenção
+- **34:51.90** só que quem que pode ser dono da tensão
+- **34:53.82** qualquer pessoa antes só podia ser dono
+- **34:55.92** do Capital o banco central os grandes
+- **34:57.90** banqueiros os grandes empresários
+- **35:00.32** multimilionários
+- **35:02.48** só esses caras poderiam ser donos do
+- **35:04.86** capital
+- **35:06.42** hoje não
+- **35:09.00** hoje se tu tem
+- **35:11.34** uma boa comunicação
+- **35:13.22** se tu é líder de movimento se eu tenho
+- **35:16.20** capacidade de viralização você pode
+- **35:18.00** virar dono do capitão
+- **35:20.88** se você tem a atenção das pessoas
+- **35:22.94** qualquer filha da [ __ ] vira dono do
+- **35:25.56** capital
+- **35:30.54** é o capitalismo
+- **35:34.44** porque
+- **35:36.42** mesmo que eu seja dono da plataforma e
+- **35:39.42** compre vou comprar as plataformas
+- **35:44.28** se houver criação de movimento se houver
+- **35:46.26** a comunidade forte em cima desse novo
+- **35:48.24** dono do Capital novo dono da atenção das
+- **35:50.70** pessoas
+- **35:51.56** ele muda de plataforma e as pessoas vão
+- **35:54.24** junto com ele porque a identidade e
+- **35:56.52** pertencimento são mais profundas do que
+- **35:58.74** a sua plataforma
+- **36:05.22** o capitalismo se vê falido o pelo menos
+- **36:08.34** o capitalismo tradicional ele olha e
+- **36:10.62** fala fudeu
+- **36:12.84** fodeu
+- **36:15.90** a gente não tem mais como ter controle
+- **36:17.46** sobre o capital o controle sobre o
+- **36:19.56** dinheiro controle sobre a informação não
+- **36:21.60** é mais a mídia que controla a informação
+- **36:23.52** é qualquer pessoa eu posso agora um uma
+- **36:27.90** notícia do Tik Tok se eu for bom de
+- **36:29.94** comunicação essa notícia viraliza é
+- **36:31.62** mesmo que ela não seja verdade de tanta
+- **36:33.48** gente que assistiu ela passar a ser
+- **36:39.54** não tão entendendo o que eu tô dizendo
+- **36:41.52** de fato velho
+- **36:44.18** minha gente
+- **36:46.68** você não tá entendendo
+- **36:48.96** para quem fez sentido
+- **37:00.24** percebe
+- **37:06.48** que agora não ficar de olhos eu consigo
+- **37:09.12** pegar uma informação e fazer essa
+- **37:11.10** informação se tornar verdade
+- **37:13.50** num piscar de olhos eu faço uma
+- **37:16.44** informação só na verdade assim
+- **37:19.92** sem passar por mídia sem passar por
+- **37:22.98** filtro jornalístico sem passar por
+- **37:24.96** apuração eu grito essa merda no Tik Tok
+- **37:27.00** se alguém gostar as pessoas compartilham
+- **37:29.76** e essa merda se torna a verdade
+- **37:35.28** percebe então a [ __ ] do Capital
+- **37:37.02** tradicional a forma do mundo de verde
+- **37:39.66** economia a forma do Mundo
+- **37:43.46** Verde marketing
+- **37:48.66** se vira para isso
+- **37:51.00** e dizer assim fodeu eu preciso
+- **37:52.98** revolucionar isso aqui como é que é o
+- **37:55.38** revoluciono eu vou
+- **37:59.64** vou pegar e eu vou trazer aqui o que
+- **38:03.90** existe mais profundo no ser humano
+- **38:05.88** aquilo que existe de mais intrínsecona
+- **38:09.12** na antropologia que a identidade o
+- **38:11.64** pertencimento porque isso Inteligência
+- **38:13.80** Artificial nenhuma consegue confiar
+- **38:15.68** a identidade pertencimento tem nenhuma
+- **38:18.06** Inteligência Artificial que consiga
+- **38:19.56** copiar então o que que eu tô fazendo eu
+- **38:21.48** tô trazendo de volta algo que é muita
+- **38:24.72** intrínseco do ser humano e que é assim
+- **38:26.46** desde os primórdios da Humanidade para
+- **38:28.86** ser a solução Eu começo como marca a
+- **38:32.52** investir em criação de comunidade porque
+- **38:33.72** aí o público não me deixa mais e não me
+- **38:35.82** deixa não porque meu produto é bom ou
+- **38:39.06** não não me deixa por causa do
+- **38:40.44** pertencimento a minha causa é por isso
+- **38:42.18** que criação de movimento é um futuro
+- **38:43.44** Vocês estão entendendo
+- **38:45.24** que o que eu tô trazendo aqui na rede
+- **38:46.74** social o que eu trago aqui na rede
+- **38:48.96** social é um papo que vai ser o papo
+- **38:53.28** daqui 20 anos nem 20 10 5 anos
+- **38:57.54** o que eu digo hoje na rede social e é
+- **39:00.42** por isso que eu tomo tanto bloqueio do
+- **39:01.62** Instagram é por isso que eu tomo tanto
+- **39:03.60** bloqueia por isso que eu tomo tanto
+- **39:04.74** Golpe é por isso que tem grupo de gente
+- **39:06.54** grupo de denúncia descobri outro dia tá
+- **39:08.28** advogado até contato Inclusive tem grupo
+- **39:11.10** de denúncia
+- **39:14.88** para denunciar meu conteúdo
+- **39:21.78** para desligar a minhas lives do ar
+- **39:28.14** porque esse papo é um papo que vai ser o
+- **39:30.24** papo daqui 5 anos
+- **39:32.70** e o pessoal já tá entendendo os grandes
+- **39:34.56** já estão entendendo já estão olhando e
+- **39:35.70** fala assim moleque pelo amor de Deus
+- **39:37.50** esse cara aí velho
+- **39:41.04** Cala a boca da vizinha
+- **39:43.34** Tô mostrando para as pessoas eu tô
+- **39:45.36** empoderando heróis
+- **39:47.16** eu quero levantar líderes de movimento
+- **39:49.86** porque só com a liderança de movimento a
+- **39:52.32** gente consegue verdadeiramente mudar
+- **39:55.08** só com liderança de movimento a gente
+- **39:56.82** consegue ver verdadeiramente mudar esse
+- **39:58.32** país
+- **39:59.82** porque a única coisa que supera o
+- **40:03.24** sistema e a única coisa que supera a Iah
+- **40:06.92** é o Pará que falar vocês pararam né
+- **40:09.60** porque vocês fazerem parte da minha
+- **40:10.92** causa e a gente levar o Brasil para o
+- **40:12.60** primeiro mundo de verdade
+- **40:15.54** aproveitar esse momento esse momento em
+- **40:18.30** que o capitalismo tradicional vai ter
+- **40:19.74** que se rever
+- **40:22.08** ai vamos então viver a comunistas da
+- **40:25.02** vida não [ __ ] porque muitas merda não
+- **40:27.00** funciona
+- **40:29.70** mas vai existir
+- **40:32.16** o que eu estou chamando de Capitalismo
+- **40:34.08** comunitário
+- **40:37.56** percebe vai a tendência vai ser a
+- **40:43.14** tendência do mundo depois de uma
+- **40:45.12** globalização gigantesca vai ter que ser
+- **40:47.82** desde globalizar porque a globalização
+- **40:49.74** de mais ela é prejudicial à humanidade
+- **40:54.54** Então vai precisar ver uma
+- **40:56.40** desglobalização
+- **41:00.06** vão precisar ver construção de tribos
+- **41:04.92** novamente
+- **41:10.98** entende isso vai ser um movimento do ser
+- **41:13.56** humano
+- **41:14.76** um movimento do ser humano Espera aí
+- **41:16.38** deixa eu me juntar com os meus que a
+- **41:17.94** treta tá tão grande lá fora que eu
+- **41:19.20** preciso ter gente aqui que eu confio sem
+- **41:21.18** minha família precisa ter as pessoas
+- **41:22.44** aqui vamos ter nossa moeda aqui vamos
+- **41:25.20** ter nosso rolê aqui
+- **41:29.22** vamos ter a nossa economia não tem a
+- **41:31.86** nossa Cultura
+- **41:33.54** eu vou trazendo para dentro para o campo
+- **41:35.22** do pertence né
+- **41:37.20** só que as grandes marcas já entenderam
+- **41:39.18** isso e o que que eles querem fazer eles
+- **41:40.86** vão tentar antecipar essa onda antes das
+- **41:44.70** pessoas fazerem eles vão fazer pelas
+- **41:46.56** pessoas
+- **41:48.42** Essa é a guerra que tá acontecendo tá
+- **41:50.28** acontecendo a guerra entre o povo e as
+- **41:52.38** grandes marcas Como assim Davi é
+- **41:54.66** os líderes movimentos vieram de baixo
+- **41:57.50** estão fazendo a mesma coisa que a grande
+- **41:59.76** marca estão fazendo
+- **42:01.74** só que as grandes marcas querem
+- **42:03.24** antecipar para se manter no monopólio
+- **42:06.60** mas ao mesmo tempo isso deu poder para
+- **42:08.64** qualquer pessoa criar o governo criar
+- **42:10.50** prosperidade então é a era de mais
+- **42:13.02** ascensão social da história
+- **42:14.96** é a era de maior A Ascensão social da
+- **42:18.06** história nunca teve uma era tão fácil de
+- **42:19.92** você sair da pobreza e para riqueza
+- **42:24.36** nunca teve era tão simples de você sair
+- **42:26.76** do nada e para a prosperidade
+- **42:29.58** eu sou a prova disso
+- **42:32.10** como empresário aos 20 anos de idade eu
+- **42:34.92** sou prova disso
+- **42:38.04** e nunca existia uma era tão simples em
+- **42:40.44** que você consegue criar o que você
+- **42:42.96** quiser simplesmente falando
+- **42:46.74** o que você acredita
+- **42:49.62** é por isso que essa é a era dos líderes
+- **42:51.90** de movimento
+- **42:54.90** é aquela coisa ou tu tem um movimento ou
+- **42:58.20** tu vai fazer parte do movimento de outra
+- **42:59.40** pessoa mas tu tá tem que estar num
+- **43:01.98** movimento
+- **43:08.46** você tem que estar no movimento
+- **43:14.52** porque a criação de movimento ela é a
+- **43:16.74** única coisa que sobrevive ao tempo
+- **43:19.14** a causa sobreviver o tempo lembra da
+- **43:21.30** aula de ontem que eu falei sobre Urano e
+- **43:23.52** Gaia
+- **43:25.02** que acima de Urano e Gaia na simbólica
+- **43:27.12** da mitologia grega Cronos Cronos
+- **43:32.36** e se torna o Titan Rei
+- **43:39.48** ele se torna o Titan
+- **43:42.96** até que um dia Zeus com um raio que
+- **43:46.74** simboliza a união entre o céu e a terra
+- **43:48.54** a verdade e a causa virtude
+- **43:52.44** derrota Cronos
+- **43:55.08** e se torna Deus do Olimpo onde ele tá
+- **43:58.20** simbólica aí a sabedoria a virtude a
+- **44:01.20** causa
+- **44:02.52** ela existe só uma prova do tempo elas
+- **44:05.22** não são devoradas pelo tempo então a
+- **44:07.86** gente tem que começar a
+- **44:11.46** focar naquilo que é a prova do tempo
+- **44:17.16** começa a focar sua vida naquilo que é a
+- **44:20.94** prova do tempo
+- **44:22.80** começa a focar sua vida naquilo que é a
+- **44:25.02** prova do tempo naquilo que o tempo não é
+- **44:27.78** capaz de levar
+- **44:29.94** naquilo que o tempo não é capaz de
+- **44:32.10** destruir porque é só aí que está a
+- **44:34.50** verdade é só aí que tá a solução não
+- **44:36.72** existe solução naquilo que está dentro
+- **44:38.58** do tempo porque o tempo ele devora todos
+- **44:41.64** os seus filhos Então a gente tem que
+- **44:43.56** focar no que é atemporal Davi o
+- **44:46.08** materialismo os bens materiais eles são
+- **44:48.74** atemporais não eles são temporais eles
+- **44:51.36** fazem parte dessa terra e fora dessa
+- **44:53.94** terra não existe tempo o tempo é uma
+- **44:56.76** dimensão terrena
+- **45:00.36** o tempo é uma dimensão terrena não
+- **45:03.06** existe tempo fora da terra tempo é
+- **45:05.58** completamente relativo fora da nossa
+- **45:07.38** camada terrena
+- **45:10.02** Então eu preciso investir em coisas que
+- **45:12.96** estão acima do tempo que está acima do
+- **45:14.88** tempo a verdade a virtude a causa
+- **45:16.20** criação de movimento constando em
+- **45:18.30** comunidade defender uma causa justa
+- **45:20.28** maior do que o altruísta para dar lucro
+- **45:22.08** pré-história porque maior do que da
+- **45:24.42** lucro para você ser da lucro
+- **45:25.86** pré-história e você começa dando lucro
+- **45:27.84** para a história não dando lucro para a
+- **45:29.22** história do mundo primeiro você dá lucro
+- **45:31.02** a tua família cara
+- **45:33.66** com a tua família você lucra com a tua
+- **45:36.72** verdade se lucra com as pessoas a sua
+- **45:38.76** volta com os funcionários da sua empresa
+- **45:40.14** E aí você tá construindo o lucro
+- **45:42.72** pré-história
+- **45:45.42** e esse é o único sentido da
+- **45:48.36** não existe sentido
+- **45:51.36** fora do lucro pré-história qual que é
+- **45:54.42** coisa fora de atingir a sabedoria e
+- **45:56.70** levar a humanidade junto com você sair
+- **45:59.16** da caverna de Platão e voltar para
+- **46:01.38** dentro da caverna para buscar aqueles
+- **46:03.12** que ainda não conseguiram sair
+- **46:05.76** derrotar o dragão pegar o elixir e
+- **46:09.30** voltar para o mundo comum para dar um
+- **46:11.70** Elixir para as pessoas para curar as
+- **46:13.08** pessoas qualquer coisa fora disso é uma
+- **46:15.42** ilusão materialista
+- **46:18.00** qualquer coisa fora da liderança de
+- **46:20.10** movimento é uma ilusão materialista só
+- **46:23.22** existe um caminho que é o caminho de
+- **46:25.04** viver a sua jornada do Herói
+- **46:30.96** e quando você vive a jornada do Herói
+- **46:37.32** você chega lá
+- **46:44.70** e no que você chega lá fora da caverna
+- **46:48.06** qual tem que ser o movimento
+- **46:52.38** você voltar para dentro da caverna para
+- **46:54.12** não ficar a humanidade junto com você
+- **46:58.38** entende é como se fosse uma jornada
+- **47:00.30** arquetípica é assim ó pensa que você
+- **47:02.88** nasce no Homem Comum que é Homem Comum O
+- **47:05.64** Homem Comum ele é o childra que eu
+- **47:08.16** comentei ontem né sobre as castas hindus
+- **47:10.50** o Homem Comum ele é o childra
+- **47:14.46** quem é o childra é aquele que busca o
+- **47:17.10** prazer o pertencimento a vontade
+- **47:18.60** dinheiro as coisas o prazer da vida que
+- **47:20.94** é prazer Ele quer o gostosinho seu Homem
+- **47:23.46** Comum ele quer sexo dinheiro e
+- **47:25.44** pertencimento
+- **47:26.88** o homem como um conforme ele evolui em
+- **47:29.64** algum momento ele se torna o explorador
+- **47:31.38** quando ele se torna a explorador ele se
+- **47:33.78** torna um explorador quando ele ganha
+- **47:35.28** certa grana ganha certa e conhecimento e
+- **47:37.38** agora ele passa a ter poder sobre o
+- **47:39.54** mundo aí eu vou comer todo mundo eu vou
+- **47:41.94** viver todo mundo eu vou curtir a minha
+- **47:43.38** vida que agora eu tenho grana agora eu
+- **47:45.42** criei meu curso eu criei meu conteúdo
+- **47:47.70** agora eu criei meu movimento eu posso
+- **47:49.26** fazer o que eu quiser uau beleza ele
+- **47:51.18** vira explorador só que ele vai se
+- **47:53.16** frustrar no explorador porque ele
+- **47:54.42** percebe que tudo aquilo que ele sonhou a
+- **47:56.28** vida inteira
+- **47:57.84** tudo aquilo que ele sonhou a vida
+- **47:59.58** inteira que era a verdade que era a
+- **48:02.10** virtude quero que ele tinha que buscar
+- **48:03.00** sonhou a vida inteira o cara passou a
+- **48:05.04** vida inteira buscando o prazer come todo
+- **48:07.74** mundo esbanjar dinheiro e alugar o carro
+- **48:10.62** e ser o centro das atenções [ __ ] ele
+- **48:13.50** vive a vida inteira pensando que isso é
+- **48:15.60** felicidade ele chega lá quando ele chega
+- **48:17.82** lá no explorador viaja o mundo inteiro
+- **48:21.30** ele encontra um vazio
+- **48:24.18** ele encontra um vazio ele vê esse vazio
+- **48:26.58** e ele fala assim cara
+- **48:30.00** eu agora viajo muito
+- **48:31.94** trânsito no mundo inteiro
+- **48:34.80** gasto dinheiro e me mostra o bonzão no
+- **48:37.32** mundo inteiro
+- **48:39.36** mas essa merda eu não serviu de boa
+- **48:41.28** nenhuma
+- **48:42.84** aí ele vai para um segundo momento ele
+- **48:45.60** vai para o Rebelde ele se revela ele
+- **48:49.98** fica puto o sistema não vale merda
+- **48:52.50** nenhuma
+- **48:53.36** eu sei que você tá identificando com a
+- **48:55.56** jornada da tua vida tá Fica em paz
+- **48:57.66** o sistema não vale de merda nenhuma
+- **49:00.14** de [ __ ] nenhuma
+- **49:04.38** tudo tá errado eu sou inconformado aí
+- **49:07.38** ele virou egocêntrico Rebelde que acha
+- **49:09.48** que só ele tá certo tá todo mundo errado
+- **49:12.90** sistema tá errado as pessoas estão
+- **49:14.82** erradas A família tá errada a verdade tá
+- **49:17.46** errada só ele tá certo
+- **49:19.56** ele começa a se rebelar o lado bom do
+- **49:21.84** Rebelde é que chama Acende aí né todo
+- **49:24.00** líder de movimento começa a ser um
+- **49:25.74** rebelde que ganha causa depois então ele
+- **49:28.20** vira esse Rebelde Só que nesse Rebelde
+- **49:30.36** ele se frustra ele tá muito achadão ele
+- **49:33.36** tá muito dominadão
+- **49:35.82** aí normalmente veio um Mago e dá um soco
+- **49:37.74** na cara do Rebelde bom comentou ela
+- **49:40.08** encontrou o mentor na jogadora né ele
+- **49:42.30** encontra muito no que ele encontra o
+- **49:44.22** mentor o Rebelde dá o mago dá um soco na
+- **49:46.50** cara do Rebelde
+- **49:50.16** Cala a boca Rebelde aprende que vai dar
+- **49:53.52** merda desse caminho aí aí ele para de
+- **49:55.26** ser o Rebelde e virou inocente ele
+- **49:57.24** baixou o ego dele
+- **49:59.04** tá bom mestre me ensina
+- **50:02.10** com inocente ele ganha conhecimento ele
+- **50:04.98** ganha ferramentas para derrotar o dragão
+- **50:06.90** lá na frente ele ganha poder ele aprende
+- **50:10.98** com o mestre ele convive com o mestre
+- **50:12.72** ele aprende a virtude ele aprende a
+- **50:15.00** verdade só que de tanto que ele se
+- **50:18.48** encanta com aquele mundo novo que o
+- **50:20.04** Mestre apresenta para ele ele começa a
+- **50:22.14** ficar
+- **50:25.20** totalmente deslumbrado com a humanidade
+- **50:28.64** e agora ele vê tudo como bom Ele vê tudo
+- **50:31.98** como positivo ele confia demais nas
+- **50:34.50** pessoas e como ele é o inocente como ele
+- **50:37.32** é discípulo do mestre vai começar a
+- **50:38.64** ganhar certo networking ele vai começar
+- **50:40.62** a ser mais reconhecido pelas pessoas com
+- **50:42.84** Rebelde não era ouvido agora ele passa
+- **50:44.46** seu ouvido que ele é o cara gente boa
+- **50:45.84** ele é o discípulo gente boa
+- **50:49.20** aí ele vai fazer a empresa e vai dar
+- **50:50.94** merda ele vai ter sociedade que vai dar
+- **50:53.10** errado Ele vai tentar várias coisas e
+- **50:55.38** não vai se encontrar muito bem porque
+- **50:56.88** ele confia demais nas pessoas porque ele
+- **50:59.04** é muito sabe ingênuo
+- **51:01.38** só que com o mestre ele ganha
+- **51:03.06** ferramentas Poderosas algumas delas
+- **51:05.28** inclusive comunicação
+- **51:08.76** persuasão e liderança de movimento
+- **51:12.30** então ele vira ele domina a arte de
+- **51:15.06** fascinar a Multidões e ele virou amante
+- **51:20.64** o amante ele é esse ser magnético ele é
+- **51:24.36** magnético ele chama atenção das pessoas
+- **51:27.14** ele é um cara sabe gente boa magnético
+- **51:31.44** persuasivo atraente
+- **51:34.26** Então você entra no estágio do amante
+- **51:36.36** ele é perigosíssimo porque não amante
+- **51:37.92** você esse cara que [ __ ] é magnético
+- **51:40.50** todo mundo quer estar perto de você mas
+- **51:43.08** um outro vai querer te passar a perna
+- **51:44.28** porque já que tu é magnético mas é meio
+- **51:45.90** bobo
+- **51:48.54** você começa a ser o cara tem um monte de
+- **51:50.28** Network que ganha um certo dinheiro
+- **51:52.86** porque a pessoa assim porque sabe vender
+- **51:54.66** mas não tem previsibilidade não tem
+- **51:57.30** verdade não tem causa
+- **52:00.42** e eu vou te contar um segredo tá a maior
+- **52:02.46** parte do mercado de marketing digital
+- **52:04.88** assim tá nesse lugar tá no lugar do
+- **52:08.04** amante é o cara que sabe vender que sabe
+- **52:11.10** comunicar que sabe persuadir mas que não
+- **52:13.86** tem causa verdadeira que quer continuar
+- **52:15.48** nos Bel é o prazeres da vida antes ele
+- **52:18.00** não conseguiu comer todo mundo agora ele
+- **52:19.50** consegue porque ele é amante ele é
+- **52:20.82** persuasivo ele tem lábia então é a vida
+- **52:22.86** dele é essa a vida dele é fazer uma
+- **52:25.14** grana fingir que ele faz muito garganta
+- **52:27.42** que ele realmente faz e ficar naquele
+- **52:29.94** lugar
+- **52:33.24** sabe
+- **52:34.40** personagem
+- **52:36.08** vocês sabem dá para pensar as pessoas né
+- **52:39.24** ele fica em lugar personagem ele não
+- **52:42.30** casa ele não tem filho Ele não cria
+- **52:44.40** família
+- **52:46.44** não cria verdade não cria virtude não
+- **52:48.72** queria legado para terra só fica
+- **52:52.92** fazendo pose e eu amante ele sozinho
+- **52:56.04** nessa vida só que o amante tem um
+- **53:00.12** momento que ele chega na frente da
+- **53:03.18** caverna
+- **53:05.40** chega na frente do Dragão a saída para o
+- **53:08.76** mundo ele vê o dragão
+- **53:15.96** e de duas uma aqui Ram fica a jornada
+- **53:18.24** presta atenção ou ele olha para o dragão
+- **53:22.86** Respira fundo pega as ferramentas que o
+- **53:25.68** mago deu para ele luta com dragão e ele
+- **53:27.60** acesso
+- **53:30.96** ou ele ou ele
+- **53:35.16** recusa aí para o dragão e zomba do
+- **53:37.50** Dragão porque quando você não tem
+- **53:38.58** coragem de lutar contra um dragão tua
+- **53:42.36** primeira reação é zombada aquele dragão
+- **53:44.66** os bondade que luta contra ele
+- **53:49.32** quando não tem capacidade de fazer
+- **53:51.00** alguma coisa que zomba de quem faz
+- **53:54.90** aí vira o bobo da corte fica para sempre
+- **53:56.88** Desse amante bobo da corte que vai fazer
+- **53:58.86** uma grana que vai fazer um impacto que
+- **54:00.60** vai ter certo resultado mas que nunca
+- **54:02.40** vai ser realmente alguém que deixa
+- **54:03.72** alegado na terra nunca vai ser alguém
+- **54:05.70** que realmente minha vida vale a pena
+- **54:06.90** porque ele vive uma mentira agora se eu
+- **54:09.78** pego a minha espada ferramenta dada
+- **54:14.60** pelo meu mago pelo meu mestre e o meu
+- **54:18.24** escudo que que eu Escudo a minha família
+- **54:21.44** minha ancestralidade minha identidade
+- **54:23.70** aquilo que eu sou
+- **54:25.92** Olha que sim
+- **54:28.74** meu escudo a minha família
+- **54:30.56** foi quando eu não tenho família ativada
+- **54:32.88** quando eu não tenho identidade ativada
+- **54:34.50** quando eu não honro aquilo que eu sou
+- **54:35.82** qualquer coisa me dá porrada qualquer
+- **54:39.60** coisa me ceifa que coisa tira minha
+- **54:42.42** energia porque eu não lembro de quem eu
+- **54:44.10** sou quando eu tenho família e causa
+- **54:46.26** ativada isso é um escudo e que absorva
+- **54:50.04** porrada do Dragão eu aguento porque eu
+- **54:53.40** tô protegido
+- **54:55.14** tô protegido por quem tá atrás vem toda
+- **54:58.02** minha ancestralidade forma um escudo
+- **54:59.52** aqui na frente
+- **55:01.44** eu derrota do dragão no teu derrota o
+- **55:04.44** dragão eu pego o elixir e vira um Mago
+- **55:09.06** agora eu sou um Mago e aí não mágoa você
+- **55:11.46** também tem uma ramificação o mago ele
+- **55:14.88** vai entrar numa Crise existencial que eu
+- **55:16.68** entrei faz pouco tempo
+- **55:18.78** que é assim agora que eu tenho OLX
+- **55:23.46** eu levo isso para o mundo ou eu guardo
+- **55:25.32** só para mim que eu tenho elixir eu
+- **55:28.14** conquistei o elixir eu tenho eu sei
+- **55:30.66** fazer
+- **55:33.96** eu sei fazer acontecer eu sei fazer um
+- **55:36.60** milhão eu sei fazer a Live eu sei fazer
+- **55:40.08** o lançamento eu sei fazer dinheiro eu
+- **55:41.94** sei fazer negócio
+- **55:43.92** eu já tenho as ferramentas que eu
+- **55:45.30** preciso para garantir a minha liberdade
+- **55:49.50** Então no que eu aprendo a fazer Milhão
+- **55:52.92** eu fico com essa ferramenta para mim eu
+- **55:55.20** levo ela para o mundo
+- **55:58.32** opa
+- **56:00.90** aqui você entra
+- **56:05.34** no bloqueio ou você morre no Mago e
+- **56:08.28** acaba virando mago das sombras porque
+- **56:09.90** você vai se corromper no teu próprio
+- **56:12.24** poder depois de um tempo
+- **56:14.58** ou você do Mago tradicional
+- **56:18.60** prestativo
+- **56:20.82** prestativo é aquele que volta para curar
+- **56:22.74** pessoas você vira verdadeiramente o
+- **56:25.14** líder de movimento
+- **56:27.30** você é lindo velho Caraca isso é lindo
+- **56:29.72** você vira verdadeiramente o líder de
+- **56:32.46** movimento
+- **56:36.24** porque você é o mago você tem um Elixir
+- **56:38.94** Mas em vez de guardar esse elixir só
+- **56:41.58** para você e fazer o teu quieto você
+- **56:45.00** volta passa de novo pela caverna e volta
+- **56:47.70** lá para o Homem Comum para dar um soco
+- **56:49.68** na cara do Rebelde cara isso é [ __ ]
+- **56:51.60** lembra que o Rebelde
+- **56:55.32** toma um soco na cara do Mago viro
+- **56:57.72** inocente e vive a jornada tu agora volta
+- **57:00.36** como mago para dar o soco na cara do
+- **57:02.22** Rebelde
+- **57:04.74** tu dá o soco na casa do Rebelde ele vive
+- **57:06.60** a jornada e virou magnaldo soco na casa
+- **57:08.04** de outra Rebel já sente o mundo assim a
+- **57:10.38** gente muda a humanidade assim a gente
+- **57:11.82** muda o país percebe isso percebe isso
+- **57:16.56** que legal velho
+- **57:19.14** assim a gente muda o país
+- **57:22.26** assim
+- **57:25.50** E aí eu tomo a decisão de voltar então
+- **57:28.32** para o mundo e liderar as multidões
+- **57:33.30** eu tomo a decisão de voltar então para o
+- **57:35.40** mundo e liberar as multidões e me tornar
+- **57:37.92** um líder de movimento porque agora eu
+- **57:39.30** quero levar a humanidade junto comigo
+- **57:40.92** para sabedoria que alcancei para aquela
+- **57:42.66** luz no fundo da porta do escritório eu
+- **57:45.60** quero
+- **57:46.46** levar essa luz mais longe junto comigo
+- **57:53.70** E aí eu me torno
+- **57:56.10** o governante
+- **57:57.96** porque de tão
+- **57:59.90** curador que eu sou de tanto que eu sirvo
+- **58:02.94** as pessoas de tanto que eu entrego de
+- **58:05.16** tanto que eu mudo a vida delas
+- **58:12.00** elas me elegem autoridade aí eu acesso
+- **58:15.48** pela primeira vez o governante então
+- **58:17.46** governante correto na verdade quem
+- **58:20.64** deveria ser o presidente
+- **58:24.72** Quem deveria ser o presidente quem
+- **58:26.52** deveria ser do governante os governantes
+- **58:28.20** deveriam ser os magos que voltam como
+- **58:30.72** curadores Platão dizia isso coloque o
+- **58:33.66** homem mais sábio do poder e não terá
+- **58:35.40** problemas teremos a república perfeita
+- **58:37.34** Platão tentou matar um tentou colocar
+- **58:40.74** essa cidade perfeita no mundo
+- **58:43.44** essa República de Platão quem não leu a
+- **58:45.78** república leia a República do Platão ele
+- **58:47.52** traz Exatamente isso coloque o homem
+- **58:49.44** mais sábio no poder Quem é o homem mais
+- **58:51.12** sábio é aquele que cumpriu essa jornada
+- **58:55.26** é aquele que viveu o caminho de Cristo
+- **58:57.54** que esse também é o caminho de Cristo
+- **58:58.92** que Cristo é liderança em movimento
+- **59:00.18** Jesus é a liderança de movimento
+- **59:04.20** entende Jesus é isso Jesus Jesus
+- **59:09.42** E aí qual que é o rolê [ __ ] pera aí
+- **59:10.98** então eu volto
+- **59:13.26** como curador cura as pessoas e por isso
+- **59:16.32** sou eleito governante
+- **59:19.38** a maior parte da merda é porque os
+- **59:21.84** governantes ainda estão no amante sabe
+- **59:24.24** que ele é mancha persuasivo magnético
+- **59:26.78** mas que não tem acesso a verdade
+- **59:33.30** são os políticos do nosso país
+- **59:37.56** Esses são os políticos do nosso país
+- **59:40.98** enquanto o certo é o cara que vive essa
+- **59:42.96** jornada chega lá e
+- **59:46.68** torna o governo
+- **59:49.68** E aí
+- **59:51.60** o governante naturalmente vai finalizar
+- **59:53.64** a jornada se tornando sábio em que agora
+- **59:56.40** que ele já conquistou o poder sabedoria
+- **59:58.62** verdade
+- **01:00:00.14** liderança de movimento ele já tá criando
+- **01:00:03.06** sucessores para fazerem isso junto com
+- **01:00:05.88** ele novos Magos que vão dar soco na cara
+- **01:00:07.80** de novos Rebeldes que vão virar novos e
+- **01:00:11.10** dar soco na cara de novos rebelde porque
+- **01:00:12.42** essa é a tendência da vida
+- **01:00:15.48** aí ele chega não sabe
+- **01:00:18.24** que é onde eu quero chegar um dia nesse
+- **01:00:21.12** lugar
+- **01:00:22.82** hoje Davi onde é que você se encontra no
+- **01:00:25.38** encontro no meio da jornada do Mago né
+- **01:00:27.48** voltando fica a terra para trazer a
+- **01:00:32.34** mensagem
+- **01:00:43.56** exatamente nesse lugar
+- **01:00:47.10** lugar de quem entendeu elixir
+- **01:00:49.92** mas agora eu preciso usar o elixir e
+- **01:00:52.64** para mim e fazer com que as pessoas
+- **01:00:55.52** acordem dá soco na cara de vários
+- **01:00:57.78** Rebeldes e transformar vários homens
+- **01:01:00.18** comuns exploradores e por aí vai
+- **01:01:04.26** Então essa precisa ser a jornada da sua
+- **01:01:06.90** vida também tem
+- **01:01:12.78** quem sentiu que [ __ ] parece um pouco
+- **01:01:16.02** a minha vida essa história que você
+- **01:01:18.18** contou
+- **01:01:26.34** parece um pouco a vida da gente é massa
+- **01:01:28.74** isso
+- **01:01:31.14** Então essa esse é o caminho
+- **01:01:35.16** da coisa quando a coisa se torna
+- **01:01:38.10** verdadeiramente
+- **01:01:48.18** como se fosse assim olha só a gente tem
+- **01:01:51.06** aqui
+- **01:01:52.56** o mundo material
+- **01:01:56.76** e aqui tá essa jornada até o cara chegar
+- **01:01:58.92** no mago né
+- **01:02:00.90** quando chega no mato ele descobre o
+- **01:02:02.94** mundo espiritual o mundo causa ele volta
+- **01:02:05.46** ao mundo material para libertar as
+- **01:02:07.86** pessoas mas ele tá aqui e a jornada dele
+- **01:02:10.20** é para cá e aqui tá a sabedoria
+- **01:02:16.44** então o cara sobe de caixa tá digamos
+- **01:02:18.42** assim como disse ontem né a gente tem
+- **01:02:19.74** hoje os
+- **01:02:21.32** desusos
+- **01:02:26.06** espiritual então tu sai do caminho de só
+- **01:02:30.24** quem que é o prazer
+- **01:02:32.70** e só quem busca
+- **01:02:35.76** o materialismo
+- **01:02:40.08** e você entra numa jornada de busca e
+- **01:02:44.46** valorização do que realmente existe que
+- **01:02:46.38** é o que é eterno
+- **01:02:48.78** o dinheiro não se escravo mas ele não
+- **01:02:50.64** existe no plano astral ele só existe
+- **01:02:53.16** nessa terra
+- **01:02:56.64** os bens materiais são nossos escravos
+- **01:02:58.62** mas eles não existem no plano astral ele
+- **01:03:01.68** só existem nessa terra
+- **01:03:09.78** sim ou não
+- **01:03:14.82** Então eu preciso lógico escravizar
+- **01:03:17.40** aquilo que é material
+- **01:03:22.28** preciso aprender a escrever o dinheiro
+- **01:03:26.22** preciso aprender a escrever a
+- **01:03:27.84** prosperidade
+- **01:03:29.64** preciso aprender a escravizar
+- **01:03:33.30** o iPhone o iPad a conta bancária
+- **01:03:38.94** tem que aprender a tirar amizade
+- **01:03:41.72** eles servem para servir a você enquanto
+- **01:03:44.58** o senhor deles porque a sua alma tá
+- **01:03:46.80** acima dele
+- **01:03:50.76** percebe sua alma tá acima dele
+- **01:03:54.72** sua alma não é material sua alma
+- **01:03:56.70** espiritual Então ela tá acima
+- **01:04:01.20** deles
+- **01:04:02.60** escraviza o dinheiro e busca a
+- **01:04:04.44** prosperidade Como assim da vida dinheiro
+- **01:04:05.94** não é prosperidade não
+- **01:04:08.22** não
+- **01:04:10.38** prosperidade é família prosperidade é
+- **01:04:13.38** saúde prosperidade é a espiritualidade
+- **01:04:15.44** prosperidade é dinheiro
+- **01:04:22.68** isso é prosperidade é plantio e Colheita
+- **01:04:26.40** isso é prosperidade
+- **01:04:28.98** prosperidade para as antigas para as
+- **01:04:31.32** antigas tribos tem muito mais a ver com
+- **01:04:32.64** a colheita do que com o dinheiro que não
+- **01:04:34.26** havia dinheiro
+- **01:04:36.38** com colheita aí você tem que entender e
+- **01:04:39.48** aí quando você entender isso aqui a
+- **01:04:41.10** prosperidade
+- **01:04:42.14** acorda na sua vida
+- **01:04:46.94** é milhão não sei mais o problema
+- **01:04:50.82** é dinheiro não sei mais a questão Deixa
+- **01:04:52.86** de ser a questão não tem dinheiro para
+- **01:04:54.00** [ __ ] né Deve ter dinheiro para
+- **01:04:56.04** [ __ ] mas aí o dinheiro é meu escravo
+- **01:04:58.14** serve para me dar conforto para comprar
+- **01:05:00.12** coisa para mim para comprar ferramentas
+- **01:05:02.52** para reinvestir na minha causa
+- **01:05:05.64** para me permitir viajar para me permitir
+- **01:05:07.68** diferenciar o mundo
+- **01:05:10.68** parece que serve meu dinheiro
+- **01:05:12.80** você vai para outra coisa
+- **01:05:18.48** para comprar networking diferença de
+- **01:05:20.64** vida e conhecimento e reinvestir na
+- **01:05:23.46** minha causa
+- **01:05:25.08** sério
+- **01:05:33.24** faz sentido minha gente olha só amanhã
+- **01:05:36.08** às 8:08 da manhã estaremos novamente ao
+- **01:05:39.48** vivo aqui e eu espero todos vocês mas é
+- **01:05:42.18** muito bom a gente poder em todas as
+- **01:05:43.62** manhãs agora aqui no YouTube
+- **01:05:45.02** compartilhar compartilhada Essa visão
+- **01:05:47.90** trazer para gente finalmente o norte
+- **01:05:52.32** de como levar nossos negócios de como
+- **01:05:54.84** levar nossas vidas e como levar nosso
+- **01:05:57.42** país
+- **01:05:58.92** certo
+- **01:06:01.02** o movimento constrói o lucro
+- **01:06:05.46** lucro para gente lucro para o mundo
+- **01:06:08.22** lucro para a história
+- **01:06:11.58** e fiquei atentos que no dia 20 de
+- **01:06:14.60** Março agora fazer uma Master Class
+- **01:06:16.86** chamada movimento e lucro onde eu vou te
+- **01:06:19.44** mostrar as estratégias por trás disso
+- **01:06:25.20** a estratégia de como é que você fascina
+- **01:06:27.18** multidão engaja é uma comunidade cria
+- **01:06:29.82** uma mensagem forte o posicionamento
+- **01:06:31.44** único e uma comunicação que realmente
+- **01:06:33.26** engaje para que você leve o seu
+- **01:06:35.94** movimento a sua causa mais longe tá bom
+- **01:06:38.22** que é 20 de Março agora movimento é
+- **01:06:43.26** lucro Mastercard incrível já fiquem
+- **01:06:45.66** ligados a hora que eu soltar o link nos
+- **01:06:47.10** Stories lá olha fechado
+- **01:06:50.94** tamo junto até amanhã
+<!-- TRANSCRIPT-END -->

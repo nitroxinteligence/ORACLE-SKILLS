@@ -1,0 +1,13 @@
+{
+  "skill_id": "local-skill-aa4ce205-6fa3-42b4-a0c8-e24678d1ca0c",
+  "revision": 2,
+  "installed": true,
+  "enabled": true,
+  "validation": {
+    "files": 10,
+    "bytes": 36000,
+    "json_and_relative_links": "pass",
+    "source": "~/OpenBot/Agents/agent-d533e99f-aa4f-4b1a-a8c8-34207345bb80/skill-packages/criativos-em-video-movimento-ganchos-angulos"
+  },
+  "full_study_complete": false
+}

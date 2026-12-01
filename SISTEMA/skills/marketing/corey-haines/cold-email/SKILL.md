@@ -1,5 +1,5 @@
 ---
-name: oracle-skill-996f014abe8405518f56
+name: cold-email
 description: Write B2B cold emails and follow-up sequences that get replies. Use when
   the user wants to write cold outreach emails, prospecting emails, cold email campaigns,
   sales development emails, or SDR emails. Also use when the user mentions "cold outreach,"
@@ -13,12 +13,11 @@ metadata:
   departamento: marketing
   especialista: corey-haines
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 # cold-email
 
 Especialista digital: Corey Haines — Marketing.
 
-Leia e aplique o [procedimento completo](../../../../recursos-skills/marketing/skills/cold-email/SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/marketing/skills/cold-email`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
+Leia e aplique o [procedimento completo](../../../../recursos-skills/marketing/skills/cold-email/UPSTREAM-SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/marketing/skills/cold-email`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
 
 [[SISTEMA/skills/marketing/corey-haines/indice|Especialista]] · [[SISTEMA/skills/marketing/indice|Departamento]]

@@ -1,0 +1,3686 @@
+[
+  {
+    "source_id": "CxyzQkfrJI5",
+    "title": "Julgamento externo e montagem de depoimentos",
+    "summary": "A abertura questiona o tempo dedicado a agradar outras pessoas por medo de julgamento, em prejuízo das próprias vontades. O restante reúne avaliações de terceiros sobre Davi, uma mensagem familiar e música, sem desenvolver um método de comunicação. Os elogios relatam impressões de profundidade e intensidade da experiência com ele. Esse material documenta apresentação pessoal e recepção de participantes, mas não deve fundamentar conceitos do autor a partir das falas alheias.",
+    "concepts": [
+      "autonomia",
+      "julgamento externo",
+      "depoimentos"
+    ],
+    "distinctions": [
+      "Elogios de terceiros não são explicações do método de Davi."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        12.12
+      ],
+      [
+        58,
+        121.62
+      ],
+      [
+        151.04,
+        180.82
+      ]
+    ],
+    "speaker_attribution": "Montagem de vozes; abertura não confirmada; depoentes e familiar não identificados.",
+    "transcription_caveats": [
+      "Repetição espúria provável entre 30 e 58 segundos; música excluída da síntese."
+    ],
+    "status": "partial_pending_audio_review",
+    "date": "2023-09-29",
+    "url": "https://www.instagram.com/soudaviribas/reel/CxyzQkfrJI5/"
+  },
+  {
+    "source_id": "CvS1qLpouTz",
+    "title": "Singularidade como diferenciação",
+    "summary": "O trecho contrapõe criação pessoal à repetição de fórmulas alheias. Sustenta que trajetória, emoções, valores e interpretação do mundo podem dar ao negócio uma expressão singular, refletida no posicionamento e na comunicação comercial. A ausência de concorrência aparece como formulação enfática dessa diferença, não como análise comprovada de estrutura de mercado. O foco está na origem pessoal da mensagem, sem apresentar um procedimento completo de construção.",
+    "concepts": [
+      "singularidade",
+      "valores",
+      "posicionamento"
+    ],
+    "distinctions": [
+      "Expressão pessoal versus repetição de modelos."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/CvS1qLpouTz/",
+    "date": "2023-07-29",
+    "timestamp_ranges": [
+      {
+        "label": "concorrência",
+        "start": 0.0,
+        "end": 7.96
+      },
+      {
+        "label": "princípios",
+        "start": 29.24,
+        "end": 40.64
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Termo sobre a esteira comercial aparece deformado."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "Db-vNyHOkFN",
+    "title": "Criatividade e pertencimento na economia da IA",
+    "summary": "Propõe que a automação do raciocínio comum valoriza síntese autoral, criatividade e ambientes de convivência intelectual. Trata comunidades presenciais ou pouco mediadas por algoritmos como espaço de pertencimento e valor econômico.",
+    "concepts": [
+      "IA",
+      "autoralidade",
+      "pertencimento"
+    ],
+    "distinctions": [
+      "Previsão do autor sobre economia criativa, sem comprovação independente."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi pelo contexto; sem diarização ou autenticação audiovisual.",
+    "transcription_caveats": "ASR contém palavras deformadas e referência imprecisa à revista; previsões preservadas como tese.",
+    "url": "https://www.instagram.com/soudaviribas/reel/Db-vNyHOkFN/",
+    "date": "2026-08-13",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 171.94,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "Db9ZkkNu0Bz",
+    "title": "Autoralidade como alternativa à massificação",
+    "summary": "O vídeo associa a produção automática de conteúdo superficial a uma analogia com a ficção de George Orwell. A partir dela, Davi apresenta uma leitura crítica das plataformas tecnológicas e defende que ler, escrever, pensar e criar por conta própria ganharão raridade e valor. Chama esse cenário de oportunidade para economias criativas baseadas em arte e intelectualidade. O argumento é apresentado como tese de um artigo próprio, seguido de convite para sua revista.",
+    "concepts": [
+      "autoralidade",
+      "intelectualidade",
+      "economia criativa"
+    ],
+    "distinctions": [
+      "A máquina citada pertence à ficção usada como analogia."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        45
+      ],
+      [
+        45,
+        105.4
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; interpretação de obra literária.",
+    "transcription_caveats": [
+      "Título editorial e chamada final têm erros; intenções de plataformas não foram verificadas."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-08-13",
+    "url": "https://www.instagram.com/soudaviribas/reel/Db9ZkkNu0Bz/"
+  },
+  {
+    "source_id": "Db6dO-4uzgO",
+    "title": "Síntese humana diante da IA",
+    "summary": "O apresentador especula sobre transformações econômicas associadas à inteligência artificial e apresenta a combinação pessoal de referências, experiências e interpretações como diferencial criativo. Propõe converter essa síntese em tese e posicionamento autorais para dar valor ao trabalho. As previsões de substituição humana e de um ciclo econômico futuro são enquadramentos do discurso promocional, sem comprovação no trecho; não devem entrar na base como fatos estabelecidos.",
+    "concepts": [
+      "síntese",
+      "autoralidade",
+      "visão de mundo"
+    ],
+    "claims": [
+      "Insubstituibilidade humana é defendida, não demonstrada."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/Db6dO-4uzgO/",
+    "date": "2026-08-11",
+    "timestamp_ranges": [
+      {
+        "label": "síntese",
+        "start": 136.22,
+        "end": 144.1
+      },
+      {
+        "label": "tese autoral",
+        "start": 185.7,
+        "end": 193.82
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Vocábulos sobre autoralidade têm erros pontuais."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "Db5p9b7ug7v",
+    "title": "Artistas e operários da criação",
+    "summary": "Contrapõe produção de volume terceirizada à IA ao uso da tecnologia para ampliar uma obra própria. Defende personalidade e repertório como critérios de criação, em oposição à dependência de formatos e incentivos algorítmicos.",
+    "concepts": [
+      "obra autoral",
+      "uso de IA",
+      "autonomia"
+    ],
+    "distinctions": [
+      "Eficiência de produção e autoria são dimensões distintas na sua classificação."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi pelo contexto; sem diarização ou autenticação audiovisual.",
+    "transcription_caveats": "ASR varia termos e nomes de ferramentas; alegações sobre treinamento e algoritmos não foram verificadas.",
+    "url": "https://www.instagram.com/soudaviribas/reel/Db5p9b7ug7v/",
+    "date": "2026-08-11",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 161.84,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "Db4EwrEuZi_",
+    "title": "Personalidade como ativo autoral",
+    "summary": "O argumento usa raridade e escassez para apresentar personalidade, repertório, biografia e visão de mundo como ativos de diferenciação. Davi sugere tornar esses elementos visíveis em marcas, projetos ou obras, em vez de escondê-los sob fórmulas de mercado. Vincula essa expressão à possibilidade de obter recursos e reconhecimento. Ressalva que o tempo possui outra condição, pois não pode ser multiplicado, e termina convidando para um encontro de construção de posicionamento.",
+    "concepts": [
+      "personalidade",
+      "escassez",
+      "expressão autoral"
+    ],
+    "distinctions": [
+      "Singularidade expressável versus tempo que não pode ser multiplicado."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        91.1
+      ],
+      [
+        91.1,
+        137.4
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; pergunta de transição encenada.",
+    "transcription_caveats": [
+      "Analogia econômica e promessa de valor não constituem comprovação financeira."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-08-10",
+    "url": "https://www.instagram.com/soudaviribas/reel/Db4EwrEuZi_/"
+  },
+  {
+    "source_id": "Dbq9SglO8tb",
+    "title": "Imitação como exercício de repertório",
+    "summary": "Apresenta um exercício de estudo de conteúdos admirados: selecionar exemplos, transcrevê-los, reescrever à mão, ler, compreender e examinar as escolhas de linguagem. Depois, recomenda reconstruir a ideia com referências e expressão próprias. A distinção é entre internalizar recursos para aprender e publicar uma reformulação superficial do original. A referência a um autor clássico funciona como justificativa apresentada no vídeo, sem verificação independente da obra citada.",
+    "concepts": [
+      "repertório",
+      "critério qualitativo",
+      "expressão autoral"
+    ],
+    "distinctions": [
+      "Aprendizagem por imitação versus cópia publicada."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/Dbq9SglO8tb/",
+    "date": "2026-08-05",
+    "timestamp_ranges": [
+      {
+        "label": "Quintiliano",
+        "start": 19.28,
+        "end": 28.52
+      },
+      {
+        "label": "remodelar",
+        "start": 121.98,
+        "end": 129.5
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nome clássico e palavras isoladas podem conter erros."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "Dbog5Kque32",
+    "title": "Contradições como assinatura pessoal",
+    "summary": "Defende assumir gostos e opiniões aparentemente incompatíveis para tornar o posicionamento mais singular. Associa surpresa e contraste à atenção e critica a coerência artificial produzida por moldes prontos.",
+    "concepts": [
+      "contradição",
+      "singularidade",
+      "atenção"
+    ],
+    "distinctions": [
+      "Contradições pessoais assumidas são diferenciadas da padronização do personagem."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi pelo contexto; sem diarização ou autenticação audiovisual.",
+    "transcription_caveats": "ASR deforma alguns termos; explicação sobre previsão mental é uma alegação da fala.",
+    "url": "https://www.instagram.com/soudaviribas/reel/Dbog5Kque32/",
+    "date": "2026-08-04",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 118.60000000000001,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DbnsgJ0uuHN",
+    "title": "Espontaneidade exige técnica internalizada",
+    "summary": "O vídeo critica a promessa de crescimento por publicar grandes volumes sem preparo. Davi argumenta que comunicadores aparentemente espontâneos já desenvolveram escrita, articulação de repertório, estruturas e estilo autoral ao longo de anos. Apresenta a ocultação da técnica como resultado de domínio, não de ausência de método. Para quem ainda não tem essa base, multiplicar publicações apenas multiplicaria conteúdos ignorados. Recomenda desenvolver comunicação antes de seguir modismos de volume e oferece um encontro formativo.",
+    "concepts": [
+      "técnica",
+      "espontaneidade",
+      "estilo"
+    ],
+    "distinctions": [
+      "Aparência de improviso não demonstra ausência de técnica."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        104
+      ],
+      [
+        133.9,
+        149
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi.",
+    "transcription_caveats": [
+      "Termo histórico transcrito de modo incerto; atribuição renascentista não verificada."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-08-04",
+    "url": "https://www.instagram.com/soudaviribas/reel/DbnsgJ0uuHN/"
+  },
+  {
+    "source_id": "Dbltx00uq_j",
+    "title": "Do acontecimento à tese autoral",
+    "summary": "Descreve uma passagem do acontecimento em destaque ao conteúdo autoral: relacionar o fato a um assunto dominado, escolher uma perspectiva própria e fundamentá-la com repertório e valores. O objetivo declarado é participar de conversas relevantes sem repetir interpretações padronizadas. Distingue uma tese sustentada por referências e convicções de uma associação genérica entre notícia e nicho. O trecho apresenta o esquema, sem comparação mensurada entre resultados.",
+    "concepts": [
+      "gatilho",
+      "repertório",
+      "tese"
+    ],
+    "distinctions": [
+      "Ângulo fundamentado versus associação genérica."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/Dbltx00uq_j/",
+    "date": "2026-08-03",
+    "timestamp_ranges": [
+      {
+        "label": "gatilho",
+        "start": 75.4,
+        "end": 85.64
+      },
+      {
+        "label": "convicções",
+        "start": 92.72,
+        "end": 108.64
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nomes de ferramentas aparecem foneticamente deformados."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DblW0D7Of7T",
+    "title": "Repertório em T",
+    "summary": "Apresenta um repertório com interesses amplos e uma especialidade aprofundada. A criatividade surgiria do cruzamento entre essas dimensões. Usa uma pauta hipotética que relaciona urbanismo e emagrecimento para ilustrar a conexão entre assuntos.",
+    "concepts": [
+      "vastidão",
+      "profundidade",
+      "repertório"
+    ],
+    "distinctions": [
+      "O exemplo de medicina e arquitetura é hipotético, não um caso comprovado."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi pelo contexto; sem diarização ou autenticação audiovisual.",
+    "transcription_caveats": "ASR deforma palavras e nomes; o desenho visual do framework não foi inspecionado.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DblW0D7Of7T/",
+    "date": "2026-08-03",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 174.68,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DbazrsKOnut",
+    "title": "Conteúdo genérico como oportunidade de contraste",
+    "summary": "Davi afirma perceber mais superficialidade e semelhança nos conteúdos após a adoção ampla de inteligência artificial. Reinterpreta esse diagnóstico como oportunidade para quem possui vocabulário, repertório e ideias próprias, pois o contraste ficaria mais evidente. A saída proposta é articular história e referências numa comunicação singular, atraindo pessoas alinhadas. O trecho não detalha um exercício nem comprova resultados de crescimento; funciona como argumento de convite para um encontro sobre posicionamento autoral.",
+    "concepts": [
+      "saturação",
+      "contraste",
+      "repertório"
+    ],
+    "claims": [
+      "A homogeneidade percebida aumenta o contraste de uma comunicação própria."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        64
+      ],
+      [
+        64,
+        96.5
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi.",
+    "transcription_caveats": [
+      "Diagnóstico de mercado e promessas de resultado são opiniões promocionais."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-30",
+    "url": "https://www.instagram.com/soudaviribas/reel/DbazrsKOnut/"
+  },
+  {
+    "source_id": "DbZbHiqOMc4",
+    "title": "Posicionamento fora das fórmulas",
+    "summary": "Questiona a adaptação automática às fórmulas do mercado e associa diferenciação à articulação entre repertório, visão de mundo, identidade e expressão. Apresenta o excesso de conteúdo semelhante como oportunidade para uma linguagem particular. Os exemplos históricos de artistas ilustram a defesa de autoria, sem comprovar uma regra geral de sucesso. A proposta é desenvolver critérios próprios de comunicação, acompanhada de convite comercial para aprender ferramentas práticas.",
+    "concepts": [
+      "repertório",
+      "identidade",
+      "expressão"
+    ],
+    "distinctions": [
+      "Critério próprio versus submissão a fórmulas."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DbZbHiqOMc4/",
+    "date": "2026-07-30",
+    "timestamp_ranges": [
+      {
+        "label": "repertório",
+        "start": 145.84,
+        "end": 155.94
+      },
+      {
+        "label": "expressão",
+        "start": 145.84,
+        "end": 155.94
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "A fala sobre artistas contém palavras deformadas."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DbZFtBaOfod",
+    "title": "Mercado, nichos e posição autoral",
+    "summary": "Distingue mercado, nichos de interesse e posicionamento. Argumenta que uma pessoa pode alcançar vários nichos com linguagem, estética e perspectiva próprias. Critica tanto reduzir a pessoa a um nicho quanto copiar padrões de concorrentes.",
+    "concepts": [
+      "mercado",
+      "nichos",
+      "posicionamento"
+    ],
+    "distinctions": [
+      "Nicho descreve públicos; posicionamento descreve a referência construída para eles."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi pelo contexto; sem diarização ou autenticação audiovisual.",
+    "transcription_caveats": "ASR apresenta termos deformados; redução de concorrência é efeito alegado pelo autor.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DbZFtBaOfod/",
+    "date": "2026-07-29",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 171.57999999999998,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DbY5YIGOyEQ",
+    "title": "Três componentes da autoralidade",
+    "summary": "Davi argumenta que acumular informações não basta para diferenciar uma marca. O repertório precisa ser organizado por uma visão de mundo, apoiada em valores e convicções, e ganhar identidade de expressão. Essa visão permite formular teses sobre problemas do público; a narrativa as comunica por meios visuais, verbais e comportamentais. A autoralidade aparece como articulação desses componentes, contraposta à exibição de conhecimento desconectado de uma finalidade ou posição reconhecível.",
+    "concepts": [
+      "repertório",
+      "visão de mundo",
+      "expressão"
+    ],
+    "distinctions": [
+      "Acúmulo de informação versus repertório organizado para defender uma tese."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        57
+      ],
+      [
+        57,
+        119.52
+      ],
+      [
+        119.52,
+        147.68
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi.",
+    "transcription_caveats": [
+      "Estruturas citadas são enumerações da fala; exercícios anunciados não aparecem."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-29",
+    "url": "https://www.instagram.com/soudaviribas/reel/DbY5YIGOyEQ/"
+  },
+  {
+    "source_id": "DbYKQJBuNiq",
+    "title": "Vocabulário como moldura de valor",
+    "summary": "Relaciona vocabulário à maneira como o público interpreta problemas e compara soluções. Recomenda identificar dificuldades do cliente e nomeá-las conforme a perspectiva e a metodologia próprias. Relata uma mudança pessoal de preços e faz referências a estudos de linguagem para sustentar o argumento. O exercício de nomeação está documentado; o vínculo causal entre trocar palavras, vender mais e eliminar comparações permanece uma alegação do apresentador.",
+    "concepts": [
+      "vocabulário autoral",
+      "percepção de valor"
+    ],
+    "distinctions": [
+      "Nomeação própria versus categorias do concorrente."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DbYKQJBuNiq/",
+    "date": "2026-07-29",
+    "timestamp_ranges": [
+      {
+        "label": "renomeia",
+        "start": 117.64,
+        "end": 124.9
+      },
+      {
+        "label": "significados",
+        "start": 104.08,
+        "end": 108.72
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nomes de linguistas estão imprecisos no ASR."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DbWefU1upoC",
+    "title": "Produto como acesso a uma identidade",
+    "summary": "Aplica o desejo mimético à comunicação comercial: um modelo tornaria o objeto desejável por representar acesso a uma identidade. Usa vestuário associado à Faria Lima como exemplo e contrapõe desejo a comparações de atributos.",
+    "concepts": [
+      "desejo mimético",
+      "modelo",
+      "identidade"
+    ],
+    "distinctions": [
+      "A referência a Girard é uma atribuição na fala de Davi, sem conferência da obra."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi pelo contexto; sem diarização ou autenticação audiovisual.",
+    "transcription_caveats": "ASR distorce autor e título citado; não reconstruí dados bibliográficos a partir dessas lacunas.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DbWefU1upoC/",
+    "date": "2026-07-28",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 163.5,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DbV0kl9OUO4",
+    "title": "Princípios antes de receitas de mercado",
+    "summary": "O vídeo questiona a transferência automática do caminho de um mentor para circunstâncias diferentes. Davi usa a culinária como analogia: bons ingredientes e entendimento de princípios permitem elaborar uma receita própria, enquanto copiar passos não assegura o mesmo resultado. Relaciona essa ideia à análise de cenário e à articulação pessoal do repertório. Defende compreender bases de diferentes áreas para construir uma trajetória autoral, encerrando com convite para um encontro sobre esses fundamentos.",
+    "concepts": [
+      "princípios",
+      "circunstâncias",
+      "análise de cenário"
+    ],
+    "distinctions": [
+      "Entender premissas para adaptar escolhas versus reproduzir passos alheios."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        87
+      ],
+      [
+        87,
+        150.9
+      ],
+      [
+        169,
+        198.9
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; mentor e receita são analogias.",
+    "transcription_caveats": [
+      "Generalizações sobre referências de mercado são retóricas; detalhes finais corrompidos."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-28",
+    "url": "https://www.instagram.com/soudaviribas/reel/DbV0kl9OUO4/"
+  },
+  {
+    "source_id": "DbUExxNO0bR",
+    "title": "Clareza sem superficialidade",
+    "summary": "Distingue tornar uma mensagem compreensível de reduzir seu conteúdo intelectual. Defende converter repertório profundo em ferramentas úteis, mantendo uma forma de expressão própria em vez de reproduzir o vocabulário do mercado. A crítica ao conteúdo genérico apoia sua oferta de construção de marca autoral. A fala sugere uma direção de comunicação, mas não fornece critérios operacionais suficientes para medir clareza ou demonstrar superioridade comercial.",
+    "concepts": [
+      "clareza",
+      "profundidade",
+      "autoralidade"
+    ],
+    "distinctions": [
+      "Tradução acessível versus empobrecimento do conteúdo."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DbUExxNO0bR/",
+    "date": "2026-07-27",
+    "timestamp_ranges": [
+      {
+        "label": "profundidade",
+        "start": 161.16,
+        "end": 170.24
+      },
+      {
+        "label": "ferramentas aplicáveis",
+        "start": 156.56,
+        "end": 165.2
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Expressões sobre diferenciação têm erros pontuais."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DbGvB6BOWod",
+    "title": "Personagem antes da oferta",
+    "summary": "Defende apresentar atributos marcantes de personalidade antes de concentrar a comunicação no produto. Relaciona construção de personagem e interesse comercial. A pesquisa com sua base e o trabalho editorial mencionados são relatos próprios.",
+    "concepts": [
+      "personagem",
+      "personalidade",
+      "oferta"
+    ],
+    "distinctions": [
+      "Os números da pesquisa com seguidores não foram auditados."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi pelo contexto; sem diarização ou autenticação audiovisual.",
+    "transcription_caveats": "ASR varia grafia de nomes; não há acesso ao questionário ou à pesquisa editorial citados.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DbGvB6BOWod/",
+    "date": "2026-07-22",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 95.64,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DbGZRwBujtB",
+    "title": "Personagem estratégico fiel aos valores",
+    "summary": "Davi distingue ser interessante na intimidade de conseguir transmitir essas qualidades nas redes. Define personagem estratégico como organização de signos, caracterizações e comportamentos que expressam virtudes, sem fingir uma identidade falsa. Trata a comunicação digital como teatro social no qual a verdade precisa ser apresentada intencionalmente. A conexão dependeria da coerência entre crenças declaradas, ações e comportamento público. O vídeo anuncia uma aula para identificar o cenário e construir esse personagem.",
+    "concepts": [
+      "personagem estratégico",
+      "virtudes",
+      "coerência"
+    ],
+    "distinctions": [
+      "Representar intencionalmente qualidades reais versus fingir ser outra pessoa."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        58.14
+      ],
+      [
+        58.14,
+        121
+      ],
+      [
+        137,
+        151
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi.",
+    "transcription_caveats": [
+      "Diagnóstico do público e promessa comercial não foram comprovados."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-22",
+    "url": "https://www.instagram.com/soudaviribas/reel/DbGZRwBujtB/"
+  },
+  {
+    "source_id": "DbEu0ohOkks",
+    "title": "Seis elementos do personagem público",
+    "summary": "Adapta a construção dramatúrgica de personagens à marca pessoal. Organiza seis elementos: valores, desejo e necessidade, origem, apresentação intencional, signos e ações públicas. A coerência entre experiência, convicções e comportamento sustentaria a confiança e o acompanhamento da trajetória. A contagem é corrigida durante a própria fala; desejo e necessidade pertencem ao mesmo elemento. Não se deve interpretar a metáfora teatral como autorização automática para inventar uma biografia.",
+    "concepts": [
+      "valores",
+      "desejo e necessidade",
+      "origem",
+      "máscara",
+      "signos",
+      "linha de ação"
+    ],
+    "distinctions": [
+      "Desejo externo, necessidade interna; imagem confrontada com ações."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DbEu0ohOkks/",
+    "date": "2026-07-22",
+    "timestamp_ranges": [
+      {
+        "label": "núcleo de valores",
+        "start": 15.0,
+        "end": 20.92
+      },
+      {
+        "label": "linha de ação",
+        "start": 94.14,
+        "end": 100.66
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Termo sobre a origem aparece foneticamente impreciso."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DbEchcmutO1",
+    "title": "Desejo público e coerência do personagem",
+    "summary": "Adapta desejo e necessidade da dramaturgia a três componentes: objetivo público, crença falsa e nova verdade acompanhada de ação. Usa uma negociação de preço hipotética para associar coerência entre valores e comportamento à autoridade.",
+    "concepts": [
+      "querer público",
+      "crença falsa",
+      "coerência"
+    ],
+    "distinctions": [
+      "A cena de desconto é ilustração, não resultado comercial observado."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi pelo contexto; sem diarização ou autenticação audiovisual.",
+    "transcription_caveats": "ASR torna ambígua uma frase do exemplo de preço; preservei apenas a estrutura claramente recuperada.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DbEchcmutO1/",
+    "date": "2026-07-21",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 157.36,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DbECtbaOsQk",
+    "title": "Quatro elementos do teatro social",
+    "summary": "O posicionamento digital é apresentado por Davi como teatro composto de cena, personagem, conflito e plateia. A cena corresponde ao ambiente de disputa; o personagem reúne marca, estética, voz e promessa. Os conflitos exigem escolhas e ações observáveis, pelas quais a audiência avalia coerência e decide quem merece protagonismo. A máscara cria uma impressão inicial, mas a confiança dependeria das ações consistentes com ela. O esquema serve de apresentação para uma aula posterior.",
+    "concepts": [
+      "cena",
+      "personagem",
+      "conflito",
+      "plateia"
+    ],
+    "distinctions": [
+      "Impressão inicial produzida pela máscara versus confiança sustentada por ações."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        43
+      ],
+      [
+        43,
+        62
+      ],
+      [
+        62,
+        111
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; teatro é modelo analógico.",
+    "transcription_caveats": [
+      "Frase sobre ruído está corrompida; não foi reconstruída."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-21",
+    "url": "https://www.instagram.com/soudaviribas/reel/DbECtbaOsQk/"
+  },
+  {
+    "source_id": "DbB_dRRuPBC",
+    "title": "Caracterização por voz, vocabulário e antagonista",
+    "summary": "Usa a cena teatral como analogia para explicar contraste no posicionamento. Afirma que repetir a estética e a linguagem de uma referência pode reforçar a autoridade dela em vez da própria. Propõe caracterização por atitude comunicativa, vocabulário particular e antagonista que esclareça a posição defendida. O material anuncia ferramentas de uma aula; a afirmação de que contraste determina atenção é apresentada como princípio, sem teste no trecho.",
+    "concepts": [
+      "tom de voz",
+      "vocabulário proprietário",
+      "antagonista"
+    ],
+    "distinctions": [
+      "Contraste próprio versus reprodução estética de referência."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DbB_dRRuPBC/",
+    "date": "2026-07-20",
+    "timestamp_ranges": [
+      {
+        "label": "tom de voz",
+        "start": 52.08,
+        "end": 61.44
+      },
+      {
+        "label": "antagonista",
+        "start": 76.64,
+        "end": 86.92
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Expressões isoladas sobre jargões e inimigo estão imprecisas."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DbBnf4busr7",
+    "title": "O trabalho fora do palco",
+    "summary": "Contrasta imagem pública e conflitos privados de quem sustenta um personagem. Defende avaliar os custos do protagonismo e manter coerência entre identidade, valores e ação. A autoimagem aparece como explicação para respostas distintas a críticas e elogios.",
+    "concepts": [
+      "autoimagem",
+      "personagem",
+      "consistência"
+    ],
+    "distinctions": [
+      "Camarim e palco são metáforas; explicações psicológicas não foram verificadas."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi pelo contexto; sem diarização ou autenticação audiovisual.",
+    "transcription_caveats": "ASR contém palavras deformadas; não inferir diagnóstico clínico a partir da exposição.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DbBnf4busr7/",
+    "date": "2026-07-20",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 156.48,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DbBM2MIukK7",
+    "title": "Autoria da máscara e percepção pública",
+    "summary": "Davi defende que toda interação envolve papéis, inclusive o discurso que rejeita personagens. Por isso, propõe construir intencionalmente uma representação pública, em vez de deixar sua interpretação inteiramente ao mercado. A máscara seria um contorno estratégico para expressar quem a pessoa é, não uma mentira. Competência privada e percepção pública são tratadas como dimensões diferentes; a coerência do personagem sustentaria seu reconhecimento. A fala termina anunciando uma aula sobre essa construção.",
+    "concepts": [
+      "máscara",
+      "percepção",
+      "coerência"
+    ],
+    "distinctions": [
+      "Ser autor da representação pública versus deixá-la às interpretações alheias."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        44
+      ],
+      [
+        44,
+        113
+      ],
+      [
+        113,
+        125.24
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; referência literária atribuída a Oscar Wilde.",
+    "transcription_caveats": [
+      "Atribuição literária não verificada; chamada final tem erros lexicais."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-20",
+    "url": "https://www.instagram.com/soudaviribas/reel/DbBM2MIukK7/"
+  },
+  {
+    "source_id": "Da5e5WsRGNK",
+    "title": "Texto repetitivo sem tese recuperável",
+    "summary": "O arquivo apresenta repetição extensa de uma palavra e algumas frases genéricas sobre fazer algo. Esse resultado não permite identificar com segurança o argumento, a estrutura ou mesmo a continuidade real da fala original. Não foi extraída uma tese de marketing nem reconstruído conteúdo a partir da legenda da publicação. O item permanece no inventário como fonte lida, mas inadequada para sustentar conhecimento sem revisão posterior.",
+    "concepts": [],
+    "claims": [],
+    "analysis_status": "unreliable_asr_no_knowledge_extraction",
+    "url": "https://www.instagram.com/soudaviribas/reel/Da5e5WsRGNK/",
+    "date": "2026-07-17",
+    "timestamp_ranges": [
+      {
+        "label": "Texto integral duvidoso",
+        "start": 0,
+        "end": 37.0
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Repetição patológica indica falha provável do ASR; flags automáticas vazias."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "Da3IsD6OVzY",
+    "title": "Revista como atualização do livro",
+    "summary": "Anuncia uma edição sobre movimentos culturais e a apresenta como atualização prática do livro de marketing ideológico. O trecho informa uma relação editorial declarada, mas não expõe os frameworks prometidos.",
+    "concepts": [
+      "atualização editorial",
+      "movimentos"
+    ],
+    "distinctions": [
+      "Anúncio de conteúdo não equivale ao conteúdo integral da edição."
+    ],
+    "speaker_attribution": "Apresentador provavelmente Davi pelo contexto autobiográfico; sem autenticação audiovisual.",
+    "transcription_caveats": "ASR deforma título e marca; Reel majoritariamente promocional, sem método detalhado.",
+    "url": "https://www.instagram.com/soudaviribas/reel/Da3IsD6OVzY/",
+    "date": "2026-07-16",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 71.64,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "Da0_j3luT27",
+    "title": "Sistema de crenças como critério de escolha",
+    "summary": "Davi argumenta que a abundância de informação reduz a capacidade de diferenciar alguém apenas pelo conteúdo que ensina. Apresenta confiança e alinhamento de valores como critérios de escolha, associados a um sistema de crenças reconhecível. Recomenda esclarecer e comunicar essa posição, mesmo desagradando pessoas incompatíveis, em vez de tentar agradar a todos. O posicionamento é definido como ocupação intencional de uma posição ideológica, capaz de reunir uma comunidade e orientar a preferência.",
+    "concepts": [
+      "crenças",
+      "confiança",
+      "alinhamento"
+    ],
+    "claims": [
+      "Uma posição clara permite que pessoas alinhadas a usem como critério de escolha."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        45.44
+      ],
+      [
+        45.44,
+        125
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; pergunta final encenada.",
+    "transcription_caveats": [
+      "Comparações comerciais e formação de confiança são teses do locutor."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-15",
+    "url": "https://www.instagram.com/soudaviribas/reel/Da0_j3luT27/"
+  },
+  {
+    "source_id": "Da0h62uuqjw",
+    "url": "https://www.instagram.com/soudaviribas/reel/Da0h62uuqjw/",
+    "title": "Audiência como ativo de atenção",
+    "date": "2026-07-15",
+    "summary": "Apresenta uma interpretação econômica das plataformas em que o usuário fornece dados e atenção negociável. Relaciona pertencimento, retenção e disputa de narrativas dentro de grupos culturais. O movimento de marca seria uma forma de fortalecer essa identificação e converter atenção em vendas. O trecho anuncia quatro etapas, mas não as explica; suas afirmações sobre funcionamento dos algoritmos e domínio de bolhas permanecem teses do apresentador.",
+    "concepts": [
+      "sujeito moeda",
+      "pertencimento",
+      "atenção"
+    ],
+    "claims": [
+      "Quatro etapas são anunciadas, sem conteúdo detalhado."
+    ],
+    "timestamp_ranges": [
+      {
+        "label": "sujeito moeda",
+        "start": 23.08,
+        "end": 30.5
+      },
+      {
+        "label": "guerra",
+        "start": 64.2,
+        "end": 75.48
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nomes de publicação exigem conferência."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "Da0F1gVOVZv",
+    "title": "Antagonismo diagnosticado e coesão",
+    "summary": "Apresenta o inimigo comum como elemento de identificação, seleção de audiência e coesão. Defende diagnosticar obstáculos reais do público, sem inventar antagonistas. A abertura política provocativa é expressamente retirada do sentido literal pelo próprio locutor.",
+    "concepts": [
+      "inimigo comum",
+      "coesão",
+      "diagnóstico"
+    ],
+    "distinctions": [
+      "Provocação inicial declarada não literal; não registrar os ataques como crenças do autor."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; inclui enunciados hipotéticos explicitamente negados.",
+    "transcription_caveats": "ASR local sem revisão; generalizações sobre engajamento e história não verificadas.",
+    "url": "https://www.instagram.com/soudaviribas/reel/Da0F1gVOVZv/",
+    "date": "2026-07-15",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 159.82,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "Dax6x6wOJht",
+    "title": "Diferenciação pela profundidade do diagnóstico",
+    "summary": "Davi contrapõe competir por soluções simplificadas a formular diagnósticos mais profundos sobre problemas do público. Recomenda nomear tensões, oferecer vocabulário para percepções ainda difusas e identificar um inimigo claro. A diferenciação viria da perspectiva sobre o problema, não apenas de apresentar outra solução fácil. Essa leitura conduz ao papel de líder de movimento, além dos papéis de professor ou especialista. O vídeo promove um encontro, sem desenvolver um caso completo nesse trecho.",
+    "concepts": [
+      "diagnóstico",
+      "vocabulário",
+      "movimento"
+    ],
+    "distinctions": [
+      "Disputar simplicidade de solução versus aprofundar a compreensão do problema."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        64.46
+      ],
+      [
+        64.46,
+        159.24
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi.",
+    "transcription_caveats": [
+      "Caracterizações depreciativas do mercado são retórica; há pequenos erros de palavras."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-14",
+    "url": "https://www.instagram.com/soudaviribas/reel/Dax6x6wOJht/"
+  },
+  {
+    "source_id": "DaxfgVyup-7",
+    "title": "Repetição de histórias, práticas e regras",
+    "summary": "Relaciona repetição consistente à identificação com uma comunidade e organiza o que repetir em mito, rito e doutrina. Histórias sustentariam princípios e valores, enquanto práticas expressariam e reforçariam o vínculo dos participantes. A tese aproxima continuidade simbólica e retenção de audiência. O trecho também faz afirmações abrangentes sobre riqueza e algoritmos, que permanecem justificativas do apresentador, sem evidência suficiente para tratá-las como descrição técnica das plataformas.",
+    "concepts": [
+      "mito",
+      "rito",
+      "doutrina",
+      "pertencimento"
+    ],
+    "distinctions": [
+      "Repetição estruturada versus repetição indiscriminada."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DaxfgVyup-7/",
+    "date": "2026-07-14",
+    "timestamp_ranges": [
+      {
+        "label": "mito",
+        "start": 89.78,
+        "end": 94.78
+      },
+      {
+        "label": "hábitos",
+        "start": 112.02,
+        "end": 127.02
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Palavras isoladas do convite final estão deformadas."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DavXmhQu2Rj",
+    "title": "Bolhas de interesse e força narrativa",
+    "summary": "Usa bolhas e tintas como metáforas da disputa por atenção. Associa força narrativa à jornada em que o público se reconhece, à leitura das tensões atuais e à conexão com interesses de novos públicos.",
+    "concepts": [
+      "bolhas de interesse",
+      "narrativa",
+      "espírito do tempo"
+    ],
+    "distinctions": [
+      "A descrição do algoritmo é uma explicação do autor, não documentação técnica da plataforma."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi pelo contexto; sem diarização ou revisão audiovisual.",
+    "transcription_caveats": "ASR deforma um nome estrangeiro e torna incerto o rótulo do terceiro requisito; não o reconstruí.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DavXmhQu2Rj/",
+    "date": "2026-07-13",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 137,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "Dau-iQGuPEu",
+    "title": "Público como herói e marca como guia",
+    "summary": "O vídeo organiza a narrativa comercial colocando o público como herói e a marca como guia. O herói deseja avançar, mas enfrenta um problema atribuído a um inimigo externo. O guia oferece um veículo, como método ou produto, e a comunidade fornece aliados. A promessa corresponde à transformação individual e a causa à consequência coletiva dessa transformação. Davi defende manter essa estrutura coerente nas camadas do conteúdo, encerrando com oferta de formação sobre movimentos.",
+    "concepts": [
+      "herói",
+      "guia",
+      "veículo",
+      "aliados"
+    ],
+    "distinctions": [
+      "Promessa é transformação individual; causa é transformação coletiva."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        38.36
+      ],
+      [
+        38.36,
+        90.44
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; filme e herói são analogias.",
+    "transcription_caveats": [
+      "Universalidade da estrutura e promessa de crescimento não foram verificadas."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-13",
+    "url": "https://www.instagram.com/soudaviribas/reel/Dau-iQGuPEu/"
+  },
+  {
+    "source_id": "Daki-6tuKtK",
+    "title": "Anúncio de pesquisa sobre venda brasileira",
+    "summary": "Apresenta uma publicação sobre hábitos de compra no Brasil e anuncia um encontro de exposição de ferramentas comerciais. A hipótese promovida é que relações e formação cultural influenciam a forma de vender, com menção a um caso empresarial. Entretanto, o trecho não desenvolve os exercícios nem os argumentos da pesquisa. Deve ser classificado como apresentação de material, sem atribuir ao vídeo conteúdo integral da publicação anunciada.",
+    "concepts": [
+      "antropologia comercial",
+      "venda relacional"
+    ],
+    "claims": [
+      "Ferramentas e estudo de caso são anunciados, não expostos."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/Daki-6tuKtK/",
+    "date": "2026-07-09",
+    "timestamp_ranges": [
+      {
+        "label": "antropologia",
+        "start": 7.04,
+        "end": 15.52
+      },
+      {
+        "label": "natura",
+        "start": 55.88,
+        "end": 65.48
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nome da publicação não foi conferido no áudio."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DajTAJcucT0",
+    "title": "Confiança antes da justificativa de preço",
+    "summary": "Defende que postura, convicção e comunicação não verbal influenciam a confiança do comprador brasileiro. Contrapõe posicionar-se como solução desejada à defesa excessivamente racional do preço e apresenta isso como parte de uma leitura cultural do consumo.",
+    "concepts": [
+      "confiança",
+      "preço",
+      "contexto cultural"
+    ],
+    "distinctions": [
+      "Generalização cultural do autor, sem demonstração de que se aplica a todo brasileiro."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi pelo contexto; sem revisão audiovisual.",
+    "transcription_caveats": "ASR contém expressões deformadas; pesquisa e superioridade de conversão mencionadas não foram auditadas.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DajTAJcucT0/",
+    "date": "2026-07-09",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 169.94,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "Dai6F6SOGeZ",
+    "title": "Vergonha de vender e contexto cultural",
+    "summary": "Davi questiona explicar bloqueios de venda apenas por crenças individuais. Propõe uma leitura sociocultural do medo de incomodar no Brasil, associando-o à formação colonial e aos vínculos afetivos. Contrapõe uma venda baseada em hospitalidade e amizade à importação de métodos diretos e processuais de outra cultura. Defende adaptar a prática comercial ao contexto brasileiro, sem negar a importância do autoconhecimento, e anuncia uma formação sobre sua interpretação da antropologia comercial.",
+    "concepts": [
+      "contexto cultural",
+      "vínculo",
+      "venda"
+    ],
+    "distinctions": [
+      "Bloqueio individual versus condicionantes socioculturais da prática comercial."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        38.48
+      ],
+      [
+        38.48,
+        132.38
+      ],
+      [
+        132.38,
+        147
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi.",
+    "transcription_caveats": [
+      "Explicações históricas e psicológicas são hipóteses do locutor, sem comprovação apresentada."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-08",
+    "url": "https://www.instagram.com/soudaviribas/reel/Dai6F6SOGeZ/"
+  },
+  {
+    "source_id": "DaibPziODnF",
+    "title": "Perguntas e leitura contextual na venda",
+    "summary": "Contrasta comunicação literal e contextual para defender perguntas que esclareçam experiências, expectativas, riscos e alternativas consideradas pelo cliente. Sugere observar recorrências e desvios na conversa e relacionar a oferta a uma inconsistência percebida entre intenção e prática. A referência cultural é usada como enquadramento do método, não como diagnóstico confiável de motivos ocultos. O texto disponível permite identificar o roteiro geral, mas contém erros na denominação das perguntas.",
+    "concepts": [
+      "alto contexto",
+      "subtexto",
+      "perguntas diagnósticas"
+    ],
+    "distinctions": [
+      "Informação explícita versus contexto interpretado."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DaibPziODnF/",
+    "date": "2026-07-08",
+    "timestamp_ranges": [
+      {
+        "label": "baixo contexto",
+        "start": 13.22,
+        "end": 23.04
+      },
+      {
+        "label": "falha lógica",
+        "start": 133.48,
+        "end": 139.92
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "ASR alterna autocontexto e alto contexto; normalização contextual."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DaiCfg8OgWN",
+    "title": "Vendas relacionais e confiança no Brasil",
+    "summary": "Associa confiança comercial a vínculos pessoais, indicação, reciprocidade e hospitalidade. Propõe uma genealogia da rejeição ao vendedor e cita uma pesquisa de confiança social. Essas explicações são apresentadas como sua antropologia comercial do Brasil.",
+    "concepts": [
+      "venda relacional",
+      "reciprocidade",
+      "confiança"
+    ],
+    "distinctions": [
+      "Origem histórica e estatística citadas são alegações da fala, sem verificação independente."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; repetição final não atribuída como discurso intencional.",
+    "transcription_caveats": "Sufixo longo repetindo 'polar' após o CTA parece artefato de ASR e foi excluído da síntese.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DaiCfg8OgWN/",
+    "date": "2026-07-08",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 168.04,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DagTloUuLN2",
+    "title": "Convencimento racional e sedução relacional",
+    "summary": "Davi contrapõe a venda entendida como disputa lógica à construção indireta de desejo e vínculo. Defende que, no Brasil, informalidade e proximidade favoreceriam a confiança, enquanto processos frios poderiam parecer agressivos. Propõe conduzir o subtexto por perguntas e pelas palavras do comprador, para que ele formule a conclusão. Enumera inversão de polaridade, perguntas de alto contexto e abordagem indireta, mas não demonstra essas técnicas. Uma analogia sexual introduz o argumento.",
+    "concepts": [
+      "alto contexto",
+      "abordagem indireta",
+      "polaridade"
+    ],
+    "distinctions": [
+      "Disputa de argumentos versus condução relacional do desejo."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        65.48
+      ],
+      [
+        65.48,
+        140
+      ],
+      [
+        140,
+        151.1
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; vendedor e interação amorosa são exemplos encenados.",
+    "transcription_caveats": [
+      "Generalizações culturais e afirmações neurais não verificadas; técnicas apenas enumeradas."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-07",
+    "url": "https://www.instagram.com/soudaviribas/reel/DagTloUuLN2/"
+  },
+  {
+    "source_id": "Dafs0rTOY_x",
+    "title": "Confiança pessoal e vínculo comercial",
+    "summary": "Usa fé no sentido de confiança depositada em pessoas, distinguindo esse uso de crença religiosa. Relaciona hospitalidade, proximidade e reciprocidade à interpretação de uma forma brasileira de comprar. Contrapõe relações pessoais a garantias institucionais e menciona uma distinção sociológica entre pessoa e indivíduo. O trecho fornece uma tese cultural aplicada à venda, sem demonstrar que todos os compradores brasileiros seguem esse padrão ou verificar as referências citadas.",
+    "concepts": [
+      "confiança pessoal",
+      "hospitalidade",
+      "reciprocidade"
+    ],
+    "distinctions": [
+      "Fé como confiança; pessoa versus indivíduo."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/Dafs0rTOY_x/",
+    "date": "2026-07-07",
+    "timestamp_ranges": [
+      {
+        "label": "fé",
+        "start": 0.0,
+        "end": 7.68
+      },
+      {
+        "label": "hospitalidade",
+        "start": 71.8,
+        "end": 82.12
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Termos latinos e referência sociológica exigem conferência."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "Dad8iZiOmWY",
+    "title": "Polaridade, hospitalidade e reciprocidade",
+    "summary": "Define polaridade como direção do interesse na venda. Relaciona confiança à passagem da impessoalidade para vínculos de reciprocidade e apresenta hospitalidade como gestão dessa troca. Aplica a distinção entre casa e rua à sua interpretação do comprador brasileiro.",
+    "concepts": [
+      "polaridade",
+      "hospitalidade",
+      "casa e rua"
+    ],
+    "distinctions": [
+      "A regra geral sobre brasileiros é uma tese do autor; não foi validada como universal."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; referências externas são atribuições dentro de sua exposição.",
+    "transcription_caveats": "ASR deforma termos estrangeiros; etimologias e referência antropológica não foram conferidas.",
+    "url": "https://www.instagram.com/soudaviribas/reel/Dad8iZiOmWY/",
+    "date": "2026-07-06",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 163.54000000000002,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DadcSv8uQYT",
+    "title": "Leitura histórica do estigma do vendedor",
+    "summary": "Davi apresenta uma interpretação histórica da rejeição à figura do vendedor no Brasil. Relaciona esse estigma à Guerra dos Mascates e à valorização social de obter riqueza sem trabalho comercial. Argumenta que a venda teria passado a acontecer por vínculos pessoais para preservar o prestígio das partes, apesar da continuidade do comércio. Contrapõe essa adaptação relacional à adoção posterior de métodos estrangeiros e anuncia uma pesquisa própria sobre práticas comerciais brasileiras.",
+    "concepts": [
+      "estigma",
+      "venda relacional",
+      "história"
+    ],
+    "claims": [
+      "Na interpretação dele, vínculos pessoais contornam o estigma da transação explícita."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        97.16
+      ],
+      [
+        97.16,
+        148
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; explicação histórica do próprio locutor.",
+    "transcription_caveats": [
+      "Causalidade histórica, rankings comerciais e etimologia não verificados; erros em nomes geográficos."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-06",
+    "url": "https://www.instagram.com/soudaviribas/reel/DadcSv8uQYT/"
+  },
+  {
+    "source_id": "DadBv4iupl2",
+    "title": "Futebol, narrativa e identidade nacional",
+    "summary": "Interpreta um episódio de futebol por meio de símbolos coletivos, heroísmo e identificação nacional. Usa seleções e torcidas como exemplos de uma narrativa de pertencimento e contrasta essa leitura com explicações exclusivamente técnicas. Trata-se de comentário cultural do apresentador, não de comprovação causal sobre desempenho esportivo ou motivação dos jogadores. O acontecimento específico, os nomes próprios e as avaliações sobre terceiros não foram verificados a partir do áudio.",
+    "concepts": [
+      "identidade nacional",
+      "símbolos",
+      "heroísmo"
+    ],
+    "claims": [
+      "Explicação cultural do desempenho é uma interpretação."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DadBv4iupl2/",
+    "date": "2026-07-06",
+    "timestamp_ranges": [
+      {
+        "label": "representação simbólica",
+        "start": 20.82,
+        "end": 30.84
+      },
+      {
+        "label": "identidade nacional",
+        "start": 70.16,
+        "end": 78.52
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nomes de atletas e treinador aparecem deformados no ASR."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DaSx-A4O1tq",
+    "title": "Linguagem e pensamento crítico na mediação algorítmica",
+    "summary": "Apresenta pensamento crítico e domínio da linguagem como capacidades para interpretar informações, articular intenções e conduzir ferramentas de IA. Prevê valorização da curadoria quando plataformas e agentes passam a mediar escolhas de consumo.",
+    "concepts": [
+      "linguagem",
+      "pensamento crítico",
+      "curadoria"
+    ],
+    "distinctions": [
+      "A atuação futura de agentes compradores é uma previsão da fala."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; projeções e avaliações são do locutor.",
+    "transcription_caveats": "ASR contém palavras deformadas; cenários tecnológicos e generalizações econômicas não foram conferidos.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DaSx-A4O1tq/",
+    "date": "2026-07-02",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 181.24,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DaQyPp3OimV",
+    "title": "Referências culturais e oportunidade de novos modelos",
+    "summary": "O vídeo usa uma crítica à idolatria de Neymar para discutir como referências públicas delimitariam aspirações e padrões de valor. Davi relaciona linguagem, repertório e possibilidades de criação, atribuindo a Wittgenstein uma formulação sobre seus limites. Em seguida, aproxima a massificação cultural do conteúdo genérico produzido com inteligência artificial. Defende que esse cenário abre espaço para referências criativas e orientadas por valores, encerrando com oferta de artigo sobre linguagem e tecnologia.",
+    "concepts": [
+      "referências",
+      "linguagem",
+      "valores"
+    ],
+    "distinctions": [
+      "Massificação de modelos existentes versus espaço para novas referências."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        67.12
+      ],
+      [
+        67.12,
+        114
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; julgamentos culturais e citação atribuída.",
+    "transcription_caveats": [
+      "Relatos pessoais sobre celebridades não verificados e não reproduzidos; nomes e final incertos."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-07-01",
+    "url": "https://www.instagram.com/soudaviribas/reel/DaQyPp3OimV/"
+  },
+  {
+    "source_id": "DaN4frKuLOs",
+    "title": "Qualidade das ideias antes da automação",
+    "summary": "Compara conteúdo a um produto cujo valor depende da qualidade, antes de depender da velocidade de fabricação. Recomenda desenvolver linguagem, correlações criativas e expressão particular, usando automação para ampliar algo que já demonstra interesse do público. O alvo da crítica é confundir capacidade de produzir volume com conteúdo relevante. A sequência proposta é qualitativa e ilustrativa, sem estabelecer medidas objetivas de demanda ou retorno da automação.",
+    "concepts": [
+      "qualidade das ideias",
+      "linguagem",
+      "automação"
+    ],
+    "distinctions": [
+      "Qualidade do conteúdo versus velocidade de produção."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DaN4frKuLOs/",
+    "date": "2026-06-30",
+    "timestamp_ranges": [
+      {
+        "label": "recheio",
+        "start": 60.96,
+        "end": 65.8
+      },
+      {
+        "label": "maquininha",
+        "start": 131.8,
+        "end": 138.24
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nomes técnicos de ferramentas estão deformados."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DaNeC3WOBeV",
+    "title": "IA amplia o repertório que já existe",
+    "summary": "Distingue aumento quantitativo de produção e ganho autoral. Argumenta que repertório, linguagem e capacidade crítica permitem usar IA para ampliar uma obra, enquanto delegar o pensamento favorece conteúdo padronizado.",
+    "concepts": [
+      "IA",
+      "repertório",
+      "produtividade"
+    ],
+    "distinctions": [
+      "O gráfico mencionado não foi inspecionado; sua conclusão é tratada como interpretação do autor."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; referências gráficas não foram acessadas visualmente.",
+    "transcription_caveats": "ASR local sem revisão; linguagem irônica não foi convertida em classificação objetiva de capacidade intelectual.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DaNeC3WOBeV/",
+    "date": "2026-06-30",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 137.04,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DaGmcjBuf7n",
+    "title": "Elogios da IA não validam uma ideia",
+    "summary": "Davi alerta para aceitar elogios de ferramentas de inteligência artificial como comprovação da qualidade das próprias ideias. Descreve o risco de ampliar vieses de confirmação e publicar, em volume, conteúdos vagos que o usuário não sustentaria fora da interação com o modelo. Recomenda examinar criticamente os resultados e dominar estruturas de linguagem para dirigir melhor a ferramenta. Admite utilidade da IA para criatividade, condicionada a esse discernimento, e oferece um material formativo.",
+    "concepts": [
+      "crítica",
+      "linguagem",
+      "validação"
+    ],
+    "distinctions": [
+      "Aprovação verbal da ferramenta versus qualidade examinada pelo próprio autor."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        83.4
+      ],
+      [
+        83.4,
+        132
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; elogios exemplificados são encenações.",
+    "transcription_caveats": [
+      "Explicação do funcionamento dos modelos não verificada; termos cognitivos e nomes corrompidos."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-06-27",
+    "url": "https://www.instagram.com/soudaviribas/reel/DaGmcjBuf7n/"
+  },
+  {
+    "source_id": "DaDTqdOO12T",
+    "title": "Relato individual e proposições amplas",
+    "summary": "Critica a tendência de rejeitar uma proposição abrangente usando somente uma experiência pessoal contrária e associa essa postura a vieses de confirmação. O exemplo envolve relacionamentos e conectividade, funcionando como ilustração de uma discussão sobre formas de argumentar. O trecho não estabelece a validade da proposição usada nem resolve quando um contraexemplo seria logicamente relevante. A expressão particular nomeia o comportamento criticado, sem constituir método demonstrado de avaliação.",
+    "concepts": [
+      "argumentação",
+      "viés de confirmação"
+    ],
+    "distinctions": [
+      "Relato isolado versus análise de uma proposição."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DaDTqdOO12T/",
+    "date": "2026-06-26",
+    "timestamp_ranges": [
+      {
+        "label": "empirismo",
+        "start": 17.08,
+        "end": 20.48
+      },
+      {
+        "label": "proposição filosófica",
+        "start": 20.48,
+        "end": 30.28
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Expressões finais e início da fala estão truncados."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DaBdrQMOBh-",
+    "title": "Afetos e poder de mobilização",
+    "summary": "Usa imagens do coração e alusões históricas e etimológicas para defender o papel dos afetos na influência. Relaciona essa perspectiva à engenharia do desejo e observa que a mobilização pode servir a intenções diferentes.",
+    "concepts": [
+      "afetos",
+      "influência",
+      "desejo"
+    ],
+    "distinctions": [
+      "Analogias sobre o coração sustentam uma tese retórica; não constituem prova histórica ou psicológica."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; histórias e etimologias são referências citadas por ele.",
+    "transcription_caveats": "ASR deforma nomes e palavras; as referências externas não foram verificadas.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DaBdrQMOBh-/",
+    "date": "2026-06-25",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 126.64,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DaApbqXOJ9t",
+    "title": "Contracorrente e dialética de mercado",
+    "summary": "Davi defende que diferenciação exige contraste com práticas dominantes e disposição para suportar discordância. Sugere identificar a cultura estabelecida de um mercado e tornar visível uma alternativa, em vez de imitar formatos por receio de não funcionar. Usa uma consultoria de vendas hipotética para mostrar o conflito entre declarar profundidade e adotar uma comunicação agressiva comum. Nomeia essa orientação como ferramenta de dialética de mercado e a conecta ao estudo do desejo.",
+    "concepts": [
+      "contraste",
+      "conflito",
+      "dialética de mercado"
+    ],
+    "distinctions": [
+      "Declarar uma diferença versus demonstrá-la na comunicação."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        54.84
+      ],
+      [
+        54.84,
+        94
+      ],
+      [
+        118,
+        132.16
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; consultoria é exemplo hipotético.",
+    "transcription_caveats": [
+      "Fórmula de fazer o contrário é proposição do autor, sem teste apresentado."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-06-25",
+    "url": "https://www.instagram.com/soudaviribas/reel/DaApbqXOJ9t/"
+  },
+  {
+    "source_id": "DZ-1UZCuf9y",
+    "title": "Oposição como circulação de mensagem",
+    "summary": "Defende criar mensagens capazes de desagradar opositores e, pela circulação gerada, alcançar pessoas que se identificam com os mesmos traços. Relaciona admiração e rejeição a uma interpretação do desejo mimético e apresenta a oposição como mecanismo de diferenciação. As alegações sobre algoritmos e motivações inconscientes dos críticos são hipóteses do apresentador, sem demonstração no trecho. A obra citada não foi consultada para validar essa aplicação.",
+    "concepts": [
+      "oposição",
+      "identificação",
+      "desejo mimético"
+    ],
+    "claims": [
+      "Difusão por rejeição é proposta, sem garantia demonstrada."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DZ-1UZCuf9y/",
+    "date": "2026-06-24",
+    "timestamp_ranges": [
+      {
+        "label": "contradição",
+        "start": 28.6,
+        "end": 37.8
+      },
+      {
+        "label": "desejo mimético",
+        "start": 62.52,
+        "end": 71.64
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nome do autor e chamada final exigem conferência."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DZ-DAYJuXph",
+    "title": "Ciclos culturais e elementos arquetípicos",
+    "summary": "Combina temperamentos, quatro elementos, arquétipos atribuídos a Carol Pearson e tese-antítese-síntese. Lê os anos 1990 como água, a cultura de esforço dos anos 2010 como fogo e a pandemia como busca de sentido ligada ao ar. Propõe uma tensão posterior entre terra e fogo e prevê síntese de ar a partir de 2027.",
+    "concepts": [
+      "arquétipos",
+      "dialética cultural",
+      "espírito do tempo"
+    ],
+    "distinctions": [
+      "Diagrama interpretativo e previsão do autor, não periodização histórica estabelecida."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; referências intelectuais aparecem em sua exposição.",
+    "transcription_caveats": "Diagrama visual não inspecionado; ASR deforma alguns rótulos e referências.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DZ-DAYJuXph/",
+    "date": "2026-06-24",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 174.46,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DZ8UYiQuRQP",
+    "title": "Compartilhamento como expressão de identidade",
+    "summary": "Davi descreve redes sociais como sistemas que agrupam padrões de comportamento e ajustam conteúdos a interesses percebidos. Introduz uma leitura semiótica das reações da audiência, concentrando-se no compartilhamento: a pessoa usaria o post para comunicar algo sobre si e buscar validação social. Recomenda compreender esse significado para construir elementos compartilháveis, em vez de observar apenas números de engajamento. A fala anuncia uma formação sobre desejo e interpretação de sinais pelas plataformas.",
+    "concepts": [
+      "moeda social",
+      "compartilhamento",
+      "signos"
+    ],
+    "claims": [
+      "Compartilhar conteúdo pode funcionar como comunicação de identidade de quem compartilha."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        61.02
+      ],
+      [
+        61.02,
+        114
+      ],
+      [
+        114,
+        140
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; interpreta comportamento da audiência.",
+    "transcription_caveats": [
+      "Funcionamento dos algoritmos e prioridade da métrica não verificados; título editorial incerto."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-06-23",
+    "url": "https://www.instagram.com/soudaviribas/reel/DZ8UYiQuRQP/"
+  },
+  {
+    "source_id": "DZ71sZhu6LU",
+    "title": "Modelo, objeto e desejo de identificação",
+    "summary": "Explica o desejo como relação entre público, objeto e modelo admirado. Aplica essa leitura à marca pessoal, defendendo que representar o resultado prometido pode importar mais que enumerar características do produto. Os exemplos de publicidade e acessórios ilustram sua interpretação de uma teoria citada. O trecho diferencia conhecer um termo de dominar seu repertório conceitual, sem comprovar que o modelo pessoal determina sozinho o desempenho comercial.",
+    "concepts": [
+      "desejo triangular",
+      "modelo",
+      "exemplaridade"
+    ],
+    "distinctions": [
+      "Conhecer a palavra versus compreender o conceito."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DZ71sZhu6LU/",
+    "date": "2026-06-23",
+    "timestamp_ranges": [
+      {
+        "label": "triangular",
+        "start": 43.32,
+        "end": 49.24
+      },
+      {
+        "label": "modelo exemplar",
+        "start": 129.92,
+        "end": 140.06
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nomes próprios e termos de marketing estão imprecisos."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DZ7XfLsOLCj",
+    "title": "Brasilidade como modelo ou caricatura",
+    "summary": "Contrasta Farm Rio e Sol de Janeiro em uma aplicação do desejo mimético. Na interpretação do autor, a primeira promove o Brasil como referência desejada, enquanto a segunda comercializa uma imagem externa estereotipada. É uma crítica estética e cultural, não conclusão independente sobre as marcas.",
+    "concepts": [
+      "brasilidade",
+      "desejo mimético",
+      "estética"
+    ],
+    "distinctions": [
+      "Comparação autoral; números comerciais e efeitos sobre consumidoras não foram auditados."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; a leitura de Girard é uma aplicação feita pelo locutor.",
+    "transcription_caveats": "ASR varia nomes; imagens comparativas e estudo completo anunciado não foram acessados.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DZ7XfLsOLCj/",
+    "date": "2026-06-23",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 190.88,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DZ5n7mHO3IX",
+    "title": "Semiótica e mediação dos desejos",
+    "summary": "Davi apresenta uma leitura dos algoritmos como mediadores de escolhas e desejos, apoiando-se numa referência bibliográfica sobre o século XXI. Argumenta que confiar cada vez mais em sistemas de dados altera a produção de cultura. Propõe estudar semiótica para compreender como palavras, imagens, sons e reações ganham significado. No contexto do conteúdo, associa esses signos à organização de bolhas e à interpretação do engajamento, encerrando com convite para aprofundar sua pesquisa.",
+    "concepts": [
+      "semiótica",
+      "desejo",
+      "mediação"
+    ],
+    "claims": [
+      "Signos do conteúdo e das reações seriam usados para interpretar públicos."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        122.66
+      ],
+      [
+        122.66,
+        181.98
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; interpretação de referência bibliográfica.",
+    "transcription_caveats": [
+      "Autor e termo ligado a dados precisam de revisão; afirmações técnicas não verificadas."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-06-22",
+    "url": "https://www.instagram.com/soudaviribas/reel/DZ5n7mHO3IX/"
+  },
+  {
+    "source_id": "DZ3K87XueDl",
+    "title": "Autoralidade e percepção de autenticidade",
+    "summary": "Distingue autenticidade percebida pelo público de um estilo produzido a partir de referências, visão de mundo e expressão próprias. Argumenta que tentar parecer genuíno pode levar à adaptação a expectativas imaginadas, enquanto desenvolver autoria cria uma assinatura identificável. Organiza essa autoria em repertório, perspectiva e identidade expressiva. As definições e relações são formulações do apresentador; a origem etimológica mencionada e a garantia de diferenciação não foram verificadas.",
+    "concepts": [
+      "autoralidade",
+      "autenticidade",
+      "identidade expressiva"
+    ],
+    "distinctions": [
+      "Percepção de genuinidade versus características de autoria."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DZ3K87XueDl/",
+    "date": "2026-06-21",
+    "timestamp_ranges": [
+      {
+        "label": "três coisas",
+        "start": 69.28,
+        "end": 76.52
+      },
+      {
+        "label": "identidade de expressão",
+        "start": 81.16,
+        "end": 91.88
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Título da publicação citada está deformado."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DZ2uVaBugB5",
+    "title": "Significado como métrica da criação",
+    "summary": "Propõe uma passagem de esforço e volume para significado e qualidade na economia da IA. Defende repertório, interpretação simbólica e visão própria como diferenciais, usando a tecnologia para ampliar imaginação em vez de apenas multiplicar execução operacional.",
+    "concepts": [
+      "economia criativa",
+      "significado",
+      "curadoria"
+    ],
+    "distinctions": [
+      "Mudança econômica e escassez de criatividade são teses e previsões do autor."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; avaliações econômicas pertencem à exposição.",
+    "transcription_caveats": "ASR contém termos deformados; não foram verificadas as previsões ou promessas de valor.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DZ2uVaBugB5/",
+    "date": "2026-06-21",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 218.72000000000003,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DZyJaSmOD4W",
+    "title": "Autoimagem nacional e renascimento cultural",
+    "summary": "Davi aproxima futebol e cinema para discutir o que chama de desvalorização cultural do Brasil. Interpreta a vergonha das próprias referências como perda de autoestima e subserviência, associando-a a interesses externos. Em contraste, defende um renascimento cultural, produção de marcas fortes e recuperação de ambição coletiva. Apresenta uma projeção de transformação entre 2027 e 2034 como tese de sua revista, incluindo oportunidades e riscos, sem demonstrar essas previsões no vídeo.",
+    "concepts": [
+      "autoimagem",
+      "cultura brasileira",
+      "ambição"
+    ],
+    "distinctions": [
+      "Desvalorização das referências nacionais versus recuperação de protagonismo cultural."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        67.08
+      ],
+      [
+        67.08,
+        142.6
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; leitura política e cultural do locutor.",
+    "transcription_caveats": [
+      "Causalidades históricas, intenções externas e projeções econômicas não verificadas."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-06-19",
+    "url": "https://www.instagram.com/soudaviribas/reel/DZyJaSmOD4W/"
+  },
+  {
+    "source_id": "DZvdWfbOQpp",
+    "title": "Inteligência cultural e leitura do momento",
+    "summary": "Apresenta inteligência cultural como capacidade de interpretar movimentos, códigos e disputas que influenciam um mercado. Recomenda considerar esse contexto antes de criar produtos ou conteúdos, relacionando oportunidade à adequação de uma ideia ao momento. Usa antítese e síntese para descrever possíveis posições diante da cultura dominante. O corpo principal é compreensível, mas o final apresenta artefatos; promessas de sucesso quase inevitável não são evidência de resultado.",
+    "concepts": [
+      "inteligência cultural",
+      "contexto",
+      "antítese e síntese"
+    ],
+    "claims": [
+      "Adequação cultural é proposta como vantagem, sem garantia."
+    ],
+    "analysis_status": "knowledge_usable_with_localized_asr_artifacts",
+    "url": "https://www.instagram.com/soudaviribas/reel/DZvdWfbOQpp/",
+    "date": "2026-06-18",
+    "timestamp_ranges": [
+      {
+        "label": "inteligência cultural",
+        "start": 10.48,
+        "end": 20.2
+      },
+      {
+        "label": "antítese",
+        "start": 117.34,
+        "end": 129.58
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Flag repeated_segments; artefatos e segmentos vazios no final."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": [
+      "repeated_segments"
+    ]
+  },
+  {
+    "source_id": "DZsWT_QuMFQ",
+    "title": "Linguagem concreta para trabalhar com IA",
+    "summary": "Critica produção automatizada com ideias vagas e defende precisão conceitual, repertório e domínio da linguagem. Menciona diferenças entre pergunta e proposição e entre significado e significante. Relata uso próprio de IA para pensar e criar, sem delegar a autoria.",
+    "concepts": [
+      "precisão conceitual",
+      "IA",
+      "metacognição"
+    ],
+    "distinctions": [
+      "Frases genéricas são encenadas como exemplos negativos, não apresentadas como sua doutrina."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; citações simuladas de conteúdo de IA aparecem para crítica.",
+    "transcription_caveats": "ASR deforma termos técnicos; descrição do funcionamento dos modelos e resultados próprios não foram verificados.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DZsWT_QuMFQ/",
+    "date": "2026-06-17",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 186.34,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DZqGB37OaVb",
+    "title": "Síntese autoral diante da produção automática",
+    "summary": "Davi usa uma máquina ficcional de produção cultural como analogia para criticar o conteúdo homogêneo produzido com IA. Interpreta criatividade e repertório como recursos econômicos e defende que copiar barato aumenta o contraste de obras singulares. Recomenda investir energia na síntese pessoal, em vez de volume e velocidade. Usa Tom Jobim para distinguir reproduzir referências de criar outra obra e afirma que autoralidade pode ser desenvolvida metodicamente, promovendo seus artigos.",
+    "concepts": [
+      "síntese",
+      "autoralidade",
+      "cópia"
+    ],
+    "distinctions": [
+      "Reproduzir repertório de um artista versus produzir uma síntese própria."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        49.66
+      ],
+      [
+        115.48,
+        203.1
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; ficção literária e músico usados como analogias.",
+    "transcription_caveats": [
+      "Notícia citada imprecisa; alegações técnicas e geopolíticas não verificadas; título musical corrompido."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-06-16",
+    "url": "https://www.instagram.com/soudaviribas/reel/DZqGB37OaVb/"
+  },
+  {
+    "source_id": "DZnxCG7OqXc",
+    "title": "Futebol, pertencimento e projeções nacionais",
+    "summary": "Relaciona descrença no futebol a uma leitura de identidade nacional, interesses comerciais e posição cultural do país. Critica patrocínios e condutas públicas, depois introduz uma perspectiva otimista sobre possibilidades futuras do Brasil. O trecho combina opinião moral, interpretação econômica e divulgação de uma pesquisa de cenários. Não comprova as acusações, os fatos esportivos ou as previsões, nem permite recuperar integralmente o método de futuros mencionado.",
+    "concepts": [
+      "identidade nacional",
+      "soft power",
+      "cenários"
+    ],
+    "claims": [
+      "Previsões e avaliações sobre terceiros não foram verificadas."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DZnxCG7OqXc/",
+    "date": "2026-06-15",
+    "timestamp_ranges": [
+      {
+        "label": "identidade",
+        "start": 52.76,
+        "end": 62.72
+      },
+      {
+        "label": "soft power",
+        "start": 211.14,
+        "end": 219.16
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nomes, referências de futuros e termos econômicos estão imprecisos."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DZV5UMQu4v8",
+    "title": "Massificação cultural e autonomia brasileira",
+    "summary": "Critica a normalização do sofrimento social e associa massificação cultural à redução de ambição, inteligência e originalidade. Apresenta essa dinâmica como submissão psicológica ligada a poder econômico e político. É um argumento político-cultural do locutor.",
+    "concepts": [
+      "massificação cultural",
+      "autonomia",
+      "brasilidade"
+    ],
+    "distinctions": [
+      "Acusações econômicas e explicações causais são alegações do trecho, sem validação independente."
+    ],
+    "speaker_attribution": "Corte atribuído a Davi pela descrição da publicação; sem diarização ou revisão audiovisual.",
+    "transcription_caveats": "Começa no meio do raciocínio; ASR deforma referências e não permite recuperar todo o contexto da entrevista.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DZV5UMQu4v8/",
+    "date": "2026-06-08",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 86.08,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DY-VOISOyxc",
+    "title": "Projeto de país e crise de identidade",
+    "summary": "Ao responder sobre as eleições de 2026, Davi desloca a discussão da escolha entre governantes para a construção de um projeto nacional. Interpreta crises políticas e econômicas como consequências de uma crise de identidade e de mitos fundacionais não elaborados. Critica modelos importados e defende estudar características, contradições e oportunidades brasileiras. Não declara apoio eleitoral no trecho; propõe primeiro uma perspectiva compartilhada de país, relacionando-a à autonomia diante de interesses internacionais.",
+    "concepts": [
+      "projeto nacional",
+      "identidade",
+      "mitos fundacionais"
+    ],
+    "distinctions": [
+      "Projeto de país versus manutenção de um projeto de poder."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        29
+      ],
+      [
+        29,
+        115
+      ],
+      [
+        115,
+        191.54
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; posição política pessoal declarada.",
+    "transcription_caveats": [
+      "Nomes políticos e passagens históricas corrompidos; causalidades e superlativos nacionais não verificados."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-05-30",
+    "url": "https://www.instagram.com/soudaviribas/reel/DY-VOISOyxc/"
+  },
+  {
+    "source_id": "DYvEgqnOR7J",
+    "title": "Criatividade e formação da personalidade",
+    "summary": "Relaciona criação autoral ao desenvolvimento de uma personalidade própria, usando individuação e sombra como conceitos atribuídos a uma referência psicológica. Argumenta que técnicas de criatividade teriam um limite dependente da autoria do criador e poderiam também evitar um confronto pessoal. A associação entre bloqueio e fuga da própria identidade é uma interpretação do apresentador, não uma avaliação psicológica individual ou conclusão clínica demonstrada pelo vídeo.",
+    "concepts": [
+      "individuação",
+      "autoria",
+      "personalidade"
+    ],
+    "distinctions": [
+      "Técnica criativa versus desenvolvimento do criador."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DYvEgqnOR7J/",
+    "date": "2026-05-24",
+    "timestamp_ranges": [
+      {
+        "label": "individuação",
+        "start": 19.72,
+        "end": 29.52
+      },
+      {
+        "label": "sombra",
+        "start": 77.12,
+        "end": 87.16
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Termos sobre autoria e encerramento têm deformações pontuais."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DYsYb2wui1A",
+    "title": "Subjetividade e dependência da máquina",
+    "summary": "Interpreta a padronização de conteúdo e a busca de validação por IA como perda de autonomia criativa. Associa tecnofeudalismo à ocupação do repertório e do julgamento pessoal. Defende questionar premissas e recuperar autoria em vez de apenas copiar resultados.",
+    "concepts": [
+      "subjetividade",
+      "tecnofeudalismo",
+      "autoria"
+    ],
+    "distinctions": [
+      "Números e intenção atribuída às plataformas são alegações do autor, sem validação externa."
+    ],
+    "speaker_attribution": "Reflexão pessoal provavelmente de Davi; avaliações e hipóteses causais pertencem ao locutor.",
+    "transcription_caveats": "ASR contém deformações; pesquisas citadas e referências à palavra do ano não foram conferidas.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DYsYb2wui1A/",
+    "date": "2026-05-23",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 248.5,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DXNP66eDo3v",
+    "title": "Sonho brasileiro diante do declínio americano",
+    "summary": "Davi interpreta conflitos envolvendo lideranças norte-americanas e a Igreja Católica como sinais de esgotamento de uma referência ocidental centrada nos Estados Unidos. Contrapõe esse diagnóstico à possibilidade de o Brasil formular um novo horizonte cultural. Defende superar a desvalorização nacional por meio de ideias, tecnologias e marcas capazes de dialogar com referências internacionais. Relaciona identidade brasileira, criatividade e oportunidades econômicas a esse projeto, encerrando com convite ao debate nos comentários.",
+    "concepts": [
+      "sonho brasileiro",
+      "renascimento cultural",
+      "marcas"
+    ],
+    "distinctions": [
+      "Subordinação a referências externas versus construção de protagonismo brasileiro."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        47.3
+      ],
+      [
+        47.3,
+        116.22
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; interpretação geopolítica pessoal.",
+    "transcription_caveats": [
+      "Eventos, percentuais e causalidades alegados não verificados; termo econômico final incerto."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-04-16",
+    "url": "https://www.instagram.com/soudaviribas/reel/DXNP66eDo3v/"
+  },
+  {
+    "source_id": "DW9z5EPjgeg",
+    "title": "Previsão de valorização da autoria humana",
+    "summary": "Projeta uma crise de confiança associada à expansão de conteúdo artificial e prevê maior valorização de criações humanas originais. Contrapõe o investimento exclusivo em automação ao desenvolvimento de repertório, pensamento crítico e invenção. O material é uma previsão opinativa sobre demanda futura, acompanhada de afirmações gerais sobre limites da inteligência artificial. Não apresenta evidências que estabeleçam cronogramas, incapacidade tecnológica de inovação ou garantias de retorno econômico.",
+    "concepts": [
+      "autoria humana",
+      "pensamento crítico",
+      "previsão"
+    ],
+    "claims": [
+      "Cenário futuro, sem cronograma ou retorno demonstrados."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DW9z5EPjgeg/",
+    "date": "2026-04-10",
+    "timestamp_ranges": [
+      {
+        "label": "confiança",
+        "start": 18.32,
+        "end": 27.6
+      },
+      {
+        "label": "repertório",
+        "start": 51.76,
+        "end": 58.6
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Texto inteligível, mas previsão não equivale a fato."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DWuik5SDhp0",
+    "title": "Brasilidade como posicionamento criativo",
+    "summary": "Aproxima empreendedor e criador para defender a criatividade brasileira como matéria-prima de marcas autorais. Diferencia identidade cultural de ornamentação nacionalista estereotipada. Relaciona a automação de trabalho repetitivo à oportunidade de criar significados e perspectivas próprias.",
+    "concepts": [
+      "brasilidade",
+      "criatividade",
+      "identidade"
+    ],
+    "distinctions": [
+      "Etimologias e projeções sobre liderança brasileira são argumentos retóricos e previsões do autor."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; posicionamento político-cultural em primeira pessoa.",
+    "transcription_caveats": "ASR deforma termos gregos e reconhecimentos institucionais citados; não foram verificados.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DWuik5SDhp0/",
+    "date": "2026-04-04",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 128.82,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DWqztfojhCt",
+    "title": "Referências morais e coerência cristã",
+    "summary": "Numa reflexão de Sexta-feira Santa, o locutor retoma a narrativa da libertação de Barrabás e da condenação de Cristo. Usa essa oposição para questionar escolhas morais contemporâneas e a coerência de uma sociedade que se considera cristã. Sugere que a crise de valores e referências reproduz inversões semelhantes. Não identifica pessoas atuais como equivalentes aos personagens religiosos, nem apresenta uma ferramenta de comunicação ou uma análise de caso específico no trecho.",
+    "concepts": [
+      "valores",
+      "referências",
+      "coerência"
+    ],
+    "claims": [
+      "O pertencimento religioso declarado é confrontado com escolhas morais concretas."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        33.98
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; narrativa religiosa usada como analogia.",
+    "transcription_caveats": [
+      "Número de anos corrompido no ASR, não aproveitado; nenhuma identidade contemporânea inferida."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-04-03",
+    "url": "https://www.instagram.com/soudaviribas/reel/DWqztfojhCt/"
+  },
+  {
+    "source_id": "DWkSlXwDjud",
+    "title": "Caso comercial apresentado por depoimento",
+    "summary": "Combina uma abertura provocativa sobre vendas de alto investimento com um relato identificado como depoimento de cliente. O caso associa mudança de comunicação, movimento de marca e comunidade a crescimento empresarial. As experiências financeiras e resultados narrados pertencem ao depoimento, sem confirmação independente. A transcrição não identifica cada turno de voz, portanto não se deve atribuir todas as frases ao apresentador nem tomar o caso como prova causal da metodologia.",
+    "concepts": [
+      "caso de cliente",
+      "movimento",
+      "comunicação"
+    ],
+    "claims": [
+      "Resultado comercial relatado por terceiro, sem auditoria."
+    ],
+    "speaker_attribution": "Apresentação e depoimento identificado no texto; turnos de voz não diarizados.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DWkSlXwDjud/",
+    "date": "2026-03-31",
+    "timestamp_ranges": [
+      {
+        "label": "cliente",
+        "start": 0.0,
+        "end": 10.56
+      },
+      {
+        "label": "metodologia",
+        "start": 76.16,
+        "end": 85.56
+      }
+    ],
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Turnos e nomes de empresa não foram conferidos."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DWjQWKnDuaC",
+    "title": "Convicção e disposição ao debate",
+    "summary": "Defende colocar ideias em debate fora do território de consenso. Associa confiança nas próprias posições à disposição de enfrentar controvérsias, expressando um juízo normativo sobre prudência e preparo.",
+    "concepts": [
+      "debate",
+      "convicção",
+      "controvérsia"
+    ],
+    "distinctions": [
+      "A associação entre evitar debate e despreparo é uma avaliação do autor, não um diagnóstico."
+    ],
+    "speaker_attribution": "Fala breve provavelmente de Davi; sem autenticação audiovisual.",
+    "transcription_caveats": "O verbo da frase inicial está ambíguo no ASR; a síntese se apoia no restante inteligível.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DWjQWKnDuaC/",
+    "date": "2026-03-31",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 22.28,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DWd5y7NjnjP",
+    "title": "Renascimento cultural e diversidade brasileira",
+    "summary": "Davi prevê um renascimento cultural associado à rápida disseminação da inteligência artificial e aposta no protagonismo brasileiro. Aponta recursos naturais e, principalmente, diversidade cultural e capacidade de síntese como fundamentos dessa expectativa. Contrapõe um projeto de desenvolvimento próprio à subordinação a potências externas. Também interpreta apagamento histórico e massificação como obstáculos à percepção dessas possibilidades. A exposição apresenta uma leitura prospectiva do autor, sem demonstrar rankings de recursos ou inevitabilidade da liderança prevista.",
+    "concepts": [
+      "renascimento cultural",
+      "diversidade",
+      "síntese"
+    ],
+    "claims": [
+      "A diversidade de referências brasileiras favoreceria a produção de sínteses criativas."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        52.5
+      ],
+      [
+        52.5,
+        122.76
+      ],
+      [
+        150.52,
+        235.6
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; projeção pessoal sobre economia e cultura.",
+    "transcription_caveats": [
+      "Rankings naturais, cronologia tecnológica e causalidades históricas não verificados; nomes corrompidos."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-03-29",
+    "url": "https://www.instagram.com/soudaviribas/reel/DWd5y7NjnjP/"
+  },
+  {
+    "source_id": "DWYwELQjgXi",
+    "title": "Poética, tecnologia e busca de sentido",
+    "summary": "Propõe uma interpretação histórica na qual obras artísticas formam valores coletivos e a expansão técnico-científica aumenta capacidades sem necessariamente oferecer sentido. A partir dessa leitura, prevê renovada importância da criação poética no século atual. As obras e autores citados funcionam como referências ilustrativas do argumento. O trecho não comprova suas generalizações históricas ou a previsão, nem estabelece uma metodologia operacional de comunicação ou produto.",
+    "concepts": [
+      "imaginário",
+      "valores",
+      "sentido"
+    ],
+    "claims": [
+      "Leitura histórica e previsão, sem demonstração no trecho."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DWYwELQjgXi/",
+    "date": "2026-03-27",
+    "timestamp_ranges": [
+      {
+        "label": "poetas",
+        "start": 22.88,
+        "end": 30.68
+      },
+      {
+        "label": "sentido",
+        "start": 99.56,
+        "end": 111.36
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nomes de obras e autores aparecem deformados no ASR."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DWKP9RNjhn7",
+    "title": "Contraste de crenças na abertura do conteúdo",
+    "summary": "Defende abrir conteúdos com informações que tensionem uma certeza do público, em vez de apenas anunciar benefícios. Apresenta esse contraste como aplicação da dissonância cognitiva e ilustra com situações hipotéticas de educação, suplementos e investimentos.",
+    "concepts": [
+      "dissonância cognitiva",
+      "gancho",
+      "contraste"
+    ],
+    "distinctions": [
+      "Exemplos são hipotéticos; garantias de atenção e explicações neurológicas não foram validadas."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; exemplos encenados não são recomendações factuais sobre os setores.",
+    "transcription_caveats": "ASR deforma termo e autor citado; sufixo repetitivo de 'o que é' após CTA foi desconsiderado.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DWKP9RNjhn7/",
+    "date": "2026-03-21",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 254.74,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DWHm67qDuJK",
+    "title": "Janela de Overton aplicada ao posicionamento",
+    "summary": "Davi adapta a ideia de uma janela móvel de posições aceitáveis ao debate de mercado. Argumenta que suavizar convicções para permanecer no consenso pode reduzir relevância; propõe fundamentar e repetir teses distintas até influenciar a consciência coletiva. A referência surgiria de sediar o debate, não apenas de competir numa categoria estabelecida. Usa mudanças no debate sobre cigarros e um caso estético hipotético para ilustrar o mecanismo, sem validar clinicamente o segundo exemplo.",
+    "concepts": [
+      "janela de Overton",
+      "debate",
+      "antítese"
+    ],
+    "distinctions": [
+      "Competir no consenso existente versus disputar suas referências de interpretação."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        126.08
+      ],
+      [
+        126.08,
+        310
+      ],
+      [
+        310,
+        468.28
+      ],
+      [
+        468.28,
+        515.48
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; casos ilustrativos e hipótese de profissional de estética.",
+    "transcription_caveats": [
+      "História do conceito não verificada; exemplo clínico contém ressalvas do próprio locutor e erros de ASR."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-03-20",
+    "url": "https://www.instagram.com/soudaviribas/reel/DWHm67qDuJK/"
+  },
+  {
+    "source_id": "DWFVBTxjt0g",
+    "title": "Distinção estética, discursiva e ideológica",
+    "summary": "Distingue exposição de lembrança e propõe diferenciação em estética, discurso e posicionamento. Usa exemplos empresariais para ilustrar mudanças de códigos visuais, vocabulário e crenças dominantes. A familiaridade é associada a identificação duradoura, enquanto contraste favoreceria memória imediata. Essa diferença de função evita interpretar repetição e novidade como incompatíveis em qualquer situação. Os experimentos, resultados financeiros e casos citados não foram verificados nem demonstram isoladamente a eficácia do esquema.",
+    "concepts": [
+      "estética",
+      "discurso",
+      "território ideológico"
+    ],
+    "distinctions": [
+      "Familiaridade duradoura versus contraste para lembrança imediata."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DWFVBTxjt0g/",
+    "date": "2026-03-19",
+    "timestamp_ranges": [
+      {
+        "label": "três camadas",
+        "start": 388.42,
+        "end": 397.4
+      },
+      {
+        "label": "terceira camada",
+        "start": 305.82,
+        "end": 313.02
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nome da pesquisadora e termos de exemplos estão imprecisos."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DWC1uQzjmnT",
+    "title": "Conhecimento, crença e comportamento",
+    "summary": "Distingue ser conhecido, modificar uma crença e tornar uma ação comercial óbvia em determinado contexto. Propõe mapear crenças atuais, suspeitas e barreiras à ação. Usa uma alfaiataria hipotética para deslocar a comunicação de atributos do terno para autoridade percebida e situações de uso.",
+    "concepts": [
+      "3Cs",
+      "crença",
+      "demanda"
+    ],
+    "distinctions": [
+      "O vínculo com operações psicológicas militares é alegado pelo autor, sem fonte primária conferida."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; o caso de alfaiataria é exercício ilustrativo.",
+    "transcription_caveats": "A descrição nomeia 3Cs; o ASR recupera mal a sigla. Manual citado e efeitos comerciais não verificados.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DWC1uQzjmnT/",
+    "date": "2026-03-18",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 386.84,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DWCHLBJjh47",
+    "title": "SCAMPER para variar ângulos de conteúdo",
+    "summary": "Davi apresenta criatividade como combinação e reorganização de elementos, em vez de criação totalmente do zero. Usa uma pauta sobre sono para demonstrar sete operações que mudam protagonista, combinação temática, contexto, escala, uso, elemento presente ou direção do argumento. O objetivo é obter ângulos diferentes dentro de um mesmo tema, evitando confundir falta de assunto com falta de perspectiva. Os títulos apresentados são exemplos hipotéticos de conteúdo, não recomendações de saúde fundamentadas.",
+    "concepts": [
+      "SCAMPER",
+      "combinação",
+      "ângulos"
+    ],
+    "claims": [
+      "Operações: substituir, combinar, adaptar, modificar, dar outro uso, eliminar e inverter."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        55.12
+      ],
+      [
+        55.12,
+        149.58
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; médico e pautas são exemplos hipotéticos.",
+    "transcription_caveats": [
+      "Atribuição à CIA exige checagem; alegações de saúde dos exemplos não verificadas."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-03-18",
+    "url": "https://www.instagram.com/soudaviribas/reel/DWCHLBJjh47/"
+  },
+  {
+    "source_id": "DVgbfpBjvo2",
+    "title": "Nostalgia e identidade no caso Granado",
+    "summary": "Interpreta o posicionamento de uma marca por meio de memória afetiva, referências brasileiras e nostalgia. A narrativa conecta embalagem, ingredientes e imaginário histórico a maior valor percebido, usando o caso para defender identidade cultural em vez de competição exclusivamente funcional. As características e os resultados empresariais são relatos do apresentador; o estudo acadêmico mencionado não é identificado suficientemente para validação. Não se deve tratar sua interpretação como estratégia oficialmente confirmada pela marca.",
+    "concepts": [
+      "nostalgia",
+      "memória afetiva",
+      "identidade cultural"
+    ],
+    "claims": [
+      "Caso e resultado financeiro são relatados, sem auditoria."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DVgbfpBjvo2/",
+    "date": "2026-03-05",
+    "timestamp_ranges": [
+      {
+        "label": "nostalgia",
+        "start": 89.06,
+        "end": 93.98
+      },
+      {
+        "label": "memória afetiva",
+        "start": 142.82,
+        "end": 151.16
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nomes de lojas e referência acadêmica estão deformados."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DVCn5hCEWBt",
+    "title": "Canção sobre brevidade e criação",
+    "summary": "Os trechos cantados inteligíveis evocam finitude, esperança, risco e a aproximação entre criador e criação. É material artístico parcialmente recuperado, sem exposição de um framework ou comprovação de acontecimentos pessoais.",
+    "concepts": [
+      "finitude",
+      "criação",
+      "arte"
+    ],
+    "distinctions": [
+      "Letra e voz artística não são relato biográfico nem fala metodológica."
+    ],
+    "speaker_attribution": "Voz cantada não autenticada; a descrição atribui autoria ao projeto, sem identificar a interpretação vocal.",
+    "transcription_caveats": "Trechos cantados deformados e longo sufixo repetitivo de 'polar'; lacunas não reconstruídas.",
+    "knowledge_status": "parcial_artistico",
+    "url": "https://www.instagram.com/soudaviribas/reel/DVCn5hCEWBt/",
+    "date": "2026-02-22",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 95.18,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DUHJCPEkYUo",
+    "title": "Produtividade como seleção do que importa",
+    "summary": "Davi contrapõe avanço real ao acúmulo de tarefas, reuniões e projetos. Usa a ideia de Pareto para defender concentração nas ações de maior consequência e abandono de trabalho desnecessário. A preguiça funciona como provocação a favor de eficiência, clareza e capacidade de dizer não, em vez de exaustão como prova de ambição. Recomenda identificar a decisão importante do momento e trabalhar com profundidade, ilustrando o argumento com uma história sobre a Apple.",
+    "concepts": [
+      "foco",
+      "clareza",
+      "prioridade"
+    ],
+    "distinctions": [
+      "Estar ocupado versus avançar no resultado pretendido."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        70.08
+      ],
+      [
+        70.08,
+        103.48
+      ],
+      [
+        103.48,
+        152.04
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; história empresarial e conselho de amigo citados.",
+    "transcription_caveats": [
+      "Pareto empregado como heurística; números do exemplo Apple não verificados e aparentemente inconsistentes."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-01-29",
+    "url": "https://www.instagram.com/soudaviribas/reel/DUHJCPEkYUo/"
+  },
+  {
+    "source_id": "DTyXdjykS1z",
+    "title": "Idealismo e imaginação transformadora",
+    "summary": "Defende imaginar alternativas ambiciosas ao estado atual das coisas e critica o uso de pragmatismo como motivo para abandonar projetos. Referências filosóficas e exemplos históricos sustentam uma exortação ao idealismo, sem constituir uma demonstração histórica detalhada. O trecho apresenta uma posição de valor sobre criação e mudança, não um procedimento de execução ou critério para distinguir projetos viáveis de expectativas que não se sustentam.",
+    "concepts": [
+      "idealismo",
+      "imaginação",
+      "transformação"
+    ],
+    "distinctions": [
+      "Aspiração transformadora versus conformismo apresentado como prudência."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DTyXdjykS1z/",
+    "date": "2026-01-21",
+    "timestamp_ranges": [
+      {
+        "label": "pensamento desejoso",
+        "start": 15.64,
+        "end": 24.04
+      },
+      {
+        "label": "sonhar",
+        "start": 38.0,
+        "end": 46.96
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Expressão inglesa e passagens finais têm erros de ASR."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DTv_SaMj2JZ",
+    "title": "Autenticidade e atuação consciente",
+    "summary": "Interpreta a expressão pública como versão intencional da experiência. Critica a espontaneidade calculada e propõe assumir a dimensão de atuação da personalidade, incorporando gostos e ideias particulares ao personagem. Parte de uma leitura de versos atribuídos a Fernando Pessoa.",
+    "concepts": [
+      "autenticidade",
+      "personagem",
+      "expressão"
+    ],
+    "distinctions": [
+      "A interpretação dos versos pertence ao locutor, sem representar uma explicação definitiva do poema."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; há citação literária claramente introduzida.",
+    "transcription_caveats": "ASR altera palavras dos versos e trechos explicativos; etimologia e data citadas não conferidas.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DTv_SaMj2JZ/",
+    "date": "2026-01-20",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 98.64,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DTfqAlkFLS6",
+    "title": "Marketing ideológico como visão de mundo compartilhada",
+    "summary": "Em entrevista, Davi apresenta o Marketing Ideológico como uma tese organizada a partir de fenômenos sociológicos do consumo. Seu centro é a marca representar uma visão de mundo na qual o cliente acredita, tornando-se parte da identidade desejada por ele. Produtos e serviços aparecem como meios para as pessoas se tornarem quem querem ser. Comunidade, pertencimento e significados compartilhados explicariam fidelização e defesa pública da marca, além das características funcionais do produto.",
+    "concepts": [
+      "ideologia",
+      "pertencimento",
+      "identidade desejada"
+    ],
+    "distinctions": [
+      "Marca como conjunto de significados; produto como meio de transformação identitária."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        25.84
+      ],
+      [
+        25.84,
+        79.12
+      ],
+      [
+        79.12,
+        126.16
+      ]
+    ],
+    "speaker_attribution": "Perguntas do entrevistador; respostas sobre a tese atribuídas provisoriamente a Davi.",
+    "transcription_caveats": [
+      "Sem diarização; generalizações sobre compra e resultados são formulações do entrevistado."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2026-01-14",
+    "url": "https://www.instagram.com/soudaviribas/reel/DTfqAlkFLS6/"
+  },
+  {
+    "source_id": "DJowDN9twXu",
+    "title": "Intencionalidade e percepção pública",
+    "summary": "Recomenda definir associações desejadas e indesejadas para a imagem pública e expressá-las por roupa, voz, olhar e outros atributos. A fala usa estereótipos como explicação da lembrança de pessoas admiradas e atribui ao comunicador responsabilidade integral pela percepção produzida. Essa afirmação de controle é uma premissa enfática do trecho, sem demonstração. Deve permanecer datada e não ser automaticamente reconciliada com outras falas sobre interpretação do público.",
+    "concepts": [
+      "intencionalidade",
+      "percepção",
+      "atributos"
+    ],
+    "claims": [
+      "Controle integral da percepção é afirmado, não demonstrado."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DJowDN9twXu/",
+    "date": "2025-05-14",
+    "timestamp_ranges": [
+      {
+        "label": "intencionalidade",
+        "start": 28.0,
+        "end": 34.64
+      },
+      {
+        "label": "controle",
+        "start": 20.5,
+        "end": 28.0
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Texto não permite verificar expressão corporal ou contexto anterior."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DJILpPzxD-6",
+    "title": "Narrativa e competição entre categorias",
+    "summary": "Um locutor relata, com hesitação sobre o país, uma campanha que opõe água a suco de laranja. Usa o caso para argumentar que discursos moldam competição e desejo. O corte termina ao anunciar camadas de comunidade e movimento.",
+    "concepts": [
+      "narrativa",
+      "competição",
+      "comunidade"
+    ],
+    "distinctions": [
+      "O caso comercial não foi confirmado; a diferença entre comunidade e movimento fica incompleta no corte."
+    ],
+    "speaker_attribution": "Locutor não inequívoco pela transcrição; não atribuí automaticamente o relato a Davi.",
+    "transcription_caveats": "Início fragmentado e contexto ausente; não completar a explicação com a legenda da postagem.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DJILpPzxD-6/",
+    "date": "2025-05-01",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 68.7,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DGUA-Rss4TD",
+    "title": "Comunicar a realidade desejada além do serviço",
+    "summary": "Num trecho de palestra, o locutor usa a água como analogia para diferenciar o serviço de sua finalidade percebida. Associa a compra à saciedade, autoestima e a uma realidade desejada pelo cliente. A partir disso, propõe que o conteúdo deixe de tratar apenas do procedimento e passe a articular temas como autoconfiança ou liberdade, desde que relacionados à entrega. O recorte não demonstra um caso completo nem comprova transformações produzidas pelo serviço.",
+    "concepts": [
+      "realidade desejada",
+      "significado",
+      "conteúdo"
+    ],
+    "distinctions": [
+      "Objeto ou procedimento entregue versus finalidade desejada por quem compra."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        36.4
+      ]
+    ],
+    "speaker_attribution": "Palestrante atribuído provisoriamente a Davi; água e estética aparecem como analogias.",
+    "transcription_caveats": [
+      "Recorte curto, sem contexto anterior; benefícios emocionais não demonstrados."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2025-02-20",
+    "url": "https://www.instagram.com/soudaviribas/reel/DGUA-Rss4TD/"
+  },
+  {
+    "source_id": "DGERN4CP1-U",
+    "title": "Produto inserido em uma narrativa maior",
+    "summary": "Defende que um bom produto precisa integrar uma história, um ambiente e um modo de vida capazes de gerar desejo. Usa movimento como nome dessa construção narrativa que cerca a oferta e a torna parte de algo maior. O trecho não dispensa qualidade do produto, mas distingue essa qualidade de sua apresentação simbólica. Outros pilares são mencionados sem desenvolvimento, portanto não é possível reconstruir o modelo completo apenas por essa fala.",
+    "concepts": [
+      "macronarrativa",
+      "produto",
+      "movimento"
+    ],
+    "distinctions": [
+      "Valor funcional versus inserção narrativa da oferta."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DGERN4CP1-U/",
+    "date": "2025-02-14",
+    "timestamp_ranges": [
+      {
+        "label": "macro narrativa",
+        "start": 16.2,
+        "end": 24.64
+      },
+      {
+        "label": "história",
+        "start": 30.68,
+        "end": 37.48
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Expressões de ligação e contexto anterior estão ausentes."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DFQQ7NROXjn",
+    "title": "ASR sem fala confiável",
+    "summary": "Não foi possível extrair conhecimento da fala: o texto contém somente palavras repetitivas sem significado contextual recuperável. A ficha preserva a existência da fonte e a necessidade de revisão audiovisual.",
+    "concepts": [],
+    "distinctions": [
+      "A descrição anuncia um episódio da websérie, mas não substitui a transcrição."
+    ],
+    "speaker_attribution": "Nenhum locutor identificável a partir do ASR.",
+    "transcription_caveats": "Repetição integral, baixa confiança e avg_logprob aproximado de -1,38; recomendado manter fora da base de conhecimento.",
+    "knowledge_status": "quarentena_asr",
+    "url": "https://www.instagram.com/soudaviribas/reel/DFQQ7NROXjn/",
+    "date": "2025-01-25",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 29,
+        "scope": "ASR integral sem fala confiável"
+      }
+    ]
+  },
+  {
+    "source_id": "DFNoANROs3h",
+    "title": "Trecho fragmentado sem tese recuperável",
+    "summary": "O ASR reúne falas curtas, mudanças bruscas de assunto, um segmento em inglês e frases interrompidas. Não há sequência suficiente para reconstruir uma tese, um conceito ou um método com segurança. A descrição da publicação sugere um tema mais amplo, mas não foi usada para preencher a fala ausente. Este registro preserva a existência da fonte e seus intervalos, mantendo a extração de conhecimento pendente de revisão do áudio ou do vídeo.",
+    "concepts": [],
+    "claims": [],
+    "timestamp_ranges": [
+      [
+        0,
+        45
+      ]
+    ],
+    "speaker_attribution": "Vozes e mudanças de locutor não identificáveis com segurança pelo ASR.",
+    "transcription_caveats": [
+      "Transcrição fragmentada e insuficiente; nenhuma tese atribuída ao autor."
+    ],
+    "status": "pending_audio_review",
+    "date": "2025-01-24",
+    "url": "https://www.instagram.com/soudaviribas/reel/DFNoANROs3h/"
+  },
+  {
+    "source_id": "DFF2pKCxHJP",
+    "title": "Movimento no centro da organização de marketing",
+    "summary": "Apresenta movimento como centro da filosofia de marketing, contrastando esse papel com seu emprego como recurso narrativo de lançamento. Propõe pensar a organização em ideologia, audiência e performance e menciona uma função responsável pela causa. A fala relata uma maneira de organizar a atuação empresarial, sem demonstrar resultados ou estabelecer a origem histórica do conceito. A referência ao próprio nome não permite identificar com certeza todos os falantes.",
+    "concepts": [
+      "ideologia",
+      "audiência",
+      "performance"
+    ],
+    "distinctions": [
+      "Eixo organizacional versus ferramenta pontual de lançamento."
+    ],
+    "speaker_attribution": "Conversa sobre Davi; atribuição individual das falas não verificada.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DFF2pKCxHJP/",
+    "date": "2025-01-21",
+    "timestamp_ranges": [
+      {
+        "label": "filosofia",
+        "start": 6.28,
+        "end": 15.44
+      },
+      {
+        "label": "ideologia",
+        "start": 19.48,
+        "end": 25.52
+      }
+    ],
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Cargo em inglês está deformado; contexto conversacional incompleto."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DFDU3qSR3tF",
+    "title": "Sistematização de um padrão anterior",
+    "summary": "Descreve sua contribuição como organização de padrões de mobilização para estratégias e agendas de campanha. Aproxima política, religião e marketing e usa a imagem da comunidade em torno de histórias para ilustrar uma ancestralidade que diz não ter inventado.",
+    "concepts": [
+      "sistematização",
+      "mobilização",
+      "narrativas"
+    ],
+    "distinctions": [
+      "Alegação de contribuição metodológica; alusões pré-históricas são ilustrações não verificadas."
+    ],
+    "speaker_attribution": "Locutor provavelmente Davi pelo relato em primeira pessoa sobre sua metodologia; sem autenticação audiovisual.",
+    "transcription_caveats": "ASR deforma palavras e o trecho acaba abruptamente; não inferir a continuação.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DFDU3qSR3tF/",
+    "date": "2025-01-20",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 32.36,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DFBDV_xxIty",
+    "title": "Opinião, promessa e aula no conteúdo",
+    "summary": "O locutor defende que um líder de movimento extraia interpretações de situações triviais, usando repertório para entreter e sustentar uma visão de mundo. Não considera necessário transformar toda publicação em aula técnica. Propõe uma distribuição de conteúdo em opinião e valores, promessa e ensino, associando a promessa à percepção de problema e solução. Uma conversa com motorista aparece como exemplo de ponto de partida cotidiano. A fala termina referindo um esquema não explicado no recorte.",
+    "concepts": [
+      "opinião",
+      "promessa",
+      "aula"
+    ],
+    "claims": [
+      "Proporção proposta: 60% opinião, 30% promessa e 10% aula."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        38.34
+      ],
+      [
+        38.34,
+        68.94
+      ]
+    ],
+    "speaker_attribution": "Interlocutores sem diarização; fala expositiva atribuída provisoriamente a Davi.",
+    "transcription_caveats": [
+      "Percentuais são proposta; esquema final não explicado; termos intermediários corrompidos."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2025-01-19",
+    "url": "https://www.instagram.com/soudaviribas/reel/DFBDV_xxIty/"
+  },
+  {
+    "source_id": "DE-zIt-v25P",
+    "title": "Escalada de promessas e sensação de saturação",
+    "summary": "Interpreta a sensação de saturação no mercado digital como consequência de comunicação baseada exclusivamente em estímulo emocional e promessas progressivamente maiores. Exemplifica uma escalada de ofertas que adicionam vantagens para produzir impacto. O argumento critica essa dinâmica, sem apresentar no trecho uma alternativa completa ou dados que comprovem o mecanismo. A explicação sobre dopamina funciona como enquadramento retórico do apresentador, não como conclusão neurocientífica validada nesta análise.",
+    "concepts": [
+      "promessa",
+      "oferta",
+      "saturação"
+    ],
+    "claims": [
+      "Mecanismo psicológico proposto, sem medição apresentada."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DE-zIt-v25P/",
+    "date": "2025-01-18",
+    "timestamp_ranges": [
+      {
+        "label": "promessa agressiva",
+        "start": 15.88,
+        "end": 22.88
+      },
+      {
+        "label": "satura",
+        "start": 44.56,
+        "end": 46.26
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Termo intermediário e começo do contexto estão imprecisos."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DE-eoZxvB6H",
+    "title": "Empresas com liderança e comunicação pública",
+    "summary": "Critica a resistência corporativa à economia de criadores e de atenção. Defende liderança identificável, comunidade, educação e entretenimento como dimensões da aquisição de público. Contrasta essa abordagem com publicidade impessoal e canais de crescimento que considera limitados.",
+    "concepts": [
+      "economia de criadores",
+      "liderança",
+      "educação e entretenimento"
+    ],
+    "distinctions": [
+      "A necessidade universal de dar rosto à empresa é uma prescrição do locutor."
+    ],
+    "speaker_attribution": "Corte provavelmente de Davi; objeções de executivos são encenadas dentro da argumentação.",
+    "transcription_caveats": "Sigla e palavras deformadas pelo ASR não foram expandidas; exemplos de desempenho não verificados.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DE-eoZxvB6H/",
+    "date": "2025-01-18",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 89.5,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DE8EHlBvs8A",
+    "title": "Empresa como agente de transformação social",
+    "summary": "Davi apresenta uma posição normativa sobre a finalidade das empresas: gerar transformação positiva na sociedade. Contrapõe essa orientação a tratar o negócio apenas como mecanismo de receita, usando a metáfora de um cassino para marcar sua rejeição. Cita empresários que, segundo sua percepção, já deslocaram a ambição financeira para uma causa ligada ao empreendedorismo brasileiro. O recorte expressa um critério pessoal de propósito empresarial, sem comprovar resultados das organizações mencionadas nem detalhar um método operacional.",
+    "concepts": [
+      "propósito",
+      "empresa",
+      "transformação"
+    ],
+    "distinctions": [
+      "Receita como objetivo isolado versus empreendimento orientado a uma causa."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        40.2
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi, dirigindo-se a um interlocutor.",
+    "transcription_caveats": [
+      "Juízo normativo; resultados empresariais citados não foram verificados."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2025-01-17",
+    "url": "https://www.instagram.com/soudaviribas/reel/DE8EHlBvs8A/"
+  },
+  {
+    "source_id": "DE7y6LGRSXu",
+    "title": "Interação social e bolhas de pertencimento",
+    "summary": "Organiza a interação em redes em concordar, discordar, pertencer e entreter-se. Compara grupos digitais a uma tribo e usa diferentes públicos para ilustrar bolhas de conteúdo. A conversa relaciona comportamento e entrega algorítmica, mas suas afirmações absolutas sobre mostrar somente a própria bolha não foram verificadas. Os exemplos políticos e sociais ilustram segmentos, não permitem atribuir uma preferência eleitoral ao autor nem explicar tecnicamente todo o sistema.",
+    "concepts": [
+      "interação",
+      "tribo",
+      "bolha ideológica"
+    ],
+    "distinctions": [
+      "Concordância e oposição podem gerar interação."
+    ],
+    "speaker_attribution": "Conversa com pelo menos dois turnos aparentes; sem diarização.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DE7y6LGRSXu/",
+    "date": "2025-01-17",
+    "timestamp_ranges": [
+      {
+        "label": "bolha",
+        "start": 48.34,
+        "end": 52.48
+      }
+    ],
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Há respostas de interlocutor; termos de exemplos estão deformados."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DE5mKR0v5n7",
+    "title": "Consumo, identidade e transformação social",
+    "summary": "Apresenta consumo como expressão de personalidade e pertencimento. Defende que influenciar desejos por comunicação e publicidade pode modificar comportamentos e transformar o país. Compara essa possibilidade ao trabalho institucional da educação.",
+    "concepts": [
+      "consumo",
+      "identidade",
+      "transformação social"
+    ],
+    "distinctions": [
+      "A superioridade da publicidade sobre a educação é um juízo estratégico declarado pelo locutor."
+    ],
+    "speaker_attribution": "Fala principal provavelmente de Davi; a expressão de opinião aparece explicitamente no trecho.",
+    "transcription_caveats": "Corte curto sem contexto integral; eficácia causal não demonstrada pela própria fala.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DE5mKR0v5n7/",
+    "date": "2025-01-16",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 41,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DEutQsCB1CZ",
+    "title": "Poder cultural do alcance digital",
+    "summary": "O locutor interpreta o ambiente digital como instrumento de transformação ou deterioração social por influenciar atenção e desejo. Contrasta referências culturais que atribui a diferentes países e defende que pessoas orientadas por valores ocupem esse espaço. Usa ideias religiosas de conhecimento e presença como metáforas para acesso imediato à informação e alcance geográfico. O argumento relaciona capacidade de comunicação à responsabilidade cultural, sem apresentar uma análise técnica das plataformas ou evidência das comparações feitas.",
+    "concepts": [
+      "atenção",
+      "desejo",
+      "alcance"
+    ],
+    "distinctions": [
+      "Acesso à informação e presença ampliada aparecem como metáforas, não poderes literais."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        22.5
+      ],
+      [
+        22.5,
+        58.1
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; exemplos e metáforas do locutor.",
+    "transcription_caveats": [
+      "Comparações entre países não verificadas; abertura e nomes de ferramentas corrompidos."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2025-01-12",
+    "url": "https://www.instagram.com/soudaviribas/reel/DEutQsCB1CZ/"
+  },
+  {
+    "source_id": "DEqamI0h8g0",
+    "title": "Expressão emocional e congruência",
+    "summary": "Defende que a comunicação de uma emoção ganha força quando o comunicador a sente de maneira genuína e a expressa também por gestos e olhar. Usa reações de um ambiente social como ilustração de influência emocional. A fala combina essa orientação expressiva com uma explicação física sobre transmissão entre pessoas. Essa justificativa eletromagnética permanece uma alegação não validada e não deve ser incorporada como mecanismo científico confirmado.",
+    "concepts": [
+      "emoção",
+      "expressão",
+      "congruência"
+    ],
+    "claims": [
+      "Explicação eletromagnética é alegação não validada."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DEqamI0h8g0/",
+    "date": "2025-01-10",
+    "timestamp_ranges": [
+      {
+        "label": "sentimentos verdadeiros",
+        "start": 0.0,
+        "end": 5.24
+      },
+      {
+        "label": "eletromagnético",
+        "start": 43.84,
+        "end": 49.92
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Passagem sobre comprovação física contém erro lexical."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DEinw23vlms",
+    "title": "Relevância, atenção e encontro presencial",
+    "summary": "Associa legado à importância de inspirar pessoas próximas. Amplia a concorrência para qualquer conteúdo que dispute a atenção da audiência e apresenta encontros presenciais como espaço de conversa prolongada com menos distrações.",
+    "concepts": [
+      "legado",
+      "atenção",
+      "presencial"
+    ],
+    "distinctions": [
+      "Há relato pessoal e avaliação normativa, sem prova de superioridade universal do encontro presencial."
+    ],
+    "speaker_attribution": "Fala em evento provavelmente de Davi; inclui relato familiar em primeira pessoa.",
+    "transcription_caveats": "ASR contém palavras deformadas e referências situacionais; não inferir contexto privado além do dito.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DEinw23vlms/",
+    "date": "2025-01-07",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 72.66,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DEGYNtaP6wD",
+    "title": "Ambição autoral contra a cópia de referências",
+    "summary": "Davi critica valorizar automaticamente referências estrangeiras e desmerecer iniciativas brasileiras. Relaciona essa postura à mesma lógica de comparação que leva um negócio a copiar concorrentes e assumir posição secundária. Defende criar algo próprio, observar as oportunidades que orientam as referências e desejar liderança no mercado, em vez de apenas reproduzir suas soluções. A construção autoral é ligada à capacidade de ajudar um público e de assumir essa contribuição como função do empreendimento.",
+    "concepts": [
+      "autoralidade",
+      "ambição",
+      "referências brasileiras"
+    ],
+    "distinctions": [
+      "Copiar uma referência versus observar as oportunidades para as quais ela olha."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        47.94
+      ],
+      [
+        47.94,
+        90.7
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; repercussão da própria tese é autorrelato.",
+    "transcription_caveats": [
+      "Nomes e termos em inglês corrompidos; repercussão internacional não conferida."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2024-12-27",
+    "url": "https://www.instagram.com/soudaviribas/reel/DEGYNtaP6wD/"
+  },
+  {
+    "source_id": "DEBNWcoP0CA",
+    "title": "Leitura simbólica de uma cena natalina",
+    "summary": "Interpreta uma cena religiosa por meio de objetos, personagens e suas associações simbólicas. Relaciona os presentes e a criança a temas de matéria, espírito, morte e pureza, construindo uma leitura de significados. O conteúdo deve ser tratado como interpretação cultural apresentada naquele contexto, sem transformá-lo automaticamente em crença pessoal geral ou regra de marketing. Detalhes históricos, doutrinários e nomes próprios não foram verificados nesta transcrição.",
+    "concepts": [
+      "simbolismo",
+      "narrativa religiosa",
+      "interpretação"
+    ],
+    "distinctions": [
+      "Leitura simbólica versus definição de método comercial."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DEBNWcoP0CA/",
+    "date": "2024-12-25",
+    "timestamp_ranges": [
+      {
+        "label": "ouro",
+        "start": 8.2,
+        "end": 14.3
+      },
+      {
+        "label": "criança",
+        "start": 55.7,
+        "end": 68.66
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Nomes e referências religiosas têm deformações no ASR."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DDrN9NaOPLp",
+    "title": "Montagem promocional do Excepcionais",
+    "summary": "Montagem alterna apresentação do convidado e trechos sobre movimentos, atenção e comunicação. Não oferece contexto suficiente para tratar todas as frases como uma exposição contínua ou reconstruir as perguntas completas do episódio.",
+    "concepts": [
+      "divulgação",
+      "movimentos",
+      "economia de atenção"
+    ],
+    "distinctions": [
+      "Credenciais e resultados na apresentação são afirmações de terceiro; não são autoidentificação comprovada."
+    ],
+    "speaker_attribution": "Alterna apresentador, perguntas e falas atribuíveis a Davi; os cortes não foram diarizados.",
+    "transcription_caveats": "ASR e montagem fragmentam passagens; alegações biográficas, comerciais e neuroquímicas não foram verificadas.",
+    "knowledge_status": "montagem_promocional",
+    "url": "https://www.instagram.com/soudaviribas/reel/DDrN9NaOPLp/",
+    "date": "2024-12-17",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 81.88,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DDkwFaSPniH",
+    "title": "Depoimento de participante sobre um movimento empresarial",
+    "summary": "Um participante relata ter utilizado experiência no setor farmacêutico para criar um movimento empresarial e comercializar uma oferta de alto valor. Atribui o impulso a uma experiência formativa anterior e descreve vendas iniciais e necessidade de organizar equipe. Outra voz o parabeniza. O recorte registra um testemunho, sem demonstrar o processo, apresentar documentos ou separar outras causas possíveis dos resultados. Não oferece base para atribuir tais números a uma regra geral do método de Davi.",
+    "concepts": [
+      "depoimento",
+      "movimento empresarial"
+    ],
+    "claims": [
+      "Resultados são narrados pelo participante, não verificados documentalmente."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        38.6
+      ]
+    ],
+    "speaker_attribution": "Participante relata resultados; voz de resposta atribuída provisoriamente a Davi; sem diarização.",
+    "transcription_caveats": [
+      "Nome do movimento e valores financeiros incertos no ASR; nenhuma comprovação."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2024-12-14",
+    "url": "https://www.instagram.com/soudaviribas/reel/DDkwFaSPniH/"
+  },
+  {
+    "source_id": "DDh9tehPkVf",
+    "title": "Pertencimento como interpretação da compra",
+    "summary": "Interpreta decisões de compra por meio do desejo de integrar grupos e compartilhar visões de mundo. Usa roupas, marcas, esportes e religião como exemplos de identificação coletiva, sem que esses exemplos determinem preferências pessoais do apresentador. A necessidade de pertencimento é ligada à sobrevivência em uma explicação abrangente, não validada cientificamente no trecho. A conclusão é uma tese sobre valor simbólico, não uma análise completa de todos os motivos de compra.",
+    "concepts": [
+      "pertencimento",
+      "ideais",
+      "valor simbólico"
+    ],
+    "claims": [
+      "Explicação universal da compra é uma tese do trecho."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DDh9tehPkVf/",
+    "date": "2024-12-13",
+    "timestamp_ranges": [
+      {
+        "label": "pertencimento",
+        "start": 6.32,
+        "end": 14.6
+      },
+      {
+        "label": "visões de mundo",
+        "start": 83.58,
+        "end": 88.86
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Há nomes e frases intermediárias fortemente deformados."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DDc4Z1GPHbP",
+    "title": "Duas imagens ideais de vida",
+    "summary": "Propõe clarificar a vida desejada de quem empreende e a transformação desejada para quem recebe sua ajuda. Desloca o foco da tarefa ou produto isolado para uma imagem de mundo, apresentada como centro da ideologia do negócio.",
+    "concepts": [
+      "imagem ideal",
+      "transformação",
+      "ideologia"
+    ],
+    "distinctions": [
+      "A explicação sobre a origem do marketing ideológico é um relato do locutor."
+    ],
+    "speaker_attribution": "Fala em evento provavelmente de Davi pelo contexto de método e livro em primeira pessoa.",
+    "transcription_caveats": "ASR varia nomes e concordâncias; não verificar autoria histórica apenas pelo relato.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DDc4Z1GPHbP/",
+    "date": "2024-12-11",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 77.46000000000001,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DDadYswvpna",
+    "title": "Identidade como maneira própria de enxergar",
+    "summary": "Davi conduz uma reflexão sobre identidade retirando sucessivamente rótulos como profissão e nome. Questiona identificar a pessoa apenas pelo que faz ou pela sua descrição externa e propõe a visão de mundo como expressão de singularidade. Aplica a ideia à comunicação: profissionais podem tratar do mesmo tema e entregar informações semelhantes, mas construir públicos diferentes por suas interpretações. O trecho funciona como exercício conceitual e retórico, sem resolver empiricamente questões filosóficas sobre identidade e corpo.",
+    "concepts": [
+      "identidade",
+      "visão de mundo",
+      "público"
+    ],
+    "distinctions": [
+      "O que alguém faz versus a perspectiva pela qual interpreta o mundo."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        36.36
+      ],
+      [
+        36.36,
+        88.26
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; respostas de uma pessoa imaginada são encenadas.",
+    "transcription_caveats": [
+      "Passagem sobre nome e corpo corrompida; formulação filosófica não tratada como fato científico."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2024-12-10",
+    "url": "https://www.instagram.com/soudaviribas/reel/DDadYswvpna/"
+  },
+  {
+    "source_id": "DDZ_8Hev7Jr",
+    "title": "Fidelidade à visão e aos valores",
+    "summary": "Exorta a manter compromisso com uma visão de vida, negócio e transformação oferecida aos clientes, contrapondo essa fidelidade à desistência diante de dificuldades. Associa ambição a enriquecimento coerente com valores e rejeita vender algo em que não se acredita. Exemplos de decisões financeiras expressivas ilustram a intensidade do compromisso, mas o corte não apresenta critérios para avaliar risco, capacidade de investimento ou quando uma estratégia deve ser abandonada.",
+    "concepts": [
+      "fidelidade à visão",
+      "valores",
+      "persistência"
+    ],
+    "distinctions": [
+      "Compromisso com valores versus desistência precoce."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DDZ_8Hev7Jr/",
+    "date": "2024-12-10",
+    "timestamp_ranges": [
+      {
+        "label": "fidelidade",
+        "start": 15.0,
+        "end": 24.4
+      },
+      {
+        "label": "valores",
+        "start": 72.2,
+        "end": 82.36
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "O trecho termina antes de completar a pergunta final."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DDXm2APvvl_",
+    "title": "Depoimentos sobre comunicação e mentoria",
+    "summary": "Participante(s) associam a mentoria de Davi a clareza de mensagem, legado e mudanças operacionais. Um relato menciona crescimento de faturamento. O conteúdo documenta percepções de clientes, sem estabelecer resultados auditados ou novos princípios do método.",
+    "concepts": [
+      "depoimento",
+      "comunicação",
+      "mentoria"
+    ],
+    "distinctions": [
+      "Depoimentos e elogios de participantes não devem virar falas ou ensinamentos diretos de Davi."
+    ],
+    "speaker_attribution": "Predominam terceiros falando sobre Davi; possível abertura de outro locutor, sem identificação inequívoca.",
+    "transcription_caveats": "Loop final de 'O que é isso?' excluído; vozes não diarizadas e resultados comerciais não auditados.",
+    "knowledge_status": "depoimento_terceiro",
+    "url": "https://www.instagram.com/soudaviribas/reel/DDXm2APvvl_/",
+    "date": "2024-12-09",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 84.96000000000001,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DDXIIJiuPFm",
+    "title": "Definir a oposição antes de ser definido por ela",
+    "summary": "O locutor apresenta o inimigo de uma narrativa como elemento ambivalente: quem não define sua oposição pode ser definido como adversário por alguém com maior audiência. Convida a identificar o que sustenta um problema, mencionando sistemas, culturas e padrões de pensamento. Acrescenta uma justificativa moral para enfrentar o que considera falso. O recorte não desenvolve critérios para comprovar culpabilidade, avaliar interpretações concorrentes ou demonstrar efeitos dessa escolha sobre a comunicação de um caso real.",
+    "concepts": [
+      "inimigo",
+      "oposição",
+      "posicionamento"
+    ],
+    "claims": [
+      "Os exemplos de oposição incluem sistema, cultura e padrão de pensamento."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        42.64
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; exortação dirigida a uma audiência.",
+    "transcription_caveats": [
+      "Trechos lexicais incertos; dever moral e verdade são avaliações do locutor."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2024-12-09",
+    "url": "https://www.instagram.com/soudaviribas/reel/DDXIIJiuPFm/"
+  },
+  {
+    "source_id": "DDVaqkDR7hs",
+    "title": "Marcador musical sem fala recuperada",
+    "summary": "O arquivo contém somente um marcador genérico de música, sem enunciados suficientes para identificar conceitos ou recomendações. Isso não permite afirmar que a mídia não contenha outra informação, pois não houve revisão audiovisual. A fonte deve continuar registrada, mas seu texto não sustenta extração de conhecimento, atribuição de crenças ou reconstrução de uma fala. A legenda da publicação não foi utilizada para preencher a lacuna.",
+    "concepts": [],
+    "claims": [],
+    "analysis_status": "music_marker_no_knowledge_extraction",
+    "speaker_attribution": "Não há fala identificável no texto; nenhuma atribuição pessoal.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DDVaqkDR7hs/",
+    "date": "2024-12-08",
+    "timestamp_ranges": [
+      {
+        "label": "Texto integral sem tese recuperável",
+        "start": 0.0,
+        "end": 28.58
+      }
+    ],
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Texto sem fala substantiva; flag low_confidence_segment."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": [
+      "low_confidence_segment"
+    ]
+  },
+  {
+    "source_id": "DDUgApkRgM6",
+    "title": "Liderança como criação de valores",
+    "summary": "Usa uma alegoria de leão, dragão e criança para apresentar liderança como recusa de imposições e abertura à criação de valores próprios. Associa movimento à transformação de uma realidade no potencial que ela poderia alcançar.",
+    "concepts": [
+      "valores",
+      "autonomia",
+      "liderança"
+    ],
+    "distinctions": [
+      "Alegoria filosófica, sem identificação de obra ou autor na fala recuperada."
+    ],
+    "speaker_attribution": "Fala em evento, provavelmente de Davi pelo contexto editorial; locutor não autenticado.",
+    "transcription_caveats": "ASR deforma expressões centrais da alegoria; não completei referências literárias ausentes.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DDUgApkRgM6/",
+    "date": "2024-12-08",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 54.760000000000005,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  },
+  {
+    "source_id": "DDSl4aXSDzo",
+    "title": "Fidelidade à visão e continuidade de uma obra",
+    "summary": "Na parte inteligível da transcrição, uma voz relaciona o começo de uma obra à escolha de permanecer fiel a uma visão. Essa visão abrange a própria vida, as pessoas ajudadas e um mundo ideal. A falta de continuidade é atribuída à perda dessa fidelidade, mesmo quando existe potencial. O recorte não mostra exemplos suficientes para testar a proposição. Fragmentos iniciais não foram aproveitados nem reconstruídos a partir da legenda da postagem.",
+    "concepts": [
+      "visão",
+      "fidelidade",
+      "continuidade"
+    ],
+    "claims": [
+      "A fala relaciona fidelidade à visão com continuidade de uma obra."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        49
+      ]
+    ],
+    "speaker_attribution": "Voz expositiva não confirmada; trecho de evento sem diarização.",
+    "transcription_caveats": [
+      "Abertura repetitiva e corrompida; autoria vocal e cortes pedem revisão."
+    ],
+    "status": "partial_pending_audio_review",
+    "date": "2024-12-07",
+    "url": "https://www.instagram.com/soudaviribas/reel/DDSl4aXSDzo/"
+  },
+  {
+    "source_id": "DDFORV2uvUq",
+    "title": "Gancho e reviravolta no conteúdo",
+    "summary": "Descreve uma estrutura que acrescenta gancho inicial e reviravolta à sequência de introdução, desenvolvimento e conclusão. A abertura parece desconectada do tema, depois uma conexão reorganiza o sentido e conduz ao conteúdo e à oferta. O relato explica um procedimento de composição e o associa ao desempenho de carrosséis. Não apresenta comparação controlada com outras estruturas, portanto a eficácia mencionada deve permanecer como resultado declarado pelo apresentador.",
+    "concepts": [
+      "gancho",
+      "reviravolta",
+      "estrutura narrativa"
+    ],
+    "distinctions": [
+      "Abertura aparentemente desconectada versus conexão revelada depois."
+    ],
+    "url": "https://www.instagram.com/soudaviribas/reel/DDFORV2uvUq/",
+    "date": "2024-12-02",
+    "timestamp_ranges": [
+      {
+        "label": "gancho viral",
+        "start": 24.2,
+        "end": 28.6
+      },
+      {
+        "label": "reviravolta",
+        "start": 28.6,
+        "end": 43.4
+      }
+    ],
+    "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "A palavra carrosséis está deformada; contexto anterior ausente."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DC9S2XKufcT",
+    "title": "Registro com ASR vazio",
+    "summary": "O arquivo foi inspecionado e não contém texto ou segmentos. Nenhum conhecimento de fala foi extraído; a publicação permanece como referência documental para eventual revisão audiovisual.",
+    "concepts": [],
+    "distinctions": [
+      "A descrição menciona uma palestra, mas não foi usada para preencher a fala ausente."
+    ],
+    "speaker_attribution": "Sem locutor identificável pelo ASR vazio.",
+    "transcription_caveats": "Transcrição vazia; não comprova ausência de fala no áudio original e não permite sintetizar conteúdo.",
+    "knowledge_status": "sem_fala_recuperada",
+    "url": "https://www.instagram.com/soudaviribas/reel/DC9S2XKufcT/",
+    "date": "2024-11-29",
+    "timestamp_ranges": []
+  },
+  {
+    "source_id": "DC7iV30PI1z",
+    "title": "Formato a serviço da habilidade do comunicador",
+    "summary": "Davi defende escolher formatos que expressem melhor as capacidades do especialista, em vez de subordinar seu trabalho a um modelo obrigatório. Propõe testar e observar quais formatos combinam com seu estilo, comparando escrita e fala. Usa a preferência pessoal por apresentações no palco para explicar a presença de cortes de eventos em seus conteúdos. A orientação envolve adequação entre habilidade e expressão, sem demonstrar que algum formato tenha desempenho superior para todos os públicos.",
+    "concepts": [
+      "formato",
+      "habilidade",
+      "estilo"
+    ],
+    "distinctions": [
+      "O formato serve à capacidade do comunicador, não o contrário."
+    ],
+    "timestamp_ranges": [
+      [
+        0,
+        28.62
+      ]
+    ],
+    "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; preferência pelo palco é autorrelato.",
+    "transcription_caveats": [
+      "Recorte breve, sem comparação de desempenho entre formatos."
+    ],
+    "status": "usable_with_caveats",
+    "date": "2024-11-28",
+    "url": "https://www.instagram.com/soudaviribas/reel/DC7iV30PI1z/"
+  },
+  {
+    "source_id": "DCxpYO6Nqre",
+    "title": "Trecho possivelmente musical sem tese conceitual",
+    "summary": "O texto recuperado tem aparência de trecho musical e frases de caráter afetivo, sem uma exposição reconhecível de método, argumento ou recomendação. Não foi tratado como declaração pessoal do titular do perfil. Como a voz não está identificada e o áudio não foi revisado, também não foi atribuída autoria da composição. O item integra o inventário, mas fica fora do conhecimento conceitual extraído do lote.",
+    "concepts": [],
+    "claims": [],
+    "analysis_status": "likely_lyrics_no_knowledge_extraction",
+    "speaker_attribution": "Possível trecho musical; voz e autoria não identificadas.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DCxpYO6Nqre/",
+    "date": "2024-11-25",
+    "timestamp_ranges": [
+      {
+        "label": "Texto integral sem tese recuperável",
+        "start": 0.0,
+        "end": 22.0
+      }
+    ],
+    "transcription_caveats": [
+      "ASR local sem revisão humana.",
+      "Possível letra musical; não usar como crença pessoal."
+    ],
+    "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+    "transcription_quality_flags": []
+  },
+  {
+    "source_id": "DCuwXPCPgP2",
+    "title": "MRD e influência sobre a comunidade",
+    "summary": "Apresenta mito, rito e doutrina como influência sobre pensamento, comportamento e julgamento moral da audiência. Usa retórica de controle desses domínios e associa o método a conversão, retenção e manutenção do engajamento comunitário.",
+    "concepts": [
+      "MRD",
+      "comunidade",
+      "conversão"
+    ],
+    "distinctions": [
+      "Efeitos diretos sobre vendas e retenção são afirmados, sem demonstração no trecho."
+    ],
+    "speaker_attribution": "Exposição provavelmente de Davi pelo método apresentado; sem autenticação audiovisual.",
+    "transcription_caveats": "ASR deforma uma expressão sobre julgamento moral; não importei definições adicionais da descrição.",
+    "url": "https://www.instagram.com/soudaviribas/reel/DCuwXPCPgP2/",
+    "date": "2024-11-23",
+    "timestamp_ranges": [
+      {
+        "start": 0,
+        "end": 42.2,
+        "scope": "fala recuperada integral"
+      }
+    ]
+  }
+]

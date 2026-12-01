@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-pEkLCqo9PrA",
+  "video_id": "pEkLCqo9PrA",
+  "url": "https://www.youtube.com/watch?v=pEkLCqo9PrA",
+  "title": "Derrapadas de Copywriting-2: Produto Xarope",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 220,
+  "priority": 54,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160424",
+  "caption_files": [
+    "pEkLCqo9PrA.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:43Z",
+  "platform": "YouTube",
+  "caption_sha256": "bf808ce49c0680226f540fe240aaa1660d9b7f7ae87e56d66f6a08d88fe4b46c",
+  "transcript_word_count": 626,
+  "raw_path": "brutos/fontes/yt-peklcqo9pra.md",
+  "treated_path": "tratados/fontes/yt-peklcqo9pra.md",
+  "metadata_path": "brutos/metadados/yt-peklcqo9pra.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

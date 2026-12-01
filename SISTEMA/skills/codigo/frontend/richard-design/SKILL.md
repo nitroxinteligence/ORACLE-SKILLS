@@ -1,5 +1,5 @@
 ---
-name: oracle-skill-77980fa63792f346f0c7
+name: richard-design
 description: >-
   Playbook for designing SaaS and startup products that convert, retain, and monetize —
   landing pages & CRO, checkout & forms, onboarding/activation, churn reduction, pricing
@@ -9,7 +9,6 @@ description: >-
   growth, or positioning for a startup or SaaS. Distilled from product designer Richard
   (@richardrx). Not for use on gambling, betting, or casino products.
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 # Revenue-Centric Design
 

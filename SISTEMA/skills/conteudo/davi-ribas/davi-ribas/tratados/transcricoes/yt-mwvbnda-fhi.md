@@ -1,0 +1,2081 @@
+---
+id: "dr-tratados-transcricoes-yt-mwvbnda-fhi"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/mwVbNDa-FhI.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=mwVbNDa-FhI"
+source_path: "brutos/davi/youtube_native/mwVbNDa-FhI.json"
+captured_at: "2026-10-21T18:59:33-03:00"
+sha256: "2f1fa9430db0e01246d73d8c00b2129dee01efc49a9176c16a9ffd966e0b2933"
+trust_status: "unreviewed"
+source_id: "yt:mwVbNDa-FhI"
+source_date: "2023-11-28"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 4962
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# O SEGREDO PARA ESCALAR SEU NEGÓCIO DIGITAL (Masterclass Secreta)
+
+Fonte: [O SEGREDO PARA ESCALAR SEU NEGÓCIO DIGITAL (Masterclass Secreta)](https://www.youtube.com/watch?v=mwVbNDa-FhI). Publicação: 2023-11-28. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/mwVbNDa-FhI.json`)
+
+Notas de revisão textual: `{"reading_mode": {"type": "thematic_segments", "selection_rule": "segment.start in [start,end)", "windows_seconds": [[530, 830], [1400, 2160], [2500, 2690], [2770, 2910]], "segments_read": 580, "available_segments": 2038}}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/narrativa-e-storytelling|Narrativa e storytelling]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:03.44** estamos ao vivo E aí minha gente como é
+- **00:05.48** que vocês
+- **00:07.16** estão entrando ao vivo avisando aqui pra
+- **00:10.88** nossa Red de operações que tá lá
+- **00:12.92** cuidando da empresa quanto eu venho aqui
+- **00:14.76** fazer Live ó minha gente e aí como é que
+- **00:17.28** vocês estão sejam muito bem-vindos a
+- **00:19.64** essa noite masterclass o segredo da
+- **00:22.04** escala eu vou revelar para você de fato
+- **00:23.80** segredo da escala tá quero ver de onde
+- **00:26.00** vocês são fala assim ó escreve aí no
+- **00:28.24** comentário de onde vocês são e qual que
+- **00:29.76** é o o nicho de vocês escreve aí De onde
+- **00:31.60** você é né Rio São Paulo você é aqui de
+- **00:34.44** Floripa ou é e também Qual que é o teu
+- **00:37.64** nicho Onde você trabalha né qual que é
+- **00:39.56** teu nicho O que que você faz tão vendo
+- **00:42.08** aí Ó vira para cá irmão para eu ver os
+- **00:43.64** comentários ó Galera de São Paulo São
+- **00:47.08** Paulo consultor de investimentos São
+- **00:49.72** Paulo nicho de emagrecimento
+- **00:51.68** emagrecimento é massa bata nicho
+- **00:53.64** especialite Em relacionamentos psicólogo
+- **00:56.28** médico muito bom galera da Medicina tá
+- **00:58.52** escalando no digital demais
+- **01:00.96** faturo seis dígitos quero ir pros ses
+- **01:03.52** essa Live é para mim e é para você que
+- **01:05.04** bom que você se inscreveu hã gastando
+- **01:08.00** demais em tráfego vim entender que
+- **01:09.72** segredo da escala é esse muito bom vocês
+- **01:11.52** estão no lugar certo minha gente ó eu
+- **01:13.48** vou revelar para vocês de fato hoje o
+- **01:15.20** segredo da escala como é que você vai
+- **01:16.48** fazer para escalar com mais lucro com
+- **01:18.48** mais previsibilidade de fato atraindo os
+- **01:20.76** clientes certos de fato Vendendo muito
+- **01:22.60** agora no início de 2024 sem precisar
+- **01:25.80** depender de tráfego pago que acontece
+- **01:28.24** você sabe que quando mais o mercado
+- **01:30.48** avança mais ele satura mais tá ficando
+- **01:32.52** difícil vender e é natural que o jogo
+- **01:34.16** fique cada vez mais difícil por dois
+- **01:36.12** motivos você não consegue chamar atenção
+- **01:38.08** do teu cliente tá cada vez mais difícil
+- **01:39.76** chamar atenção do teu cliente e também
+- **01:42.52** também também também tá cada vez mais
+- **01:44.40** caro anunciar gastar rio de dinheiro em
+- **01:46.92** tráfego pago então se você quer escalar
+- **01:49.04** o seu negócio aumentar o seu faturamento
+- **01:51.68** construir uma comunidade engajada de
+- **01:53.76** fato de gente que compra que não pede
+- **01:55.80** desconto que não compra uma vez mas
+- **01:57.40** compra várias vezes de você is você aqui
+- **01:59.32** é de fato se posicionar como autoridade
+- **02:01.24** máxima no seu mercado essa Live aqui é
+- **02:03.44** para vocês tá vocês estão exatamente no
+- **02:05.36** lugar certo muito bom que vocês se
+- **02:07.32** inscreveram aqui né Vamos começando a
+- **02:09.92** galera já entrando Nossa quase 700
+- **02:12.12** pessoas 800 pessoas ao vivo praticamente
+- **02:14.60** já vamos começar para não enrolar que eu
+- **02:16.48** sou um cara direto ao ponto tá para você
+- **02:18.24** que ainda não me conhece que tá chegando
+- **02:20.04** aqui agora que chegou pelos nossos
+- **02:22.20** anúncios meu nome é David Ribas eu sou o
+- **02:24.52** especialista número um em criação de
+- **02:26.16** movimento do Brasil eu criei uma
+- **02:28.04** metodologia chamada marketing Lógico que
+- **02:30.56** já gerou mais de 50 milhões de reais PR
+- **02:33.04** os nossos mentorados temos grandes cases
+- **02:35.36** de sucesso grandes líderes de mercado
+- **02:37.08** que são cases nossos e o que eu tô
+- **02:39.04** fazendo aqui agora é a primeira vez que
+- **02:40.48** eu faço que é abrir um workflow
+- **02:43.32** background total da nossa metodologia de
+- **02:45.60** maneira Ampla de maneira gratuita na
+- **02:47.40** internet eu nunca fiz isso antes para
+- **02:49.04** vocês entenderem nosso mastermind de
+- **02:51.04** hoje custa r$ 1.000 minha mentoria
+- **02:52.96** individual começa em 120.000 e as nossas
+- **02:55.40** imersões presenciais onde eu abro essa
+- **02:57.44** metodologia que eu vou mostrar para
+- **02:58.60** vocês hoje
+- **03:01.28** custam no mínimo r$ 2.0 PR você entrar
+- **03:04.00** por que que eu tô te falando isso só
+- **03:05.12** para você entender que de fato o que eu
+- **03:06.48** tô te entregando aqui não é uma nova
+- **03:08.36** eraz inha do digital é uma coisa que é
+- **03:10.40** validada em mastermind é uma coisa que é
+- **03:12.52** entregue pra gente que fatura muito e
+- **03:14.48** que tá mudando o jogo das pessoas dos
+- **03:16.96** seis pros sete dígitos dos sete pros
+- **03:19.44** oito dígitos aí você fala assim ó Davi
+- **03:21.32** eu faturo cinco dígitos eu faturo 10 20
+- **03:24.20** 50.000 por mês então você vai faturar
+- **03:26.20** 100 200 300 que isso aqui que eu vou te
+- **03:27.92** mostrar serve para qualquer nível de
+- **03:30.36** mercado seja você o iniciante tá
+- **03:33.04** começando a faturar teus 10 20 30.000 ou
+- **03:35.48** para alguém que já fatura S múltiplos
+- **03:37.84** sete dígitos tá porque todo mundo vai
+- **03:39.32** sofrer com as mesmas dores é isso você
+- **03:40.88** tem que
+- **03:42.20** entender independente do quanto você
+- **03:44.28** fatura no mercado todo mundo vai sofrer
+- **03:46.04** Que que
+- **03:47.80** foi a pessoal do grupo né Ó você que tá
+- **03:50.68** no grupo aí você que tá no grupo eu já
+- **03:52.44** tô ao vivo aqui tava falando com o
+- **03:53.92** pessoal interrompi aqui a Live para você
+- **03:56.48** entrar aqui com a gente tá eu vou
+- **03:57.76** começar a explicar o conteúdo agora até
+- **03:59.64** agora só receber a galera clica aqui e
+- **04:02.56** entra que vai ser transformador pro teu
+- **04:04.52** negócio vai ser de fato gente olha só
+- **04:06.88** sem mais delongas vou explicar para
+- **04:08.76** vocês o que que tá acontecendo no
+- **04:10.48** mercado e por que você precisa aprender
+- **04:14.00** isso aqui que eu vou te ensinar porque
+- **04:15.96** que você precisa dominar criação de
+- **04:17.96** movimento que que você precisa dominar
+- **04:20.16** construção de comunidade engajada já vou
+- **04:22.04** puxar o iPad aqui joga o iped aí ô time
+- **04:24.64** Por favor Joga aí na tela que eu vou
+- **04:27.52** mostrar pra galera uma coisa legal
+- **04:28.88** imagina o seguinte ó Isso aqui é o
+- **04:31.00** mercado tá isso aqui é o mercado digital
+- **04:33.56** isso aqui é onde as pessoas estão
+- **04:34.84** vendendo imagina que cada brinquedinho
+- **04:37.24** desse aqui cada carinha desse aqui é um
+- **04:39.88** cliente beleza Como se o mercado ele
+- **04:41.68** tivesse então cheio de cliente tem um
+- **04:43.56** monte de cliente aqui querendo comprar
+- **04:45.60** querendo de fato te dar dinheiro só que
+- **04:47.44** o que que acontece todo dia todo dia
+- **04:51.04** todo dia todo dia sem exceção todo dia
+- **04:53.00** sem exceção entra gente nova no mercado
+- **04:56.88** entra gente nova no mercado todos os
+- **04:59.16** dias
+- **05:00.12** sem exceção que acontece quando muita
+- **05:02.84** gente nova começa a entrar no mercado
+- **05:04.52** que acontece quando muita gente nova
+- **05:06.24** começa a tentar vender para esses mesmos
+- **05:08.36** clientes que são a bolha natural todos
+- **05:11.60** eles vão
+- **05:12.72** competir pela atenção e pelo bolço dessa
+- **05:16.00** galera e aí Acontece uma coisa
+- **05:18.68** extremamente interessante Acontece uma
+- **05:20.92** coisa extremamente importante quanto
+- **05:23.00** mais gente investindo quanto mais gente
+- **05:25.24** tentando anunciar quanto mais gente
+- **05:27.04** tentando produzir conteúdo chamar
+- **05:28.56** atenção criar seus Stories suas lives
+- **05:30.72** seus anúncios menos essa galera tem
+- **05:33.16** atenção direcionada E aí você começa a
+- **05:36.20** competir e criar pequenas bolhas aqui
+- **05:37.80** dentro e aí mais gente entra mais gente
+- **05:40.68** entra mais gente entra que acontece vai
+- **05:42.60** ficando cara anunciar para essa galera
+- **05:44.12** aqui
+- **05:44.92** nãoé essa galera vê anúncio de todo
+- **05:47.48** mundo e é um erro seu achar isso tá é um
+- **05:49.56** erro seu achar que seu cliente só vê
+- **05:52.52** você é um erro seu achar que o seu
+- **05:54.76** cliente só vê você que ele só compra de
+- **05:56.64** você que você é o único do teu mercado
+- **05:58.84** você pode se se tornar com essa
+- **06:00.08** metodologia aqui que eu vou te mostrar
+- **06:01.72** hoje você vai poder se tornar a
+- **06:02.84** referência máxima do seu mercado mas se
+- **06:04.84** você não entender isso aqui você de fato
+- **06:06.72** vai ter que entender que tem um monte de
+- **06:08.20** gente competindo pelo teu cliente agora
+- **06:09.56** Isso é óbvio mas é importante dizer por
+- **06:11.44** quê Porque essa galera não tá ali pronta
+- **06:15.20** para comprar de você e quanto mais você
+- **06:18.24** tentar investir mais caro você vai ter
+- **06:19.72** que estar disposto a pagar Davi quando
+- **06:21.64** que eu não tenho que dominar isso aqui
+- **06:22.92** que você tá me ensinando quando que eu
+- **06:24.56** não tenho que saber construir uma
+- **06:25.68** comunidade engajada quando que eu não
+- **06:27.32** tenho que dominar a criação de movimento
+- **06:28.92** quando tá desgosto a investir milhões em
+- **06:31.24** anúncio com pouco lucro é isso que você
+- **06:32.72** quer escreve não aí no comentário se é
+- **06:34.68** esse que você não quer se você não quer
+- **06:37.00** ter que investir milhões sem ter lucro
+- **06:39.44** que é o que vai acontecer se você não
+- **06:41.48** mudar esse jogo aqui então Qual é teu
+- **06:43.72** problema hoje né que que acontece com o
+- **06:45.08** mercado hoje você investe muito e tem
+- **06:46.92** pouco lucro você tem baixo engajamento
+- **06:49.52** teus clientes pedem desconto você não
+- **06:52.12** consegue escalar você aumenta o
+- **06:53.84** investimento mas não aumenta o
+- **06:55.04** faturamento você não consegue faturar o
+- **06:57.40** quanto você gostaria você quer faturar
+- **06:59.44** mais pro próximo disto não é escreve aí
+- **07:01.56** eu quero escalar só para eu entender
+- **07:03.52** Quem é que quer de fato escalar que o
+- **07:05.00** que eu quero mostrar que é o segredo da
+- **07:06.40** escala se você entendeu isso aqui ou
+- **07:08.92** seja você entendeu que tem cada vez mais
+- **07:11.28** gente no mercado e tá cada vez mais
+- **07:13.68** difícil anunciar e vai ficar cada vez
+- **07:15.60** mais difícil tá isso aqui não é a
+- **07:17.00** primeira vez que acontece não o Russell
+- **07:18.72** branson inclusive quem conhece aí
+- **07:20.60** escreve eu o Russell branson é o maior
+- **07:23.00** funileiro maior especialista em funis de
+- **07:24.92** venda da internet e ele foi o cara que
+- **07:27.48** lá em 2015 no livro dotcom Secrets
+- **07:30.88** explicou que ia acontecer isso aqui no
+- **07:32.92** mercado que a cada ano que passaria
+- **07:35.76** ficaria mais difícil mais Car anunciar
+- **07:38.00** mais difícil chamar a atenção das
+- **07:39.36** pessoas porque tá todo mundo competindo
+- **07:41.28** pelos mesmos clientes Então qual que é a
+- **07:43.60** solução para isso você construir uma
+- **07:45.36** comunidade engajada que te permita
+- **07:47.08** escalar com lucro e eu vou te mostrar
+- **07:49.16** como fazer isso vou te mostrar todos os
+- **07:50.68** conceitos Fi em paz só que é só
+- **07:52.56** introdução para você entender o contexto
+- **07:54.00** Então volta pro iPad aqui entende o
+- **07:56.36** seguinte enquanto tá todo mundo tentando
+- **07:58.68** chamar atenção desses clientes esse
+- **08:01.32** fenômeno das coisas ficarem cada vez
+- **08:03.64** mais caras de anunciar fica cada vez
+- **08:05.40** mais caro e de ficar cada vez mais
+- **08:06.76** difícil vender a gente vai chamar aqui
+- **08:09.20** de
+- **08:11.20** saturação saturação em
+- **08:15.12** cadeia tá saturação em Cadeia que que é
+- **08:18.28** a saturação em Cadeia né tão entendendo
+- **08:20.80** saturação em Cadeia é o seguinte você tá
+- **08:23.72** a cada dia que passa um pouco mais longe
+- **08:26.48** de ter esse cliente só para você porque
+- **08:28.56** tem mais entrando no mercado digital tem
+- **08:31.00** mais gente investindo alto tem mais
+- **08:33.12** gente querendo vender para esse mesmo
+- **08:34.40** cara só que ao mesmo tempo olha aqui
+- **08:36.96** onde entra o segredinho esse cliente
+- **08:39.92** esse cliente que tá nessa bolha ele não
+- **08:43.88** tá ali para comprar um produto ele tá
+- **08:46.52** ali por duas coisas que a antropologia
+- **08:48.96** explica pra gente e Aqui começa o
+- **08:50.36** conteúdo profundo nível da vir Ribas
+- **08:52.56** você vai entender Por que a minha
+- **08:53.76** metodologia diferenciada tá as pessoas
+- **08:57.24** os seres humanos no geral eles querem
+- **08:58.96** duas coisas na vida só Alguém sabe o que
+- **09:00.36** que é escreve aí se você souber que que
+- **09:02.44** é tem duas coisas só que eles querem e
+- **09:04.88** não é dor e fugir da dor e buscar o
+- **09:07.52** prazer não é dinheiro e Sexo o ser
+- **09:10.00** humano ele quer identidade e
+- **09:11.36** pertencimento tá ele quer identidade e
+- **09:15.56** pertencimento que que é identidade
+- **09:17.52** pertencimento é o que molda o ser humano
+- **09:20.80** se sentir Amado no mundo que que o ser
+- **09:23.60** humano quer de fato ele quer ser amado
+- **09:24.92** no mundo ele quer sentir que ele faz
+- **09:26.64** parte de uma tribo Então quais são as
+- **09:29.16** idades Quais são as empresas Quais são
+- **09:30.96** os experts do mercado que mais vendem
+- **09:32.80** são aqueles que são capazes de criar uma
+- **09:34.36** tribo engajada isso é mais fácil de
+- **09:36.48** fazer do que imagina você só tem que
+- **09:37.84** entender um conceito para isso quando
+- **09:39.76** você constrói uma
+- **09:41.80** comunidade quando você constrói uma
+- **09:44.20** comunidade engajada ou melhor vamos
+- **09:45.60** chamar de movimento você já entendeu o
+- **09:47.80** contexto certo para isso aqui quando
+- **09:49.72** você constrói um movimento você acaba
+- **09:52.24** com a saturação em cadeia por quê Porque
+- **09:54.60** você não só se posiciona diferente no
+- **09:56.88** mercado você não só vem com uma mensagem
+- **09:59.36** mais forte você não só vem com uma
+- **10:02.36** narrativa que chama mais a atenção do
+- **10:04.44** teu cliente quanto você é capaz de
+- **10:07.08** construir uma comunidade engajada e fiel
+- **10:09.28** e aí você constrói uma coisa chamada
+- **10:10.72** ecossistema Ou seja você consegue vender
+- **10:12.60** várias vezes várias coisas para esse
+- **10:14.32** mesmo cliente e aí sim você fica imune a
+- **10:17.28** saturação em Cadeia porque se eu tenho
+- **10:18.88** uma comunidade engajada eu não preciso
+- **10:20.76** ficar investindo infinitamente em
+- **10:23.20** anúncios cada vez mais caros eu posso
+- **10:26.16** focar em escalar a jornada desse cliente
+- **10:29.16** ali dentro e ao mesmo tempo quando a
+- **10:31.68** minha comunidade é engajada que acontece
+- **10:33.80** a galera que já é membro da comunidade
+- **10:35.84** os próprios membros da comunidade são
+- **10:37.92** tão engajados com aquela narrativa
+- **10:39.60** ideológica eu vou explicar para você
+- **10:41.36** ainda nessa Live como construir isso na
+- **10:43.08** prática eles são tão engajados nisso
+- **10:45.16** aqui que que acontece eles mesmo
+- **10:47.04** evangelizam eles mesmo falam bem de você
+- **10:49.16** eles mesmo te repost eles mesmo
+- **10:51.12** compartilham eles mesmo comentam eles
+- **10:53.08** fomentam o teu engajamento acontecer
+- **10:55.16** então quando o teu engajamento acontece
+- **10:56.84** de uma maneira centralizada na
+- **10:58.36** comunidade
+- **10:59.96** Olha a magia fica mais barato chama mais
+- **11:03.16** atenção teu envolvimento é maior e o teu
+- **11:05.84** custo é menor faz sentido escreve aí se
+- **11:09.28** faz sentido escreve assim ó faz escreve
+- **11:11.80** faz sentido se faz sentido é isso que
+- **11:15.08** você tem que entender construir uma
+- **11:17.60** comunidade engajada como é que eu faço
+- **11:19.12** isso tem três pilares tá para você de
+- **11:21.12** fato construir uma comunidade engajada e
+- **11:24.00** PR você de fato conseguir construir um
+- **11:26.28** negócio sólido sustent com
+- **11:30.24** escala maior faturamento maior lucro e
+- **11:34.92** menos
+- **11:36.00** risco que é isso que você tá buscando
+- **11:38.16** aqui três pilares para isso tá três
+- **11:40.60** pilares para você começar o teu 2024
+- **11:43.20** faturando muito pelo menos três vezes
+- **11:46.56** mais sem mentira isso aqui é real
+- **11:48.84** oficial isso aqui é dado dos nossos
+- **11:51.56** clientes tá a coisa explode mesmo você
+- **11:53.32** vai entender essas três coisas aqui tá
+- **11:54.96** são três princípios do que a gente chama
+- **11:56.92** de marketing ideológico tá então o que
+- **11:59.52** que é o marketing
+- **12:03.28** ideológico eu vou explicar o conceito de
+- **12:05.44** ideologia depois não achar que é coisa
+- **12:07.28** de esquerda porque não é pelo amor de
+- **12:08.68** Deus longe disso entende o que eu tô te
+- **12:11.24** falar tá são três princípios primeiro
+- **12:13.76** princípio criação de
+- **12:17.64** movimento criação de
+- **12:22.20** movimento depois ecossistema de
+- **12:27.88** produtos
+- **12:31.96** e depois funis de
+- **12:36.56** doutrinação aí você fala assim Davi
+- **12:40.00** funil de doutrinação é a mesma coisa que
+- **12:42.32** um funil de vendas não é muito mais
+- **12:44.88** poderoso que funio de vendas porque você
+- **12:46.64** trabalha com os níveis de atenção
+- **12:48.16** inconsciente com sistema de crenças do
+- **12:50.36** cliente então você atrai o cara pela
+- **12:52.56** crença você capta primeiro por uma
+- **12:54.20** narrativa forte depois você vende isso
+- **12:56.56** faz ele ser um cliente mais barato eu
+- **12:58.00** vou explicar para vocês como é que isso
+- **12:59.24** aqui funciona tá então volta aqui pros
+- **13:01.00** três pilares que que é criação de
+- **13:02.84** movimento é você construir uma narrativa
+- **13:06.04** uma narrativa de marca uma narrativa que
+- **13:09.36** atrai os clientes certos baseada numa
+- **13:12.04** coisa chamado sistema de
+- **13:15.96** crenças vê se faz sentido comigo tá Vê
+- **13:18.88** se faz sentido comigo as pessoas entende
+- **13:21.44** Esse princípio aqui compram o que você
+- **13:23.92** acredita antes de comprar o que você
+- **13:25.92** vende as pessoas compram o que você
+- **13:28.92** acredita antes de comprar o que você
+- **13:30.20** vende se você é um coprodutor compra que
+- **13:32.32** o teu Expert acredita antes de comprar o
+- **13:34.48** que você vende se você é Don de uma
+- **13:35.72** marca compra um que a tua marca acredita
+- **13:37.84** antes de comprar o que você
+- **13:39.48** vende Beleza então se Elas compram o que
+- **13:42.20** você acredita antes do que você vende
+- **13:45.00** que que você tem que saber fazer você
+- **13:46.52** tem que saber engajá-los
+- **13:48.28** pelas crenças da marca quer um exemplo
+- **13:51.04** disso aqui tem um exemplo muito bom quem
+- **13:53.12** conhece a marca dov aí escreve aí quem
+- **13:56.00** conhece a marca dov escreve eu né A AD
+- **13:58.88** dov a dov um tempo atrás ela criou uma
+- **14:02.92** campanha n que não tinha nada a ver com
+- **14:05.84** sabonete ela fez um anúncio que não
+- **14:07.88** tinha nada a ver com sabonete e ela
+- **14:10.44** vendeu usando o mesmo anúncio durante 12
+- **14:14.24** anos 12 anos aí você entende digital
+- **14:17.40** você vai dizer assim para mim Davi Como
+- **14:18.72** assim rodar o mesmo anúncio por 12 anos
+- **14:21.08** e vender milhões é você vai entender
+- **14:23.76** agora A Dove ela criou uma campanha
+- **14:26.72** chamada for
+- **14:29.76** real
+- **14:31.48** Beauty for real Beauty que que é for
+- **14:34.80** real Beauty é uma campanha que vendia um
+- **14:36.76** movimento e não um produto não era sobre
+- **14:39.88** sabonete mas sobre a identificação
+- **14:42.12** ideológica sobre se conectar com aquela
+- **14:44.48** mensagem de forma que qualquer coisa que
+- **14:46.44** aquela marca vendeu quero comprar
+- **14:47.84** entendeu aí você fala Davi ainda não
+- **14:50.40** entendi o que é movimento você falou da
+- **14:52.00** Dove você falou de outros teus que de
+- **14:54.44** sucesso você falou da galera que teve
+- **14:55.96** resultado mas eu quero entender o que
+- **14:57.04** que é movimento Então vamos lá vou te
+- **14:58.32** explicar que criação de movimento Mas
+- **15:00.56** numa
+- **15:01.60** pirâmide com quatro níveis de mercado
+- **15:05.64** beleza imaginou a pirâmide primeiro
+- **15:08.96** nível A gente tem o seguinte empresa ó
+- **15:11.36** quatro níveis de mercado primeiro nível
+- **15:13.64** A gente tem
+- **15:17.84** empresa segundo nível A gente tem
+- **15:21.64** marca terceiro nível A gente tem
+- **15:26.56** comunidade terceiro Nível A quarto nível
+- **15:29.12** que vez a gente tem
+- **15:31.96** movimento empresa marca comunidade
+- **15:35.64** movimento aí você fala assim Davi Como
+- **15:37.72** assim são níveis de sofisticação de
+- **15:39.68** posicionamento se você se comunica com
+- **15:41.92** empresa me perdoa você já perdeu o jogo
+- **15:43.72** velho você já perdeu o jogo você não vai
+- **15:46.68** conseguir escalar porque uma empresa o
+- **15:48.52** que que ela vende ela vende um produto e
+- **15:51.52** produto escreve assim para mim ó produto
+- **15:53.44** é commodity as pessoas não compram valor
+- **15:55.60** prático das coisas o que Cobra Caro o
+- **15:58.08** que tem valor de fato o que engaja de
+- **16:00.60** verdade é valor
+- **16:02.92** intrínseco troque valor prático por
+- **16:05.52** valor intrínseco que que é valor prático
+- **16:07.84** valor prático é coisa associada à
+- **16:09.96** necessidade então por exemplo eu estou
+- **16:11.80** com sede eu quero beber uma água mas se
+- **16:14.00** eu tô com sede eu quero beber um água
+- **16:15.40** qual queer marca serve né que que eu vou
+- **16:17.44** escolher você em vez do concorrente
+- **16:18.84** responde
+- **16:20.76** aí e aí já responde uma outra coisa o
+- **16:24.12** que que me faria escolher você em vez do
+- **16:26.92** concorrente já que você vende o valor
+- **16:29.20** prático de um produto nada
+- **16:32.72** né você é exatamente igual ao teu
+- **16:35.52** concorrente então o que que muda aqui
+- **16:38.32** muda quando eu subo de nível né muda
+- **16:41.72** quando eu subo de nível e eu venho para
+- **16:43.80** o nível
+- **16:45.64** marca né marca que que é uma marca uma
+- **16:50.08** marca vende de
+- **16:52.52** significado então enquanto um
+- **16:55.04** produto ele vende
+- **16:57.48** apenas necessidade prática valor prática
+- **17:00.48** marca vende de significado só que mesmo
+- **17:02.96** assim marcas também competem entre
+- **17:05.44** si onde que você muda o jogo onde que
+- **17:07.92** você para de gastar milhões em tráfego
+- **17:09.96** né quando que você começa a escalar com
+- **17:12.60** lucro e
+- **17:13.80** previsibilidade quando você constrói uma
+- **17:15.92** comunidade você fala Davi deve dar um
+- **17:17.76** trabalho do [ __ ] não dá bicho é só
+- **17:19.32** você ter os princípios certos a gente
+- **17:20.84** desenvolver uma metodologia para isso
+- **17:22.16** que eu vou te mostrar mas antes você tem
+- **17:23.92** que entender Esse princípio aqui senão
+- **17:25.16** nada que eu vou te falar vai fazer
+- **17:26.32** sentido tá então fica aí se liga aqui
+- **17:28.60** volto aqui comunidade comunidade é você
+- **17:31.56** vender
+- **17:33.16** pertencimento comunidade é você vender
+- **17:38.32** pertencimento Davi e movimento movimento
+- **17:41.16** é quando você vende de
+- **17:44.36** identidade ou seja comunidade é eu faço
+- **17:47.68** parte o problema é que só fazer parte
+- **17:50.08** você pode fazer parte da Cracolândia
+- **17:51.72** bicho cracolandia é uma comunidade o
+- **17:55.60** movimento é uma comunidade com uma
+- **17:57.28** narrativa forte
+- **17:58.92** que engaje as pessoas independente do
+- **18:00.84** líder tá ali ou
+- **18:02.04** não E essa narrativa forte que aumenta o
+- **18:05.00** teu roi que eu vou te explicar como
+- **18:06.68** criar tá então por exemplo voltando aqui
+- **18:09.28** na pirâmide para você entender de
+- **18:10.72** maneira clara vamos lá imagina essa
+- **18:14.40** pirâmide de novo agora você vai entender
+- **18:16.12** exemplo prático eu vou bugar tua cabeça
+- **18:17.88** Olha
+- **18:18.68** só tênis de corrida você tem um tênis de
+- **18:22.04** corrida Você faz academia você faz
+- **18:23.80** Esporte vocês T tênis de corrida tem
+- **18:26.48** tênis de corrida né então ess você tá aí
+- **18:28.72** não é de corrida não né não isso é
+- **18:30.60** normal qual que é teu T de corrida Ô
+- **18:32.68** Luiz é de que
+- **18:34.40** marca Nike eu vou explicar isso aqui com
+- **18:37.12** calma olha só imagina que lá embaixo no
+- **18:39.88** nível empresa da coisa né no nível
+- **18:43.12** empresa da coisa você tem sei lá asic n
+- **18:48.28** fala umas outras marcas que ninguém liga
+- **18:49.92** aí asic
+- **18:53.36** Olímpica
+- **18:55.84** olímpicos sei lá essas marcas aí cara
+- **18:58.36** cara que você vai na Mizuno você vai na
+- **19:00.96** Centauro e você não liga PR a caceta da
+- **19:04.00** marca ser sexy você não fala eu tô
+- **19:06.36** totalmente de Mizuno aqui olha só só sei
+- **19:09.16** lá funkeiro entendeu ninguém tem orgulho
+- **19:13.32** de usar essas marcas você compra porque
+- **19:15.24** é mais barato então você sempre vai
+- **19:16.60** estar difícil no jogo da concorrência
+- **19:18.20** hoje o teu produto no Mercado digital
+- **19:20.68** provavelmente é o mais
+- **19:22.24** barato é o mais mal
+- **19:25.32** posicionadora vai pedir desconto é o que
+- **19:27.28** você vai atrair o cliente é o que não
+- **19:28.92** vai ter muito clique no anúncio por
+- **19:31.52** porque tá se posicionando como empresa
+- **19:33.20** Qual que é o segundo nível aqui nível
+- **19:34.96** marca né Puma Puma é por exemplo uma
+- **19:38.28** marca é uma marca forte as pessoas tem
+- **19:40.84** um orgulho de Puma mesmo assim ela não
+- **19:43.36** compete com quem com Adidas e com a Nike
+- **19:47.72** quem que domina o mercado a Nike
+- **19:50.36** disparado por porque a Nike tem um
+- **19:52.48** movimento que é Just do It apenas faça
+- **19:55.20** ela vende coragem ela vem poder pod
+- **19:58.96** arquétipo do Herói né ou seja muito mais
+- **20:02.52** poderoso a Nike ela vende esse
+- **20:04.64** engajamento de uma comunidade em volta
+- **20:07.92** de uma causa então a Nike ela pode
+- **20:10.00** vender o que ela quiser percebe ela pode
+- **20:11.76** vender tênis ela pode vender roupa ela
+- **20:13.52** pode vender assinatura ela pode vender
+- **20:15.36** se a Nike abrir hoje uma escola de
+- **20:17.84** Fitness em casa a Nike vai ter a maior
+- **20:20.84** escola de Fitness em casa da história
+- **20:22.36** você fala Davi mas não tem nada a ver
+- **20:23.48** com roupa não precisa ter a ver com
+- **20:24.60** roupa tem que ter a ver com a narrativa
+- **20:26.20** não é sobre o produto é que o você tá
+- **20:28.44** vendendo produto você tá se posicionando
+- **20:30.16** como professor você tá se posicionando
+- **20:32.12** como empresa você tá se posicionando
+- **20:33.84** como vendedor de produto como é que você
+- **20:35.76** tem que se posicionar Davi como líder de
+- **20:37.68** movimento anota isso você teu Expert tua
+- **20:41.12** marca tem que se posicionar como líder
+- **20:42.84** de movimento que engaja as pessoas com
+- **20:45.20** uma comunidade engajada Esse é o segredo
+- **20:46.84** do próximo nível do digital é o segredo
+- **20:48.84** da próxima fase quanto mais eu me
+- **20:50.72** posicionar como líder de movimento Mas
+- **20:52.52** eu atraio pessoas conectadas com as
+- **20:54.56** minhas crenças que tão ali para comprar
+- **20:57.16** valores que estão ali para comprar
+- **20:59.80** sentimento elas estão ali para comprar
+- **21:01.44** um benefício que não é um benefício
+- **21:03.20** prático e elas cobram mais caro por esse
+- **21:05.44** benefício aí você fala não Davi o meu
+- **21:07.44** produto tem um benefício muito claro Ah
+- **21:09.24** é Então teu produto é como se fosse um
+- **21:11.08** relógio né ele vê a hora esse é o
+- **21:13.80** benefício prático você tá aí prometendo
+- **21:15.52** benefício prático dor e desejo agora me
+- **21:18.56** explica como é que vende um Rolex como é
+- **21:21.52** que vende um patc
+- **21:23.16** Felipe é que não é benefício bicho é
+- **21:27.28** valor intrínseco entendeu primeira coisa
+- **21:30.92** é essa então escreve aí valor intrínseco
+- **21:33.00** você guardar isso aqui vamos voltar pra
+- **21:35.44** pirâmide aqui para dar mais um exemplo
+- **21:36.88** você tem um celular na tua mão não tem
+- **21:38.80** tenho vamos lá você tem aqui
+- **21:44.16** Motorola
+- **21:47.68** LG Nokia tipo assim amigo ninguém sai de
+- **21:51.72** casa e em plena segunda-feira e fala hum
+- **21:54.48** que vontade de comprar um Motorola novo
+- **21:56.68** né nossa motorol nov agora ia ser uma
+- **21:59.84** delícia não tem isso por que que não tem
+- **22:01.84** isso porque é só uma empresa que fala na
+- **22:04.48** nossa tela LCD é
+- **22:07.00** diferente isso não muda nada
+- **22:10.08** né ou seja o que que eu preciso fazer eu
+- **22:13.12** preciso subir nessa pirâmide e vir aqui
+- **22:15.32** por exemplo para a né a LG que é uma
+- **22:20.16** marca né LG não tá aqui não LG já é um
+- **22:22.92** pouco mais né famosinha
+- **22:26.04** não quer dizer a LG não é uma marca não
+- **22:29.44** não Samsung Samsung ó LG tá aqui embaixo
+- **22:33.60** LG tá aqui embaixo
+- **22:35.08** mesmo marca é Samsung Samsung é uma
+- **22:38.60** marca aí você fala Davi Samsung não é
+- **22:41.40** tribo não tribo é
+- **22:43.80** xiaomi essa que compete com a Apple a
+- **22:46.56** nível de tribo Mas quem que ganha a
+- **22:48.76** Apple porque a Apple é um movimento e aí
+- **22:52.00** na Apple Você já viu a Apple rodar
+- **22:53.96** anúncio já viu a Nike rodar anúncio um
+- **22:56.96** outro por qu e mesmo assim faz fila na
+- **22:59.76** frente para comprar lançou um iPhone
+- **23:01.60** novo todo mundo vai é porque é melhor
+- **23:03.04** não é porque é melhor a bateria demora
+- **23:05.20** acaba
+- **23:06.36** rápido lançou um novo celular estraga na
+- **23:10.28** obsolescência
+- **23:12.16** programada de longe não tem a melhor
+- **23:15.44** tela LCD funcionalidade não importa é
+- **23:18.04** uma causa é um estilo de vida que você
+- **23:19.96** vende é uma visão de mundo é uma
+- **23:21.60** ideologia volta aqui pro iPad para
+- **23:23.84** mostrar um negócio para vocês para vocês
+- **23:24.96** entenderem de fato o que que é marketing
+- **23:26.36** ideológico tá
+- **23:29.76** ideo
+- **23:31.72** Logos que que é ideo ideo é uma
+- **23:36.64** percepção percepção ideo é a percepção
+- **23:39.24** formada do latim que que é Logos então
+- **23:41.72** ideo é
+- **23:43.76** percepção e que que é Logos Logos é
+- **23:49.28** raciocínio é o raciocínio sobre uma
+- **23:51.96** percepção como assim Davi visão de
+- **23:56.88** mundo Ou seja a marca vem de uma visão
+- **23:59.92** de mundo faz sentido isso ou não gente
+- **24:02.80** escreve aí faz sentido ou não o que eu
+- **24:04.32** tô dizendo você tem que parar de vender
+- **24:06.44** um produto e começar a vender uma visão
+- **24:07.72** de mundo isso é uma ajuste narrativo que
+- **24:09.68** você vai fazer é simples de fazer e eu
+- **24:11.68** vou te mostrar os princípios aqui tá
+- **24:14.32** então voltando lá para cima ó Você tem
+- **24:17.20** criação de movimento criação de
+- **24:18.84** movimento é isso Você vai vender uma
+- **24:20.16** visão de mundo você vai criar um
+- **24:21.92** movimento forte o movimento ele tem
+- **24:23.40** quatro pilares tá um
+- **24:25.88** ideal que serve como think como Just do
+- **24:29.40** It como né Brasil acima de tudo Deus
+- **24:32.48** acima de todos pela beleza real da Dove
+- **24:35.84** né aai ao próximo como a ti mesmo de
+- **24:38.88** Jesus Cristo é um movimento também né
+- **24:42.20** Isso é um um um ideal por exemplo Alan
+- **24:47.40** espadon nosso cliente D certo a decisão
+- **24:50.40** o André di amando sex Canvas nosso
+- **24:52.48** cliente também coragem para ser sex tem
+- **24:54.68** sempre esse padrãozinho né Beleza ele
+- **24:56.80** tem um ideal você tem um
+- **24:58.72** líder e esse líder tem um posicionamento
+- **25:02.36** arquetípico que é papo outro dia você
+- **25:06.56** tem um
+- **25:07.56** inimigo E você tem uma
+- **25:11.32** comunidade Então você tem um ideal um
+- **25:14.80** líder um inimigo e uma comunidade e
+- **25:17.40** esses são os quatro princípios da
+- **25:19.20** criação de movimento quando eu crio um
+- **25:22.00** movimento meu custo é menor meu lucro é
+- **25:24.00** maior quando eu crio um movimento eu
+- **25:25.76** vendo mais fácil quando eu crio um
+- **25:27.08** movimento eu mais fácil eu gasto menos e
+- **25:29.80** faturo mais beleza Vocês entenderam isso
+- **25:32.40** aqui Vocês entenderam isso aqui Davi
+- **25:34.12** como é que eu implemento isso Calma no
+- **25:36.04** final dessa Live aqui eu vou te fazer
+- **25:37.96** uma oferta indecente uma oportunidade
+- **25:39.88** indecente PR você de fato conseguir
+- **25:41.68** aplicar isso aqui na prática o objetivo
+- **25:43.52** aqui é te mostrar o segredo da escala
+- **25:45.48** não é te dar o passo a passo passo a
+- **25:47.04** passo eu vou te fazer uma oferta
+- **25:48.28** indecente no final que você vai se
+- **25:49.96** assustar com a indecência dela e vai
+- **25:51.92** falar Beleza agora eu posso aplicar isso
+- **25:53.44** de forma mais detalhada beleza não dá
+- **25:55.88** para te explicar tudo em uma hora n
+- **25:58.04** Vamos ser sincero aqui mas só o que você
+- **26:00.36** tá vendo aqui se você entender isso já
+- **26:02.24** muda o jogo do teu negócio beleza
+- **26:05.00** próximo passo aqui né a gente falou de
+- **26:07.68** criação de movimento não é falamos de
+- **26:09.80** criação de
+- **26:11.96** movimento próximo passo é falar de
+- **26:14.52** ecossistema de produtos muita gente no
+- **26:17.88** mercado vai te falar do conceito de
+- **26:20.36** escada de valor né quem já ouviu falar
+- **26:22.64** aí escada de valor que é o quê você tem
+- **26:25.72** um low ticket um médio ticket um High
+- **26:30.80** ticket e um Ultra
+- **26:34.76** High esse conceito é legal é só que ele
+- **26:38.76** é micro demais que que é é aqui que
+- **26:41.68** acontece cliente começa aqui você vai
+- **26:43.76** pagar caro por esse cliente para ele
+- **26:45.00** começar aqui ou para começar aqui ou
+- **26:46.44** para começar aqui ou para começar aqui
+- **26:48.24** mas você paga caro pelo cliente para ele
+- **26:50.64** comprar um produto e mesmo que ele
+- **26:52.56** compre todos os seus produtos no final
+- **26:54.40** aqui ele morre ó ele morre aqui no final
+- **26:57.96** né então o que que é um ecossistema de
+- **27:00.56** produtos ecossistema quando eu faço o
+- **27:02.32** seguinte ó eu tenho isso aqui como se
+- **27:05.12** fosse um jardim Meu cliente é a
+- **27:08.52** borboleta e eu tenho
+- **27:10.96** múltiplas escadas de
+- **27:15.36** valor para várias frentes de negócio
+- **27:18.16** diferentes você fala Davi eu não escalei
+- **27:20.08** nenhuma frente de negócio você quer que
+- **27:22.08** eu escale várias Calma eu tô te
+- **27:24.08** mostrando um Framework do que que dá
+- **27:26.36** para fazer
+- **27:28.32** tá Framework do que dá para fazer não
+- **27:30.68** que você tenha que fazer isso agora
+- **27:31.92** vamos junto passo a passo anda junto
+- **27:33.64** comigo que eu vou te ajudar tô aqui para
+- **27:35.60** ajudar a escalar teu negócio assim como
+- **27:37.16** eu já escalei diversos negócios no
+- **27:39.60** mercado digital de múltiplos seis
+- **27:41.72** múltiplos S múltiplos oito dígitos então
+- **27:44.40** eu tô aqui para você andar do meu lado
+- **27:45.84** calma tô aqui para te mostrar o que você
+- **27:47.52** pode fazer para você ver as
+- **27:48.72** possibilidades e a gente vai passo a
+- **27:50.44** passo da metodologia depois beleza vamos
+- **27:52.20** lá então voltando aqui você tem
+- **27:53.88** múltiplas escadas de valor então por
+- **27:56.12** exemplo aqui é uma escada de valor Val
+- **27:57.72** de
+- **27:59.00** educação que é escada de valor de
+- **28:01.44** educação aqui eu tenho por exemplo um
+- **28:03.20** curso uma mentoria uma consultoria uma
+- **28:06.88** comunidade um mastermind digamos assim
+- **28:09.28** só que aqui tem a escada de valor de
+- **28:10.76** serviços Eu tenho um consultor formado
+- **28:12.68** por mim eu tenho uma consultoria desse
+- **28:14.88** consultor eu tenho uma formação para
+- **28:16.80** esse consultor Eu tenho um aplicativo
+- **28:18.80** que esse consultor te ajuda e aí eu te
+- **28:21.48** vendo uma assinatura desse aplicativo e
+- **28:23.32** entra na escada de valor de tecnologia
+- **28:25.28** aí tem aplicativo tem sistema e os
+- **28:28.36** sistemas são meus também aí eu posso
+- **28:31.48** criar um uma visão financeira criar um
+- **28:34.08** Banking aqui né por exemplo lá o o o
+- **28:38.12** spadon que é o nosso cliente cara ele
+- **28:39.56** tem lá ah ele criou um ecossistema [ __ ]
+- **28:42.28** né e o movimento ele tá no ecossistema
+- **28:44.60** todo então tem formação de
+- **28:46.60** micropigmentadora é nicho de
+- **28:48.44** micropigmentação né tem formação de
+- **28:50.12** micropigmentadora tem Banking tem
+- **28:53.88** ah professoras licenciadas tem produto
+- **28:56.72** físico pode ter infinitas coisas aqui
+- **28:59.16** então são múltiplas teias de produto né
+- **29:03.24** múltiplas escadas de valor dentro de um
+- **29:05.96** único
+- **29:07.16** movimento faz sentido isso aqui ou não
+- **29:09.48** gente é um único movimento um único
+- **29:12.20** grande posicionamento e um cliente no
+- **29:14.52** centro que é a tua
+- **29:16.04** borboletinha E aí essa esse cliente é
+- **29:18.56** uma comunidade então isso aqui é a
+- **29:21.28** comunidade esse conceito tá nos Estados
+- **29:24.48** Unidos ele chama cld escreve assim ó CL
+- **29:27.84** que que é CLG é community led growth tá
+- **29:32.08** é o growth de uma empresa baseada em
+- **29:34.28** comunidade em vender tudo que essa
+- **29:35.80** comunidade precisa tem que começar
+- **29:37.56** sempre pelo braço de educação tá mesmo
+- **29:40.08** que você venda produto físico você tem
+- **29:41.44** que ter um braço de educação você já tem
+- **29:43.48** braço de educação você fala Davi eu não
+- **29:44.72** tenho braço de educação você tem um
+- **29:45.80** curso você tem uma mentoria Você tem uma
+- **29:48.36** consultoria Então você tem um braço de
+- **29:50.72** educação você tem um curso uma mentoria
+- **29:53.36** uma consultoria um serviço que pode ser
+- **29:56.48** ensinado você tem um braço de educação
+- **29:58.08** você assuma como empresário você tá se
+- **29:59.68** vendo pequeno demais se assuma como
+- **30:01.80** líder de movimento tá isso é ecossistema
+- **30:05.00** de produto que que são funis de
+- **30:06.92** doutrinação para finalizar esse contexto
+- **30:08.80** por exemplo a gente tem um funil aqui
+- **30:10.12** que a gente chama de
+- **30:11.80** cnp que que é o funil cnp as notificaçõ
+- **30:15.20** zinhas chegando que que é o funil cnp
+- **30:17.24** não isso aqui é tudo venda
+- **30:22.08** crença
+- **30:25.64** narrativa promessa
+- **30:29.16** que que a gente faz is é um dos funis de
+- **30:30.72** doutrinação tá tem vários tem vários tem
+- **30:32.76** vários então o que que é cnp crença
+- **30:35.68** narrativa promessa isso aqui é um vídeo
+- **30:38.44** é um anúncio isso aqui é outro anúncio
+- **30:40.00** isso aqui é outro anúncio e a gente
+- **30:41.72** baseia eles numa campanha de víde
+- **30:44.76** viw esse cria uma crença forte e chama o
+- **30:48.40** cliente pelos valores ele se conecta com
+- **30:50.84** os valores da marca que são valores que
+- **30:52.48** falam a língua do cliente a gente faz
+- **30:54.16** uma coisa que a gente chama de mlt antes
+- **30:56.12** que é o qu que é o ento linguístico da
+- **30:58.16** tribo então eu mapeio como é que essas
+- **31:00.24** pessoas falam e eu crio um conteúdo para
+- **31:02.72** identificar com as crenças dessa galera
+- **31:04.64** e aí Isso aqui é muito barato custa
+- **31:07.88** centavos custa centavos aqui custa
+- **31:11.32** centavos também por qu porque é víde
+- **31:13.32** viio é um vídeo de narrativa onde eu
+- **31:15.80** elevo o nível de consciência e aí depois
+- **31:18.48** eu jogo o anúncio de conversão aqui é
+- **31:20.84** anúncio de conversão isso é um dos funis
+- **31:23.56** ideológicos só esse funil aqui peis a
+- **31:26.64** gente vem
+- **31:27.96** 20
+- **31:29.60** cadeiras a R
+- **31:32.24** 15.000 de uma imersão presencial
+- **31:35.44** gastando quanto em
+- **31:37.76** tráfego meu sócio tá aqui do lado gastou
+- **31:40.60** el no Elisium Ah no elum ah 20.000 faz
+- **31:46.28** conta aí faz conta aí vai faz conta pode
+- **31:50.84** fazer você entd que eu não tô brincando
+- **31:53.60** [ __ ] tô aqui mostrando o meu resultado
+- **31:56.16** abrindo meu bai para vocês gasta 20.000
+- **32:00.40** volta
+- **32:03.40** 300 E aí Davi Como assim Davi tá de
+- **32:07.56** sacanagem meu Cac aqui tá alto para
+- **32:08.96** caramba é que você não fez cnp você quer
+- **32:11.88** elevar o nível de consciência do cliente
+- **32:13.56** uma vez só não vai funcionar você tem
+- **32:16.36** que elevar aos poucos o nível de
+- **32:18.24** consciência nessa estrutura é uma capta
+- **32:20.56** pela crença retém pela narrativa
+- **32:22.44** converte pela promessa tá não vou
+- **32:24.80** aprofundar nisso aqui não isso aqui é
+- **32:26.04** papo outro dia só mas só para você
+- **32:27.44** entender o que que é possível tudo isso
+- **32:28.72** aqui é só para você entender o que é
+- **32:29.76** possível tá então você entendeu criação
+- **32:32.52** de
+- **32:34.08** movimento ecossistema de produtos e
+- **32:36.92** funis de doutrinação se eu tenho essas
+- **32:39.84** três coisas aqui eu tenho um sistema de
+- **32:42.48** marketing ideológico e é justamente um
+- **32:44.96** sistema de marketing ideológico o
+- **32:46.80** segredo da escala Então por que que você
+- **32:49.64** tem que entender isso aqui vamos lá né
+- **32:51.68** Vamos lá o anúncio tá ficando mais caro
+- **32:55.00** tá difícil de vender se você Você tem
+- **32:57.28** uma comunidade engajada seus anúncios
+- **32:59.08** naturalmente são baratos porque você
+- **33:00.96** capta o cara fora conecta ele com os
+- **33:03.32** teus
+- **33:04.56** valores com os valores da sua comunidade
+- **33:07.24** com uma narrativa envolvente em sexy e
+- **33:10.80** envolvendo nessa narrativa eles vão
+- **33:12.72** clicar mais facilmente em qualquer coisa
+- **33:14.48** que você tentar vender aí você fala Davi
+- **33:17.08** mas eu não vou investir tráfego para
+- **33:18.44** público frio anúncio para público frio
+- **33:20.96** vai só que você vai investir em anúncio
+- **33:23.96** de
+- **33:25.16** crença Ou seja eu Vou investir em
+- **33:28.16** anúncios de conteúdos que comuniquem os
+- **33:30.44** meus valores porque são seus valores são
+- **33:34.76** as suas crenças como Expert ou as
+- **33:37.92** crenças do teu Expert que atraem o
+- **33:42.20** público
+- **33:43.60** certo e vão repelir o público
+- **33:47.28** errado faz sentido sim ou não não é o
+- **33:51.12** produto porque o produto que acontece
+- **33:53.08** quando você capta a pessoa só pelo
+- **33:54.88** produto ela vem ela olha olha para você
+- **33:58.76** pega o teu produto faz assim para você ó
+- **34:01.24** tchau já ganhei a solução prática eu tô
+- **34:03.88** com sede eu bebo água jogo a garrafa
+- **34:05.48** fora e vou embora agora se eu sou
+- **34:07.04** engajado com aquela
+- **34:09.44** marca então eu sou um cliente certo eu
+- **34:12.96** sou um cara que é conectado com os
+- **34:15.48** valores pegou essa é a parada até aqui
+- **34:19.76** fez sentido gente até aqui fez sentido
+- **34:22.32** até aqui fez sentido Luiz até aqui fez
+- **34:25.28** sentido tá fazendo sentido
+- **34:27.56** entregando ouro aqui meu Deus do
+- **34:30.40** céu Isso aqui é o conteúdo da
+- **34:36.88** imersão só vocês terem uma noção do que
+- **34:39.08** dá para fazer manda a cabecinha
+- **34:41.40** explodindo aí quero quem tá explodindo a
+- **34:43.04** cabeça aí manda cabecinha explodindo
+- **34:44.60** emojinho de cabeça explodindo
+- **34:48.12** N é isso aí que vocês tem que entender
+- **34:51.16** Beleza então essa é a parada criação de
+- **34:54.48** movimento é o principal tá é bral da
+- **34:57.36** coisa depois ecosistema de produto funid
+- **35:00.20** de doutrinação é depois a gente vai
+- **35:01.56** focar agora principalmente na criação de
+- **35:03.56** movimento que quando eu crio um
+- **35:05.40** movimento quando eu me posiciono como
+- **35:07.00** líder de movimento eu atraio os clientes
+- **35:09.04** certos vou repelir os clientes
+- **35:11.84** errados Tá certo eu vou criar um fluxo
+- **35:14.80** de
+- **35:15.48** engajamento eu vou escalar mais porque
+- **35:17.92** eu capto as pessoas furando a bolha e
+- **35:20.28** gerando identificação com as minhas
+- **35:21.68** crenças o que faz as pessoas clicarem
+- **35:23.92** mais as pessoas amam comprar mas odei
+- **35:27.16** clicar em alguém que parece que tá
+- **35:28.28** vendendo e professor é um bicho chato se
+- **35:32.08** você só se posiciona como professor
+- **35:33.48** ninguém para na rede social para
+- **35:34.64** aprender as pessoas estão na rede social
+- **35:36.56** para ouvir histrias então se eu conto
+- **35:39.32** uma narrativa forte e essa narrativa tem
+- **35:42.08** esses quatro pilares que quatro pilares
+- **35:43.56** são esses Davi vamos lá explicar de novo
+- **35:47.20** um grande
+- **35:52.24** ideal um grande ideal um líder corajoso
+- **35:58.04** um
+- **36:00.12** inimigo e uma
+- **36:02.52** comunidade Davi me dá um exemplo prático
+- **36:05.28** vocês querem exemplo prático disso aqui
+- **36:07.88** tem que ter prática né então vamos lá
+- **36:09.80** vou te dar um exemplo prático para vocês
+- **36:11.36** entenderem você que tá aqui ao vivo fala
+- **36:13.36** um nicho aí vai fala um nicho
+- **36:18.20** aí cri que da hora fala um nicho
+- **36:25.72** aí
+- **36:28.88** hum ó
+- **36:30.80** massa Mostra aí massa ó legal fala um
+- **36:36.16** nicho interessante ali falaram dois
+- **36:37.68** nichos tá falaram dois nichos um nicho
+- **36:40.64** que falaram foi alta
+- **36:42.44** performance e outro nicho que falaram
+- **36:45.96** foi medicina
+- **36:48.60** integrativa tá medicina integrativa Olha
+- **36:53.20** só vamos lá vamos começar com medicina
+- **36:55.76** integrativa e imagina então que você é
+- **36:57.48** um médico você tem um nicho de medicina
+- **36:59.20** integrativa e você não acredita na
+- **37:01.20** medicina tradicional Você é contra a
+- **37:03.80** medicina tradicional Você acredita que
+- **37:05.84** ficar dando remédio pra pessoa só acaba
+- **37:07.64** com a vida dela que a Indústria
+- **37:09.48** Farmacêutica é malvada e que ela fica te
+- **37:12.12** vendendo remédio para te vender mais
+- **37:13.64** remédio para curar a merda que o outro
+- **37:15.00** remédio fez e que na verdade a pessoa
+- **37:16.88** tem que procurar formas naturais porque
+- **37:18.68** o corpo tem formas automáticas de se
+- **37:21.00** autor regenerar isso poderia ser um
+- **37:22.88** mecanismo né ah não sei se é isso seu
+- **37:24.76** nicho cara né mas eu tô jogando aqui ao
+- **37:27.24** ar então por exemplo Medicina
+- **37:29.12** integrativa
+- **37:31.16** né o inimigo é quem o inimigo é a
+- **37:33.72** Indústria
+- **37:38.68** Farmacêutica
+- **37:40.28** né Aí você fala assim Davi pera aí mais
+- **37:45.16** mais onde é que eu uso esse inimigo
+- **37:48.48** muito simples em vez de você botar culpa
+- **37:50.60** na pessoa você não emagrece porque você
+- **37:52.44** é
+- **37:53.36** sedentário você tá saudável porque você
+- **37:55.88** come mal Quando você bota a culpa na
+- **37:57.96** pessoa ela se sente mal ela fica ela se
+- **38:01.08** trava agora se eu viro eu falo assim ó
+- **38:03.24** você não tá saudável você não tá de fato
+- **38:06.72** prosperando na tua saúde porque a
+- **38:08.64** Indústria
+- **38:09.96** Farmacêutica fica te vendendo remédio
+- **38:12.68** que a Indústria Farmacêutica fica
+- **38:14.88** fazendo você comprar um remédio atrás do
+- **38:16.60** outro e ficar refém viciado por porque
+- **38:18.84** eles querem viciar você nisso se você
+- **38:21.60** não ficar viciado eles não ganham
+- **38:23.44** dinheiro porque é baseado no lucro e não
+- **38:25.84** encar pesso pess então a Indústria
+- **38:28.08** Farmacêutica ela se torna um inimigo que
+- **38:30.24** que é o grande ideal Davi é a causa como
+- **38:32.16** é que eu entendo a causa imagina que a
+- **38:33.64** sua causa é Curar as pessoas através da
+- **38:38.08** natureza e eu digo que o teu lifestyle
+- **38:41.36** Ou seja que o teu estilo de vida é mais
+- **38:44.56** importante do que o remédio que você
+- **38:46.16** toma como é que eu criaria um grande
+- **38:48.44** ideal tipo pense diferente eu criaria
+- **38:50.60** minha
+- **38:53.08** vida é meu
+- **38:55.52** remédio
+- **38:59.00** ó como fica bonito num boné ó como fica
+- **39:01.76** bonito numa camiseta ó como fica bonito
+- **39:03.92** numa pulseirinha minha vida é meu
+- **39:05.84** remédio então o que que você vai trazer
+- **39:08.04** de grande da do seu movimento é um
+- **39:09.56** movimento minha vida é meu remédio é um
+- **39:12.24** movimento que ele vai trazer
+- **39:15.36** uma valorização hum do lifestyle
+- **39:20.04** Saudável em vez de ficar tomando remédio
+- **39:22.80** minha vida é meu remédio se torna a
+- **39:25.20** grande narrativa que você defende
+- **39:27.68** entendeu que deixou de ser sobre
+- **39:29.40** medicina
+- **39:30.88** integrativa deixou de ser um médico
+- **39:33.04** falando e agora é um líder do movimento
+- **39:34.88** minha vida é meu remédio ó nossa muito
+- **39:37.04** [ __ ] né Aí você tem o líder e aí por
+- **39:40.12** exemplo eu imagino que você teria ali o
+- **39:41.72** arquétipo do Mago né dominante por ser
+- **39:45.72** um médico que transforma a vida das
+- **39:47.28** pessoas né A transformação através da
+- **39:49.40** Saúde aí isso vai paraa sua imagem vai
+- **39:50.92** para tuas fotos mas você tem que ter um
+- **39:54.08** estudo mais profundo para saber e tem a
+- **39:56.16** como comunidade você pode chamar a
+- **39:57.52** comunidade de os naturais somos os
+- **40:01.80** naturais Então vira em vez de virar eu
+- **40:04.68** sou um cara que vende medicina
+- **40:06.28** integrativa fica o
+- **40:09.80** movimento dos naturais ou dos
+- **40:13.28** naturalistas sei lá né os naturalistas
+- **40:17.08** que é a comunidade E aí naturalistas bom
+- **40:19.20** dia naturalistas somos os naturalistas #
+- **40:22.00** naturalistas né tem o grande
+- **40:25.36** ideal minha vida é meu
+- **40:33.72** remédio né tem o inimigo Indústria
+- **40:44.84** Farmacêutica tem como você Líder o cara
+- **40:48.28** que falou aí esqueci o nome dele como é
+- **40:49.84** que era o nome
+- **40:51.12** dele Dr Flávio tem aí o Dr Flávio né
+- **40:54.44** Essa é uma possibilidade de medicina
+- **40:56.68** integrativa Davi e se fosse o nicho não
+- **41:01.68** é de
+- **41:06.08** emagrecimento como seria esse processo
+- **41:08.40** bom simples eu posso fazer uma mesma
+- **41:10.32** coisa seria parecido né fala outro nicho
+- **41:12.12** aí falta o nicho
+- **41:17.72** aí [ __ ] ó inteligência financeira
+- **41:21.56** Henrique falou inteligência financeira
+- **41:23.32** né investimentos e tal que que pode ser
+- **41:25.76** um grande ideal de uma inteligência
+- **41:27.32** financeira o cara acredita que o
+- **41:28.60** dinheiro serve para gerar Liberdade você
+- **41:30.40** acredita nisso Ô Henrique escreve aí
+- **41:32.40** você acredita nisso escreve
+- **41:35.20** acredito se ele acredita que o dinheiro
+- **41:37.48** serve para gerar de
+- **41:38.80** verdade que que ele pode criar ele pode
+- **41:40.88** criar um ideal né Por exemplo na verdade
+- **41:43.92** esse aqui a gente criou para um cliente
+- **41:45.32** nosso já na verdade no primeiro Elisium
+- **41:48.88** no primeiro Elisium foi pro Cris grande
+- **41:50.96** Cristiano Cris que era a verdadeira
+- **41:53.68** riqueza e a liberdade Esse foi bom para
+- **41:56.48** [ __ ] ó já foi Não não pode ser Mateu
+- **41:59.00** Mas seria isso a primeira a a a a a
+- **42:02.56** verdadeira riqueza é a liberdade é o
+- **42:04.04** grande ideal dele o inimigo dele é o
+- **42:06.64** sistema educacional que não ensinou as
+- **42:08.60** pessoas a de fato investirem a de fato
+- **42:11.04** serem pessoas que tenham um boa relação
+- **42:12.60** com dinheiro serem pessoas prósperas ão
+- **42:15.12** as pessoas a serem né pessoas presas na
+- **42:18.04** CLT E por aí vai a comunidade dele são
+- **42:20.68** os reis e rainhas porque a pessoa quando
+- **42:22.08** prospera se torna um rei e rainha é
+- **42:23.48** muito mais sexy vende muito mais cara tá
+- **42:25.24** fazendo múltiplo se dígitos por
+- **42:28.80** mês até quando você vai ficar sem
+- **42:30.88** entender isso aqui então esses são os
+- **42:32.96** princípios que você tem que definir Além
+- **42:34.60** disso aqui posso contar o segredo
+- **42:36.56** Carol a Carol tá aqui a nossa nossa Red
+- **42:39.48** de
+- **42:40.52** comunicação eu V vou contar dentro da
+- **42:43.08** comunidade tem um segredinho vou falar
+- **42:44.44** rápido ali ó dentro da comunidade tem um
+- **42:46.56** segredinho que chama mrd
+- **42:49.04** mrd é o que você faz para manter
+- **42:51.16** comunidade engajada como é que eu man a
+- **42:52.92** comunidade engajada é mito rito
+- **42:56.72** e
+- **42:58.44** doutrina ou seja são histórias práticas
+- **43:02.04** e
+- **43:03.64** regras mito rito e doutrina são as
+- **43:06.32** histórias práticas e regras da sua
+- **43:09.08** comunidade histórias que você sempre
+- **43:11.12** repete um banco de
+- **43:12.72** histórias práticas que você tem sempre
+- **43:15.12** rituais mesmo hisória que você posta
+- **43:16.84** mesma Live que você faz por exemplo me
+- **43:18.92** pergunta Davi como é que você tem 30 e
+- **43:20.40** tantos mil seguidores e bota 300 pessoas
+- **43:22.40** em live praticamente todo dia no
+- **43:23.96** Instagram é que eu faço Live todo dia
+- **43:28.24** então o engajamento é muito maior porque
+- **43:30.28** isso a gente chama de culto de tribo
+- **43:32.08** culto de comunidade é um dos princípios
+- **43:33.72** dentro da metodologia são oito
+- **43:35.20** princípios totais para criar um
+- **43:36.44** movimento Eu falei quatro aqui quer
+- **43:38.44** dizer ideal líder em comunidade mito
+- **43:41.04** rito e doutrina falei tudo é que dentro
+- **43:43.60** do mito rito doutrina tem mais um
+- **43:45.24** segredinho mas aí depois tá até aqui fez
+- **43:50.80** sentido gente Davi como isso né Deve ser
+- **43:55.12** uma pergunta que eles vão fazer faz como
+- **43:56.92** isso faz eu escalar o meu
+- **43:59.16** negócio é muito simples vamos lá força
+- **44:02.48** para cá imagina que você é Esse
+- **44:05.60** sujeitinho aqui né Esse sujeitinho é o
+- **44:08.64** seu negócio é a sua empresa quando ele
+- **44:11.08** tem um movimento
+- **44:13.28** forte é como se ele emitisse um sinal
+- **44:16.24** pro mundo um sinal de wi-fi e esse sinal
+- **44:20.04** de wi-fi ele vai transmitir só com quem
+- **44:22.20** tá conectado na mesma rede que rede é
+- **44:24.48** essa as crenças
+- **44:28.04** então ele vai emitir um sinal de wi-fi
+- **44:30.04** para quem tá conectado nessas crenças e
+- **44:32.24** vai atrair essas pessoas e ao mesmo
+- **44:34.48** tempo Como você tem uma comunidade
+- **44:35.80** engajada você vai engajar ela dentro do
+- **44:37.64** teu próprio mercado dentro do teu
+- **44:40.04** próprio ecossistema Quanto mais alinhado
+- **44:42.64** a esse sinal com as pessoas certas e com
+- **44:44.76** a narrativa certa mais baratos ficam os
+- **44:48.08** teus anúncios e mais
+- **44:53.56** viral se tornam os seus conteúdos os
+- **44:56.08** conteúdos da tua marca enquanto quando
+- **44:58.64** as pessoas entram aqui elas mesmos vão
+- **45:00.68** falar bem de você e emitir o sinal junto
+- **45:02.52** então a comunidade ela emite o sinal
+- **45:04.00** junto com o líder a comunidade não é
+- **45:05.88** sobre o líder a comunidade É sobre o
+- **45:07.92** movimento o líder é só um canal eu sou
+- **45:11.44** só um canal disso aqui sacou ou não
+- **45:14.96** entendeu então você vai emiti no sinal
+- **45:17.08** certo você vai atrair o cliente certo
+- **45:19.28** esse cliente certo não pede desconto ele
+- **45:21.12** compra mais fácil ele já tá conectado
+- **45:22.64** com teus valores escreve assim ó quem
+- **45:24.60** compra crença compra o que eu
+- **45:26.44** quiser quem compra crença compra o que
+- **45:28.92** eu quiser É assim que Pablo Marsal faz
+- **45:32.04** lançamentos de múltiplos oito dígitos é
+- **45:34.00** assim que o Wendel Carvalho faz
+- **45:35.36** lançamento de múltiplos oito dígitos né
+- **45:37.40** múltiplos dezenas de milhões é assim que
+- **45:40.04** Alan padon faz múltiplos oito dígitos né
+- **45:43.80** cliente meu André de Amã faz múltiplos
+- **45:46.08** oito dígitos cliente
+- **45:49.44** meu Entendeu é assim que faz você emite
+- **45:53.24** o sinal certo e você atrá as pessoas
+- **45:54.76** certas com isso
+- **45:56.44** isso é criação de movimento é simples
+- **45:59.36** para caramba de executar no teu negócio
+- **46:00.96** você só precisa ter método só precisa
+- **46:03.80** ter método passo a passo
+- **46:07.96** ferramenta beleza is é a primeira
+- **46:10.84** coisa vocês TM perguntas gente até
+- **46:14.92** aqui vocês T perguntas até aqui pega
+- **46:18.36** pega pede para Carol pegar o microfone e
+- **46:20.76** e e fazer pergunta aqui que perguntas
+- **46:23.64** eles TM aí no chat
+- **46:26.32** quero fazer perguntas até aqui responder
+- **46:28.92** até aqui eu ainda vou entregar mais
+- **46:30.20** conteúdo Tá mas eu quero fazer pergunta
+- **46:32.16** até aqui beleza ó o Igor perguntou como
+- **46:35.24** mapear o sistema de crenças como mapear
+- **46:37.48** o sistema de crenças você vai pegar um
+- **46:38.80** papel você vai dividir esse papel ao
+- **46:40.84** meio você vai botar assim ó mundo de um
+- **46:44.08** lado mercado do outro que que é mundo
+- **46:46.64** são suas crenças e seus valores sobre o
+- **46:48.40** mundo que que você pensa sobre família
+- **46:50.36** sobre liberdade sobre dinheiro sobre
+- **46:51.96** coisas do mundo isso vai atrair várias
+- **46:53.96** pessoas que se conectam com isso só só
+- **46:55.92** que o segredo tá nas crenças de mercado
+- **46:57.76** Ou seja que coisas você acredita sobre o
+- **47:00.88** seu nicho sobre o seu mercado então por
+- **47:03.28** exemplo eu digo o que vai te escalar não
+- **47:05.00** é um funil de vendas é criação de
+- **47:06.40** movimentos é uma
+- **47:07.80** crença não adianta você vender produto
+- **47:10.16** você tem que vender ideologia Isso é uma
+- **47:12.64** crença investir mais em tráfego não vai
+- **47:15.24** te fazer vender mais isso é uma
+- **47:17.28** crença pessoas não compram produtos Elas
+- **47:20.20** compram identidade e pertencimentos é
+- **47:21.68** uma
+- **47:23.24** crença então conteúdo de crença são
+- **47:26.28** aqueles que vão atrair essas pessoas
+- **47:28.36** baseado no que você acredita E esses são
+- **47:31.28** os melhores clientes os que pagam mais
+- **47:33.16** caro os que são fiéis de fato a você e
+- **47:35.40** fazem seus lançamentos escalarem hoje
+- **47:37.60** você não deve estar escalando não deve
+- **47:38.88** estar vendendo quanto você gostaria
+- **47:40.12** porque você não tem uma estratégia de
+- **47:41.44** movimento bem definida então assim que
+- **47:43.56** você mapeia 10 crenças de mundo 10
+- **47:45.64** crenças de mercado você tem conteúdo
+- **47:47.28** infinito a partir disso a Rafa mandou
+- **47:50.28** uma pergunta similar a essa que é a
+- **47:52.88** questão de viralização como viralizar
+- **47:54.68** para vender e não só para ganhar
+- **47:56.40** seguidor vocês querem que eu entregue o
+- **47:57.84** ouro né meu Deus do céu cara ó vai lá
+- **48:00.76** vamos lá vamos lá viralização anota
+- **48:03.32** assim ó High
+- **48:05.48** Five polêmica crença forte afirmação
+- **48:09.60** contraintuitiva recompensa rápida ou
+- **48:13.00** curiosidade polêmica crença forte
+- **48:16.80** afirmação
+- **48:18.00** contraintuitiva recompensa rápida e
+- **48:20.16** curiosidade se o seu vídeo começar com
+- **48:22.16** um desses cinco nos primeiros 2 segundos
+- **48:23.92** ele
+- **48:24.64** viraliza pode testar polêmica crença
+- **48:28.20** forte afirmação
+- **48:29.88** contraintuitiva recompensa rápida ou
+- **48:31.88** curiosidade começou com um desse
+- **48:34.12** viralizou agora como é que eu faço para
+- **48:36.24** isso virar venda isso seria o conteúdo
+- **48:37.84** de crença lembra do cnp esse seria o de
+- **48:40.00** crença e de narrativa Davi anota
+- **48:43.68** autoridade substituição de sistema de
+- **48:46.24** crenças quebra de paradigma elevação de
+- **48:48.80** nível de consciência e aí depois
+- **48:50.44** conversão não vou repetir Quem pegou
+- **48:52.56** pegou [ __ ] que pariu o Lucas pergun
+- **48:56.00** quanto precisa investir em anúncio para
+- **48:58.04** começar não importa imagina o budg que
+- **49:00.96** você tem aí se botar do jeito certo vai
+- **49:04.68** explodir não é sobre o terreno é sobre a
+- **49:07.28** semente é que você acha que o anúncio
+- **49:09.40** ele é segredo né P Ah tem que investir
+- **49:12.68** mais em anúncio não tem que investir
+- **49:13.92** mais em anúncio bicho tem que ter a
+- **49:15.24** mensagem
+- **49:17.40** certa o anúncio el esse aqui ó vou te
+- **49:19.88** mostrar o anúncio ó ei como é vocês
+- **49:21.96** estão ISO aqui é anúncio o anúncio ele é
+- **49:23.80** um microfone ele sua mensagem mais longe
+- **49:27.36** a narrativa mais longe se a narrativa tá
+- **49:29.80** certa O anúncio é barato eu posso te
+- **49:31.60** ensinar a fazer isso se aqui já aprendeu
+- **49:34.04** um monte de coisa para fazer isso nossa
+- **49:36.24** senhora duas perguntas pra gente
+- **49:38.32** finalizar aqui com a galera
+- **49:40.24** depois mais perguntas para eles o José
+- **49:43.56** perguntou ele tem dois assuntos
+- **49:46.36** diferentes que ele trabalha lá no perfil
+- **49:48.12** e ele quer saber como manter dois
+- **49:50.00** movimentos diferentes você não vai
+- **49:51.56** manter dois movimentos diferentes
+- **49:52.76** imagina se eu falo eu te ajudo a escalar
+- **49:54.64** seu negócio dind uma comunidade engajada
+- **49:56.64** e a trincar o teu
+- **49:58.88** abdômen aí falar Ã Não entendi causa uma
+- **50:02.72** coisa chamada ruído de comunicação eu
+- **50:04.84** não posso causar um ruído de comunicação
+- **50:07.04** eu preciso focar num só você Foca no
+- **50:10.16** principal no que mais vende do que dá
+- **50:11.76** mais dinheiro no que queima mais dentro
+- **50:13.92** do teu coração também aquilo que você
+- **50:15.64** faz com mais tesão com mais verdade com
+- **50:18.12** mais Amor esse é o teu nicho principal
+- **50:20.28** você tem que avaliar isso Bora finalizar
+- **50:22.72** com a Maria então Maria perguntou se o
+- **50:24.96** grande é um slogan Que Tem que montar
+- **50:26.80** pra empresa tem três tem três eh pô isso
+- **50:29.68** aqui isso aqui eu não ia entregar aqui
+- **50:31.04** não mas beleza vamos lá são três
+- **50:32.96** categorias de grande ideal você tem
+- **50:34.68** slogan tipo pense diferente minha vida é
+- **50:37.64** meu remédio né ah Just do It aí você tem
+- **50:41.88** a crença forte que é um slogam maior
+- **50:43.96** tipo meu servir para ser visto fazer
+- **50:45.96** para ser lembrado né é o que a gente
+- **50:47.88** acredita é Seja você a mudança que é no
+- **50:50.96** mundo amar ao próximo como a ti mesmo né
+- **50:55.80** Ou você tem o acrônimo abreviação tipo
+- **50:58.76** aaa CCC ppp mrd
+- **51:02.40** e mbl entendeu Pode ser assim também
+- **51:05.72** você tem que avaliar qual que faz mais
+- **51:07.64** sentido dentro da comunicação da sua
+- **51:09.64** audiência dentro do tipo de comunicação
+- **51:11.92** que você usa para comunicar com essas
+- **51:13.76** pessoas tá fechou Bora voltar então pro
+- **51:17.08** con beleza Vocês estão entendendo gente
+- **51:20.00** vocês estão entendendo Tá fazendo
+- **51:22.12** sentido ou não ISO Aqui é do [ __ ] só
+- **51:25.64** que é do [ __ ] aí você vai dizer para
+- **51:28.08** mim assim ó Davi né como é que eu faço
+- **51:31.32** para aplicar isso na prática Qual que é
+- **51:32.96** o processo para criar o movimento a
+- **51:34.44** primeira coisa é você criar o grande
+- **51:35.80** ideal para criar o grande ideal você tem
+- **51:37.52** que entender Qual que é a narrativa do
+- **51:38.88** que você vai vender existem uns
+- **51:40.60** princípios para construção dessa
+- **51:41.88** narrativa causa luta e legado causa é o
+- **51:44.96** que eu acredito sobre o mundo e sobre o
+- **51:46.64** meu nicho é a crença que engaja luta é
+- **51:49.80** contra que eu luto e qual problema eu
+- **51:51.48** resolvo e legado é como eu quero ser
+- **51:54.28** lembrado e percebido no no mercado eu
+- **51:56.24** junto essas três coisas e eu formo uma
+- **51:58.72** mensagem quando eu formo essa mensagem
+- **52:01.16** essa mensagem vai ser resumida no grande
+- **52:03.44** ideal a luta vai ser resumida no inimigo
+- **52:06.12** e o legado vai ser resumido no meu
+- **52:07.92** posicionamento como
+- **52:09.44** líder
+- **52:11.48** tá aí eu me posicionei da forma correta
+- **52:14.36** quando eu tenho o posicionamento correto
+- **52:16.00** e a narrativa correta meu anúncio fica
+- **52:18.92** barato fica fácil de vender as pessoas
+- **52:22.40** já entendem o que que é elas batem olho
+- **52:24.60** já se identificam de primeira é como se
+- **52:26.52** fosse um ã um sinal que você emite que
+- **52:29.56** vai atrair as pessoas certas que já
+- **52:31.52** estão prontas para comprar de você
+- **52:33.40** porque já são engajadas com a sua
+- **52:35.12** ideologia de marca Beleza então é isso
+- **52:38.96** que você faz primeira coisa é clarificar
+- **52:40.84** sua mensagem Criar o seu movimento aí
+- **52:43.04** você criou o seu movimento Você vai
+- **52:44.36** vender um dois três produtos e aos
+- **52:46.84** poucos você vai criando o seu
+- **52:47.80** ecossistema isso é um trabalho longo
+- **52:49.36** prazo né o que eu te mostrei hoje foi o
+- **52:50.92** que que você pode fazer não o que você
+- **52:52.56** precisa fazer agora a primeira coisa
+- **52:53.80** você precisa é Criar o seu movimento
+- **52:55.92** beleza primeiro Pilar é você criar o seu
+- **52:58.20** movimento você parar de se posicionar
+- **52:59.68** como professor como Expert se posicionar
+- **53:01.92** como líder de movimento e criar
+- **53:03.88** narrativas de doutrinação São narrativas
+- **53:07.08** que geram escala tem ferramenta para
+- **53:09.92** isso tem metodologia para isso tem um
+- **53:12.48** sistema específico para isso aí você
+- **53:14.20** fala Davi como é que é o acesso esse
+- **53:15.80** sistema
+- **53:17.12** específico tá aqui Novembro dias 10 11 e
+- **53:21.64** 12 de Dezembro eu vou fazer um evento tá
+- **53:24.24** um evento online evento online ele vai
+- **53:28.32** ser totalmente fechado esse é pago mas
+- **53:31.72** eu vou fazer uma oferta indecente para
+- **53:33.36** você 10 11 12 de novembro de dezembro
+- **53:35.96** quer dizer 10 12 12 de Dezembro vou
+- **53:37.92** fazer um evento chamado ascensão
+- **53:39.60** Vanguarda porque eu quero formar os
+- **53:41.60** novos líderes vanguardistas do mercado
+- **53:43.80** eu quero posicionar você na Vanguarda do
+- **53:45.76** seu mercado então eu vou fazer um evento
+- **53:47.52** de três dias onde eu vou entregar tudo
+- **53:50.00** hoje eu dei um Framework rápido ainda
+- **53:52.32** vou continuar dando tá de um Framework
+- **53:54.40** rápido da metodologia para você entender
+- **53:56.84** o poder que isso aqui tem esse é o
+- **53:58.28** segredo da escala criação de movimento e
+- **54:00.32** marketing ideológico Davi Como eu crio
+- **54:02.80** cada uma dessas coisas qual a estrutura
+- **54:06.60** para criar qual ferramenta para criar
+- **54:09.40** como é que eu entendo cada uma dessas
+- **54:11.12** destrincha para mim o grande ideal
+- **54:12.96** destrincha para mim o líder destrincha
+- **54:15.12** para mim o inimigo como é que eu me
+- **54:16.36** posiciono da forma correta como é que eu
+- **54:19.48** vendo da forma correta como é que eu
+- **54:21.56** envelop a minha mensagem da forma
+- **54:23.32** correta como é que eu uso is você
+- **54:25.56** ensinou na prática eu vou te ensinar no
+- **54:26.92** evento ascensão Vanguarda vão ser três
+- **54:28.60** dias de evento para te ensinar isso como
+- **54:31.40** é que eu acesso a esse
+- **54:33.00** evento a gente acabou de abrir o segundo
+- **54:35.88** lote do ingresso online você pagar o seu
+- **54:38.92** ingresso e entrar você vai ter acesso a
+- **54:41.60** todos os bastidores da metodologia de
+- **54:43.56** criação de movimento e marketing
+- **54:44.92** ideológico para de fato escalar o teu
+- **54:46.64** negócio com mais faturamento mais lucro
+- **54:48.84** mais previsibilidade menos
+- **54:51.76** risco e como é que você vai acessar isso
+- **54:54.44** é muito simples
+- **54:56.32** como estamos em clima de black friday e
+- **54:58.92** como a minha energia agora ela não tá de
+- **55:01.64** vender isso aqui Caro Eu já vendo isso
+- **55:03.20** aqui cara o tempo todo só que agora eu
+- **55:05.36** quero democratizar isso aqui no mercado
+- **55:07.08** para quem precisa acessar isso aqui para
+- **55:08.88** você que tá aí do outro lado e precisa
+- **55:10.40** escalar teu negócio on é que você quer
+- **55:11.88** que você precisa você tem que chegar a
+- **55:13.76** sua mensagem em mais gente você tem que
+- **55:15.24** vender mais você tem que trazer mais
+- **55:17.64** cliente pro teu negócio de fato você se
+- **55:19.24** pagar você
+- **55:21.72** prosperar por isso eu decidi fazer um
+- **55:24.56** valor extremamente democrático para você
+- **55:27.72** ter acesso a isso aqui são três dias de
+- **55:31.48** evento eu vou te mostrar que que você
+- **55:33.48** vai ter nesses três dias Olha
+- **55:37.36** só três dias de evento dia um vamos lá
+- **55:40.36** dia um
+- **55:41.68** dião evento online tá a gente vai
+- **55:49.32** desmistificar tudo de merda que te
+- **55:51.32** ensinaram no mercado a gente vai te
+- **55:53.60** mostrar o que de fato é marketing você
+- **55:55.64** vai entender de fato como seu cliente
+- **55:57.20** compra você vai entender a cabeça do teu
+- **55:58.72** cliente não adianta você querer vender
+- **56:00.52** se não entender de gente só que entender
+- **56:02.12** de gente na teoria entender de gente é
+- **56:03.64** entender de gente entender de
+- **56:05.08** inconsciente coletivo arquétipos
+- **56:06.80** símbolos vou entregar tudo você vai
+- **56:08.88** entender de fato como funciona teu
+- **56:11.36** cliente para você prever e conduzir o
+- **56:12.88** comportamento de consumo dele te dar uma
+- **56:14.88** aula de Sociologia aplicada ao marketing
+- **56:17.24** na prática e vou te explicar o conceito
+- **56:19.40** de criação de
+- **56:20.60** movimento de marketing ideológico como é
+- **56:23.36** que você aplica isso aqui
+- **56:25.48** tá dia
+- **56:28.16** dois eu vou te mostrar as estratégias
+- **56:32.00** práticas para você escalar seu negócio
+- **56:34.40** com a nossa
+- **56:37.40** metodologia e se posicionar da forma
+- **56:39.76** correta para atrair os clientes certos e
+- **56:41.40** construir uma comunidade engajada e no
+- **56:43.84** dia
+- **56:44.84** 3 eu vou te mostrar como monetizar
+- **56:50.80** isso você planta semente quer dizer Você
+- **56:55.12** limpa o campo planta a
+- **56:57.76** semente e ela nasce aí você colhe o
+- **57:00.56** fruto três dias de evento quanto é que
+- **57:03.68** vai custar isso Davi você falou uns
+- **57:05.76** números altos aí no começo
+- **57:07.60** Relaxa facilmente por esses três dias de
+- **57:10.24** evento com todos os bônus que eu vou te
+- **57:12.00** entregar a hora que a gente soltar a
+- **57:13.48** gente vai soltar a página você vai ter
+- **57:14.84** detalhes sobre
+- **57:17.12** tá o certo mesmo era eu cobrar uns 2.000
+- **57:22.60** né 1000
+- **57:26.12** eu não vou fazer isso não eu quero
+- **57:27.96** democratizar eu quero te dar
+- **57:29.16** oportunidade de saber mais sobre isso
+- **57:30.56** aqui de ter o que inteiro isso aqui foi
+- **57:33.44** um uma masterclass gratuita para elevar
+- **57:36.16** teu nível de consciência para você
+- **57:37.80** entender um pouco mais sobre isso para
+- **57:39.48** você abrir a tua mente meu objetivo aqui
+- **57:41.16** hoje foi abrir a tua
+- **57:42.68** mente sobre o segredo da
+- **57:45.52** escala agora eu vou te mostrar como
+- **57:47.76** fazer que que você tem que fazer de fato
+- **57:50.04** o que fazer hoje foi o que dá para fazer
+- **57:53.00** no ascensão Vanguarda vai ser o que
+- **57:55.36** fazer Davi quanto é que vai custar isso
+- **57:57.68** aí fala logo vamos lá direto ao
+- **58:00.60** ponto tudo isso esses três dias de Vento
+- **58:03.36** vão custar
+- **58:05.32** miseros R
+- **58:10.00** 44,90 quê r
+- **58:13.92** 44,90 r
+- **58:17.76** 44,90 produção libera o link aí por
+- **58:20.48** favor libera o link aí libera o link aí
+- **58:24.20** clica aí A tá a página de venda você
+- **58:27.52** pode ver os detalhes você ter certeza
+- **58:30.24** que é para você não deixa de entrar você
+- **58:32.04** fala Davi não sei se é para mim é que
+- **58:33.44** você não quer prosperar [ __ ] pelo amor
+- **58:34.92** de Deus R 44 eu não tô aqui PR fazer
+- **58:38.64** dinheiro com isso vocês não entenderam
+- **58:39.68** gente dinheiro já ten já já fatura PR
+- **58:41.72** [ __ ] nesse negócio eu tô a fim de
+- **58:43.32** democratizar por quê Porque eu tô vendo
+- **58:45.12** um monte de gente boa igual você um
+- **58:47.08** monte de gente com potencial igual você
+- **58:48.52** um monte de empresário [ __ ] que não tá
+- **58:50.56** se posicionando como líder de movimento
+- **58:51.96** e vai ficar para trás porque o mercado
+- **58:53.84** não tá esperando tá ficando cada vez
+- **58:55.56** mais difícil o jogo e vai ficar cada vez
+- **58:57.12** mais difícil
+- **58:58.52** mesmo
+- **59:00.48** tá então 44 clica aí comprar o ingresso
+- **59:04.96** para 3 dias de evento 10 11 e 12 de
+- **59:07.36** Dezembro ao vivo começa às 19 horas
+- **59:11.56** beleza vamos continuar então depois a
+- **59:13.96** gente responde perguntas dele sobre isso
+- **59:15.72** você tem uma pergunta não sabe se é para
+- **59:17.64** você eu vou continuar um pouquinho o
+- **59:19.04** conteúdo aqui aí depois
+- **59:21.76** você faz aí a tua pergunta tua objeção
+- **59:24.92** Mas você que já decidiu só clicar aqui e
+- **59:27.40** garantir o teu ingresso automaticamente
+- **59:29.52** você vai ser direcionado para um grupo
+- **59:31.24** você vai est dentro do ascensão
+- **59:32.52** Vanguarda dias de treinamento para
+- **59:34.68** economizar 3 anos de investimento e
+- **59:37.24** batida de cabeça do teu negócio na hora
+- **59:40.00** de se escalar você merece isso aqui
+- **59:41.72** vamos lá vamos voltar então Vocês
+- **59:43.60** entenderam gente conceito de criação de
+- **59:46.44** movimento né vocês entend o conceit de
+- **59:49.00** criação de movimento n Olha só quando eu
+- **59:52.80** tenho movimento
+- **59:55.92** que que eu tenho embaixo desse movimento
+- **59:57.32** eu tenho uma comunidade embaixo desse
+- **01:00:00.08** movimento e quem que é essa comunidade
+- **01:00:02.84** essa comunidade é audiência tá essa
+- **01:00:05.24** comunidade é
+- **01:00:08.44** audiência mais os
+- **01:00:11.68** clientes cliente também é audiência e
+- **01:00:14.04** cliente também é
+- **01:00:16.16** comunidade o movimento ele é uma
+- **01:00:18.64** narrativa só pra comunidade e Pra
+- **01:00:21.44** audiência então todo mundo aqui vai
+- **01:00:23.64** acreditar nisso todo mundo aqui vai ser
+- **01:00:25.76** engajado por isso e as pessoas vão
+- **01:00:27.84** comprar isso não o que você vende como
+- **01:00:30.08** produto então você pode vender o produto
+- **01:00:31.92** que quiser e e fica muito mais fácil
+- **01:00:34.32** fazer
+- **01:00:35.04** copy porque a cop é mais sobre o
+- **01:00:38.20** movimento E aí você já entende como a
+- **01:00:41.20** comunidade se comunica você já mapeia o
+- **01:00:43.56** mlt dessa comunidade que é o mapeamento
+- **01:00:46.88** linguístico de tribo que é como essas
+- **01:00:49.48** pessoas se comunicam E aí você vai criar
+- **01:00:51.32** o seu dialeto de comunidade você vai
+- **01:00:53.64** entender palavras que essas pessoas usam
+- **01:00:56.12** e vai envelopar tua promessa desse jeito
+- **01:00:58.56** aí é poderoso demais é poderoso demais e
+- **01:01:02.04** aí que que eu faço com os meus anúncios
+- **01:01:03.96** com os meus produtos os teus produtos né
+- **01:01:07.20** eu digo que você tem que ter três
+- **01:01:08.48** produtos iniciais né um produto
+- **01:01:11.00** principal um
+- **01:01:13.08** upsell e um
+- **01:01:15.88** downsell e aqui que começa né a tua
+- **01:01:21.60** teia teu ecossistema porque a pessoa vem
+- **01:01:24.80** para esse aqui todo mundo joga para cá
+- **01:01:27.52** aqui tu fideliza a galera e o ideal é
+- **01:01:29.48** que esse produto seja
+- **01:01:31.52** recorrente aí você joga a galera para cá
+- **01:01:34.04** se não tiver dinheiro vem para cá se
+- **01:01:36.04** tiver dinheiro vem para cá e você mantém
+- **01:01:39.00** eles nessa escada que é uma das escadas
+- **01:01:41.08** você pode criar várias outras com esse
+- **01:01:44.28** mesmo desenho e aí você mantém o cliente
+- **01:01:46.68** fiel a você o segredo da escala não é
+- **01:01:50.56** procurar novas pessoas gastando
+- **01:01:53.44** dinheiro o segredo da escala é criar uma
+- **01:01:55.96** comunidade engajada para que essa
+- **01:01:58.56** comunidade traga novas pessoas para você
+- **01:02:01.72** por Olha só isso aqui que eu vou te
+- **01:02:03.88** entregar agora a nossa escadinha aqui
+- **01:02:06.32** ela é
+- **01:02:09.68** diferente olha só eu
+- **01:02:14.48** tenho
+- **01:02:19.96** desconhecido eu
+- **01:02:22.04** tenho cliente
+- **01:02:25.16** quer dizer antes de cliente eu tenho
+- **01:02:29.68** seguidor eu tenho
+- **01:02:32.00** cliente eu tenho
+- **01:02:34.68** fiel e eu tenho aqui atrás tá lá atrás o
+- **01:02:40.96** evangelizador que acontece quando eu só
+- **01:02:43.12** tento vender um produto eu vou ter
+- **01:02:45.64** desconhecidos e vou tentar transformar
+- **01:02:48.40** desconhecidos em clientes isso é
+- **01:02:52.80** caro agora agora se eu transformar o
+- **01:02:56.04** desconhecido em um seguidor mas um
+- **01:02:58.16** seguidor que já vem meio
+- **01:03:00.40** fiel ou seja eu corto o caminho faz
+- **01:03:04.32** sentido isso aqui eu corto o
+- **01:03:06.92** caminho se é conectado com o movimento
+- **01:03:10.44** se tem um movimento o desconhecido
+- **01:03:13.92** conecta com os meus valores conecta com
+- **01:03:17.28** a minha mensagem ele conecta com a
+- **01:03:19.24** essência tipo lá na Dove a mulher não
+- **01:03:21.32** queria comprar um sabonete e eles não
+- **01:03:23.52** tentaram transformar desconhecidos em
+- **01:03:26.12** clientes dizendo vende um sabonete ela
+- **01:03:28.00** disse a gente acredita na beleza real da
+- **01:03:30.24** mulher e essa mulher do Photoshop essa
+- **01:03:34.36** mulher da revista ela é uma mulher falsa
+- **01:03:37.68** ela não é verdadeira e você que é uma
+- **01:03:40.48** mulher tem que parar de se
+- **01:03:42.88** comparar ou seja Ela conectou pela causa
+- **01:03:46.24** então o que que ela fez ela antecipou o
+- **01:03:49.36** processo ela cortou o caminho Quando eu
+- **01:03:52.68** corto o caminho né quando eu corto o
+- **01:03:56.28** caminho que que eu faço eu consigo fazer
+- **01:04:00.12** com que essa pessoa se torne um e é o
+- **01:04:03.28** primeiro e um cliente
+- **01:04:07.72** depois Fi é o primeiro cliente depois
+- **01:04:11.08** então ela vira um
+- **01:04:12.84** fiel e aí depois que ela virou fiel tudo
+- **01:04:15.72** que eu quiser vender para ela ela compra
+- **01:04:17.28** então nosso foco é acumular base
+- **01:04:19.16** acumular comunidade vender para eles de
+- **01:04:21.40** maneira barata com envolvimento eu não
+- **01:04:24.20** acito em tráfego para público frio só
+- **01:04:27.00** tráfego de
+- **01:04:30.44** crença se você tá aqui é porque
+- **01:04:33.00** provavelmente você foi envolvido por
+- **01:04:34.40** algum conteúdo meu Em algum momento ou
+- **01:04:37.20** tu é parecido com alguém que foi
+- **01:04:39.24** envolvido com algum conteúdo meu porque
+- **01:04:41.56** aí fica mais fácil vender fica mais
+- **01:04:43.84** fácil te trazer Então essa é a nossa
+- **01:04:46.56** Filosofia é en vez de formar professores
+- **01:04:51.04** formar líderes de movimento aem vez de
+- **01:04:54.16** formar empresas formar movimentos
+- **01:04:56.52** empresa marca tribo movimento Quem
+- **01:04:58.32** entender de movimento vai dominar o jogo
+- **01:05:00.64** Eu Sou o Número Um nisso no Brasil eu tô
+- **01:05:02.56** pela primeira vez democratizando a minha
+- **01:05:04.08** metodologia Qual decisão que você tem
+- **01:05:05.60** que tomar andar
+- **01:05:08.16** junto no Brasil não né no mundo a gente
+- **01:05:10.64** fez uma pesquisa meu livro tá saindo
+- **01:05:13.44** agora meu livro físico né marketing
+- **01:05:15.88** ideológico e a gente descobriu que é o
+- **01:05:17.24** primeiro livro do mundo sobre isso não
+- **01:05:18.56** tem outro conteúdo
+- **01:05:22.20** disso você não confiou no que eu tô te
+- **01:05:24.44** falando porque esse tá aqui é uma hora e
+- **01:05:26.56** outra você não confiou no que eu tô te
+- **01:05:28.08** falando confia nos quase R 60 milhões
+- **01:05:30.76** deais que a galera fez
+- **01:05:33.72** brother 2024 não tô aqui pelo teu
+- **01:05:37.00** dinheiro tô aqui para te ajudar a
+- **01:05:38.48** escalar que eu tenho um propósito muito
+- **01:05:40.92** maior com vocês Davi Por que que você tá
+- **01:05:43.76** fazendo isso porque eu quero mudar o
+- **01:05:45.00** Brasil pode parecer
+- **01:05:47.56** super demagógico mas a verdade é só quem
+- **01:05:51.36** muda o Brasil não é o governo tá você
+- **01:05:52.84** quer mudar o Brasil quem muda o Brasil é
+- **01:05:54.20** o empreendedor só que o empreendedor só
+- **01:05:56.76** muda o Brasil quando ele constrói um
+- **01:05:58.52** movimento ele tem poder de escalar
+- **01:06:00.08** infinitamente fazer dinheiro para [ __ ]
+- **01:06:01.60** e bancar a revolução que a gente vai
+- **01:06:02.88** fazer nessa
+- **01:06:05.24** terra através do faturamento da
+- **01:06:07.76** prosperidade de ajudar as pessoas você
+- **01:06:09.56** não entendeu que como você é uma empresa
+- **01:06:11.40** uma empresa serve para resolver um
+- **01:06:13.44** problema no mundo se essa empresa
+- **01:06:15.72** resolve um problema ela prospera e
+- **01:06:18.12** fatura quanto mais gente você alcançar
+- **01:06:20.48** quanto mais gente você vender mais
+- **01:06:21.80** problema você resolve Então tô te
+- **01:06:23.44** ajudando a ajudar as
+- **01:06:25.08** pessoas tô te ajudando a levar tua
+- **01:06:27.32** mensagem mais longe eu tô te ajudando a
+- **01:06:28.84** ser gente boa Se você tiver a
+- **01:06:30.64** possibilidade de criar movimento você tá
+- **01:06:32.28** sendo ajudado a ser gente boa você tá
+- **01:06:33.80** sendo ajudado a ser do bem e eu adoro
+- **01:06:35.92** gente do
+- **01:06:37.04** bem eu adoro gente gente boa Adoro
+- **01:06:40.44** empreendedor gente boa queer educar esse
+- **01:06:42.00** país Então por que que eu tô vendendo
+- **01:06:43.32** esse troço a r 47 R 44 se eu podia
+- **01:06:46.32** vender isso aqui a 20.000 que é quanto é
+- **01:06:48.36** Nossa imersão
+- **01:06:49.92** presencial é porque eu não tô
+- **01:06:51.88** interessado no teu dinheiro o dinheiro é
+- **01:06:54.64** só para separar o joio do trigo Eu Tô
+- **01:06:56.16** interessado em te ajudar a tu me ajudar
+- **01:06:59.36** a educar esse país bora então clica aí
+- **01:07:02.24** no link que tá aí garante o teu ingresso
+- **01:07:05.44** ascensão Vanguarda que vai ser um prazer
+- **01:07:07.24** ter você com a gente R 44 não tem
+- **01:07:09.64** desculpa agora eu vou quebrar as
+- **01:07:11.28** objeções sabe na hora da venda quando
+- **01:07:12.80** quebro a objeção então agora é o momento
+- **01:07:14.88** de quebrar a objeção Manda objeção aí
+- **01:07:16.76** mandem dúvidas Carol Lê aí no comentário
+- **01:07:19.56** para mim prepara aí eu vou no banheiro
+- **01:07:21.56** ali rapidão joga um joga um sei lá ou
+- **01:07:25.28** deixa aí deixa aí eu vou 5 minutos ali
+- **01:07:27.48** já
+- **01:07:52.92** volto
+- **01:08:23.84** o time perguntando se eu tinha desligado
+- **01:08:25.44** o microfone deixa o microfone ligado
+- **01:08:28.24** descarga ali do banheiro Vocês
+- **01:08:30.64** entenderam
+- **01:08:31.88** gente a Lana disse que se conectou
+- **01:08:35.16** demais com a tua mensagem se conectou
+- **01:08:37.28** demais com a minha mensagem servi para
+- **01:08:39.04** ser visto fazer para ser lembrado Como é
+- **01:08:40.52** que é o nome dela Lana Luana Luana é
+- **01:08:42.96** nisso que a gente acredita Luana servir
+- **01:08:45.32** PR ser visto fazer para ser lembrado se
+- **01:08:47.68** quer ser visto sirva eu tô aqui para te
+- **01:08:50.04** ajudar a faturar muito mais a crescer
+- **01:08:52.72** mudar a história da tua família de fato
+- **01:08:55.20** escalar teu negócio até o talo para você
+- **01:08:57.56** servir mais gente beleza e fazer para
+- **01:09:00.32** ser lembrado você quer prosperar de
+- **01:09:02.12** verdade faça para ser lembrado que eu
+- **01:09:04.56** falei outro dia A Paula perguntou se vai
+- **01:09:07.20** ficar gravado vai ficar gravado tá você
+- **01:09:09.48** que ainda não tomou decisão vai ficar
+- **01:09:11.12** gravado isso estava escrito na página
+- **01:09:12.80** mas se você tá aqui até agora vai ficar
+- **01:09:15.60** gravado pode vir sem medo você perder
+- **01:09:17.96** alguma parte você vai receber a gravação
+- **01:09:19.40** em alta qualidade esse cara bonito tá
+- **01:09:20.96** aqui na minha frente ele que vai
+- **01:09:22.48** garantir que isso aconteça
+- **01:09:24.28** né Brunão nosso diretor audiovisual aí
+- **01:09:28.04** fechou a Cristina perguntou se ela pode
+- **01:09:31.48** est passando o link pro marido dela
+- **01:09:33.24** assistir também passando link P liga na
+- **01:09:36.36** TV de
+- **01:09:37.44** casa liga na TV de casa joga ali
+- **01:09:40.92** pipoquinha
+- **01:09:42.72** caderninho vocês vão prosperar juntos a
+- **01:09:45.12** família muito bom isso fico muito feliz
+- **01:09:46.72** de família unida com vontade de ajudar
+- **01:09:48.88** mais gente de vender mais de crescer teu
+- **01:09:50.76** negócio de
+- **01:09:52.72** fato disse que quer entrar pra tua
+- **01:09:55.16** mentoria individual tem vaga ainda como
+- **01:09:56.84** é tá não mentoria individual só ano que
+- **01:09:59.68** vem Davi mas ele Vai recusar R 120.000
+- **01:10:02.60** você não entendeu que não é pelo
+- **01:10:03.68** dinheiro meu amigo ai meu deus do céu é
+- **01:10:06.96** que já tem dois nesse trimestre a gente
+- **01:10:08.84** só atende Dois por trimestre
+- **01:10:11.16** porque demanda né a gente não quer
+- **01:10:13.92** deixar de dar atenção pro sujeito
+- **01:10:17.28** né Tem uma galera aqui fazendo pergunta
+- **01:10:20.52** sobre essa questão do movimento tu quer
+- **01:10:22.64** liberar aqui ou á tem pergunta Tem
+- **01:10:25.60** pergunta
+- **01:10:26.76** objeção objeção
+- **01:10:29.04** vai vai ficar gravado é para mim vamos
+- **01:10:32.76** lá vamos quebrar as objeções clássicas
+- **01:10:34.56** para ficar mais eu sei que tem gente
+- **01:10:35.84** mandando aí mas é porque resume se eu
+- **01:10:37.40** quebrar todas V lá como eu sei se é para
+- **01:10:41.20** mim se o seu negócio interage com seres
+- **01:10:45.52** humanos você quer vender mais aumentar
+- **01:10:48.36** seu faturamento escalar ter menos risco
+- **01:10:51.04** e mais lucro gastar menos faturar Mais é
+- **01:10:53.08** para você Ah só is é você quer gastar
+- **01:10:55.96** menos e botar mais no bolso e ajudar
+- **01:10:58.76** mais gente crescer ser visto como
+- **01:11:00.40** autoridade é para você tá como eu sei se
+- **01:11:04.80** realmente funciona Você vai lá na meu
+- **01:11:08.60** Instagram você vai ver um monte de
+- **01:11:10.32** depoimento lá aí você vai ver no na
+- **01:11:12.84** página de evento tem um monte de matéria
+- **01:11:14.20** no jornal falando sobre mim aí vai ver
+- **01:11:16.88** mas 50 milhões gerados pros clientes
+- **01:11:19.52** mas vai perguntar porque qualquer grande
+- **01:11:21.48** Player do mercado falar Davi Muito bom
+- **01:11:23.12** nossa porque funciona se não funcionasse
+- **01:11:25.72** não tava aqui beleza mas eu sei que
+- **01:11:29.44** funciona para mim senhor se você tem uma
+- **01:11:32.24** metodologia você tem um produto que
+- **01:11:34.48** interage com seres humanos funciona para
+- **01:11:36.44** você funciona em qualquer nicho qualquer
+- **01:11:38.20** empresa qualquer negócio é só você
+- **01:11:40.20** aprender a metodologia não adianta não
+- **01:11:41.76** vai dar para eu te explicar isso no
+- **01:11:42.84** webinário num num numa numa masterclass
+- **01:11:45.84** numa Live num aulão né você vai ter que
+- **01:11:47.96** vir numa ascensão vada que aí são três
+- **01:11:49.76** dias para explicar com calma como fazer
+- **01:11:52.20** isso aqui beleza R 44 não tem desculpa
+- **01:11:55.16** clica aí e compra a Cris perguntou ah
+- **01:11:57.40** deixa só terminar as objeções clássicas
+- **01:11:59.04** aham como é que é É não sei se é para
+- **01:12:01.76** mim será que funciona
+- **01:12:03.68** eh deixa eu ver mais o
+- **01:12:06.40** qu funciona para mim não tenho dinheiro
+- **01:12:10.60** [ __ ] né não vou quebrar essa objeção R
+- **01:12:14.84** 44 tipo
+- **01:12:17.40** assim sei lá só não vai dar prejuízo pra
+- **01:12:20.60** gente porque como o nosso tráfego é
+- **01:12:22.00** barato isso aqui também foi mas tipo
+- **01:12:24.36** assim né não é um negócio que que de
+- **01:12:27.92** fato você tem que se preocupar com
+- **01:12:29.28** dinheiro for R 4 por mês se tu meter no
+- **01:12:31.72** teu cartãozinho de crédito fuleiro então
+- **01:12:34.28** assim pelo amor de Deus né E são três
+- **01:12:36.32** dias Ah três dias de evento Então assim
+- **01:12:38.32** ó não vou quebrar ess objeção Qual mais
+- **01:12:40.28** não tem dinheiro não tem o tempo fica
+- **01:12:42.04** gravado Então você tem tempo sim você
+- **01:12:44.20** consegue se organizar tá com
+- **01:12:45.68** antecedência
+- **01:12:47.72** Zinha tem
+- **01:12:50.36** garantia tem garantia Padre 7 dias de
+- **01:12:54.36** garantia entrou desistiu saiu Hum mas
+- **01:12:59.28** vou melhorar a garantia ainda para ficar
+- **01:13:00.72** mais Irresistível ainda Como assim
+- **01:13:02.84** melhorar a garantia Davi Simple vai nos
+- **01:13:06.12** três dias de evento se nada que eu falar
+- **01:13:08.24** lá fizer sentido para você mesmo depois
+- **01:13:09.80** de 7 dias de garantia eu te devolvo teus
+- **01:13:11.60** miseros R 44 já que você é um escaço do
+- **01:13:14.72** [ __ ] pode ser é isso eu te devolvo 40
+- **01:13:18.20** vou pegar vou pedir pro meu financeiro
+- **01:13:20.08** parar o que ele tá
+- **01:13:21.32** fazendo para fazer um pix
+- **01:13:23.92** de R 44 pro sujeito que veio em TR dias
+- **01:13:27.36** de evento e nada que eu falei fez
+- **01:13:28.92** sentido para ele a tô te prometendo isso
+- **01:13:31.40** aqui ao vivo pode gravar se você for lá
+- **01:13:33.56** e nada que eu
+- **01:13:35.64** falar se aplicar tudo que eu falar não
+- **01:13:38.96** tiver resultado se eu nada que eu falar
+- **01:13:41.20** fizer sentido eu te devolvo teus R 44
+- **01:13:43.60** Pronto agora não tem jeito tá pode fazer
+- **01:13:46.52** as outras perguntas é pr você confia a
+- **01:13:49.04** Cris ela faz pratos decorados ela pode
+- **01:13:51.68** criar um movimento disso pratos
+- **01:13:54.04** decorados que massa sim por exemplo vou
+- **01:13:56.88** jogar aqui no ar tá Por que que a Cris
+- **01:13:59.08** pode criar um movimento de pratos
+- **01:14:00.32** decorados porque os pratos decorados
+- **01:14:02.08** eles significam a união e a beleza da
+- **01:14:04.08** família na mesa Então olha a mudança
+- **01:14:06.60** como é que f Caram do nada eram pratos
+- **01:14:09.08** decorados agora é a beleza na mesa ó até
+- **01:14:12.56** rima né O que ordena é a
+- **01:14:16.84** beleza esse event
+- **01:14:19.64** é rapidão você quer tua família em ordem
+- **01:14:22.36** Ó ó aqui você quer ordem na tua família
+- **01:14:25.56** o que ordena é a beleza beleza é ordem
+- **01:14:29.56** Nossa sou bom nisso fala o evento é só
+- **01:14:34.40** ao vivo tem gravado
+- **01:14:38.32** também depois fi
+- **01:14:40.72** gravado fala próxima vai a Fernanda link
+- **01:14:44.56** tá aqui tá gente só só comprar aí tá do
+- **01:14:46.12** lado aí a Fernanda viu ali na página de
+- **01:14:48.08** vendas que também tem presencial explica
+- **01:14:49.84** melhor pra galera como é que funciona
+- **01:14:51.12** isso compro online aí meu o time vai
+- **01:14:53.60** entrar em contato caso você queira o
+- **01:14:56.36** presencial você pede tá não adianta
+- **01:14:58.88** pedir presencial aqui no chat não tem o
+- **01:15:00.72** presencial mas tem só mais uma fileira
+- **01:15:03.16** aí se você for de o Florianópolis e
+- **01:15:05.40** região vai ter um possibilidade de um
+- **01:15:08.60** ingresso presencial tanto no ingresso
+- **01:15:10.60** normal quanto no vip só que só tem uma
+- **01:15:12.40** fileira tá acabando já então o meu time
+- **01:15:15.52** vai te chamar para garantir a vaga assim
+- **01:15:17.08** que você comprar você vai receber uma
+- **01:15:18.24** mensagem do meu time uma mensagem
+- **01:15:20.08** automática Ô Bom dia Toma aqui o link do
+- **01:15:22.28** grupo toma aqui os bônus tem um monte de
+- **01:15:24.68** bônus também tá lá na página tudo que
+- **01:15:26.48** você vai receber né E aí qual que é o
+- **01:15:29.00** negócio
+- **01:15:29.92** eh aí você pede pro meu time o
+- **01:15:32.60** presencial que se tiver vaga eles
+- **01:15:34.48** oferecem para você aí presencial
+- **01:15:36.48** presencial é R 2.000 o vip é r$ 2000 e
+- **01:15:39.88** o normal segundo lote agora tá me
+- **01:15:52.20** 697
+- **01:16:27.64** deve ter alguém que vai ter objeção
+- **01:16:29.08** assim ó não tenho
+- **01:16:30.80** coragem
+- **01:16:32.36** não só que é aquela coisa todo grande
+- **01:16:35.60** movimento que mudou a história da
+- **01:16:38.32** terra começou com um líder forte e
+- **01:16:41.32** corajoso Então você tem que se ligar né
+- **01:16:44.84** a própria Bíblia já dizia lá seja Forte
+- **01:16:50.40** Corajoso próxima útima m o Miguel ele
+- **01:16:54.64** diz que ele já tem uma comunidade Então
+- **01:16:57.36** ele pode est evoluindo para essa parte
+- **01:16:59.72** do movimento no próprio evente sim vocêe
+- **01:17:02.04** já tem uma comunidade ele precisa vir
+- **01:17:04.08** porque comunidade sem movimento é só um
+- **01:17:05.80** grupo de pessoas você acha que você tem
+- **01:17:07.24** uma comunidade mas se você não tem um
+- **01:17:08.56** movimento Você não tem uma comunidade
+- **01:17:11.04** uma comunidade é só um grupo de pessoas
+- **01:17:12.84** você precisa ter uma narrativa que
+- **01:17:14.04** mantenha essaa comunidade engajada senão
+- **01:17:16.04** um dia que você tiver uma dor de barriga
+- **01:17:17.64** um dia que você não quiser postar em
+- **01:17:19.24** Instagram um dia que você ficar sem
+- **01:17:20.96** conteúdo a tua comunidade vai pro saco
+- **01:17:22.40** que ela é só um grupo de pessoas que não
+- **01:17:23.96** estão Unidas para uma narrativa
+- **01:17:25.92** maior o Pedro perguntou al você contar
+- **01:17:28.64** que movimento vem demais é Pedro
+- **01:17:31.04** perguntou além do movimento o que que
+- **01:17:32.36** precisa para crescer no digital você vai
+- **01:17:34.36** ter tudo que você precisa no ascensão
+- **01:17:35.72** Vanguarda São três coisas criação de
+- **01:17:38.08** movimento funis de doutrinação e
+- **01:17:40.08** ecossistema de produtos se você tiver
+- **01:17:42.20** essas três coisas você explode e faz
+- **01:17:43.64** milhões isso aqui é o caminho por milhão
+- **01:17:45.64** gastando pouco Milhão com Roy
+- **01:17:48.36** alto só essas três coisas se olhar todos
+- **01:17:50.92** os Big players do mercado Absurdos eles
+- **01:17:52.72** fazem isso aqui as grandes marcas também
+- **01:17:57.72** né
+- **01:18:00.04** última acredito que a galera tá
+- **01:18:02.20** entendendo bem aqui pessoal tá mandando
+- **01:18:04.16** cabecinha explodindo é começa a mandar
+- **01:18:06.96** cabecinha explodindo aí galera para ver
+- **01:18:08.72** se manda cabecinha explodindo tá gente ó
+- **01:18:12.00** fez sentido para você fez sentido para
+- **01:18:14.56** você se fez sentido para você escreve
+- **01:18:16.72** aqui embaixo ó fez
+- **01:18:18.40** sentido tá escreve fez sentido dav ainda
+- **01:18:22.00** tem alguma dúvida sobre o evento clica
+- **01:18:24.32** no botão vai ter uma página de vendas
+- **01:18:26.12** nesse botão você vai para essa página lá
+- **01:18:29.64** vai ter todas as informações sobre o
+- **01:18:31.64** evento aí você lê tira a prova as
+- **01:18:34.56** informações e entra Você não tem o que
+- **01:18:36.92** perder você só tem o que ganhar essa é a
+- **01:18:39.00** primeira e provavelmente última vez que
+- **01:18:40.84** eu faço isso aqui na vida o Lucas já
+- **01:18:43.12** comprou aqu ele botou no chat quem já
+- **01:18:45.12** comprou escreve aí eu eu eu quem já
+- **01:18:48.24** comprou quem já comprou o
+- **01:18:51.12** Miguel a foi que tinha perguntado antes
+- **01:18:53.96** pra gente uma galera isso
+- **01:18:56.92** aí só entrar você que tá aqui ao vivo
+- **01:18:59.64** comigo estamo junto Muito obrigado pela
+- **01:19:03.08** tua audiência
+- **01:19:04.28** aqui aqui você tem que pegar e aplicar
+- **01:19:07.92** Não Adianta De nada você ficou mais de
+- **01:19:09.32** uma hora aqui comigo você não vai
+- **01:19:10.44** aplicar esse conteúdo aplica na prática
+- **01:19:12.08** o que eu tô te falando que você vai
+- **01:19:13.16** explodir e vem pro ascensão Vanguarda
+- **01:19:15.44** isso aqui foi gratuito por qu porque foi
+- **01:19:17.16** uma amostra grátis você entende
+- **01:19:18.76** marketing [ __ ] é uma amostra grátis PR
+- **01:19:21.24** você sentir o gostinho hum gostei disso
+- **01:19:23.52** aqui quero o queijo inteiro quero a
+- **01:19:25.64** garrafa de vinho
+- **01:19:27.20** inteira
+- **01:19:28.76** Hum ok compra a garrafa de viha inteira
+- **01:19:31.56** custa R 44 você vai ter a degustação
+- **01:19:33.32** completa da metodologia isso aqui foi um
+- **01:19:37.08** cheirinho Agora você vai ter a
+- **01:19:39.24** degustação completa só clicar e entrar
+- **01:19:42.12** tem mais pergunta aí pode
+- **01:19:45.88** fazer pode
+- **01:19:51.84** fazer noite bonita que tá
+- **01:19:54.36** né tá uma vistona aqui na frente Fala aí
+- **01:19:57.72** fala aí fala aí tem um aqui ó
+- **01:19:59.56** hã Eu não comprar agora quando eu vou
+- **01:20:02.08** ter outra oportunidade não vai
+- **01:20:04.48** não você não entendeu não que é um
+- **01:20:06.88** negócio de R 44 cara clica aí se eu não
+- **01:20:10.40** comprar agora por que [ __ ] tem que
+- **01:20:11.76** falar com o teu sócio ã tem ter que
+- **01:20:13.92** falar com o meu sócio esse investimento
+- **01:20:16.24** enorme no caixa da empresa né se tu
+- **01:20:19.40** botar como uma pizza tua contadora
+- **01:20:21.12** acredita [ __ ] pelo amor de Deus cara
+- **01:20:24.16** né tem que falar com a esposa senão vai
+- **01:20:26.96** Fer a família tem que falar com o marido
+- **01:20:29.28** não tem né cara compra aí logo e entra
+- **01:20:31.36** aí
+- **01:20:32.68** cara vai ser massa confia em mim eu sei
+- **01:20:35.96** o que eu tô fazendo vou ajudar você vai
+- **01:20:38.16** ser legal para caramba vou tá lá junto
+- **01:20:41.04** com você três dias para de fato te fazer
+- **01:20:43.32** escalar beleza você que teve aqui até
+- **01:20:46.52** aqui gratidão pela tua audiência
+- **01:20:48.72** gratidão pelo teu tempo gratidão pela
+- **01:20:50.92** tua energia colocada aqui eu acredito
+- **01:20:52.80** que em tudo aquilo que a gente coloca
+- **01:20:53.88** energia a gente prospera é assim que o
+- **01:20:55.80** mundo espiritual funciona É assim que eu
+- **01:20:57.40** acredito que as coisas acontecem eu tô
+- **01:20:59.36** colocando a minha energia aqui para te
+- **01:21:00.84** servir e eu espero que você entre tanto
+- **01:21:03.80** retribua o conteúdo que eu te entreguei
+- **01:21:05.60** quanto entenda que tem muito mais para
+- **01:21:07.44** ser executado e de fato transformar isso
+- **01:21:09.44** aqui em resultado e não ser Tempo
+- **01:21:11.24** Perdido então clica aí acessa o ascensão
+- **01:21:14.84** Vanguarda e contem comigo viu servir
+- **01:21:17.40** para ser visto fazer para ser lembrado É
+- **01:21:19.32** nisso que a gente acredita você que
+- **01:21:21.12** ainda não me segue no Instagram por
+- **01:21:22.28** algum de motivo segue lá tamo junto
+- **01:21:24.92** contem comigo é nós fala última coisa
+- **01:21:28.40** Brunão tem uma tem uma aqui que eu achei
+- **01:21:31.36** importante você leu
+- **01:21:33.00** Aí
+- **01:21:39.80** sim a criação de movimento ela serve
+- **01:21:42.64** para negócios digitais só ou serve para
+- **01:21:45.00** físicos também qualquer negócio que
+- **01:21:47.00** comunique com pessoas e vamos lá se você
+- **01:21:50.16** só tem um
+- **01:21:51.64** negócio
+- **01:21:54.12** físico você tem que entender que você
+- **01:21:56.24** vai ter que aprender a escalar no
+- **01:21:58.20** digital que Davi que que você tá me
+- **01:22:00.84** falando se eu vou ter que aprender a
+- **01:22:02.72** escalar digital é se você não escalar
+- **01:22:05.20** digital você vai ficar para trás quem
+- **01:22:07.36** não tá no internet não tá em lugar
+- **01:22:09.04** nenhum entendeu ainda né Isso aqui é o
+- **01:22:11.76** futuro é o presente né nem o futuro tá
+- **01:22:15.76** então clica aí junto contem comigo
+- **01:22:19.16** inclusive você que agora me conhece você
+- **01:22:21.64** que agora gostou
+- **01:22:23.28** conteúdo comprando ou não mas você deve
+- **01:22:25.64** ter comprado que pelo amor de Deus não
+- **01:22:27.08** faz nem sentido
+- **01:22:30.08** né eu faço Live todo dia no meu
+- **01:22:32.48** Instagram às 8:8 da manhã então vai lá
+- **01:22:34.92** que tem muito mais beleza pode finalizar
+- **01:22:37.08** aí time estamos junto gente espero vocês
+- **01:22:39.56** no ascensão Vanguarda
+<!-- TRANSCRIPT-END -->

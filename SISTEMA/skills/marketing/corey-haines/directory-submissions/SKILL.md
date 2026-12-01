@@ -1,5 +1,5 @@
 ---
-name: oracle-skill-b31a3e2ecdee36c45d9c
+name: directory-submissions
 description: When the user wants to submit their product to startup, SaaS, AI, agent,
   MCP, no-code, or review directories for backlinks, domain rating, and discovery.
   Also use when the user mentions "directory submissions," "submit to directories,"
@@ -15,12 +15,11 @@ metadata:
   departamento: marketing
   especialista: corey-haines
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 # directory-submissions
 
 Especialista digital: Corey Haines — Marketing.
 
-Leia e aplique o [procedimento completo](../../../../recursos-skills/marketing/skills/directory-submissions/SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/marketing/skills/directory-submissions`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
+Leia e aplique o [procedimento completo](../../../../recursos-skills/marketing/skills/directory-submissions/UPSTREAM-SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/marketing/skills/directory-submissions`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
 
 [[SISTEMA/skills/marketing/corey-haines/indice|Especialista]] · [[SISTEMA/skills/marketing/indice|Departamento]]

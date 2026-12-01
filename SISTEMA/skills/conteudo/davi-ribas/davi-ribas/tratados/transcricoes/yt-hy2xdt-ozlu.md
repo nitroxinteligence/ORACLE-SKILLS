@@ -1,0 +1,948 @@
+---
+id: "dr-tratados-transcricoes-yt-hy2xdt-ozlu"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Hy2xDT-OzlU.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=Hy2xDT-OzlU"
+source_path: "brutos/davi/youtube_native/Hy2xDT-OzlU.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "4021a4397dd7961683fabad40e708eb92cd0e1df84ac97d762f4b2bdf55f7cc4"
+trust_status: "unreviewed"
+source_id: "yt:Hy2xDT-OzlU"
+source_date: "2023-03-07"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2610
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Qual o real sentido da vida e dos negócios?
+
+Fonte: [Qual o real sentido da vida e dos negócios?](https://www.youtube.com/watch?v=Hy2xDT-OzlU). Publicação: 2023-03-07. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Hy2xDT-OzlU.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/mito-rito-doutrina|Mito, rito e doutrina]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/grande-ideal|Grande ideal]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/jornada-do-heroi|Jornada do herói]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:01.94** especificamente aqui no YouTube já que o
+- **00:04.20** Instagram continua me bloqueando né
+- **00:07.02** minha mensagem hoje seu conteúdo não
+- **00:09.18** será recomendado nem no explorar nem
+- **00:13.04** lives nada que você posta será
+- **00:15.36** recomendado e mais engraçado é que meu
+- **00:16.92** engajamento continua muito alto né seja
+- **00:19.14** a possibilidade da criação do movimento
+- **00:22.04** só se prova com isso na verdade o estado
+- **00:25.50** normal sabe que coloca muito dinheiro no
+- **00:27.60** meu bolso quando ele me bloqueia assim
+- **00:29.58** que ele mostra a verdade que eu já venho
+- **00:31.68** dizendo faz um tempo bom hoje a ideia
+- **00:34.86** dessa Live aqui não é me estender em
+- **00:38.64** conceitos técnicos e visões técnicas em
+- **00:41.64** virtudes técnicas da coisa
+- **00:43.68** eu poderia fazer essas lives diárias
+- **00:45.78** aqui e trazer a funes de venda
+- **00:48.06** estruturas pragmáticas de como você
+- **00:50.88** monetiza o seu movimento cria o seu
+- **00:53.82** posicionamento constrói o seu arquétipo
+- **00:56.04** faz ali a estrutura inicial do seu
+- **00:58.50** movimento e com isso você chega a
+- **01:00.72** dominação do mercado aumentar seu
+- **01:03.00** engajamento criar uma marca com a
+- **01:05.10** percepção de valor alta mas isso na
+- **01:08.88** verdade é algo relativamente simples de
+- **01:10.98** fazer quando você entende o outro lado
+- **01:12.72** da coisa qualquer outro lado da coisa
+- **01:14.10** outro lado da coisa é esse lado aqui o
+- **01:16.62** lado filosófico da coisa o lado por que
+- **01:18.84** que a gente está fazendo aqui por que
+- **01:19.98** que a gente está fazendo aqui espera aí
+- **01:20.82** qual é o sentido de tudo que eu faço o
+- **01:23.82** que eu mais conhecido Durante a minha
+- **01:25.98** vida durante os últimos anos foram
+- **01:28.28** multimilionários depressivos porque não
+- **01:30.84** tinham isso
+- **01:32.58** não olhava para esse lugar no sentido
+- **01:35.28** daquilo que você faz por que faz o que
+- **01:37.02** eu faço da onde vem o que eu faço porque
+- **01:39.66** o que eu faço faz sentido dentro da
+- **01:41.64** minha vida o que que eu faço representa
+- **01:43.92** para as pessoas da minha volta e
+- **01:46.20** representa para a história
+- **01:47.78** então a gente começa a olhar para esse
+- **01:49.56** lugar certo hoje eu quero trazer uma
+- **01:52.50** viagem aqui pela simbólica da mitologia
+- **01:55.68** grega e através da simbólica da
+- **01:58.56** mitologia grega a gente vai chegar
+- **02:01.50** no real sentido do seu negócio o Real
+- **02:05.04** sentido pelo qual a sua empresa deve
+- **02:07.32** existir o Real sentido filosófico é
+- **02:10.50** claro pelo qual a gente deve fazer o que
+- **02:12.42** faz porque a gente empreende cliente
+- **02:14.64** contrata a gente que a gente era valor
+- **02:16.26** para a sociedade emprega pessoas gera
+- **02:18.96** negócio que faz dinheiro porque tudo
+- **02:22.86** isso acontece tudo isso acontece por
+- **02:25.20** conta justamente dessa história que eu
+- **02:27.36** vou contar galera que tá chegando aí
+- **02:29.40** muito bom dia muito bom retornar a
+- **02:33.24** estagiárias agora elas vão ficar
+- **02:34.92** estritamente fechadas para o pessoal do
+- **02:37.38** telegram não vou mais Abrir essas lives
+- **02:39.72** diárias abertamente lá no Instagram não
+- **02:42.60** vou avisar no Instagram eu vou só dizer
+- **02:44.64** olha digita aí automação e cai para
+- **02:46.74** dentro da nossa comunidade quero
+- **02:48.72** transformar esse telegram a nossa
+- **02:49.80** comunidade fechada onde eu tenho
+- **02:51.30** liberdade para falar do que eu quiser
+- **02:55.08** Afinal cada vez que eu falo o Instagram
+- **02:57.06** Me dá um blog diferente bom
+- **02:59.58** por que que eu gosto dessa simbólica
+- **03:01.50** dessa história da mitologia grega
+- **03:03.30** entenda o que eu vou trazer aqui a ideia
+- **03:05.34** dessa Live mais longa das 8 horas da
+- **03:07.56** manhã é justamente ser algo moeda
+- **03:09.42** aprofundado a ideia do Instagram nos
+- **03:11.04** Stories do Instagram até nas lives no
+- **03:12.78** Instagram era ser uma coisa mais
+- **03:14.28** impactante Para justamente gerar aquele
+- **03:17.16** nervosismo gerar aquela percepção de
+- **03:19.68** impacto gerar aquele susto em quem tava
+- **03:22.08** me conhecendo normalmente quem vai vir
+- **03:23.70** aqui na live do YouTube vai ser quem já
+- **03:25.08** me conhece quem já tá aqui quem já está
+- **03:27.00** acompanhando essas aulas para o nosso
+- **03:28.98** cara chegar no meio do caminho ele não
+- **03:30.12** vai muito saber onde é que ele tá né
+- **03:32.28** então a gente consegue ter uma
+- **03:33.84** profundamento maior desses temas Olha só
+- **03:35.30** vamos lá pra mitologia grega vamos
+- **03:38.16** chegar onde a gente quer chegar aqui
+- **03:40.56** porque a mitologia grega mitologia grega
+- **03:42.54** assim como todos os mitologias Elas têm
+- **03:44.76** também a história do Gênesis do mundo né
+- **03:46.86** assim com uma mitologia Cristã nessa ah
+- **03:50.48** Existem os fatos históricos cristãos
+- **03:53.40** existem as fases históricos cristãos mas
+- **03:55.20** também existe a mitologia Cristã também
+- **03:58.02** existe a mitologia Cristã certo que é
+- **04:01.80** uma visão simbólica do mundo [ __ ] eu
+- **04:04.32** não vou falar que literalmente Deus
+- **04:07.32** virou e falou faça-se a luz até que Deus
+- **04:10.20** não fala [ __ ] ainda mais em português
+- **04:12.12** você tá entendendo o que eu tô dizendo
+- **04:13.50** [ __ ] não é assim não é assim não é
+- **04:16.74** assim que as coisas funcionam existe a
+- **04:18.96** parte histórica e a parte mitológica de
+- **04:20.82** toda religião e quando a gente vai para
+- **04:22.80** a Grécia antiga a gente tem uma visão um
+- **04:25.50** pouco mais elevada do ser humano já que
+- **04:28.32** a Grécia antiga ela buscava muito a
+- **04:30.30** sabedoria ela tinha esse amor pela
+- **04:33.54** sabedoria esse amor pela edificação
+- **04:35.88** humana
+- **04:37.38** então a gente encontra nas histórias da
+- **04:39.90** mitologia grega essa percepção e na
+- **04:43.38** simbólica daquele Gênese existe uma
+- **04:45.36** lição muito importante pra gente
+- **04:46.50** basicamente no princípio existiam orando
+- **04:50.34** e Gaia certo Guarda esse nome orando e
+- **04:54.48** Gaia que era Urano e Gaia orando e Gaia
+- **04:57.42** era basicamente o céu e a terra eles
+- **05:01.26** tinham outros Deuses antes do Limpo né
+- **05:03.50** normalmente você ouve mitologia grega
+- **05:05.64** você pensa Zeus Poseidon a dizer Apolo
+- **05:09.12** Afrodite aquela outra
+- **05:14.30** Atena deve ser olha e para você
+- **05:17.40** mitologia grega e aquilo ali não espera
+- **05:18.96** aí antes disso a gente tinha Urano e
+- **05:24.00** Gaia que era basicamente O Deus do céu e
+- **05:27.36** o Deus e a deusa da terra certo o Titan
+- **05:30.12** do céu e a Titã da terra
+- **05:31.88** Urano e Gaia depois de orando e Gaia
+- **05:35.22** juntando vários filhos e um desses
+- **05:37.38** filhos é Cronos Cronos é que representa
+- **05:41.88** o tempo Então olha só antes do tempo
+- **05:44.60** havia o céu e a terra
+- **05:47.58** antes do tempo a viu-se
+- **05:51.86** antes o céu e a terra materialmente
+- **05:56.22** falando visualmente falando eram quem
+- **05:59.16** dominava as coisas
+- **06:01.26** o mundo era regido pela lei do céu e
+- **06:04.56** pela lei da Terra quando eu falei do céu
+- **06:06.24** eu não falei Divino eu falei do céu lei
+- **06:08.88** astral
+- **06:11.12** lei do céu e lei da terra
+- **06:14.46** a lei do céu e a lei da terra Regia o
+- **06:17.16** mundo até que o tempo Cronos
+- **06:23.10** toma o poder de seu pai
+- **06:36.48** assim perdendo o poder
+- **06:40.56** daquele céu que está acima
+- **06:44.40** porque aqui na simbólica de Cronos é
+- **06:46.26** basicamente jurando é basicamente
+- **06:47.52** seguinte Urano é o homem acima e a
+- **06:50.04** mulher e
+- **06:51.38** Gaia é a mulher abaixa a base e a
+- **06:55.26** construção
+- **06:58.68** é a soberba é a autoridade é a
+- **07:02.76** superioridade
+- **07:04.62** é dominação
+- **07:08.46** Esse é o ano o ano é aquele que domina é
+- **07:12.42** aquele que manda o céu e ele era
+- **07:15.24** imponente diante do mundo orando não era
+- **07:18.66** um Deus sabe digamos assim amigo da
+- **07:22.38** galera
+- **07:24.90** Urano era imponente regras impostas
+- **07:28.86** regras minhas egoicas de certa forma mas
+- **07:31.68** eu não vou aprofundar para ele tá aí vem
+- **07:34.68** Cronos e quando o Cronos Castra
+- **07:49.50** o tempo é capaz de castrar a sua irmã
+- **07:53.70** então o tempo Castro
+- **07:56.12** e se coloca acima do céu e da terra
+- **07:58.94** porque afinal o tempo é a única coisa a
+- **08:02.28** única fator que realmente é capaz de
+- **08:05.22** destruir
+- **08:06.50** ou reconstruir qualquer coisa
+- **08:11.28** [ __ ] o que é mais poderoso que o tempo
+- **08:13.80** nessa terra
+- **08:19.04** na terra
+- **08:21.90** o tempo manda então até o tempo ele
+- **08:25.86** castra o Urano e passa a governar
+- **08:29.94** subjugando
+- **08:31.52** cronogar abaixo se tornando um grande
+- **08:34.20** rei
+- **08:36.12** Cronos passa a ter vários filhos só que
+- **08:40.08** como ele próprio destronou o pai [ __ ]
+- **08:43.14** ele não vai querer ser destronado também
+- **08:46.04** tá certo mas te adicionar
+- **08:50.60** também então por não querer ser
+- **08:53.04** destronar também Cronos então devora
+- **08:56.34** todos os seus filhos
+- **08:58.92** um atrás do outro ele pede sempre para
+- **09:01.32** mulher lá dele trazer né seus filhos e
+- **09:05.34** ele devora seus filhos um atrás do outro
+- **09:12.56** E conforme ele devora seus filhos ele se
+- **09:15.60** mantém mais forte o tempo devora todos
+- **09:18.36** os seus filhos
+- **09:20.40** o tempo devora todas as coisas o tempo
+- **09:23.10** está acima
+- **09:25.20** da terra castra o poder do céu e se
+- **09:28.98** coloca acima da terra
+- **09:31.38** o tempo impõe a sua
+- **09:36.44** jornada impõe o seu império pelo poder
+- **09:40.14** si próprio Afinal o tempo é a única
+- **09:42.54** coisa capaz de destruir qualquer coisa
+- **09:43.68** na humanidade
+- **09:47.04** nesse nada abaixo do céu ou seja céu
+- **09:51.42** castrado abaixo do céu que o tempo não
+- **09:54.78** consiga comandar
+- **09:58.62** chega um momento em que um desses filhos
+- **10:02.24** ele é salvo pela mãe a mãe cansa dessa
+- **10:06.72** história tem uma certa profecia ali a
+- **10:09.72** mãe esconde um dos filhos mandei para
+- **10:12.84** viver com ciclopes
+- **10:16.26** e nisso que ele vive com o ciclopes
+- **10:19.38** ele é construído cresce já com a
+- **10:22.68** promessa
+- **10:24.30** de derrotar Cronos
+- **10:28.14** Alguém sabe qual o nome desse filho e
+- **10:31.20** daí gente vamos interagir Qual o nome
+- **10:32.94** desse filho
+- **10:38.16** Qual o nome desse filho
+- **10:41.58** exatamente Cauê Soares Zeus
+- **10:45.96** Zeus ele é levado
+- **10:50.51** [Música]
+- **10:53.34** escondido pela mãe atrás de Pedras
+- **10:58.68** depois levado para o ciclopes no mundo
+- **11:01.26** de baixo para crescer e se desenvolver e
+- **11:04.44** um dia de astronauta
+- **11:07.14** qual a arma que Zeus usa para destronar
+- **11:10.38** o pai
+- **11:12.72** ou armazena ao Pai a arma que Zeus usa
+- **11:18.18** tradicional o pai é o raio
+- **11:21.86** que é símbolo da união entre o céu e a
+- **11:26.28** terra
+- **11:26.52** [Música]
+- **11:34.14** quem que destrona Cronos Zeus
+- **11:39.78** e o raio
+- **11:43.86** ele é símbolo
+- **11:47.28** do céu e da terra da conexão entre o céu
+- **11:50.70** da terra do fogo
+- **11:53.54** da transformação da sabedoria
+- **11:58.44** Por que que une o céu e a terra
+- **12:00.12** sabedoria que que une a terra a verdade
+- **12:03.44** que que o universo é a terra a causa que
+- **12:07.50** que o ministério da terra o legado Então
+- **12:08.94** espera aí o raio
+- **12:10.70** destrói o tempo Afinal o que que é mais
+- **12:14.22** poderoso que o tempo o que que é imune
+- **12:16.98** ao tempo que devora todos os seus filhos
+- **12:20.40** a sabedoria e não é o tempo
+- **12:23.04** a verdade em meu tempo a virtude é muito
+- **12:25.92** tempo a justiça
+- **12:28.68** O Legado a causa é muito tempo então
+- **12:32.22** essas coisas são
+- **12:34.76** imunes ao tempo
+- **12:37.08** são coisas imunes ao tempo
+- **12:49.56** ontem eu sofri o acidente de carro aqui
+- **12:52.08** no Rio de Janeiro tava no carro da minha
+- **12:54.30** mãe indo de carona com ela para visitar
+- **12:57.66** o meu pai
+- **12:58.64** em outra cidade aqui eu vim para o Rio
+- **13:01.20** para visitar eles e fazer mais algumas
+- **13:02.64** coisas foram churrasco lá do meu brother
+- **13:05.04** Andrade irmã fez algumas reuniões de
+- **13:06.84** negócios e fui visitar minha família
+- **13:08.46** aproveitar que eu tava aqui e a gente
+- **13:10.86** sofre um acidente de carro ela para no
+- **13:13.08** sinal dá uns 30 segundos ver um
+- **13:14.94** motoqueiro bate atrás ele voa lá na
+- **13:17.58** frente 4 metros por cima da gente no
+- **13:19.50** carro assim bateu
+- **13:21.24** no chão se machucou para caramba eu
+- **13:23.94** queria se machuca para caramba ele bate
+- **13:25.62** no chão olha eu falo morreu ele não
+- **13:27.84** morreu ele ficou bem hoje deve estar
+- **13:29.52** hospitalizado Mas enfim não foi nada que
+- **13:33.00** realmente colocasse ele em completo
+- **13:34.50** risco ele levantou tava Consciente e tal
+- **13:36.72** foi
+- **13:42.12** eu saio do carro depois de ter ligado
+- **13:44.52** para os bombeiros para virem socorrer o
+- **13:46.86** sujeito que bateu no nosso carro e foi
+- **13:48.84** atirar da frente e eu vejo as coisas
+- **13:51.36** daquele sujeito jogadas no chão
+- **13:54.96** eu olho e vejo as coisas daquele jeito
+- **13:58.38** jogadas no chão
+- **14:00.92** ali o casaco dele o sapato dele o
+- **14:05.28** relógio dele casaco
+- **14:08.42** aquela coisa que se usa atrás da moto
+- **14:10.62** com bagageiro
+- **14:14.22** eu vi os bombeiros recolhendo ele
+- **14:15.96** colocando ele dentro da
+- **14:19.22** Ambulância e olhava aquelas coisas
+- **14:21.78** jogadas no chão no meio da Presidente
+- **14:23.52** Vargas Avenida movimentadíssima do Rio
+- **14:26.52** de Janeiro no meio
+- **14:27.92** do centro da cidade eu olho aquelas
+- **14:31.50** coisas no meio da Presidente Vargas
+- **14:34.74** eu penso cara tudo isso ver o lixo e o
+- **14:37.56** tempo vai degradar
+- **14:41.76** porque o tempo
+- **14:43.34** degrada tudo aquilo que não existe
+- **14:45.91** [Música]
+- **14:48.30** o tempo ele degrada tudo aquilo que é
+- **14:52.02** material
+- **14:53.82** e a matéria ela não existe
+- **14:56.06** a matéria não existe olha só
+- **14:59.34** se a gente for aprofundar na existência
+- **15:02.46** das coisas
+- **15:04.92** pelo conceito grego que existe existe
+- **15:08.88** aquilo que é eterno
+- **15:12.38** Só existe o que é eterno o amor existe
+- **15:15.36** existe Deus Existe existe o bem existe
+- **15:17.76** existe a causa existe existe um
+- **15:19.92** movimento existe existe
+- **15:21.60** agora
+- **15:22.52** esse iPhone não existe
+- **15:25.58** carga da água não existe tops
+- **15:34.38** nada disso existe
+- **15:36.90** tudo isso são projeções materiais da
+- **15:39.66** realidade
+- **15:41.28** que estão aqui para nos servir de alguma
+- **15:43.02** forma mas não são coisas
+- **15:45.14** verdadeiramente existentes já que se eu
+- **15:48.30** deixar isso aqui exposto a outra matéria
+- **15:50.34** isso se transforma
+- **15:54.44** afinal se eu deixo isso a mercê do tempo
+- **15:57.36** o tempo devora
+- **16:00.00** a Davi mas o meu dinheiro
+- **16:02.54** guardado minha riqueza o tempo vai
+- **16:05.34** demorar
+- **16:06.90** tem até um livro chamado
+- **16:09.44** que é muito bom que fala justamente
+- **16:11.64** dessa visão de que um amor com zero
+- **16:13.80** velho viva com muito morra com Zero Nada
+- **16:17.22** a ver mais herança não tem que deixar
+- **16:19.38** herança
+- **16:21.26** se você entendesse alguma coisa da vida
+- **16:25.86** por que que eu sou contra herança porque
+- **16:28.02** [ __ ] tem coisas que só o tempo constrói
+- **16:30.00** também
+- **16:31.68** percebe
+- **16:34.44** a herança que eu trago para os meus
+- **16:36.60** filhos é a minha sabedoria é a minha
+- **16:39.30** verdade é a minha virtude é aquilo que
+- **16:41.52** eu tenho que meu pai tinha que meu avô
+- **16:43.08** tinha que eu trago da minha
+- **16:44.10** ancestralidade que é imune ao tempo
+- **16:49.92** uma defesa forte tudo isso é imune o
+- **16:52.62** tempo nada disso o tempo consegue
+- **16:54.96** degradar e quando eu vi os bens
+- **16:57.42** materiais desse jeito ali no chão você
+- **17:00.06** não levados como lixo e caso ele tivesse
+- **17:01.80** morrido aquilo ali ia virar lixo
+- **17:03.00** literalmente
+- **17:05.22** ele voltei o questionamento de [ __ ]
+- **17:07.14** Pode crer velho nada disso realmente tem
+- **17:09.90** valor
+- **17:11.82** são coisas que a gente usa cada vez mais
+- **17:14.28** meu dinheiro não sei o que que seja rico
+- **17:15.84** Seja rico eu fico cada vez mais rico a
+- **17:18.72** cada dia mais milionário porque porque
+- **17:20.70** eu já entendi [ __ ] que [ __ ] o
+- **17:22.86** dinheiro é meu escravo
+- **17:27.48** mas ele é meu escravo
+- **17:30.66** ele serve para me servir ponto final eu
+- **17:35.04** não sirva ele ele serve a mim eu sou o
+- **17:37.32** senhor do dinheiro então ele vem a mim e
+- **17:40.38** eu obrigo ele a fazer o que eu quiser
+- **17:42.18** inclusive se multiplicar infinitamente
+- **17:44.10** para ter mais mas ele não é o sentido da
+- **17:47.94** coisa
+- **17:49.22** a gente tem por exemplo o hinduísmo o
+- **17:53.76** estudo das castas vocês conhecem as
+- **17:56.40** castas hindus
+- **17:58.32** as castas e induz são as seguintes a
+- **18:01.20** gente tem os
+- **18:05.12** schudas os vexas os chakras e os
+- **18:08.52** brâmanes qual que é um rolê deles né
+- **18:14.12** eles eram os trabalhadores braçais como
+- **18:18.12** chutra a pessoa que busca o prazer
+- **18:20.88** isso que busca o prazer a pessoa que
+- **18:22.80** busca simplesmente a gozadinha que busca
+- **18:25.86** simplesmente a bebidinha que busca
+- **18:27.60** sempre vem que o dinheirinho e a
+- **18:29.76** promiscuidade da vida ele quer viver por
+- **18:31.44** prazer ele quer conforto ele quer sexo
+- **18:34.14** ele quer comida veja como chuta isso
+- **18:37.14** certo
+- **18:42.66** Esse é o primeiro nível de consciência
+- **18:44.28** do Empreendedor ou líder de movimento
+- **18:45.66** por exemplo
+- **18:47.04** aí quando o cara tá no nível de
+- **18:48.60** consciência de Urano e Gaia
+- **18:53.00** principalmente terra ele tá no nível
+- **18:57.80** de Platão tá lá no fundo da caverna
+- **19:00.36** vendo as sombras na realidade ele vem
+- **19:03.72** sombras da caverna projetadas por uma
+- **19:05.58** fogueira atrás dele que eu expliquei
+- **19:06.78** ontem lá no
+- **19:08.48** nosso áudio do telegram ele veio sombras
+- **19:11.46** atrás na frente dele para uma fogueira
+- **19:13.68** atrás e ele acha que aquela sombra
+- **19:16.38** verdade esse é o childra o chudra ele é
+- **19:19.20** o trabalhador
+- **19:21.08** ele busca de certa forma essa
+- **19:25.46** esse prazer essa recompensa pelo prazer
+- **19:28.02** você quer não é empreendedor
+- **19:30.24** porque para empreender necessário recusa
+- **19:32.52** para empreender nessa renúncia então ele
+- **19:35.94** não vai renunciar aos pequenos Prazeres
+- **19:38.64** momentâneos para construir uma causa
+- **19:40.26** maior
+- **19:41.24** e nem uma causa uma causa uma velha
+- **19:43.62** depois nem para ficar mais bonito e mais
+- **19:46.68** rico ele só que é o prazer e aí ele se
+- **19:49.38** organiza com saláriozinho dele todo mês
+- **19:51.72** e tudo bem cara ele se organizar com um
+- **19:54.06** salário vinda dele todo mês ele tem um
+- **19:55.68** dinheiro para dar sobrevivência e ele
+- **19:57.06** tem o dinheiro do Prazer acabou
+- **19:58.56** [Música]
+- **20:01.38** aí a gente tem depois os baixas baixas
+- **20:04.80** ou faixas os vaches basicamente são
+- **20:07.80** aqueles que buscam de certa forma a
+- **20:11.16** excelência o sucesso
+- **20:14.58** pois são Comerciantes
+- **20:18.60** Então os Comerciantes são aqueles que
+- **20:21.96** buscam o sucesso
+- **20:25.08** o dinheiro
+- **20:27.56** já é melhor do que o childra não
+- **20:30.00** melhorar
+- **20:32.58** nunca escuto que eu tô dizendo elas vão
+- **20:35.40** simbólica
+- **20:37.08** já é mais no caminho de lá do que no
+- **20:40.74** caminho de cá né já é nada caminho de
+- **20:43.68** lado com caminho de cá você buscar o
+- **20:45.66** sucesso que pelo menos você tá abrindo
+- **20:47.16** mão
+- **20:48.96** e renunciando em nome de algo mesmo que
+- **20:51.84** seja inicialmente ter egoísmo nem que
+- **20:54.54** seja inicialmente o dinheiro e só
+- **20:57.06** dinheiro que era acumular dinheiro já é
+- **20:58.74** alguma coisa
+- **20:59.66** eu já saí do processo de ser um simples
+- **21:03.86** childre que busca o prazer e Eu já subi
+- **21:06.60** um pouquinho baixa que [ __ ] busca de
+- **21:10.44** certa forma o sucesso
+- **21:12.20** Ou seja a gente tem aí o processo né em
+- **21:17.10** que eu saio um pouco da caverna vejo a
+- **21:21.06** luz da caverna e falei tudo lá
+- **21:23.94** eu posso até sair da caverna Você pode
+- **21:26.82** ter sucesso e sair da caverna só que a
+- **21:29.40** verdadeira saída da caverna começa com
+- **21:31.32** você sai da caverna e a verdadeira
+- **21:33.42** jornada Pelo sucesso começa Quando você
+- **21:35.52** atinge o sucesso
+- **21:37.62** porque antes de atingir o sucesso tudo é
+- **21:40.20** dentro da Matrix tudo é dentro da
+- **21:42.18** caverna e dentro da caverna jornada não
+- **21:44.28** conta faz sentido não responde aí para
+- **21:47.70** mim faz sentido Não dentro da caverna
+- **21:50.34** jornada não conta então espera aí se eu
+- **21:52.26** já busco o sucesso certa forma eu já sou
+- **21:54.78** um ser humano que [ __ ] tá indo para
+- **21:56.70** algum lugar cara você é empreendedor eu
+- **21:59.58** não quero defender uma grande causa eu
+- **22:01.92** quero prazer brother sabe não entendo
+- **22:04.20** que você fala então pensa em ficar mais
+- **22:06.78** rico e mais bonito primeiro que você
+- **22:09.78** ficar mais rica e mais bonito você já tá
+- **22:11.22** no caminho pelo menos de lá sai daqui
+- **22:14.00** dessa coisa material [ __ ] você pelo
+- **22:16.44** menos tá indo lá tá se melhorando como
+- **22:19.26** ser humano né vai vai para lá pensa
+- **22:23.28** primeiro em ficar mais rica mais bonito
+- **22:24.96** mesmo
+- **22:29.90** o governante O Guerreiro porque o poder
+- **22:33.12** a gente chama ele de xadrez o chatias
+- **22:36.24** eles são aqueles que vão buscar o poder
+- **22:38.76** e o governo autoridade
+- **22:42.92** a autoridade
+- **22:46.92** entende então pera aí tem a galera que
+- **22:50.40** busca só o prazer Olha quem comentou eu
+- **22:52.26** tô eu tô decifrando a sociedade
+- **22:54.02** esse a galera que só busca o prazer
+- **22:57.30** e o prazer momentâneo e [ __ ] eu tenho
+- **22:59.70** um salário de 3 mil por mês Se eu
+- **23:01.32** conseguir tomar minha cerveja toda
+- **23:02.40** sexta-feira Opa tô feliz da vida
+- **23:07.22** [ __ ] que a morte vai levar nos
+- **23:09.36** pertences materiais eu quero saber de
+- **23:11.16** beber futebol
+- **23:22.26** mas não ache que o tempo e a saúde vão
+- **23:24.60** ser caridosos com você porque não vão
+- **23:31.50** Então a gente tem esse cara aí que ele é
+- **23:34.20** um childra depois o chuta a gente deu
+- **23:37.56** baixa que é o comerciante é o cara tava
+- **23:39.54** achando sucesso ele começa a empreender
+- **23:41.28** mas o cara quer comerciante
+- **23:44.64** e só busca o sucesso o cara que é
+- **23:48.84** empreendedor ele só busca o dinheiro ele
+- **23:51.30** vai em um momento teu sucesso vai ter
+- **23:55.62** sucesso não empreenda você tá buscando
+- **23:58.08** prazer o chutei ele vai falir Porque
+- **24:01.08** todo o dinheiro que ele ganhar sexo e
+- **24:03.90** curtição e viagem
+- **24:12.26** e eu
+- **24:14.82** de certa forma atinge o sucesso
+- **24:18.60** é louco como eu encontro do lado de lá
+- **24:21.98** o mesmo vazio que eu tinha do lado de cá
+- **24:25.56** o mesmo vazio que eu tinha sendo um mero
+- **24:28.26** plebeu
+- **24:30.54** não tendo muito sentido que é uma coisa
+- **24:32.52** maior a hora que eu consiga essa coisa
+- **24:33.96** maior quer ficar cheio da grana de certa
+- **24:36.60** forma eu quero mais eu não atingir eu
+- **24:40.26** não sei porque eu atingir ainda aquilo
+- **24:41.64** lá que eu tava buscando
+- **24:44.58** então quando ela gengibre aquilo lá eu
+- **24:47.40** quero agora o poder
+- **24:54.44** queria prazer aí você abre mão do prazer
+- **24:57.90** para ter grana
+- **25:00.66** aí você abre mão da grana para ter poder
+- **25:03.12** você começa a querer comprar o poder
+- **25:05.94** que eu quero poder poder poder poder não
+- **25:08.94** é mais sobre dinheiro é sobre poder
+- **25:11.06** escudo de quem anda em mesas bilionárias
+- **25:13.62** é sobre poder não é sobre grana grana
+- **25:16.44** bota se a gente tem para [ __ ] é poder
+- **25:19.10** é poder
+- **25:21.54** o lance é o poder
+- **25:23.90** é
+- **25:25.46** eu tenho um poder só que depois de ter
+- **25:29.10** muito poder eu continuo sentindo aquela
+- **25:31.38** [ __ ] daquele vazio
+- **25:36.18** eu continuo sentindo o [ __ ] do vazio
+- **25:41.64** E aí a gente tem o drama nisso que são
+- **25:45.06** os que buscam elevação espiritual
+- **25:50.30** não tem nada a ver religião
+- **25:51.96** espiritualidade
+- **25:55.58** piritualidade alma e a Davi mas poxa
+- **25:59.46** você está dizendo então que não é para
+- **26:01.26** religião [ __ ] o que que o católico
+- **26:02.58** fala tem direito
+- **26:04.58** assim ó Deus está no centro da sua alma
+- **26:15.50** assim que a Bíblia fala que Deus está no
+- **26:19.20** centro da sua alma
+- **26:23.76** Então se Deus está no centro da sua alma
+- **26:29.94** e quando eu falo parte nostrum
+- **26:39.80** que busca elevação espiritual não é
+- **26:42.90** elevação espiritual elevação espiritual
+- **26:48.72** pronto esse cara encontra felicidade
+- **26:55.46** porque porque a felicidade está no
+- **26:59.04** legado para a Terra
+- **27:01.14** porque a felicidade está numa causa
+- **27:03.24** maior do que você tanto que existe na
+- **27:06.00** ideia da alegoria da caverna de Platão
+- **27:08.16** quando o cara sai da caverna e vê toda
+- **27:10.74** aquela realidade ele tem realidade só
+- **27:12.30** para ele porque ele não quer ele quer
+- **27:13.68** voltar para dentro da caverna para
+- **27:14.94** buscar a humanidade que adianta eu ter
+- **27:18.48** todo o conhecimento da Humanidade para
+- **27:19.86** mim
+- **27:22.52** de nada adianta eu ter todo o
+- **27:25.92** conhecimento da humanidade também se eu
+- **27:27.36** não posso conectar esse caso das pessoas
+- **27:28.92** eu quero conectar esse corpo com o povo
+- **27:31.26** eu quero conectar com a humanidade então
+- **27:33.24** o que que adianta eu ter tudo eu quero
+- **27:35.46** eu quero voltar para dentro da caverna
+- **27:37.64** que eu volto dentro da caverna começa a
+- **27:40.26** querer libertar a galera
+- **27:42.18** porque seu caminho natural da vida
+- **27:45.90** você sobe sobe sobe cresce cresce atinge
+- **27:48.60** dinheiro o poder sabedoria e quer levar
+- **27:50.34** a humanidade junto com você você se
+- **27:52.08** torna um líder de movimento
+- **27:54.72** entendeu
+- **27:59.16** ontem vendo aquelas coisas jogadas
+- **28:01.38** daquele jeito no chão o que eu mais tive
+- **28:04.32** certeza foi do quanto o meu trabalho faz
+- **28:07.02** sentido
+- **28:08.52** para o mundo porque afinal o [ __ ]
+- **28:11.94** O que é a vida sem liderança de
+- **28:14.04** movimento cara
+- **28:17.52** percebe o que é a vida sem e dentro
+- **28:25.02** O que é a vida sem uma causa maior a
+- **28:27.84** Defender não existe ah Davi minha causa
+- **28:30.66** é a minha família tá bom mas depois da
+- **28:32.88** sua família a hora que a sua família
+- **28:33.90** estiver outra bem
+- **28:38.40** né de vida
+- **28:41.88** que óbvio que a hora que eu fico rico
+- **28:43.68** todo mundo tem volta de mim melhora de
+- **28:45.96** classe social acabou é fácil esse
+- **28:48.72** processo ele não é o processo mais
+- **28:51.36** difícil e mais doloroso da coisa não é
+- **28:53.52** não é
+- **28:56.04** Ah mas eu penso em mim porque eu não
+- **28:59.76** calma velho é porque tu não tem tu fala
+- **29:02.94** assim que tu é pobre é tem que falar tem
+- **29:05.82** que falar essas coisas você fala assim
+- **29:07.98** que você é pobre
+- **29:09.66** a hora que você tiver dinheiro
+- **29:12.96** dinheiro sobrando
+- **29:15.20** na conta bancária você vai olhar para
+- **29:18.54** aquele menino falar massa meio escravo
+- **29:20.34** quero mais lógico que eu quero mais é
+- **29:22.14** muito mais mas espera aí é sobre isso
+- **29:23.58** não é sobre isso o dinheiro a gente faz
+- **29:26.34** de 15 milhões de forma diferente para
+- **29:28.20** Qual que é o sentido da coisa
+- **29:30.78** Qual que é o caminho da coisa o caminho
+- **29:33.18** da coisa
+- **29:34.74** é o ser humano se destacar do que é o
+- **29:38.22** mundo animal se destacado que é o reino
+- **29:41.28** do céu e a da terra superaram o reino do
+- **29:43.92** tempo e criar algo atemporal
+- **29:46.86** se tornar a temporal por isso que
+- **29:49.20** fizemos é o Deus do Olimpo entendeu onde
+- **29:50.76** eu quero chegar Zeus do Olimpo porque
+- **29:53.34** aquilo que ele carrega nas mãos
+- **29:55.10** simbolicamente é atemporal
+- **30:00.36** é algo que prevalece no tempo
+- **30:04.62** é algo que não está sobre controle
+- **30:08.64** do céu da Terra e do homem essa Tríade
+- **30:15.00** é o que não está sobre esse controle
+- **30:18.42** é algo que está acima do tempo
+- **30:20.22** independente
+- **30:23.16** de quais sejam as leis
+- **30:26.76** daqui
+- **30:29.04** as leis da Carne
+- **30:31.64** as leis materiais
+- **30:35.46** as leis que estão acima do tempo
+- **30:37.32** prevalece então por exemplo quando a
+- **30:40.50** gente olha para ver tudo escardeais de
+- **30:43.68** Sócrates
+- **30:45.78** nada mais está fazendo do que olhar
+- **30:50.96** Aristóteles acho que Aristóteles perdão
+- **30:52.98** gente olha para as virtude cardeais na
+- **30:55.62** justiça prudência temperança
+- **30:58.56** a gente olha parece ser virtudes
+- **31:02.52** a gente pensar que são coisas acima do
+- **31:05.64** tempo pô a temperança [ __ ] sabe que a
+- **31:09.48** temperança ela é um valor que ela é um
+- **31:13.14** valor acima do tempo
+- **31:16.14** essa que é verdade é uma coisa acima do
+- **31:19.38** tempo que a justiça é uma coisa acima do
+- **31:22.86** tempo é por isso que eu instalei ontem
+- **31:24.90** no telegram e repito aqui para vocês as
+- **31:26.88** três perguntas você tem que fazer antes
+- **31:29.16** de tomar qualquer decisão tem que fazer
+- **31:31.62** antes de olhar Qualquer coisa e ver
+- **31:32.94** aquilo como a realidade a gente
+- **31:34.26** acreditar em qualquer coisa antes de
+- **31:36.36** aderir qualquer hábito você tem que
+- **31:38.22** pensar assim pera aí
+- **31:39.96** Isso aqui vai me elevar enquanto ser
+- **31:41.88** humano sim ou não vai elevar as pessoas
+- **31:45.54** em volta de mim sim ou não vai levar a
+- **31:49.26** história depois de mim sim ou não se não
+- **31:51.18** gabaritar os três não vale a pena é só
+- **31:53.10** materialismo é sombra na caverna
+- **31:57.42** e para as coisas já bestas do mundo
+- **31:59.96** [Música]
+- **32:01.08** tipo Tô conhecendo uma paquera vou para
+- **32:03.96** cama com essa paquera [ __ ] essa mulher
+- **32:07.86** ela me leva enquanto o ser humano sim
+- **32:10.70** mas passou o primeiro filho
+- **32:13.92** essa mulher
+- **32:15.66** leva as pessoas em volta de mim eu posso
+- **32:18.36** trazer ela para o meu ciclo familiar eu
+- **32:21.78** posso trazer ela para minha vida
+- **32:25.10** material e ela vai elevar essa vida de
+- **32:28.62** alguma forma
+- **32:31.02** não
+- **32:33.90** mais ou menos Ah mais ou menos não sei
+- **32:37.62** essa mulher vai levar a história depois
+- **32:40.32** de mim não
+- **32:43.32** Então o que eu tô fazendo Trocando minha
+- **32:45.18** energia mais poderosa com essa [ __ ]
+- **32:46.56** valeu beijo linda tchau
+- **32:50.50** [Música]
+- **32:53.40** depois
+- **32:58.44** tem tempo de ficar
+- **33:00.78** sabendo
+- **33:02.48** tô Preciosidade com coisa que não presta
+- **33:06.00** não tem tempo
+- **33:10.32** esse amigo me eleva me leva esse amigo
+- **33:13.50** eleva as pessoas em volta leva as
+- **33:15.48** pessoas em volta esse amigo me leva mais
+- **33:17.88** longe na história me leva lá na história
+- **33:19.74** então [ __ ] chega junto que não é teu
+- **33:21.96** irmão
+- **33:23.28** [ __ ] é assim que tem que funcionar que
+- **33:26.58** se não for assim não é se não for assim
+- **33:28.68** não é qualquer coisa fora do caminho do
+- **33:31.32** amor pela sabedoria e da elevação de um
+- **33:33.96** homem de fumo um homem de ouro
+- **33:36.66** qualquer coisa fora disso é ilusão do
+- **33:39.54** mundo materialista
+- **33:42.21** [Música]
+- **33:44.52** você continua dentro da Matrix
+- **33:52.32** entende
+- **33:53.07** [Música]
+- **33:59.66** qual percepção de você sobre o que eu tô
+- **34:01.98** dando aula aqui de mitologia simbólica
+- **34:04.28** hinduísmo Caverna de Platão e filosofia
+- **34:06.48** e tudo isso eu ainda tô falando sobre
+- **34:08.04** criação de movimento Davi [ __ ] mas cadê
+- **34:10.86** o funil Tu entendeu que o funil é o
+- **34:12.78** detalhe aqui
+- **34:15.42** entendeu
+- **34:20.72** de fazer o que você faz porque se eu
+- **34:23.40** ensino você só ficarem ricos
+- **34:26.28** a sorte que lá tem um negócio futuro ser
+- **34:28.80** registros eu quero faturar oito [ __ ]
+- **34:30.30** vai ficar 10 vezes mais rico beleza
+- **34:31.76** [ __ ] mas
+- **34:35.78** e a hora que a Ferrari fosse um carro
+- **34:38.22** meu amigo Queria fazer o quê da sua vida
+- **34:42.48** sacou percepções Quais são as percepções
+- **34:45.06** de vocês
+- **34:46.62** que que vocês estão sentindo sobre
+- **34:52.74** sobre esta aula que eu estou dizendo
+- **35:02.06** estas visões
+- **35:06.02** para vocês
+- **35:15.90** é meu amigo
+- **35:20.28** sobre isso
+- **35:25.80** sobre isso e aí que que entra aqui
+- **35:28.16** entramos é importante do tecido
+- **35:32.66** na realidade que é pera aí velho
+- **35:36.54** eu preciso
+- **35:39.30** olhar na minha vida para aquilo que é
+- **35:42.00** eterno
+- **35:43.50** eu preciso construir o meu negócio
+- **35:46.22** baseado naquilo que é eterno
+- **35:51.30** eu preciso construir minha conduta
+- **35:53.60** baseada naquilo que é eterno
+- **35:59.42** eu preciso construir minhas relações
+- **36:03.84** baseadas naquilo que é eterno
+- **36:08.58** porque se eu só construa a vida
+- **36:11.76** baseado no que está abaixo do tempo
+- **36:15.78** o tempo devora
+- **36:22.02** e aquelas coisas daquele motoqueiro
+- **36:24.12** jogado no chão não são mais nada
+- **36:27.30** depois que o filho da [ __ ] morreu vira
+- **36:30.06** um lixo
+- **36:33.50** é por isso que [ __ ] eu velho
+- **36:37.56** Não quero morrer
+- **36:41.72** mas você falou que você vai ser
+- **36:43.56** bilionário já já é impossível você não
+- **36:46.08** morrer rico é possível
+- **36:51.06** vai estar no meu Testamento com aquela
+- **36:52.98** [ __ ] vai ser para construir um
+- **36:54.48** instituto que vai ajudar a gente para
+- **36:55.86** [ __ ] e que adianta velho
+- **37:01.62** e que adianta
+- **37:08.22** em vida o dinheiro me serve
+- **37:11.94** em vida o dinheiro me segue eu sou
+- **37:13.50** obrigado a ser multilionário porque
+- **37:14.94** [ __ ] olha só o que eu quero fazer cara
+- **37:18.42** Olha o tipo de projeto que a gente tem
+- **37:20.10** aqui o tipo de projeto que a gente tem
+- **37:21.96** aqui para mudar a política desse país
+- **37:23.28** através do empreendedorismo é muito
+- **37:25.02** dinheiro para financiar isso né Você tem
+- **37:27.30** noção do investimento que a gente faz
+- **37:28.56** aqui não mas ele toma susto você toma
+- **37:31.50** susto
+- **37:35.46** essa energia que coloca
+- **37:38.46** eu sou obrigado a ter dinheiro para
+- **37:40.32** [ __ ] porque [ __ ] Afinal como é que
+- **37:42.24** eu vou investir nesse monte de coisas
+- **37:43.68** gigantesca se você não tiver dinheiro
+- **37:44.94** sobrando
+- **37:47.82** Ah mas você vai viver uma vida
+- **37:49.38** absolutamente confortável é lógico
+- **37:50.88** dinheiro me serve vender meus cravos
+- **37:55.50** mas no final da vida
+- **37:59.10** o que sobra é o que esse dinheiro foi
+- **38:01.92** capaz de gerar no mundo é o que esse
+- **38:04.92** dinheiro foi capaz de gerar desligado é
+- **38:07.50** o que esse dinheiro foi capaz de gerar
+- **38:09.26** de coisas que ficam para lá do tempo e
+- **38:14.10** que o tempo não leva entende é esse
+- **38:16.50** processo E aí por exemplo [ __ ] vamos lá
+- **38:18.30** vamos ser vamos dizer assim vamos
+- **38:23.54** ser sincero aqui
+- **38:27.54** se eu
+- **38:30.06** vivo a minha vida
+- **38:32.64** construindo coisas que ficam para lá do
+- **38:34.92** tempo você percebe que o lucro que eu
+- **38:37.02** dou para mim para minha família é a
+- **38:38.52** história é tão maior que a vida passa
+- **38:40.80** simplesmente fazer sentido que o negócio
+- **38:42.84** passa a simplesmente fazer sentido
+- **38:44.90** porque agora eu não tô mais preso é um
+- **38:49.14** caráter materialista
+- **38:52.44** de coisas que não existem por si só de
+- **38:55.32** coisas que não tem valor por si só
+- **38:59.88** quando eu me preencho de Outra coisa
+- **39:03.02** quando eu me preencho de verdade me
+- **39:05.82** preencho de legado meu negócio começa a
+- **39:08.22** vender para caramba porque a comunicação
+- **39:09.96** do meu negócio passa acesso
+- **39:12.96** Esse é Grande Virada de chave da criança
+- **39:15.72** no movimento A Grande Virada de chave da
+- **39:17.88** criação de movimento não é simplesmente
+- **39:19.94** o engajar da comunidade ou criar da
+- **39:23.04** causa é trazer de dentro para fora é
+- **39:26.70** trazer aquilo que é a prova do tempo
+- **39:28.26** dentro de você e comunicar isso como
+- **39:30.48** comunicação oficial do seu negócio
+- **39:33.66** para que a sua marca tenha essa
+- **39:35.70** identidade para que a sua mensagem tenha
+- **39:38.28** essa identidade para que o seu curso
+- **39:39.90** online tenha essa identidade para que a
+- **39:42.48** sua empresa possa ser qual for tenha
+- **39:44.82** essa identidade
+- **39:45.93** [Música]
+- **39:50.82** E aí começa a vender muito porque toca
+- **39:52.92** nas pessoas na necessidade das pessoas
+- **39:54.84** de acreditar em uma coisa maior já que
+- **39:57.12** elas estão presas nesse mundo
+- **39:58.32** materialista então sem empresário No
+- **40:01.02** Brasil nada mais é do que sair da
+- **40:03.30** caverna atingir o sucesso e voltar para
+- **40:06.54** dentro da caverna para levar a
+- **40:07.80** humanidade junto com você porque é isso
+- **40:09.18** que traz real sentido da vida
+- **40:14.29** [Música]
+- **40:16.98** é isso que faz sentido outra coisa
+- **40:20.22** é isso que traz
+- **40:24.12** o fato da coisa realmente existir
+- **40:28.62** é isso que faz quanto mais dinheiro eu
+- **40:31.38** ganho o meu negócio funcionar melhor
+- **40:34.58** [Música]
+- **40:36.54** e as pessoas se tornarem pessoas
+- **40:38.70** melhores porque se não for para dar
+- **40:42.90** lucro para mim dá lucro para as pessoas
+- **40:45.36** da minha volta e dá lucro para a
+- **40:47.10** história não serve de coisa nem uma
+- **40:52.68** entendeu
+- **40:54.32** uma hora pede sentido é Ferrari vira só
+- **40:57.30** um carro aí a mansão era só uma casa aí
+- **40:59.52** tudo é só só só só só só só só só
+- **41:05.70** aí você vira o som o cara do Sol
+- **41:14.88** esse aqui é se preencher de mais
+- **41:17.16** necessidade e acaba falindo
+- **41:20.40** que que tanta gente cabe na falência
+- **41:22.44** porque o cara vive a vida toda buscando
+- **41:26.94** buscando buscando aquele lugar lá e
+- **41:29.76** quanto mais ele busca aquilo lá menos
+- **41:31.50** ele acha uma hora ele quer se preencher
+- **41:33.66** de necessidade de chuva durante prazer
+- **41:35.16** de novo que ele acha que sobrou mcfodi
+- **41:37.08** vai falência porque depressivo faz
+- **41:39.66** sentido sim ou não eu quero a chuva de
+- **41:41.40** print dessa Live vamos começar a semana
+- **41:44.34** forte Minha gente vamos liderar o
+- **41:46.56** movimento forte vamos começar a
+- **41:48.30** liderando nosso movimento se honrando
+- **41:50.00** aqueles que nos ajudam então marca essa
+- **41:52.38** Live aqui
+- **41:54.06** tira um print dessa Live poste lá no
+- **41:56.94** Instagram exercita gratidão e
+- **41:59.34** transferência e autoridade eu não tô
+- **42:01.44** competindo com nenhum de vocês eu estou
+- **42:02.88** aqui para ajudar vocês então quando você
+- **42:04.98** me posta que tá me assistindo na
+- **42:06.96** internet meu irmão eu sou muito grande
+- **42:08.40** [Música]
+- **42:09.48** e muito maior no mercado do que no
+- **42:12.42** Instagram então no momento em que você
+- **42:13.98** posta que tá comigo que isso faz
+- **42:15.42** transferência de autoridade tá dizendo
+- **42:17.40** assim eu aprendo da fonte Então você
+- **42:20.10** fala que tá aqui e outro exercício
+- **42:21.90** gratidão
+- **42:26.58** a gratidão verdadeira é um exercício
+- **42:28.68** filha da [ __ ] de sabedoria
+- **42:32.04** faz sentido minha gente
+- **42:34.40** amanhã Voltaremos as lives
+- **42:38.60** Voltaremos as lives novamente aqui no
+- **42:42.24** YouTube todos os dias e eu vou mandar
+- **42:44.64** sempre o link ali no canal do telegram
+- **42:47.88** Então as lives vão ser fechadas
+- **42:51.56** para o telegram
+- **42:55.68** as lives vão ser fechadas
+- **42:58.68** para o telegram quer dizer no YouTube
+- **43:01.44** pode ver mas só uma no link para quem
+- **43:04.92** estiver na nossa comunidade oficial
+- **43:07.44** fechado
+- **43:10.74** muito bom dia minha gente tamo junto o
+- **43:13.68** movimento contra lucro Bom mesmo é dar
+- **43:16.20** lucro parar
+- **43:17.42** história cortar esse cabelo aqui
+- **43:21.38** para a história Minha gente é sobre isso
+- **43:23.88** tá bom
+<!-- TRANSCRIPT-END -->

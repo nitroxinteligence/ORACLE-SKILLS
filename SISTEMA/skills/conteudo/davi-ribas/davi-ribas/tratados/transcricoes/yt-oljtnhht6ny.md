@@ -1,0 +1,2110 @@
+---
+id: "dr-tratados-transcricoes-yt-oljtnhht6ny"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/OLjtnHHt6nY.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=OLjtnHHt6nY"
+source_path: "brutos/davi/youtube_native/OLjtnHHt6nY.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "8059426999777c4cef95d25b82dfd32fc7a191649fd59409fb545b6625443389"
+trust_status: "unreviewed"
+source_id: "yt:OLjtnHHt6nY"
+source_date: "2024-09-27"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 5459
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #11: A forma mais simples (e poderosa) de produzir conteúdo
+
+Fonte: [Hora Idealista #11: A forma mais simples (e poderosa) de produzir conteúdo](https://www.youtube.com/watch?v=OLjtnHHt6nY). Publicação: 2024-09-27. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/OLjtnHHt6nY.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao|Atenção e viralização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/funis-de-doutrinacao|Funis de doutrinação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/mito-rito-doutrina|Mito, rito e doutrina]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/planejamento-editorial|Planejamento editorial]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.92** E aí minha gente como é que vocês estão
+- **00:04.32** tudo bem com
+- **00:05.84** vocês sejam muito bem-vindos a mais uma
+- **00:09.20** live obviamente ao vivo mais uma live
+- **00:11.96** obviamente diária Falem comigo aí
+- **00:15.28** através dos
+- **00:17.48** comentários se
+- **00:19.64** vocês ó vou mandar no canal que eu tô ao
+- **00:22.96** vivo mandarei um conteúdo bônus aqui
+- **00:26.80** depois mas só fará sentido
+- **00:31.12** para quem assistir a
+- **00:33.84** Live E aí beleza mais uma live diária
+- **00:38.44** vamos falar hoje sobre conteúdo vocês me
+- **00:40.28** pediram ontem esse tema maravilhoso
+- **00:43.08** criação de conteúdo a forma correta
+- **00:45.96** simples para [ __ ] e muito mais efetiva
+- **00:49.48** de criar conteúdo deixa eu catar a Live
+- **00:53.00** aqui para eu poder ver os comentários de
+- **00:57.36** vocês Cadê
+- **01:04.36** onde é que eu encontro os
+- **01:09.84** comentários ô Mari verifica se eu tô ao
+- **01:12.88** vivo aí por favor
+- **01:16.24** rapidão no YouTube eu não tô encontrando
+- **01:18.76** a minha Live
+- **01:19.88** aqui como ao
+- **01:23.48** vivo tô ao vivo né me manda o link dela
+- **01:26.96** no WhatsApp por favor que eu não tô
+- **01:29.24** encontrando no meu YouTube o meu YouTube
+- **01:31.04** ele resolve não mostrar a minha Live
+- **01:32.40** para mim um negócio maravilhoso ele não
+- **01:34.44** quer que eu faça a minha Live e que eu e
+- **01:38.08** que vocês vejam que eu estou ao vivo e
+- **01:40.00** aí agora sim estou ao vivo agora eu
+- **01:43.08** consigo ver os comentários de vocês
+- **01:45.32** vamos falar sobre criação de conteúdo
+- **01:47.12** Então minha gente sobre criação de
+- **01:48.36** conteúdo da forma correta sobre
+- **01:50.28** posicionamento da forma correta sobre
+- **01:51.88** como é que você de fato consegue criar
+- **01:54.28** conteúdo que não é conteúdo de Trend
+- **01:56.44** criar conteúdo que realmente atrai as
+- **01:58.08** pessoas certas criar conteúdo que
+- **01:59.92** Realmente engaja vamos falar disso então
+- **02:01.84** vocês me pediram ontem Este é o tema de
+- **02:05.72** hoje estamos oficialmente ao vivo Qual
+- **02:09.84** que é a questão aqui quando a gente fala
+- **02:11.72** sobre conteúdo a gente tem que entender
+- **02:14.28** inicialmente Qual que é a função desse
+- **02:16.00** troço o conteúdo ele tem uma função eu
+- **02:18.52** quero que vocês me respondam aí ao vivo
+- **02:22.96** Tá qual é a função do conteúdo qual é
+- **02:26.28** que é a função do conteúdo Alguém sabe
+- **02:29.32** qual verdadeira função do conteúdo para
+- **02:31.84** que que o conteúdo realmente serve Qual
+- **02:33.60** que é a finalidade dessa coisa chamada
+- **02:35.92** conteúdo aqui no
+- **02:37.68** digital vão ter várias visões diferentes
+- **02:40.20** eu quero ouvir vocês Quero ouvir
+- **02:43.40** vocês escreve aí qual é que é a
+- **02:46.28** finalidade do conteúdo conteúdo ele
+- **02:48.68** serve para que se você puder resumir uma
+- **02:50.44** palavra ele serve para
+- **02:53.32** vender o conteúdo serve para quê ele
+- **02:55.80** serve para fazer as pessoas te
+- **02:57.04** conhecerem
+- **03:00.08** ele serve para fazer as pessoas
+- **03:02.00** comprarem ele serve para ganhar
+- **03:04.56** audiência qual é a finalidade do
+- **03:06.96** conteúdo atrair pessoas ó botou aí
+- **03:09.24** atração
+- **03:11.56** conscientizar atrair interessante legal
+- **03:15.32** legal a função do conteúdo a verdadeira
+- **03:18.96** função do conteúdo chama-se
+- **03:22.44** doutrinação
+- **03:24.36** doutrinação só que vamos lá vamos
+- **03:26.36** simplificar esse conceito doutrinação
+- **03:28.60** que que é doutrinação
+- **03:31.44** doutrinação é a arte é o Ato é a ciência
+- **03:35.80** de implantar ideias na mente das pessoas
+- **03:39.52** de forma silenciosa de forma
+- **03:42.00** repetitiva sem que elas necessariamente
+- **03:44.36** percebam que essas ideias estão sendo
+- **03:46.40** implementadas estão sendo implantadas
+- **03:48.08** ali implantar ideias como doses
+- **03:50.80** homeopáticas
+- **03:52.08** ou um sujeito filho da [ __ ] da
+- **03:54.92** humanidade um jeito bem filho da [ __ ]
+- **03:57.08** assim bem filho da [ __ ] que eu espero
+- **03:58.92** que esteja sentado no no no colinho
+- **04:01.92** quentinho do capiroto hoje em dia ele
+- **04:05.16** era infelizmente um gênio do marketing
+- **04:08.48** chamado Joseph gubbels gubbels ele era o
+- **04:12.08** ministro da propaganda nazista né e o
+- **04:15.92** gbs ele dizia um negócio triste cara mas
+- **04:18.00** é um negócio verdadeiro ele dizia que a
+- **04:20.48** propaganda ela deve ser como ela deve
+- **04:24.92** ser tão boa e ela deve ser tão poderosa
+- **04:27.84** que ela tenha um objetivo
+- **04:30.40** por trás da propaganda em si que o
+- **04:32.56** conteúdo de propaganda ele tivesse um
+- **04:34.20** objetivo por trás dessa propaganda uma
+- **04:36.56** mensagem a ser implementada um subtexto
+- **04:39.36** a ser alcançado ali mas que o auge da
+- **04:43.76** propaganda boa era aquela onde esse
+- **04:45.68** subtexto não era percebido que que isso
+- **04:47.88** quer dizer que a propaganda ela tem a
+- **04:50.36** função de ter doses homeopáticas de uma
+- **04:53.24** mesma ideia que vai calcificando na
+- **04:55.08** cabeça das pessoas e vai gerando
+- **04:56.76** verdades vai gerando desejo
+- **04:59.92** quando a gente fala de marketing o
+- **05:01.80** marketing ele nada mais é do que uma
+- **05:03.68** ciência humana baseada na implementação
+- **05:06.92** de ideias de verdades na cabeça das
+- **05:09.04** pessoas marketing nada mais é do que
+- **05:11.12** manipulação da Verdade e quanto mais
+- **05:13.84** cedo vocês entenderem isso mais cedo
+- **05:15.44** vocês entendem que que é marketing de
+- **05:16.84** verdade então escreve assim manipulação
+- **05:19.24** da verdade e não vejam não vejam perceba
+- **05:21.80** não vejam manipulação como algo ruim
+- **05:24.24** cara para com essa visão com essa visão
+- **05:26.92** moral deturpada de que manipular É algo
+- **05:30.28** ruim eu estou agora manipulando esse
+- **05:32.56** livro aqui marketing ideológico que é o
+- **05:35.28** livro que eu escrevi que foi bestseller
+- **05:38.56** eu estou manipulando essa caneca bonita
+- **05:41.04** com esse tigre chinês eu estou
+- **05:43.16** manipulando Esse controle do ar
+- **05:44.80** condicionado manipular é simplesmente o
+- **05:47.12** ato de mover de um lugar para outro
+- **05:49.52** manipular é simplesmente pegar e e usar
+- **05:52.44** para alguma finalidade apontar para
+- **05:54.92** alguma finalidade quando eu pego o meu
+- **05:56.88** caderno eu escrevo na minha caneta Eu
+- **06:00.00** escrevo meu iPad eu escrevo eu estou
+- **06:02.28** manipulando a caneta percebe então o que
+- **06:05.72** que é marketing Qual é a ciência do
+- **06:07.60** marketing a ciência do marketing é a
+- **06:10.28** ciência de manipular verdades então eu
+- **06:13.20** começo a ter controle sobre as verdades
+- **06:15.60** que a audiência acredita isso é
+- **06:17.56** marketing Ok é mover
+- **06:20.56** ideias manipular é mover ideias que que
+- **06:24.64** isso quer dizer quer dizer que o
+- **06:26.96** marketing o marketing como base o
+- **06:30.04** marketing como tese ele tem a função de
+- **06:33.88** estabelecer verdades na cabeça das
+- **06:35.80** pessoas verdades essas que as pessoas
+- **06:37.88** não sabem que são verdade e o conteúdo o
+- **06:41.12** que que ele é o conteúdo ele é a
+- **06:42.60** ferramenta que o marketing usa para isso
+- **06:44.96** então o conteúdo ele é o alimento do
+- **06:47.12** desejo é o conteúdo é a
+- **06:49.52** propagação é a comunicação que alimenta
+- **06:52.32** o desejo das pessoas e que alimenta a
+- **06:54.56** consciência de um das pessoas sobre uma
+- **06:56.60** ideia específica então na prática eu né
+- **06:59.92** imagina que eu tenha lá uma marca de
+- **07:01.40** água uma marca de água beleza e eu
+- **07:05.24** percebo que as pessoas não estão
+- **07:06.52** comprando a minha água elas não estão
+- **07:08.76** comprando da minha marca de água na
+- **07:10.92** verdade eu percebo que as vendas de água
+- **07:12.76** engarrafada na minha cidade elas estão
+- **07:14.60** baixas e aí eu me reúno com todos os
+- **07:17.60** outros todos os outros donos de marcas
+- **07:20.08** de água dessa cidade me reúno com eles e
+- **07:22.88** falo gente nossas vendas tão baixas Por
+- **07:26.08** que que as pessoas não estão comprando
+- **07:28.52** água Ah porque aqui na nossa cidade
+- **07:31.60** perto dessa nossa cidade tem nascente e
+- **07:35.64** muitas casas aqui elas usam da
+- **07:39.08** Nascente como ferramenta para tomarem
+- **07:42.56** água então elas tomam água da Nascente
+- **07:44.20** tomam água da Bica água é limpa é por
+- **07:46.72** isso que elas não tão comprando então eu
+- **07:49.56** vou lá e junto com
+- **07:52.64** esses outros donos de marca de água o
+- **07:55.40** que que eu faço junto com esses outros
+- **07:57.60** donos de marca de água eu crio uma
+- **08:00.20** campanha
+- **08:01.16** publicitária eu crio conteúdo para
+- **08:05.48** colocar em revistas para colocar em
+- **08:07.08** outdoors para colocar na na televisão e
+- **08:09.88** no rádio eu crio conteúdo trago
+- **08:13.60** cientistas e começo a explicar todos os
+- **08:16.96** malefícios de tomar água da pia começo a
+- **08:20.12** explicar que a água da pia ela é suja
+- **08:22.48** que a água da pia ela pode te fazer
+- **08:25.68** mal que se eu tomo água da pia todos os
+- **08:28.64** dias eu posso estar colocando bactérias
+- **08:30.48** para dentro do meu corpo que podem até
+- **08:33.12** mesmo me causar
+- **08:35.44** câncer doenças
+- **08:39.88** hepáticas problemas no
+- **08:42.32** sangue na qualidade do sono que elas não
+- **08:46.12** têm minerais o suficiente São águas que
+- **08:48.44** não são tratadas e podem inclusive est
+- **08:52.24** podem inclusive est sujas mesmo podem
+- **08:54.60** estar contaminadas por doenças Então não
+- **08:57.84** é seguro tomar a água da pia Sabe aquela
+- **09:01.52** doença que alguém da sua família teve e
+- **09:04.52** que ninguém sabe de onde veio a pessoa
+- **09:06.40** tinha uma vida saudável se exercitava
+- **09:08.72** comia direito nunca tinha tido risco
+- **09:11.24** daquela doença na família e do nada
+- **09:13.24** alguém na família foi lá e teve essa
+- **09:14.84** doença por quê
+- **09:16.92** né por que será Hum acho que então é por
+- **09:21.76** é porque a água da pia pode estar
+- **09:23.80** causando essa doença Por
+- **09:26.40** isso pare de tomar água da pia que que
+- **09:29.72** eu fiz com esse conteúdo Eu aumentei na
+- **09:31.88** semana seguinte as vendas de água
+- **09:33.32** mineral sem falar Água Mineral é muito
+- **09:35.76** bom Sem explicar quais minerais tem
+- **09:38.72** dentro da minha água sem dizer que a
+- **09:41.16** minha água é melhor do que a dos
+- **09:42.64** concorrentes sem dizer que a minha
+- **09:44.32** fábrica é mais limpa sem falar do meu
+- **09:46.60** produto eu estabeleci uma premissa uma
+- **09:49.12** ideia na cabeça das pessoas e eu ao
+- **09:52.56** longo do tempo fui estabelecendo essa
+- **09:54.44** premissa estabelecendo essa ideia e
+- **09:56.32** mostrando através do meu conteúdo todos
+- **09:58.36** os malefícios de tomar água da pia de
+- **10:00.52** uma forma que as pessoas começam a ter
+- **10:01.96** medo da água da pia teve um sujeito na
+- **10:06.16** vamos lá quando você come café da manhã
+- **10:11.44** e o café da manhã é americano O que é um
+- **10:14.12** café da manhã americano para vocês
+- **10:15.84** escreve aí o que é um café da manhã
+- **10:18.24** americano para
+- **10:20.44** vocês que que é um café da manhã
+- **10:22.44** americano que que os americanos comem no
+- **10:24.40** café da
+- **10:25.36** manhã ovos com o
+- **10:27.80** quê escreve
+- **10:30.88** aí ovos com quê ovos com bacon
+- **10:34.40** né E por que comer bacon no café da
+- **10:37.24** manhã vocês sabem por comer bacon no
+- **10:39.88** café da
+- **10:42.28** manhã me digam aí por que comer bacon no
+- **10:45.56** café da manhã qual é a única função de
+- **10:48.00** comer bacon no café da
+- **10:50.56** manhã gordura boa né ingerir proteína de
+- **10:54.48** manhã faz
+- **10:56.64** bem ingerir proteína de manhã faz bem
+- **10:59.48** então é um senso comum não é uma coisa
+- **11:02.28** do senso comum sabe como nasceu essa
+- **11:04.60** coisa do senso comum tem um sujeito
+- **11:06.88** subrinho de um cara chamado sigmon Freud
+- **11:09.68** chamado Edward berneis que foi um dos
+- **11:12.40** caras que criou a propaganda como a
+- **11:14.04** gente conhece e usou das Ferramentas que
+- **11:16.80** Freud estudava da Psicologia para
+- **11:19.08** manipular a psicologia das pessoas e aí
+- **11:21.16** sabe o que que ele fez ele comprou um
+- **11:23.00** monte de cientista e jogou no jornal
+- **11:25.60** comer proteína no café da manhã melhor a
+- **11:27.72** sua saúde
+- **11:31.28** a partir de Então as vendas de bacon
+- **11:35.72** explodiram a partir de Então as vendas
+- **11:37.96** de bacon explodiram por causa de uma
+- **11:39.64** premissa de um conteúdo uma informação
+- **11:41.92** uma crença que foi implementada então
+- **11:44.72** marketing sobretudo é arte de manipular
+- **11:48.52** verdades através da implantação de
+- **11:50.48** crenças agora as pessoas vão lá e na
+- **11:52.60** hora de pedir um café da manhã pedem
+- **11:54.20** ovos com
+- **11:55.64** bacon Porque comer proteína faz bem e
+- **11:58.60** elas tomam água mineral porque água da
+- **12:01.36** Bica faz mal ficou até rimado né daria
+- **12:04.48** para ser uma propaganda água da Bica faz
+- **12:06.96** mal beba água
+- **12:09.04** mineral que que é isso isso são crenças
+- **12:12.36** estabelecidas por que que eu tô falando
+- **12:13.72** essa [ __ ] toda para vocês por que que
+- **12:15.44** eu tô falando essa [ __ ] toda para vocês
+- **12:16.84** para explicar para vocês Qual é a função
+- **12:18.48** do conteúdo e como criar conteúdo da
+- **12:20.08** forma correta o conteúdo da forma
+- **12:22.24** correta a forma mais simples de criar
+- **12:24.92** conteúdo é entender uma coisa chamada
+- **12:27.60** doutrinação
+- **12:29.72** O que é doutrinação é a arte de
+- **12:32.08** implantar crenças na cabeça das pessoas
+- **12:34.80** para que as verdades delas colaborem pra
+- **12:37.76** proposta de valor do meu
+- **12:40.92** produto beleza isso ficando Claro a
+- **12:44.00** gente começa a começar a poder falar de
+- **12:46.16** conteúdo de forma mais Profa a única
+- **12:48.84** função do conteúdo é doutrinação
+- **12:50.64** conteúdo tem mais nenhuma função a única
+- **12:53.16** função da criação de conteúdo a
+- **12:54.92** implantação de crenças porque eu quero
+- **12:56.96** que vocês Imaginem comigo a seguinte
+- **13:00.32** situação tá Imaginem comigo a seguinte
+- **13:05.48** situação nós temos aqui nós temos
+- **13:09.92** aqui um cliente um sujeito que a gente
+- **13:14.04** chama de
+- **13:15.00** cliente vamos chamar ele de joh
+- **13:19.80** Nelson o jelson ele entra na internet na
+- **13:25.24** interneta e na
+- **13:28.12** interneta recebe um monte de proposta de
+- **13:30.92** valor o dia todo um monte de informação
+- **13:34.48** ele tá dentro da era da informação e
+- **13:37.36** todo mundo da internet que é uma única
+- **13:39.40** coisa do John Nelson que que eles querem
+- **13:41.68** do joh
+- **13:42.64** Nelson que que as marcas que que os
+- **13:44.80** influenciadores que que todos os
+- **13:46.40** produtores de conteúdo Inclusive eu e
+- **13:48.28** você que que todos os influenciadores
+- **13:50.68** que que todos os infoprodutores que que
+- **13:52.64** todas as empresas querem do John Nelson
+- **13:54.96** eles querem uma única coisa do John
+- **13:56.36** Nelson o que que eles querem escreve aí
+- **13:59.48** é o dinheiro Não mais do que o dinheiro
+- **14:02.60** do John Nelson eles querem uma coisa
+- **14:04.56** chamada
+- **14:08.20** atenção tudo que eles mais querem é
+- **14:10.76** atenção do joh
+- **14:14.08** Nelson chamar a atenção do joh Nelson só
+- **14:17.20** que a atenção do joh Nelson ela é
+- **14:19.84** seletiva a atenção do John Nelson ela é
+- **14:22.64** seletiva então não dá não dá para ele
+- **14:25.52** dar atenção para todo mundo que tá
+- **14:27.88** tentando chamar dele ao mesmo tempo que
+- **14:30.92** que o jo Nelson faz ele vai ter que
+- **14:32.92** escolher para quem ele vai dar atenção e
+- **14:36.48** todas essas pessoas estão na guerra pela
+- **14:39.52** atenção e a atenção ela funciona como se
+- **14:44.04** fosse um mercado financeiro imagina que
+- **14:46.92** ela funciona como uma bolsa de valores
+- **14:49.92** onde a gente tem ações que
+- **14:54.56** sobem e ações que descem ativos que
+- **14:57.88** sobem e ativos que descem sim e a lógica
+- **15:00.40** da Bolsa de Valores é muito simples eu
+- **15:02.56** preciso comprar na na na baixa né Eu
+- **15:08.80** preciso comprar na
+- **15:11.04** baixa e eu preciso vender na alta se eu
+- **15:15.56** vendo na
+- **15:17.60** alta e compro na
+- **15:20.48** baixa eu tenho o quê eu tenho um troço
+- **15:23.52** chamado lucro eu ganho dinheiro é assim
+- **15:26.72** ou não é é assim ou não é isso é a bolsa
+- **15:28.56** de Vales cara isso é a bolsa de valores
+- **15:30.76** que que isso aqui tem a ver com digital
+- **15:32.52** tudo porque a bolsa de valores o que que
+- **15:34.92** ela faz
+- **15:35.96** ela especula o valor de um ativo esse
+- **15:39.88** ativo pode ser dólar esse ativo pode ser
+- **15:43.20** ouro esse ativo pode ser
+- **15:47.32** Petrobras mas esse ativo também pode ser
+- **15:49.92** e no digital é a
+- **15:52.08** atenção então o ativo da Bolsa de
+- **15:55.12** Valores o ativo da economia digital
+- **15:59.52** é uma economia baseada na atenção então
+- **16:03.16** a gente chama isso de economia da
+- **16:05.16** atenção o que que é economia da atenção
+- **16:07.52** é um poder econômico ele tá nas mãos de
+- **16:10.56** quem é melhor em chamar a atenção das
+- **16:12.32** pessoas só que não adianta chamar a
+- **16:14.24** atenção das pessoas porque os algoritmos
+- **16:16.64** das redes sociais eles têm uma métrica
+- **16:19.04** que valoriza uma única coisa uma única
+- **16:21.64** coisa e não é a chamada de
+- **16:23.88** atenção Qual é a métrica mais valorizada
+- **16:26.48** pelo
+- **16:27.36** algoritmo qual é a métrica mais
+- **16:29.72** valorizada pelo
+- **16:31.28** algoritmo me digam Qual é a métrica mais
+- **16:33.88** valorizada pelo algoritmo o que que o
+- **16:35.64** algoritmo mais valoriza que a sua
+- **16:37.80** audiência faça
+- **16:39.92** retenção não é like não é comentário é
+- **16:43.76** tempo de tela Então o que valoriza o
+- **16:46.52** ativo digital é uma coisa chamada del
+- **16:50.48** T então a gente chega numa fórmula
+- **16:53.36** matemática que nos explica o seguinte
+- **16:56.40** valor falando da economia da
+- **16:59.72** é igual a atenção vezes tempo a atenção
+- **17:05.76** multiplicada pelo tempo é igual a valor
+- **17:08.48** é igual a qualificação um cliente mais
+- **17:12.20** qualificado não é só aquele que tem
+- **17:14.40** dinheiro para comprar de você porque
+- **17:16.04** dinheiro vem e vai Dinheiro as pessoas
+- **17:17.68** arrumam Ele é aquele que passa mais
+- **17:20.64** tempo de tela com
+- **17:22.88** você para no tempo de tela para no meio
+- **17:26.20** desse tempo de tela eu poder implantar
+- **17:28.96** as minhas crenças as crenças
+- **17:35.64** centrais da minha comunicação que vão
+- **17:39.24** fazer esse processo chamado
+- **17:42.00** doutrinação e deixar essa audiência que
+- **17:44.68** eu chamei a atenção pronta para receber
+- **17:47.04** um pit de vendas então a função do
+- **17:49.32** conteúdo é a doutrinação e a retenção é
+- **17:52.36** a doutrinação durante a retenção então o
+- **17:54.36** que que eu preciso eu preciso chamar
+- **17:55.48** atenção e reter atenção tempo suficiente
+- **17:59.36** para no meio dessa retenção implantar as
+- **18:02.12** crenças certas na cabeça da audiência e
+- **18:04.36** quebrar as crenças erradas da audiência
+- **18:06.40** para que no final ela tenha tudo que ela
+- **18:08.40** precisa para comprar o meu
+- **18:10.16** produto para fazer parte da minha tribo
+- **18:12.84** para ser liderada pelo meu movimento
+- **18:14.96** para acreditar no que eu tô dizendo E
+- **18:16.96** para estabelecer as verdades dela como
+- **18:19.16** as minhas
+- **18:20.20** Verdades e as minhas verdades como
+- **18:22.60** verdades dela e
+- **18:24.40** vice-versa essa é a função do conteúdo
+- **18:27.44** então a função do conteúdo
+- **18:29.80** a função do conteúdo não é
+- **18:33.60** vender a função do conteúdo não é gerar
+- **18:42.32** comentários a função do conteúdo não é
+- **18:44.96** gerar
+- **18:47.60** likes a função do conteúdo é criar
+- **18:53.84** crenças e reter a atenção como eu faço
+- **18:58.12** para criar crenas e reter a atenção eu
+- **19:01.56** preciso entender uma coisa um conceito
+- **19:04.20** chamado fil de
+- **19:09.40** doutrinação e sempre que eu falo de
+- **19:11.56** funil vocês pensam em tráfego pago mas
+- **19:14.00** um funil ele nada mais é do que um funil
+- **19:17.80** eu expliquei bastante sobre isso também
+- **19:19.64** na Live que eu fiz sobre o Pablo
+- **19:22.00** Maral não sei quem é que assistiu a
+- **19:24.28** análise da campanha que eu fiz do Pablo
+- **19:26.12** Maral eu expliquei a lógica do Funil de
+- **19:28.28** doutrina ação que que é um funil de
+- **19:30.48** doutrinação ele é um funil com três
+- **19:32.92** fases do Funil de atenção onde eu tenho
+- **19:35.88** um conceito que é um conceito básico do
+- **19:37.80** marketing chamado
+- **19:40.80** Aida
+- **19:44.36** nãoé aqui embaixo a gente tem a
+- **19:46.60** conversão que é o a é o adida que é a
+- **19:50.20** ação é quando faço uma chamada para ação
+- **19:53.64** e eu converto a
+- **19:55.60** atenção a atenção vira ação
+- **19:59.20** e essa ação é
+- **20:01.16** comprar então a gente chama esse
+- **20:03.48** processo de conversão é quando eu
+- **20:06.20** converto a atenção em
+- **20:08.56** dinheiro só que antes isso aqui não é
+- **20:11.28** conteúdo que faz isso é funil de
+- **20:12.92** marketing como é que eu faço para
+- **20:15.04** converter atenção em dinheiro eu preciso
+- **20:16.80** de
+- **20:19.28** campanhas
+- **20:21.68** campanhas de venda sejam elas campanhas
+- **20:24.72** curtas como perpet webinários sequênci
+- **20:27.60** de Stories ou campanhas longas como
+- **20:29.76** lançamentos grandes eventos o que
+- **20:32.72** converte a atenção em dinheiro é uma
+- **20:34.32** coisa chamada
+- **20:36.36** campanha só que antes de uma campanha
+- **20:38.96** não adianta eu chegar lá e só fazer
+- **20:40.56** campanha as minhas campanhas vão
+- **20:42.20** converter pouco se eu chegar e só fizer
+- **20:44.36** uma campanha só fizeram um lançamento eu
+- **20:46.64** preciso entender um conceito chamado
+- **20:48.80** pré-campanha
+- **20:50.84** que é o qu é o funil de
+- **20:55.48** doutrinação que que é o funil de
+- **20:57.40** doutrinação
+- **20:59.08** eu preciso atrair a
+- **21:02.84** atenção eu preciso elevar o nível de
+- **21:08.52** consciência e eu preciso aquecer essa
+- **21:14.36** audiência então a gente chama essas três
+- **21:16.84** fases de atração consciência e
+- **21:19.04** aquecimento que que é o processo de
+- **21:21.00** doutrinação então processo de
+- **21:23.52** doutrinação ele é um processo de atração
+- **21:26.20** consciência e aquecimento eu precisa
+- **21:27.60** atrair a atenção elevar o nível de
+- **21:29.92** consciência tirando crenças erradas e
+- **21:31.76** colocando crenças certas e deixar as
+- **21:33.76** pessoas
+- **21:36.12** aquecidas gerando desejo para que elas
+- **21:39.68** estejam prontas para uma oferta a que
+- **21:41.96** que eu preciso fazer uma campanha fazer
+- **21:44.00** um lançamento fazer um webinário rodar
+- **21:45.52** um anúncio buscar essas pessoas convidar
+- **21:48.12** elas para uma oferta e a chance delas
+- **21:50.08** comprarem é muito maior então a função
+- **21:51.96** do conteúdo é lidar com essas três
+- **21:54.68** coisas atração consciência e
+- **21:57.16** aquecimento e isso aqui pode ser feito
+- **22:00.40** tanto através de três tipos de
+- **22:08.00** conteúdo quanto através de um único
+- **22:12.08** conteúdo de três
+- **22:14.36** fases então eu posso tanto fazer um
+- **22:17.56** conteúdo de atração um conteúdo de
+- **22:20.52** consciência e um conteúdo de
+- **22:24.20** aquecimento quanto fazer o que eu chamo
+- **22:26.72** de conteúdo de atra
+- **22:34.04** consciencioso Carrocel no único roteiro
+- **22:36.28** eu faça as três coisas eu chamo a
+- **22:38.84** atenção elevo o nível de consciência e
+- **22:41.52** deixo essa audiência aquecida para uma
+- **22:43.60** oferta que vem no
+- **22:46.04** final
+- **22:49.56** beleza e aí a gente divide esses três
+- **22:53.20** tipos de conteúdo então eu tenho
+- **22:56.60** atração eu tenho a
+- **23:00.08** consciência e eu tenho o aquecimento que
+- **23:03.28** que é cada um desses os conteúdos de
+- **23:05.68** atração a gente chama eles de outro modo
+- **23:09.00** de ganchos de contágio ou seja existem
+- **23:13.56** seis ganchos de contágio o que que é
+- **23:15.64** gancho de contágio gancho de contágio é
+- **23:17.92** o seguinte
+- **23:19.80** psicologicamente existem temas
+- **23:22.28** psicologicamente existem temas que se eu
+- **23:25.44** toco nesses temas eu tendo a conseguir
+- **23:28.88** uma atenção mais barata então lembra lá
+- **23:30.88** da Bolsa de Valores que eu mostrei
+- **23:32.44** lembra aqui lembra aqui no iPad da Bolsa
+- **23:34.68** de Valores que eu mostrei lembra que eu
+- **23:37.44** preciso comprar atenção
+- **23:39.88** barata e vender atenção cara Atenção
+- **23:43.44** retida atenção multiplicada pelo tempo
+- **23:46.36** existem Ganchos ou seja temas
+- **23:49.56** específicos que se eu uso esses temas eu
+- **23:52.40** uso esses Ganchos eu consigo uma coisa
+- **23:54.44** chamada contágio social são mecanismos
+- **23:57.64** psicológicos da Psicologia das massas at
+- **24:00.52** um livro sobre isso de um cara chamado J
+- **24:02.40** Berger Tá J berger berger ele disse essa
+- **24:06.04** [ __ ] mesmo contgio contgio o são temas
+- **24:10.00** que cham a atenção das pessoas que é um
+- **24:13.96** exemplo você tava lá na escola né eu
+- **24:15.84** tinha um professor de biia na escola que
+- **24:18.00** era muito engraçado cara tinha um
+- **24:20.00** professor de biia na escola que ele
+- **24:21.60** chegava na sala tava todo mundo
+- **24:24.08** conversando ninguém prestando [ __ ] da
+- **24:25.52** atenção na aula e ele falava assim ó ele
+- **24:28.52** falava assim ó pau [ __ ] sexo droga aí
+- **24:32.08** todo
+- **24:32.92** mundo aí ele pronto posso começar minha
+- **24:36.08** aula era uma figura o sujeito era uma
+- **24:38.12** figura o sujeito era é sempre assim ele
+- **24:40.60** sempre entrava na aula quando ele
+- **24:43.16** entrava na aula ele falava um negócio
+- **24:45.20** muito esdrúxulo né Muito esdrúxulo muito
+- **24:48.28** nada a ver assim é transou foi aí todo
+- **24:52.36** mundo
+- **24:53.44** quê né Eu sou gay é todo mundo quê aí
+- **24:57.72** ele chama atenção depois eu fui ler a
+- **25:00.20** [ __ ] do livro do J Berger e eu entendi
+- **25:03.28** que que aquele meu professor de biologia
+- **25:05.96** fazia que que aquele meu professor de
+- **25:08.20** biologia fazia por que que a [ __ ] da
+- **25:09.88** aula do cara era tão divertida ele usava
+- **25:12.76** ganchos de contágio social e o Flamengo
+- **25:15.64** hein aí todo
+- **25:17.88** mundo aí depois a gente prestava
+- **25:22.20** atenção que que são esses ganchos de
+- **25:24.40** contágio social Então são temas que a
+- **25:26.96** gente chama de conteúdo Atração que são
+- **25:33.76** polêmica crença
+- **25:37.96** forte afirmação
+- **25:44.64** contraintuitiva recompensa
+- **25:51.60** rápida e
+- **25:55.60** curiosidade para mim toda
+- **26:00.40** todo em primeiros 3 segundos de
+- **26:05.80** conteúdo todo o gancho de texto né
+- **26:09.20** primeiro parágrafo de
+- **26:11.84** texto tem que ter um desses elementos
+- **26:15.56** com pelo menos com no máximo 8 a 12
+- **26:19.40** palavras então todo gancho de texto todo
+- **26:22.52** início de
+- **26:23.96** vídeo primeiros 2 segundos 3 segundos
+- **26:26.76** toda headline de página ela precisa
+- **26:30.52** ter um desses elementos nos primeiros na
+- **26:34.36** primeira dobra assim no pá no primeiro
+- **26:38.36** impacto com no máximo 8 a 12 palavras
+- **26:41.88** então Ó vou vou explicar duas formas de
+- **26:43.88** eu falar a mesma coisa duas formas de eu
+- **26:45.60** falar a mesma
+- **26:46.92** coisa Olá tudo bem Meu nome é Davi Ribas
+- **26:49.68** e hoje eu vou te mostrar como você vai
+- **26:51.44** construir uma comunidade engajada para
+- **26:53.48** aumentar o seu lucro aumentar o seu
+- **26:54.96** faturamento e fazer com que a sua
+- **26:56.64** audiência seja mais do que cinco
+- **26:58.24** simplesmente seguidores verdadeiros
+- **27:01.84** fiéis ISO éo proposto é
+- **27:07.00** propost quant maiso produz menos vai a
+- **27:11.48** não
+- **27:15.08** sa mesma mes mesmoo que eu a dier que eu
+- **27:21.80** usei contra intuitivo E curiosidade é
+- **27:25.24** legal que você inclus junte né
+- **27:31.36** você junte inclusive esses elementos são
+- **27:34.68** ganchos de atração Então você tem que
+- **27:37.08** ter um tipo de conteúdo seu tanto nos
+- **27:40.72** Ganchos tanto nos Ganchos Quanto
+- **27:44.80** quanto né Ganchos quando eu falo é
+- **27:47.56** primeiros 3 segundos primeiro parágrafo
+- **27:49.44** tudo que tem no começo dos seus
+- **27:50.72** conteúdos é gancho tanto nos Ganchos
+- **27:53.04** quanto conteúdos inteiros que são só
+- **27:55.08** dessa temática porque o objetivo aqui é
+- **27:58.36** só chamar
+- **27:59.60** atenção não é ensinar não é
+- **28:05.64** informar não é né apresentar uma ideia
+- **28:09.64** complexa não é gerar resultado o único e
+- **28:13.20** exclusivo objetivo aqui é chamar a
+- **28:15.88** atenção ou seja comprar atenção barata
+- **28:20.04** com ganchos de contagio social tem uma
+- **28:22.40** coisa que vocês não sabem fazer que é
+- **28:23.68** isso cara vocês têm medo de chamar
+- **28:25.40** atenção vocês têm medo de chamar a [ __ ]
+- **28:27.72** da atenção entendeu aí vocês não
+- **28:29.76** conseguem crescer por causa
+- **28:32.56** disso por causa de medo de chamar
+- **28:35.04** atenção vocês viram aquele vídeo do
+- **28:36.64** Carioca que eu postei hoje cara muito
+- **28:38.80** bom muito bom aquele vídeo do Carioca
+- **28:40.88** [ __ ] que pariu O cara chega numa mesa de
+- **28:42.96** bar aí fala assim ó gente essa essa
+- **28:46.48** comanda é de vocês mesmo é Nossa mesmo
+- **28:48.56** então e vocês pediram três batatas né aí
+- **28:52.68** o cara não não não foi uma batata só al
+- **28:54.84** ali pô pediram duas batatas aqui a mais
+- **28:56.92** cara [ __ ] isso
+- **28:59.88** porque vocês vão ter que pagar eu vou
+- **29:02.24** cancelar as duas batatas Mas vocês vão
+- **29:04.32** ter que pagar uma taxa de 60 pelo
+- **29:07.28** cancelamento das batatas aí nego lá pô
+- **29:10.00** Como assim cara como assim é verdade
+- **29:12.52** isso aí o cara não [ __ ] eu vendo doce
+- **29:14.60** só fiz isso PR vocês prestarem atenção
+- **29:16.16** em mim porque ninguém presta atenção no
+- **29:17.52** filho da [ __ ] que tá vendendo doce Olha
+- **29:20.00** que sabedoria eu postei lá nos Stories
+- **29:21.84** hoje vão lá e assistam Olha que
+- **29:23.60** sabedoria dessa criatura o cara vai
+- **29:26.52** chega numa mesa pinge
+- **29:28.72** que tá indo cobrar uma comanda indevida
+- **29:31.80** e quando a galera tem a atenção dele ele
+- **29:34.36** vai lá e fala ó tenho aqui o brigadeiro
+- **29:36.08** tenho aqui não sei o qu então o que que
+- **29:37.24** ele soube ele soube ganhar no trade da
+- **29:39.80** atenção e o que você tem que aprender a
+- **29:42.24** fazer para crescer no mercado digital é
+- **29:44.52** isso aqui é ganhar o jogo do trade da
+- **29:46.88** atenção como é que eu ganho o jogo do
+- **29:48.64** trade da atenção entendendo que todo
+- **29:50.88** gancho meu e todo conteúdo meu que é
+- **29:54.12** voltado para fora o que que é o conteúdo
+- **29:56.36** de atração conteúdo de atração ele é o
+- **29:59.04** conteúdo feito para fora para fora da
+- **30:02.00** tua bolha lembra da teoria das bolhas
+- **30:06.00** que eu expliquei na análise do Pablo
+- **30:07.40** Marçal Que que é a teoria das bolhas eu
+- **30:09.48** preciso tirar as pessoas do oceano que é
+- **30:12.24** a bolha da internet e colocar as pessoas
+- **30:15.96** dentro da minha
+- **30:21.72** bolha percebe trazer as pessoas para
+- **30:25.36** dentro da minha bolha que é a minha
+- **30:27.20** audiência a minha verdade onde eu
+- **30:29.80** controlo então isso aqui é um tipo de
+- **30:33.04** conteúdo isso é um tipo de conteúdo que
+- **30:36.12** é o conteúdo de atração vocês TM que
+- **30:38.80** dividir os objetivos dos conteúdos de
+- **30:41.08** vocês tem conteúdos que eles são para
+- **30:44.08** Atração que eles são só para atração ou
+- **30:47.48** que o gancho do conteúdo de consciência
+- **30:49.44** também é de atração eu tenho as duas
+- **30:51.56** possibilidades eu posso fazer um
+- **30:53.32** conteúdo de consciência com gancho de
+- **30:55.12** atração ou conteúdos que são de atração
+- **30:58.08** só para chamar
+- **30:59.40** atenção eles são feitos para quem não me
+- **31:02.40** conhece para fora da minha base e aí eu
+- **31:05.56** tenho um segundo tipo de conteúdo Qual é
+- **31:08.92** o segundo tipo de conteúdo é o conteúdo
+- **31:10.96** de
+- **31:13.24** consciência que que é o conteúdo de
+- **31:15.24** consciência ele é o conteúdo que ele
+- **31:17.32** serve para quebrar crenças
+- **31:24.68** erradas ele vai colocar crenças certas
+- **31:27.96** no lugar né então ele vai substituir
+- **31:31.80** crenças ele vai substituir
+- **31:35.04** crenças e ele vai ensinar
+- **31:39.44** informar Só que essa informação ela é
+- **31:42.00** uma informação com objetivo de gerar
+- **31:43.44** desejo não de gerar resultado vocês têm
+- **31:46.76** que aprender a fazer isso conteúdo
+- **31:48.88** gratuito ele tem que ter o objetivo de
+- **31:50.44** gerar desejo é conteúdo pago dentro do
+- **31:53.04** teu produto que você entrega conteúdo
+- **31:54.44** com objetivo de gerar resultado Então
+- **31:56.44** você tem que saber ensinar deixando o
+- **31:59.32** looping aberto ensina o que mas nunca o
+- **32:02.92** como percebe pra pessoa querer o que
+- **32:05.88** fazer tá como fazer arrasta para cima
+- **32:08.80** Então quais são os elementos do conteúdo
+- **32:10.88** de
+- **32:11.80** consciência
+- **32:14.56** Educacional de
+- **32:20.04** problema
+- **32:23.88** Educacional de solução
+- **32:29.24** quebra de
+- **32:37.64** paradigma estudo de
+- **32:40.88** caso ou
+- **32:46.40** análise
+- **32:48.64** tá conteúdo técnico
+- **32:53.60** teórico ou conteúdo técnico prático
+- **33:01.36** que que é esse conteúdo aqui o objetivo
+- **33:04.28** desse tipo de conteúdo aqui que é o
+- **33:06.32** conteúdo de consciência Aí sim é educar
+- **33:09.60** a audiência o lance é que não adianta eu
+- **33:12.56** querer educar a [ __ ] da audiência se eu
+- **33:14.68** primeiro não chamei atenção então eu uso
+- **33:17.48** ganos de atração no começo dos meus
+- **33:19.56** vídeos e dos meus textos ou faço
+- **33:21.48** conteúdos inteiros de atração para tirar
+- **33:23.96** as pessoas do trade de atenção com o
+- **33:26.24** mercado inteiro e colocar dentro do meu
+- **33:27.96** broker colocar dentro da minha bolha
+- **33:31.08** agora que eu tenho a minha bolha a
+- **33:33.64** bolinha de ping-pong bateu o car na
+- **33:35.44** minha mão o que que eu faço agora eu vou
+- **33:36.84** implantar as crenças certas e aí entram
+- **33:39.24** esses tipos de conteúdo que que é
+- **33:41.12** Educacional de problema educar as
+- **33:42.96** pessoas sobre um problema que eles não
+- **33:44.44** sabem que tem Educacional de solução
+- **33:47.28** educar as pessoas sobre uma solução que
+- **33:49.04** elas não sabem o
+- **33:51.40** que
+- **33:53.40** fazer quebrar paradigmas tirar crenças
+- **33:56.48** erradas
+- **33:58.48** fazer análises estudo de caso conteúdo
+- **34:00.72** técnico teórico conteúdo técnico prático
+- **34:03.84** mas sem entregar o como ou entregando o
+- **34:06.56** como de forma desorganizada você não
+- **34:09.04** precisa esconder o seu conteúdo você só
+- **34:10.96** precisa desorganizar o seu
+- **34:12.88** conteúdo como pílulas aleatórias de um
+- **34:15.56** monte de dopamina que a pessoa ela quer
+- **34:17.20** conectar todos os pontos mas ela nunca
+- **34:18.76** consegue para isso ela compra o teu
+- **34:20.12** produto para isso ela precisa do teu
+- **34:22.04** acompanhamento para precis da tua
+- **34:23.52** mentoria faz sentido ou
+- **34:25.40** não então por exemplo eu eu vou dar um
+- **34:28.12** exemplo do que que é um conteúdo que
+- **34:29.80** ensina um como e como é um conteúdo que
+- **34:31.80** gera desejo eu vou para você e eu falo o
+- **34:34.04** seguinte cara a maior parte das pessoas
+- **34:35.84** elas acham que elas precisam criar
+- **34:37.20** conteúdo para vender Mas o conteúdo não
+- **34:39.20** serve para vender inclusive quanto mais
+- **34:40.96** você vender no seu conteúdo você menos
+- **34:43.80** vai conseguir ganhar dinheiro de fato
+- **34:45.28** porque a venda ela tem que ser um
+- **34:46.56** processo indireto Você precisa aprender
+- **34:48.80** a vender sem vender para isso antes do
+- **34:51.48** seu funil de vendas coloque um funil de
+- **34:53.60** doutrinação que é basicamente um funil
+- **34:56.00** de conteúdo uma lógica de conteúdo que
+- **34:58.00** implanta as crianças certas na mente da
+- **34:59.76** audiência e faz com que eles tenham o
+- **35:02.68** desejo de comprar o seu produto tem três
+- **35:04.76** tipos de conteúdo atração consciência e
+- **35:06.88** aquecimento e cada um deles tem seis
+- **35:09.24** tópicos aí eu vou lá e Listo os
+- **35:11.28** tópicos que que você faz com essa
+- **35:14.04** informação
+- **35:17.08** nada a não ser que eu abre em detalhes
+- **35:19.88** para você exemplos de cada conteúdo e te
+- **35:22.60** explique a ordem exata de uso de cada um
+- **35:24.88** desses conteúdos
+- **35:27.80** porque essa esse conteúdo que eu te
+- **35:29.60** entreguei ele vai gerar 1 milhão de
+- **35:31.72** perguntas na tua
+- **35:34.36** cabeça vai gerar 1 milhão de perguntas
+- **35:36.76** na sua cabeça por porque eu
+- **35:39.68** expliquei abri tua cabeça quebrei
+- **35:42.28** paradigma implantei uma crença nova de
+- **35:45.52** que funil de doutrinação muitas vezes é
+- **35:48.04** mais importante do que o funil de
+- **35:51.84** vendas e agora você tá com o
+- **35:55.48** desejo de comprar
+- **36:00.08** você tá com o desejo de
+- **36:04.00** comprar por como é que eu faço isso na
+- **36:07.40** prática então tenho um programa aqui de
+- **36:09.92** mentoria você fica 12 meses comigo e eu
+- **36:11.84** te ajudo a fazer isso na
+- **36:15.68** prática percebe então a função do
+- **36:18.28** conteúdo que informa a função do
+- **36:20.48** conteúdo que ensina é ou entregar tudo
+- **36:22.92** que tu tem de maneira desorganizada ou
+- **36:25.20** abrir os loopings mas não fechar
+- **36:27.80** explicar o que fazer mas não exatamente
+- **36:29.72** como fazer ou se você vai explicar o
+- **36:31.52** Como você explica de forma
+- **36:33.92** desorganizada como pílulas de uma mesma
+- **36:37.00** crença que vem de vários lados para que
+- **36:38.76** a pessoa queira conectar os pontos
+- **36:40.32** quando ela quiser conectar os pontos ela
+- **36:41.88** vai comprar de
+- **36:43.16** você mas eu acredito que o conteúdo que
+- **36:46.40** vende ele fala muito mais do por e do
+- **36:48.52** que e muito menos do
+- **36:50.76** como muito mais do
+- **36:55.60** Por que é
+- **36:58.12** é a causa é o movimento é para onde nós
+- **37:01.48** estamos indo como tribo e o que o que é
+- **37:05.96** essa ferramenta O que é esse conteúdo O
+- **37:09.08** que é isso que eu vou te ensinar como
+- **37:11.20** isso
+- **37:12.76** funciona do que se trata ah Davi Mas e o
+- **37:16.84** como u arrasta para cima para entender o
+- **37:19.88** como essa é a lógica que eu utilizo e
+- **37:22.52** essa é a lógica que eu sempre utilizei
+- **37:23.96** essa exatamente o que eu tô fazendo com
+- **37:25.40** vocês agora cara que que tô fazendo com
+- **37:27.28** vocês
+- **37:28.16** agora medita aí Respira fundo o que que
+- **37:30.76** eu tô fazendo com vocês agora eu tô
+- **37:32.84** explicando a lógica de conteúdo de
+- **37:34.48** movimento o conteúdo de quem cria
+- **37:36.48** movimento de quem cria tribo ele não é
+- **37:38.28** um conteúdo de de ensino ele é um
+- **37:41.76** conteúdo de doutrinação ele é um
+- **37:43.16** conteúdo de opinião misturada com
+- **37:44.92** conteúdo de informação que eleva o nível
+- **37:48.00** de consciência e quebra crenças que que
+- **37:50.64** eu tô fazendo agora com vocês eu tô
+- **37:53.12** dando uma aula de uma hora sobre um
+- **37:56.44** tema que vai criar um monte de problema
+- **37:58.96** na cabeça de vocês vocês vão ter uma
+- **38:01.92** [ __ ] clareza aqui vocês não saberiam
+- **38:04.36** disso se eu não tivesse falando só que
+- **38:06.96** com essa [ __ ] clareza do que é um funil
+- **38:09.08** de doutrinação e de qual a forma correta
+- **38:12.04** de produzir
+- **38:15.40** conteúdo O que que você faz com essa
+- **38:17.72** informação você vai querer mais você vai
+- **38:19.84** querer mais acompanhamento você vai
+- **38:20.92** querer mais exemplos e aí você vai
+- **38:22.28** comprar o meu produto entendeu e por
+- **38:24.96** último eu tenho aqui os conteúdos
+- **38:28.40** aquecimento que que são os conteúdos de
+- **38:32.00** aquecimento os conteúdos de
+- **38:34.48** aquecimento eles
+- **38:36.84** são os conteúdos de
+- **38:41.76** autoridade conteúdo de
+- **38:47.92** bastidores depoimento
+- **38:57.84** eles são conteúdos de quebra de
+- **39:04.68** objeção e são conteúdos de
+- **39:10.32** antecipação eles servem un
+- **39:12.68** exclusivamente para aumentar a geração
+- **39:14.92** de
+- **39:15.96** desejo e para quebrar objeções então o
+- **39:19.12** que que eu faço na
+- **39:20.80** prática eu atraio a
+- **39:24.36** atenção você tá lá no funil eu primeiro
+- **39:26.76** atraio
+- **39:28.84** atenção primeiro atraio a tua
+- **39:32.24** atenção depois que eu atraí a tua
+- **39:35.72** atenção você já tá prestando atenção em
+- **39:38.16** mim e aí eu tenho tempo para elevar o
+- **39:40.40** seu nível de
+- **39:41.80** consciência porque muitas vezes vocês
+- **39:44.24** não entendem uma coisa simples a sua
+- **39:45.76** audiência não é desqualificada ela só é
+- **39:49.20** inconsciente Você sabe a diferença entre
+- **39:51.72** as duas coisas ou ela só ela pode até tá
+- **39:55.64** consciente mas ela não tá aqu
+- **39:59.56** E aí no final ela não vai passar que é a
+- **40:01.88** fase da compra a fase da
+- **40:05.16** conversão então muitas vezes você fala
+- **40:07.56** assim Davi o meu público é
+- **40:09.56** desqualificado eu só atraio o público
+- **40:12.76** desqualificado mas na verdade na verdade
+- **40:15.52** você é preguiçoso e você não entendeu
+- **40:17.44** que a sua audiência não é
+- **40:19.32** desqualificada ela é
+- **40:21.48** inconsciente se eu comuniquei aquilo que
+- **40:23.80** eu realmente sei se eu comuniquei aquilo
+- **40:25.92** que eu realmente entrego e as pessoas
+- **40:27.44** estão sendo atraídas por essa
+- **40:28.68** comunicação Por que que eles seriam
+- **40:31.68** desqualificados Por que que eles seriam
+- **40:35.56** desqualificados é que você acha que você
+- **40:37.92** precisa atrair uma pessoa que chega e
+- **40:39.64** diz oi tudo bem Me manda o link mas isso
+- **40:42.44** é preguiça cara isso é preguiça isso é
+- **40:44.56** um pecado de preguiça na verdade as
+- **40:47.20** pessoas elas estão vindo pela mensagem
+- **40:49.20** que você tá emitindo quando você se
+- **40:50.84** comunica atrai a atenção das pessoas
+- **40:53.60** elas olham para você elas entendem que
+- **40:56.00** você é alguém que tem alguma coisa que
+- **40:57.60** elas precisam mas elas não entenderam
+- **40:58.96** exatamente o que então é a sua função
+- **41:01.56** elevar o nível de
+- **41:05.00** consciência Então essa é a função do
+- **41:07.60** conteúdo sobretudo gerar atração
+- **41:09.84** Consciente e aquecimento e por que que
+- **41:12.20** isso forma um funil porque eu vou
+- **41:13.68** perdendo pessoas imagina que 1000
+- **41:16.00** pessoas chegaram
+- **41:17.92** aqui 500 vão chegar aqui 300 vão chegar
+- **41:23.36** aqui 100 vão participar da minha
+- **41:26.32** campanha
+- **41:27.76** do meu lançamento do meu
+- **41:29.68** webinário e dessas 120 vão
+- **41:34.92** comprar só que quanto melhor é a minha
+- **41:37.88** doutrinação quanto melhor é a minha
+- **41:40.20** consciência e o meu
+- **41:42.32** aquecimento quanto melhor é esse meio do
+- **41:44.96** caminho menos pessoas eu perco no
+- **41:47.40** processo e é isso que no final aumenta
+- **41:50.08** minha taxa de conversão porque aqui por
+- **41:53.72** exemplo eu tive uma taxa de conversão do
+- **41:56.84** quê
+- **41:57.80** eu tive uma taxa de conversão do quê eu
+- **41:59.40** tive uma taxa de conversão de 2% da
+- **42:01.56** lista porque provavelmente eu errei
+- **42:04.64** nesse processo aqui e eu não consegui
+- **42:08.24** construir
+- **42:11.08** tribo E
+- **42:13.48** aí eu perdi muita
+- **42:16.04** gente só que se eu tiver um funil de
+- **42:18.72** doutrinação bem
+- **42:20.32** feito e um bom engajamento um bom
+- **42:23.32** movimento acontecendo eu tiver usando os
+- **42:25.64** elementos do mrd Que Eu Já ensinei em
+- **42:27.84** outra aula aqui de construção de
+- **42:29.88** comunidade Que Eu Já ensinei em outra
+- **42:31.56** aula aqui de 1000 aqui em cima eu perco
+- **42:35.52** menos gente aqui são 700 e dessas 700
+- **42:39.24** viram 500 e dessas 500 300
+- **42:43.92** participam de uma campanha
+- **42:46.96** minha e dessas
+- **42:49.88** 300 dessas 300 que participaram da minha
+- **42:53.04** campanha imagina que 50 compram no final
+- **42:57.60** pronto eu já fiz uma conversão de
+- **43:03.24** 5% então eu aumento as minhas taxas de
+- **43:06.60** conversão conforme eu melhoro o meu
+- **43:09.00** processo de
+- **43:10.40** doutrinação quanto mais forte é o meu
+- **43:12.76** processo de doutrinação mais eu sou bom
+- **43:15.04** em implantar as crenças certas mais eu
+- **43:17.32** sou bom em colocar as ideias certas na
+- **43:19.92** cabeça das pessoas na sequência correta
+- **43:22.40** mais facilmente é delas comprarem de mim
+- **43:24.52** no final e aí eu plugo os elementos do
+- **43:26.64** movimento
+- **43:28.40** como culto como os símbolos como as
+- **43:30.56** crenças como os rituais no meio desse
+- **43:32.76** funil de
+- **43:34.24** doutrinação no meio desse funil de
+- **43:38.60** doutrinação percebe no meio desse funil
+- **43:41.16** de doutrinação porque também são
+- **43:42.72** elementos de retenção e de elevação de
+- **43:44.64** nível de
+- **43:45.72** consciência O mrd que é a parte de
+- **43:49.40** engajamento da comunidade e o funil de
+- **43:51.96** doutrinação eles andam juntos Eu
+- **43:53.68** transformo isso num funil de conteúdo
+- **43:55.72** depois eu posso criar uma campanha de
+- **43:57.40** tráfego PR atração uma campanha de
+- **43:59.32** tráfego PR consciência outra campanha de
+- **44:01.52** tráfego para
+- **44:03.12** aquecimento e aí quem assiste o de
+- **44:05.36** atração recebe o de consciência quem
+- **44:07.60** assiste o de consciência recebe o de
+- **44:11.48** aquecimento
+- **44:13.72** percebe e assim eu consigo criar um
+- **44:16.52** público muito mais engajado e muito mais
+- **44:18.84** consciente Até porque eu não sei se você
+- **44:20.96** sabem Tá mas é uma informação importante
+- **44:24.88** o Facebook ele acabou de
+- **44:28.32** acabar acabou a meta né acabou com o
+- **44:33.40** público de segmentação por
+- **44:39.44** interesse a meta acabou com o público de
+- **44:42.36** segmentação por interesse no tráfego o
+- **44:44.28** que que isso quer dizer antes eu podia
+- **44:46.48** ir lá no gerenciador de anúncios e eu
+- **44:48.92** podia segmentar exatamente para quais
+- **44:51.80** interesses eu queria
+- **44:53.56** falar e aí o meu tráfego ia dizer para
+- **44:57.04** para pessoas que querem saber sobre
+- **44:58.56** marketing que pesquisam sei lá sobre
+- **45:01.64** hotmart que pesquisam sei lá sobre
+- **45:05.44** conteúdo que pesquisam sobre
+- **45:07.68** posicionamento sobre vendas na internet
+- **45:09.84** e por aí vai a meta vai acabar com isso
+- **45:12.76** aqui não vai mais existir público de
+- **45:15.48** interesse por não existir mais público
+- **45:17.96** de interesse sabe o que que vai
+- **45:20.44** acontecer vai aumentar muito mais a
+- **45:23.00** necessidade de você ter uma boa
+- **45:25.88** audiência de
+- **45:27.92** imento pessoas envolvidas com você que
+- **45:30.52** sabem quem você é e que tem o nível de
+- **45:32.60** consciência constantemente elevado por
+- **45:34.52** você que que eu gosto de fazer eu gosto
+- **45:36.84** de alternar no meu feed do Instagram eu
+- **45:39.16** gosto de alternar atração consciência
+- **45:40.80** aquecimento atração consciência
+- **45:42.04** aquecimento atração consciência e
+- **45:43.28** aquecimento então eu posto conteúdos
+- **45:45.56** mais rasos que são para atrair pessoas e
+- **45:47.80** normalmente esses dão mais
+- **45:50.28** views depois eu em seguida trago um
+- **45:53.60** conteúdo mais denso que também segmenta
+- **45:55.40** a minha audiência faz os burrin pararem
+- **45:57.44** de me seguir
+- **46:00.32** né faz os burrinho pararem de me
+- **46:05.80** seguir entendeu e ficar quem realmente
+- **46:09.28** tá interessado e depois eu posto
+- **46:10.84** aquecimento coisas que fortalecem A
+- **46:12.36** Minha autoridade que mostr um pouco dos
+- **46:14.16** bastidores que geram desejo que quebram
+- **46:16.12** objeção que fazem
+- **46:22.96** antecipação beleza
+- **46:28.20** que fazem
+- **46:30.80** antecipação e tudo
+- **46:33.04** isso tudo isso colabora para qu tudo
+- **46:36.16** isso colabora para construir um público
+- **46:38.44** mais
+- **46:40.72** envolvido não uma live di área que eu
+- **46:43.12** faço que que ela é Ela é um conteúdo de
+- **46:45.04** consciência ela é um grande conteúdo de
+- **46:47.88** consciência que que é o culto o culto da
+- **46:51.20** tribo que é a Live diária ele é um
+- **46:53.24** elemento ele é um elemento ele é um
+- **46:55.84** momento da tribo onde o que eu entrego
+- **46:59.12** aqui são conteúdos de
+- **47:01.68** Consciência São conteúdos de consciência
+- **47:04.04** o meu objetivo não é que as lives no
+- **47:06.68** YouTube sejam virais não é que elas
+- **47:09.04** sejam virais o meu objetivo é que elas
+- **47:10.84** se tornem conteúdo de consciência para
+- **47:13.04** que você que tá assistindo quebre
+- **47:14.72** crenças erradas que você tem sobre
+- **47:16.24** marketing e o que vocês mais chegam mim
+- **47:18.20** é com crença errada sobre marketing
+- **47:20.04** vocês não entendem como a coisa funciona
+- **47:21.92** então o meu trabalho é tá aqui todos os
+- **47:23.68** dias mostrando para vocês como a coisa
+- **47:25.24** funciona de verdade como marketing é na
+- **47:27.80** verdade uma ciência
+- **47:30.20** humana e como as pessoas que estão
+- **47:32.52** falando sobre criar conteúdo elas não
+- **47:34.12** criam isso baseado em vieses da
+- **47:35.88** Psicologia das massas vieses da
+- **47:37.92** sociologia elas criam baseado em achismo
+- **47:39.80** da cabeça delas então muitas vezes você
+- **47:42.24** fica muito Refém de Trends Você fica
+- **47:44.16** muito Refém de técnica de viralização de
+- **47:46.44** roteiro pronto de conteúdo e você não
+- **47:48.04** entende o fundamento da coisa o
+- **47:50.36** fundamento da coisa é atrair elevar o
+- **47:52.88** nível de consciência e aquecer só que
+- **47:54.76** não existe uma regra para uso disso aqui
+- **47:56.20** porque é um prin então você precisa
+- **47:59.68** pensar em cima do teu formato por
+- **48:03.04** exemplo por
+- **48:04.84** exemplo se o seu se a sua audiência ela
+- **48:07.96** tem uma dificuldade maior de ser chamada
+- **48:10.16** Atenção se todo mundo tá querendo vender
+- **48:12.32** para ela talvez não faça sentido você
+- **48:14.32** ter conteúdos de atração conteúdos de
+- **48:16.64** consciência e conteúdos de aquecimento
+- **48:18.76** como é o caso de vocês vocês são uma
+- **48:21.08** [ __ ] de uma audiência que não presta
+- **48:22.32** atenção nas coisas tem um monte de gente
+- **48:24.20** querendo vender para vocês porque
+- **48:25.56** desculpa mas eu tenho o público mais
+- **48:27.04** qualificado da
+- **48:28.44** internet por causa disso eu sou obrigado
+- **48:30.96** a criar conteúdos para vocês de atrac
+- **48:33.24** conscio vou dar um exemplo de conteúdo
+- **48:36.04** de atra concienci vou dar um
+- **48:38.16** exemplo vou dar um exemplo de conteúdo
+- **48:40.56** de atra conscio aqui para vocês deixa eu
+- **48:42.64** puar
+- **48:44.16** aqui
+- **48:48.28** cadê dá uma olhada aqui no meu perfil do
+- **48:51.28** Instagram para vocês entenderem como é
+- **48:54.04** que eu chamo a atenção dos Senhores
+- **48:56.96** isso aqui é bastidor hein só para quem
+- **48:58.68** faz parte das nossas lives
+- **49:01.36** diárias só para quem vem no nosso culto
+- **49:03.80** ao vivo ó deixa eu catar aqui sou Davi
+- **49:08.88** Ribas Olha só olha só olha
+- **49:13.72** só atenção nisso aqui atenção nisso
+- **49:18.24** aqui os meus carrosséis por exemplo eles
+- **49:21.60** são sempre carrosséis de atrac
+- **49:24.56** consciencias primeiras Três lâminas ó é
+- **49:27.04** atração daena fez certo isso é o quê uma
+- **49:30.28** afirmação
+- **49:32.84** contraintuitiva eu tô chamando atenção
+- **49:35.20** através de uma afirmação
+- **49:37.12** contraintuitiva Marsal pediu e teve o
+- **49:40.00** que mereceu Datena só fez o que muitos
+- **49:42.92** queriam fazer que que é isso eu continuo
+- **49:44.96** no contra
+- **49:46.80** intuitivo o ato do jornalista foi pura
+- **49:49.56** legítima defesa contra as ofensas
+- **49:51.72** fascistas do Pablo
+- **49:55.64** Marçal que que é isso continua contra
+- **49:58.80** intuitivo ainda bota ele com bolson
+- **50:03.12** bolson sal no rabo para pessoal prestar
+- **50:07.72** atenção concorda eu boto aqui
+- **50:12.08** concorda Claro que não se você tem um
+- **50:14.48** mínimo de
+- **50:16.92** coerência mas o ponto é esse tipo de
+- **50:20.04** discurso Tá circulando nas redes sociais
+- **50:22.44** de opositores do Pablo existe uma teoria
+- **50:25.44** das bolhas você só vê as verdades da
+- **50:27.80** tribo que vocês pertencem o nome disso é
+- **50:29.60** viés de confirmação que que eu tô
+- **50:31.68** fazendo aqui gente isso é um conteúdo
+- **50:34.36** técnico teórico é um conteúdo técnico
+- **50:37.40** teórico só que eu comecei com um gancho
+- **50:39.28** contraintuitivo para que vocês PR
+- **50:41.64** prestassem atenção nesse conteúdo
+- **50:43.76** técnico teórico onde eu explico o que
+- **50:46.16** que é a narrativa do Herói ferido
+- **50:48.20** explico a teoria das bolhas e levo as
+- **50:50.36** pessoas paraa análise da campanha do
+- **50:52.16** Pablo que eu fiz aqui no
+- **50:54.40** YouTube esse post teve mais de
+- **50:59.00** 2800
+- **51:01.32** comentários 2800 comentários e
+- **51:05.00** 4.000
+- **51:07.44** né
+- **51:09.24** 4.000 likes Só que [ __ ] os likes
+- **51:11.80** like não sa para pôr nenhuma por que que
+- **51:13.40** aqui eu
+- **51:18.32** metrificar se elas chegassem até o final
+- **51:20.76** quer dizer que a retenção foi boa outro
+- **51:23.16** muito bom curiosidade tamanho da jeba
+- **51:26.08** importa
+- **51:28.16** uma foto de uma loira com a [ __ ] na
+- **51:30.28** cara e aí tem toda uma explicação aqui
+- **51:33.56** Engraçadinha onde no final eu chego em
+- **51:35.88** Platão quer dizer
+- **51:37.84** Aristóteles fatos Logos
+- **51:40.76** retórica e falo sobre o roteiro validado
+- **51:43.56** do Pit de
+- **51:44.96** vendas olha um conteúdo de consciência
+- **51:48.56** que tem uma que tem um gancho que é de
+- **51:52.04** atração olha só
+- **51:56.76** olha um conteúdo de
+- **51:58.16** consciência que ele tem um gancho de
+- **52:00.88** atração deixa eu catar o iPad
+- **52:03.72** aqui para vocês verem pera
+- **52:06.64** aí
+- **52:09.32** ó o bolos resolveu mamar na mesma teta
+- **52:12.88** que o Donald
+- **52:14.12** trump O que eu explico aqui é associação
+- **52:16.80** de símbolos é um conteúdo técnico
+- **52:18.56** profundo só que eu começo falando o
+- **52:20.84** bolos resolveu mamar na mesma teta que o
+- **52:22.84** trump Isso é o quê curiosidade chama
+- **52:25.04** atenção
+- **52:27.64** mas tem outros que são só de consciência
+- **52:29.76** como por exemplo aqui
+- **52:31.44** ó ser presença não é ser aparência Isso
+- **52:34.64** é o que é conteúdo de consciência Eu não
+- **52:36.40** tô nem aí pro engajamento de um conteúdo
+- **52:38.36** de consciência e você percebe que os
+- **52:40.44** conteúdos de atração
+- **52:42.32** Ó tipo esse do bolos pegou o qu 29.000
+- **52:46.04** visualizações por ele foi um conteúdo
+- **52:48.80** feito com um gancho que era para ser
+- **52:51.44** feito para fora da minha audiência para
+- **52:53.52** quem não me conhecia
+- **52:57.12** assim como esse
+- **53:00.04** aqui de que marketing é uma ciência
+- **53:02.64** humana também era para quem não me
+- **53:05.48** conhecia é uma crença forte marketing é
+- **53:08.56** uma ciência
+- **53:09.60** humana crença forte já esses outros cara
+- **53:13.12** eles são feitos para quem já me conhece
+- **53:14.96** entendeu então conteúdos feitos para
+- **53:17.28** quem já me conhece eu não tô nem aí pr
+- **53:18.80** visualização como esses assim
+- **53:22.44** ó eu tô aí para quem tá vendo porque
+- **53:26.56** eles são conteúdos qualificados difíceis
+- **53:28.76** de entender e o que que eu me preocupo
+- **53:31.24** se tem gente boa vendo vai ter um monte
+- **53:34.76** de gente boa vendo aqui várias pessoas ó
+- **53:38.52** que poderiam ser minhas clientes que
+- **53:41.56** poderiam se tornar meus alunos e eles
+- **53:44.24** estão assistindo o conteúdo até o final
+- **53:46.00** aí a métrica que eu olho isso aqui é a
+- **53:47.92** retenção é se as pessoas estão
+- **53:50.00** assistindo até o
+- **53:52.56** final então isso ele é um conteúdo mais
+- **53:55.56** de consciência
+- **53:57.52** enquanto tem conteúdos meus que são só
+- **53:59.44** de atração só de atração como por
+- **54:02.04** exemplo esse aqui
+- **54:03.40** ó como o que quiser seja obeso né Tudo
+- **54:08.60** bem ser gordo tô brigando contra a
+- **54:10.88** cultura da obesidade aqui tem nada a ver
+- **54:13.72** necessariamente com o meu
+- **54:16.20** conteúdo tem nada a ver necessariamente
+- **54:18.64** com o meu
+- **54:19.72** conteúdo é só para chamar atenção tem a
+- **54:23.16** ver com as minhas crenças
+- **54:24.88** pessoais só que colocar as minhas
+- **54:27.16** crenças pessoais no conteúdo também é
+- **54:30.28** também é também é também é também
+- **54:34.40** é
+- **54:36.72** uma técnica de construir mais
+- **54:39.28** personalidade tornar o conteúdo mais
+- **54:41.48** pessoal trazer mais personalização
+- **54:44.16** quando eu trago as minhas crenças pro
+- **54:45.84** meu conteúdo é só aí que eu consigo ser
+- **54:47.72** percebido como líder de movimento porque
+- **54:49.68** o professor ele ensina de forma
+- **54:53.92** apartidária ele informa
+- **54:56.84** de forma apartidária o líder de
+- **54:59.12** movimento não o líder de movimento ele
+- **55:01.16** ensina de forma partidária então ele dá
+- **55:03.20** a opinião dele a opinião del um conteúdo
+- **55:05.60** Entendeu essa talvez seja a maior
+- **55:07.96** diferen entre entre o especialista e O
+- **55:10.60** Idealista O Idealista ele não é um
+- **55:12.96** professor ele é um líder de movimento
+- **55:15.16** então o objetivo da gente aqui nós como
+- **55:17.68** idealistas não é só informar as pessoas
+- **55:19.88** a gente tem um projeto para essas
+- **55:21.40** pessoas a gente tem uma transformação
+- **55:23.36** para gerar na vida delas nós temos
+- **55:24.88** coisas que nós acreditamos
+- **55:26.96** Se temos coisas que nós acreditamos o
+- **55:29.12** nosso conteúdo ele é um
+- **55:31.64** conteúdo de opinião todo conteúdo é um
+- **55:34.80** conteúdo de opinião porque a nossa nosso
+- **55:37.96** conteúdo técnico não foi um negócio que
+- **55:39.84** a gente leu num livro e a gente copiou
+- **55:42.28** do livro Uma coisa que tem a ver com a
+- **55:43.72** nossa visão de mundo se tem a ver com a
+- **55:45.28** nossa visão de mundo né se tem a ver com
+- **55:49.20** a nossa visão de mundo funciona e
+- **55:52.48** é opinativo ele é um conteúdo de Então
+- **55:56.80** você para de separar suas crenças
+- **55:59.08** pessoais do seu conteúdo e aí o teu
+- **56:02.08** conteúdo ganha uma coisa chamada
+- **56:03.20** autoralidade Porque você só consegue
+- **56:04.72** desenvolver autoralidade atenção você só
+- **56:07.32** consegue desenvolver autoralidade
+- **56:09.92** quando você inclui tuas crenças pessoais
+- **56:13.00** e a sua visão de mundo dentro do seu
+- **56:14.68** conteúdo técnico senão você não é
+- **56:16.12** autoral você é um reprodutor de conteúdo
+- **56:19.24** você é um intérprete você é um professor
+- **56:21.36** e essas pessoas elas não engajam elas
+- **56:23.04** não vendem porque as pessoas estão
+- **56:24.24** procurando na internet por líderes
+- **56:27.00** por
+- **56:28.32** personalidade por gente que tenha
+- **56:30.32** caminho para elas seguirem jun são essas
+- **56:32.12** pessoas estão sendo procuradas na
+- **56:34.84** internet faz sentido sim ou
+- **56:37.64** não e você que tá do outro lado é
+- **56:41.60** especialista ou Idealista escreve aí
+- **56:44.36** você quer ser visto como especialista ou
+- **56:46.28** como
+- **56:50.36** Idealista quem é O Idealista O Idealista
+- **56:53.84** ele é o sujeito que ele tá no digital
+- **56:56.52** para defender ideais para defender um
+- **56:59.08** ideal específico de vida que Ele
+- **57:00.68** alcançou um ideal específico de mundo
+- **57:03.20** que é conectado a um conteúdo que é a
+- **57:04.88** ferramenta desse Idealista o conteúdo
+- **57:07.16** técnico ele é a ferramenta do
+- **57:11.88** Idealista para fazer com que as pessoas
+- **57:14.24** vejam o mundo da maneira dele se eu sou
+- **57:17.24** visto só como um especialista Além de eu
+- **57:20.24** engajar pouco vender pouco eu sou mais
+- **57:23.24** um e ninguém aqui quer ser mais um
+- **57:26.16** alguém aqui que tá ao vivo quer ser mais
+- **57:28.40** um se contenta em ser mais um porque me
+- **57:32.60** desculpem eu não gosto de quem se
+- **57:34.44** contenta em ser mais um não é o tipo de
+- **57:36.60** pessoa que eu quero como aluno não é o
+- **57:38.60** tipo de pessoa que eu quero como
+- **57:39.88** seguidor não é o tipo de pessoa que eu
+- **57:41.80** quero faça parte da nossa tribo não é
+- **57:44.72** não é a gente é original a gente é
+- **57:47.24** autêntico a gente é autoral a gente não
+- **57:48.64** quer ser percebido como mais um Então
+- **57:50.52** escreve aí embaixo assim ó Idealista se
+- **57:53.24** você escolhe tá no lado Idealista do
+- **57:55.64** digital ou não você escolhe tá do lado
+- **57:58.72** especialista somente especialista
+- **58:00.96** somente Professor todo Idealista é um
+- **58:03.32** especialista ele é um Expert A diferença
+- **58:05.48** é que o conteúdo dele não é uma coisa
+- **58:08.08** que ele leu num livro e tá copiando para
+- **58:10.52** vender um cursinho na internet o
+- **58:12.48** conteúdo do Idealista é algo que ele
+- **58:14.44** realmente vive E aí não tem ninguém que
+- **58:17.32** possa copiar uma coisa que você
+- **58:18.76** realmente
+- **58:19.80** vive não tem ninguém que possa copiar
+- **58:22.36** uma coisa que você realmente vive E aí
+- **58:24.72** quando você traz isso para tua tua
+- **58:26.36** comunicação
+- **58:27.92** naturalmente naturalmente O que que você
+- **58:30.24** tá fazendo Você tá se diferenciando no
+- **58:33.96** mercado você tá se diferenciando no
+- **58:37.40** mercado você tá fazendo as pessoas
+- **58:40.16** olharem para você e terem um efeito que
+- **58:42.32** é um efeito seguinte [ __ ] bicho
+- **58:45.08** ninguém nunca falou desse jeito ninguém
+- **58:46.76** nunca falou assim ninguém nunca
+- **58:48.80** apresentou dessa forma o mundo para mim
+- **58:51.72** então você deixa de ser só um professor
+- **58:53.40** e você vira um cronista da realidade
+- **58:55.48** natural a sua audiência fica muito mais
+- **58:58.08** engajada naturalmente a sua audiência
+- **59:00.84** fica muito mais
+- **59:03.68** engajada naturalmente a sua facilidade
+- **59:06.32** de vender fica muito maior por qu porque
+- **59:08.76** as pessoas estão ali por um outro motivo
+- **59:11.32** o Motivo pela qual a sua audiência tá
+- **59:13.84** ali não é simplesmente o serviço que
+- **59:16.28** você oferece as pessoas elas estão ali
+- **59:18.64** porque elas se identificam com o que
+- **59:20.92** você apresenta como visão de mundo e
+- **59:22.76** como
+- **59:24.20** opinião é por isso que elas estão ali
+- **59:27.04** por causa do que você apresenta como
+- **59:29.00** visão de mundo e como
+- **59:31.32** opinião e elas percebem o seu produto
+- **59:34.16** como um caminho para atingir essa
+- **59:35.80** transformação esse propósito que você
+- **59:38.28** tem para com essas
+- **59:41.12** pessoas Então essa é a diferença Esse é
+- **59:43.48** o jeito Idealista de produzir conteúdo
+- **59:45.96** Idealista não produz conteúdo de ensino
+- **59:48.48** ele produz conteúdo de doutrinação
+- **59:51.36** porque a gente tem um objetivo maior por
+- **59:53.76** trás que é levar essas pessoas a
+- **59:56.68** conclusões
+- **59:58.08** específicas e poder compartilhar a nossa
+- **01:00:01.24** visão de
+- **01:00:14.20** mundo você divide quais conteúdos por
+- **01:00:17.12** semana mano depende depende da fase uma
+- **01:00:20.12** coisa que vocês precisam aprender galera
+- **01:00:21.96** de verdade mesmo S eu vou falar com
+- **01:00:24.80** vocês aqui um papo extremamente sincero
+- **01:00:27.04** de verdade mesmo mas uma coisa que vocês
+- **01:00:29.16** precisam aprender a
+- **01:00:30.64** pensar uma coisa que vocês precisam
+- **01:00:33.24** aprender a pensar e eu acredito que essa
+- **01:00:35.88** talvez seja uma das minhas maiores
+- **01:00:37.80** contribuições pro mercado digital porque
+- **01:00:39.52** vocês não sabem
+- **01:00:41.12** pensar como eu divido esses conteúdos
+- **01:00:43.96** bicho depende Depende se eu tô perto de
+- **01:00:47.76** uma campanha eu vou vender algo logo em
+- **01:00:50.44** seguida faz sentido pensando dois
+- **01:00:53.56** neurônios que não faz sentido nenhum eu
+- **01:00:56.48** construí um monte de audiência
+- **01:00:59.24** nova logo no momento em que eu tô
+- **01:01:01.84** próximo a uma
+- **01:01:03.12** campanha o meu objetivo é conscientizar
+- **01:01:05.76** e aquecer essa audiência que tá ali
+- **01:01:07.72** então talvez eu vá fazer mais conteúdo
+- **01:01:09.84** de consciência e mais conteúdo de
+- **01:01:11.28** aquecimento porque eu tô próximo a uma
+- **01:01:13.32** campanha mas eu tô longe de uma campanha
+- **01:01:16.44** eu tô longe de um
+- **01:01:19.92** pit eu tô longe de uma grande
+- **01:01:22.76** comunicação de audiência o que que eu
+- **01:01:24.44** vou fazer eu talvez faça mais conteúdo
+- **01:01:26.76** de atração para que eu ganhe bastante
+- **01:01:29.12** audiência conquiste a atenção das
+- **01:01:30.96** pessoas e vá conscientizando e aquecendo
+- **01:01:33.32** ao longo do tempo para aumentar a
+- **01:01:34.76** retenção e no final ter uma taxa de
+- **01:01:36.04** conversão maior se eu tenho pouca
+- **01:01:39.16** audiência vale a pena investir mais em
+- **01:01:42.48** atração se eu tenho bastante audiência
+- **01:01:45.80** mas essa audiência
+- **01:01:48.04** deseng vale a pena investir em
+- **01:01:52.56** aquecimento mas se eu tenho bastante
+- **01:01:55.32** audiência mas essa audiência
+- **01:01:57.20** inconsciente vale a
+- **01:01:59.16** pena construir
+- **01:02:01.96** consciência Então depende entendeu
+- **01:02:04.40** Vanderson você tem que pensar o seguinte
+- **01:02:06.00** ó [ __ ] qual é o minha situação Deixa
+- **01:02:09.16** eu aprender a analisar a minha situação
+- **01:02:11.28** de maneira racional chama pensar é um
+- **01:02:14.40** negócio maravilhoso que acontece com o
+- **01:02:15.92** teu cérebro quando um neurônio junta com
+- **01:02:18.24** o outro forma uma sinapse E aí Você
+- **01:02:20.44** raciocina em cima das
+- **01:02:24.40** coisas você raciocina em cima das
+- **01:02:31.12** coisas
+- **01:02:33.12** percebe E aí eu consigo criar as minhas
+- **01:02:36.32** próprias conclusões
+- **01:02:39.52** naturalmente as coisas Elas começam a
+- **01:02:41.88** fazer mais
+- **01:02:43.60** sentido colocando cada coisa no seu
+- **01:02:46.00** lugar porque cada coisa tem um objetivo
+- **01:02:48.44** cada tipo de conteúdo tem um
+- **01:02:50.52** objetivo atração serve para quê para
+- **01:02:53.40** atrair eu tô num momento que eu preciso
+- **01:02:56.16** atrair mais gente tô Então eu preciso
+- **01:02:58.84** botar mais energia em conteúdo de
+- **01:03:00.44** atração ou engem ganchos de atração eu
+- **01:03:03.52** tô num momento onde o que tá faltando é
+- **01:03:05.72** nível de consciência então eu vou criar
+- **01:03:08.52** um tipo de conteúdo que fortalece a
+- **01:03:10.56** consciência Eu tô no momento onde as
+- **01:03:12.72** pessoas estão atraídas conscientes Mas
+- **01:03:14.68** não tão com alto desejo de oferta então
+- **01:03:16.96** o que que eu preciso aquecer mais essas
+- **01:03:20.60** pessoas aumentar o nível de epicidade
+- **01:03:22.80** aumentar o nível de engajamento e de
+- **01:03:24.76** antecipação e já emendar numa campanha
+- **01:03:27.52** quando eu começo a ter esse pensamento
+- **01:03:29.12** ele se torna um pensamento mais
+- **01:03:31.68** estratégico e o ouro desse pensamento
+- **01:03:34.28** mais estratégico é que eu não fico
+- **01:03:35.64** dependente de método pronto eu não fico
+- **01:03:37.80** dependente da [ __ ] de um funileiro
+- **01:03:40.88** avaliar as minhas coisas e dizer se elas
+- **01:03:42.96** estão boas ou não com base numa coisa
+- **01:03:45.12** que não é
+- **01:03:47.32** empírica minha função aqui com vocês é
+- **01:03:49.84** ensinar vocês a pensarem cara é por isso
+- **01:03:52.16** que eu faço Live todos os dias Desculpa
+- **01:03:54.12** mas eu não quero escravos eu quero
+- **01:03:58.60** cases e pode ser que eu chame muito
+- **01:04:01.40** menos atenção por
+- **01:04:03.28** isso pode ser que a minha comunicação
+- **01:04:05.76** ela seja muito menos atraente por isso
+- **01:04:08.16** porque é muito mais fácil vender uma
+- **01:04:09.76** fórmula pronta Mas eu prefiro ganhar
+- **01:04:12.04** muito menos dinheiro do que me render a
+- **01:04:14.20** [ __ ] do mercenarismo que só vende para
+- **01:04:16.92** vocês
+- **01:04:24.72** formulinhas al Vai tomar no cu com teu
+- **01:04:27.20** copia cole [ __ ] formação de gente
+- **01:04:29.72** burra do [ __ ] um monte de escravo de
+- **01:04:32.00** Jet chat GPT escravo de funil Zinho
+- **01:04:34.64** pronto que não consegue fazer uma [ __ ]
+- **01:04:35.92** do ass sinapse neural
+- **01:04:38.20** cara se eu te perguntar os fundamentos
+- **01:04:40.96** lógicos das da sua estratégia você não
+- **01:04:43.28** sabe me me explicar por que você tá
+- **01:04:45.60** fazendo a [ __ ] que você tá
+- **01:04:48.68** fazendo E aí você fica consumindo muito
+- **01:04:51.56** mais conteúdo do que você produz E aí se
+- **01:04:53.92** pergunta porque não tá tendo resultado é
+- **01:04:55.88** porque o líder ele produz mais do que
+- **01:04:57.52** ele consome Essa é a lógica do lucro
+- **01:04:59.32** [ __ ] eu só tenho o lucro se eu ganho
+- **01:05:01.80** mais do que eu perco Só me sobra se eu
+- **01:05:03.84** ganho mais do que eu perco eu quero
+- **01:05:05.00** crescer o músculo na academia mas eu tô
+- **01:05:07.04** sempre em déficit
+- **01:05:09.04** calórico como é que eu vou crescer o
+- **01:05:12.24** líder ele precisa produzir muito mais do
+- **01:05:15.00** que ele consome ele é produtor de
+- **01:05:17.20** energia ele entrega energia pras pessoas
+- **01:05:19.08** ele não é ele não é sugador de energia
+- **01:05:28.12** percebe ou não então assim ó uma coisa
+- **01:05:31.68** que fica combinada principalmente para
+- **01:05:34.16** vocês que estão aqui principalmente para
+- **01:05:36.16** vocês que estão
+- **01:05:37.56** aqui nas minhas lives diárias e que eu
+- **01:05:40.64** considero o meu público mais qualificado
+- **01:05:42.96** o meu público mais interessado que todos
+- **01:05:45.44** os dias para aqui e me
+- **01:05:47.12** Assiste minha gente minha gente entenda
+- **01:05:50.04** uma coisa muito simples eu não vou
+- **01:05:52.16** vender para vocês fórmulas prontas eu
+- **01:05:54.36** vou lutar até o final para que vocês
+- **01:05:56.16** aprendam a pensar porque eu não vi um
+- **01:05:58.88** grande empresário eu não vi ninguém
+- **01:06:01.28** nenhum grande líder de movimento que
+- **01:06:02.84** construi um B Império que não saiba
+- **01:06:04.60** pensar
+- **01:06:08.24** sozinho
+- **01:06:10.60** tá Dailton você tem 145.000 seguidores
+- **01:06:15.08** você precisa de conteúdo de
+- **01:06:19.60** consciência se você tem pessoas ali mas
+- **01:06:23.44** você quer mudar de nicho Você vai
+- **01:06:25.80** precisar de conteúdo de consciência para
+- **01:06:27.36** expulsar essas pessoas e separar o joio
+- **01:06:29.32** do trigo Você vai precisar perder a
+- **01:06:30.56** audiência você vai viver uma coisa que
+- **01:06:32.28** chama curva em J tá que que é curva em j
+- **01:06:35.88** é isso aqui ó quando eu começo um novo
+- **01:06:39.56** posicionamento ou uma nova comunicação o
+- **01:06:42.16** que que é natural eu fazer eu vou ter
+- **01:06:44.36** uma um crescimento em J entendeu eu vou
+- **01:06:46.32** dar uma barrigada para baixo para depois
+- **01:06:48.44** ter uma barrigada para cima Então você
+- **01:06:50.56** tá aqui com 145k seguidores por exemplo
+- **01:06:54.04** o teu objetivo agora é perder seguidor
+- **01:06:56.44** para [ __ ] para limpar tua base e aí
+- **01:06:59.40** depois você voltar a crescer com base
+- **01:07:01.16** nova até chegar no ponto de break
+- **01:07:05.96** even esse ponto de break even é o
+- **01:07:08.76** momento Onde você consegue equalizar
+- **01:07:11.44** voltar a audiência que você tinha antes
+- **01:07:13.12** só que agora qualificada aí você explode
+- **01:07:17.60** entendeu entendeu ou
+- **01:07:21.56** não make sense or not make sense or not
+- **01:07:30.16** Então isso é uma coisa que precisa est
+- **01:07:31.68** na cabeça de vocês
+- **01:07:34.36** cara ó tá acontecendo isso curva em J
+- **01:07:37.56** comigo normalmente essa curva em J
+- **01:07:39.60** acontece trimestral ou semestralmente
+- **01:07:41.68** com todo mundo entendeu mas você sempre
+- **01:07:43.76** vai precisar decrescer para crescer e
+- **01:07:45.44** explodir depois Principalmente quando
+- **01:07:48.00** você muda a tua comunicação tem um tempo
+- **01:07:50.76** de TR a se meses essa curva em J para
+- **01:07:53.08** acontecer
+- **01:07:56.08** Beleza então saibam disso gente
+- **01:07:57.96** Idealista pensa Idealista pensa e é por
+- **01:08:00.92** isso que domina o mercado quem não pensa
+- **01:08:03.84** não consegue dominar o mercado Você vai
+- **01:08:05.68** continuar sendo mais um no seu Ministro
+- **01:08:07.32** Você vai continuar sendo uma pessoa
+- **01:08:09.00** esquecida Você vai continuar sendo uma
+- **01:08:10.64** [ __ ] de um quante enquanto você não
+- **01:08:12.80** parar para me escutar parar de querer
+- **01:08:15.08** ser um professor e começar a querer ser
+- **01:08:16.48** um líder parar de querer ser mais um e
+- **01:08:18.64** começar a querer se diferenciar e
+- **01:08:21.20** principalmente principalmente
+- **01:08:23.44** principalmente
+- **01:08:26.08** para com essa [ __ ] de querer comprar
+- **01:08:27.56** Fórmula pronta porque é mais rápido e
+- **01:08:29.40** aprender a desenvolver o seu próprio
+- **01:08:31.00** pensamento porque são essas pessoas que
+- **01:08:33.12** realmente se
+- **01:08:35.40** mantém senão uma coisa que mudar na
+- **01:08:38.16** [ __ ] da forminha pronta que você
+- **01:08:39.68** aprendeu acaba com teu negócio acaba com
+- **01:08:41.60** teu sonho acaba com sustento da tua
+- **01:08:43.16** família você acha mesmo que a [ __ ] do
+- **01:08:45.32** teu sonho inteiro e que a [ __ ] do seu
+- **01:08:47.12** negócio inteiro vale uma [ __ ] de uma
+- **01:08:49.12** mudança numa fórmula pronta ai mudou a
+- **01:08:51.84** segmentação do única [ __ ] do único
+- **01:08:53.80** funil pronto que eu eu sabia acabou meu
+- **01:08:56.84** Business acabou meu Império acabou meu
+- **01:08:59.36** negócio acabou tudo que eu construí até
+- **01:09:01.16** aqui é justo não é justo não é justo não
+- **01:09:04.40** é justo não é justo não faz o menor
+- **01:09:07.40** sentido
+- **01:09:08.80** cara acabar com tudo que você construiu
+- **01:09:11.60** até aqui por causa de uma mudança então
+- **01:09:13.44** venham nas minhas lives diárias que o
+- **01:09:15.32** principal que eu vou fazer é aprender
+- **01:09:16.84** vocês é ensinar vocês aprender vocês é
+- **01:09:19.40** [ __ ] ensinar vocês a
+- **01:09:21.68** pensarem ensinar
+- **01:09:24.36** fundamento por isso que o fundamento é
+- **01:09:26.60** aquilo que é fundamental que que é uma
+- **01:09:28.60** coisa fundamental é o fundamento sen não
+- **01:09:32.28** não chamaria fundamental [ __ ]
+- **01:09:34.64** fundamental é o que Funda é o que traz a
+- **01:09:37.36** base se você domina os
+- **01:09:40.44** fundamentos se você domina os princípios
+- **01:09:43.16** a técnica ela se torna uma coisa fácil
+- **01:09:45.36** para você porque você entende todo tipo
+- **01:09:47.68** de técnica não existe técnica de
+- **01:09:50.00** marketing no mundo funil no mundo
+- **01:09:52.52** estratégia no mundo que seja difícil
+- **01:09:54.16** para quem compreende os princípios
+- **01:09:55.56** básicos criação de comunidade atração
+- **01:09:58.04** consciência aquecimento elevação de
+- **01:09:59.68** consciência
+- **01:10:00.76** doutrinação
+- **01:10:03.52** liderança são as bases da economia da
+- **01:10:06.04** atenção na economia da atenção na
+- **01:10:08.32** economia do mercado digital só é
+- **01:10:10.32** favorecido quem lidera porque as pessoas
+- **01:10:12.00** estão aqui buscando para serem lideradas
+- **01:10:13.56** é uma natureza humana você escolhe a
+- **01:10:15.88** favor ou contra a natureza
+- **01:10:18.44** humana nãoé você pode escolher é uma
+- **01:10:21.08** escolha mesmo é uma escolha de verdade
+- **01:10:22.44** você pode escolher não ouvir o que eu tô
+- **01:10:23.96** falando também você pode escolher não
+- **01:10:26.28** acreditar no que eu tô dizendo também só
+- **01:10:28.88** que por que será que todo mundo que
+- **01:10:30.00** acredita no que eu tô dizendo faz e
+- **01:10:32.08** quando faz dar certo tem um negócio que
+- **01:10:35.56** eu falo nos meus grupos de mentoria cara
+- **01:10:37.52** lá dentro dos meus grupos de mentoria eu
+- **01:10:39.12** falo essa [ __ ] eu vou lá a pessoa manda
+- **01:10:40.80** cas lá quase todo dia o pessoal manda
+- **01:10:43.08** case e manda algum tipo de resultado que
+- **01:10:44.92** teve e eu falo lá [ __ ] galera para quem
+- **01:10:48.12** não tá fazendo o troce é simples bicho
+- **01:10:51.60** faz o que eu tô
+- **01:10:53.20** falando tu pode até tu pode até ter medo
+- **01:10:56.52** mas cala a boca faz essa merda entendeu
+- **01:10:59.00** Faz com medo mesmo que dá
+- **01:11:01.52** resultado
+- **01:11:03.28** funciona vocês me perdoam mas eu sei o
+- **01:11:06.68** que eu tô
+- **01:11:10.48** dizendo eu sei o que eu tô falando é
+- **01:11:13.12** impressionante não aprendi isso ontem e
+- **01:11:16.56** tô aqui de fato para servir vocês e
+- **01:11:18.20** ensinar
+- **01:11:20.00** fundamentos
+- **01:11:22.08** tá em pouco tempo o os idealistas seram
+- **01:11:26.08** os maiores do mercado digital eu tô
+- **01:11:28.16** formando os maiores Big players do
+- **01:11:30.48** mercado digital dos próximos 5 anos
+- **01:11:33.04** pessoalmente pessoalmente aí é sua
+- **01:11:35.20** escolha fazer parte disso ou
+- **01:11:37.04** não Davi tô com uma pergunta estranha
+- **01:11:39.72** louca mas real como controlar aquele
+- **01:11:41.84** desejo de um faturamento que você sabe
+- **01:11:43.88** tem que tem pouca chance de chegar
+- **01:11:46.04** agora de um
+- **01:11:48.96** faturamento trabalha [ __ ] deixa de ser
+- **01:11:51.40** vagabundo como controlar o desejo de um
+- **01:11:53.52** faturamento tá achando o que cara
+- **01:11:55.28** [ __ ] o cara lida com faturamento como
+- **01:11:57.68** se fosse comer a mulher do amigo como se
+- **01:11:59.60** fosse traição conjugal como controlar o
+- **01:12:03.20** desejo controla [ __ ]
+- **01:12:05.52** trabalha cuida da tua família né é o
+- **01:12:08.60** básico não
+- **01:12:11.40** trabalha tem pouca chance de chegar
+- **01:12:13.80** agora
+- **01:12:15.48** trabalha trabalha e respeita o tempo das
+- **01:12:18.48** coisas deixa de ser uma [ __ ] de um de
+- **01:12:20.60** um adolescente mimado que parece que
+- **01:12:22.68** você é
+- **01:12:25.36** Então o negócio cham defeito composto
+- **01:12:27.00** minha gente o que que é o efeito
+- **01:12:28.16** composto efeito composto é faz a mesma
+- **01:12:31.20** merda todo dia que uma hora dá certo
+- **01:12:32.84** entendeu é
+- **01:12:35.24** consistência Esse é o negócio é
+- **01:12:37.92** consistência como controlar aquele
+- **01:12:40.36** desejo de um
+- **01:12:42.68** faturamento pariu meu irmão vai PR
+- **01:12:44.76** terapia
+- **01:12:45.76** velho terapia ou terapia ou terapia
+- **01:12:49.52** cheia de louça para lavar como dizer meu
+- **01:12:51.88** pai meu pai dizia isso ele falava assim
+- **01:12:54.08** ó tem duas coisas que Resolve Meu irmão
+- **01:12:56.00** ou é terapia ou é terapia cheia de louça
+- **01:12:59.40** para lavar para você se ocupar com essa
+- **01:13:03.44** [ __ ] então vai trabalhar ah eu tenho um
+- **01:13:06.96** faturamento eu não acho que vai chegar
+- **01:13:08.36** só não vai chegar se tu não trabalhar em
+- **01:13:09.84** direção a ele se você for lá acordar
+- **01:13:11.96** todo dia der o teu melhor servir as
+- **01:13:14.04** pessoas ensinar o que você sabe aprender
+- **01:13:16.32** o que você não sabe ainda testar errar
+- **01:13:18.08** testar errar testar errar parar de ser
+- **01:13:20.40** medroso Tiver Coragem gritar pro mundo
+- **01:13:23.44** que você acredita
+- **01:13:25.52** parar de síndrome da
+- **01:13:27.40** comparação oferecer aí não vender aí
+- **01:13:30.12** conseguir vender a oferecer de novo aí
+- **01:13:31.84** perguntar a melhorar a estudar a estudar
+- **01:13:34.28** mais a estudar mais a estudar mais faz
+- **01:13:37.28** isso por 3 4 5 10 anos que vai dar certo
+- **01:13:39.72** é impossível não D questão
+- **01:13:42.00** lógica é assim que funciona
+- **01:13:44.76** mesmo é assim que funciona
+- **01:13:48.20** mesmo entendeu E continua fazendo quando
+- **01:13:52.12** Davi para sempre é a [ __ ] do únic vocês
+- **01:13:55.60** querem aqui é dinheiro cara já falei não
+- **01:13:58.28** é para assistir a minha Live se o único
+- **01:14:00.16** motivo que você tá no digital é dinheiro
+- **01:14:02.60** cara não é para assistir a minha Live
+- **01:14:05.08** você não vai entender você não faz parte
+- **01:14:06.80** da nossa tribo velho você não é
+- **01:14:08.88** Idealista
+- **01:14:11.92** Idealista [ __ ] o faturamento o
+- **01:14:14.44** faturamento ele só é uma um recurso para
+- **01:14:17.00** que a finalidade do seu negócio seja
+- **01:14:20.36** exercida no mundo essa é a única função
+- **01:14:23.16** da [ __ ] do faturamento dinheiro não ser
+- **01:14:25.60** para
+- **01:14:26.56** nada dinheiro não ser para
+- **01:14:29.96** nada a única função real do
+- **01:14:33.68** dinheiro além de comprar conforto mas
+- **01:14:36.28** conforto é barato para [ __ ] entendeu
+- **01:14:38.28** qualquer r r 30.000 que você tem por mês
+- **01:14:40.56** já já resolve tua vida cara já resolve
+- **01:14:43.24** tua vida Entendeu é o que eu falo quase
+- **01:14:45.16** toda a Live para vocês É a [ __ ] do
+- **01:14:46.96** Honda Civic na garagem do apartamento de
+- **01:14:49.08** TR qu4 cara se é isso que você quer não
+- **01:14:51.04** precisa estudar muito não mano sabe faz
+- **01:14:53.96** o básico aí seja um pouquinho melhor que
+- **01:14:56.64** as outras pessoas no
+- **01:14:59.08** digital monta um funil Zinho aprende uma
+- **01:15:01.72** técnica pronta e pronto você faz 20
+- **01:15:03.80** 30.000 resolvido tua
+- **01:15:06.12** vida então se o único motivo pelo qual
+- **01:15:09.52** você trabalha é atingir esse plano de
+- **01:15:12.08** faturamento que você tem na cabeça meu
+- **01:15:14.40** irmão tu vai ficar depressivo
+- **01:15:19.20** velho tu vai ficar
+- **01:15:22.92** depressivo tu vai ficar depressivo
+- **01:15:26.44** aos poucos você para você pede para você
+- **01:15:28.24** mesmo você pede para você mesmo você não
+- **01:15:30.68** vai conseguir
+- **01:15:32.52** crescer
+- **01:15:35.60** entendeu então assim [ __ ] mano Parem
+- **01:15:39.52** de orientar o negócio de vocês a meta de
+- **01:15:42.20** faturamento meta de faturamento ela é o
+- **01:15:44.12** meio do
+- **01:15:46.24** caminho ela é o meio do caminho Vocês
+- **01:15:50.24** precisam aprender a ter meta de
+- **01:15:53.04** finalidade concreta
+- **01:15:55.88** muda muda meta de faturamento para meta
+- **01:15:58.00** de transformação para você ver se a
+- **01:15:59.68** [ __ ] do teu negócio não explode filho
+- **01:16:01.84** da [ __ ] sério mesmo sério mesmo sério
+- **01:16:05.20** mesmo para vocês todos muda a caralha da
+- **01:16:08.60** meta de faturamento de vocês por meta de
+- **01:16:11.68** transformação Para de ser umas Caral
+- **01:16:13.96** duns
+- **01:16:15.36** egoístas duns autodenominados duns
+- **01:16:18.28** Alecrins Dourados e vê tuas metas de
+- **01:16:21.60** faturamento só como o meio do caminho
+- **01:16:23.48** questão de maturidade essa [ __ ]
+- **01:16:26.60** e coloca meta de
+- **01:16:31.24** transformação meta de transformação
+- **01:16:35.36** transformação em um ano quantas pessoas
+- **01:16:38.00** eu vou transformar em um ano quantas
+- **01:16:40.72** pessoas eu vou servir em um ano quantas
+- **01:16:43.08** almas eu vou libertar em um ano quantas
+- **01:16:45.56** consciências eu vou despertar em um ano
+- **01:16:47.96** quantas pessoas eu vou
+- **01:16:49.56** ensinar quanta gente eu vou ajudar
+- **01:16:52.24** quanto de bem pra [ __ ] da sociedade eu
+- **01:16:54.32** vou fazer
+- **01:16:55.60** Você tá
+- **01:16:56.68** entendendo em 12 meses quanto de bem pra
+- **01:17:00.44** [ __ ] da sociedade a minha empresa vai
+- **01:17:02.12** fazer quantas bocas essa merda vai
+- **01:17:05.60** alimentar quantos alunos Isso aqui vai
+- **01:17:08.52** formar e comal a finalidade concreta
+- **01:17:11.64** dessa [ __ ] toda na sociedade coloca
+- **01:17:13.72** meta de
+- **01:17:14.84** transformação coloca meta de
+- **01:17:18.80** impacto e você vê o faturamento chegar
+- **01:17:25.72** e você vê o faturamento
+- **01:17:27.40** chegar fica fácil o faturamento chegar
+- **01:17:29.96** fica rápido o faturamento chegar é
+- **01:17:32.44** impressionante Mas você
+- **01:17:34.36** vende você vende porque nos seus olhos e
+- **01:17:37.04** no fundo da sua alma emana uma presença
+- **01:17:39.48** de verdade
+- **01:17:40.96** entendeu faturamento não é consequência
+- **01:17:43.68** galera faturamento é
+- **01:17:46.12** meio dinheiro é meio não é consequência
+- **01:17:50.16** dinheiro é meio receita é meio é
+- **01:17:53.64** ferramenta
+- **01:17:55.72** é ferramenta para
+- **01:17:58.16** quê é isso que tem que tá claro para
+- **01:18:01.92** vocês isso tem que tá claro para
+- **01:18:05.24** vocês vamos falar amanhã sobre propósito
+- **01:18:08.48** vamos [ __ ] tema [ __ ] tem
+- **01:18:13.36** escrotizar escreve assim ó eu topo
+- **01:18:16.80** escreve assim eu topo vamos falar amanhã
+- **01:18:19.20** sobre propósito
+- **01:18:21.28** finalidade que que é propósito que que é
+- **01:18:23.44** vocação que que é a finalidade do seu
+- **01:18:25.20** negócio porque isso até facilita a
+- **01:18:28.00** construir o seu discurso de movimento
+- **01:18:30.72** movimento sem propósito não existe gente
+- **01:18:33.32** não dá para ser líder de movimento se
+- **01:18:35.24** não houver um
+- **01:18:37.48** propósito uma finalidade maior do que
+- **01:18:40.04** você uma transformação concreta que você
+- **01:18:42.56** quer fazer essa [ __ ] dessa sociedade
+- **01:18:44.52** empresa só serve para isso
+- **01:18:46.92** cara empresa só serve para isso só tem
+- **01:18:51.40** uma função a [ __ ] de uma empresa gerar
+- **01:18:56.88** social ajudar as pessoas melhorar um
+- **01:19:00.04** pouco a vida dos sujeitos que vivem
+- **01:19:01.96** nesses lugar maravilhoso chamado
+- **01:19:04.92** mundo é a única função e se você não
+- **01:19:08.92** acorda todos os dias com a [ __ ] da
+- **01:19:11.44** cabeça levantada no travesseiro pensando
+- **01:19:14.80** em tornar Essa [ __ ] deste mundo um
+- **01:19:17.40** lugar um pouquinho melhor a tua vida não
+- **01:19:19.60** serve para nada já dizia
+- **01:19:25.24** pois não me V as
+- **01:19:28.68** costas salvemos nós
+- **01:19:31.24** dois Tudo vira bosta
+- **01:19:35.76** né já dizia Anita tudo vira Anita Anita
+- **01:19:39.48** é [ __ ] Rita
+- **01:19:41.28** ali Tudo vira bosta meu irmão seu corpo
+- **01:19:44.88** vira bosta seu dinheiro vira bosta as
+- **01:19:47.04** pessoas que você ama viram bosta também
+- **01:19:49.88** elas viram bosta é isso que elas viram
+- **01:19:51.72** bosta merda adubo adubo é o que o seu
+- **01:19:54.36** corpo P vai virar
+- **01:19:56.64** adubo seu dinheiro vai virar o quê adubo
+- **01:19:59.76** a comida que você comeu vai virar o quê
+- **01:20:01.68** Cocô adubo sabe que vai na terra e é
+- **01:20:05.12** comido por
+- **01:20:08.08** vermes Esse é o futuro dessa [ __ ] desse
+- **01:20:11.28** seu egoísmo é ser comido por
+- **01:20:14.56** vermes para virar adubo para a natureza
+- **01:20:18.32** crescer em cima Essa é a única função do
+- **01:20:21.40** teu corpo físico entendeu Essa é a única
+- **01:20:24.00** função Essa é a única
+- **01:20:26.12** função é morrer e virar
+- **01:20:29.84** adubo morrer e virar adubo cocô vai
+- **01:20:33.84** virar cocô Tudo vira bosta ritali grande
+- **01:20:37.44** sábia Saudosa morreu coitado ou seja
+- **01:20:42.32** caceta [ __ ] se vocês não se apegarem a
+- **01:20:44.72** um negócio chamado idealismo se vocês
+- **01:20:47.04** não se apegarem a um negócio chamado
+- **01:20:48.36** ideais há um troço chamado finalidade no
+- **01:20:50.96** mundo há um troço chamado alma e começar
+- **01:20:54.20** a se comunicar com a alma das
+- **01:20:58.44** pessoas não vai velho não vai vocês vão
+- **01:21:01.12** sei lá que que vocês vão fazer eu não
+- **01:21:02.64** sei eu não consigo nem conceber a
+- **01:21:04.04** possibilidade entendeu eu não consigo
+- **01:21:06.12** conceber a possibilidade de uma pessoa
+- **01:21:07.76** que ela acorda todos os dias e a
+- **01:21:09.40** primeira coisa que ela pensa não é cara
+- **01:21:10.92** o que que eu vou fazer para ser útil
+- **01:21:12.72** nessa [ __ ] desse mundo
+- **01:21:14.52** cara eu não consigo conceber essa merda
+- **01:21:17.44** eu não juro para vocês cara eu juro para
+- **01:21:19.68** vocês do fundo do meu coração e eu juro
+- **01:21:23.00** do fundo do meu coração eu já tentei
+- **01:21:24.76** mano eu já tentei me enquadrar Eu já
+- **01:21:26.72** tentei dizer ah não [ __ ] só quer
+- **01:21:28.96** vender deixa eu vender o que eles querem
+- **01:21:30.88** mas vocês tem que tudo tomar no cu mesmo
+- **01:21:32.68** entendeu pelo amor de Deus cara deixa eu
+- **01:21:35.88** ajudar você deixa eu ajudar vocês mesmo
+- **01:21:38.08** de verdade deixa eu ajudar vocês eu
+- **01:21:40.92** realmente posso ajudar vocês mas vocês
+- **01:21:42.76** tem que est a fim V vocês tem que est
+- **01:21:44.68** Aim vocês tem que est Aim acordar e
+- **01:21:47.64** aprender a ser útil útil tão
+- **01:21:51.76** perigosamente útil que comprar de vocês
+- **01:21:55.12** seja uma necessidade básica entendeu aí
+- **01:21:58.44** vocês enriquecem aí ah que maravilha
+- **01:22:00.32** você fica rico é porque você serve tanto
+- **01:22:03.20** a [ __ ] da
+- **01:22:05.08** sociedade Você serve tanto a [ __ ] do
+- **01:22:11.80** mundo não é que as pessoas te
+- **01:22:16.80** pagam que você é útil Olha que
+- **01:22:19.84** facilidade Olha que facilidade como é
+- **01:22:22.56** que eu aumento o meu faturamento você
+- **01:22:24.64** tem que aumentar o teu nível de
+- **01:22:25.88** utilidade
+- **01:22:27.36** pública se eu aumento o meu nível de
+- **01:22:29.80** utilidade pública eu aumento a caceta do
+- **01:22:32.24** meu faturamento é nosso básico cara
+- **01:22:35.28** nosso
+- **01:22:37.84** básico nosso básico entendeu a Bá
+- **01:22:45.76** Hã eu tenho que me tornar tão
+- **01:22:48.24** perigosamente útil comprar de mim seja
+- **01:22:51.56** uma necessidade básica
+- **01:22:56.68** É só isso que você precisa
+- **01:22:59.52** fazer é por isso que na frase que eu
+- **01:23:02.88** mais falo servir ser visto e ser
+- **01:23:04.84** lembrado servir vem primeiro primeiro
+- **01:23:08.52** eu sirvo depois eu faço esse meu servir
+- **01:23:12.64** ser
+- **01:23:15.00** visto Depois eu faço as pessoas
+- **01:23:18.48** lembrarem disso que elas estão vendo e
+- **01:23:20.12** aí eu sou
+- **01:23:21.80** lembrado e esse é o objetivo pelo qual
+- **01:23:24.56** você faz você faz para ser
+- **01:23:26.40** lembrado você faz para que as suas
+- **01:23:28.60** ideias elas não morram no
+- **01:23:31.60** tempo você faz para que as coisas que
+- **01:23:33.80** você diz para que as pessoas que você
+- **01:23:35.20** ajudou para que as coisas que você criou
+- **01:23:37.20** não sejam
+- **01:23:39.96** engolidas por esse transformador de
+- **01:23:42.36** coisa em cocô que se chama tempo
+- **01:23:46.08** entendeu então Parem de se importar com
+- **01:23:48.84** tudo que vira cocô vamos combinar Vamos
+- **01:23:51.36** combinar essa
+- **01:23:52.92** [ __ ] vamos combinar essa [ __ ] is é
+- **01:23:56.56** Nossa Cultura a partir de agora parar de
+- **01:23:59.44** se importar com tudo que vira cocô se
+- **01:24:02.64** vira cocô importa mais ou menos não é o
+- **01:24:05.96** centro da coisa não o que que a gente
+- **01:24:09.00** tem que se importar de
+- **01:24:10.64** verdade o que não vira
+- **01:24:13.60** cocô o que não vira cocô a gente se
+- **01:24:16.44** importa ideais sonhos virtudes
+- **01:24:22.00** valores divindade elevação da
+- **01:24:25.60** consciência ensinar servir ajudar ser
+- **01:24:31.44** útil
+- **01:24:33.48** transformar trazer esperança para as
+- **01:24:36.20** pessoas isso é um negócio que não vira
+- **01:24:38.32** cocô olha que maravilha não vira merda
+- **01:24:40.92** não vira bosta né a Rita ali tava errada
+- **01:24:44.88** ela falou Tudo vira bosta Nem Tudo vira
+- **01:24:48.08** bosta Nem Tudo vira bosta ser útil paraa
+- **01:24:51.32** sociedade
+- **01:24:55.60** criar coisas que realmente fazem bem pro
+- **01:25:00.52** mundo construir método construir valores
+- **01:25:03.48** construir comunicação que traga
+- **01:25:05.28** Esperança PR as pessoas a função de um
+- **01:25:07.12** líder é só essa [ __ ] é trazer
+- **01:25:10.00** Esperança todo líder de movimento ele é
+- **01:25:12.40** um Mensageiro da Esperança todo
+- **01:25:14.36** Idealista ele é um Mensageiro da
+- **01:25:17.76** Esperança da
+- **01:25:22.20** Esperança esperança é um tro que não
+- **01:25:24.44** vira cocô Enquanto houver Esperança há
+- **01:25:27.40** necessidade de líderes Enquanto houver
+- **01:25:29.32** Esperança há necessidade de idealistas
+- **01:25:31.20** porque não vira cocô o resto vira o
+- **01:25:33.12** resto vira bosta o resto morre e vira
+- **01:25:35.12** comida de verme o resto estraga posso
+- **01:25:37.20** pegar essa [ __ ] dessa Caneca jogar aqui
+- **01:25:38.96** agora no chão ela vai quebrar essa [ __ ]
+- **01:25:40.92** essa caneta de R 4000 maravilhosa da
+- **01:25:42.84** momblan Se eu jogar ela da janela ela
+- **01:25:44.68** vai sumir ela vai quebrar [ __ ] legal
+- **01:25:46.20** maneiro para [ __ ] mas vira cocô
+- **01:25:48.88** também
+- **01:25:50.72** entendeu aí vocês acordam todos os dias
+- **01:25:55.32** dão o sangue de vocês dão a vida de
+- **01:25:57.44** vocês dão o tempo de vocês por coisa que
+- **01:25:59.88** vira cocô é muita burrice irmão é muita
+- **01:26:01.96** burrice Mas dá tempo Relaxa dá tempo
+- **01:26:05.24** cola aqui comigo cola aqui comigo mesmo
+- **01:26:08.36** estamos junto tá Cola aqui comigo todos
+- **01:26:11.44** os dias ao vivo todos os dias ao vivo
+- **01:26:14.24** vamos falar de coisa que não vira
+- **01:26:16.32** cocô vamos falar de conteúdo vamos falar
+- **01:26:18.76** de negócio vamos falar sobretudo de
+- **01:26:20.52** idealismo e liderança de movimento que
+- **01:26:22.32** são os meus temas de fala idealismo e
+- **01:26:24.96** liderança de
+- **01:26:27.16** movimento construção de movimento
+- **01:26:29.32** marketing ideológico todas essas
+- **01:26:31.16** ferramentas maravilhosas que a gente tem
+- **01:26:32.80** para construir comunidades fortes ser
+- **01:26:34.76** útil para essa comunidade servir essas
+- **01:26:37.04** pessoas porque cuidar da tua tribo é o
+- **01:26:39.56** teu principal trabalho é só esse o teu
+- **01:26:41.16** principal trabalho cuidar da tua tribo o
+- **01:26:43.04** resto vira
+- **01:26:46.20** merda show show de bola Então escreve
+- **01:26:50.12** assim ó escreve assim ó escreve assim ó
+- **01:26:53.84** escreve assim
+- **01:26:55.96** ó vamos vamos fazer o seguinte vamos
+- **01:26:58.44** fazer o seguinte vamos fazer o seguinte
+- **01:27:00.76** quem tá aqui até o
+- **01:27:03.80** final quem quem tá aqui até o final
+- **01:27:06.36** vamos vamos criar um código para todo
+- **01:27:08.40** mundo que não veio na Live vocês vão
+- **01:27:10.76** tirar um print dessa Live vocês vão
+- **01:27:13.04** tirar um print dessa Live vocês vão me
+- **01:27:15.88** marcar lá no
+- **01:27:17.68** Instagram e vocês vão escrever assim ó
+- **01:27:20.40** isso não vira
+- **01:27:21.92** cocô tira um print dessa Live e me marca
+- **01:27:25.36** lá no Instagram bota assim isso não vira
+- **01:27:27.56** cocô isso não vira
+- **01:27:31.20** cocô ou isso não vira bosta fica melhor
+- **01:27:34.36** isso não vira bosta que que não vira
+- **01:27:36.88** bosta Davi seus ideais e a utilidade que
+- **01:27:39.64** você tem pro mundo tua capacidade de
+- **01:27:41.48** servir e trazer Esperança paraas pessoas
+- **01:27:43.24** que é a tua única
+- **01:27:45.24** função o resto vira merda vira comida de
+- **01:27:48.16** verme e se essa não é a sua única
+- **01:27:50.88** finalidade do mundo você não pode se
+- **01:27:53.12** dizer cristão
+- **01:27:55.64** Você não tem o direito de falar o nome
+- **01:27:57.28** de Jesus Cristo que se você fala o nome
+- **01:28:00.52** de Jesus
+- **01:28:01.96** Cristo mas a única função da sua vida
+- **01:28:08.08** não é trazer um pouco mais de esperança
+- **01:28:10.16** para as
+- **01:28:13.60** pessoas trazer um pouco mais de
+- **01:28:15.64** esperança desse para esse
+- **01:28:17.60** mundo se você fala o nome de Jesus
+- **01:28:20.12** Cristo mas a única função do seu
+- **01:28:21.84** trabalho não é servir e trazer Esperança
+- **01:28:25.76** você é um hipócrita e mais do que
+- **01:28:28.24** hipócrita você tá profanando todo um
+- **01:28:30.56** legado construído por esse
+- **01:28:33.12** cara então você não pode se dizer
+- **01:28:36.24** cristão você não tem esse
+- **01:28:39.08** direito pode ir a igreja pode dar
+- **01:28:41.80** dinheiro para Padre dar dinheiro para
+- **01:28:43.16** pastor fazer o que você quiser mas você
+- **01:28:44.76** não pode se dizer Cristão porque tu
+- **01:28:47.00** imagina Cristo na cruz imagina Cristo na
+- **01:28:50.08** cruz lá Cristo na cruz sendo açoitado e
+- **01:28:54.76** sendo morto por falar a verdade
+- **01:28:58.32** né Cristo na cruz estava assim será que
+- **01:29:00.84** eu bati a meta esse mês imagina imagina
+- **01:29:03.76** imagina Cristo na cruz né Jesus na cruz
+- **01:29:07.56** virou pra [ __ ] do ladrão do lado e
+- **01:29:09.32** perguntou se ele bateu a cara da
+- **01:29:13.52** Meta não foi né Não foi não
+- **01:29:17.08** foi Cristo na cruz virou pro ladrão do
+- **01:29:19.72** lado e falou assim ó Bati a meta ó minha
+- **01:29:22.80** plaquinha da hotmart
+- **01:29:25.92** Tá faturando quanto hein
+- **01:29:27.76** irmão né Tá faturando quanto
+- **01:29:35.20** irmão não foi isso né Então pronto você
+- **01:29:38.96** não tem o direito de se dizer cristão
+- **01:29:40.92** ninguém que não tem como finalidade da
+- **01:29:43.04** sua
+- **01:29:44.32** vida trazer esperança para as pessoas
+- **01:29:49.44** não tem o direito de se dizer Cristão tá
+- **01:29:53.08** desonrando
+- **01:29:54.56** o nome de
+- **01:29:57.20** Cristo que vocês não fazem ideia do que
+- **01:29:59.72** seja cristianismo também muitos de vocês
+- **01:30:02.20** não fazem ideia alguns sabem e os que
+- **01:30:04.48** sabem ressoaram com o que eu
+- **01:30:07.88** falei combinado ou não escreve assim
+- **01:30:11.72** combinado escreve aí combinado amanhã a
+- **01:30:15.56** gente fala um pouco mais sobre propósito
+- **01:30:18.24** um pouco mais
+- **01:30:19.56** sobre como entender Qual a finalidade do
+- **01:30:23.40** seu negócio
+- **01:30:25.88** e a partir dessa finalidade do seu
+- **01:30:27.80** negócio desenvolver o
+- **01:30:30.24** discurso porque o discurso ele tem que
+- **01:30:32.64** comunicar a finalidade do
+- **01:30:37.32** negócio senão não
+- **01:30:40.72** funciona tudo tá conectado Beleza vai lá
+- **01:30:44.80** Marca nos Stories marca nos Stories
+- **01:30:46.96** marca nos
+- **01:30:49.24** Stories escreve isso não vira bosta que
+- **01:30:52.28** eu vou repostar todo mundo que marcar
+- **01:30:54.24** fechou beijo para vocês minha gente tamo
+- **01:30:56.96** junto contem comigo e até
+<!-- TRANSCRIPT-END -->

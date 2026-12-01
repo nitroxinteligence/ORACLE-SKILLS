@@ -1,0 +1,3 @@
+# Continuação do tratamento Instagram
+
+89 posts lidos integralmente em texto; sete Q&As rascunhos, 49 enriquecimentos propostos, zero aceitos. Ler coverage.json, qna.jsonl, enrichments.jsonl e analise.md. Fontes em ../instagram-evidencias/posts-unified.jsonl. Continuar Instagram no post Dc88mcMleIg; três fixados pendentes. Preservar pools YouTube com escrita recente; primary_base tem leitura parcial de 5MQbYeUjOng e secondary_base avançou a 22 fontes. Suplementar sem escrita nova desde 04:50 UTC; conferir concorrência antes de retomar. Revisão global e skill após consolidação. Registrar cobertura somente após leitura completa das captions, ASR e OCR; separar convidados e resultados declarados. Sem revisão audiovisual humana.

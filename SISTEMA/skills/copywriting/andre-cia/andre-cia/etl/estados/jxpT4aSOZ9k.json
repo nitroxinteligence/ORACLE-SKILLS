@@ -1,0 +1,19 @@
+{
+  "source_id": "yt-jxpT4aSOZ9k",
+  "video_id": "jxpT4aSOZ9k",
+  "url": "https://www.youtube.com/watch?v=jxpT4aSOZ9k",
+  "title": "Gatilhos Mentais Pouco Conhecidos - Parte 1",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 244,
+  "priority": 69,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160407",
+  "caption_files": [
+    "jxpT4aSOZ9k.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:58Z"
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "lesson": "aula-01",
+    "cues": 199,
+    "first": "00:00:01.000",
+    "last": "00:11:04.936",
+    "text_reading": "pendente",
+    "audio_review": "nao-realizada"
+  },
+  {
+    "lesson": "aula-02",
+    "cues": 390,
+    "first": "00:00:00.440",
+    "last": "00:20:42.624",
+    "text_reading": "pendente",
+    "audio_review": "nao-realizada"
+  },
+  {
+    "lesson": "aula-03",
+    "cues": 90,
+    "first": "00:00:00.840",
+    "last": "00:04:49.708",
+    "text_reading": "pendente",
+    "audio_review": "nao-realizada"
+  },
+  {
+    "lesson": "aula-04",
+    "cues": 49,
+    "first": "00:00:00.000",
+    "last": "00:03:12.290",
+    "text_reading": "pendente",
+    "audio_review": "nao-realizada"
+  },
+  {
+    "lesson": "aula-05",
+    "cues": 2044,
+    "first": "00:00:00.000",
+    "last": "01:49:50.396",
+    "text_reading": "pendente",
+    "audio_review": "nao-realizada"
+  },
+  {
+    "lesson": "aula-06",
+    "cues": 2121,
+    "first": "00:00:03.150",
+    "last": "02:02:39.082",
+    "text_reading": "pendente",
+    "audio_review": "nao-realizada"
+  },
+  {
+    "lesson": "aula-07",
+    "cues": 1723,
+    "first": "00:00:03.450",
+    "last": "01:41:04.956",
+    "text_reading": "pendente",
+    "audio_review": "nao-realizada"
+  }
+]

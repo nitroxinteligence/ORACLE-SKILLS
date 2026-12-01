@@ -1,0 +1,969 @@
+---
+id: "dr-tratados-transcricoes-yt-rovdoh5n1gy"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/RovDoH5n1gY.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=RovDoH5n1gY"
+source_path: "brutos/davi/youtube_native/RovDoH5n1gY.json"
+captured_at: "2026-10-21T18:59:31-03:00"
+sha256: "286286c3884131bb36f2809d47c8e8d004bcce3e22244c6b0a63ea9b02f837cc"
+trust_status: "unreviewed"
+source_id: "yt:RovDoH5n1gY"
+source_date: "2024-11-19"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2275
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #37 O segredo para criar um Movimento
+
+Fonte: [Hora Idealista #37 O segredo para criar um Movimento](https://www.youtube.com/watch?v=RovDoH5n1gY). Publicação: 2024-11-19. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/RovDoH5n1gY.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/posicionamento|Posicionamento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.72** E aí como criar um movimento sejam
+- **00:05.20** bem-vindos a mais uma live obviamente ao
+- **00:08.52** vivo obviamente
+- **00:09.92** diária aqui no nosso YouTube para quem
+- **00:12.84** tá no YouTube aqui no nosso Instagram
+- **00:15.32** para quem tá no Instagram como é que
+- **00:17.28** vocês estão minha gente tudo bem com
+- **00:20.20** vocês Tudo bem com vocês voltamos aqui
+- **00:23.32** então a nossa agenda de lives diárias
+- **00:27.00** sexta-feira eu não fiz Live Davi você
+- **00:29.24** não fez Live era feriado Logo você que
+- **00:31.32** fala que não era feriado que não faz Que
+- **00:33.52** feriado tu trabalho igual trabalho igual
+- **00:35.68** em feriado exatamente igual em feriado
+- **00:38.20** sexta-feira eu estava em um mastermind
+- **00:40.24** née final de semana eu tive uma agenda
+- **00:42.80** corrida de grupos de empresários que eu
+- **00:45.44** faço parte e eu estive em mais de quatro
+- **00:48.24** desses grupos ao longo do final da
+- **00:51.04** semana porque uma coisa que eu entendi
+- **00:52.84** na minha vida foi networking é o
+- **00:55.64** investimento mais forte que você pode
+- **00:58.28** fazer é o melhor investimento pode fazer
+- **01:00.84** é a coisa mais poderosa que você pode
+- **01:02.64** investir perfeito e hoje eu quero falar
+- **01:05.12** para vocês sobre o principal o principal
+- **01:08.24** segredo para você criar o seu movimento
+- **01:11.12** qual que é o principal segredo para você
+- **01:12.80** criar o movimento qual que é o principal
+- **01:14.68** principal detalhe que você tem que
+- **01:16.68** compreender se você quiser criar um
+- **01:18.84** movimento exe um segredo e eu vou te
+- **01:21.04** mostrar ele aqui como é que eu faço para
+- **01:22.72** criar um movimento e qual o principal
+- **01:24.96** segredo para isso acontecer perfeito
+- **01:27.88** então todos já vão aí estando junto
+- **01:31.00** comigo tá baixo o áudio pera aí deixa eu
+- **01:33.00** aumentar o áudio deixa aumentar o áudio
+- **01:35.60** pro pessoal que tá aqui no
+- **01:37.52** YouTube é que tá com limite tá com
+- **01:40.80** limite segura aí pera
+- **01:45.56** aí deix ver se agora vai sair o limite ó
+- **01:49.24** Fala
+- **01:50.20** perto pronto É só tirar o limite ó tira
+- **01:54.04** o limite ele fica altão Beleza então Ó
+- **01:56.72** gente que que vocês T que entender como
+- **01:59.40** sendo o principal segredo para criar um
+- **02:01.84** movimento quando eu falo de criação de
+- **02:04.08** movimento eu fando do seguinte a maior
+- **02:06.24** parte dos experts a maior parte dos
+- **02:08.16** profissionais a maior parte das pessoas
+- **02:09.64** que trabalham aqui no mercado digital a
+- **02:11.72** gente tem dois tipos centrais de pessoas
+- **02:14.80** tá E com certeza vocês todos aqui estão
+- **02:17.84** em um desses dois tipos centrais atenção
+- **02:20.72** todos vocês sem exceção aqui estão em um
+- **02:25.00** desses dois tipos centrais o primeiro
+- **02:28.64** tipo Central são as pessoas que são
+- **02:31.36** muito boas no que fazem beleza são muito
+- **02:34.52** boas no que fazem são verdadeiros
+- **02:37.00** especialistas São pessoas que T produtos
+- **02:39.28** muito bons que tem serviços muito bons
+- **02:41.48** mas que por algum motivo não tem o
+- **02:42.92** reconhecimento que merece esse é o
+- **02:45.00** primeiro grupo e tem um segundo grupo
+- **02:48.16** que eu inclusive Acho que deveria parar
+- **02:50.12** de me seguir esse segundo grupo Ok se
+- **02:52.64** você faz parte do segundo grupo Pare de
+- **02:55.40** me seguir eu não quero você como
+- **02:57.68** audiência não quero você como cliente
+- **02:59.28** quem é o segundo grupo o segundo grupo
+- **03:01.48** são as pessoas que não são boas são as
+- **03:04.12** pessoas que não têm bons produtos não TM
+- **03:06.08** bons serviços não t boas entregas não
+- **03:08.44** são boas de verdade no que fazem só que
+- **03:10.76** elas acabam sendo mais reconhecidas do
+- **03:14.04** que as pessoas que são as
+- **03:16.40** melhores elas acabam sendo mais
+- **03:18.76** reconhecidas do que as pessoas que são
+- **03:20.56** as melhores e elas fazem isso por causa
+- **03:22.76** de um desejo de agradar elas são
+- **03:25.36** preocupadas demais com a própria
+- **03:26.96** reputação e por serem preocupadas demais
+- **03:29.40** com a própria reputação Elas têm tanto
+- **03:31.64** desejo de agradar que elas acabam não
+- **03:35.20** falando o que gostariam não expondo as
+- **03:37.12** próprias opiniões não deixando claro o
+- **03:39.24** que elas acreditam portanto elas não se
+- **03:42.36** diferenciam elas não se diferenciam elas
+- **03:45.32** não conseguem atrair os melhores
+- **03:46.92** clientes elas não conseguem fidelizar
+- **03:48.80** elas não conseguem transformar a
+- **03:50.00** audiência em dinheiro porque elas
+- **03:51.52** parecem Mais Um na Multidão mesmo não
+- **03:53.32** sendo então acabam sendo valores
+- **03:56.36** invertidos onde os
+- **03:58.72** melhores negócios onde os maiores
+- **04:01.40** especialistas onde as pessoas que T os
+- **04:03.44** melhores produtos os melhores serviços
+- **04:05.64** vendem muito menos do que aquelas que
+- **04:07.36** são piores isso é revoltante isso é
+- **04:11.08** revoltante só que isso acontece por um
+- **04:13.60** simples e único motivo as pessoas que
+- **04:16.76** são as melhores estão presas e apegadas
+- **04:20.04** a uma coisa chamada
+- **04:23.80** reputação elas estão presas e apegadas
+- **04:27.16** com uma vontade de agradar a todos
+- **04:30.56** e é por isso que não cresce por que que
+- **04:32.60** não escala porque a sua comunicação ela
+- **04:34.52** não tá conectando com o tipo de pessoa
+- **04:36.44** real que você deveria atrair Então a
+- **04:38.68** primeira coisa na hora de criar um
+- **04:40.60** movimento e o maior segredo para você
+- **04:42.84** criar um movimento e finalmente
+- **04:43.96** conseguir ser uma referência no seu
+- **04:45.24** mercado é você criar uma coisa chamada
+- **04:47.84** muro ideológico escreve aí ó muro
+- **04:50.44** ideológico tem que aprender a levantar
+- **04:52.48** um muro
+- **04:53.72** ideológico quando eu aprendo a levantar
+- **04:55.96** um muro
+- **04:57.68** ideológico o que eu faço é organizar a
+- **05:00.68** minha comunicação para atrair só aquele
+- **05:03.00** tipo de pessoa que eu realmente quero
+- **05:05.76** que realmente é o meu cliente ideal que
+- **05:08.04** realmente vai fazer parte da minha tribo
+- **05:10.08** que realmente é exatamente o tipo de
+- **05:12.12** pessoa que eu quero atrair e quando eu
+- **05:15.12** faço isso eu paro de chamar atenção de
+- **05:18.52** curiosos eu paro de chamar atenção de
+- **05:21.16** pessoas que vão pedir desconto e eu
+- **05:23.00** começo a atrair as pessoas certas e ao
+- **05:25.04** mesmo tempo eu me diferencio das pessoas
+- **05:27.72** do meu mercado que são pior do que eu
+- **05:30.92** tem produtos piores serviços piores
+- **05:33.24** entregas piores mas ganham mais dinheiro
+- **05:35.72** por quê Porque eles são tão filha da
+- **05:37.44** [ __ ] que eles não estão preocupados com
+- **05:38.80** a própria
+- **05:40.20** reputação então é um grande um paradoxo
+- **05:43.12** como os piores não tem nada a entregar
+- **05:45.28** para ninguém como os piores não tão
+- **05:47.24** preocupados com os clientes eles são
+- **05:49.12** mais bem reconhecidos eles são mais
+- **05:51.12** vistos eles são mais amados e é por isso
+- **05:53.40** que os maus Fazem tanto barulho Por que
+- **05:55.88** que os maus Fazem tanto barulho na
+- **05:57.48** internet por que que tem gente com
+- **05:59.28** produto com serviço com mensagens tão
+- **06:01.36** escrotas tão ruins sendo tão
+- **06:04.08** reconhecidos é porque eles não têm medo
+- **06:06.60** de dizer o que eles pensam porque afinal
+- **06:09.24** [ __ ] eles estão falando besteira
+- **06:10.96** mesmo Eles não estão nem aí pros
+- **06:12.60** clientes
+- **06:14.84** mesmo eles não se importam com o sucesso
+- **06:17.52** das pessoas mesmo eles são maldosos por
+- **06:20.08** serem maldosos [ __ ] o que eles vão
+- **06:22.16** falar Eles podem prometer o que eles
+- **06:23.60** quiserem eles podem emitir a opinião que
+- **06:25.56** eles quiserem Eles não estão preocupados
+- **06:28.48** em fazer o bem
+- **06:30.84** E aí por isso eles são mais reconhecidos
+- **06:32.80** porque eles se expoem mais eles falam
+- **06:34.96** mais eles prometem mais eles aparecem
+- **06:38.04** mais enquanto os melhores que são muito
+- **06:40.76** de vocês aparecem menos vendem menos são
+- **06:44.32** muito menos reconhecidos tem muito menos
+- **06:46.48** dinheiro cobram muito mais
+- **06:49.24** barato e tem concorrentes piores do que
+- **06:52.20** vocês tendo muito mais resultado por quê
+- **06:55.28** Porque aparecem menos porque falam menos
+- **06:57.32** do que pensam porque prometem menos só
+- **07:00.08** que você promete menos não porque o teu
+- **07:01.76** produto é ruim pelo contrário você
+- **07:03.52** promete menos porque todo grande
+- **07:05.96** especialista e todo grande líder vive
+- **07:08.48** uma coisa chamada síndrome do impostor
+- **07:10.32** então ele é muito bom só que lá no fundo
+- **07:12.32** ele ele é tão ele é tão comprometido em
+- **07:15.84** fazer as coisas darem certo e as pessoas
+- **07:17.72** darem certo que ele tem medo de prometer
+- **07:19.84** demais ele quer entregar uma coisa boa
+- **07:22.88** ele quer falar a verdade ele tem medo de
+- **07:25.44** não
+- **07:26.88** agradar só que nessa necessidade ser
+- **07:29.60** aceito ele acaba não criando uma coisa
+- **07:31.36** chamada muro e é literalmente o que ia
+- **07:34.04** fazer ele atrair os clientes certos tá
+- **07:35.68** fazendo sentido s ou não tão entendendo
+- **07:38.72** o principal motivo pelo qual vocês não
+- **07:41.32** atraem os clientes certos o principal
+- **07:43.96** motivo pelo qual vocês ainda não são a
+- **07:45.96** maior referência no mercado de vocês É
+- **07:47.84** principalmente por esse motivo pelo
+- **07:50.52** motivo de que tem pessoas piores do que
+- **07:52.32** vocês que abrem mais a boca para falar e
+- **07:55.12** é por isso que os maus Fazem tanto
+- **07:56.72** barulho é por isso que os maus Fazem
+- **07:58.68** tanto barulho é porque eles não têm nada
+- **08:00.44** a perder os maus Fazem tanto barulho
+- **08:04.16** porque eles não têm nada a
+- **08:06.92** perder enquanto os bons tem muito a
+- **08:09.76** perder então eles se seguram só que
+- **08:13.36** nessa de ficar se segurando eles perdem
+- **08:16.64** espaço e eles são menos reconhecidos do
+- **08:19.44** que deveriam Só que tem uma forma de
+- **08:21.32** inverter isso e eu vou falar como
+- **08:23.84** inverter isso nessa aula basicamente O
+- **08:27.20** que que a gente tem que entender que
+- **08:29.56** você nunca vai conseguir chamar a
+- **08:31.16** atenção de todo mundo e você nunca vai
+- **08:33.48** conseguir agradar todo mundo achar que
+- **08:36.12** você vai conseguir ser aceito por todo
+- **08:38.56** mundo agradar todo tipo de cliente é um
+- **08:41.44** eterno mártir é um eterno sofrimento
+- **08:45.64** imagina que você tem uma loja e e nessa
+- **08:48.84** loja você faz o melhor sushi da cidade
+- **08:51.92** tá você é é um sushimen e nessa loja
+- **08:54.92** você [ __ ] faz o melhor sushi da cidade
+- **08:57.40** não tem sushi melhor do que o seu
+- **09:02.76** só que
+- **09:03.72** aí chegam clientes ali e dizem Ah não
+- **09:07.48** queria
+- **09:08.28** Sushi eu não queria Sushi eu queria
+- **09:11.12** churrasco E aí você começa a parar de
+- **09:14.16** vender só o seu melhor sushi e começa a
+- **09:16.84** vender churrasco
+- **09:21.80** também entendeu E aí você para de de
+- **09:25.24** vender só sushi e começa a vender
+- **09:26.84** churrasco também só que outros clientes
+- **09:29.56** também se desagradam E você querendo
+- **09:31.64** agradar todo mundo vai lá e começa a
+- **09:33.28** vender também comida vegana porque
+- **09:35.32** outros clientes chegaram e disseram que
+- **09:36.68** só churrasco para eles não funciona eles
+- **09:38.28** queriam comida vegana ou seja nessa de
+- **09:40.40** agradar todo mundo você perde a sua
+- **09:42.20** personalidade você era o melhor sushi da
+- **09:45.16** cidade mas agora você virou o
+- **09:47.72** restaurante genérico da
+- **09:50.28** esquina e não é sobre seu melhor no seu
+- **09:53.52** nicho é sobre ser o seu nicho mas é
+- **09:56.84** outro papo você não precisa ser o melhor
+- **09:58.56** do seu nicho você tem tem que ser um um
+- **09:59.96** nicho você é o seu
+- **10:02.88** nicho só que para isso a gente tem que
+- **10:05.24** entender uma coisa o que que é muro muro
+- **10:07.60** ideológico é assim ó eu paro de querer
+- **10:09.84** agradar todo mundo eu defino claramente
+- **10:13.12** quem eu sou e claramente o que eu tenho
+- **10:16.32** a
+- **10:17.56** dizer quando eu defino claramente quem
+- **10:20.40** eu sou e claramente o que eu tenho a
+- **10:22.32** dizer eu vou emitir uma mensagem só para
+- **10:24.72** essas pessoas levantando um muro
+- **10:27.24** daquelas que concordam e daquelas que
+- **10:29.40** que discordam com as minhas visões então
+- **10:31.36** é natural que eu vá ter Hater ter Hater
+- **10:34.76** anota assim ó Hater Hater pode escrever
+- **10:38.16** se quiser
+- **10:39.36** Hater é um atestado é um carimbo de
+- **10:43.56** relevância quando você tem Hater o que
+- **10:46.48** que isso significa significa que você tá
+- **10:49.48** atraindo as pessoas certas porque as
+- **10:51.28** pessoas erradas não vão gostar quando
+- **10:53.36** você não tem Hater quer dizer que você
+- **10:54.96** tá sendo morninho pra maioria então eu
+- **10:58.00** prefiro ser amado por poucos do que ser
+- **11:00.88** legalzinho para todo
+- **11:02.92** mundo eu prefiro ser amado por todos do
+- **11:06.60** que ser mais um no meio da
+- **11:09.84** multidão
+- **11:11.36** percebe Eu prefiro ser amado por poucos
+- **11:14.80** do que ser mais um no meio da multidão
+- **11:16.76** quando eu defino isso isso passa a fazer
+- **11:18.92** parte de mim de verdade meu jogo muda de
+- **11:22.08** verdade a coisa muda de verdade porque
+- **11:24.84** eu escolho Quem são os meus poucos eu
+- **11:27.72** escolho Quem são os poucos pelos quais
+- **11:30.92** eu quero ser
+- **11:33.76** amado Quem são os poucos pelos quais eu
+- **11:37.72** quero ser
+- **11:39.20** valorizado quem são os poucos que vão
+- **11:41.92** realmente valorizar o meu trabalho quem
+- **11:44.00** são os poucos que vão pagar caro pelo
+- **11:45.80** que eu entrego Quem são os poucos que
+- **11:47.64** vão formar em volta de mim uma
+- **11:50.00** comunidade
+- **11:51.24** engajada Por que que esse é o maior
+- **11:53.56** segredo de como criar o movimento Porque
+- **11:55.20** sem muro não dá para criar movimento
+- **11:57.16** porque o movimento ele necessita que uma
+- **12:00.08** tribo formada por um grupo de pessoas
+- **12:03.68** específico que engaja em direção a uma
+- **12:06.36** visão e que engaja com essa sua visão só
+- **12:09.64** que se você não define claramente Qual é
+- **12:11.76** essa visão e levanta um muro você deixa
+- **12:14.32** todo mundo entrar quando você deixa todo
+- **12:16.08** mundo entrar perde o senso de comunidade
+- **12:17.96** então você não consegue criar o
+- **12:19.56** movimento tá entendendo ou não eu só
+- **12:23.12** consigo criar senso de comunidade se as
+- **12:25.48** pessoas ali dentro forem compatíveis
+- **12:27.48** umas com as outras só que se eu atraio
+- **12:30.36** eu agrado todo mundo eu não consigo
+- **12:32.16** criar um
+- **12:33.24** movimento porque aquelas pessoas que vão
+- **12:35.56** estar ali Elas vão estar
+- **12:37.16** descaracterizadas elas se conectaram com
+- **12:39.36** qualquer coisa então não tem
+- **12:40.52** pertencimento entre elas isso é um Gold
+- **12:43.24** cara isso é um Gold então quanto mais eu
+- **12:46.20** defino claramente quem sou eu e quem é
+- **12:49.28** quem eu quero ajudar mais fácil fica
+- **12:51.72** criar um
+- **12:53.16** movimento mais fácil fica criar um
+- **12:55.60** movimento porque agora eu não sou mais
+- **12:59.20** Refém Da minha reputação eu posso
+- **13:02.12** assassinar minha reputação e eu não sou
+- **13:04.28** mais refém dela eu não preciso ficar
+- **13:06.24** preocupado Ai meu Deus mas se eu falar
+- **13:08.16** uma coisa para essas pessoas aqui essas
+- **13:10.56** outras não vão gostar se eu disser uma
+- **13:12.92** coisa para essa galera essa outra vai
+- **13:14.60** parar de me seguir ai se eu disser isso
+- **13:17.00** eu desagrado a minha audiência isso
+- **13:18.52** nunca acontece porque eu defini
+- **13:20.84** claramente quem eu sou o que eu tenho a
+- **13:22.92** dizer e quem são as pessoas que eu quero
+- **13:25.04** ajudar quem são as pessoas que eu quero
+- **13:27.28** salvar isso faz eu levantar um
+- **13:29.64** muro isso faz eu levantar um
+- **13:35.32** muro percebe faz eu levantar um muro
+- **13:38.76** quando eu levanto esse muro só que ele
+- **13:41.04** não é um muro fechado eu quero que vocês
+- **13:43.28** Imaginem junto comigo ele é um muro Só
+- **13:46.08** que nesse muro tem uma frestinha as
+- **13:48.92** pessoas que estão do lado de fora elas
+- **13:51.04** conseguem ver lá dentro só que elas não
+- **13:53.36** conseguem acessar porque elas não são
+- **13:55.24** conectadas com a minha
+- **13:57.20** mensagem só que quando pessoa é
+- **13:59.56** conectada essa fresta vira um portal e a
+- **14:02.68** pessoa é chamada para
+- **14:04.48** dentro a pessoa é chamada para dentro
+- **14:07.88** então você passa a atrair os clientes
+- **14:09.88** certos porque eles vão estar conectados
+- **14:11.84** com a sua mensagem todo movimento
+- **14:14.04** precisa levantar um muro Então você para
+- **14:16.16** de Querer agradar todo mundo você para
+- **14:19.12** de querer né forçar reputação você Pare
+- **14:23.64** de ser o sushi o churrasco a comida
+- **14:25.68** vegana e e agradar Também quem gosta de
+- **14:27.96** doce e você define não cara o que eu sei
+- **14:30.20** fazer é sushi e o que eu quero falar é
+- **14:32.84** Sushi Então vou ser o melhor dos
+- **14:36.08** sushis e eu vou atrair só quem quer
+- **14:38.40** sushi e não quem quer qualquer tipo de
+- **14:40.56** sushi Porque aqui não tem Cram cheese
+- **14:43.28** aqui não tem sushi de morango é Sushi
+- **14:47.04** tradicional feito no balcão como nas
+- **14:49.84** famílias tradicionais japonesas como nos
+- **14:52.44** nos nos isaks né O que que são os isaks
+- **14:56.72** isaiá são os
+- **15:00.08** japoneses então aqui é só Sushi
+- **15:02.92** tradicional como feito nos zakis não tem
+- **15:06.28** crem cheese não tem Rot não tem sushi de
+- **15:08.64** morango não tem queijo e presunto ou
+- **15:10.72** seja eu defini aqui um discurso Eu
+- **15:14.20** defini aqui uma bandeira e eu não posso
+- **15:16.68** abrir mão dessa bandeira de forma alguma
+- **15:18.88** porque se eu abro mão dessa Bandeira eu
+- **15:20.80** abro a boca do meu funil pras pessoas
+- **15:23.00** comprarem só que só que eu vou est
+- **15:26.80** atraindo as pessoas erradas então eu
+- **15:28.40** nunca vou conseguir formar uma
+- **15:30.24** comunidade eu nunca vou conseguir formar
+- **15:32.44** uma
+- **15:33.80** comunidade Só que tem um erro aí o erro
+- **15:37.40** é então vamos lá como é que eu resolvo o
+- **15:39.96** problema dos melhores serem os menos
+- **15:42.76** reconhecidos os melhores precisam
+- **15:45.08** aprender a levantar muro os melhores
+- **15:48.24** precisam parar de Querer agradar todo
+- **15:50.48** mundo porque como os piores não tem nada
+- **15:53.64** a perder eles podem prometer o que eles
+- **15:55.60** quiserem então eles têm uma vantagem
+- **15:57.48** desleal na sua frente que é um dos
+- **15:59.36** melhores só que se você for capaz de
+- **16:02.08** levantar um muro você aparece mais que
+- **16:04.36** essas pessoas você não precisa agradar
+- **16:06.08** todo mundo você agrada só os seus só que
+- **16:08.32** esses seus botam muito dinheiro no seu
+- **16:09.96** bolso e aí sim seu negócio começa a ter
+- **16:12.72** previsibilidade de receita essa é a
+- **16:16.00** primeira coisa Vocês entenderam manda a
+- **16:18.24** cabecinha explodindo aqui se tá fazendo
+- **16:20.04** sentido tá tá fazendo sentido manda o
+- **16:22.44** Emoji da cabecinha explodindo aí beleza
+- **16:25.08** aí tem uma segunda coisa o maior segredo
+- **16:27.96** para criar um movimento tem uma segunda
+- **16:29.68** parte que é a seguinte é você esquecer
+- **16:33.80** três conceitos três conceitos só que
+- **16:37.32** esses três conceitos eles são os mais
+- **16:40.24** conhecidos do mercado digital então
+- **16:42.28** assim eu V até pedir perdão para vocês
+- **16:44.88** mas para ensinar esses conceitos para
+- **16:47.20** vocês eu V ter que desconstruir os três
+- **16:51.44** conceitos mais importantes do mercado
+- **16:53.84** digital posso vocês me dão essa essa
+- **16:57.16** essa permissão
+- **16:59.52** diz assim ó eu permito diz assim ó
+- **17:01.80** permito Se vocês falarem aí que permitem
+- **17:04.84** eu eu eu eu eu explico mas assim você
+- **17:07.52** vai ter que desligar sua censura porque
+- **17:09.36** eu vou ter que literalmente quebrar os
+- **17:11.68** três maiores princípios do mercado
+- **17:14.56** digital ter que desconstrui na sua
+- **17:16.56** frente Quais são esses três maiores
+- **17:19.16** princípios tá o primeiro deles chama-se
+- **17:24.68** nicho você precisar assassinar essa
+- **17:27.36** história de nicho se você não vai
+- **17:29.44** conseguir se destacar e você não vai
+- **17:31.20** conseguir criar movimento ninguém que é
+- **17:33.40** preso em nicho cria movimento porque o
+- **17:36.36** movimento ele tem a ver com uma causa
+- **17:38.00** ele tem a ver com uma ideologia ele tem
+- **17:40.12** a ver com a sua personalidade com a sua
+- **17:41.72** história e com a sua visão de mundo e a
+- **17:43.72** sua visão de mundo ela é grande demais
+- **17:45.84** para caber dentro de uma caixa sua visão
+- **17:49.00** de mundo ela é grande demais ela tem
+- **17:51.24** coisa demais como é que você vai prender
+- **17:53.20** a sua história dentro de um copinho
+- **17:55.68** plástico como
+- **17:57.84** esse Esse copinho plástico é o seu
+- **18:02.56** nicho como é que eu consigo pegar a
+- **18:05.40** completude de um ser humano que é você
+- **18:09.88** você é um ser humano cheio de histórias
+- **18:12.24** cheio de Paixões cheio de Visões de
+- **18:14.00** mundo e essas múltiplas Faces da sua
+- **18:17.92** personalidade elas te deixariam mais
+- **18:20.32** interessante que o seu concorrente elas
+- **18:22.48** iam te
+- **18:23.92** diferenciar elas iam te tornar único e
+- **18:26.60** aí tu não tem concorrência acabou o cara
+- **18:29.04** pode ter o produto que ele quiser ele
+- **18:30.48** pode vender a mesma coisa que você o seu
+- **18:32.56** Lead vai comprar de você por um outro
+- **18:34.44** motivo porque ele se conecta com essa
+- **18:36.16** pessoa que você é com a personalidade
+- **18:38.60** que existe por trás com a sua visão de
+- **18:40.64** mundo só que você não consegue colocar
+- **18:42.96** sua visão de mundo dentro um copo
+- **18:44.40** plástico assim que é o seu nicho você
+- **18:47.44** não consegue prender sua visão de mundo
+- **18:49.16** dentro de uma caixa ela é muito
+- **18:51.36** maior querer se colocar dentro de um
+- **18:54.32** nicho é tipo você pegar o todo o ar do
+- **18:57.48** universo e querer colocar ele dentro de
+- **18:59.60** uma
+- **19:00.84** garrafa vai funcionar Se eu tentar pegar
+- **19:03.76** todo o oxigênio do universo e colocar
+- **19:06.16** todo o oxigênio do universo dentro de
+- **19:08.24** uma garrafa não [ __ ] então como é que
+- **19:11.08** você que é um ser gigantesco cheio de
+- **19:13.96** histórias de Paixões de belezas e de
+- **19:16.12** repertório vai colocar toda essa
+- **19:18.84** completude toda essa beleza que há no
+- **19:21.08** seu ser dentro de um nicho filha da [ __ ]
+- **19:24.84** não consegue cara não consegue então o
+- **19:28.08** nicho por por si só ele é uma ilusão tu
+- **19:30.72** é teu nicho tu é teu nicho você é o seu
+- **19:35.76** nicho e aprender a ser o seu próprio
+- **19:38.88** nicho vai ser a sua maior libertação
+- **19:41.44** dentro do seu mercado porque aí você
+- **19:43.28** consegue criar um movimento e só
+- **19:45.96** consegue criar movimento quem se entende
+- **19:47.84** como o próprio nicho uma das primeiras
+- **19:49.84** coisas que eu ensino pros meus
+- **19:51.28** mentorados é isso o cara entra eu falo
+- **19:53.40** assim ó bicho esquece nicho esquece o
+- **19:57.36** produto e esquece o nicho
+- **19:59.40** primeiro que produto não é negócio
+- **20:01.24** produtos morrem s é uma visão madura de
+- **20:04.04** negócio produtos eles tão a taxa alta de
+- **20:06.96** mortalidade então o produto morre
+- **20:10.80** rápido segundo nicho é só prisão nicho é
+- **20:14.92** só prisão Você precisa aprender a
+- **20:16.84** construir cosmovisão Então você tem que
+- **20:19.52** est dentro da sua cosmovisão você tem
+- **20:21.04** que est dentro da sua visão de mundo não
+- **20:22.68** dentro do seu nicho segunda coisa tá
+- **20:25.04** Então essa é a primeira primeira ideia
+- **20:27.04** que você tem que assassinar a ideia de
+- **20:28.96** nicho esquece o seu nicho foca em você
+- **20:31.48** escreve assim ó eu sou o meu nicho para
+- **20:34.44** fixar toda vez que eu peço para vocês
+- **20:36.40** escreverem é para vocês fixarem a ideia
+- **20:38.52** tá então escreve aí eu sou o meu nicho
+- **20:43.20** eu sou o meu nicho eu sou o meu
+- **20:46.00** nicho
+- **20:48.52** beleza is é a primeira
+- **20:51.64** coisa isso é a primeira
+- **20:54.72** coisa segunda coisa que você tem que
+- **20:56.88** assassinar aí aí vocês vão rir segunda
+- **21:00.80** ideia que vocês tem que assassinar tá
+- **21:06.16** Persona eu preciso que
+- **21:09.36** vocês eu preciso que
+- **21:11.96** vocês parem de pensar em Persona e
+- **21:15.76** esqueçam esse conceito de Persona porque
+- **21:18.64** Persona é um conceito de pessoa
+- **21:23.12** esquizofrênica o que que é a
+- **21:25.16** esquizofrenia vocês conhecem a doença da
+- **21:27.48** esquizofrenia como é que a esquizofrenia
+- **21:30.08** acontece é uma pessoa que ela começa a
+- **21:32.88** criar na cabeça dela beleza vamos lá ó
+- **21:36.32** que que é esquizofrenia a pessoa começa
+- **21:38.64** a criar na cabeça dela imagens
+- **21:41.84** pensamentos e situações que não existem
+- **21:44.12** na realidade
+- **21:45.88** concreta beleza O que diabos é uma
+- **21:49.20** cosmovisão joga no Google irmão se você
+- **21:51.48** não é capaz de entrar no Google e
+- **21:53.24** perguntar o que é cosmovisão desculpa
+- **21:55.32** você não é qualificado para ver minha
+- **21:56.60** Live tá bom você tem que ter mínima
+- **21:59.84** decência de de pesquisar no Google o que
+- **22:02.32** é cosmovisão Beleza então vamos lá vamos
+- **22:05.12** lá a questão de decência tá não é comigo
+- **22:07.12** é Essência contigo [ __ ] não sai do
+- **22:09.20** lugar porque não usa o Google mas tudo
+- **22:10.56** bem vamos lá vamos voltar Persona
+- **22:12.92** Persona é um conceito imbecil imbecil
+- **22:16.40** por quê Porque é um conceito
+- **22:18.44** esquizofrênico eu tô lá perdido e eu
+- **22:21.72** penso assim tá vamos lá quem é o meu
+- **22:24.60** público aí eu começo a inventar né que
+- **22:27.68** que é Persona ass só invente um público
+- **22:30.20** então Ah quem é o meu público meu
+- **22:32.76** público se chama Maria Maria tem 45 anos
+- **22:37.60** ela passeia com seu cachorro todo dia de
+- **22:40.28** manhã às 8 horas da manhã e Maria deseja
+- **22:43.68** emagrecer sem dietas complexas [ __ ]
+- **22:47.12** de onde eu tirei essa
+- **22:49.16** informação de onde eu tirei essa
+- **22:51.44** informação eu atrair essa pessoa não
+- **22:54.60** Maria está realmente engajada comigo não
+- **22:56.84** eu estou conversando com Maria não eu
+- **22:58.72** inventei Maria na minha
+- **23:02.36** cabeça então assim esquece esta [ __ ] de
+- **23:05.44** Persona porque esquizofrenia é assim ó
+- **23:08.12** eu criei na minha cabeça uma situação
+- **23:09.84** imaginária e eu começo a eu começo a
+- **23:12.68** conduzir o meu comportamento no dia a
+- **23:14.68** dia por causa disso mas pera aí [ __ ]
+- **23:17.52** Eu tô conduzindo o meu comportamento com
+- **23:19.56** base na minha imaginação É como se eu
+- **23:21.44** acordar hoje falar assim ó não eu sou o
+- **23:23.24** Harry Potter né [ __ ] hoje eu acordei e
+- **23:26.32** eu acredito que eu sou Harry Potter pego
+- **23:28.80** eu pego essa minha varinha mágica
+- **23:30.76** indígena aqui que eu que veio lá do Peru
+- **23:33.60** né e eu saio na rua assim
+- **23:35.92** óra
+- **23:37.48** expel né eu saio assim fazendo magia na
+- **23:40.68** rua né na minha cabeça essa [ __ ] dessa
+- **23:44.16** magia pode até est funcionando mas na
+- **23:46.08** prática não tá eu posso pegar essa [ __ ]
+- **23:48.88** e gritar avá da kedavra não vai sair uma
+- **23:52.08** luz verde de dentro disso aqui e matar
+- **23:54.56** alguém né não vai ou seja ou seja
+- **23:59.92** não necessariamente se eu inventar essa
+- **24:01.64** pessoa na aquilo ali vai ser o meu
+- **24:03.04** público por isso que eu falo cara para
+- **24:04.72** de querer estudar o outro e começa a
+- **24:06.84** estudar
+- **24:07.76** você quem cria movimento a diferença de
+- **24:10.56** quem cria movimento para quem fica
+- **24:12.00** estagnado é que quem cria movimento olha
+- **24:14.48** mais para si então ao invés de eu tentar
+- **24:17.24** estudar e mapear a minha Persona eu
+- **24:19.24** começo a me estudar a me estudar a me
+- **24:23.48** compreender Quem Sou Eu para qual é a
+- **24:26.68** finalidade do meu negócio e o que o meu
+- **24:29.32** negócio tem a entregar porque se eu
+- **24:31.28** tenho clareza dessa comunicação é muito
+- **24:33.76** mais fácil que eu consiga atrair o
+- **24:36.36** público
+- **24:37.68** certo porque o público certo ele vai ser
+- **24:40.24** atraído pela mensagem que eu estou
+- **24:42.32** emitindo que eu estudei dentro de mim
+- **24:45.04** então isso é Persona E você também pode
+- **24:48.48** invalidar essa ideia Tá bom então assim
+- **24:50.68** ó para criar movimento você precisa
+- **24:52.12** primeiro esquecer nicho esquece nicho
+- **24:55.00** nicho é caixinha você não consegue
+- **24:57.28** prender a toda a poesia toda a
+- **24:59.28** complexidade toda a magnitude que existe
+- **25:01.76** do seu ser dentro de um nicho você não
+- **25:04.20** cabe no seu nicho Para de tentar caber
+- **25:06.08** no seu nicho tu é teu
+- **25:08.80** nicho outra coisa Esquece Persona Para
+- **25:12.28** de tentar imaginar um público Imaginário
+- **25:14.56** e começa a
+- **25:16.12** ser ser de fato aquilo que você quer
+- **25:19.84** dizer começa a ser teu melhor cliente
+- **25:22.92** sabe como é que você atrai o cliente
+- **25:24.60** certo eu vou ensinar para vocês é só
+- **25:26.12** você mostrar que tu é teu melhor aluno
+- **25:27.80** acabou vai todo mundo querer ser igual a
+- **25:29.72** você tu é o melhor aluno do teu método
+- **25:31.68** você é o melhor cliente do seu produto
+- **25:33.40** não Davi eu não sou o melhor melhor
+- **25:35.28** cliente do meu produto eu não sou o
+- **25:37.00** melhor aluno do do Meu método [ __ ]
+- **25:38.64** então como é que você quer atrair as
+- **25:39.68** pessoas certas porque as pessoas certas
+- **25:41.48** elas vão ser atraídas por isso você ser
+- **25:44.08** o melhor aluno do seu método você é o
+- **25:46.08** melhor cliente do seu produto você é o
+- **25:47.84** melhor cliente do negócio sou [ __ ]
+- **25:49.28** fechou É isso aí é isso aí tá bom é isso
+- **25:52.64** aí é isso que importa e aí tem um
+- **25:55.64** terceiro conceito que agora vai dar
+- **25:57.08** polêmica Já falei para você matar a
+- **25:59.28** ideia de nicho você matar a ideia de
+- **26:02.04** Persona agora eu vou falar a terceira
+- **26:04.28** ideia que você tem que matar vocês vão
+- **26:05.64** pirar sabe a terceira ideia que eu
+- **26:07.56** acredito que vocês T que matar chuta
+- **26:12.40** posicionamento Esquece essa
+- **26:15.76** palavra Esquece essa palavra não pera aí
+- **26:18.60** Davi agora você foi longe demais Como
+- **26:20.52** assim esquecer a palavra posicionamento
+- **26:22.60** esquece
+- **26:24.52** posicionamento Esquece porque o que
+- **26:27.60** acontece
+- **26:29.04** quando você é a mesma lógica do nicho da
+- **26:31.60** Persona o que para vocês é
+- **26:33.92** posicionamento posicionamento é só
+- **26:35.72** ocupar um
+- **26:37.48** espaço é só ser congruente na minha
+- **26:40.12** comunicação eu falar a mesma coisa no
+- **26:42.24** verbal é o que eu mostro no não verbal é
+- **26:45.52** o que eu sou e o que eu assim eu sou o
+- **26:48.96** que eu prometo pronto posicionamento
+- **26:50.68** resolvido o problema só isso só isso
+- **26:54.64** você resolve posicionamento assim ó eu
+- **26:56.68** mostro que eu sou aquilo que eu prometo
+- **26:58.72** pronto
+- **27:00.24** posicionamento não é então se eu prometo
+- **27:03.16** você vai ficar sarado eu sou sarado se
+- **27:04.80** eu prometo você vai ficar rico eu sou
+- **27:06.00** rico eu prometo você vai comunicar
+- **27:08.56** melhor Eu comunico bem eu prometo que
+- **27:10.08** você vai aprender inglês eu falo inglês
+- **27:11.80** e mostre que fala inglês e mostre que
+- **27:13.32** viaja internacionalmente uso o meu
+- **27:14.84** inglês é só isso posicionamento é só
+- **27:17.80** congruência com o espaço ocupado Então
+- **27:20.28** se eu quero ocupar o espaço se eu quero
+- **27:22.60** ocupar o
+- **27:24.44** espaço do Inglês então eu tenho que
+- **27:27.04** mostrar que eu sou [ __ ] no inglês é só
+- **27:28.76** isso posicionamento então não fiquem
+- **27:31.72** apegados ao conceito de Ah mas como me
+- **27:34.72** posicionar da forma correta porque senão
+- **27:37.20** de novo você vai para um para um
+- **27:39.00** processo de
+- **27:40.16** enquadramento e esse processo de
+- **27:42.60** enquadramento ele é muito
+- **27:44.60** perigoso a maior parte das pessoas
+- **27:47.08** castram a própria personalidade castram
+- **27:50.20** o próprio amor próprio castram a própria
+- **27:53.56** singularidade ao tentar se posicionar é
+- **27:56.64** por isso que sempre o mentorado novo
+- **27:58.52** entra em um programa meu uma das
+- **28:00.04** primeiras coisas que eu falo para ele é
+- **28:01.56** cara você vai matar os Três Porquinhos
+- **28:03.60** Quais são os três porquinhos
+- **28:05.64** posicionamento Persona e nicho você vai
+- **28:07.72** esquecer essas três coisas você vai
+- **28:10.40** esquecer posicionamento Persona e nicho
+- **28:12.40** porque se eu esquecer posicionamento
+- **28:14.32** Persona e nicho eu consigo finalmente
+- **28:17.20** encontrar um lugar chamado
+- **28:19.08** liberdade eu posso ser quem eu sou eu
+- **28:21.80** posso falar o que eu tenho a
+- **28:23.76** dizer sem tentar ficar me enquadrando
+- **28:26.68** numa receita pronta que alguém me disse
+- **28:29.00** que é a certa porque por mais que alguém
+- **28:31.00** tem um método de venda e esse método
+- **28:33.00** funcione essa pessoa não vai conseguir
+- **28:35.12** ser eu então se ela não consegue ser eu
+- **28:38.56** o que existe de mais irrecv e mais
+- **28:40.84** incopiável dentro de mim é justamente
+- **28:43.60** isso só que se eu fico me castrando por
+- **28:46.52** posicionamento por Persona e por nicho
+- **28:48.72** eu tô tentando colocar a magnitude do
+- **28:51.04** meu ser dentro de uma
+- **28:53.48** caixinha eu tô querendo colocar a
+- **28:55.72** magnitude do meu Serra dentro de uma
+- **28:57.60** caixinha eu não consigo fazer isso é
+- **28:59.68** impossível fazer isso então você precisa
+- **29:01.92** parar de fazer isso e assassinar essas
+- **29:04.64** três coisas posicionamento Persona e
+- **29:06.84** nicho Davi Como me comunicar então se
+- **29:09.48** não tem posicionamento se não tem
+- **29:10.92** Persona e não tem nicho Como orientar
+- **29:13.52** minha comunicação aí você precisa de
+- **29:15.80** criação de movimento porque aí você vai
+- **29:17.60** definir uma visão de mundo que você tem
+- **29:19.40** para essas pessoas essa sua visão de
+- **29:22.20** mundo vai se tornar um discurso esse
+- **29:25.16** discurso vai ser comunicado pra sua
+- **29:27.08** audiência vai atrair e as pessoas certas
+- **29:29.20** que estão realmente conectadas com você
+- **29:31.48** então do zero você já vai atrair seu
+- **29:33.20** cliente ideal você não vai precisar se
+- **29:35.36** preocupar em atrair o seu cliente ideal
+- **29:37.28** porque você tá sendo congruente com o
+- **29:38.96** que você realmente quer dizer você vai
+- **29:41.52** dizer aquilo que realmente queima no seu
+- **29:44.24** coração você vai comunicar aquilo que
+- **29:45.84** você realmente é de forma congruente de
+- **29:48.16** forma completa sem precisar esconder
+- **29:50.32** nada ou tentar moldar sua personalidade
+- **29:53.00** moldar o seu conteúdo ou moldar a sua
+- **29:55.08** oferta para caber dentro de um nicho
+- **29:58.88** Aí sim você encontra um lugar chamado
+- **30:04.88** autenticidade acabou ninguém consegue te
+- **30:07.92** copiar E aí o teu concorrente ele vira o
+- **30:10.24** teu melhor amigo tá Davi Não entendi
+- **30:12.32** como é que meu concorrente vira o meu
+- **30:13.76** melhor amigo como agora o meu quesito de
+- **30:16.52** diferenciação não é mais o meu produto
+- **30:19.60** como agora o meu motivo de diferenciação
+- **30:21.64** não é o meu produto e sim a minha visão
+- **30:23.60** de mundo ninguém consegue ver o mundo do
+- **30:25.88** meu jeito então sabe o que acontece o
+- **30:28.00** concorrente que vende a mesma coisa que
+- **30:29.28** você esquenta o líde para tu comer
+- **30:31.48** entendeu É isso que começa a acontecer
+- **30:34.36** teu mercado teus concorrentes se você se
+- **30:37.64** posiciona como líder de movimento você
+- **30:40.28** fica diferente então o teu mercado ele
+- **30:42.80** começa só a esquentar o Lead para você
+- **30:46.12** vender Porque você é completamente
+- **30:48.36** diferente é muito difícil alguém
+- **30:49.84** replicar o que você é porque tu não tá
+- **30:51.52** tentando se encaixar num posicionamento
+- **30:53.12** tu tá sendo você e é muito difícil
+- **30:54.92** alguém conseguir ser você D ninguém
+- **30:57.56** consegue que ter a sua história sua
+- **30:59.36** visão sobre as coisas Sua percepção
+- **31:01.56** acerca do mundo faz sentido sim ou não
+- **31:05.96** faz sentido sim ou
+- **31:08.08** não esse é o maior segredo para criar um
+- **31:11.16** movimento Davi quero aprender mais sobre
+- **31:14.04** como é que eu faço para você me ensinar
+- **31:16.04** a me posicionar como líder de movimento
+- **31:17.80** atrair os clientes certos construir uma
+- **31:19.44** comunidade engajada e transformar a
+- **31:21.48** audiência em dinheiro você vai digitar a
+- **31:23.76** palavra ingresso aqui embaixo no
+- **31:25.52** Instagram tá bom e quem aí Tá no no
+- **31:28.52** YouTube vai lá no link da minha Bio só
+- **31:30.80** você digitar a palavra ingresso nos dias
+- **31:33.36** 7 e 8 de dezembro vai ter uma imersão de
+- **31:35.96** dois dias aqui em Florianópolis onde eu
+- **31:38.08** em dois dias vou te mostrar na prática
+- **31:40.52** Como criar o seu movimento Como
+- **31:42.36** transformar Isso numa comunicação que
+- **31:44.24** atrai os clientes certos e transforma a
+- **31:46.80** audiência em dinheiro tá não é um
+- **31:50.28** eventinho
+- **31:51.52** motivacional não é um eventinho
+- **31:54.48** Experience tá não é um EV
+- **31:59.68** é um evento de implementação é uma
+- **32:02.44** imersão presencial de conteúdo para quem
+- **32:05.36** quer sair de lá aplicando para quem quer
+- **32:08.56** sair de lá aplicando implementando e
+- **32:10.56** tendo resultado então você que tá no
+- **32:12.44** Instagram digita ingresso você que tá no
+- **32:14.84** YouTube clica no link da minha Bio e vem
+- **32:17.72** só
+- **32:19.76** vem
+- **32:22.12** beleza olha Carolina me perguntou me
+- **32:25.64** pergun tem só parp nessa Live na verdade
+- **32:30.12** Carolina Teoricamente tem 90
+- **32:31.96** participantes tá nós temos 60 pessoas no
+- **32:34.28** Instagram e e 30 pessoas no YouTube aí
+- **32:37.88** você fala assim ué Davi mas mesmo assim
+- **32:39.60** é pouca gente é pouca gente pô só que o
+- **32:41.84** meu evento o meu evento ele vai sempre
+- **32:44.64** ter pouca gente o meu minha Live vai
+- **32:47.20** sempre ter pouca gente você fala por que
+- **32:49.12** vai ter pouca gente se você é tão bom
+- **32:50.76** assim é porque eu não sei se Vocês
+- **32:52.48** entenderam mas eu não tô prometendo que
+- **32:54.00** você vai ter uma renda extra fácil e
+- **32:55.68** rápido então o tipo de pessoa pessoa que
+- **32:58.16** me segue é um tipo de pessoa com um
+- **32:59.36** nível intelectual e um nível de vontade
+- **33:02.32** na vida muito maior eles são minoria
+- **33:05.04** vocês são minoria entendeu Essa é a
+- **33:07.36** verdade então assim vocês T que se
+- **33:09.64** assumir como minoria e entender e
+- **33:12.00** desculpa Carolina mas se você quer fazer
+- **33:13.96** uma live você quer participar de uma
+- **33:16.36** live
+- **33:17.08** e com milhões de pessoas eu acho melhor
+- **33:20.36** você ir pra Live de um Coach
+- **33:21.92** motivacional entendeu porque aí ele vai
+- **33:24.16** tá te falando um monte de coisa Ampla e
+- **33:26.88** aberta e E aí Possivelmente vai ter tipo
+- **33:30.44** 600 pessoas 800 pessoas 1000 pessoas lá
+- **33:34.36** aqui é difícil entendeu porque eu só
+- **33:37.44** teria essa quantidade de gente fácil
+- **33:39.36** assim se eu tivesse massificando muito a
+- **33:41.56** minha comunicação mas desculpa não tem a
+- **33:43.60** ver comigo entendeu então para mim Eu
+- **33:45.68** prefiro falar coisas realmente práticas
+- **33:48.44** realmente Profundas e realmente dão um
+- **33:50.24** resultado para poucas pessoas do que ter
+- **33:52.80** uma multidão de Perdidos aqui que vão
+- **33:54.72** perguntar como é que eu faço para fazer
+- **33:56.36** uma renda extra esse mês não é meu
+- **33:58.08** público entendeu os líderes de movimento
+- **34:00.12** são minoria os idealistas são minoria e
+- **34:03.00** eu prefiro falar pra minoria né eu eu
+- **34:05.32** sou até elitista em certo nível tá bom o
+- **34:08.16** meu conteúdo ele é um conteúdo elitista
+- **34:10.12** beleza eu sou elitista eu falo para uma
+- **34:12.76** elite uma elite intelectual uma elite de
+- **34:15.48** vontade uma elite de coragem vocês são
+- **34:17.56** essas pessoas vocês são pessoas que
+- **34:19.72** botam a Cara vocês são pessoas que
+- **34:23.36** entendem coisas
+- **34:25.68** diferentes entende vocês T pessoas que
+- **34:28.92** que vocês são pessoas que querem coisas
+- **34:31.68** diferentes a maioria não quer liderar a
+- **34:33.92** maioria quer fazer parte da massa a
+- **34:36.44** maioria quer assistir Big Brother a
+- **34:38.72** maioria quer ganhar um dinheirinho Extra
+- **34:41.72** a maioria quer quer fazer uma quer fazer
+- **34:43.84** um fazer um funil Zinho se eu falo
+- **34:46.56** liderar movimento ser Idealista ter uma
+- **34:48.76** empresa com propósito construir um
+- **34:50.80** império um negócio de verdade que
+- **34:52.44** realmente ajuda as pessoas cara tipo é
+- **34:54.92** muito pouca gente que realmente se
+- **34:56.36** importa com isso os bons são minoria tá
+- **34:59.32** eu não acredito que os bons sejam a
+- **35:00.96** maioria eu eu vejo um mundo onde os bons
+- **35:03.52** podem se tornar a maioria mas hoje eles
+- **35:05.88** não são Hoje os bons são a minoria só
+- **35:09.28** que eu acredito e eu trabalho para que
+- **35:10.92** essa minoria tenha muito mais voz que a
+- **35:12.72** maioria e essa é a minha proposta para
+- **35:15.12** vocês aqui na live diária tá o que eu
+- **35:17.12** quero é dar voz a uma minoria dar voz ao
+- **35:20.12** 1% D voz é o tipo de pessoa que
+- **35:23.16** realmente entendeu que a função do
+- **35:25.04** próprio negócio é gerar valor pro mundo
+- **35:28.24** a função do próprio negócio é construir
+- **35:29.96** uma coisa sólida é liderar uma
+- **35:31.76** comunidade é construir algo sólido de
+- **35:34.00** fato que realmente ajude as pessoas que
+- **35:36.64** com evidência Gere transformação e com
+- **35:39.88** evidência seja sustentável e previsível
+- **35:41.88** entendeu eu não tô falando para quem que
+- **35:43.80** é um funil para fazer dinheiro rápido
+- **35:45.48** Beleza se você quer fazer um funil para
+- **35:48.20** fazer dinheiro rápido o cara tem jeito
+- **35:49.76** mais fácil não é criando movimento
+- **35:51.64** criando movimento não é a forma mais
+- **35:53.20** fácil de fazer dinheiro na internet é a
+- **35:55.16** forma mais sustentável é a forma com
+- **35:57.24** mais longo prazo é a forma que com mais
+- **35:59.68** previsibilidade é a forma que te torna
+- **36:01.88** referência Beleza então assim para fazer
+- **36:04.52** grana rápido tem outros milhões de
+- **36:06.64** métodos beleza melhores dos do que os
+- **36:09.56** meus beleza bem melhores do que os meus
+- **36:12.44** eu não tô falando sobre não tô falando
+- **36:14.44** sobre método para gerar receita rápida
+- **36:17.56** tô falando sobre como você vira
+- **36:19.08** referência no seu mercado falando como
+- **36:21.28** você vai ser o número um do do seu
+- **36:23.36** segmento F disso beleza F disso
+- **36:29.08** tá
+- **36:32.00** bom não um
+- **36:34.84** Castelinho não não castelinho de areia
+- **36:38.64** beleza aí olha só se você quiser
+- **36:40.84** aprender comigo isso só você digitar
+- **36:43.00** ingresso aqui e estar comigo nos dias 7
+- **36:45.84** e 8 dezembro no e summit inclusive vai
+- **36:49.16** ter uma oferta especial de black friday
+- **36:51.16** tá depois de amanhã a gente vai fazer
+- **36:53.60** uma oferta especial de black friday
+- **36:55.28** então digita ingresso aí para você poder
+- **36:57.84** também comprar o teu ingresso com essa
+- **36:59.84** oferta especial The Black Friday beleza
+- **37:01.96** só digitar ingresso aqui dias 7 e 8 de
+- **37:04.64** dezembro aqui em Florianópolis na ilha
+- **37:06.68** da magia ó o Dr Frederico Correia falou
+- **37:10.28** que vai estar com a gente é isso aí
+- **37:12.04** Frederico tamo junto mano vai ser um
+- **37:14.28** prazer ter você onde em Floripa no
+- **37:16.28** centro de Floripa mano compra teu
+- **37:17.60** ingresso depois meu time entrega toda a
+- **37:19.68** logística para você beleza gente tamo
+- **37:22.40** junto beijo para vocês amanhã estamos ao
+- **37:25.60** vivo novamente para mais uma uma live
+- **37:27.96** obviamente ao vivo mais uma live
+- **37:29.56** obviamente diária obviamente no mesmo
+- **37:32.28** horário meio-dia a gente tá aqui ao vivo
+- **37:35.12** de novo com mais um conteúdo muito [ __ ]
+- **37:38.32** para fazer de vocês a minoria que tem a
+- **37:41.52** maior parte do resultado no digital
+- **37:43.24** porque isso é o que eu quero fazer isso
+- **37:45.44** é o que eu quero formar Eu quero formar
+- **37:47.08** o 1% que tem 99% do resultado beleza
+- **37:52.24** beijo para vocês estamos junto até
+- **37:53.60** amanhã
+<!-- TRANSCRIPT-END -->

@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-19360ffbb0f71d19560b
+name: signup-conversao
 description: "Otimizar cadastro, aplicação e ativação inicial. Use em Conversão / Funis."
 metadata:
   departamento: conversao
   especialista: peep-laja
   skill-id: CNV-FUN-03
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # signup
 
 ## Especialista e contexto

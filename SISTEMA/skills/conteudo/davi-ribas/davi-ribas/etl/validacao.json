@@ -1,0 +1,202 @@
+{
+  "status": "passed",
+  "source_records": 290,
+  "raw_files": 1547,
+  "byte_identical_copies": 1255,
+  "sanitized_snapshots": 292,
+  "qa_notes": 36,
+  "qa_questions": 315,
+  "qa_body_words": 42404,
+  "qa_source_notes": 144,
+  "qa_source_questions": 389,
+  "qa_distinct_audiovisual_sources": 52,
+  "youtube_time_links_checked": 534,
+  "wikilinks_checked": 3772,
+  "notes_with_schema": 500,
+  "raw_hashes_verified": true,
+  "per_note": [
+    {
+      "path": "Q&A/grande-ideal.md",
+      "questions": 8,
+      "words": 1135
+    },
+    {
+      "path": "Q&A/funil-cnp.md",
+      "questions": 10,
+      "words": 1258
+    },
+    {
+      "path": "Q&A/marca-e-diferenciacao.md",
+      "questions": 10,
+      "words": 1259
+    },
+    {
+      "path": "Q&A/inimigo-em-comum.md",
+      "questions": 8,
+      "words": 1122
+    },
+    {
+      "path": "Q&A/comunidade-engajada.md",
+      "questions": 8,
+      "words": 1105
+    },
+    {
+      "path": "Q&A/identidade-e-pertencimento.md",
+      "questions": 8,
+      "words": 1105
+    },
+    {
+      "path": "Q&A/retencao-e-ltv.md",
+      "questions": 8,
+      "words": 1064
+    },
+    {
+      "path": "Q&A/estudos-de-caso.md",
+      "questions": 8,
+      "words": 1129
+    },
+    {
+      "path": "Q&A/construcao-de-clone-digital.md",
+      "questions": 8,
+      "words": 1229
+    },
+    {
+      "path": "Q&A/mito-rito-doutrina.md",
+      "questions": 8,
+      "words": 1117
+    },
+    {
+      "path": "Q&A/cultura-brasileira-e-identidade.md",
+      "questions": 8,
+      "words": 1106
+    },
+    {
+      "path": "Q&A/planejamento-editorial.md",
+      "questions": 10,
+      "words": 1261
+    },
+    {
+      "path": "Q&A/comunicacao-e-retorica.md",
+      "questions": 10,
+      "words": 1245
+    },
+    {
+      "path": "Q&A/repertorio-e-criatividade.md",
+      "questions": 10,
+      "words": 1253
+    },
+    {
+      "path": "Q&A/vendas-e-confianca.md",
+      "questions": 8,
+      "words": 1058
+    },
+    {
+      "path": "Q&A/ia-e-soberania-cognitiva.md",
+      "questions": 8,
+      "words": 1137
+    },
+    {
+      "path": "Q&A/memoria-rag-e-avaliacao.md",
+      "questions": 8,
+      "words": 1221
+    },
+    {
+      "path": "Q&A/bolhas-e-algoritmos.md",
+      "questions": 8,
+      "words": 1083
+    },
+    {
+      "path": "Q&A/ecossistema-de-produtos.md",
+      "questions": 8,
+      "words": 1072
+    },
+    {
+      "path": "Q&A/historia-de-origem.md",
+      "questions": 8,
+      "words": 1127
+    },
+    {
+      "path": "Q&A/marketing-ideologico.md",
+      "questions": 9,
+      "words": 1278
+    },
+    {
+      "path": "Q&A/clientes-e-publico.md",
+      "questions": 8,
+      "words": 1077
+    },
+    {
+      "path": "Q&A/funis-de-doutrinacao.md",
+      "questions": 10,
+      "words": 1248
+    },
+    {
+      "path": "Q&A/doutrina-e-crencas.md",
+      "questions": 8,
+      "words": 1128
+    },
+    {
+      "path": "Q&A/conteudo-de-captacao-e-conversao.md",
+      "questions": 10,
+      "words": 1244
+    },
+    {
+      "path": "Q&A/autoralidade-e-autenticidade.md",
+      "questions": 10,
+      "words": 1235
+    },
+    {
+      "path": "Q&A/criacao-de-movimento.md",
+      "questions": 8,
+      "words": 1181
+    },
+    {
+      "path": "Q&A/evolucao-e-contradicoes-do-metodo.md",
+      "questions": 8,
+      "words": 1140
+    },
+    {
+      "path": "Q&A/narrativa-e-storytelling.md",
+      "questions": 10,
+      "words": 1286
+    },
+    {
+      "path": "Q&A/posicionamento.md",
+      "questions": 10,
+      "words": 1257
+    },
+    {
+      "path": "Q&A/atencao-e-viralizacao.md",
+      "questions": 10,
+      "words": 1264
+    },
+    {
+      "path": "Q&A/lideranca.md",
+      "questions": 9,
+      "words": 1283
+    },
+    {
+      "path": "Q&A/ofertas-e-monetizacao.md",
+      "questions": 8,
+      "words": 1073
+    },
+    {
+      "path": "Q&A/arquetipos-e-personagem.md",
+      "questions": 10,
+      "words": 1231
+    },
+    {
+      "path": "Q&A/simbolos-e-linguagem.md",
+      "questions": 9,
+      "words": 1258
+    },
+    {
+      "path": "Q&A/jornada-do-heroi.md",
+      "questions": 8,
+      "words": 1135
+    }
+  ],
+  "errors": [],
+  "human_audio_review": false,
+  "person_fidelity_evaluation": false
+}

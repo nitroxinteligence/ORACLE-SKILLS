@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-f3279bf38af0dd4ce2cb
+name: project-status-report
 description: "Comunicar RAG, marcos, riscos, decisões e orçamento. Use em Entrega / Projetos."
 metadata:
   departamento: entrega
   especialista: ricardo-vargas
   skill-id: ENT-PRJ-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # project-status-report
 
 ## Especialista e contexto

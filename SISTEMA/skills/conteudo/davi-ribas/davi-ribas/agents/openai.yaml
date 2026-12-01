@@ -1,0 +1,6 @@
+interface:
+  display_name: "Davi Ribas"
+  short_description: "Conteúdo e movimentos com o acervo do Obsidian"
+  default_prompt: "Use $davi-ribas para consultar o Obsidian e aplicar os princípios documentados de Davi Ribas ao meu pedido."
+policy:
+  allow_implicit_invocation: true

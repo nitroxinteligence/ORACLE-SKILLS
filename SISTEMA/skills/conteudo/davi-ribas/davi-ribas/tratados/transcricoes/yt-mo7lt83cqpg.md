@@ -1,0 +1,1164 @@
+---
+id: "dr-tratados-transcricoes-yt-mo7lt83cqpg"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Mo7Lt83cQpg.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=Mo7Lt83cQpg"
+source_path: "brutos/davi/youtube_native/Mo7Lt83cQpg.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "09d9482dc4af2f54f9c26798a05048c28638c397b60eaba378d3c68623b62d07"
+trust_status: "unreviewed"
+source_id: "yt:Mo7Lt83cQpg"
+source_date: "2024-11-15"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2890
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #36 Consultoria ao vivo
+
+Fonte: [Hora Idealista #36 Consultoria ao vivo](https://www.youtube.com/watch?v=Mo7Lt83cQpg). Publicação: 2024-11-15. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Mo7Lt83cQpg.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao|Atenção e viralização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.24** como é que vocês estão senhoras e
+- **00:01.84** senhores sejam muito bem-vindos a mais
+- **00:03.40** uma live obviamente ao vivo e obviamente
+- **00:06.00** diária aqui no nosso maravilhoso no
+- **00:08.80** nosso perfeito no nosso querido no nosso
+- **00:11.76** incrível canal do YouTube E aí deixa eu
+- **00:14.92** ver se eu já tô ao vivo aqui se vai
+- **00:17.40** aparecer que eu estou ao vivo aqui vai
+- **00:19.32** aparecer ou não vai aparecer que eu t ao
+- **00:20.84** vivo aqui para eu poder mandar o link
+- **00:22.68** pra galera como é que vocês estão tudo
+- **00:25.12** tranquilo com vocês gente tudo tranquil
+- **00:28.20** tudo tranquil
+- **00:30.32** tranquilis Hã tranquilis agora não é não
+- **00:33.80** é mais tranquilo é tranquil né minar
+- **00:38.64** tranquil E aí deixa eu mandar
+- **00:43.48** lá mandar no nosso canal do YouTube meu
+- **00:46.84** time vai disparar aqui também para todo
+- **00:50.84** mundo consultoria ao vivo
+- **00:54.16** respondendo a
+- **00:57.16** pergunta respondendo
+- **01:11.76** cai para dentro galera tamo junto
+- **01:14.60** pessoal vai entrar aí na Live meu time
+- **01:16.48** vai disparar também pessoal tá chegando
+- **01:18.92** hoje eu atrasei essa Live aqui no
+- **01:21.88** YouTube vou abrir no Instagram
+- **01:25.40** também como se destacar da concorrência
+- **01:38.40** beleza aí tô entrando ao vivo aqui
+- **01:41.40** também no Instagram pra gente fazer a
+- **01:43.40** nossa livezinha simultan E aí pessoal
+- **01:46.88** tudo bem Como é que vocês estão sejam
+- **01:50.84** muito bem-vindos a mais uma live
+- **01:52.32** obviamente ao vivo obviamente diária
+- **01:54.72** hoje a operação toda atrasou aqui a
+- **01:58.00** gente esse esquecemos de entrar ao
+- **02:01.40** vivo aí meu time tá disparando para todo
+- **02:04.96** mundo e aí como é que vocês estão gente
+- **02:07.56** tranquilo tranquilo noil como é que
+- **02:10.44** vocês estão beleza ó Vamos lá gente hoje
+- **02:12.92** eu quero falar sobre uma pergunta que eu
+- **02:14.40** recebi aqui a gente sempre roda lá no
+- **02:16.16** nosso canal fechado algumas perguntas
+- **02:19.40** pros nossos seguidores e eles dizem para
+- **02:21.76** mim coisas que eles querem
+- **02:26.72** aprender coisas que eles ainda não sabem
+- **02:29.24** coisas eles ainda não entenderam e a
+- **02:31.52** gente de fato ensina aqui nessas
+- **02:34.08** consultorias ao vivo e hoje eu recebi
+- **02:36.48** uma questão aqui cara muitíssimo
+- **02:38.60** interessante a questão da da dout Flávia
+- **02:41.20** né A D Flávia me perguntou o seguinte
+- **02:42.96** ela falou assim Davi cara tem vários
+- **02:45.56** outras pessoas que fazem o que eu faço
+- **02:47.60** na minha cidade tem várias outras
+- **02:49.12** pessoas que fazem o que eu faço na
+- **02:51.04** internet eu não sei como me destacar da
+- **02:53.08** concorrência e concorrência é uma
+- **02:56.08** situação concorrência é um tema que ele
+- **02:58.48** por um lado é desleal né com quem com
+- **03:01.80** quem com quem de fato tem concorrentes
+- **03:04.68** porque uma coisa natural de acontecer no
+- **03:07.08** mercado e uma coisa profundamente triste
+- **03:09.28** que acontece mas ela acontece não tem
+- **03:11.28** muito o que a gente fazer é que muitas
+- **03:13.52** vezes pessoas que são os melhores
+- **03:16.08** profissionais pessoas que são os
+- **03:17.92** melhores mentores que são os maiores
+- **03:20.24** especialistas que são as pessoas com
+- **03:22.24** maior conhecimento que entregam o melhor
+- **03:24.56** conteúdo que criam a com mais dedicação
+- **03:27.00** que tem os melhores produtos são menos
+- **03:30.16** reconhecidas T menos dinheiro acabam
+- **03:32.72** tendo menos faturamento acabam fazendo
+- **03:34.44** menos grana acabam crescendo menos isso
+- **03:37.08** acontece por um motivo muito
+- **03:39.24** contraditório muito contraintuitivo cara
+- **03:41.44** que normalmente as pessoas que são
+- **03:43.16** melhores no que fazem elas são mais
+- **03:45.76** preocupadas com a reputação delas do que
+- **03:48.16** as pessoas que são piores no que elas
+- **03:50.32** fazem muitas vezes o profissional pior a
+- **03:53.88** pessoa com produto pior o especialista
+- **03:56.80** pior ele tem uma certa soberba maior e
+- **04:00.88** por ele ter uma soberba maior ele acaba
+- **04:03.24** tendo muito menos medo de falar o que
+- **04:04.84** ele pensa ele acaba muito menos tendo
+- **04:07.04** muito menos medo de dar as próprias
+- **04:08.40** opiniões ele acaba tendo muito menos
+- **04:10.72** sabe pudor em se expressar em se
+- **04:13.08** posicionar em criar o próprio conteúdo
+- **04:14.72** ele faz as coisas muito mais não [ __ ]
+- **04:16.52** e se preocupa muito menos com a com a
+- **04:20.84** manutenção da própria reputação por isso
+- **04:22.76** ele acaba tendo muito mais resultado do
+- **04:24.36** que o cara que é muito melhor só que ele
+- **04:26.36** tem muito mais medo ele é muito melhor
+- **04:28.56** mas como ele é de verdade Ele tem muito
+- **04:30.52** mais a perder e por ele ter muito mais a
+- **04:33.60** perder ele acaba fazendo muito menos
+- **04:35.48** dinheiro e ele acaba tendo muito menos
+- **04:38.00** resultado e ele acaba falando com muito
+- **04:40.24** menos gente então acaba sendo uma [ __ ]
+- **04:43.64** de um paradoxo no final das contas
+- **04:45.40** porque a a dout Flávia né que é uma
+- **04:48.96** médica que produz conteúdo aqui
+- **04:50.72** perguntou para mim cara como é que eu
+- **04:52.20** faço para me destacar da concorrência e
+- **04:54.48** se destacar da concorrência Tem a ver
+- **04:57.04** com você compreender o que é
+- **04:58.76** concorrência
+- **05:00.32** vocês sabem o que é concorrência que que
+- **05:02.84** é concorrência para vocês escreve aí que
+- **05:05.60** que é concorrência pode escrever você
+- **05:07.12** que tá aqui no Instagram pode escrever
+- **05:08.92** você que tá aí no YouTube O que que é
+- **05:10.56** concorrência o que que para você
+- **05:11.92** significa esse conceito que
+- **05:13.24** provavelmente vocês T uma visão do que é
+- **05:17.04** concorrência diferente e
+- **05:19.76** ainda não madura o suficiente né
+- **05:23.48** concorrência não é quem vende o que você
+- **05:25.92** vende tá quem vende o que você vende não
+- **05:30.00** mente é concorrente e concorrência não é
+- **05:33.16** só quem vende o que você vende n
+- **05:35.76** concorrente é todo aqu concorrente é
+- **05:38.96** todo aquele que tem a atenção do seu
+- **05:43.04** cliente
+- **05:45.20** ideal Beleza então comecem a olhar por
+- **05:48.36** esse lado para de olhar com a cabeça de
+- **05:52.32** que concorrente é aquele que vende o que
+- **05:55.28** você vende de que concorrente é aquele
+- **05:59.76** mesmo serviço que você de que
+- **06:02.36** concorrente é aquele que tem um produto
+- **06:04.76** parecido um conteúdo parecido uma mesma
+- **06:08.12** promessa isso não é
+- **06:11.32** concorrente quer dizer isso é
+- **06:13.16** concorrente mas não é só
+- **06:15.16** isso concorrente é todo aquele que de
+- **06:19.52** qualquer forma chama atenção do seu
+- **06:22.76** cliente ideal então vamos fazer um
+- **06:25.32** exercício aqui para vocês entenderem um
+- **06:26.84** negócio que vai explodir a cabeça de
+- **06:28.20** vocês quem é o principal concorrente da
+- **06:30.80** Minalba quem é o principal concorrente
+- **06:33.12** da
+- **06:37.16** Minalba que é o principal concorrente da
+- **06:39.52** voz da São Lourenço que são marcas de
+- **06:42.28** água beleza que é o principal
+- **06:44.76** concorrente dessas
+- **06:46.24** marcas quem é o principal concorrente E
+- **06:49.36** se eu contar para vocês que o principal
+- **06:51.52** concorrente dessas marcas não é a outra
+- **06:54.96** marca de água o principal concorrente
+- **06:58.00** dessas marcas é a água da pia
+- **07:02.32** insir o maior concorrente da Minalba é
+- **07:05.12** água da
+- **07:08.12** pia o maior concorrente da Minalba é
+- **07:11.04** água da
+- **07:14.84** pia é água da da da Bica é a
+- **07:19.84** nascente não é a outra marca de água
+- **07:22.44** mineral porque o sujeito ele vai
+- **07:23.92** escolher ele tá com
+- **07:26.04** sede ele tá com
+- **07:28.52** sede ele quer tomar
+- **07:30.84** água ele vai tomar a primeira água que
+- **07:33.52** aparecer se a da pia for limpa por que
+- **07:35.28** que ele vai comprar a garrafa d'água
+- **07:36.60** quer dizer que que eu gosto de usar essa
+- **07:38.20** metáfora para explicar para vocês que
+- **07:41.00** refrigerante também é um concorrente o
+- **07:43.04** leite também é um concorrente o suco de
+- **07:45.76** laranja é um concorrente da Minalba
+- **07:50.96** entendeu o maior concorrente da Três
+- **07:53.72** Corações não é o café é o chá
+- **08:00.60** ou seja por que que eu tô falando isso
+- **08:02.88** para vocês abrirem a cabeça de vocês e
+- **08:05.20** pararem de pensar que o maior
+- **08:06.88** concorrente de vocês é o sujeito do lado
+- **08:10.64** você quer saber um concorrente muito
+- **08:12.12** grande seu vou contar um concorrente
+- **08:13.88** muito grande de todos vocês que vocês
+- **08:16.16** não estão prestando atenção mas que é um
+- **08:18.36** concorrente muito grande de todos vocês
+- **08:20.48** Enquanto vocês perdem tempo olhando pro
+- **08:22.36** amiguinho do lado pro médico do lado pro
+- **08:24.76** professor do lado sabe quem que é um
+- **08:27.08** [ __ ] de um de um de um concorrente teu a
+- **08:30.04** Virgínia sabe a Virgínia
+- **08:33.00** Fonseca que faz os videozinho lá
+- **08:35.76** mostrando a bunda e mostrando a filha e
+- **08:37.92** a esposa do do do filho do cantor
+- **08:41.36** sertanejo né do irmão do João Guilherme
+- **08:43.60** lá sei lá então era é uma concorrente de
+- **08:46.36** vocês Davi mas eu não sou influenciadora
+- **08:48.92** como a concorrente a Virgínia é a minha
+- **08:51.00** concorrente Ué o seu público pode estar
+- **08:53.72** assistindo o Story da Virginia e não o
+- **08:55.80** seu ele pode estar comprando a base da
+- **08:58.60** Virgin e não meu produto seu produto e o
+- **09:01.28** produto de qualquer um dos nós aí você
+- **09:02.72** fala não Davi mas o meu produto tem nada
+- **09:04.32** a ver com a base da Virgínia [ __ ] se
+- **09:06.52** o teu produto tem nada a ver com a base
+- **09:07.92** da Virgínia o cliente tem um dinheiro e
+- **09:10.36** ele vai gastar o dinheiro dele com
+- **09:11.64** alguma coisa se não for com você vai ser
+- **09:13.48** com outra coisa que não necessariamente
+- **09:16.44** tem a ver com o teu nicho então nichar
+- **09:19.16** concorrência não é uma coisa
+- **09:22.40** inteligente todo mundo que tem a atenção
+- **09:25.12** do seu cliente nos sonhos é seu
+- **09:26.80** concorrente
+- **09:30.76** todo mundo que tem a atenção do seu
+- **09:32.60** cliente dos sonhos é seu concorrente
+- **09:34.64** todo mundo qualquer pessoa qualquer
+- **09:38.12** empresa qualquer produto influenciador
+- **09:44.44** entretenimento que tenha a atenção do
+- **09:46.76** seu cliente ideal é seu concorrente e
+- **09:50.28** você precisa ser melhor em chamar a
+- **09:52.44** atenção das pessoas do que essa pessoa
+- **09:54.24** porque a atenção ela é moeda E se eu
+- **09:56.76** quero liderar o meu Mercado se eu quero
+- **09:59.80** líder do meu Mercado eu preciso entender
+- **10:02.92** que a liderança ela prevê deixar a
+- **10:05.04** concorrência para trás só que a
+- **10:06.60** concorrência não é o cara que presta o
+- **10:08.96** mesmo serviço que eu concorrente é todo
+- **10:10.96** aquele que tem a atenção do meu cliente
+- **10:13.44** ideal Beleza então quando vocês forem
+- **10:16.56** fazer mapeamento de concorrente coisa
+- **10:18.56** importante de fazer de fato é importante
+- **10:20.20** você saber você não vai pensar quem
+- **10:22.84** vende o que eu
+- **10:24.24** vendo quem presta o mesmo serviço que eu
+- **10:28.28** quem vende um produto parecido que
+- **10:31.08** eu não [ __ ] quem chama a atenção do
+- **10:35.36** meu cliente quem tem a atenção do meu
+- **10:38.72** cliente dos sonhos quem tem a atenção do
+- **10:41.20** meu cliente ideal todo mundo que tem a
+- **10:43.88** atenção do seu cliente ideal concorre
+- **10:45.48** com você todo mundo que tem atenção do
+- **10:47.96** seu cliente ideal concorre com você
+- **10:49.96** porque o tanto o dinheiro Quanto o tempo
+- **10:52.52** quanto a atenção do cliente eles são
+- **10:54.40** focais Ou seja a pessoa ela não consegue
+- **10:56.68** ao mesmo tempo comprar duas coisas ela
+- **10:59.44** não consegue ao mesmo tempo prestar
+- **11:00.84** atenção em duas coisas ela não consegue
+- **11:02.68** ao mesmo tempo gastar o tempo com as
+- **11:05.00** duas
+- **11:06.84** coisas então naturalmente naturalmente
+- **11:10.44** todo aquele que tem a atenção do meu
+- **11:12.12** cliente ideal é meu concorrente partindo
+- **11:14.28** desse princípio a gente começa ter uma
+- **11:15.64** visão muito maior uma visão muito mais
+- **11:17.76** Ampla de como se destacar da
+- **11:20.08** concorrência correto muda né muda a
+- **11:22.24** cabeça muda a nossa cabeça sobre como se
+- **11:25.04** destacar da concorrência quando eu
+- **11:28.12** coloco na cabeça o que de fato é
+- **11:30.64** concorrência que que de fato é
+- **11:32.52** concorrência concorrência é um trade de
+- **11:35.44** atenção é todo mundo que tem atenção no
+- **11:37.12** teu cliente ideal aí partindo desse
+- **11:39.28** pressuposto o que que eu tenho que
+- **11:40.48** entender que eu preciso ser capaz de
+- **11:44.88** chamar mais atenção por um lado mas mais
+- **11:48.76** importante do que chamar mais atenção e
+- **11:51.28** chamar mais atenção não é o mais
+- **11:52.64** importante você não tem que chamar mais
+- **11:55.04** atenção da
+- **11:56.40** Virgínia você tem que ter mais poder de
+- **11:58.56** conversão
+- **11:59.96** e mais poder de retenção Então quem
+- **12:02.56** ganha o jogo do digital é quem tem o
+- **12:04.48** poder de retenção quem ganha o jogo do
+- **12:06.64** digital é quem tem capacidade de comando
+- **12:09.20** e capacidade de retenção anota essas
+- **12:11.04** duas coisas retenção e comando que que é
+- **12:14.16** retenção é a capacidade de manter a
+- **12:15.92** atenção das pessoas com você quanto
+- **12:17.84** melhor você é em manter a atenção das
+- **12:20.44** pessoas com você melhor você vai ser de
+- **12:22.88** converter no final e próxima coisa
+- **12:25.64** comando capacidade de CTA capacidade de
+- **12:28.80** fazer um comando um Call Action e a sua
+- **12:30.80** audiência seguir Essas são as únicas
+- **12:34.24** duas verdadeiras métricas de
+- **12:36.84** engajamento atenção pro que eu tô
+- **12:39.08** falando essas são as duas únicas e
+- **12:42.68** verdadeiras métricas de engajamento like
+- **12:46.16** não é engajamento verdadeiro é métrica
+- **12:48.16** de
+- **12:49.52** vaidade comentário não é engajamento
+- **12:52.16** verdadeiro é métrica de
+- **12:55.08** vaidade compartilhamento até pode ser um
+- **12:57.96** pouquinho mesmo assim vaidade viu
+- **13:00.40** vaidade o que importa de verdade são
+- **13:02.72** duas coisas é tempo de tela e capacidade
+- **13:05.32** de
+- **13:06.16** comando tempo de tela e capacidade de
+- **13:09.28** comando Então você precisa se destacar
+- **13:12.80** da concorrência como primeiro aumentando
+- **13:15.56** o seu tempo de
+- **13:17.68** tela aumentando o seu tempo de tela
+- **13:20.56** aumentando o tempo que as pessoas ficam
+- **13:22.60** com você por que que eu faço Live todo
+- **13:25.16** dia por que que eu faço Live todo dia eu
+- **13:27.88** faço essa [ __ ] de Tod todos os dias
+- **13:29.88** entrar aqui e fazer uma live
+- **13:31.64** Independente de quantas pessoas T eu
+- **13:34.00** tava eu fazia Live no Instagram todo dia
+- **13:36.12** batia quase 400 pessoas aqui fiquei um
+- **13:38.08** tempão sem fazer daqui a pouco tem 400
+- **13:40.08** de novo mas não importa quantas pessoas
+- **13:41.52** tem aqui me assistindo cada uma dessas
+- **13:44.04** pessoas que estão aqui que são vocês são
+- **13:46.28** pessoas que eu quero servir que eu quero
+- **13:47.68** entregar
+- **13:48.84** conteúdo só que só que o que importa de
+- **13:53.80** verdade não é quantas pessoas TM mas das
+- **13:56.48** que passam quantas ficam do início ao
+- **13:58.16** fim
+- **14:00.28** Então por que que eu faço Live todo dia
+- **14:01.88** porque o meu tempo de tela vai ser
+- **14:04.24** maior eu tenho que ter um tempo de tela
+- **14:06.68** maior do que dos influenciadores que
+- **14:08.16** vocês segu eu tenho que ter um tempo de
+- **14:10.24** tela maior do que os das marcas que
+- **14:12.16** vocês seguem das páginas de meme que
+- **14:14.32** vocês seguem você tem noção de que a
+- **14:16.36** minha batalha é que vocês fiquem mais
+- **14:18.44** tempo me assistindo do que vend nas
+- **14:19.96** páginas de meme que vocês seguem a pág
+- **14:23.28** de fofoca teus amigos pessoais os
+- **14:27.48** influenciadores todo mundo
+- **14:29.56** todo mundo e você também se você quer se
+- **14:32.24** destacar e ser referência no seu mercado
+- **14:34.08** você precisa ter mais tempo de tela como
+- **14:36.44** é que você tem mais tempo de tela
+- **14:38.08** ocupando espaço na mente do
+- **14:40.36** cliente ocupando espaço na mente do seu
+- **14:43.28** cliente então você tem que aprender a
+- **14:45.16** pensar com a cabeça do da sua
+- **14:47.52** comunidade aprende a pensar com a cabeça
+- **14:50.20** da sua tribo como é que eu penso com a
+- **14:52.80** cabeça da minha tribo Davi como é que
+- **14:54.16** isso é possível se coloca no lugar da
+- **14:56.12** pessoa faz um exercício de empatia
+- **14:59.72** faz esse exercício de empatia se colocar
+- **15:02.96** no lugar da sua tribo e pensar cara
+- **15:07.00** quando esse cara não tá me assistindo
+- **15:08.36** ele tá assistindo
+- **15:09.96** quem e é fácil porque a sua tribo ele é
+- **15:12.96** um espelho do líder né a tribo é um
+- **15:14.88** espelho do líder então naturalmente as
+- **15:17.08** pessoas elas têm um comportamento
+- **15:18.52** parecido com o seu comportamento em
+- **15:19.96** algum nível Afinal essas pessoas foram
+- **15:22.12** atraídas pela sua comunicação em algum
+- **15:24.00** nível elas são ou querem ser aquilo que
+- **15:26.44** você é então elas ou vam ter o teu
+- **15:28.36** comportamento atual ou vão ter o
+- **15:30.12** comportamento que você tinha no
+- **15:32.72** passado porque naturalmente é muito
+- **15:34.80** fácil que a sua tribo seja o cliente
+- **15:36.48** ainda não transformado então o
+- **15:38.16** comportamento ele é semelhante tem
+- **15:40.52** semelhança tem compatibilidade você
+- **15:43.00** nunca vai conseguir atrair um cliente
+- **15:44.44** que não é compatível você nunca vai
+- **15:47.04** conseguir atrair uma audiência que não é
+- **15:48.76** compatível como tem compatibilidade
+- **15:51.44** ideológica e de comportamento
+- **15:54.76** naturalmente naturalmente naturalmente
+- **15:57.16** naturalmente O que que você consegue
+- **15:58.40** fazer você consegue fazer o exercício de
+- **16:01.40** empatia de pensar com a cabeça do seu
+- **16:04.20** cliente pensar com a cabeça de quem tá
+- **16:06.72** do outro lado e quando eu penso com a
+- **16:08.60** cabeça de quem tá do outro lado Eu me
+- **16:10.44** faço a seguinte pergunta se a minha
+- **16:15.52** audiência não está me
+- **16:17.96** assistindo ela tá assistindo
+- **16:21.00** quem se as pessoas não estão me dando
+- **16:24.36** tempo de tela elas estão dando tempo de
+- **16:27.28** tela para quem
+- **16:30.56** cito os nomes e talvez você perceba que
+- **16:33.12** a maior parte não são pessoas que vendem
+- **16:35.24** o que você
+- **16:37.28** vende a maior parte disparada não são
+- **16:40.88** pessoas que vendem o que você vende E aí
+- **16:43.64** lá vai é por isso que a sua comunicação
+- **16:45.48** não pode ser utilitária é por isso que a
+- **16:47.92** sua comunicação não pode ser só focada
+- **16:49.60** no produto ou serviço e dizer que você
+- **16:51.60** tem uma proposta de valor ou uma
+- **16:53.36** promessa melhor do que a do teu
+- **16:54.64** concorrente porque o teu concorrente nem
+- **16:56.56** é quem vende a mesma coisa que você esse
+- **16:58.96** a menor das tuas ameaças a própria
+- **17:01.24** hotmart falou a própria hotmart tá que é
+- **17:04.52** a maior empresa do mercado digital falou
+- **17:06.52** que os clientes tendem a comprar de pelo
+- **17:11.40** menos quatro a cinco pessoas do mesmo
+- **17:13.52** nicho em um ano quatro a cinco pessoas
+- **17:17.12** do mesmo nicho em um ano você tá
+- **17:20.16** entendendo Ou seja a pessoa vai comprar
+- **17:22.80** de você e do teu concorrente que vende
+- **17:25.20** uma coisa parecida com você esse cara
+- **17:27.24** nem é tua maior ameaça tua maior ameaça
+- **17:29.76** é o influencer sua maior ameaça é a
+- **17:32.64** página de fofoca sua melhor tua maior
+- **17:35.24** ameaça é o tiktok sua maor amea é é a
+- **17:38.24** coisa que o seu cliente tá fazendo
+- **17:39.48** quando ele não tá prestando atenção em
+- **17:41.04** você e é dessa coisa que você tem que
+- **17:42.96** tirar ele e aí quando você entende que
+- **17:45.96** se tornar referência e construir
+- **17:47.64** audiência é muito mais sobre aprender a
+- **17:49.68** modular rotina da sua audiência do que
+- **17:52.24** sobre ter uma proposta de valor melhor
+- **17:54.96** do que a do teu concorrente
+- **17:57.84** acabou teu jogo muda completamente teu
+- **18:01.04** jogo muda completamente porque você
+- **18:02.44** entende a regra do jogo Então a regra do
+- **18:04.24** jogo é eu não preciso ter uma proposta
+- **18:06.60** valor melhor do que a do meu
+- **18:10.16** concorrente e podem ter várias pessoas
+- **18:13.60** no meu mercado que vendem exatamente a
+- **18:16.08** mesma coisa que eu vendo esse cara não é
+- **18:17.88** minha maior ameaça a maior ameaça é onde
+- **18:21.56** esse cara ocupa o espaço mental
+- **18:24.88** comportamental e moral dele que são os
+- **18:27.60** três espaços que você tem que que domar
+- **18:30.44** se você quer ser referência no seu
+- **18:31.88** mercado você quer liderar o seu mercado
+- **18:33.32** São essas três coisas que você tem que
+- **18:34.76** ter você tem que dominar o espaço mental
+- **18:37.40** da audiência o espaço comportamental da
+- **18:39.84** audiência e o espaço moral da
+- **18:42.52** audiência espaço mental da audiência
+- **18:45.16** espaço comportamental da audiência e
+- **18:47.16** espaço moral da audiência anota aí
+- **18:49.36** beleza Anota aí são esses três espaços
+- **18:53.12** mental comportamental e
+- **18:56.88** moral ou seja como as pessoas pensam
+- **18:59.88** como elas se comportam e a noção delas
+- **19:01.88** de certo e
+- **19:04.32** errado percebe Então esquece o seu nicho
+- **19:09.28** para de pensar que os seus concorrentes
+- **19:11.24** são pessoas do seu nicho e e mapeia na
+- **19:14.96** tua cabeça todo mundo que ocupa o espaço
+- **19:17.64** mental o comportamental ou moral da sua
+- **19:22.92** audiência cara pega isso aqui que eu tô
+- **19:25.04** falando isso aqui vale mais que muita
+- **19:26.76** mentoria de 30.000 desse mercado digit
+- **19:28.76** tal cara presta atenção no que eu tô
+- **19:30.88** dizendo gente presta atenção no que eu
+- **19:33.20** estou dizendo isso que eu estou dizendo
+- **19:34.60** agora vale mais do que muita mentoria de
+- **19:37.40** R 30.000 vocês vivem pagando aí do
+- **19:39.24** mercado digital cara presta atenção
+- **19:40.92** nessa
+- **19:42.32** [ __ ] eu não tenho que meu preocupar com
+- **19:45.64** os concorrentes do meu nicho eles não
+- **19:47.60** são a melhor ameaça eles não são quem me
+- **19:50.44** faz vender menos eles até me fazem
+- **19:52.68** vender mais que Davi se não faz o menor
+- **19:54.68** sentido anota o concorrente do mesmo
+- **19:57.76** nicho que você te faz vender mais porque
+- **20:00.40** ele eleva o nível de consciência para
+- **20:02.40** você vender e como ele só se posiciona
+- **20:05.20** como um professor ou como um vendedor e
+- **20:07.56** você se posiciona como um líder de
+- **20:09.80** movimento tu vai vender mais que ele
+- **20:11.80** porque a tua capacidade de emocionar e
+- **20:13.60** de conectar com a audiência vai ser
+- **20:14.96** maior Então esse cara tá elevando o
+- **20:16.96** nível de consciência da audiência para
+- **20:18.92** você Ele é teu aliado ele não é nem uma
+- **20:22.44** ameaça para você pelo contrário porque
+- **20:24.60** se você se posiciona como líder de
+- **20:26.04** movimento naturalmente se você sabe
+- **20:28.24** criar movimento Você já se posiciona no
+- **20:30.52** topo do mercado então os outros
+- **20:32.80** concorrentes que vendem a mesma coisa
+- **20:34.68** que você eles não vão ter um
+- **20:36.16** posicionamento de topo de pirâmide eles
+- **20:38.16** vão se posicionar de maneira utilitária
+- **20:40.16** eles vão se posicionar de maneira
+- **20:41.56** emocional Eles vão eles vão se
+- **20:44.80** posicionar de maneira genérica então
+- **20:46.84** naturalmente eles estão preparando o pão
+- **20:48.84** para tu comer é isso que eles estão
+- **20:50.76** fazendo eles estão te ajudando você
+- **20:52.48** deveria agradecer concorrente é quem
+- **20:55.36** ocupa o espaço mental o espaço
+- **20:57.88** comportamental mental ou o espaço moral
+- **21:00.00** da sua
+- **21:01.52** audiência todo mundo que ocupa o espaço
+- **21:04.44** mental o espaço comportamental ou espaço
+- **21:07.40** moral da sua audiência é seu
+- **21:10.48** concorrente e é esse espaço mental
+- **21:13.08** comportamental e moral que você tem que
+- **21:16.52** penetrar é esse espaço comportamental
+- **21:20.24** mental e moral que você tem que
+- **21:24.20** penetrar Então como virar líder de
+- **21:26.56** mercado para de se preocupar com os ente
+- **21:28.88** do seu nicho porque o seu nicho é você
+- **21:31.76** se posiciona como líder de
+- **21:34.00** movimento e começa a querer ocupar mais
+- **21:38.00** o espaço mental o espaço comportamental
+- **21:40.64** e o espaço moral da audiência de forma
+- **21:43.56** que a audiência passe o máximo de tempo
+- **21:45.48** que você puder sendo estimulada pela sua
+- **21:48.52** comunicação e prestando atenção em
+- **21:51.00** você perfeito Além disso você tem que
+- **21:54.56** começar a entrar no comportamental da
+- **21:57.24** audiência e aí que entra Live Style e é
+- **21:59.16** por isso que eu ensino o lifestyle
+- **22:00.84** correto de líder de movimento é o que a
+- **22:02.36** gente chama dentro da nossa metodologia
+- **22:03.68** de nrd que que é nrd é mito rito e
+- **22:06.72** doutrina E aí especificamente no mito é
+- **22:09.16** que mora o gold que que é que que é rito
+- **22:11.80** rito é as práticas do teu lifestyle que
+- **22:14.56** você compartilha com a audiência e faz
+- **22:16.68** ela viver o seu lifestyle junto com você
+- **22:18.84** porque aí você tá ocupando o espaço
+- **22:20.44** comportamental da audiência e quando
+- **22:22.24** você ocupa o espaço comportamental da
+- **22:23.88** audiência ela começa a agir se movendo
+- **22:25.96** nos dia a dia de acordo com a tua
+- **22:28.08** comunicação e a você penetra os hábitos
+- **22:30.36** das pessoas é por isso que a blogueira
+- **22:33.12** Fitness tem mais dinheiro que você mesmo
+- **22:36.48** sem ter metade da especialização Por que
+- **22:38.72** a Maira Card vende mais que muito
+- **22:41.08** nutricionista formado sendo que nem
+- **22:43.40** nutricionista ela é vocês já pararam
+- **22:46.76** para pensar nisso que aard vende mais
+- **22:49.04** que muito nutricionista formada tem um
+- **22:52.08** motivo para isso tem motivo PR vender
+- **22:55.28** mais que muito nutricionista é que ela
+- **22:58.48** penetrar o espaço comportamental da
+- **23:00.40** audiência porque a venda ela é um
+- **23:01.76** processo físico então eu tem que ser
+- **23:04.48** capaz de gerar transformações e mudanças
+- **23:07.20** físicas Na
+- **23:09.32** audiência e é por isso que ela vende
+- **23:11.64** mais sem ser nutricionista do que muito
+- **23:13.52** nutricionista É porque ela tem um tempo
+- **23:15.28** de tela maior e ela ocupa o espaço
+- **23:17.88** comportamental e moral da audiência ou
+- **23:19.88** seja ela faz as pessoas pensarem como
+- **23:22.56** ela ela faz as pessoas se comportarem
+- **23:25.04** como ela e insere as pessoas no
+- **23:26.60** lifestyle dela e ainda modula a noção
+- **23:29.80** das pessoas de certo e errado elas
+- **23:32.28** posiciona como líder de movimento muita
+- **23:34.16** gente critica Ah mas a Maira Card não é
+- **23:36.60** nutricionista mesão [ __ ] não importa
+- **23:39.96** o que importa é tem muito nutricionista
+- **23:41.96** que talvez ten um trabalho um produto
+- **23:43.36** muito melhor que o da Maia Card mas vai
+- **23:45.40** continuar vendendo muito menos porque tá
+- **23:47.12** posicionado como nutricionista e não
+- **23:48.88** como líder de
+- **23:50.36** movimento se preocupando com concorrente
+- **23:52.92** do mesmo mercado achando que o
+- **23:54.64** nutricionista da esquina é um
+- **23:55.96** concorrente não é não é é porque se você
+- **23:59.64** se posicionasse como líder de movimento
+- **24:01.52** quando você se posiciona como um líder
+- **24:03.64** de movimento você traz muito mais a sua
+- **24:06.40** autoralidade e a sua história para
+- **24:09.76** dentro da sua comunicação então
+- **24:11.56** naturalmente você se torna único cara é
+- **24:13.32** impossível alguém competir com líder de
+- **24:17.40** movimento é impossível alguém competir
+- **24:20.08** com o líder de movimento porque a
+- **24:21.60** comunicação dele é muito mais autoral
+- **24:23.08** ele tem muito mais personalidade ele
+- **24:24.72** traz muito mais a própria visão de mundo
+- **24:26.76** então você para de achar que o
+- **24:28.84** concorrente que presta o mesmo serviço
+- **24:30.68** que você é um inimigo é um é um
+- **24:32.76** concorrente né para de ver esse cara com
+- **24:35.20** uma ameaça e olha pras verdadeiras
+- **24:38.28** ameaças Vamos lá fazer um exercício
+- **24:41.92** prático aqui que a Live tá crescendo ó
+- **24:44.64** cara Vocês estão vendo que isso aqui que
+- **24:45.80** eu tô entregando vale mais do que muita
+- **24:48.44** mentoria de 30 pau do mercado tá muita
+- **24:52.04** mentoria de 30 40 pau de de high ticket
+- **24:55.24** do mercado aqui beleza e esse é o meu
+- **24:57.08** objetivo aqui sinceramente
+- **24:59.24** o meu objetivo muito sincero com vocês
+- **25:01.08** na minha Live diária é entregar para
+- **25:02.60** vocês o que muito mastermind não entrega
+- **25:04.52** de graça Tá bom então ó manda essa Live
+- **25:07.80** aqui para duas pessoas tá Compartilha
+- **25:10.52** essa Live que você tá assistindo com
+- **25:11.72** duas pessoas como uma forma de gratidão
+- **25:13.20** a conteúdo que eu tô entregando e agora
+- **25:15.80** lá vai e agora lá vai eu vou entregar o
+- **25:19.60** gold agora então Compartilha essa live
+- **25:21.52** com duas pessoas manda para essas duas
+- **25:23.32** pessoas e fala assim Davi vai entregar o
+- **25:26.36** gold eu vou entregar o Gold agora vai lá
+- **25:30.04** muita atenção at beber uma água muita
+- **25:32.88** atenção
+- **25:40.96** tá quais são os
+- **25:43.76** horários que você costuma produzir
+- **25:46.60** conteúdo escreve aqui num
+- **25:49.52** geral quais são os horários que você
+- **25:52.40** costuma produzir
+- **25:54.72** conteúdo quais são os horários que você
+- **25:57.04** mais aparece
+- **26:01.44** é de manhã é de tarde é de
+- **26:04.64** noite escuta isso aqui cara isso aqui é
+- **26:06.96** um Gold sobre concorrência tá quais são
+- **26:11.20** os horários escreve aí pessoal que tá no
+- **26:14.08** YouTube escreve no YouTube pessoal que
+- **26:15.48** tá no Instagram escreve no
+- **26:17.20** Instagram quais são os
+- **26:19.88** horários de manhã e à noite ó a Jéssica
+- **26:22.80** mandou aqui de manhã e à noite Jéssica
+- **26:25.76** lá vai a pergunta
+- **26:29.52** que que o teu cliente tá fazendo nessa
+- **26:35.20** hora que que o teu cliente tá fazendo
+- **26:37.80** nessa
+- **26:45.16** hora ó parte da manhã almoço 18 horas
+- **26:49.32** beleza que que o teu cliente tá fazendo
+- **26:51.04** nessa hora tenta se colocar [ __ ] faz o
+- **26:53.56** exercício de empatia com as pessoas que
+- **26:55.28** te seguem que que o seu cliente tá
+- **26:57.48** fazendo nessa nessa hora que outra
+- **27:00.08** atividade ele tá
+- **27:06.72** fazendo Tá aí teu
+- **27:12.16** concorrente se ele não tá te assistindo
+- **27:15.04** quem ele tá
+- **27:23.04** assistindo então a Jéssica mandou ele
+- **27:26.12** chegou à noite em casa chegou à noite em
+- **27:29.20** casa quando ele chegou à noite em casa
+- **27:31.12** ele foi lá e pegou o celular que que ele
+- **27:33.20** foi fazer no celular ele foi assistir
+- **27:35.52** aula nessa hora Jéssica não foi às 8
+- **27:38.56** horas da noite você acha mesmo que o teu
+- **27:41.60** cliente chegou e foi assistir a aula não
+- **27:46.76** foi Possivelmente ele foi scrollar na
+- **27:49.48** rede social ver a vida dos
+- **27:53.40** outros v a vida dos outros V página de
+- **27:57.08** meme V vídeo engraçado no YouTube
+- **28:00.56** assisti uma coisa interessante ou
+- **28:02.96** outra talvez ver
+- **28:05.40** Netflix tu já parou para pensar que o
+- **28:07.68** Netflix é o teu
+- **28:09.52** concorrente e que as histórias que você
+- **28:11.84** conta na rede social tão menos
+- **28:13.32** interessantes do que uma série da
+- **28:14.92** Netflix E você achando que era o
+- **28:17.32** dentista do bairro a lado mas teu
+- **28:20.84** cliente não tá na hora que ele te
+- **28:22.60** assistiria ele não está no dentista do
+- **28:25.96** bairro ao lado ele tá vendo Netflix
+- **28:29.20** ele tá no site de fofoca ele tá
+- **28:31.16** escolando no tiktok então eu não tenho
+- **28:33.56** que ser mais interessante que o meu
+- **28:35.08** concorrente que vende a mesma coisa que
+- **28:36.68** eu eu tenho que ser mais interessante
+- **28:38.56** que a
+- **28:41.20** Netflix eu tenho que ser mais
+- **28:43.24** interessante que a série que ele tá
+- **28:45.72** assistindo eu tenho que ser mais
+- **28:48.08** interessante do que a fofoca que ele tá
+- **28:50.48** lendo do que o livro que ele tá lendo do
+- **28:53.08** que a pessoa que ele tá conversando no
+- **28:54.68** WhatsApp
+- **28:58.40** se eu pego o meu cliente na hora do
+- **28:59.72** almoço e ele tá lá almoçando rolando no
+- **29:01.68** Instagram ele ele vai rolar no reals V
+- **29:03.84** besteira eu ten que ser mais
+- **29:05.16** interessante que a besteira que ele tá
+- **29:06.64** vendo eu tenho que chamar mais atenção
+- **29:08.84** do que a besteira que ele tá vendo e é
+- **29:10.64** por isso que não adianta você ficar
+- **29:11.92** dando aula no Instagram entendeu É por
+- **29:14.20** isso que não adianta você ficar dando
+- **29:15.56** aula no Instagram é por isso que não
+- **29:17.44** adianta você ficar entregando três dicas
+- **29:20.52** pare deixa eu te ensinar não sei o qu no
+- **29:23.28** conteúdo hiper
+- **29:24.76** denso é que vocês não param para pensar
+- **29:27.72** no comportamento do seu cliente do outro
+- **29:29.92** lado do outro lado esse sujeito está
+- **29:33.64** vendo merda no tiktok do outro lado esse
+- **29:36.64** je esse sujeito tá querendo perder tempo
+- **29:38.80** do outro lado esse cara tá conversando
+- **29:40.16** com amigo no WhatsApp tá comendo um
+- **29:41.96** negócio enquanto rola o feed e ver a
+- **29:43.64** vida dos outros ele não tá vendo uma
+- **29:46.32** aula ele não tá vendo uma aula então De
+- **29:49.44** que adianta você ir lá e tentar dar uma
+- **29:51.04** aula de que adianta você ir lá e
+- **29:52.52** oferecer o seu serviço esse cara também
+- **29:54.64** não tá procurando alguém para comprar
+- **29:56.92** isso cai por terra por exemplo aquela
+- **29:58.80** [ __ ] que esses gurus que esses gurus de
+- **30:01.92** Instagram ensinam de coloque no seu feed
+- **30:05.04** qual serviço você presta ninguém tá no
+- **30:08.44** Instagram procurando um serviço para
+- **30:11.92** comprar ninguém tá no Instagram
+- **30:14.20** procurando ai qual serviço eu vou
+- **30:16.36** comprar não cara o cara tá vendo [ __ ]
+- **30:19.48** [ __ ] a a a a a Vanessa casou com
+- **30:22.16** Júlio né Nossa você viu que querem
+- **30:25.20** acabar com a escala seis por um hã uma
+- **30:27.12** polêmica né [ __ ] a casou com primo
+- **30:30.72** rico ó Pablo candidatou a presidente é
+- **30:34.68** isso que ele tá fazendo ceta e olha a
+- **30:38.04** bund da virg barriga dela sequinha né
+- **30:40.60** homem se for homem pô que carro maneiro
+- **30:43.20** relógio Maneiro o me SA o que que é o
+- **30:45.44** meu explorar SA o me explorar meu
+- **30:48.08** explorar é com e
+- **30:50.08** Vinho qu não sabe eu fiz curso técnico
+- **30:53.40** de gastronomia né então eu eu gosto
+- **30:56.12** muito de cozinhar gosto muito de vinho
+- **30:59.68** então o que que eu faço eu paro e fico
+- **31:02.16** vendo vinho e comida [ __ ] para alguém
+- **31:05.00** me vender e me pegar nessa hora o cara
+- **31:06.80** tem que ser mais interessante do que o
+- **31:08.08** vinho que eu tô ouvindo tem que ser mais
+- **31:09.96** interessante do que do que a do que a
+- **31:11.84** foto de comida que eu tô vendo do que a
+- **31:14.48** o videozinho besta de receita que eu tô
+- **31:16.40** assistindo ele tem que ser mais
+- **31:17.40** interessante que
+- **31:18.48** isso porque esse é o seu real
+- **31:20.64** concorrente já que concorrente é todo
+- **31:22.84** aquele que chama a atenção do teu
+- **31:24.52** cliente ideal e que não é você faz
+- **31:26.84** sentido sim ou não manda a cabecinha
+- **31:28.48** explodindo aí vai manda a cabecinha
+- **31:30.84** explodindo aí se faz sentido manda a
+- **31:33.00** cabecinha explodindo aí se faz
+- **31:35.04** sentido Então essa é uma mentalidade que
+- **31:37.52** você precisa
+- **31:39.32** instalar essa é uma mentalidade que você
+- **31:42.44** precisa instalar
+- **31:44.68** rápido
+- **31:46.84** rápido porque é ela que muda o teu jogo
+- **31:49.36** e faz você se diferenciar muito de todos
+- **31:52.28** esses teus concorrentes bestin Porque
+- **31:54.20** deixa eu te contar um segredo sobre
+- **31:56.04** esses concorrentes bestin o Dentist
+- **31:58.88** Zinho da rua ao lado o Dentist ainho da
+- **32:01.44** rua ao lado tá achando que teu
+- **32:02.72** concorrente que o concorrente dele é
+- **32:05.28** você o Dentist Zinho da rua ao lado tá
+- **32:09.28** achando que o concorrente dele é você
+- **32:12.04** enquanto ele vai ficar vendo qual
+- **32:14.04** proposta de valor você traz E ai meu
+- **32:16.96** Deus será que o anúncio dele é melhor ou
+- **32:20.20** pior você
+- **32:22.08** não tu tá olhando pra Virgínia tá
+- **32:25.28** olhando que as grandes marcas estão
+- **32:26.92** fazendo você tá entendendo para quem
+- **32:28.56** cria comunidade engajada você tá olhando
+- **32:30.40** quem tá fazendo isso criando comunidade
+- **32:32.60** engajada Você tá entendendo que a real
+- **32:34.32** função da rede social é criar uma
+- **32:36.40** comunidade engajada e aí que que você
+- **32:38.80** faz você
+- **32:40.28** naturalmente bota todos os teus
+- **32:42.60** concorrentes que vendem a mesma coisa
+- **32:44.40** que você no chinelo porque enquanto eles
+- **32:47.04** estão preocupados em vender Você tá
+- **32:48.80** ocupado e preocupado en ó vamos lá
+- **32:51.52** enquanto eles estão preocupados em
+- **32:55.28** vender enquanto eles estão PR ocupados
+- **32:58.44** em
+- **32:59.16** vender Você está
+- **33:02.32** ocupado ocupando o espaço mental
+- **33:05.88** comportamental e moral da
+- **33:09.88** audiência vou repetir vou repetir que só
+- **33:13.80** essa [ __ ] vale R 30.000 tá de nada de
+- **33:17.36** nada Brasil de nada tá
+- **33:20.08** bom enquanto o teu concorrente que nem é
+- **33:25.20** concorrente Dentist Zinho da rua ao lado
+- **33:28.40** o expertiz que vende a mesma coisa que
+- **33:30.52** você o cara que tem um produto parecido
+- **33:33.28** está preocupado achando que você é o
+- **33:36.24** concorrente dele você Está
+- **33:39.64** ocupando o espaço mental o espaço
+- **33:43.64** comportamental e o espaço moral da
+- **33:46.36** audiência como um líder de movimento não
+- **33:50.16** como um vendedor de produto ou serviço E
+- **33:54.20** aí a audiência começa a ficar mais tempo
+- **33:56.08** que você porque você é mais interessante
+- **33:58.00** que a página de fofoca você tem que ser
+- **33:59.40** mais interessante que a página de
+- **34:01.16** fofoca teu Instagram tem que ser a
+- **34:03.36** página de
+- **34:04.28** fofoca e é por isso que a opinião é a
+- **34:07.12** melhor ferramenta de retenção que existe
+- **34:09.12** e é por isso que eu vou falar e vou
+- **34:10.56** repetir o que eu falei no começo da Live
+- **34:11.96** vocês tem que perder o medo de falar o
+- **34:13.84** que vocês pensam de mostrar a vida de
+- **34:15.48** vocês mostrar as Visões de vocês sobre
+- **34:17.52** as coisas e de dar opinião porque a
+- **34:20.36** opinião torna tua caixinha de pergunta a
+- **34:23.20** tua página de fofoca pessoal E aí as
+- **34:26.80** pessoas vão querer tá na tua página de
+- **34:28.92** fofoca e na tua novela pensa uma
+- **34:32.84** televisão [ __ ] tem jornal tem novela
+- **34:36.16** tem fofoca e tem conteúdo informação não
+- **34:39.56** tem é só tu ter isso no teu
+- **34:44.84** Stories tem jornal que informa tem
+- **34:49.20** novela que emociona que conta história
+- **34:52.44** tem página de fofoca firula e e e e e e
+- **34:55.96** e e e opinião
+- **34:58.84** e tem conteúdo denso Mas você alterna
+- **35:01.64** entre as coisas isso te deixa mais
+- **35:03.36** interessante que a
+- **35:05.00** Virgínia e por ser mais interessante que
+- **35:07.52** a Virgínia você começa a jogar outro
+- **35:09.32** jogo E aí nunca falta Cliente nunca
+- **35:11.48** falta paciente nunca falta atendimento
+- **35:13.36** nunca falta querendo gente colocando
+- **35:15.12** dinheiro no teu bolso porque audiência é
+- **35:18.00** igual a
+- **35:20.76** dinheiro escreve assim por favor escreve
+- **35:23.24** aí audiência é igual a dinheiro
+- **35:25.76** audiência é igual a dinheiro
+- **35:28.56** só que a audiência não tem a ver com
+- **35:29.80** número de seguidores tá a audiência não
+- **35:32.24** tem a ver com o número de seguidores a
+- **35:33.88** audiência tem a ver com capacidade de
+- **35:35.68** que de retenção e de comando então a
+- **35:38.96** audiência que você tem não tem a ver com
+- **35:40.48** quantos seguidores você tem a audiência
+- **35:42.96** que você tem tem a ver com a capacidade
+- **35:44.72** que você tem de ser mais interessante
+- **35:46.92** que as páginas de fofoca de [ __ ] da
+- **35:51.04** internet de trazer a atenção das pessoas
+- **35:54.68** de ocupar os espaços comportamental
+- **35:56.84** mental
+- **36:02.08** e de ter comando capacidade de converter
+- **36:04.84** essas pessoas em um CTA depois isso é o
+- **36:07.76** maior
+- **36:09.12** 8020 abre a mente né pensar assim vocês
+- **36:12.68** nunca mais vão ver quem vende a mesma
+- **36:14.16** coisa que vocês como
+- **36:15.92** concorrente seu concorrente é vou
+- **36:19.64** revisar tá para quem tá chegando agora
+- **36:22.56** quem vende a mesma coisa que você não é
+- **36:25.20** seu concorrente se o concorrente é todo
+- **36:29.12** mundo que ocupa o espaço mental
+- **36:32.24** comportamental ou moral e ou tá mental e
+- **36:36.56** ou comportamental e ou
+- **36:41.32** Moral Na hora que tu produz
+- **36:45.48** conteúdo Por exemplo agora você vê tinha
+- **36:48.76** 30 pessoas me assistindo aqui mais mais
+- **36:51.56** 30 40 ali no
+- **36:55.32** YouTube eu tô culpando agora tem que pô
+- **36:58.40** 70 beleza vamos chegar a 100 se se
+- **37:00.80** chegar a 100 pessoas eu entrego mais um
+- **37:02.56** Gold desse que eu não entregar hoje não
+- **37:04.08** mas se chegar a 100 pessoas eu eu
+- **37:05.72** entrego mais um Gold olha
+- **37:08.32** só eu tô ocupando o seu espaço mental
+- **37:11.48** agora e também o seu comportamental e
+- **37:14.32** com as minhas opiniões também o seu
+- **37:18.04** moral se tem menos pessoas na minha Live
+- **37:21.08** significa que eu tô ocupando o espaço
+- **37:23.40** mental comportamental e moral de menos
+- **37:25.72** pessoas só que essas pessoas não
+- **37:28.04** necessariamente estão lá assistindo a
+- **37:29.64** Live de um concorrente meu Vocês estão
+- **37:31.68** entendendo é isso que eu tô querendo
+- **37:32.76** mostrar para vocês quando a pessoa não
+- **37:36.04** tá na minha Live ela não tá assistindo a
+- **37:38.44** Live de um concorrente ela pode est em
+- **37:39.92** qualquer outro lugar
+- **37:41.72** cara ela pode estar em qualquer outro
+- **37:46.44** lugar você entendeu ela pode estar em
+- **37:49.24** qualquer outro lugar e esses todosos
+- **37:53.04** lugares são Meus concorrentes se tu
+- **37:55.92** tiver no banheiro
+- **37:58.40** entendeu dando um
+- **38:00.92** cagalhão sacou e lendo a revista de
+- **38:05.60** culinária
+- **38:07.20** mediterrânea essa [ __ ] dessa revista de
+- **38:10.08** culinária mediterrânea é minha
+- **38:11.80** concorrente eu estou sendo menos
+- **38:14.00** interessante que a revista de culinária
+- **38:18.60** mediterrânea entendeu Essa é a realidade
+- **38:20.92** Pô Essa é realidade Essa é a realidade
+- **38:23.52** se você tá almoçando com uma amiga ao
+- **38:26.40** invés de ver minha Live
+- **38:28.20** essa amiga que você tá almoçando tá mais
+- **38:30.48** interessante que eu ela é minha
+- **38:32.80** concorrente se você saiu daqui e foi pra
+- **38:36.04** Live da vendedora de não sei o que da
+- **38:37.92** [ __ ] que o pariu que tem nada a ver com
+- **38:39.40** criação de movimento nem marketing você
+- **38:41.64** pode sair daqui uma live de um padre
+- **38:43.48** sobre São Tomás ja Aquino Esse padre
+- **38:45.84** nesse momento é meu concorrente Essa é a
+- **38:48.44** cabeça que vocês tem que ter em relação
+- **38:49.84** à concorrência isso é cabeça de gente
+- **38:51.92** grande que entendeu a economia da
+- **38:54.92** atenção entendeu Essa é cabeça de gente
+- **38:58.20** grande Essa é a cabeça de gente grande
+- **39:00.68** que entendeu qual é o jogo do digital e
+- **39:03.32** é por isso que você não se torna
+- **39:04.60** referência no seu mercado é porque a sua
+- **39:06.76** cabeça ela tá assim ó pensando na
+- **39:09.08** concorrência você tá olhando para cá
+- **39:11.32** enquanto você deveria subir na cadeira e
+- **39:13.28** olhar pro horizonte maluco você devia
+- **39:16.52** subir na cadeira e olhar pro
+- **39:19.08** horizonte não pro concorrente que tá
+- **39:21.64** aqui na minha frente ele não é uma
+- **39:22.84** ameaça por quê vou repetir porque se eu
+- **39:26.12** me posiciono com como líder de movimento
+- **39:29.44** eu já tô no topo da pirâmide
+- **39:32.84** cara se eu me posiciono como líder de
+- **39:35.76** movimento eu já estou no topo da
+- **39:38.76** pirâmide são quatro níveis utilitário
+- **39:41.48** emocional identitário ideológico se eu
+- **39:44.12** tô no nível de cima que é o nível
+- **39:46.08** ideológico eu já estou no topo da
+- **39:48.48** pirâmide se eu me isso eu faço me
+- **39:50.56** posicionando como líder de movimento
+- **39:52.32** Beleza então se eu me posiciono como
+- **39:54.36** líder de movimento eu já atingi o topo
+- **39:56.68** da pirâmide do no mercado Os Meus
+- **39:58.40** concorrentes que não se posicionam como
+- **40:00.32** movimento nem são
+- **40:02.52** ameaças Porque eles estão preparando o
+- **40:05.60** pão para eu comer eles estão amaciando a
+- **40:08.48** carne eles estão aumentando a curvatura
+- **40:11.04** de consciência do meu Lead para eu
+- **40:12.52** vender para ele depois então gratidão
+- **40:14.88** Esses caras são teus amigos concorrente
+- **40:17.04** é a [ __ ] da Virgínia que tá mostrando a
+- **40:18.64** bunda e o teu cliente em vez de tá na
+- **40:20.00** tua Live tá lá da
+- **40:21.84** Virgínia concorrente é o Mc que lançou
+- **40:24.56** música nova e a [ __ ] do teu cliente foi
+- **40:26.16** ver a música nova do Mc concorrente da
+- **40:28.84** discussão da escala se por um tá todo
+- **40:31.04** mundo falando dessa merda e não vendo
+- **40:32.60** minha Live isso é concorrente isso é
+- **40:34.96** concorrente isso é concorrente sabe quem
+- **40:37.36** é meu concorrente o
+- **40:40.80** almoço o almoço é meu
+- **40:45.84** concorrente o almoço é meu
+- **40:50.28** concorrente Foi por isso inclusive que
+- **40:52.28** eu comecei a fazer a Live no YouTube e
+- **40:54.08** no Instagram vocês querem um Gold eu não
+- **40:55.60** ia soltar essa não mas vou falar foi por
+- **40:57.68** isso que eu comecei a fazer no YouTube e
+- **40:59.76** no
+- **41:01.24** Instagram porque tem pessoas que almoçam
+- **41:04.04** paradas e sentadas na sala ou em casa ou
+- **41:07.48** no escritório perto do computador essas
+- **41:10.88** preferem me assistir no YouTube meio-dia
+- **41:13.36** mas outras estão na rua Tão almoçando
+- **41:17.04** num restaurante tão andando é um momento
+- **41:20.52** de muita locomoção o almoço
+- **41:23.00** também então elas me assistem no
+- **41:26.72** Instagram
+- **41:32.04** então pera aí você tá dizendo que você
+- **41:34.56** teve que ocupar um espaço comportamental
+- **41:37.64** da minha vida que é o espaço do
+- **41:41.24** almoço claro que almoçar comigo todo dia
+- **41:43.92** é muito melhor hoje eu cobro R 10.000
+- **41:46.40** para um almoço vocês sabam dessa eu
+- **41:47.84** nunca contei essa história né mas hoje
+- **41:50.00** eu cobro 5.000 pelo café e 10.000 pelo
+- **41:52.60** almoço e o piot tá tem gente que compra
+- **41:54.88** é muito doido é muito doido
+- **41:57.96** mas tem gente que
+- **41:59.64** compra Mas será que esse público de
+- **42:01.96** consciência baixa compraria um produto
+- **42:03.72** nosso cara o que é consciência baixa eu
+- **42:06.04** me perco em meme eu fico vendo página de
+- **42:08.88** meme Sofia eu tenho a consciência baixa
+- **42:11.40** vai dizer que eu tenho a consciência
+- **42:12.64** baixa Olha sem nenhuma modéstia se tem
+- **42:15.20** alguém que tem uma consciência alta
+- **42:16.36** sobre muita coisa esse cara sou eu né Eu
+- **42:19.28** sou um público altamente qualificado eu
+- **42:21.04** tenho dinheiro eu tenho
+- **42:23.96** cérebro e eu compro rápido pago a vista
+- **42:27.76** eu sou um público extremamente
+- **42:28.96** qualificado e eu às vezes deixo de
+- **42:30.92** assistir uma live de lançamento de
+- **42:32.64** alguém vendo página de meme rindo de
+- **42:38.56** merda então assim superestimar a
+- **42:41.60** inteligência da tua audiência também não
+- **42:43.04** é uma coisa
+- **42:44.96** inteligên porque não é porque a pessoa
+- **42:47.04** tem um nível de consciência alto que ela
+- **42:48.68** não tem o direito de se
+- **42:50.60** divertir não é porque a pessoa tem um
+- **42:52.64** nível de consciência alto que ela vai
+- **42:54.00** passar o dia inteiro assim ó meu Deus eu
+- **42:56.48** vou agora ler vários livros e me
+- **42:59.40** preparar para a Live da da pessoa ali da
+- **43:02.44** da como é que o nome da menina e me
+- **43:04.56** preparar para a Live da Sofia não
+- **43:07.48** [ __ ] esse cara [ __ ] ele tá se
+- **43:09.32** divertindo Ele tá vivendo a vida dele
+- **43:10.84** ele tá lá feliz da vida
+- **43:14.92** pô aprende um negócio tá tá quase
+- **43:18.56** batendo 100 pessoas hein Tá quase
+- **43:21.28** batendo 100 pessoas se bater 100 eu vou
+- **43:23.92** entregar o gold no YouTube a meta é 50
+- **43:27.56** tá vamos dividir a meta no Instagram é
+- **43:30.08** 100 no YouTube é
+- **43:31.80** 50 Tá bom mas eu vou entregar para vocês
+- **43:34.76** dois Olha só atenção atenção atenção eu
+- **43:39.88** vou entregar [ __ ] [ __ ] bate 100
+- **43:42.56** pessoas aí mas eu já vou começar a
+- **43:45.24** entregar o Instagram não é um canal de
+- **43:50.28** vendas ele é uma rede
+- **43:53.00** social e a palavra social vem da
+- **43:58.60** disciplina da disciplina intelectual da
+- **44:04.28** sociologia atenção é uma rede
+- **44:08.76** social por ser uma rede social ela vem
+- **44:13.64** da disciplina intelectual da
+- **44:17.48** sociologia se eu olho para palavra
+- **44:22.72** sociologia sociu significa coletivo tá
+- **44:27.48** sociologia é formado por duas palavras
+- **44:30.76** do latim antigo ok a palavra sócio e a
+- **44:35.44** palavra Logos a palavra sócio significa
+- **44:42.16** coletivo a palavra Logos significa
+- **44:44.96** discurso Então lá vai Qual que é a
+- **44:47.00** função da rede social a função da rede
+- **44:48.96** social é criar um discurso coletivo
+- **44:51.28** entre uma comunidade e é por isso que os
+- **44:54.00** influenciadores bombam tanto é porque
+- **44:56.24** eles não estão aqui tentando te empurrar
+- **44:57.80** um produto ou te vender alguma coisa
+- **44:59.44** eles estão aqui criando uma conversa
+- **45:01.12** entre uma
+- **45:02.12** tribo Essa é a função do Instagram [ __ ]
+- **45:05.20** é criar uma conversa entre uma tribo
+- **45:07.88** então se você sai da ideia de que o
+- **45:10.04** Instagram serve para oferecer o seu
+- **45:12.04** produto ou serviço e você entra na ideia
+- **45:15.24** de que o objetivo aqui é você criar uma
+- **45:18.20** conversa entre uma
+- **45:20.52** tribo teu jogo muda porque aí você
+- **45:22.92** começa a colocar na tua meta ficar mais
+- **45:25.16** interessante que o influenciador da
+- **45:26.60** bunda ficar mais interessante que a
+- **45:28.48** página de meme ficar mais interessante
+- **45:30.44** que a fofoca ficar mais interessante que
+- **45:33.04** a brincadeira ficar mais interessante
+- **45:34.96** que o humor fica mais interessante que a
+- **45:38.64** curiosidade e só depois aterrar na sua
+- **45:41.64** promessa e só depois vender o que você
+- **45:43.56** tem quando você
+- **45:46.20** tiver a atenção dessa pessoa você só
+- **45:49.80** vende depois que você ocupar o espaço
+- **45:52.04** comportamental moral e mental se você
+- **45:54.80** não ocupar o espaço mental o espaço
+- **45:57.72** espao compal da audiência adant de nada
+- **46:00.32** fazer um p você vai só mais um e vai
+- **46:04.04** achando que o seu concorrente éem vende
+- **46:05.96** o que você vende eu fi
+- **46:09.44** queha se você entendeu Você entendeu
+- **46:12.16** Você não entendeu Você não entendeu mas
+- **46:14.88** eu entrei o
+- **46:16.60** conteúdo vai ficar sal no YouTube qu
+- **46:19.32** quiser assistir
+- **46:20.52** depois vai ficar sal no YouTube aqui no
+- **46:23.04** Instagram não mas amanhã a Vivo no mesmo
+- **46:27.44** horário no mesmo canal ao meio-dia eu
+- **46:30.12** vou entregar mais um conteúdo fodão
+- **46:31.72** desse tá mais um conteúdo fodão desse
+- **46:34.00** agora eu entrei numa vontade eu tava
+- **46:35.88** meio sem vontade de fazer Live diária
+- **46:37.48** esses dias mas agora eu entrei com vont
+- **46:39.96** entrei com vontade voltei voltei a ter
+- **46:42.40** tesão de fazer essa [ __ ] aqui e de
+- **46:45.08** entregar ao vivo todos os dias no
+- **46:47.64** Instagram e no YouTube um conteúdo
+- **46:51.48** melhor do que muito mastermind de R 50 e
+- **46:54.76** R 100.000 no mercado digital isso é uma
+- **46:57.20** coisa que eu me comprometo com palavra
+- **46:58.56** para vocês o que eu vou falar para vocês
+- **47:00.52** aqui vocês não vão escutar em um outro
+- **47:03.72** lugar nenhum vocês não vão escutar em
+- **47:07.08** outro lugar nenhum pagando menos de 100
+- **47:09.80** pau vocês não vão escutar não vão
+- **47:12.20** escutar e pode comprar mentoria de Guru
+- **47:14.68** High ticket e pode entrar no que você
+- **47:17.08** quiser vocês não irão escutar em lugar
+- **47:20.56** nenhum as coisas que eu vou falar aqui
+- **47:22.00** da maneira que eu vou falar então coloca
+- **47:24.88** na tua agenda tá comigo todos os dias
+- **47:27.36** meia beleza coloca na agenda tá comigo
+- **47:30.08** todo dia meio-dia eu me comprometo com
+- **47:32.20** vocês entregando meu melhor conteúdo
+- **47:33.88** vocês comprometem comigo entregando
+- **47:35.76** atenção Quem tá perguntando qual é o
+- **47:37.80** livro assim falou zarat
+- **47:40.88** do tá b beijo para vocês estamos junto
+- **47:44.76** amanhã meiodia nesse mesmo bate horário
+- **47:46.80** nesse mesmo bate canal nós estamos
+- **47:49.84** juntos novamente eu espero vocês mais um
+- **47:53.16** conteúdo maravilhoso tchau tchau
+- **47:55.56** meio-dia hein
+- **48:05.72** beijo para vocês também tchau
+<!-- TRANSCRIPT-END -->

@@ -1,4 +1,4 @@
 interface:
-  display_name: "Oracle Frederick Vallaeys Fv Meta Conectar"
+  display_name: "Fv Meta Conectar"
   short_description: "Tráfego conectado com contexto e revisão humana"
   default_prompt: "Use $fv-meta-conectar no contexto autorizado deste projeto."

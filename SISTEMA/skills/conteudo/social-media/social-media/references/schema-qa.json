@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Corpus canônico de Q&A de social media",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "qas"],
+  "properties": {
+    "version": { "type": "string", "minLength": 1 },
+    "qas": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/qa" }
+    }
+  },
+  "$defs": {
+    "qa": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "tema",
+        "pergunta",
+        "resposta_curta",
+        "source_ids",
+        "localizadores",
+        "tipo_atribuicao"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "tema": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "pergunta": { "type": "string", "minLength": 1 },
+        "resposta_curta": { "type": "string", "minLength": 1 },
+        "como_aplicar": { "type": "string", "minLength": 1 },
+        "limite_condicao": { "type": "string", "minLength": 1 },
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "localizadores": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source_id", "localizador"],
+            "properties": {
+              "source_id": { "type": "string", "minLength": 1 },
+              "localizador": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "tipo_atribuicao": {
+          "type": "string",
+          "enum": [
+            "afirmacao_atribuida",
+            "parafrase",
+            "sintese_operacional",
+            "citacao_direta"
+          ]
+        }
+      }
+    }
+  }
+}

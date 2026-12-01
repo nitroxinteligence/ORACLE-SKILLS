@@ -24,14 +24,14 @@ PIN = '2efaaf8f8a817b5b82e023383618fdcdb1cc5f7d'
 VERSION = '0.48.4.0'
 ROOTS = {'skills': 'specialists', 'prompts': 'prompts', 'tutoriais': 'tutorials'}
 TARGETS = {'skills': 'skills', 'recursos-skills': 'recursos-skills', 'prompts': 'prompts', 'tutoriais': 'Tutoriais'}
-DEPARTMENTS = {'codigo':'code','conteudo':'content','conversao':'conversao','entrega':'entrega','leads':'leads','marketing':'marketing','oferta':'oferta','sistemas':'sistemas','trafego':'trafego','vendas':'sales'}
+DEPARTMENTS = {'codigo':'code','conteudo':'content','conversao':'conversao','copywriting':'copywriting','entrega':'entrega','leads':'leads','marketing':'marketing','oferta':'oferta','pesquisa':'research','sistemas':'sistemas','trafego':'trafego','vendas':'sales'}
 MAX_FILE = 32_000_000
 MAX_PACKAGE_BYTES = 32_000_000
 MAX_PACKAGE_FILES = 1000
 MAX_FILES = 30_000
 MAX_BYTES = 512_000_000
 TEXT_EXTENSIONS = set('md txt json yaml yml py js ts sh toml css html csv sql svg mjs cjs mts go mod sum ps1 xml cff lock jsonl golden manifest timer service tmpl pub cmd fedora arch ubuntu claude-network-none yar example'.split())
-RESOURCE_EXTENSIONS = set('png jpg jpeg webp gif mp3 mp4 gz pdf woff woff2 ttf otf ico'.split())
+RESOURCE_EXTENSIONS = set('png jpg jpeg webp gif mp3 gz pdf woff woff2 ttf otf ico'.split())
 LICENSE_NAMES = {'LICENSE', 'LICENCE', 'NOTICE', 'COPYING', 'LICENSE-MIT', 'LICENSE-APACHE'}
 
 
@@ -375,14 +375,11 @@ def audit_portability(rows, blobs, review):
                 problems.append({'path':path,'code':'invalid_specialist_identity'})
             try:
                 text, original_name = frontmatter(data)
-                host_name = 'oracle-' + item_id
-                require(host_name not in names, 'Duplicate host skill name')
+                host_name = info.get('host_name') or original_name
+                require(isinstance(host_name, str) and re.fullmatch(r'[a-z0-9][a-z0-9-]{0,63}', host_name), 'Invalid portable host skill name')
+                require(host_name not in names, 'Duplicate host skill name: ' + host_name)
                 names.add(host_name)
-                # The canonical OS never changes: adapt only bytes of this snapshot.
                 adapted_text = re.sub(r'(?m)^name:[^\n\r]*', 'name: ' + host_name, text, count=1).replace('\r\n', '\n')
-                header_end = re.match(r'\A---\n.*?\n---(?:\n|$)', adapted_text, re.S).end()
-                if 'Modified for Oracle distribution' not in adapted_text[header_end:header_end + 300]:
-                    adapted_text = adapted_text[:header_end] + '<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->\n' + adapted_text[header_end:]
                 adapted = adapted_text.encode()
                 if adapted != data:
                     adaptations.append({'path': path, 'field': 'name', 'from': original_name, 'to': host_name, 'source_sha256': sha(data)})

@@ -1,0 +1,1369 @@
+---
+id: "dr-tratados-transcricoes-yt-bisuxk5js1g"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/BiSuXk5Js1g.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=BiSuXk5Js1g"
+source_path: "brutos/davi/youtube_native/BiSuXk5Js1g.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "f90e065f11b296e7fbe4fbefb24432d5893662a7bc3f0753176efe4dace2ac56"
+trust_status: "unreviewed"
+source_id: "yt:BiSuXk5Js1g"
+source_date: "2024-09-11"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3801
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #3: Como construir um discurso para atrair os clientes certos
+
+Fonte: [Hora Idealista #3: Como construir um discurso para atrair os clientes certos](https://www.youtube.com/watch?v=BiSuXk5Js1g). Publicação: 2024-09-11. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/BiSuXk5Js1g.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/simbolos-e-linguagem|Símbolos e linguagem]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:04.08** era o PC
+- **00:05.56** mesmo e aí galera como é que vocês estão
+- **00:10.08** agora vou ter que abrir Live no
+- **00:11.88** Instagram
+- **00:13.20** aqui pessoal não fala
+- **00:32.48** E aí como é que vocês estão só abrir uma
+- **00:35.68** live no Instagram
+- **00:37.44** aqui vem pro
+- **00:41.84** YouTube E aí como é que vocês estão Boa
+- **00:45.32** tarde Boa tarde mais uma live obviamente
+- **00:48.40** ao vivo mais uma live obviamente
+- **00:50.60** diária digita
+- **00:53.50** [Música]
+- **00:55.92** YouTube digita YouTube
+- **01:01.08** para ver com
+- **01:03.48** áudio Pronto agora sim e aí Falem comigo
+- **01:07.76** aí através dos comentários eu tentei uma
+- **01:10.72** configuração aqui no obs que ia fazer os
+- **01:12.84** comentários ficarem mais em tempo real
+- **01:14.80** para mim mas pelo jeito não deu certo
+- **01:18.12** pelo jeito o computador desligou cara o
+- **01:21.36** computador desligou Eu acho que ele tava
+- **01:25.08** há um tempo já ele tava há um tempo já
+- **01:28.00** ligado dei vários dias ligado aí o Luiz
+- **01:30.36** chegou aqui e falou assim ó Davi [ __ ]
+- **01:33.32** Desliga desliga o computador cara
+- **01:35.92** desliga o computador que o OBS volta a
+- **01:38.12** funcionar ô meu Deus do céu pera aí ele
+- **01:41.84** falou desliga o computador que o ABS
+- **01:43.68** volta a funcionar aí eu dá para desligar
+- **01:46.00** o computador eu não sabia que dava para
+- **01:47.76** desligar o iMac cara para vocês verem
+- **01:50.04** como é que eu sou um gigantesco de um
+- **01:52.96** especialista em tecnologia cara eu não
+- **01:55.08** sabia que dava detalhe eu não sabia que
+- **01:58.28** dava para desligar o o o o o o o MEC
+- **02:01.48** aqui cara eu sempre só abaixava a tela
+- **02:03.68** dele né diminuí a tela dele abaixava
+- **02:05.72** ficava de boa dia seguinte entrava
+- **02:08.40** ligava o Mac levantava a tela trabalhava
+- **02:11.84** aí eu tentando fazer a Live OBS
+- **02:14.08** encerrando tentando fazer a Live OBS
+- **02:16.00** encerrando eu falei [ __ ] pera aí tem
+- **02:17.96** alguma coisa errada com isso aqui né Eu
+- **02:19.80** entendi que que tava de errado cara
+- **02:21.16** errado era justamente o fato de
+- **02:24.00** que o computador tava pelo jeito
+- **02:26.72** sobrecarregado o processador desse
+- **02:29.04** negócio devia tá tipo aquele empresário
+- **02:32.04** aquele cara vocês aí experts e
+- **02:34.60** coprodutores em semana de lançamento o
+- **02:36.76** computador tava igual a vocês experts e
+- **02:39.48** coprodutores em semana de lançamento
+- **02:41.92** bicho o cara sete noites sem dormir a
+- **02:45.28** base de cafeína ligado assim ó o
+- **02:48.60** computador por favor não Execute O OBS
+- **02:51.36** Pelo amor de Deus né E aí agora a
+- **02:55.96** gente a gente conseguiu consegui des
+- **02:58.84** Legal o negócio aqui descobri que dava
+- **03:01.04** para desligar
+- **03:02.60** o descobri que dava para desligar e
+- **03:05.64** nessa de que eu descobri que dava para
+- **03:07.20** desligar a gente
+- **03:09.40** conseguiu voltar a fazer a nossa Live
+- **03:13.68** beleza bom hoje eu quero falar para
+- **03:15.56** vocês sobre um tema que a gente começou
+- **03:17.72** ontem a falar que eu introduzi para
+- **03:20.24** vocês ontem mas a gente vai falar dele
+- **03:22.08** detalhadamente mesmo hoje que é como
+- **03:25.16** vocês vão fazer para construir um
+- **03:27.56** discurso ideológico que atrai os
+- **03:30.36** clientes certos ontem eu expliquei para
+- **03:32.16** vocês o conceito de discurso ideológico
+- **03:35.16** e a diferença de um
+- **03:37.88** discurso comum né de um discurso
+- **03:40.20** utilitário para um
+- **03:42.16** discurso emocional para um
+- **03:44.92** discurso identitário e por último
+- **03:47.32** discurso ideológico que é o tipo de
+- **03:49.12** discurso é o tipo de formatação de
+- **03:51.68** comunicação que é mais poderoso quando o
+- **03:54.48** assunto é atrair as pessoas certas em
+- **03:58.24** especial porque as pessoas certas as
+- **04:00.28** pessoas mais qualificadas aquelas que de
+- **04:02.76** fato vão comprar de você querem se
+- **04:05.88** sentir parte da sua comunidade e por aí
+- **04:08.92** vai elas são pessoas que não são
+- **04:12.60** atraídas por discursos utilitários que
+- **04:16.20** que é o discurso utilitário voltando ao
+- **04:18.36** conteúdo de ontem um pouquinho para
+- **04:19.88** vocês não esquecerem discurso utilitário
+- **04:22.68** é aquele que é pautado no produto Olha
+- **04:24.52** eu te vendo esse fone porque ele faz
+- **04:26.36** você escutar música então eu tô te
+- **04:28.16** vendendo só o que o produto faz não é te
+- **04:30.48** oferecendo só o que o produto faz isso
+- **04:32.60** faz automaticamente eu atrair um tipo de
+- **04:34.52** pessoa curiosa um tipo de pessoa também
+- **04:36.76** com desejo utilitário que não atribui
+- **04:40.28** significado à matéria não atribui
+- **04:43.20** significado ao prod não atribui
+- **04:45.52** significado ao serviço e é por isso não
+- **04:49.04** é e é por isso por isso vocês estão me
+- **04:51.12** ouvindo bem agora e é por isso que essas
+- **04:54.16** pessoas elas acabam sendo pessoas
+- **04:56.68** curiosas e desqualificadas porque o
+- **04:58.64** valor o valor a percepção de valor ela é
+- **05:02.56** diretamente proporcional a significado
+- **05:05.96** percepção de valor é diretamente
+- **05:08.32** proporcional a significado filosófico a
+- **05:11.80** significado ideológico que que isso quer
+- **05:14.04** dizer que quanto mais o meu produto ele
+- **05:17.08** é além do meu produto ou seja ele
+- **05:19.20** representa algo além do que só algo
+- **05:21.92** utilitário mas valor percebido ele tem
+- **05:25.40** mas percepção de valor ele tem mas ele
+- **05:28.20** vai ser percebido pelas pessoas como
+- **05:30.32** algo de valor e as pessoas que valorizam
+- **05:33.28** esse tipo de
+- **05:34.92** coisa deu bom se liga só se liga só aqui
+- **05:39.36** Soltou o braço da cadeira meu irmão
+- **05:41.24** vocês vão ter que mandar arrumada depois
+- **05:42.88** chama alguém aí para parafusar essa
+- **05:45.68** cadeira direito aqui
+- **05:47.76** tá Ou seja a pessoa mais qualificada que
+- **05:51.20** você pode atrair a pessoa mais valorosa
+- **05:54.60** né o cliente de mais valor que você pode
+- **05:56.72** atrair é aquele que é atraído uma
+- **05:59.68** motivação que é uma motivação de
+- **06:02.04** significado é uma motivação intrínseca
+- **06:04.56** não uma motivação utilitária isso tá
+- **06:07.16** claro para vocês escreve sim aqui nos
+- **06:09.48** comentários do YouTube se isso tá claro
+- **06:12.16** para vocês porque essa premissa para
+- **06:14.48** todo conteúdo que eu vou entregar hoje
+- **06:16.36** essa premissa tem que tá clara a
+- **06:18.44** premissa de que as pessoas que vão pagar
+- **06:20.76** mais caro as pessoas que vão comprar
+- **06:22.68** várias vezes de vocês que vão se tornar
+- **06:25.04** verdadeiros apóstolos da comunicação de
+- **06:27.48** vocês quando vocês criam um movimento
+- **06:29.96** são aquelas que atribuem um valor
+- **06:33.60** simbólico atribuem um valor de
+- **06:35.76** significado ao que você vende Então não
+- **06:38.08** é um valor prático ou utilitário Ah olha
+- **06:40.44** vendo um curso de Inglês aprenda Inglês
+- **06:42.92** e torne-se bilíngue quando eu construo
+- **06:45.16** um discurso assim olha aprenda inglês e
+- **06:47.08** torne-se bilingu a minha comunicação ela
+- **06:49.24** o quê Ela é uma comunicação utilitária
+- **06:51.72** ou seja em outras palavras o que que eu
+- **06:53.28** tô fazendo eu tô vendendo simplesmente o
+- **06:55.72** que o meu produto faz o que ele te
+- **06:58.08** entrega de forma PR de forma concreta
+- **07:01.04** onde é que tá o problema aqui qual o
+- **07:03.04** tipo de pessoa que eu vou atrair eu vou
+- **07:04.96** atrair só o tipo de pessoa que quer um
+- **07:07.56** curso de inglês percebe eu vou atrair o
+- **07:11.12** tipo de pessoa que que é um curso de
+- **07:12.88** inglês o curso de inglês Qualquer que
+- **07:14.80** seja é isso que eu vou atrair é o tipo
+- **07:17.80** de pessoa que quer um curso de inglês
+- **07:20.00** seja ele qual
+- **07:21.80** for de quem for a pessoa não tem motivo
+- **07:25.32** nenhum para escolher entre mim e um
+- **07:26.80** concorrente por exemplo percebe que a
+- **07:29.68** pessoa passa a não ter nenhum motivo
+- **07:31.32** para escolher entre mim e o
+- **07:33.32** concorrente ela vai escolher o que
+- **07:35.40** aparecer Primeiro ela vai escolher o que
+- **07:38.04** for mais barato ela vai escolher o que
+- **07:40.40** tiver o maior número de entregáveis
+- **07:42.28** porque a relação utilitária é sempre uma
+- **07:45.20** relação de custo benefício e não há
+- **07:48.52** diferenciação na relação custo benefício
+- **07:51.64** quando o motivo de decisão de compra
+- **07:53.84** quando o motivo de decisão de te seguir
+- **07:56.04** no Instagram quando o motivo de decisão
+- **07:58.44** de acompanhar seu conteúdo é só
+- **08:00.88** simplesmente porque a pessoa por exemplo
+- **08:02.64** no seu caso do nicho de línguas quer
+- **08:05.08** aprender inglês e se tornar bilingue ele
+- **08:08.28** é um motivo fraco esse motivo é
+- **08:11.80** fraco por ser um motivo fraco Ele tem
+- **08:15.04** uma capacidade de conversão uma
+- **08:17.52** capacidade de geração de autoridade uma
+- **08:19.56** capacidade de diferenciação muito menor
+- **08:22.28** como eu construiria por exemplo um
+- **08:24.20** discurso para um curso de inglês para um
+- **08:26.64** infoproduto para uma academia que ensina
+- **08:28.60** inglês ao invés de ir lá e dizer aprenda
+- **08:31.96** inglês na prática e torne-se bilingue eu
+- **08:34.96** ia para um lado assim chegou a hora de
+- **08:37.96** você acessar a habilidade mais
+- **08:39.36** importante do
+- **08:41.20** mundo percebe quando eu posiciono inglês
+- **08:45.88** como a habilidade mais importante do
+- **08:48.04** mundo o que que eu fiz na prática o que
+- **08:51.64** eu fiz na prática foi gerar a defesa
+- **08:54.08** direta de uma
+- **08:56.24** crença foi isso que eu fiz na prática a
+- **08:59.88** geração da Defesa direta de uma crença
+- **09:04.56** eu passo agora a defender uma crença tô
+- **09:06.76** dizendo Olha o inglês é a habilidade
+- **09:08.80** mais importante do mundo você vai est
+- **09:11.44** acessando o grupo seleto de pessoas que
+- **09:13.44** tem a habilidade mais importante do
+- **09:16.60** mundo o que chama mais
+- **09:19.24** atenção aprender inglês e se tornar
+- **09:22.56** bilíngue ou ter acesso à habilidade mais
+- **09:25.48** importante do mundo isso é copy mas isso
+- **09:28.92** além de cópia discurso porque o tom da
+- **09:31.48** minha comunicação como um todo eu me
+- **09:33.72** torno um mensageiro dessa habilidade
+- **09:35.72** mais importante do
+- **09:36.55** [Música]
+- **09:38.20** mundo a função da minha escola agora é
+- **09:40.92** democratizar a habilidade mais
+- **09:43.00** importante do
+- **09:44.40** mundo qual vende mais qual vende mais
+- **09:47.80** ensino pessoas a se tornarem bilíngues
+- **09:49.92** ou nós vamos democratizar a habilidade
+- **09:54.04** mais importante do mundo então se antes
+- **09:56.44** você não tinha acesso ao inglês porque
+- **09:58.76** as escolas eram caras
+- **10:02.12** despreparadas eu vim para democratizar
+- **10:04.40** essa habilidade dizer que qualquer um
+- **10:06.44** precis aprender inglês porque o inglês é
+- **10:08.48** uma necessidade básica Como o português
+- **10:10.72** Car olha ol como é que eu criei todo um
+- **10:13.24** tom de comunicação olha como que eu
+- **10:15.76** criei toda uma atmosfera
+- **10:18.12** comunicó completamente
+- **10:21.64** diferente com nível de percepção de
+- **10:25.00** atribuição de valor completamente
+- **10:28.12** diferente
+- **10:31.28** Então escreve a seguinte palavra aí nos
+- **10:33.04** comentários linguagem discurso e
+- **10:35.92** movimento sobretudo é sobre linguagem e
+- **10:39.56** eu preciso aprender a construir uma
+- **10:41.60** linguagem comum da minha tribo toda a
+- **10:44.60** comunicação de movimento sempre eu quero
+- **10:46.76** criar um movimento o que que eu preciso
+- **10:48.44** criar um padrão de linguagem comum
+- **10:50.56** porque vai ser o padrão de linguagem que
+- **10:52.28** vai unir as pessoas antigamente existia
+- **10:55.20** uma coisa na história da nossa da
+- **10:57.48** humanidade como um todo que se chamou
+- **11:00.96** revolução cognitiva Alguém já ouviu
+- **11:03.64** falar em revolução cognitiva que que é a
+- **11:07.08** revolução cognitiva o e o Val harari
+- **11:10.20** fala sobre isso no livro Sapiens dele tá
+- **11:12.80** a revolução cognitiva foi quando o ser
+- **11:14.92** humano ele começou a atribuir
+- **11:17.52** significado às coisas antes o ser humano
+- **11:20.20** não atribuía significado a nada nada
+- **11:22.32** tinha significado então ele saía caçava
+- **11:25.52** colhia comida se alimentava transava
+- **11:28.28** reproduzia né cagava né morria guerreava
+- **11:32.04** encontrava o Leopardo no meio da
+- **11:33.36** floresta morria [ __ ] seja já era ser
+- **11:35.96** humano morreu
+- **11:37.64** né não atribuía significado à Vida e a
+- **11:41.44** comunicação ela era uma comunicação
+- **11:43.04** instintiva né que a comunicação
+- **11:45.72** tradicional animal o que que é
+- **11:47.16** comunicação tradicional animal o cara
+- **11:48.72** avisava pros outros do Predador né Então
+- **11:50.92** tá lá a A onça a onça que avisar pra
+- **11:53.88** outra onça do Predador ela vai lá e
+- **11:55.96** faz aí a outra entende Ah tá tem um
+- **11:58.40** Predador por perto mas não tinha uma
+- **12:00.48** unidade de linguagem não existia um
+- **12:03.40** padrão de linguagem Vocês estão
+- **12:05.00** entendendo chegou um momento da
+- **12:06.88** humanidade Onde aconteceu esse negócio
+- **12:08.72** chamado revolução cognitiva que que a
+- **12:11.28** Revolução cognitiva ela fez ela criou
+- **12:13.84** pra gente um padrão de
+- **12:15.96** linguagem ela criou um padrão de
+- **12:18.64** linguagem o ser humano ele começou a
+- **12:21.12** padronizar a própria linguagem e as
+- **12:23.80** pessoas começaram a se reunir em torno
+- **12:26.84** dessa linguagem comum isso criou o que a
+- **12:29.92** gente conhece hoje como idioma que que é
+- **12:32.36** o idioma o idioma nada mais é do que um
+- **12:34.96** padrão de linguagem comum criado por uma
+- **12:37.84** tribo específica conseguir se comunicar
+- **12:41.04** Essa foi a revolução mais importante da
+- **12:43.08** história da humanidade que a partir do
+- **12:44.80** momento em que o ser humano ele teve a
+- **12:47.08** capacidade de criar padrões de linguagem
+- **12:50.20** agora ele conseguia transmitir
+- **12:51.80** informações muito mais
+- **12:55.96** complexas percebe
+- **12:59.80** Vocês estão entendendo ou não agora ele
+- **13:02.92** conseguia transmitir informações muito
+- **13:05.96** mais
+- **13:06.72** complexas porque ele tinha a capacidade
+- **13:09.92** de criar uma um padrão de linguagem uma
+- **13:12.28** linguagem padronizada que não servia só
+- **13:14.76** para coisas instintivas como avisar de
+- **13:17.20** predadores né Por exemplo a onça ela
+- **13:20.16** consegue avisar uma outra onça que um
+- **13:21.76** Predador tá quer dizer a onça não né
+- **13:23.16** porque a onça é um Predador p a onça é o
+- **13:25.20** Predador mais bravo da Amazônia Come até
+- **13:26.96** jacaré você já viram aqueles vídeos na
+- **13:28.60** internet
+- **13:29.68** já viram aqueles vídeos na internet cara
+- **13:31.04** tem uns vídeos na internet deixa eu
+- **13:32.36** mostrar para vocês aqui tem uns vídeos
+- **13:35.36** na internet Ó onça comendo
+- **13:39.44** jacaré Olha isso aqui bicho Olha isso
+- **13:42.56** aqui olha isso aqui olha isso aqui
+- **14:01.30** [Música]
+- **14:16.56** Mir no te k no te CR no te
+- **14:22.08** gro wowa
+- **14:34.76** né se a onça fosse sei lá avisar de
+- **14:36.96** presas né ela podia ter uma comunicação
+- **14:39.32** mas que não era uma comunicação
+- **14:43.92** padronizada
+- **14:48.44** percebe rizada
+- **14:59.32** voltou voltou é que o áudio o áudio ali
+- **15:01.48** na onça não funcionou Eu tava narrando o
+- **15:04.08** que a onça fez vocês viram o vídeo ali
+- **15:06.20** eu
+- **15:08.20** tava depois eu ajusto o microfone aqui
+- **15:10.72** Fi em paz eu tava narrando o que a onça
+- **15:13.52** fez ali aí pelo jeito na Live aqui
+- **15:15.56** quando finalizou o ABS não botou o
+- **15:18.08** microfone esse microfone aqui lá
+- **15:20.08** entendeu Aí não tava saindo mas enfim
+- **15:23.48** voltou voltou aqui
+- **15:26.12** beleza basicamente é o seguinte eu tava
+- **15:28.44** brincando com vocês mostrando que [ __ ]
+- **15:30.68** a onça ela consegue comer um jacaré né
+- **15:33.64** então assim ela não vai avisar de
+- **15:34.88** predadores porque a onça não tem
+- **15:36.52** predador né quem que preda onça [ __ ] só
+- **15:39.56** o ser humano mesmo assim bicho se tu
+- **15:41.64** encontrar com uma onça no meio da
+- **15:43.20** floresta amazônica Não tente predal né O
+- **15:46.68** bicho é muito sinistro mas [ __ ] sei lá
+- **15:48.76** vamos voltar aqui então a onça ela podia
+- **15:50.76** avisar de presas dando um grito ela
+- **15:53.96** podia avisar de presas né só que isso
+- **15:57.24** não era uma comunicação
+- **16:00.48** padronizada percebe Não era uma
+- **16:03.20** comunicação
+- **16:06.68** padronizada não era uma comunicação
+- **16:09.84** padronizada por não ser uma comunicação
+- **16:12.52** padronizada o que que acabava
+- **16:14.12** acontecendo não tinha uma unidade de
+- **16:16.92** linguagem então eu quero chegar aonde
+- **16:19.28** com essa história toda né com essa
+- **16:20.72** história da onça Acompanha comigo n
+- **16:23.20** volto aqui pra aula quando o ser humano
+- **16:25.60** padroniza a
+- **16:27.40** comunicação ele cria uma coisa chamada
+- **16:30.08** unidade de linguagem então ele consegue
+- **16:32.96** criar uma linguagem uníssona ele
+- **16:35.36** consegue criar uma linguagem única entre
+- **16:37.40** um grupo de pessoas isso é chamado de
+- **16:39.80** idioma Isso é o que gera mais
+- **16:42.00** pertencimento à tribo O que faz um
+- **16:44.44** movimento acontecer o que faz uma tribo
+- **16:47.12** se engajar é a unidade de linguagem
+- **16:50.20** entre as pessoas são os mesmos símbolos
+- **16:52.56** os mesmos rituais as mesmas crenças as
+- **16:55.28** mesmas histórias o mesmo grande discurso
+- **16:58.88** queria chegar nisso no final existe um
+- **17:01.28** mesmo grande discurso construído ali
+- **17:04.64** percebe e as pessoas que entendem esse
+- **17:08.88** discurso que entendem essa linguagem
+- **17:11.36** elas são atraídas ou repelidas então na
+- **17:15.08** prática todo o universo mental ele é
+- **17:17.84** feito de linguagem o mundo ele é feito
+- **17:19.92** de linguagem Olha a sua volta né tudo à
+- **17:22.36** sua volta é feito de linguagem nada não
+- **17:25.32** é feito de linguagem tudo são linguagens
+- **17:28.16** Isso é uma
+- **17:29.92** não é que me diz alguma coisa seja ela
+- **17:32.56** verbal não verbal para verbal simbólica
+- **17:35.00** o mundo ele é feito de
+- **17:36.80** linguagens como é que eu faço para
+- **17:38.92** atrair os clientes certos que que eu
+- **17:41.68** preciso construir um
+- **17:44.08** discurso cuja
+- **17:46.96** linguagem se conecte tanto obviamente
+- **17:51.16** comigo quanto com a pessoa que eu quero
+- **17:55.80** atrair beleza as pessoas que eu quero
+- **17:59.04** ajudar as pessoas que eu acredito que
+- **18:00.68** fazem parte da minha
+- **18:02.88** tribo Então eu preciso construir um
+- **18:05.48** discurso que comunique com essas pessoas
+- **18:08.60** que cria essa unidade de linguagem onde
+- **18:11.44** todas ali estão por um único
+- **18:14.92** motivo elas passam a pertencer a aquele
+- **18:17.84** grupo elas passam a me acompanhar elas
+- **18:20.88** passam a me seguir porque aquela
+- **18:22.52** linguagem toca em lugares internos
+- **18:26.04** delas e faz com que elas percebam o
+- **18:30.08** mundo de uma forma diferente Vocês estão
+- **18:32.96** entendendo onde eu quero chegar Fala aí
+- **18:35.12** tá tão entendendo ou tá complexo vocês
+- **18:37.88** falaram que queriam que eu aprofundasse
+- **18:39.52** os conteúdos eu tô
+- **18:42.64** aprofundando
+- **18:44.60** beleza com isso a gente entende que o
+- **18:47.12** que que atrai as pessoas o que atrai as
+- **18:48.92** pessoas é o seu discurso seu discurso é
+- **18:51.84** sua linguagem seu padrão de linguagem a
+- **18:55.04** maneira com a qual você enxerga o mundo
+- **18:57.44** a gente chama isso também dentro da
+- **18:59.52** nossa metodologia
+- **19:02.52** de
+- **19:04.08** discurso não é a gente chama isso de
+- **19:08.92** discurso
+- **19:12.48** ideológico que que é um discurso
+- **19:16.56** ideológico um discurso
+- **19:19.48** ideológico ele é a
+- **19:26.04** narrativa de uma percepção de mundo
+- **19:38.28** que passa a ser
+- **19:44.76** compartilhada entre uma
+- **19:48.12** tribo
+- **19:54.88** Beleza então isso é discurso ideológico
+- **19:58.84** discurso ideológico é uma
+- **20:03.08** narrativa é a narrativa de uma percepção
+- **20:05.92** de mundo Ou seja é o narrar de uma
+- **20:09.00** percep de mundo tô contando a minha
+- **20:12.24** percep do mundo que se T partir do
+- **20:14.84** momento que uma tribo é criada Nosa
+- **20:17.00** percepção do mundo e se nos mane dear a
+- **20:21.04** realidade porque quando existe uma
+- **20:25.72** unidade de linguagem
+- **20:30.48** também passa a existir uma
+- **20:35.04** unidade de
+- **20:39.84** identidade Então a partir do momento que
+- **20:42.16** todos nós falamos português somos
+- **20:47.00** brasileiros a partir do momento né que
+- **20:50.56** falamos
+- **20:52.72** francês somos
+- **20:55.28** franceses então a linguagem ela tem um
+- **20:58.24** poder desbloqueio da identidade a
+- **21:01.36** linguagem ela antecede a identidade ela
+- **21:04.76** denota a identidade beleza ou seja se
+- **21:08.52** essa linguagem ela é entendida por essas
+- **21:10.72** pessoas se elas se conectam com esse
+- **21:13.24** discurso com essa narrativa de percepção
+- **21:16.08** de mundo naturalmente elas são atraídas
+- **21:19.04** como um
+- **21:20.44** ã elas são atraídas como um
+- **21:25.88** imã que puxa essas
+- **21:30.24** internamente e inconscientemente em
+- **21:33.12** direção a
+- **21:36.12** algo isso é comunicação e se você olhar
+- **21:40.08** o que que é comunidade é com
+- **21:44.52** unidade n tem duas palavras comunidade
+- **21:49.24** comunidade de qu comunidade de
+- **21:54.24** linguagem comportamento
+- **21:59.64** e
+- **22:01.20** conduta se eu crio uma linguagem uma
+- **22:04.48** unidade de linguagem de comportamento e
+- **22:07.68** de Conduta o que que eu criei eu criei
+- **22:10.16** um
+- **22:12.72** povo é assim que na história da
+- **22:14.84** humanidade os seres humanos eles começam
+- **22:17.00** a se agrupar em
+- **22:18.48** tribos e por se tratarem de seres
+- **22:21.48** completamente sociais o agrupamento
+- **22:24.44** nessas
+- **22:25.56** tribos o agrupamento nessas tribos cria
+- **22:29.28** uma unidade de
+- **22:31.36** linguagem e essa unidade de linguagem né
+- **22:35.76** cria o que a gente chama depois de
+- **22:38.00** civilizações
+- **22:40.92** então a identidade de civilização o sou
+- **22:45.60** brasileiro sou português o sou francês o
+- **22:48.84** sou a [ __ ] que o pariu nasce dessa
+- **22:52.20** construção de
+- **22:54.16** comunidades agrupamento de pessoas em
+- **22:56.60** volta de uma mesma linguagem E essas
+- **22:59.24** pessoas elas tinham três coisas em comum
+- **23:02.00** elas tinham três coisas em comum dentro
+- **23:05.08** dessa unidade de
+- **23:06.88** linguagem elas tinham um mesmo
+- **23:11.96** porquê Beleza então elas tinham aqui um
+- **23:15.16** mesmo
+- **23:17.36** porquê elas tinham uma mesma batalha
+- **23:21.72** nessa época literalmente uma mesma
+- **23:24.16** batalha elas queriam conquistar o mesmo
+- **23:26.20** território elas lutavam contra um mesmo
+- **23:29.80** inimigo e elas tinham o mesmo projeto
+- **23:33.40** elas tinham o mesmo
+- **23:36.48** propósito aí nascem três Arcos
+- **23:40.36** aqui então a unidade ela nasce numa
+- **23:43.72** unidade de
+- **23:45.52** Porquê uma unidade de
+- **23:49.88** problemas e uma unidade de
+- **23:54.72** propósito que que isso significa na
+- **23:57.08** prática significa o seguinte voltando PR
+- **23:59.28** história da civilização e da
+- **24:01.28** humanidade tin seres humaninhos lá
+- **24:04.32** perdidos no mundo né seres humaninhos
+- **24:07.08** perdidos no mundo
+- **24:09.76** nômades sem língua sem linguagem sem
+- **24:12.68** padrão de linguagem seres o animais né o
+- **24:15.76** ser sem padrão de linguagem é um ser
+- **24:17.48** animalesco ele
+- **24:20.36** vai né por ele não parametri a linguagem
+- **24:25.48** existe um negócio chamado revolução
+- **24:27.36** cognitiva que é quando o ser humano ele
+- **24:29.56** parametriza a linguagem ele torna a
+- **24:32.08** linguagem algo parametrizado algo
+- **24:34.84** padronizado quando ele padroniza a
+- **24:37.52** linguagem grupos de pessoas tribos as
+- **24:41.16** primeiras tribos começam a se formar que
+- **24:44.12** que são essas tribos um grupo de pessoas
+- **24:47.36** que sentavam em volta de uma fogueira
+- **24:50.40** então existia uma fogueira aqui não é
+- **24:54.72** essas pessoas elas sentavam em volta de
+- **24:57.12** uma fogueira
+- **25:01.24** e elas
+- **25:03.16** conversavam não é elas conversavam o que
+- **25:07.20** que elas faziam para conversar ué elas
+- **25:09.12** tinham uma linguagem comum através dessa
+- **25:11.96** linguagem comum eles conversavam sobre o
+- **25:15.08** motivo deles estarem ali eles
+- **25:17.76** conversavam sobre os problemas da tribo
+- **25:20.28** que eles precisavam resolver e eles
+- **25:23.32** estabeleciam um propósito comum
+- **25:30.64** beleza isso criou uma coisa chamada
+- **25:34.84** tribo que depois criou uma coisa chamada
+- **25:42.32** civilização que depois criou uma coisa
+- **25:44.52** chamada
+- **25:45.72** sociedade
+- **25:48.16** né a civilização e a sociedade nasceram
+- **25:51.80** desse momento aqui do momento emde é
+- **25:54.84** criada a unidade de linguagem pela
+- **25:57.00** primeira vez onde eu quero chegar com
+- **25:59.36** isso n nisso aqui nesses
+- **26:03.88** três Então se uma comunidade ela tinha
+- **26:07.00** os mesmos problemas o mesmo propósito e
+- **26:11.52** o mesmo por o mesmo motivo de
+- **26:16.00** existência passa a ha um ente coletivo
+- **26:19.48** nasce uma identidade comum ali beleza Ou
+- **26:24.40** seja o que eu preciso comunicar Agora
+- **26:26.36** vamos pra prática né que eu preciso
+- **26:30.40** comunicar caso o meu desejo
+- **26:33.64** seja estabeler uma unidade atrair
+- **26:36.64** pessoas que vão fazer parte da minha
+- **26:38.20** tribo eu preciso comunicar essas três
+- **26:40.60** coisas que a gente consegue chamar aqui
+- **26:43.28** de causa a gente CONSEG chamar de luta e
+- **26:46.84** a gente consegue chamar de legado e a
+- **26:50.48** interseção entre as três coisas é o meu
+- **26:55.08** discurso ideológico
+- **27:03.84** tá fazendo sentido ou não galera que tá
+- **27:06.40** aí na
+- **27:08.48** Live galera que tá aí na Live tá fazendo
+- **27:11.40** sentido ou não tá fazendo
+- **27:13.52** sentido escreve
+- **27:22.00** aí tão
+- **27:24.24** entendendo Tá complexo preciso
+- **27:28.48** descer dois toqu no nível da comunicação
+- **27:30.44** ou Posso manter
+- **27:37.04** assim não
+- **27:40.08** é porque se eu puder manter assim eu
+- **27:42.48** mantenho
+- **27:44.16** assim
+- **27:46.20** beleza
+- **27:49.08** Simbora então vamos lá vamos lá vamos lá
+- **27:53.00** vamos
+- **27:54.44** lá então olha aqui
+- **27:58.52** o discurso ideológico eu preciso
+- **28:00.00** encontrar então a interseção entre essas
+- **28:02.24** três coisas uma causa uma luta e um
+- **28:06.52** legado ou o porqu os problemas e o
+- **28:11.72** propósito se eu tenho o mesmo porqu se
+- **28:15.36** eu tenho o mesmo problema e se eu tenho
+- **28:17.20** o mesmo propósito Eu tenho uma
+- **28:22.24** comunidade porque há aqui uma unidade de
+- **28:25.48** linguagem há aqui uma noção do
+- **28:29.32** coletivo
+- **28:32.32** beleza na prática isso aqui pro
+- **28:34.72** marketing digital sempre que eu vou
+- **28:37.12** construir o meu discurso o que que eu tô
+- **28:38.88** falando como discurso eu tô falando do
+- **28:41.08** Tom geral da minha
+- **28:44.12** comunicação que é o meu discurso
+- **28:47.40** ideológico desse discurso ideológico eu
+- **28:50.16** vou eu vou extrair elementos como o
+- **28:52.32** grande ideal do
+- **28:54.56** movimento o inimigo incum
+- **28:59.64** o posicionamento do
+- **29:05.08** líder Eu Vou extrair aqui também os
+- **29:08.12** mitos as histórias né os
+- **29:11.80** rituais o culto da tribo as crenças tudo
+- **29:17.80** todos os elementos né os sete elementos
+- **29:20.84** da criação de
+- **29:23.80** movimento utilizada na prática para
+- **29:26.44** negócios
+- **29:29.80** Eu Vou extrair desse discurso ideológico
+- **29:33.56** que vai ser extraído dessas três coisas
+- **29:36.12** então é uma linha de produção eu
+- **29:38.52** primeiro mapeio essas três coisas
+- **29:41.08** causa não é
+- **29:46.48** causa
+- **29:49.96** luta
+- **29:51.60** legado que que é causa Davi causa é o
+- **29:55.12** porquê
+- **29:59.32** que que é luta Davi luta é o
+- **30:06.68** problema que que é legado legado é o
+- **30:18.24** propósito que que eu vou fazer na
+- **30:20.24** prática eu vou
+- **30:22.04** escrever um
+- **30:24.52** parágrafo um parágrafo para cada uma
+- **30:28.08** dessas três coisas um parágrafo um
+- **30:30.40** parágrafo um
+- **30:31.88** parágrafo Ou seja eu consegui mapear
+- **30:34.40** aqui qual o por do meu negócio existir
+- **30:39.16** né o motivo a motivação de existência
+- **30:43.16** então aqui o que que eu tô mapeando eu
+- **30:44.84** tô mapeando motivação de
+- **30:49.64** existência que é diferente de propósito
+- **30:52.80** Eu tô mapeando propósito que é a
+- **30:55.04** finalidade para onde estamos indo
+- **30:58.68** e eu tô mapeando a batalha A luta contra
+- **31:02.00** o que vamos lutar não existe repito não
+- **31:05.48** existe liderança Sem luta não existe
+- **31:08.64** liderança de movimento sem
+- **31:11.20** batalha
+- **31:12.80** percebe único motivo real da sua
+- **31:15.40** existência num mercado é porque aquele
+- **31:17.84** mercado em algum nível não tá do jeito
+- **31:19.68** que deveria estar ou as pessoas não
+- **31:21.96** estão tendo o resultado que deveriam ter
+- **31:24.64** ou elas não estão conseguindo o que
+- **31:26.52** deveriam conseguir e é por isso que elas
+- **31:28.04** precisam de um Expert que é você de um
+- **31:30.16** negócio que é o seu do seu produto é
+- **31:32.52** porque você vai resolver algo que não
+- **31:34.16** foi resolvido você vai trazer recursos
+- **31:36.60** que não foram trazidos você vai trazer
+- **31:38.52** conhecimento que não foi trazido Essa é
+- **31:40.52** a sua função é suprir uma falta Qual que
+- **31:45.04** é a função da liderança Qual que é a
+- **31:46.36** função de um líder que é a função de um
+- **31:48.28** líder de movimento é suprir uma falta
+- **31:50.96** cara é suprir uma falta é suprir uma
+- **31:53.60** coisa que falta na audiência é suprir
+- **31:56.36** uma coisa que falta no público
+- **31:59.56** percebe quando eu mapeio essas três
+- **32:01.88** coisas e crio um parágrafo para cada uma
+- **32:04.76** eu consigo ter clareza do motivo de
+- **32:06.92** existência do meu conteúdo e da minha
+- **32:09.64** comunicação do meu produto do meu
+- **32:11.12** negócio como um todo eu consigo entender
+- **32:13.68** a batalha que o meu produto e o meu
+- **32:15.88** negócio vieram travar que eu vim travar
+- **32:18.44** no mercado e a finalidade de existência
+- **32:21.32** do meu
+- **32:22.52** negócio Davi como é que Eu transformo
+- **32:25.00** isso num discurso ideológico na prática
+- **32:27.36** muito simples eu vou encontrar a
+- **32:30.08** interseção
+- **32:32.16** como como eu encontro a interseção
+- **32:34.72** pegando esses três parágrafos e
+- **32:36.68** Resumindo em
+- **32:39.12** um eu vou resumir em um
+- **32:47.16** parágrafo quando eu resumo em um
+- **32:50.52** parágrafo que que acontece
+- **32:54.16** comigo agora eu tenho um discurso
+- **32:56.40** ideológico
+- **33:05.32** Esse é o meu discurso Davi mas você não
+- **33:08.20** levou em consideração a Persona não
+- **33:09.88** levei mesmo Davi mas você não levou em
+- **33:11.88** consideração o nicho não levei mesmo
+- **33:13.88** porque Persona e nicho são coisas que
+- **33:16.12** vão estar naturalmente dentro do seu
+- **33:18.52** discurso mas não começa se a construir
+- **33:20.92** comunicação nunca se começa a construir
+- **33:23.28** comunicação pensando no
+- **33:25.36** outro porque você tem que ter algo a
+- **33:27.52** dizer o que que é o discurso cara o
+- **33:28.96** discurso na prática é assim ó que que eu
+- **33:30.60** tenho a dizer o que que eu tenho a dizer
+- **33:32.68** pro mercado o que que eu tenho a dizer
+- **33:34.08** pro mundo o que que eu tenho de
+- **33:35.20** diferente a trazer quando eu mapeio
+- **33:37.28** causa luta Il legado eu tenho essa
+- **33:38.88** clareza o que que eu tenho de diferente
+- **33:40.28** a dizer baseado nisso que eu tenho de
+- **33:42.64** diferente a dizer aí sim eu Vou extrair
+- **33:46.68** os elementos do meu movimento Então
+- **33:49.96** desse discurso Eu Vou extrair os
+- **33:52.08** elementos do meu movimento né então por
+- **33:54.88** exemplo vou dar um exemplo prático aí
+- **33:57.04** alguém com conseguiu fazer faz o
+- **33:58.76** exercício aí quem tiver ao vivo aí
+- **34:00.32** comigo no chat faz o exercício escreve
+- **34:03.40** aí causa luta Il legado escreve aí causa
+- **34:06.36** lut ilado através dos dos
+- **34:09.84** comentários
+- **34:19.08** tá então por exemplo imagina que eu tô
+- **34:21.60** aqui pô sei lá eu sou um personal
+- **34:24.72** trainer eu sou um personal
+- **34:28.00** que vende infoproduto de emagrecimento
+- **34:30.60** então entre aspas o meu nicho é
+- **34:32.92** emagrecimento né eu ensino as pessoas a
+- **34:35.52** emagrecerem beleza imagina que eu ensino
+- **34:38.76** as pessoas a emagrecerem e eu vou criar
+- **34:40.96** um discurso ideológico primeira coisa
+- **34:42.72** que eu mapeio causa motivo então vou por
+- **34:44.96** exemplo escrever um parágrafo motivo
+- **34:47.60** Qual que é o motivo
+- **34:50.88** trazer mais
+- **34:55.24** saúde força
+- **34:58.52** e
+- **35:01.64** resiliência para as pessoas né pô Davi
+- **35:05.48** mas o motivo não é fazê-las treinar
+- **35:07.60** melhor não porque senão seria utilitário
+- **35:10.44** o campo da comunicação que realmente
+- **35:12.36** atrai as pessoas certas é sempre o campo
+- **35:14.92** simbólico e dos
+- **35:16.88** significados Então tô falando o seguinte
+- **35:19.48** qual o motivo a motivação de existência
+- **35:22.36** não é ajudar donas de casa ajudar
+- **35:24.60** Madames ajudar a [ __ ] que pariu for a
+- **35:27.04** treinar
+- **35:28.36** o motivo de existência é para você veio
+- **35:30.40** trazer o qu pro mercado Esse é o motivo
+- **35:32.04** de existência a forma mais mais mais
+- **35:35.04** prática de fazer isso aqui é entendendo
+- **35:37.76** o que você veio trazer para esse
+- **35:40.32** mercado faz toda a diferença no seu
+- **35:42.60** posicionamento e na sua comunicação o
+- **35:44.64** que eu vim trazer para esse mercado Ah
+- **35:47.16** eu vim trazer mais
+- **35:48.84** saúde força e resiliência pras pessoas
+- **35:51.96** Então é isso que eu represento percebe
+- **35:54.72** ou não é is que simbolicamente eu Pass
+- **35:58.40** representar eu não sou um personal
+- **36:00.80** trainer eu não sou um coach de
+- **36:02.52** emagrecimento eu sou alguém que
+- **36:04.80** representa que é presença de saúde que é
+- **36:09.64** presença de superação que é presença de
+- **36:14.40** resiliência e força o meu movimento ele
+- **36:16.96** não é um movimento sobre
+- **36:19.28** emagrecimento ele é um movimento sobre
+- **36:21.60** saúde resiliência e força através do
+- **36:24.56** emagrecimento através de um método de em
+- **36:28.16** porque o seu mecanismo único seu método
+- **36:30.08** seu produto ele são uma ferramenta essa
+- **36:32.68** ferramenta ela serve para que comunic
+- **36:35.28** lógicamente para cumprir uma finalidade
+- **36:38.00** que tua como líder de
+- **36:40.12** movimento você como líder de movimento
+- **36:43.16** vai entregar esse elixir sagrado PR tua
+- **36:46.88** audiência para Que ela possa viver uma
+- **36:49.68** vida de mais resiliência uma vida de
+- **36:51.96** mais força uma vida de mais
+- **36:55.40** saúde através do imo então eu sou
+- **36:58.84** presença disso a pergunta da causa é
+- **37:02.16** essa do que você é presença o que você
+- **37:04.80** veio trazer pro
+- **37:08.00** mercado beleza aí a gente vem aqui pra
+- **37:12.88** luta contra o que você veu lutar ele vai
+- **37:16.08** dizer a
+- **37:19.48** obesidade se tornou
+- **37:22.04** normalizada Vivemos em uma sociedade
+- **37:24.44** onde é normal ser gordo
+- **37:28.76** E isso tem que acabar então pera aí eu
+- **37:31.44** acabei de montar então eu acabei de
+- **37:34.08** mapear então uma luta não é eu acabei de
+- **37:37.84** mapear uma luta então eu mapei uma causa
+- **37:41.72** dizendo que eu vim trazer
+- **37:44.16** força
+- **37:47.60** resiliência não é e saúde pras pessoas
+- **37:51.68** Esse é o motivo de
+- **37:55.52** existência percebe
+- **37:59.68** aí a gente tem uma luta a batalha a ser
+- **38:02.32** travada a luta é contra a
+- **38:09.20** normalização da
+- **38:13.56** obesidade então a luta ela é contra a
+- **38:16.16** normalização da obesidade Essa é a luta
+- **38:18.76** Essa é a batalha que eu vim travar
+- **38:20.40** Galera vocês estão achando que é normal
+- **38:22.00** ser gordo não é não é normal ser gordo
+- **38:24.84** deixa eu mostrar para vocês deixa eu
+- **38:26.68** mostrar como a vida de vocês poderia ser
+- **38:28.36** muito mais saudável deixa eu mostrar
+- **38:30.08** como eu tenho na minha mão uma
+- **38:31.40** ferramenta que poderia tornar a vida de
+- **38:33.12** vocês muito melhor
+- **38:36.48** percebe que que é isso que que é isso
+- **38:38.96** não é isso é uma luta e por último
+- **38:44.80** legado legado é a finalidade
+- **38:49.56** tornar o Brasil tornar a nossa geração
+- **38:53.04** sei lá tornar
+- **38:55.40** Nossa geração
+- **38:58.68** a
+- **39:00.08** mais
+- **39:01.80** magra e
+- **39:05.60** forte da
+- **39:09.08** história você percebe Olha como já fica
+- **39:11.88** sexy por si só em começo eu não tô
+- **39:14.40** dizendo Ah eu vim ensinar dietas
+- **39:17.48** práticas e que funcionam é utilitário
+- **39:21.00** isso cara eu vim tornar Nossa
+- **39:24.64** geração a mais magra forte da história
+- **39:28.48** veja se não tem uma grande finalidade
+- **39:30.84** veja se não tem um grande
+- **39:33.32** motivo o trabalho do sujeito não é para
+- **39:36.00** vender curso de emagrecimento o trabalho
+- **39:38.52** do sujeito é para viver uma batalha meu
+- **39:42.48** irmão entendeu o trabalho do sujeito é
+- **39:45.48** um trabalho em nome de tornar a geração
+- **39:48.16** a geração mais magra e forte da
+- **39:54.88** história é uma coisa geracional entendeu
+- **39:58.44** a nossa geração vai ser a que vai viver
+- **40:00.44** mais tempo sei lá podia trocar magra e
+- **40:03.28** forte por longeva a geração que vai
+- **40:06.00** viver mais tempo Porque a gente cuida de
+- **40:08.52** verdade da nossa saúde a gente se
+- **40:10.88** importa com força física e
+- **40:13.56** estética estética é importante sim
+- **40:16.08** percebe ou seja com essas três coisas eu
+- **40:19.48** consigo em seguida criar o que a gente
+- **40:21.56** chama de
+- **40:23.60** discurso ideológico
+- **40:27.76** que não é um discurso utilitário
+- **40:29.84** discurso utilitário Vendo cursos e e
+- **40:32.92** desafios de emagrecimento por
+- **40:36.92** saco discurso ideológico é a união entre
+- **40:40.28** essas três coisas então por exemplo
+- **40:42.52** e eu eu escrevo assim
+- **40:45.28** né discurso ideológico um exemplo tá
+- **40:48.60** pelo
+- **40:49.88** fim da
+- **40:55.16** obesidade pelo fim da
+- **40:58.12** e da
+- **41:01.28** gordura
+- **41:07.52** normalizada
+- **41:10.12** seremos a
+- **41:13.84** geração
+- **41:15.44** mais
+- **41:17.48** magra da
+- **41:25.00** história automaticamente personal
+- **41:27.64** trainer que acabou de se diferenciar
+- **41:29.40** completamente do mercado a audiência
+- **41:31.60** dele vai ver ele como um líder de
+- **41:33.20** movimento porque ele veio trazer um
+- **41:36.40** movimento ele não veio vender um curso
+- **41:38.80** de emagrecimento ele veio tornar a nossa
+- **41:40.44** geração a mais magra da história acabou
+- **41:42.44** muda tudo isso aqui muda tudo quando
+- **41:45.56** existe uma causa ideológica um motivo
+- **41:47.60** ideológico primeiro que as pessoas Elas
+- **41:49.76** começam a fazer parte do negócio elas
+- **41:51.92** vão olhar para esse cara e vão dizer sim
+- **41:54.04** eu quero fazer parte da geração mais
+- **41:58.00** magra da história eu quero fazer parte
+- **42:00.76** dessa geração Eu quero ter um corpo
+- **42:03.20** forte eu quero ter um corpo
+- **42:06.76** magro eu não quero ser refém
+- **42:09.96** da obesidade eu não acho normal ser
+- **42:13.20** gordo concordo com você orgulho de ser
+- **42:16.36** magro né a aí pô beleza aqui daria para
+- **42:20.36** por exemplo criar o grande ideal né
+- **42:22.08** Daqui a gente tira grande
+- **42:23.92** ideal hash Néa uma
+- **42:27.80** #
+- **42:30.68** orgulho de ser
+- **42:35.36** magro a gente cria um inimigo o inimigo
+- **42:39.04** emcomum do movimento é a normalização da
+- **42:43.04** obesidade é a cultura normalizadora da
+- **42:52.88** obesidade percebe aí a gente cria aqui o
+- **42:56.60** líder o posicionamento do
+- **42:59.32** líder que é o
+- **43:01.64** emagrecedor ele é o
+- **43:05.68** emagrecedor percebe ele se se posiciona
+- **43:08.64** assim como o cara que vai te emagrecer a
+- **43:11.20** favor ou contra a tua vontade porque ser
+- **43:13.60** magro é o
+- **43:16.64** certo a gente cria uma tribo né uma
+- **43:24.88** comunidade percebe a gente pode criar
+- **43:27.92** a comunidade orgulho de ser magro a
+- **43:31.36** comunidade magros para sempr magra para
+- **43:33.92** sempre por exemplo da Carina peloi né da
+- **43:36.16** da mulher do Endel
+- **43:37.88** Carvalho modo
+- **43:42.44** magro aí Dá para até criar um rzinho com
+- **43:45.72** botão de ativar E aí tem modo magro
+- **43:48.76** ativar [ __ ] você você naturalmente fica
+- **43:52.24** fácil extrair grande ideal depois
+- **43:55.16** história de criação
+- **43:57.52** jornada do líder micronarrativas símbolo
+- **44:00.40** símbolo é uma é aquele
+- **44:02.84** emoji é aquele emoji assim cara eu
+- **44:05.60** consigo extrair tudo aqui quando eu
+- **44:07.88** extraio o movimento como um todo o que
+- **44:09.64** que eu fiz eu criei uma unidade de
+- **44:11.32** linguagem em cima de um discurso
+- **44:13.36** ideológico naturalmente esse cara tá
+- **44:15.56** diferenciado no mercado ele não precisa
+- **44:17.16** fazer força para vender Porque as
+- **44:18.72** pessoas vão olhar e vão falar eu quero
+- **44:20.44** ativar o modo
+- **44:21.96** magro eu quero ativar o modo magro eu
+- **44:25.84** quero ter orgulho de ser magro ele vai
+- **44:27.80** botar # orgulho de ser magro fazer um
+- **44:30.16** evento com 1 pessoas todo mundo magro
+- **44:32.44** tatuando orgulho de ser
+- **44:35.40** magro entendeu aqui barriga não tem
+- **44:39.04** vez
+- **44:42.96** entendeu lugar de gordura na picanha Sei
+- **44:45.96** lá eu consigo criar cara várias paradas
+- **44:48.44** legais a partir do momento que eu
+- **44:51.08** extrair o discurso ideológico de
+- **44:54.08** fato eu crio Tod um unidade de linguagem
+- **44:57.52** que engaja que faz as pessoas se
+- **44:59.04** sentirem parte da comunidade quando o
+- **45:01.12** cara for lá e e e escrever um anúncio
+- **45:04.48** faça parte da geração mais magra da
+- **45:07.00** história Quem que tá gordo e não vai
+- **45:09.68** clicar meu amigo Quem que tá querendo
+- **45:12.08** emagrecer e não vai clicar então
+- **45:13.80** naturalmente a comunicação quando ela é
+- **45:16.76** ideológica quando ela não só vem do
+- **45:19.24** âmago né porque tem que ser um negócio
+- **45:21.24** que vem do âmago Galera vocês tem que
+- **45:23.04** parar de comunicar coisa que vem do
+- **45:24.56** cérebro sabe é um saco essa comunicação
+- **45:27.08** racional
+- **45:28.76** demais não é as pessoas que explodem no
+- **45:33.72** mercado aquelas que realmente lideram
+- **45:35.96** são aquelas que comunicam vieses e
+- **45:38.52** coisas que vem de um lugar chamado
+- **45:40.12** Coração o cara ele fala com coração das
+- **45:43.04** pessoas é de coração para coração não é
+- **45:45.48** de cérebro para cérebro eu não tô
+- **45:47.40** tentando te convencer de uma copazinha
+- **45:49.24** que alguém escreveu eu tô te falando uma
+- **45:51.32** coisa que eu verdadeiramente
+- **45:52.52** genuinamente acredito eu tô te dizendo
+- **45:54.96** um negócio que é o motivo da minha
+- **45:56.28** existência e passa a ser o motivo de
+- **45:58.44** existência do meu negócio e aí sim eu me
+- **46:01.88** posiciono como líder porque nesse
+- **46:03.96** momento eu viro e falo beleza eu sou o
+- **46:06.08** representante da geração mais magra da
+- **46:08.04** história então deixo de ser um
+- **46:09.52** nutricionista deixo de ser um personal
+- **46:11.04** trainer e viro representante oficial da
+- **46:13.92** geração mais mais magra da história foi
+- **46:16.76** uma coisa viceral foi uma coisa
+- **46:19.16** emocionante existi um conceito existe um
+- **46:22.88** conceito que eu quero que vocês aprendam
+- **46:24.92** que é o conceito de
+- **46:27.56** cidade é o conceito de epicidade
+- **46:30.80** ó deixa eu tentar fazer um negócio aqui
+- **46:33.40** pera aí segura aí segura aí segura aí
+- **46:36.20** segura aí
+- **46:58.72** não consegui não consegui botar o
+- **47:00.28** microfone ali no outro eu vou abrir aqui
+- **47:02.28** mesmo Olha só olha só se eu no Google
+- **47:06.00** aqui e eu pesquisar epicidade
+- **47:10.84** significado da palavra que que vai
+- **47:13.08** aparecer ó qualidade do que é épico
+- **47:17.76** comparação com aquilo que é
+- **47:20.56** comum beleza Ou seja epicidade é o
+- **47:25.32** contrário
+- **47:27.56** daquilo que é
+- **47:29.36** comum qual que é o contrário Olha a
+- **47:32.80** palavra o contrário de de epicidade meu
+- **47:37.76** Deus ô
+- **47:42.20** caceta
+- **47:44.24** ó Qual que é o contrário da palavra
+- **47:47.84** epicidade
+- **47:50.08** né Bora pesquisa aí
+- **48:00.20** é o contrário do normal é o contrário do
+- **48:02.68** sem graça é o contrário do
+- **48:05.16** irrelevante percebe Então por que que
+- **48:07.96** vocês TM que aprender isso aqui né da
+- **48:10.44** epicidade esse conceito de epicidade
+- **48:14.80** porque a comunicação ideológica ou seja
+- **48:18.64** construir um
+- **48:21.16** discurso
+- **48:24.64** ideológico que é na prática tá no topo
+- **48:27.36** da pirâmide né então eu tenho discurso
+- **48:32.28** utilitário
+- **48:36.32** emocional
+- **48:38.48** identitário e ideológico o ideológico é
+- **48:42.92** o mais forte é o com maior poder de
+- **48:44.88** diferenciação com maior poder de
+- **48:46.36** autoridade maior poder de conversão
+- **48:48.60** quando eu crio um discurso ideológico o
+- **48:51.68** que eu tô fazendo é criar um discurso
+- **48:53.40** com maior nível de epicidade
+- **48:56.84** isso aqui é extremamente importante pra
+- **48:58.64** comunicação principalmente no digital
+- **49:01.08** porque as pessoas elas tendem a seguir
+- **49:03.68** aquilo que tira elas do significado
+- **49:06.80** materialista da
+- **49:09.40** vida e essa é a função dos líderes de
+- **49:12.36** movimento é tirar as pessoas do mundo
+- **49:15.20** comum é servir como como guias né como
+- **49:18.48** guias que numa numa jornada do Herói né
+- **49:22.44** numa jornada do Herói é Nossa função
+- **49:24.96** como guias tirar a
+- **49:27.88** audiência desse lugar chamado mundo
+- **49:31.72** comum onde não há epicidade e os
+- **49:35.04** problemas são muito grandes e a
+- **49:37.72** audiência sentir que ela tá numa jornada
+- **49:40.28** Épica junto com
+- **49:41.92** você então Quanto mais a comunicação ela
+- **49:44.80** tem esse tom de jornada
+- **49:48.72** Épica de que a pessoa tá fazendo parte
+- **49:51.32** de uma grande revolução de um grande
+- **49:54.08** evento de uma grande campanha de uma
+- **49:57.32** grande mudança que acontece na vida dela
+- **50:00.36** você tira ela de um olhar materialista
+- **50:03.44** diante do mundo e você dá atribui um
+- **50:06.52** significado um pouco mais simbólico e
+- **50:09.84** inspirador pras coisas quando você faz a
+- **50:13.40** audiência sentir que tá numa jornada
+- **50:15.08** épica com você o tom da comunicação se
+- **50:18.00** torna mais
+- **50:20.80** inspiracional ela tem a capacidade de
+- **50:23.12** gerar inspiração ela inspira as pessoas
+- **50:28.24** percebe ela inspira as
+- **50:32.08** pessoas quando a minha comunicação ela é
+- **50:34.68** mais
+- **50:35.60** inspiracional ela ela defende de fato
+- **50:38.32** uma grande causa uma grande crença que é
+- **50:41.48** minha e obviamente tem de ser minha ela
+- **50:44.12** tem que ser minha e tem que ser
+- **50:45.72** autêntica tem que ser de verdade tem que
+- **50:48.08** ser um negócio que você realmente
+- **50:49.24** acredita senão você não vai conseguir
+- **50:51.16** criar movimento Mas eu crio essa
+- **50:53.88** atmosfera de epicidade aí aí a pessoa
+- **50:57.68** pensa que aqui existe o muro da tribo né
+- **51:00.08** então aqui dentro existe a tribo e aqui
+- **51:02.72** existe essa atmosfera de epicidade
+- **51:06.00** as pessoas que estão fora el pass a
+- **51:09.04** querer entrar e fazer parte da tribo
+- **51:11.72** porque elas sentem que existe uma
+- **51:13.32** atmosfera Épica aqui
+- **51:15.60** dentro Existe uma grande transformação
+- **51:18.28** Existe uma grande revolução Existe uma
+- **51:20.60** grande mudança acontecendo toda a
+- **51:23.48** campanha de marketing digital
+- **51:27.76** que fatura oito
+- **51:29.80** dígitos toda campanha de marketing
+- **51:32.24** digital que fatura múltiplos sete
+- **51:36.56** dígitos todo grande Player que é de fato
+- **51:39.36** líder de mercado ele tem um tom maior de
+- **51:41.96** epicidade
+- **51:43.60** então a pessoa se inscreve num
+- **51:45.68** lançamento do cara a pessoa vai no
+- **51:47.32** evento do cara ela tem de fato a
+- **51:49.52** sensação de que ela tá fazendo parte de
+- **51:51.96** uma grande transformação que tira ela
+- **51:54.96** daquilo que é cotidiano
+- **51:59.48** tira ela do que é cotidiano a sua
+- **52:02.44** comunicação no digital para desenvolver
+- **52:04.72** liderança de movimento ela precisa tirar
+- **52:07.72** as pessoas do
+- **52:09.56** cotidiano mesmo
+- **52:11.80** que seja o cotidiano você mas eu eu
+- **52:15.32** ensino as pessoas a terem uma vida
+- **52:16.92** cotidiana né chegou um cara ontem outro
+- **52:19.44** dia para mim Mateus de Luca beijo Mateus
+- **52:21.48** de Luca tu é bravo demais meu irmão um
+- **52:23.52** cara especialista em conteúdo ele chegou
+- **52:25.76** e falou cara é é complicado essa coisa
+- **52:27.96** que você fala da jornada Épica não é É
+- **52:31.52** complicado que você fala isso da jornada
+- **52:33.44** Épica porque o que eu defendo e o que eu
+- **52:35.92** vendo é a vida comum eu defendo que as
+- **52:38.88** pessoas têm que ter uma vida comum uma
+- **52:40.48** vida digna sem muita epicidade eu falei
+- **52:43.92** cara essa é exatamente a sua função você
+- **52:46.00** não entendeu que a sua liderança de
+- **52:47.68** movimento o a sua presença como líder de
+- **52:50.84** movimento nada mais é do que a pessoa
+- **52:53.48** que vai trazer epicidade à Vida comum é
+- **52:56.72** a pessoa que vai fazer as pessoas
+- **52:58.16** enxergarem epicidade na vida comum
+- **53:01.48** enxergarem significado na vida comum
+- **53:04.60** porque o ser humano ele precisa dois
+- **53:07.56** significados o ser humano ele é um ser
+- **53:10.00** por si só filosófico a nós não somos
+- **53:12.68** seres materiais e um dos maes erros da
+- **53:15.24** civilização até agora foi atribuir tudo
+- **53:18.64** a significados únic e exclusivamente
+- **53:21.00** materiais tirando a
+- **53:23.52** transcendência tirando a a simbólica
+- **53:26.60** tirando né a linguagem não material
+- **53:30.56** associada então o cara vê uma casa é uma
+- **53:32.48** casa ele vê uma roupa é uma roupa ele vê
+- **53:34.80** um celular é um celular ele vê uma
+- **53:36.52** caneta é uma caneta ele não tem a
+- **53:38.40** capacidade de enxergar sonhos verdades
+- **53:41.08** eh histórias por trás das coisas
+- **53:44.36** materiais que existem quando eu tiro o
+- **53:47.04** ser humano disso ele chega numa linha
+- **53:49.64** filosófica que é a linha filosófica do
+- **53:51.60** nilismo né o nilismo ele é extremamente
+- **53:55.00** materialista o que que é Oil nmo nilismo
+- **53:57.52** é quando eu paro de ver sentido na vida
+- **54:00.52** isso é nilismo eu paro de enxergar
+- **54:03.32** sentido na vida porque se tudo é
+- **54:05.96** matéria a vida não tem nenhum sentido a
+- **54:08.32** vida não tem nenhum nenhum brilho a vida
+- **54:10.16** não tem nenhuma poesia a vida não tem
+- **54:11.72** nenhum né Nada Maior para me agarrar
+- **54:15.32** então a função do líder de movimento
+- **54:17.88** sobretudo a função do Idealista no
+- **54:20.00** mercado digital é fazer com que a
+- **54:22.24** audiência possa se sentir de novo nessa
+- **54:25.00** jornada Épica fazer com que a audiência
+- **54:27.44** possa de novo se sentir dentro dessa
+- **54:30.16** grande transformação mesmo que seja uma
+- **54:33.32** grande transformação interna você fal
+- **54:34.96** Davi mas eu não tenho uma grande
+- **54:37.24** caus eu não tenho uma grande causa eu
+- **54:40.00** sou um cara da vida cotidiana eu defendo
+- **54:42.04** que as pessoas tem que ter uma vida
+- **54:43.32** comum ótimo é grande causa Essa é grande
+- **54:47.56** causa sua grande causa é defender galera
+- **54:51.12** o significado e a verdade estão na vida
+- **54:53.28** comum isso é por si só uma grande causa
+- **54:57.04** porque não existe a inexistência da
+- **54:59.52** ideologia a ideologia é algo presente no
+- **55:02.76** ser humano porque ideologia é visão de
+- **55:05.12** mundo se ideologia é visão de mundo ela
+- **55:07.40** é intrinsecamente presente no ser humano
+- **55:10.00** não dá para não ser ideológico o ser
+- **55:12.72** humano ele é um ser ideológico o ser
+- **55:14.92** humano ele é um ser que discursa que
+- **55:16.60** narra e que dá significados à visão dá
+- **55:19.68** significados ao mundo dá significados à
+- **55:22.40** própria vida por isso que o mercado
+- **55:25.20** Coach vende tanto
+- **55:28.48** porque um um dos assuntos que mais tá em
+- **55:30.96** alta nos últimos tempos é o famoso e o
+- **55:33.84** tal do propósito de
+- **55:36.72** vida é uma busca intrínseca do ser
+- **55:39.72** humano e é função do Especialista não só
+- **55:42.28** entregar um conteúdo mas dá sentido pra
+- **55:44.24** vida das pessoas quando o especialista
+- **55:46.80** ele para de Só entregar um conteúdo e
+- **55:49.16** ele começa a dar mais sentido à vida das
+- **55:51.40** pessoas e ele começa a atribuir
+- **55:53.60** significados e uma unidade de linguagem
+- **55:55.96** ele cria um movimento porque agora essas
+- **55:58.04** pessoas passam a ter um propósito comum
+- **55:59.88** junto com esse Líder não só um conteúdo
+- **56:02.16** para aprender elas não estão ali para
+- **56:05.44** aprender com um professor elas estão ali
+- **56:07.60** para serem guiadas por um líder para um
+- **56:10.40** propósito comum isso obviamente engaja
+- **56:12.84** muito mais isso obviamente vende muito
+- **56:14.96** mais você tem taxas de conversão muito
+- **56:17.08** maiores você tem níveis de de autoridade
+- **56:20.64** de de e de conversão e de engajamento
+- **56:24.12** muito maiores de atração das pessoas
+- **56:25.80** certas muito maior Mas acima de tudo
+- **56:28.04** você consegue de fato representar pra
+- **56:31.88** pessoa presença de algo que é mais do
+- **56:34.52** que simplesmente material né O que o
+- **56:36.60** globalismo fez foi tornar tudo material
+- **56:38.60** foi dizer olha nada tem significado
+- **56:41.32** transcendente não tá gente tudo é
+- **56:44.12** matéria todos somos matéria e vocês vão
+- **56:47.12** morrer
+- **56:48.40** matéria que que a visão materialista faz
+- **56:51.36** né Essa visão materialista ela torna o
+- **56:53.76** ser humano um completo do incompetente
+- **56:56.92** Essa é
+- **56:58.12** verdade torna o ser humano
+- **57:01.40** incompetente torna o ser humano sem
+- **57:03.64** capacidade de liderar guiar e
+- **57:05.20** desenvolver torna o ser humano burro
+- **57:07.52** torna o ser humano escravo da cultura
+- **57:09.76** woke escravo de político porque se tudo
+- **57:12.28** é matéria eu não tenho a capacidade de
+- **57:13.84** atribuir significado transcendental e
+- **57:16.84** simbólico a nada a vida perde a poesia
+- **57:19.72** meu irmão a vida perde a poesia e todo
+- **57:22.24** líder de movimento ele tem que ser um
+- **57:23.84** poista em algum lugar ele tem que ser
+- **57:25.36** alguém que vai trazer sentido pras
+- **57:28.04** coisas percebe porque o líder o lugar
+- **57:33.44** propício pro Líder nascer é o lugar da
+- **57:36.08** ausência de
+- **57:37.48** sentido Vocês estão entendendo essas
+- **57:39.92** merdas que eu tô
+- **57:41.32** falando Vocês estão entendendo vocês
+- **57:43.52** estão
+- **57:45.56** entendendo ou vocês são tá fingindo que
+- **57:48.68** vocês estão
+- **57:54.16** entendendo e eu ainda estou falando
+- **57:56.48** sobre marketing digital tá Eu não parei
+- **57:59.76** nenhum momento dessa
+- **58:01.80** Live de falar de marketing
+- **58:11.24** digital tão fingindo que tão entendendo
+- **58:13.56** é muito bom né galera eu fingo que dou
+- **58:16.68** aula vocês fingem que entendem
+- **58:20.16** entendeu E a gente fica vendo junto
+- **58:22.96** vídeo de onça comendo cabeça de jacaré
+- **58:27.16** pode ser fica vendo M junto ô galera
+- **58:29.04** fala aí ó escreve sim aí nos comentários
+- **58:31.08** se amanhã vocês querem que na Live de
+- **58:32.60** amanhã eu faça uma análise de
+- **58:34.76** perfil aqui no YouTube para ficar
+- **58:38.36** salva eu vou selecionar uma pessoa eu
+- **58:41.96** vou selecionar uma pessoa de dentro da
+- **58:46.52** minha de dentro do meu canal fechado eu
+- **58:49.80** tenho canal fechado no
+- **58:51.40** Instagram Sabe aquele canal diário lá o
+- **58:54.16** diário Idealista eu vou selecionar uma
+- **58:57.24** pessoa de dentro do diário Idealista
+- **58:59.88** para analisar o perfil amanhã beleza
+- **59:03.24** então se você ainda não tá no meu canal
+- **59:05.08** lá o diário Idealista aquele canalzinho
+- **59:07.44** lá do Direct do Instagram entra no meu
+- **59:10.92** canal que se você tiver dentro do meu
+- **59:13.20** canal você vai ter a chance de amanhã
+- **59:15.88** ter o perfil analisado por
+- **59:19.12** mim beleza você vai ter a chance de
+- **59:21.96** amanhã ter o perfil analisado por mim
+- **59:27.24** Aí eu entro ao vivo aqui abro na telinha
+- **59:29.52** aqui o teu teu perfil ó amanhã vai ser
+- **59:33.48** análise de perfil Ó seu perfil aqui aqui
+- **59:37.36** ó vou abrir aqui o perfil do Instagram
+- **59:40.72** não
+- **59:41.96** é e vou fazer ao vivo uma análise de
+- **59:45.00** perfil
+- **59:46.12** Beleza tamo junto inclusive Deixa eu
+- **59:49.04** fazer um Story aqui avisando da análise
+- **59:51.96** de perfil ó se liga
+- **59:56.36** se
+- **01:00:00.04** liga deixa eu ligar
+- **01:00:03.00** aqui
+- **01:00:09.68** ó aí galera combinei com o pessoal do
+- **01:00:13.48** YouTube aqui ó pessoal todo mandando sim
+- **01:00:16.68** que amanhã eu vou fazer análise de
+- **01:00:19.28** perfil Então imagina o seu perfil aqui ó
+- **01:00:23.12** imagina o seu ar aqui imagina o seu
+- **01:00:25.16** perfil D e como é que eu faço para ter o
+- **01:00:27.08** perfil analisado por você amanhã no Zoom
+- **01:00:30.32** muito simples tá você vai entrar aqui no
+- **01:00:32.72** Diário Idealista que é o canal e eu vou
+- **01:00:35.44** sortear um ou dois sortear o [ __ ] eu
+- **01:00:38.04** vou escolher um ou dois perfis que eu
+- **01:00:40.04** quero analisar lá
+- **01:00:44.28** dentro boa e
+- **01:00:48.32** aí fechou tamos junto minha gente ó
+- **01:00:51.84** Muito bom est com vocês todos os dias
+- **01:00:53.68** aqui ao vivo essa as lives estão ficando
+- **01:00:56.76** salvas como vídeo no YouTube Eu acho uma
+- **01:00:58.76** delícia poder falar de assuntos mais
+- **01:01:00.48** complexos e quanto mais vocês tiverem a
+- **01:01:03.92** capacidade de acompanhar esses meus
+- **01:01:06.28** raciocínios mas eu consigo trazer
+- **01:01:09.88** assuntos um pouco mais complexos porque
+- **01:01:11.48** para ser muito sincero com vocês o
+- **01:01:13.36** principal motivo que me fez vir pro
+- **01:01:14.92** YouTube não foi nem o formato em si
+- **01:01:17.60** porque eu gosto daquele formatinho mais
+- **01:01:19.20** rápido do Instagram mas eu tava cansado
+- **01:01:21.96** do nível de consciência da audiência do
+- **01:01:23.96** Instagram eu acho que de fato existem
+- **01:01:27.52** pessoas dispostas de verdade a serem
+- **01:01:30.12** líderes dispostas de verdade a serem
+- **01:01:31.96** idealistas que querem construir negócio
+- **01:01:34.20** querem botar a cara querem contratar
+- **01:01:35.72** gente querem fazer milhão que não são
+- **01:01:37.76** Sabe adolescente zinhos de de de
+- **01:01:40.68** brincadeira no mercado digital eu tava
+- **01:01:42.92** sentindo que as minhas lives no
+- **01:01:44.80** Instagram tavam topo de funil demais e
+- **01:01:47.52** que eu precisava aprofundar um pouco
+- **01:01:49.36** mais a nossa tribo para que a gente
+- **01:01:51.40** pudesse ter uma comunicação mais
+- **01:01:53.84** profunda para que eu pudesse trazer a
+- **01:01:55.92** assuntos um pouco mais densos para que
+- **01:01:57.64** eu pudesse dar aula no iPad para que eu
+- **01:01:59.68** pudesse trazer exemplos ver vídeo com
+- **01:02:01.56** vocês fazer react com vocês esse tipo de
+- **01:02:04.48** coisa por isso eu preferi então vir pro
+- **01:02:08.92** YouTube Esse foi o principal motivo né
+- **01:02:10.56** além de ficar salvo e dar watch time
+- **01:02:12.24** para [ __ ] Além disso eu consigo
+- **01:02:15.68** trazer uma qualidade maior de conteúdo
+- **01:02:18.08** aqui para vocês mas para isso eu preciso
+- **01:02:20.44** que vocês assistam ao vivo deixem o like
+- **01:02:22.48** aqui no canal e ó Davi quero tua ajuda
+- **01:02:25.04** para criar o meu quero tua ajuda para
+- **01:02:28.00** criar o meu discurso ideológico quero a
+- **01:02:30.48** sua ajuda para reposicionar a
+- **01:02:32.68** comunicação do meu negócio para criar o
+- **01:02:34.72** meu movimento O que que você vai fazer
+- **01:02:36.32** você vai clicar na não sei se tem link
+- **01:02:39.28** aqui embaixo acho que a gente não
+- **01:02:40.40** colocou porque deu merra na transmissão
+- **01:02:42.24** Mas de qualquer
+- **01:02:43.64** forma depois eu vou colocar o link aqui
+- **01:02:46.08** embaixo tá você que tá assistindo na
+- **01:02:47.68** gravação eu vou colocar o link aqui
+- **01:02:49.52** embaixo para você aplicar pro nosso
+- **01:02:51.76** programa de implementação de se meses
+- **01:02:54.80** inteiros onde eu vou passar seis meses
+- **01:02:57.00** junto com você aplicando cada um dos
+- **01:03:00.44** pilares da metodologia dentro do teu
+- **01:03:02.68** negócio para você se posicionar como
+- **01:03:04.76** líder de movimento construir uma
+- **01:03:06.16** comunidade engajada atrair engajar e
+- **01:03:08.40** converter os clientes certos e
+- **01:03:10.16** finalmente ser visto como referência do
+- **01:03:11.84** seu mercado fechou minha gente os novos
+- **01:03:14.60** sejam bem-vindos os antigos continuem
+- **01:03:16.88** por aqui Avante idealistas até amanhã
+<!-- TRANSCRIPT-END -->

@@ -1,0 +1,973 @@
+---
+id: "dr-tratados-transcricoes-yt-5stqfvd-gmm"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/5StqFVD-GMM.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=5StqFVD-GMM"
+source_path: "brutos/davi/youtube_native/5StqFVD-GMM.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "a9cde6096d6da4f2cd476eb66d344e8ac3891dafb03382cb724512176ede33cd"
+trust_status: "unreviewed"
+source_id: "yt:5StqFVD-GMM"
+source_date: "2023-02-14"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2305
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Como criar um MOVIMENTO
+
+Fonte: [Como criar um MOVIMENTO](https://www.youtube.com/watch?v=5StqFVD-GMM). Publicação: 2023-02-14. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/5StqFVD-GMM.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/grande-ideal|Grande ideal]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/identidade-e-pertencimento|Identidade e pertencimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/inimigo-em-comum|Inimigo em comum]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:01.68** Brasil mais uma live diária agora num
+- **00:06.18** formato diferente né vou começar hoje
+- **00:08.64** oficialmente as nossas lives aqui no
+- **00:11.40** YouTube né a ideia que agora a gente
+- **00:13.70** centraliza as lives diárias Aqui faça
+- **00:16.56** lives um pouco mais profundas com
+- **00:18.42** conteúdo um pouco mais dinâmico
+- **00:19.80** entregando coisas maiores já que a
+- **00:23.28** plataforma permite isso aqui para a
+- **00:24.66** gente né Hoje vamos falar sobre como
+- **00:26.70** começar um movimento do zero né como
+- **00:29.04** começar o movimento as bases de um
+- **00:31.02** movimento como é que isso funciona para
+- **00:33.12** ser imputado no seu negócio que é
+- **00:36.18** realmente o que faz diferença colocar um
+- **00:38.88** lança
+- **00:39.90** quando eu falo sobre criação de
+- **00:41.76** movimento a maior parte das pessoas
+- **00:43.64** passam a ter direto na hora que eu falo
+- **00:46.32** sobre o tema uma visão prática da coisa
+- **00:48.86** diretamente uma visão prática
+- **00:50.58** diretamente uma visão que leva a pensar
+- **00:52.98** tá bom criança no movimento é
+- **00:54.48** simplesmente uma estratégia de marketing
+- **00:56.88** digital senão eu tô nesse lugar do
+- **01:00.06** marketing digital hoje ajudando pessoas
+- **01:01.98** a se posicionarem no edital mas
+- **01:05.24** criação de movimentos em verdade vai
+- **01:07.86** muito além de marketing digital Criação
+- **01:10.98** em movimento é um estilo de vida é uma
+- **01:12.54** forma de ver o cliente é uma forma de
+- **01:14.22** ver seu negócio é uma forma de ver o
+- **01:15.72** mundo como um todo e a gente vai
+- **01:17.10** discorrer um pouco mais sobre isso
+- **01:18.30** aprofundar um pouco mais sobre isso hoje
+- **01:19.92** achar um assunto extremamente
+- **01:21.36** interessante qual que eu vou ler tá
+- **01:23.54** quando a gente entende a base da criação
+- **01:26.40** do movimento a gente tem que começar
+- **01:28.20** entendendo que tudo isso se baseia na
+- **01:32.82** forma que funciona o ser humano como
+- **01:35.16** funcionamento do ser humano como
+- **01:36.54** funciona as necessidades humanas Qual é
+- **01:39.00** a busca a nível antropológico entendendo
+- **01:42.36** que as pessoas não compram produtos
+- **01:45.48** quando a gente passa a entender que as
+- **01:47.22** pessoas não compram produtos mas sim
+- **01:49.20** identidade hipertecimento a gente passa
+- **01:52.02** a entender que as pessoas elas não
+- **01:53.22** compram serviços mas sim pertencimento a
+- **01:56.34** uma tribo a vontade de pertencer uma
+- **01:58.26** causa maior de sentir que estamos sendo
+- **02:00.30** parte de uma coisa construída por um
+- **02:02.70** futuro maior
+- **02:04.68** você entendendo isso passa a ter uma
+- **02:07.50** visão naturalmente diferente sobre o seu
+- **02:09.54** negócio você passa até a visão diferente
+- **02:11.82** você passa ver as coisas com uma visão
+- **02:13.98** um pouco mais humana e menos prática
+- **02:15.90** pragmático o digital ele se tornou prato
+- **02:18.54** pragmático demais as pessoas se
+- **02:20.70** esqueceram da relação humana da coisa de
+- **02:23.70** que no fundo o que as pessoas querem é
+- **02:25.56** pertencer uma tribo e a identidade de
+- **02:27.96** uma causa as pessoas querem dizer assim
+- **02:29.40** olha só eu pertenço Olha só eu faço
+- **02:32.22** parte eu acredito a gente tem essa
+- **02:36.18** tendência natural é uma coisa tão
+- **02:37.74** natural que sempre que vem a minha
+- **02:39.48** eleição a gente vai para esse lugar
+- **02:41.82** sempre vem uma nova crise política a
+- **02:44.76** gente vai para esse lugar o ser humano
+- **02:46.44** ele tem uma necessidade de viver nesse
+- **02:48.36** lugar de estar no lugar de Eu acredito
+- **02:51.36** em alguma coisa maior do que eu eu
+- **02:53.34** pertenço a uma tribo de pessoas
+- **02:55.08** parecidas comigo então entenda a lógica
+- **02:57.90** já anota isso na tua cabeça as pessoas
+- **02:59.94** Elas compram e vão comprar sempre acima
+- **03:02.22** de tudo identidade e pertencimento
+- **03:04.56** três marcas mais valiosas da história o
+- **03:08.40** que elas estão fazendo é vender
+- **03:10.26** identidade pertencimento e não vender
+- **03:12.06** produtos Se você olhar Apple Se você
+- **03:14.10** olhar Nike coca-cola Se você olhar Rolex
+- **03:17.70** Se você olhar Dove no Brasil uma marca
+- **03:19.86** bem conhecida que dá para dar uma
+- **03:21.42** clareza para vocês como funciona todas
+- **03:23.82** elas em algum nível elas estão vendendo
+- **03:25.38** identidade pertencimento
+- **03:27.42** mas estão vendendo você pertencer a uma
+- **03:30.24** causa você pertencer a uma tribo você
+- **03:32.76** acreditar em uma visão de mundo em um
+- **03:35.10** sonho compartilhado essa é a visão
+- **03:37.38** principal que permeia e que dá vazão a
+- **03:40.68** ideia da criação de um movimento do
+- **03:42.78** porque se deve investir em criar um
+- **03:44.70** movimento no digital
+- **03:46.56** se deve investir em criar um movimento
+- **03:48.62** justamente porque as pessoas compram
+- **03:51.84** acima de tudo sonhos compartilhados e
+- **03:55.14** como as pessoas compram sonhos
+- **03:56.76** compartilhados é muito simples para mim
+- **04:01.38** vender ou compartilhamento desse sonho e
+- **04:04.20** fazer com que a Massa se mova em direção
+- **04:06.78** uma causa e não simplesmente a compra de
+- **04:10.20** um produto porque quando é só a compra
+- **04:12.48** de um produto as pessoas se prendem
+- **04:15.30** único exclusivamente a necessidade da
+- **04:17.40** aquilo ali então se o produto ele tem
+- **04:20.28** uma necessidade suprido se a tua
+- **04:22.26** necessidade é suprida pelo produto
+- **04:23.58** naturalmente você não precisa mais dele
+- **04:26.04** e se você não precisa mais dele para que
+- **04:28.26** que você vai comprar de mim de novo foi
+- **04:30.60** para o saco meu LTV foi para o saco a
+- **04:33.06** construção
+- **04:33.80** continua do meu negócio agora se eu
+- **04:37.32** penso em identidade hipertecimento como
+- **04:40.16** foco da construção de toda a minha
+- **04:43.14** comunicação
+- **04:44.42** se eu penso em identidade hipertecimento
+- **04:47.22** como foco da construção de todo o meu
+- **04:51.36** significado de todo o meu stortélio de
+- **04:54.36** tudo aquilo que conecta com o cliente
+- **04:56.28** final
+- **04:57.36** o que eu tô fazendo é tocar naquilo que
+- **04:59.52** existe mais de profundo
+- **05:01.34** antropologicamente falando
+- **05:06.56** antropologicamente falando o ser humano
+- **05:08.52** busca por identidade hipertecimento
+- **05:11.54** antropologicamente falando a gente quer
+- **05:14.28** pertencer e dizer assim olha eu faço
+- **05:16.32** parte dessa tribo porque é algo que
+- **05:19.50** conecta diretamente com o teu caminho de
+- **05:21.42** individuação enquanto o ser humano né
+- **05:23.34** caminho da individuação calo Young
+- **05:25.70** psicanalista trouxe pra gente Entenda
+- **05:28.74** como caminho de individuação o processo
+- **05:31.02** evolutivo individual tá eu preciso que
+- **05:33.66** vocês entendam como caminho de
+- **05:34.86** individuação o processo evolutivo
+- **05:37.08** individual você quer fazer sentido
+- **05:39.42** então o ser humano dentro do seu
+- **05:41.58** processo evolutivo individual ele tem a
+- **05:45.36** necessidade de viver esse processo
+- **05:47.70** evolutivo individual de forma coletiva
+- **05:50.48** Esse é o grande argumento o ser humano
+- **05:53.54** ele precisa viver o processo evolutivo
+- **05:56.40** individual de forma coletiva e quanto
+- **05:59.76** mais ele vive de forma coletiva mas é
+- **06:01.92** acelera o individual já que ele tá perto
+- **06:04.32** de pessoas as quais ele pode modelar já
+- **06:07.32** que ele tá perto de pessoas as quais Ele
+- **06:10.02** sente que algum nível tão próximo a ele
+- **06:12.42** são espelhos da identidade dele a gente
+- **06:15.12** acelera mais rapidamente a nossa
+- **06:17.16** identificação a gente acelera mais
+- **06:19.50** rapidamente o nosso a evolução enquanto
+- **06:21.24** o indivíduo a partir do momento que a
+- **06:23.40** gente faz parte de um grupo que
+- **06:25.20** compartilha daquelas mesmas crenças que
+- **06:27.72** compartilha da igreja dos desejos que
+- **06:30.00** compartilha aquele mesmo medo porque
+- **06:31.92** como se a gente espelhasse para fora em
+- **06:34.38** escala aquilo que a gente tem dentro
+- **06:36.42** saca Essa é a lógica a lógica então é
+- **06:39.48** que o processo evolutivo individual ele
+- **06:41.34** é acelerado quando
+- **06:44.36** permeado e palpado dentro de um coletivo
+- **06:47.30** e esses coletivos inconscientemente uma
+- **06:50.28** busca do ser humano esses coletivos
+- **06:53.34** inconscientemente são busca a gente tá
+- **06:55.56** buscando o tempo inteiro pessoa do time
+- **06:56.88** quando ser humano enquanto ser humano tu
+- **06:58.50** tá buscando pelo coletivo você quer
+- **07:00.66** fazer parte do partido político da
+- **07:02.94** religião da igreja do time de futebol da
+- **07:06.00** galera do futebol de quarta da galera
+- **07:07.68** que prefere Skol da galera que prefere
+- **07:09.72** Dove da galera que prefere iPhone da
+- **07:12.18** galera que prefere Samsung você quer
+- **07:14.10** estar sempre fazendo parte de uma galera
+- **07:15.30** que prefere alguma coisa mas não é pela
+- **07:17.88** preferência ao produto em si é pela
+- **07:19.38** galera você quer pertencer aquela galera
+- **07:22.02** então quando a gente começa a avaliar o
+- **07:25.50** processo de construção do ser humano
+- **07:28.56** enquanto ser social e também quando você
+- **07:31.02** é de consumo porque se eu sou um
+- **07:32.40** sentimento social é o som seja consumo
+- **07:34.02** já que hoje a sociedade é baseada no
+- **07:37.02** consumo entendendo o ser humano enquanto
+- **07:39.00** ser de consumo eu preciso ligar
+- **07:41.04** diretamente a esse fato entender que
+- **07:43.08** beleza enquanto ser de consumo o
+- **07:46.14** comportamento social do ser humano é
+- **07:48.84** querer pertencer a tribo é lutar por uma
+- **07:51.60** causa maior é ter a necessidade de dizer
+- **07:53.94** eu sou e eu faço parte
+- **07:56.94** Então se as pessoas têm essa necessidade
+- **07:58.62** de eu sou e eu faço parte é lógico
+- **08:03.30** e quando era a gente palpável que tribos
+- **08:07.76** sejam objeto de desejo
+- **08:11.58** que movimentos
+- **08:13.28** sejam objetos
+- **08:15.90** então a gente começa a tratar o
+- **08:17.40** movimento não como algo que você como
+- **08:19.14** empresário que você como empreendedor
+- **08:20.64** vai comunicar sua audiência através da
+- **08:23.28** sua marca para
+- **08:25.10** fazê-la sentir identidade e
+- **08:27.36** pertencimento não é isso é você entender
+- **08:31.08** que do lado de lá audiência já tem essas
+- **08:33.60** necessidades O que você está fazendo É
+- **08:35.16** só suprir essa necessidade de algo que
+- **08:37.74** ela já busca por isso só porque faz
+- **08:40.02** parte do caminho dela de procedimento
+- **08:42.72** evolutivo é algo natural ela buscar
+- **08:46.02** tribos da pertencer e ela vai querer
+- **08:48.24** sempre pertencer alguma tribo Qualquer
+- **08:50.10** que seja pode ser a sua pode não ser a
+- **08:52.20** sua pode ser a sua causa pode não ser a
+- **08:54.06** sua causa o ser humano ele se move em
+- **08:57.12** defesa de causa do que acelera a
+- **08:58.68** história é a defesa de causas olha pra
+- **09:00.96** história faz um background de como que a
+- **09:03.00** gente viveu a história da humanidade até
+- **09:04.50** aqui isso é perceber de uma maneira
+- **09:05.94** muito clara que tudo que não quer
+- **09:08.10** acelerou a história que me fez a
+- **09:10.62** história agir a história acontecer a
+- **09:13.26** história evoluir de uma forma de outra
+- **09:15.06** era
+- **09:20.10** eram comunidades erguidas lutando por
+- **09:23.28** uma mesma causa contra o mesmo inimigo a
+- **09:26.70** favor de um mesmo Líder buscando o mesmo
+- **09:29.28** sonho com partilhado entende então esse
+- **09:33.96** sonho compartilhado ele é o futuro que
+- **09:37.62** vamos buscar então entenda movimento não
+- **09:40.62** como a construção de uma comunidade
+- **09:42.00** movimento não é a construção de uma
+- **09:43.92** comunidade entende isso movimento não é
+- **09:46.62** a constitucionalidade comunidade é uma
+- **09:48.78** coisa movimento é outra o Davi mas o
+- **09:51.60** movimento ele precisa ter uma comunidade
+- **09:52.68** Não precisa já vou chegar lá mas não
+- **09:55.14** necessariamente uma comunidade é um
+- **09:57.60** movimento que é uma comunidade
+- **09:59.10** comunidade comunidade
+- **10:01.40** comunidade Ou seja a necessidade de ter
+- **10:04.86** uma unidade
+- **10:06.18** unidade própria aqui dentro uma
+- **10:09.36** necessidade de ter um grupo com uma
+- **10:10.86** unidade própria
+- **10:12.84** somos um só acreditando de uma só coisa
+- **10:15.30** sangue do mesmo sangue família tio de
+- **10:17.28** forró religião Isso é uma comunidade
+- **10:19.44** somos os cristãos somos hoje nazistas
+- **10:22.50** somos os judeus somos dois somos os
+- **10:25.74** crime somos os entenda isso queremos
+- **10:29.22** dizer que somos os
+- **10:31.20** Então isso é comunidade é uma unidade
+- **10:33.24** construída certo movimento é uma
+- **10:37.20** história
+- **10:38.18** movimenta uma história sobre quem somos
+- **10:41.10** para onde estamos indo em que
+- **10:44.16** acreditamos contra quem lutamos e quem
+- **10:46.26** seguimos
+- **10:49.52** é uma história sobre quem somos para
+- **10:52.62** onde estamos indo
+- **10:54.78** contra quem lutamos em que acreditamos
+- **10:57.12** em quem seguimos a nota isso movimenta
+- **10:59.94** minha história sobre quem somos para
+- **11:01.98** onde estamos indo
+- **11:03.72** contra quem lutamos em que acreditamos e
+- **11:06.54** quem se
+- **11:09.24** bem
+- **11:15.92** o cristianismo é uma história sobre quem
+- **11:19.20** somos
+- **11:20.64** para onde estamos indo
+- **11:24.12** Quem Somos Nós estamos indo em que
+- **11:26.40** acreditamos conta que lutamos e quem
+- **11:28.20** seguimos não é
+- **11:29.70** o Cristiane Não é ele não gabarito
+- **11:35.72** quem somos os cristãos para onde estamos
+- **11:38.40** indo para o paraíso para assumir com
+- **11:39.96** Deus em que acreditamos amar a Deus
+- **11:42.66** acima de tudo ao próximo como a si mesmo
+- **11:44.04** Jesus salvador da terra quem seguimos
+- **11:47.22** ele mesmo contra quem lutamos o diabo
+- **11:49.74** Opa espera aí eu tenho padrão aí ah
+- **11:52.56** somos dois comunistas Espera aí quem
+- **11:55.08** somos dois comunistas
+- **11:57.20** para onde estamos indo para o mundo né
+- **12:00.54** para o mundo onde as pessoas todas o
+- **12:04.26** topicamente teriam uma única
+- **12:07.52** necessidade uma única necessidade comum
+- **12:11.16** em que agora a gente Supre a necessidade
+- **12:12.84** comum e coloca o coletivo acima do
+- **12:15.06** individual né ou seja para onde estamos
+- **12:17.46** indo para que sonho compartilhado
+- **12:19.80** Estamos indo para que sociedade estamos
+- **12:21.30** indo
+- **12:22.44** em terceiro em que acreditamos
+- **12:24.48** acreditamos em um mundo e que todos são
+- **12:25.98** iguais a gente não existem Barreiras
+- **12:27.60** sociais de classe
+- **12:30.08** essa teoria de artes Ou seja é o em que
+- **12:34.02** acreditamos a gente tem contra quem
+- **12:36.48** Lutamos contra o fascismo contra o
+- **12:37.98** capitalismo contra a grande
+- **12:42.36** o grande a propriedade individual isso é
+- **12:46.26** contra o que o comunismo luta e quem se
+- **12:49.50** rimos Então a gente tem Stalin Che
+- **12:51.36** Guevara Lenin tá tá tá tá Marx e por aí
+- **12:53.70** vai ou seja sempre um grande ideal um
+- **12:56.64** líder corajoso um inimigo ameaçador uma
+- **12:58.80** comunidade identificada e tudo isso
+- **13:00.54** permeado buscando uma grande causa um
+- **13:03.60** grande fim um grande sonho compartilhado
+- **13:06.38** essa é a base do movimento então um
+- **13:09.24** grande ideal um líder corajoso o inimigo
+- **13:11.88** ameaçador e uma comunidade identificada
+- **13:13.38** isso foi mapeado por mim tá não existe
+- **13:16.08** um livro algum porque quando eu comecei
+- **13:18.66** a me aprofundar em estratégias de
+- **13:20.88** dominação política quando eu era
+- **13:22.56** marqueteiro político quando eu estudava
+- **13:24.36** muito a movimentação das massas logo que
+- **13:28.26** eu transicionei para o marketing eu
+- **13:30.54** procurei sobre Primal branding e sobre
+- **13:32.70** procurar algumas coisas de Émile durk
+- **13:35.58** então sociólogo que eu gosto muito eu
+- **13:37.38** falo muito de tocar Ele traz pra gente
+- **13:40.14** uma visão da estrutura
+- **13:42.30** né organizacional das religiões essa
+- **13:45.36** estrutura organizacional das religiões é
+- **13:47.28** extremamente poderosa na cultura
+- **13:48.60** organizacional de um negócio por exemplo
+- **13:50.22** então Durkheim para mim ele é o cara que
+- **13:52.50** mais contribuiu de verdade né com essa
+- **13:55.14** com essa sensação de consciência
+- **13:56.28** coletiva e da construção de uma tribo
+- **13:59.04** através da crença eu aprendi muito com
+- **14:01.38** dor cai sobre isso e é parte da minha
+- **14:04.50** teoria era muito vem das bases do
+- **14:07.92** émeridor Cain mas entenda né quando
+- **14:11.04** então a gente eu procurei sobre
+- **14:13.34** várias estruturas de Tortelli e
+- **14:15.60** construção de casa eu senti que faltava
+- **14:17.82** um Uno faltava uma grande um grande
+- **14:20.58** resumo único do que ter medo do que
+- **14:22.80** queria um movimento qual que é o grande
+- **14:24.36** resumo único do que ter medo do que cria
+- **14:25.98** um movimento um grande ideal um líder
+- **14:27.84** corajoso um inimigo era essa dor de uma
+- **14:29.70** comunidade Cara essa é a lógica
+- **14:32.58** sempre a mesma coisa um grande ideal um
+- **14:35.28** líder corajoso um inimigo ameaçador e
+- **14:37.38** uma comunidade identificada Quem que é o
+- **14:40.08** grande ideal grande ideal é aquele
+- **14:41.82** slogan né É aquele grande slogan é
+- **14:44.64** aquela grande causa resumida do
+- **14:46.38** movimento quando o bolsonaro Vira pra
+- **14:49.08** gente e diz assim ó Brasil acima de tudo
+- **14:50.88** Deus acima de todos
+- **14:53.60** quando ele diz Deus Padre família
+- **14:56.48** trabalhadores do mundo unidos quando a
+- **14:59.94** gente diz por exemplo cara tem muito
+- **15:03.06** massa do da coca-cola já usou Shaker
+- **15:05.82** quando a Nike diz Jesus quando a Apple
+- **15:10.92** diz pense diferente isso é um grande
+- **15:12.78** ideal o grande ideal
+- **15:16.92** ele é esse grande resumo esse grande
+- **15:19.92** resumo da causa de um grande grito de
+- **15:23.10** guerra em um slogan do movimento que vai
+- **15:26.04** ser sempre repetido por esse fiéis mas
+- **15:28.38** 60 e repetido por essa comunidade Essas
+- **15:30.06** pessoas vão gritar isso na rua vamos
+- **15:31.86** usar na camiseta vão gritar levantar a
+- **15:35.16** bandeira né Vamos gritar na frente de
+- **15:37.14** prédios do governo o grande ideal ele é
+- **15:40.08** sempre essa frase curta esse grito de
+- **15:42.90** guerra que o cara pode tatuar no braço e
+- **15:45.78** que define toda a causa do movimento
+- **15:48.36** construída e resumida em uma frase
+- **15:51.66** então isso a gente chama de grande ideal
+- **15:54.08** é toda causa do movimento construída e
+- **15:57.60** resumida em uma frase certo o líder
+- **16:00.48** corajoso já é o que o líder corajoso é o
+- **16:02.76** posicionamento do líder é como o líder
+- **16:06.12** se posiciona diante da humanidade o
+- **16:07.86** líder do movimento se esforço na como
+- **16:10.02** líder de movimento você precisa ser
+- **16:11.70** aquele primeiro a gritar o primeiro a
+- **16:13.68** levantar a voz tudo pode ser mudado
+- **16:16.20** vocês têm que entender isso aqui tudo
+- **16:18.24** pode ser mudado tudo pode ser mudado se
+- **16:22.20** você olha para o processo social você
+- **16:26.52** percebe que para gerar lucro em uma
+- **16:28.08** empresa para mudar a história de uma
+- **16:29.34** família para mudar a sua história para
+- **16:31.02** mudar a história da sociedade no geral
+- **16:32.78** no fundo só precisa um corajoso levantar
+- **16:35.52** a voz
+- **16:39.14** só precisa um corajoso levantar vós
+- **16:43.14** brother é um corajoso Minha gente é um
+- **16:46.02** corajoso só precisa um corajoso levantar
+- **16:49.20** a voz para que as coisas aconteçam tanto
+- **16:51.72** uma mudança social quanto na mudança
+- **16:53.88** econômica quanto a uma mudança
+- **16:55.94** organizacional de uma família de uma
+- **16:58.14** empresa numa sociedade na educação na
+- **16:59.82** religião tudo aquilo que você olha na
+- **17:03.06** sociedade hoje você sensacional
+- **17:06.00** você não precisa depender da política
+- **17:07.92** mesmo e é ideal que você não dependa de
+- **17:10.68** todo um sistema arcaico e construído com
+- **17:14.34** base em valores incorretos a gente tem
+- **17:18.78** que usar política na sua boca porque o
+- **17:20.82** ato de criança no movimento também é um
+- **17:22.32** ato político porque ele é uma
+- **17:23.82** revolucionário e não ato revolucionário
+- **17:25.68** socialista um auto-evolucionário sabe o
+- **17:28.38** tópico de uma ideia que não faz sentido
+- **17:29.82** mas ele é um ato revolucionário por ser
+- **17:31.80** só no significado mais profundo da
+- **17:34.32** palavra revolução que é evoluir quer
+- **17:37.68** mudar que é transformar certo ou seja
+- **17:40.38** movimento é a arte da transformação
+- **17:43.04** do Estado atual fisicamente falando
+- **17:46.98** então você percebe que eu tô Unindo a
+- **17:49.50** sociologia
+- **17:50.94** com Campo físico e
+- **17:54.14** coletando sua marketing não é uma
+- **17:56.70** teoriazinha de funil de vendas sabe
+- **17:58.56** idiotinha eu tô te trazendo uma teoria
+- **18:00.60** complexa uma coisa profunda que grandes
+- **18:02.82** corporações me contratam para ensinar a
+- **18:04.98** ideia aqui é te explicar uma lógica que
+- **18:08.04** existe permeada na coisa muito mais
+- **18:10.38** profunda do que simplesmente uma
+- **18:13.26** estratégia única né
+- **18:16.86** é todo um conceito o conceito é
+- **18:19.38** movimento fisicamente falando ele é
+- **18:22.02** transformação de uma coisa transformação
+- **18:23.88** de um estado quando eu tô aqui eu mexo
+- **18:26.04** esse braço eu transformei em estado né
+- **18:28.44** Eu mudei de lugar
+- **18:30.24** assim como movimento também é um grande
+- **18:32.58** número de pessoas
+- **18:34.62** se movendo pela mesma causa uma história
+- **18:36.66** sobre quem somos em que acreditamos em
+- **18:38.76** quem seguimos contra quem lutamos para
+- **18:40.44** onde estamos indo e essas são respostas
+- **18:43.08** que a sua audiência tem que ter muito
+- **18:44.46** Claras
+- **18:45.96** Essas são respostas que a sua audiência
+- **18:48.24** precisa ter muito Claras a resposta na
+- **18:51.30** ponta da língua quem somos para onde
+- **18:54.66** estamos indo em que acreditamos quem
+- **18:57.66** seguimos contra quem lutamos
+- **19:00.12** quem somos para onde estamos indo em que
+- **19:03.60** acreditamos que em seguida contra quem
+- **19:06.48** lutamos
+- **19:07.74** isso tem que ficar muito Claro porque é
+- **19:10.38** isso que vai construir a nossa
+- **19:12.54** identidade
+- **19:15.66** essas respostas quando quando
+- **19:17.64** respondidas claramente no comunicado é
+- **19:20.82** claramente
+- **19:22.26** elas vão permear para a gente qual é a
+- **19:24.54** nossa identidade ou seja em que nós
+- **19:27.12** acreditamos que nós somos
+- **19:29.46** o que devemos fazer a partir de agora
+- **19:31.58** toda religião tem essas respostas muito
+- **19:35.04** bem respondida toda parte do político
+- **19:37.62** tem essas respostas muito bem
+- **19:39.90** respondidas Toda grande massa que
+- **19:42.60** constrói algo diferente em direção a um
+- **19:46.44** novo momento tem isso muito bem
+- **19:49.08** respondido se você perguntar para os
+- **19:51.18** cristãos quem somos para onde estamos
+- **19:52.68** indo quem seguimos contra quem não
+- **19:54.24** estamos em que acreditamos eles sabem e
+- **19:56.28** é por isso que a religião acreditar tão
+- **19:57.60** forte porque isso é forte
+- **20:00.06** Então vamos lá faz o The briefing disso
+- **20:03.48** e traz para o campo prático do seu
+- **20:05.82** negócio
+- **20:07.62** a partir do momento que a sua audiência
+- **20:09.06** sabe quem somos para onde estamos indo
+- **20:11.22** quem seguimos e contra quem lutamos em
+- **20:13.68** que acreditamos
+- **20:15.02** naturalmente ela começa a ter uma
+- **20:17.88** relação com seu produto de pertencimento
+- **20:20.16** uma relação com seu produto de
+- **20:22.32** identidade e não mais uma relação
+- **20:24.12** consumo
+- **20:26.16** Olha que poder que você tem com seus
+- **20:27.96** posiciona como líder em movimento o
+- **20:30.12** posicionamento como ele é de movimento o
+- **20:33.30** vender um movimento ele é um produto Ele
+- **20:36.00** É principalmente ele vai agir
+- **20:38.22** principalmente na
+- **20:40.64** ressignificação da relação de consumo
+- **20:48.56** é na ressignificação da relação de
+- **20:51.00** consumo porque agora eu deixo de ver a
+- **20:54.66** empresa com empresa eu deixo de ver o
+- **20:57.42** produto como o produto eu vejo o produto
+- **20:59.64** como uma ferramenta da causa e a empresa
+- **21:01.86** como a ferramenta da causa
+- **21:04.26** ou seja se temos um grande sonho
+- **21:06.30** compartilhado a alcançar Se temos um
+- **21:09.78** grande inimigo que é o terceiro passo
+- **21:11.64** depois do líder a derrotar Se temos um
+- **21:15.24** líder seguir e um grande ideal a
+- **21:18.36** conquistar Então faz sentido eu comprar
+- **21:21.12** esse produto Porque esse produto é um
+- **21:22.74** próximo passo em direção que nós
+- **21:24.30** acreditamos
+- **21:28.88** faz sentido faz sentido até agora que eu
+- **21:32.34** tô dizendo
+- **21:40.86** entende a lógica
+- **21:43.88** é aqui que tá grande de Chave É na
+- **21:47.10** ressignificação da relação de consumo
+- **21:50.40** eu agora compro o produto como motor de
+- **21:54.72** pertencimento
+- **21:58.38** eu agora compro o produto eu agora
+- **22:01.14** pertenço a comunidade agora em gajo nas
+- **22:03.30** redes sociais e agora tem uma relação
+- **22:05.22** com essa empresa de pertencimento e não
+- **22:07.44** de
+- **22:08.42** cliente
+- **22:10.04** Deixa de ser uma reação mercadológica e
+- **22:13.68** passa a ser uma relação inconsciente
+- **22:16.02** antropológica porque eu tô tocando no
+- **22:18.72** que é inconsciente antropológico do ser
+- **22:20.52** humano que é pertence a massa
+- **22:23.30** aravinas e os líderes os líderes eles
+- **22:25.44** são exceção os líderes são aqueles que
+- **22:28.08** lideram e é para quem eu falo eu falo
+- **22:29.46** para marcas e produtos e empresários que
+- **22:32.64** queiram ser líderes de movimento que
+- **22:34.92** eram investir nisso investir em
+- **22:37.32** construir uma causa forte para
+- **22:39.30** transformar seus negócios em máquinas de
+- **22:41.16** lucro valor e legado mas entenda que é
+- **22:45.00** natural da massa ou pertence aumenta
+- **22:46.62** mesmo
+- **22:48.14** é natural da massa e se é natural da
+- **22:51.84** massa pertencente a mesma a lógica que a
+- **22:53.64** gente tem que pensar é quase que inversa
+- **22:56.78** eu preciso olhar para massa entender que
+- **23:00.36** é natural e fazendo engenharia reversa
+- **23:02.64** do que que faz a massa
+- **23:04.74** agir como massa isso é o que eu tô
+- **23:06.66** fazendo isso é o que eu faço tudo
+- **23:08.64** Esse é meu grande estudo da mentoria de
+- **23:10.86** criação de movimento é o entendimento de
+- **23:12.12** como é que a massa age como massa vamos
+- **23:14.52** entender [ __ ] tudo que já morreu as
+- **23:17.40** massas na história da Revolução Francesa
+- **23:19.44** A coca-cola tem um grande ideal um líder
+- **23:22.38** corajoso um inimigo ameaçador e uma
+- **23:24.06** comunidade identificada certo tem 24
+- **23:26.64** Pilares muito claros ali ela que
+- **23:28.92** interessante né quando ele fala do líder
+- **23:30.78** corajoso então Líder corajoso ele se
+- **23:32.52** primeiro a levantava antes e você
+- **23:34.20** precisa começar
+- **23:36.24** se eles começasse esse primeiro
+- **23:37.98** levantava porque quando a gente levanta
+- **23:40.80** a voz almas são salvas no processo
+- **23:43.76** e o seu negócio nada mais é no fundo
+- **23:46.86** também do que uma ferramenta de
+- **23:49.14** construção da sua causa só se deve Como
+- **23:51.18** assim olha é
+- **23:53.40** eu ando o tempo todo com um monte
+- **23:55.62** milionários e bilionários pessoas que
+- **23:57.12** realmente que eu sou Conselheiro das
+- **23:58.86** empresas deles e que pessoas que já
+- **24:00.84** alcançaram um nível financeiro que poxa
+- **24:03.18** é consideravelmente o sonho da maior
+- **24:06.36** parte do mercado e se você parar para
+- **24:08.22** olhar cara uma pá desses caras não
+- **24:10.32** trabalham por dinheiro você fala assim
+- **24:11.58** Como assim cara é que a hora que o cara
+- **24:13.56** chega na grana olha o cara chegou lá no
+- **24:17.76** lá que o mercado tanto sonha né as
+- **24:19.74** pessoas tanto sonha em conhecer chegar
+- **24:21.00** lá só quem chega lá vê que não é por
+- **24:23.10** isso
+- **24:32.46** é aí que eu quero chegar
+- **24:34.62** o teu lucro tem que ser uma forma de
+- **24:37.50** financiamento da sua causa porque se não
+- **24:39.66** for assim não é por nada não faz sentido
+- **24:41.40** na sua vida você vai chegar no final da
+- **24:43.56** ponta e vai fazer para que que eu fiz
+- **24:46.08** tudo isso
+- **24:48.06** é uma necessidade sua também lutar por
+- **24:50.40** uma causa maior do que você porque eu
+- **24:51.96** queria sentir da sua vida
+- **24:53.82** lutar por uma causa maior do que você
+- **24:55.68** enquanto Empresário é o que dá sentido a
+- **24:58.44** sua vida não é à toa que quando você faz
+- **25:00.12** muita grana tu vai fazer o quê
+- **25:01.20** filantropia
+- **25:07.68** O que que a gente quando faz muita grana
+- **25:09.30** a gente começa a fazer filantropia
+- **25:12.90** no fundo a gente quer uma causa maior
+- **25:17.40** e o líder corajoso ele é justamente esse
+- **25:19.68** primeiro a levantar a voz por essa causa
+- **25:21.30** maior é muito bonito esse lugar do líder
+- **25:22.98** Porque ele é o cara que é o primeiro
+- **25:24.48** sonhador algo em comum entre a maior
+- **25:27.90** parte dos líderes do mercado e do mundo
+- **25:31.26** no geral se você olhar a cada desde
+- **25:32.94** marketing Luther King grande sabe Jesus
+- **25:35.88** maior da história
+- **25:38.42** esses caras eles viviam sempre no futuro
+- **25:41.42** os líderes eles sempre viviam no futuro
+- **25:44.46** ele nunca viveu no presente isso talvez
+- **25:46.62** seja o maior padrão comportamental entre
+- **25:48.60** líderes ele sempre viviam no vislumbre
+- **25:52.26** de uma vida futura ele sempre viviam em
+- **25:55.68** como o mundo deveria ser na visão deles
+- **25:57.72** e não necessariamente com o mundo é hoje
+- **26:01.94** é esse lugar
+- **26:04.56** Esse lugar é o lugar mas de se falar
+- **26:08.28** é o lugar de você antecipar o tempo
+- **26:11.64** fazer o futuro se tornar o presente
+- **26:13.80** através do teu trabalho
+- **26:16.68** porque já que você é alguém que é capaz
+- **26:19.04** de vislumbrar esse futuro
+- **26:22.74** é que você é alguém capaz de ver esse
+- **26:25.08** futuro de ver esse nosso sonho
+- **26:26.88** compartilhado essa nossa visão de como
+- **26:28.86** as coisas deveriam ser
+- **26:32.16** Então agora eu tenho a possibilidade de
+- **26:35.82** ver
+- **26:37.04** e olhar para isso
+- **26:40.02** e pensar eu tenho uma opção eu posso
+- **26:43.14** fazer desse sonho compartilhado a
+- **26:44.76** realidade em tudo que eu preciso para
+- **26:46.86** isso é de um negócio
+- **26:48.78** porque se esse não for o valor das
+- **26:53.34** empresas na sociedade eu encontrei outra
+- **26:56.04** ainda não encontrei outro valor das
+- **26:58.02** empresas na sociedade que não seja
+- **27:01.08** ser ferramentas de construção de causas
+- **27:03.54** maiores certo então Líder corajoso ele é
+- **27:05.94** esse primeiro a levantar a voz é esse
+- **27:08.16** cara que é o primeiro a levantar a voz
+- **27:10.02** que vai dizer assim olha só vou mudar as
+- **27:12.54** coisas é o primeiro corajoso e para tudo
+- **27:15.66** que você queira transformar na sociedade
+- **27:19.02** para toda transformação
+- **27:21.96** que existe na sociedade só falta tu ir
+- **27:25.68** lá e levantar a voz você fala assim Como
+- **27:27.00** assim entenda que as pessoas
+- **27:29.66** elas já estão esperando para serem
+- **27:32.46** lideradas por você as pessoas já esperam
+- **27:34.98** por isso já é natural delas que elas
+- **27:37.20** buscam e o pertencimento que você tem
+- **27:38.64** para entregar
+- **27:40.56** elas estão esperando pela sua mensagem
+- **27:42.00** ou pela mensagem de alguém que pode não
+- **27:44.46** ser uma série tão boa então muitas vezes
+- **27:45.90** é quase como se você proteger essas
+- **27:48.42** pessoas
+- **27:50.58** já que elas estão esperando para ser
+- **27:52.38** livradas por alguém Isso é do
+- **27:53.82** inconsciente delas existem pessoas do
+- **27:57.42** outro lado existem famílias do outro
+- **27:59.76** lado esperando pela sua mensagem
+- **28:02.70** e quando você vai lá e se dispõe a seu
+- **28:05.64** primeiro a gritar isso para o mundo você
+- **28:08.40** faz um trabalho para você você faz o
+- **28:10.08** trabalho da sua família
+- **28:12.26** É como se você fosse uma fagulha depois
+- **28:15.00** uma chama e depois uma tocha
+- **28:17.94** depois uma fogueira depois um incêndio
+- **28:20.66** incontrolável você começa com uma
+- **28:23.16** pequena fagulha só que a partir do
+- **28:25.44** momento que você tem a liderança dentro
+- **28:26.64** de casa e você inspira pessoas a sua
+- **28:28.86** volta colaboradores mais próximos é
+- **28:31.86** natural que você eles inspira em outras
+- **28:33.84** pessoas em volta e que essas pessoas em
+- **28:35.94** volta e terem outras pessoas em volta e
+- **28:37.98** assim acontece um movimento só basta um
+- **28:41.88** começar a inspirar e a respiração vai
+- **28:44.52** tomando uma bola de neve vai se tornando
+- **28:46.74** uma onda sabe quando a gente joga uma
+- **28:49.92** pedra no lago
+- **28:51.72** aquele lugar em que a gente joga uma
+- **28:54.66** pedra no Lago você tá café dentro do
+- **28:56.70** Lago e vai gerar uma mãozinha pequena
+- **28:58.88** mas a sundinha pequena vai gerar uma
+- **29:01.32** nova um dinheiro vai gerar uma nova
+- **29:02.46** ondinha vai gerar uma nova ondinha que
+- **29:03.96** vai gerar uma nova ondinha que vai gerar
+- **29:05.16** uma nova ondinha uma nova ondinha e no
+- **29:06.96** final tem uma onda enorme chegando isso
+- **29:09.78** é movimento
+- **29:11.24** é você ser o primeiro a jogar pedra isso
+- **29:14.04** é o lugar do líder corajoso Só que todo
+- **29:16.56** Líder corajoso ele precisa de uma
+- **29:18.36** antagonista socialmente falando um líder
+- **29:22.20** corajoso
+- **29:27.38** um líder corajoso um inimigo nessa dor
+- **29:30.90** quem é o inimigo ameaçador o inimigo
+- **29:33.00** ameaçador ele é esse grande antagonista
+- **29:35.28** é esse grande culpado pelas dores e
+- **29:38.34** mazelas que a comunidade Vive
+- **29:41.04** Quem é esse grande culpado pelas dores e
+- **29:44.04** mazelas que a comunidade Vive Quem é
+- **29:46.02** esse cara a quem a gente pode votar a
+- **29:48.42** culpa porque é indignação vende e não só
+- **29:50.82** vende como móveis as pessoas Você
+- **29:52.50** precisa aprender a mover as pessoas para
+- **29:53.94** indignação já que existe muita coisa
+- **29:55.62** para se indignar Sinceramente se você
+- **29:57.90** acorda todo dia todo dia da sua vida
+- **30:06.86** olha o jeito que as coisas estão
+- **30:08.64** funcionando é natural que você tem
+- **30:10.44** indignação então use essa indignação
+- **30:13.02** como motor para acender uma chama dentro
+- **30:14.70** do outro que liderar é acender uma chama
+- **30:17.40** no outro liderar é acender uma chama no
+- **30:20.16** outro então você usa indignação como
+- **30:22.38** motor para acender essa chama e como se
+- **30:24.36** você já acendesse uma coisa já está
+- **30:25.80** dentro da pessoa já tá dentro dela a
+- **30:28.74** liderança já tá dentro dela
+- **30:30.50** o fogo da sua causa já tá dentro dela
+- **30:33.00** você só precisa ir lá e ativar e o
+- **30:35.40** inimigo muitas vezes ele tem esse poder
+- **30:37.02** o inimigo ameaçador ele é esse grande
+- **30:38.94** culpado
+- **30:40.16** pelas mazelas vividas pela comunidade é
+- **30:43.38** esse grande culpado por tudo aquilo que
+- **30:45.36** faz a comunidade se sentir oprimida por
+- **30:48.06** tudo aquilo que gera as dores da
+- **30:49.62** comunidade enquanto o conjunto de seres
+- **30:52.32** humanos naturalmente tem Dores
+- **30:54.78** E essas dores elas são geradas
+- **30:58.88** normalmente por um grande culpado por
+- **31:01.56** alguém que faz essa dor que mantém essa
+- **31:03.66** dor sempre um grande sistema alguém
+- **31:05.82** contrário o movimento contrário Esse é o
+- **31:09.48** teu inimigo
+- **31:11.12** bem quem você vai colocar a culpa isso é
+- **31:14.46** muito poderoso porque se você vai pensar
+- **31:17.16** por exemplo em 2013/2014 no Brasil
+- **31:21.30** os liberais e os conservadores eles não
+- **31:24.78** necessariamente estavam Unidos muito
+- **31:27.00** pelo contrário na verdade eles estavam
+- **31:28.50** desunidos e não gostava muito dos outros
+- **31:31.20** mas por conta do PT ter se tornado um
+- **31:34.62** inimigo em comum ter se tornado inimigo
+- **31:37.20** ameaçador então agora eu vou unir a
+- **31:41.58** comunidade
+- **31:43.50** eu vou unir a comunidade para lutar
+- **31:45.78** contra os inimigos
+- **31:47.64** então o inimigo incomum ele une pessoas
+- **31:50.22** diferentes isso é muito Poderoso o
+- **31:53.70** inimigo em comum em une pessoas
+- **31:55.74** diferentes
+- **31:57.48** certo isso é muito poderoso e o próximo
+- **32:00.30** passo é uma comunidade identificada que
+- **32:02.40** é uma comunidade identificada uma
+- **32:03.96** comunidade identificada é um grupo de
+- **32:05.82** pessoas que tem um padrão que eu chamo
+- **32:07.50** de mrd que é mrd mrd é muito rico e
+- **32:10.80** doutrina Se você olhar todas as
+- **32:14.34** construções sociais ideológicas
+- **32:17.22** religiões partidos políticos e marcas
+- **32:20.28** Poderosas ao longo da história você vai
+- **32:22.98** perceber esse padrão mito mito e
+- **32:26.10** doutrina ou seja nossas histórias nossas
+- **32:30.42** práticas e nossas regras
+- **32:32.64** então Sabe aquele grupo dos carros
+- **32:34.38** antigos da sua cidade
+- **32:35.90** compra carros antigos caríssimos e se
+- **32:38.76** encontra nas praças uma vez por mês não
+- **32:40.86** é pelos carros antigos é pelo mito
+- **32:43.02** rípido doutrina ou seja quais são nossas
+- **32:44.88** histórias quais são nossas práticas
+- **32:46.68** Quais são as nossas regras isso gera o
+- **32:50.82** pertencimento então uma comunidade tem
+- **32:52.80** que ter mito rito de altura mas tem que
+- **32:54.48** construir rituais fortes construir peças
+- **32:56.46** fortes construir histórias fortes para
+- **32:58.68** que as pessoas se mantenham ali se você
+- **33:00.60** olhar cara o cristianismo gabarito isso
+- **33:03.66** aqui o nazismo gabarito isso aqui o
+- **33:05.94** socialismo e o gabaritou isso aqui e a
+- **33:08.22** Apple gabarito isso aqui não é tão bom
+- **33:10.08** que ela é muito mais valiosa que todas
+- **33:11.46** as marcas de celular fala assim mas a
+- **33:14.16** Samsung vem demais vem demais mas que
+- **33:16.26** marca mais valiosa
+- **33:18.96** entendeu
+- **33:20.12** com margem de lucro é maior
+- **33:23.52** Ah mas eu só fiquei machucado Tá mas
+- **33:25.26** porque é mais caro
+- **33:27.18** vamos vamos estudar vamos vamos
+- **33:28.68** aprofundar porque é mais caro é mais
+- **33:30.78** caro porque E por que as pessoas compram
+- **33:32.94** um arcalizando mais barato sendo que tem
+- **33:34.56** celulares da Samsung melhores do que o
+- **33:37.08** iPhone
+- **33:38.76** é porque aqui existe identidade
+- **33:40.38** pertencimento aqui existe a necessidade
+- **33:43.26** de pertencer uma causa aqui nós somos
+- **33:46.74** aqueles inconformados loucos o
+- **33:48.72** suficiente para achar que podem mudar o
+- **33:49.86** mundo
+- **33:53.64** entende Esse é o poder da liderança de
+- **33:57.00** movimento
+- **33:58.38** é você não mais comunicar para sua
+- **34:01.62** audiência enquanto a empresa e passar a
+- **34:04.02** comunicar para sua audiência enquanto
+- **34:05.10** causa é você não mais comunicar para sua
+- **34:08.76** audiência enquanto produz conteúdo e
+- **34:12.24** começar a comunicar como líder de
+- **34:13.86** movimento
+- **34:15.30** é uma virada de chave uma mudança de
+- **34:17.82** postura é uma mudança de significado
+- **34:20.34** porque movimento é construção de
+- **34:22.50** significado forte e o movimento acima de
+- **34:24.72** tudo ele serve para simplificar sua
+- **34:27.06** comunicação o movimento sempre fica a
+- **34:29.82** sua comunicação ele faz a sua
+- **34:31.62** comunicação se tornar mais simples ele
+- **34:34.32** faz sua comunicação se tornar mais
+- **34:36.06** concisa porque em vez de falar de vários
+- **34:38.88** produtos de vários serviços de várias
+- **34:40.74** ideias e missão visão valores eu vou
+- **34:43.58** ter um único movimento ou seja qual que
+- **34:46.50** é o movimento da nossa marca qual que é
+- **34:48.54** o movimento da nossa empresa Qual que é
+- **34:50.58** o meu movimento enquanto o produtor de
+- **34:52.14** conteúdo enquanto o influenciador qual o
+- **34:54.60** nosso movimento e quando você bota um
+- **34:57.24** movimento ou seja uma defesa Clara de
+- **34:59.04** uma tese
+- **35:00.66** um quem somos Claro um para onde estamos
+- **35:03.30** indo Claro um quem seguimos Claro um
+- **35:06.12** contra quem lutamos clarinho o que
+- **35:07.74** acreditamos claro eu simplifico a minha
+- **35:10.32** comunicação faz sentido quando eu digo
+- **35:12.66** simplifique que isso simplifique Não
+- **35:14.46** dificulta a comunicação Vocês conseguem
+- **35:16.92** compreender fala para mim no chat nós
+- **35:18.60** estamos ao vivo quem estiver assistindo
+- **35:20.16** na gravação depois peste com uma aula eu
+- **35:22.56** vou deixar essas aulas salvas como
+- **35:24.36** vídeos do YouTube tá mas entenda isso
+- **35:28.32** faz sentido
+- **35:30.48** faz sentido que o movimento ele
+- **35:32.04** simplifique a sua comunicação
+- **35:38.94** ele simplifica ele não dificulta ele
+- **35:42.06** sempre fica a sua comunicação
+- **35:44.22** você vai ter toda a comunicação em um
+- **35:46.32** único conjunto de significado
+- **35:48.54** e o foco do movimento é construção do
+- **35:50.76** significado
+- **35:52.50** entende o foco do movimento é construção
+- **35:54.78** de
+- **35:58.62** Beleza então
+- **36:02.70** para você começar um movimento
+- **36:05.94** tudo que você precisa fazer é só se
+- **36:08.76** posicionar assim inicialmente Ok existem
+- **36:11.04** milhões de outras estratégias lives
+- **36:13.26** todos os dias aqui certo mas para
+- **36:16.20** começar o movimento
+- **36:18.42** tudo que você precisa fazer
+- **36:20.66** é começar a se posicionar assim assim
+- **36:23.16** como como líder gritar para o mundo que
+- **36:25.74** você acredita e não simplesmente o valor
+- **36:28.86** prático do seu produto porque entenda o
+- **36:31.62** valor prático do seu produto enquanto
+- **36:33.56** ser humano não é objeto
+- **36:37.32** o valor prático do produto não é objeto
+- **36:40.62** de desejo do indivíduo
+- **36:42.54** não é
+- **36:43.98** Objeto de Desejo do indivíduo é a
+- **36:45.72** identidade e o pertencimento o valor
+- **36:47.70** prático do produto é só o valor prático
+- **36:49.50** do produto
+- **36:51.12** e se um produto vende só o valor prático
+- **36:55.68** ele vale menos do que o que vende o
+- **36:57.84** invisível Então passe a vender o
+- **37:00.42** invisível passe a vender o invisível
+- **37:02.76** porque vendeu invisível é o que vai
+- **37:04.44** fazer com que o valor prático
+- **37:09.42** não importa mais importe agora a nossa
+- **37:12.06** causa em que acreditamos grita para o
+- **37:14.94** mundo que você acredita inspira você
+- **37:16.68** inspira o seu meio inspira o mundo é
+- **37:19.92** para isso você veio aqui então é para
+- **37:22.32** isso você vem aqui e é para isso que
+- **37:24.06** serve o teu negócio no final das contas
+- **37:25.50** confiram cara que tá ajudando muita
+- **37:27.96** gente grande por aí fechou
+- **37:30.44** tamo junto minha gente como eu digo o
+- **37:33.30** movimento constrói o lucro O que que
+- **37:35.10** significa um movimento constrói o lucro
+- **37:36.66** não é só lucro para o bolso é lucro
+- **37:38.58** pré-história
+- **37:39.80** você pode ser bom para gerar lucro no
+- **37:42.24** bolso mas tu tem que ser muito bom para
+- **37:43.86** gerar lucro para a história
+- **37:46.14** para a história da sua família história
+- **37:48.36** do seu bairro história da sua cidade
+- **37:50.16** história do teu país e que Dirá a
+- **37:53.46** história da humanidade
+- **37:55.50** certo
+- **37:57.66** o movimento constrói o lucro a partir de
+- **38:00.96** hoje todos os dias às 8:08 da manhã
+- **38:02.90** lives diárias aqui no YouTube Eu gostei
+- **38:05.82** desse formato aqui do YouTube acredito
+- **38:07.92** que vai ser extremamente poderoso esse
+- **38:10.20** formato da gente ao vivo aqui entregando
+- **38:12.24** conteúdo de qualidade todos os dias
+- **38:14.36** fechou tamo junto demais vai ficar salvo
+- **38:17.34** aqui no YouTube essa aula e até amanhã o
+- **38:21.54** movimento constrói o lucro
+<!-- TRANSCRIPT-END -->

@@ -1,0 +1,15 @@
+{
+  "source_id": "book-001",
+  "url": "http://copyhacks.com.br/copywriting-livro/",
+  "title": "Copywriting Livro: Headlines e E-mails Que Vendem",
+  "author": "André Cia",
+  "platform": "Blog oficial, descrição de livro",
+  "status": "substantive_indexed_excerpt",
+  "captured_at": "2026-10-27",
+  "published_date": "2018-10-07",
+  "locator": "O que você vai aprender neste livro digital?",
+  "raw_path": "brutos/fontes/book-001.md",
+  "metadata_path": "brutos/metadados/book-001.json",
+  "content_use": "bibliografia-ou-evidencia-textual-limitada-sem-QA-neste-lote",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

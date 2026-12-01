@@ -1,0 +1,1386 @@
+---
+id: "dr-tratados-transcricoes-yt-hm9z-clsp5e"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/HM9z-CLSP5E.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=HM9z-CLSP5E"
+source_path: "brutos/davi/youtube_native/HM9z-CLSP5E.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "147956c43180749fcf3a185e6094df24cf40e110289d34c4d42fe9cbc3996e73"
+trust_status: "unreviewed"
+source_id: "yt:HM9z-CLSP5E"
+source_date: "2024-07-25"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3250
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Live Autoridade Imediata [24/07]
+
+Fonte: [Live Autoridade Imediata [24/07]](https://www.youtube.com/watch?v=HM9z-CLSP5E). Publicação: 2024-07-25. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/HM9z-CLSP5E.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/vendas-e-confianca|Vendas e confiança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/funis-de-doutrinacao|Funis de doutrinação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:01.32** e estamos ao vivo disparou para todo
+- **00:04.72** mundo pessoal vai chegando livezinha de
+- **00:07.48** quarta-feira Tô num cenário diferente
+- **00:09.32** você que tá assistindo aí tô num cenário
+- **00:11.56** diferente que é o cenário da nossa
+- **00:12.84** imersão tá acontecendo aqui três dias de
+- **00:15.44** imersão pros nossos mentorados um
+- **00:17.76** programa mais avançado que é
+- **00:20.44** Academy onde todos eles aqui estão
+- **00:23.48** presentes criando vossos movimentos
+- **00:25.76** durante TRS dias comigo presencialmente
+- **00:28.96** e todo conteúdo que eles estão recebendo
+- **00:31.96** aqui presencialmente na prática você
+- **00:35.40** também consegue acessar e fazer sozinho
+- **00:37.48** nas aulas do ether Academy é um prazer
+- **00:40.84** ter todos vocês aqui e o objetivo dessa
+- **00:43.48** Live é muito simples hoje eu vou te
+- **00:46.00** mostrar na prática a maneira mais
+- **00:48.92** ridiculamente simples de gerar
+- **00:51.60** autoridade imediata esse ano eu fiz
+- **00:54.96** diversas análises de perfil Coloca aí
+- **00:57.52** nos comentários se você já participou
+- **01:00.04** das minhas análises de perfil eu faço
+- **01:02.80** análise de perfil nas lives diárias e
+- **01:04.80** todo dia analiso o perfil do Instagram e
+- **01:07.20** algo muito simples que as pessoas me
+- **01:09.40** perguntaram é Davi como gerar autoridade
+- **01:12.24** como é que eu faço paraa pessoa chegar
+- **01:13.64** no meu Instagram em 60 segundos ela me
+- **01:15.96** comprar como é que eu faço pra pessoa
+- **01:17.48** bater o olho e ela dizer quero seguir
+- **01:19.20** esse cara Quero comprar esse cara esse
+- **01:20.64** cara faz sentido para mim existe uma
+- **01:22.64** estratégia de três atos específica para
+- **01:25.00** você gerar autoridade imediata
+- **01:28.04** instantânea e é ela que eu vou te
+- **01:30.24** ensinar hoje ao vivo Só que essa
+- **01:33.72** estratégia atenção nisso aqui ela só vai
+- **01:36.56** funcionar para um tipo de expert e
+- **01:39.60** existem cinco tipos existem cinco tipos
+- **01:42.08** de pessoas que produzem conteúdo na
+- **01:43.64** internet e essa estratégia só funciona
+- **01:47.24** para um tipo delas galera tá ao vivo aí
+- **01:50.48** posso começar a aula
+- **01:51.96** já se liga que acontece existem cinco
+- **01:55.84** tipos de experts principais e só um
+- **01:58.24** deles tem resultado por isso que só
+- **01:59.92** funciona para um deles os cinco tipos
+- **02:02.52** são o ferante o professor o atrasado o
+- **02:07.96** vitimista e O Idealista é o sexto que é
+- **02:11.56** o que realmente tem resultado então dia
+- **02:13.20** cinco a gente vai para seis tipos cinco
+- **02:15.08** deles não tem resultado um deles
+- **02:18.12** realmente tem quem são esses cinco
+- **02:21.08** perante anota aí
+- **02:23.72** professor
+- **02:25.36** atrasado vitimista Idealista são cinco
+- **02:28.60** Na verdade eu que fiz a contte errado
+- **02:30.88** perante atrasado Professor vitimista
+- **02:33.60** Idealista perante atrasado Professor
+- **02:35.96** vitimista Idealista você que tá aqui
+- **02:38.64** presencialmente você que tá aqui ao vivo
+- **02:40.76** com certeza tá num desses cinco tipos e
+- **02:45.28** talvez você tá aqui ao vivo ouvindo essa
+- **02:47.20** Live ainda não seja O Idealista Quem que
+- **02:49.80** é o ferante o ferante É aquele cara que
+- **02:52.24** ele tá sempre dando desconto pras
+- **02:53.92** pessoas então ele não consegue cobrar o
+- **02:56.00** valor que ele sente que vale ele não
+- **02:58.48** consegue dizer que a mentoria dele é é
+- **02:59.96** 10.000 50.000 30.000 ele tem medo de
+- **03:02.88** cobrar ele sente que o cliente pede
+- **03:05.12** sempre desconto e sabe o qual que é o
+- **03:06.68** pior esse cara dá esse cara dá desconto
+- **03:09.92** ele vai lá e diminui o preço do produto
+- **03:12.76** dele para conseguir vender ele vai lá e
+- **03:14.84** aceita a pessoa pagar menos simplesmente
+- **03:18.00** para garantir aquela venda porque ele tá
+- **03:19.64** preso num padrão de escassez Esse cara é
+- **03:22.48** o ferante Sabe aquele feirante da feira
+- **03:25.32** mesmo ó para você é mais barato laranja
+- **03:28.40** mais duro é mais caro por aí vai ele tá
+- **03:31.80** sempre sendo um ferante da internet o
+- **03:33.60** problema do ferante Qual é que o ferante
+- **03:35.60** não tem resultado ninguém segue ferante
+- **03:38.00** ninguém sai de casa e vai comprar de um
+- **03:41.84** ferante a pessoa não sai e diz Nossa
+- **03:43.52** hoje eu tô afim de num ferante a pessoa
+- **03:45.44** sai de casa e pensa cara hoje eu tô afim
+- **03:47.20** de na loja da Rolex então é uma escolha
+- **03:50.16** que você faz se você na internet quer
+- **03:52.32** ser a Rolex ou se você na internet quer
+- **03:54.64** ser ferante quer ser o carinha que vende
+- **03:56.92** relógio na esquina e que cobra R 30 e
+- **03:59.24** tem que neg por R 15 porque não consegue
+- **04:01.84** vender esse é o primeiro tipo que é o
+- **04:04.08** ferante e o ferante ele tem um padrão de
+- **04:06.36** comportamento que é o seguinte toda vez
+- **04:08.40** que alguém diz para ele que ele tá
+- **04:09.72** errado e toda vez que alguém diz para
+- **04:11.64** ele ele diz que não ele diz que sabe
+- **04:13.60** tudo ele não aceita aprender mais ele
+- **04:16.40** não investe em conhecimento Então se
+- **04:18.32** chega um cara para ensinar vendas pro
+- **04:19.76** ferante e dizer mano você pode melhorar
+- **04:21.88** sua técnica de venda eu acho que você
+- **04:23.16** poderia vender mais com isso você pode
+- **04:25.00** aumentar seu preço você pode melhorar o
+- **04:26.56** branding da sua loja que que o ferante
+- **04:28.24** fala não pô Tô vendendo para caramba
+- **04:30.68** aqui tá fácil tá funcionando tá tudo bem
+- **04:33.32** porque ele se acomoda então todo ferante
+- **04:35.80** é acomodado escreve aí todo ferante é
+- **04:38.08** acomodado ele sempre vai ser o cara que
+- **04:40.00** dá desconto Ele sempre vai ser o cara
+- **04:41.80** que fica para trás ele sempre vai ser o
+- **04:43.96** cara que não consegue vender pelo preço
+- **04:46.80** que ele quer e atrai gente errada o
+- **04:48.76** ferante ele se contenta com o cliente
+- **04:50.76** que ele tem não com o cliente que ele
+- **04:52.44** quer e provavelmente você que tá me
+- **04:54.00** assistindo aqui ao vivo não quer viver
+- **04:55.24** isso também o segundo tipo é o professor
+- **04:58.64** o professor ele é um mais arrumadinho
+- **05:01.04** desses todos só que ele é viciado em da
+- **05:03.44** aula ele é viciado em conteúdo técnico
+- **05:05.68** então como ele é muito especialista
+- **05:07.84** demais no assunto dele ele entrega
+- **05:09.88** pérolas aos porcos dá todo o conteúdo
+- **05:12.16** dele gratuito e ainda tem o ego de achar
+- **05:14.40** não mas eu sou um especialista eu tenho
+- **05:16.00** uma reputação muito grande então
+- **05:18.04** naturalmente ele não consegue perceber
+- **05:19.68** que se ele não for percebido como o
+- **05:21.28** melhor se ele não conseguir gerar
+- **05:23.20** autoridade ele não consegue vender o
+- **05:25.84** terceiro tipo é o atrasado provavelmente
+- **05:27.76** vários de vocês também sejam os
+- **05:29.20** atrasados
+- **05:30.36** e talvez até já esteja atrasado quem é o
+- **05:33.12** cara atrasado é o cara que chega
+- **05:34.52** atrasado nas tendências
+- **05:36.72** Então você provavelmente não viu os
+- **05:39.00** lançamentos nascerem no mercado quando
+- **05:41.12** os lançamentos nasceram quando as
+- **05:42.88** pessoas começaram a fazer lançamento
+- **05:44.80** quem é que viu nascer escreve eu você
+- **05:47.72** provavelmente não tem gente aqui que viu
+- **05:49.68** nascer alunos da mentoria Provavelmente
+- **05:52.92** você não viu nascer quando as pessoas
+- **05:55.76** estav fazendo lanamento você estava
+- **05:57.48** chegando no digital você talz não não
+- **05:59.76** tenha visto o Perpétuo nascer você
+- **06:01.56** talvez não tenha visto o High ticket
+- **06:03.12** nascer e naturalmente quando você não vê
+- **06:05.52** uma onda nascer você fica para trás
+- **06:07.88** porque você é o segundo a
+- **06:09.88** copiar você tá sempre seguindo a
+- **06:12.20** tendência sempre seguindo a manada e
+- **06:14.24** sempre chega atrasado na tendência Sabe
+- **06:17.24** aquele sentimento de que aquele curso
+- **06:19.60** que você comprou é sempre o
+- **06:23.44** último mas que na verdade você continua
+- **06:26.36** comprando diversos últimos cursos
+- **06:29.56** quantos últimos cursos você comprou no
+- **06:31.12** último ano agora vai essa mentoria vai
+- **06:35.20** esse curso vai agora tudo vai mudar
+- **06:38.56** encontrei o melhor método do mundo e lá
+- **06:40.80** no final das contas você nunca tem
+- **06:42.16** resultado porque é sempre o último e
+- **06:44.44** você não consegue perceber que o
+- **06:45.56** problema tá em você esse é o atrasado
+- **06:48.76** ele sempre chega atrasado em todas as
+- **06:50.60** novas tendências ele sempre compra todos
+- **06:52.40** os novos cursos ele tá sempre atrás do
+- **06:54.56** novo método secreto só que ele nunca
+- **06:57.24** cria o mercado dele ele nunca volve o
+- **07:00.04** nicho próprio ele não consegue gerar
+- **07:01.88** autoridade verdadeira então ele vira uma
+- **07:03.64** cópia das outras pessoas então a gente
+- **07:06.32** falou sobre o ferante que é o cara que
+- **07:08.88** joga guerra de preço e que tem que
+- **07:10.80** sempre ser o mais barato e as pessoas
+- **07:12.60** nunca vão escolher comprar o mais barato
+- **07:14.60** o cara que cobra mais barato tem que se
+- **07:16.80** contentar em ficar com os piores
+- **07:18.44** clientes anota isso se você é o cara que
+- **07:21.00** dá desconto se você é o cara que cobra
+- **07:22.60** mais barato automaticamente você tá se
+- **07:25.32** contentando em ficar com os piores
+- **07:27.44** clientes agora se
+- **07:30.40** eu sou um
+- **07:31.44** professor eu sou tão técnico e eu sou
+- **07:34.44** tão lógico e eu dou tanta aula de graça
+- **07:36.84** que de duas uma ou as pessoas me acham
+- **07:39.72** chato e não vão me seguir no Instagram e
+- **07:42.04** não vão comprar de mim porque elas acham
+- **07:43.60** a minha comunicação chata demais ou a
+- **07:46.00** pior das hipóteses que é as pessoas elas
+- **07:48.92** vão te seguir elas vão te acompanhar mas
+- **07:51.80** elas não vão comprar e sabe por que que
+- **07:54.32** elas não vão comprar por um motivo muito
+- **07:55.88** simples Você já entregou tudo que elas
+- **07:57.84** queriam então elas vão lá te usam e vão
+- **08:00.32** embora agora me fala vou falar um
+- **08:02.64** negócio para vocês que pode incomodar
+- **08:04.08** alguns Tá mas é é importantíssimo vocês
+- **08:06.68** ouvirem isso aqui que que um professor
+- **08:09.24** digital tem de diferente de uma
+- **08:11.44** prostituta porque as pessoas vão lá te
+- **08:13.92** usam e vão embora Ah mas eu cobro por
+- **08:16.92** isso mas teu público tá te usando as
+- **08:19.40** pessoas estão pegando o seu conhecimento
+- **08:21.16** aquilo que você estudou anos para ter
+- **08:22.96** aquilo que você investiu dinheiro para
+- **08:24.80** caramba para ter aquilo que você
+- **08:26.56** desenvolvendo dentro de você como
+- **08:28.32** sabedoria e se tá dando pras pessoas de
+- **08:30.52** graça sem cobrar o suficiente por isso
+- **08:33.52** por falta de autoridade e você vai
+- **08:36.08** entender hoje como gerar autoridade na
+- **08:39.20** prática o terceiro tipo é o atrasado é o
+- **08:42.44** cara que compra todos os cursos compra
+- **08:44.08** todas as mentorias parcela até o último
+- **08:47.40** momento só que ele nunca consegue chegar
+- **08:49.88** primeiro por que que ele não chega
+- **08:51.16** primeiro porque não é ele criando a
+- **08:52.84** tendência ele é sempre um copiador e a
+- **08:54.92** hora que você fala para ele investe em
+- **08:56.48** conhecimento ele fala mas eu já vi todos
+- **08:58.44** os métodos eu já comprei todos os cursos
+- **09:00.88** talvez vários de vocês aqui estejam com
+- **09:03.32** o seguinte pensamento na cabeça eu já
+- **09:05.96** comprei vários cursos Davi por que que
+- **09:07.92** entrar na tua comunidade seria diferente
+- **09:10.52** por que que ouvir você é diferente de
+- **09:12.40** ouvir todos aqueles outros gurus que eu
+- **09:14.40** ouvi todos aqueles outros Mercenários
+- **09:16.88** que eu ouvi e que não me geraram
+- **09:19.60** resultado
+- **09:20.60** suficiente Todas aquelas pessoas que eu
+- **09:23.16** ouvi e comprando o curso de todas elas
+- **09:26.08** comprando a mentoria de todas elas
+- **09:27.68** comprando o entre aspas método de todas
+- **09:30.20** elas eu nunca tive resultado aí o cara
+- **09:32.68** chega para mim e diz Davi não vou andar
+- **09:34.52** contigo não porque eu já tô em vários
+- **09:35.92** cursos e quantos desses cursos te deram
+- **09:38.32** resultado quantas dessas coisas que você
+- **09:40.56** comprou te deram resultado é que você tá
+- **09:42.60** sendo um atrasado e o detalhe que eu
+- **09:45.04** quero te trazer aqui é eu tô te dando a
+- **09:47.36** oportunidade gratuita hoje de você não
+- **09:49.52** ser um atrasado porque liderança de
+- **09:51.44** movimento é a próxima grande tendência
+- **09:53.00** do mercado digital
+- **09:54.56** anota criação e liderança de
+- **09:57.60** movimento são as as maiores grandes
+- **10:00.52** tendências do mercado digital você não
+- **10:02.52** vai encontrar um grande Player você não
+- **10:04.64** vai encontrar um cara que fatura
+- **10:06.36** literalmente milhões que não se
+- **10:08.24** posiciona como líder de movimento Sendo
+- **10:10.60** assim você tá tendo a oportunidade de
+- **10:12.60** beber água limpa e chegar primeiro você
+- **10:15.16** tá tendo a oportunidade de colher o
+- **10:16.92** fruto maduro você tá tendo a
+- **10:19.52** oportunidade de chegar cedo em algo que
+- **10:21.88** vai ser a maior tendência do mercado de
+- **10:23.56** tal dos próximos anos ou seja você tem a
+- **10:26.28** oportunidade de não ser um atrasado
+- **10:30.00** existe um quarto tipo também que é o
+- **10:32.88** cara escasso é o vitimista qual que é a
+- **10:36.68** diferença do atrasado pro vitimista o
+- **10:39.24** atrasado ele até Tenta mas como ele não
+- **10:41.64** sabe a hora de investir como ele não
+- **10:43.52** sabe a hora de chegar ele sempre vai
+- **10:45.44** tentar e não conseguir porque ele bate
+- **10:46.88** no teto de quem chegou primeiro o
+- **10:48.92** vitimista é o pior desses caras ele é o
+- **10:51.04** cara que tem possibilidade de investir
+- **10:52.60** ele é o cara que tem possibilidade de
+- **10:54.12** dar resultado ele é o cara que tem
+- **10:55.56** possibilidade de crescer mas ele sempre
+- **10:57.48** acha que não é para ele a funciona para
+- **10:59.68** todo mundo menos para mim ai mas será
+- **11:00.96** que é para mim ai mas será que PR mim
+- **11:02.44** vai dar certo ai no meu caso no meu caso
+- **11:04.92** no meu caso no meu caso tu é o que
+- **11:06.96** um alecrim dourado Você acha o qu que
+- **11:09.76** você é a Cinderela diferente do mundo
+- **11:12.24** todo E só com você não dá certo porque
+- **11:14.56** você foi escolhido por Deus Deus chegou
+- **11:16.72** para você e falou esse não é claro que
+- **11:19.88** não é porque provavelmente falta saber
+- **11:23.56** alguma coisa que você não
+- **11:25.12** sabe Então quais são os quatro tipos o
+- **11:28.00** ferante o Professor o atrasado o
+- **11:31.08** vitimista e O Idealista quem é O
+- **11:34.20** Idealista O Idealista ele é o cara que
+- **11:36.40** ele sabe que ele tá na internet para
+- **11:37.72** defender uma mensagem ele sabe que ele
+- **11:39.84** tem uma transformação para gerar na vida
+- **11:41.60** das pessoas ele sabe que ele tem um
+- **11:43.48** potencial e que não vale a pena jogar
+- **11:46.64** esse potencial fora deixando um moleque
+- **11:48.48** vendedor de cassino ganhar mais dinheiro
+- **11:50.16** que você porque essa é a realidade
+- **11:52.32** enquanto você tá aí patinando no digital
+- **11:54.48** enquanto você tá aí patinando para fazer
+- **11:56.56** suas vendas precisando dar desconto
+- **11:58.16** patinando para crescer ao audiência
+- **11:59.76** entrando numa trende atrás da outra o
+- **12:01.88** cara vendedor de cassino que vive
+- **12:03.60** mentindo na internet tá fazendo mais
+- **12:05.72** dinheiro que você só que não deveria ser
+- **12:08.60** assim não deveria ser assim a questão é
+- **12:12.20** que você tem que sair dos quatro piores
+- **12:14.32** tipos de expert e entrar no único tipo
+- **12:16.88** que realmente gera autoridade que é O
+- **12:18.32** Idealista é o líder as pessoas elas não
+- **12:21.48** seguem feirantes as pessoas elas não
+- **12:24.72** seguem professores as pessoas elas não
+- **12:27.76** seguem atrasado nem seguem vitimistas se
+- **12:31.68** eu sou feirante Professor atrasado Ou
+- **12:33.84** vitimista eu já fiquei para trás e deixa
+- **12:36.24** eu falar uma coisa para você não importa
+- **12:37.76** quantos cursos você compra não é sobre
+- **12:40.40** comprar a nova mentoria você vai ser
+- **12:42.32** aquele tipo de pessoa que é a mais filha
+- **12:44.00** da do digital que é que compra o
+- **12:46.12** curso de todos os mentores e sai falando
+- **12:47.96** mal do mentor na volta é porque o
+- **12:50.12** problema não é o mentor o problema é
+- **12:52.28** você que tá sendo um atrasado que tá
+- **12:54.60** sendo um vitimista quem que é O
+- **12:56.76** Idealista Ele é aquele que gera
+- **12:58.04** autoridade imediata porque ele sabe
+- **13:00.32** atrair as pessoas por quem ele é e não
+- **13:04.08** pelo que ele faz porque as pessoas que
+- **13:06.28** compram o que você faz sempre vão ser
+- **13:09.00** menos qualificadas do que as pessoas que
+- **13:11.32** compram quem você
+- **13:12.84** é as pessoas que compram aquilo que você
+- **13:16.40** faz sempre vão ser menos qualificadas
+- **13:19.24** dos que as que compram quem você é Tá ok
+- **13:23.20** como é que eu faço as pessoas comprarem
+- **13:24.88** quem eu sou você tem que dominar uma
+- **13:26.84** coisa chamada autoridade imediata
+- **13:29.92** escreve assim autoridade só que Talvez
+- **13:33.08** tenham enfiado na sua cabeça uma visão
+- **13:35.64** errada do que
+- **13:37.28** autoridade Tem muita gente que vai virar
+- **13:39.48** para você e dizer assim autoridade é
+- **13:41.00** vestir um blazer autoridade é botar uma
+- **13:43.28** roupa x autoridade é botar uma roupa y a
+- **13:46.12** autoridade é ter cara x autoridade é ter
+- **13:48.08** cara Y é parecer autoridade não é
+- **13:51.64** parecer autoridade é
+- **13:53.48** ser só que autoridade vem do latim
+- **13:56.76** autoritas attis um autor de um ato aqui
+- **13:59.08** aqu que faz então como é que eu faço o
+- **14:01.44** meu cliente meu seguidor chegar no meu
+- **14:04.04** Instagram e comprar quem eu sou em menos
+- **14:05.84** de 60 segundos eu preciso fazer uma
+- **14:07.48** trilha de três fases escreve assim
+- **14:09.24** trilha trilha de três fases que que é
+- **14:12.24** isso quando a pessoa ela chega no meu
+- **14:13.96** Instagram a primeira percepção dela tá
+- **14:16.40** quando eu falo de primeira percepção eu
+- **14:17.72** tô falando de bio foto de perfil e os
+- **14:20.76** três destaques os três perfis os três
+- **14:23.84** posts fixados tá Eu já falei disso aqui
+- **14:26.72** várias vezes nas minhas análises de
+- **14:28.40** perfil quando eu chego no Instagram de
+- **14:31.36** alguém e esse cara tem um posicionamento
+- **14:32.92** Idealista que que ele tem a primeira
+- **14:35.44** coisa ele tem uma foto de perfil que
+- **14:38.32** comunica muito claramente a
+- **14:40.12** personalidade dele então ele não tem uma
+- **14:42.64** foto de perfil de costas não tem uma
+- **14:44.28** foto de perfil de lado não tá fazendo
+- **14:46.44** cara de peido ele comunica muito
+- **14:49.20** claramente a personalidade dele então eu
+- **14:51.60** chego e eu já me identifico ou não
+- **14:53.72** porque as pessoas antes de comprarem o
+- **14:55.32** seu produto elas vão se identificar com
+- **14:56.80** a sua personalidade então é extremamente
+- **14:59.36** necessário que eu mostre claramente essa
+- **15:02.44** personalidade essa marca pessoal quais
+- **15:04.96** atributos meus eu quero mostrar e a bio
+- **15:08.48** ela é extremamente importante ela tem
+- **15:10.24** uma ordem certa para ser seguida anota a
+- **15:12.84** ordem da Bio você não
+- **15:15.08** esquecer autoridade promessa CTA ou
+- **15:18.96** chamada CTA é chamada para ação Call to
+- **15:21.76** Action então é autoridade promessa CTA
+- **15:25.32** eu primeiro fortaleço A Minha autoridade
+- **15:27.64** digo o que eu faço que que eu tenho de
+- **15:29.64** resultado o que que eu consegui como é
+- **15:30.96** que eu posso te ajudar em seguida
+- **15:33.44** promessa eu te levo de onde para onde e
+- **15:35.76** embaixo C Action uma chamada entra no
+- **15:39.08** curso entra na mentoria fala comigo por
+- **15:41.16** aí vai beleza então a foto de perfil ela
+- **15:44.40** tem que mostrar uma personalidade muito
+- **15:46.28** clara e a bio tem que ter essa estrutura
+- **15:50.76** autoridade promessa
+- **15:53.40** CTA só que onde que mora o gold não é em
+- **15:56.08** nenhuma dessas coisas isso é detalhe tá
+- **15:57.96** bi foto de F é detalhe o segredo tá nos
+- **16:01.16** três primeiros posts fixados três
+- **16:04.12** primeiros posts fixados esses três
+- **16:07.04** primeiros postes fixados a pessoa ela
+- **16:09.24** vai demorar mais ou menos 20 segundos
+- **16:10.88** para ver cada um então psicologicamente
+- **16:13.16** a pessoa vai bater o olho e vai ficar
+- **16:14.64** mais ou menos 20 segundos em cada um
+- **16:16.80** desses posts por isso que demora 60
+- **16:19.28** segundos para ela te comprar que que eu
+- **16:21.08** falo que o teu cliente ele vai comprar
+- **16:22.60** você em menos de 60 segundos porque se
+- **16:24.88** ele ficar 20 segundos em cada um dos
+- **16:27.28** posts fixados e isso é tempo suficiente
+- **16:31.32** para ele confiar em você para ele te ver
+- **16:35.08** como autoridade para ele te ver como
+- **16:36.96** líder só que a maior parte das pessoas
+- **16:39.56** erra no seguinte elas colocam lá no
+- **16:41.92** primeiro post fixado assim qual é a
+- **16:44.08** minha história minha história O que é o
+- **16:47.32** meu produto O que é a mentoria tal o que
+- **16:49.28** é produto tal o que é o meu serviço quem
+- **16:52.40** sou eu você consegue compreender
+- **16:55.20** sinderela que a pessoa acabou de chegar
+- **16:57.04** no teu perfil e ela tá cagando quem é
+- **17:00.44** você Ela não se importa com quem é você
+- **17:03.68** Ela chegou no seu perfil porque ela
+- **17:05.16** entende que ela pode ser servida por
+- **17:06.80** isso ela pode ser servida por isso ela
+- **17:09.20** não se importa com qual é a sua história
+- **17:10.88** ainda você precisa primeiro destacar os
+- **17:13.72** seus valores Ô Emerson dá para ver o
+- **17:17.52** flip dá para ver Então olha só imagina
+- **17:21.00** que isso aqui é o meu Instagram deixa eu
+- **17:24.04** pegar um outro ali imagina que aquilo
+- **17:25.96** ali é o meu Instagram tá
+- **17:29.48** existe uma coisa chamada Visão em
+- **17:32.84** Z tá Visão em Z Então eu tenho aqui
+- **17:38.28** autoridade
+- **17:41.32** promessa CTA ou chamada né na
+- **17:46.88** bio a visão da pessoa é sempre em Z
+- **17:51.08** então quando eu entro no Instagram a
+- **17:53.20** pessoa ela vai fazer um z com olho assim
+- **17:55.36** ó ela vai começar daqui vai vir para cá
+- **17:59.20** vai vir para cá e vai vir para cá
+- **18:01.92** psicologicamente o olho humano
+- **18:04.72** ele vai seguir um z se o olho humano
+- **18:10.36** segue um z como é que eu Gero autoridade
+- **18:12.44** instantânea Davi eu preciso seguir esse
+- **18:14.92** Z então eu começo pela foto de perfil
+- **18:18.16** que tem uma personalidade Clara e aqui a
+- **18:21.56** pessoa se identificou não com a minha
+- **18:24.12** personalidade depois ela vê Minha
+- **18:27.04** autoridade que é o que eu tenho
+- **18:29.28** resultado o que eu faço ela vê a minha
+- **18:31.64** promessa onde eu levo ela e ela vê uma
+- **18:35.16** chamada como comprar de mim normalmente
+- **18:38.16** Vai jogar num link que tem aqui
+- **18:40.88** N E aí onde mora o segredo daav ras nos
+- **18:45.20** três posts fixados eu tenho aqui
+- **18:49.28** doutrinação
+- **18:51.12** rápida que é o
+- **18:54.20** primeiro eu tenho o segundo prova de
+- **18:56.92** autoridade
+- **19:02.52** e eu tenho o terceiro conexão
+- **19:09.20** pessoal que que é isso aqui é uma linha
+- **19:11.40** de convencimento Então qual é a primeira
+- **19:13.84** coisa que vai atrair as pessoas seus
+- **19:15.60** valores seus princípios então o que que
+- **19:17.84** é doutrinação rápida o primeiro post do
+- **19:20.64** seu Instagram ele precisa sempre expor o
+- **19:23.44** que você acredita não o que você faz faz
+- **19:27.12** sentido se ou não escreve aí sim se faz
+- **19:29.40** sentido o primeiro post do teu perfil
+- **19:34.84** que é o primeiro post fixado que é este
+- **19:38.12** aqui ele não pode comunicar o que você
+- **19:41.52** faz ele precisa comunicar o que você
+- **19:43.92** acredita porque é isso que vai atrair as
+- **19:46.56** pessoas mais qualificadas isso é o que
+- **19:48.88** vai fazer as pessoas certas chegarem até
+- **19:51.08** você para fazer parte da sua tribo Se as
+- **19:54.04** pessoas são atraídas só pelo que você
+- **19:55.76** faz elas vão te usar como uma prostituta
+- **19:58.88** elas vão chegar te usar ir
+- **20:01.56** embora ou senão se você implorar muito
+- **20:04.72** para vender o seu produto elas vão pedir
+- **20:06.36** desconto E aí você fala ela me disse que
+- **20:08.72** não tem dinheiro Davi mas as pessoas me
+- **20:10.48** falam que não tem dinheiro é então
+- **20:12.56** porque na semana seguinte dela te dizer
+- **20:14.40** que não tem dinheiro ela vai lá e
+- **20:16.00** aparece no produto do concorrente ué mas
+- **20:20.32** ela não tava sem
+- **20:22.64** dinheiro estranho né a pessoa diz que tá
+- **20:25.60** sem dinheiro mas na semana seguinte ela
+- **20:27.32** aparece no produto do concorrente vocês
+- **20:29.24** não ficam putos com isso não quem é que
+- **20:30.84** fica escreve Eu eu fico incomodado com
+- **20:33.80** isso e é por isso que no meu Instagram
+- **20:35.56** eu primeiro gera uma doutrinação rápida
+- **20:37.84** pra pessoa sentir de fato Qual é o que
+- **20:41.44** eu acredito Qual é o meu sistema de
+- **20:43.16** crenças quando ela bate o olho nisso ela
+- **20:45.60** se identifica comigo ou não E ela diz
+- **20:47.68** caramba concordo com esse cara isso já
+- **20:49.72** dá um ponto de confiança nesse sistema
+- **20:53.12** de três pontos que que gera o segundo
+- **20:55.96** ponto de confiança prova de autoridade
+- **20:58.96** eu falei aqui na bio que eu tenho
+- **21:00.32** autoridade não falei sim ou não falei só
+- **21:02.48** que eu preciso provar essa
+- **21:04.60** autoridade eu preciso provar essa
+- **21:06.80** autoridade como é que eu provo essa
+- **21:09.08** autoridade trazendo alguma matéria que
+- **21:11.52** fizeram sobre mim na mídia uma foto
+- **21:13.84** minha com os meus alunos uma foto minha
+- **21:16.00** no Zoom com os meus mentorados uma foto
+- **21:18.40** minha tendo o resultado que o meu
+- **21:20.56** cliente quer então por exemplo se eu sou
+- **21:23.88** do nicho de emagrecimento colocar um
+- **21:26.68** antes e depois meu aqui faz todo sentido
+- **21:29.96** porque o que que eu faço eu tô provando
+- **21:31.52** a Minha autoridade Você tá gordo quer
+- **21:33.28** ficar magro eu fui gordo e tô magro cai
+- **21:35.40** para dentro Eu tô provando essa
+- **21:38.08** autoridade se eu sou um cara que faz
+- **21:40.56** dinheiro com investimento o que que eu
+- **21:42.00** preciso fazer mostrar o dinheiro que eu
+- **21:43.68** fiz mostrar o resultado que eu consegui
+- **21:45.60** algum bem material que eu conquistei ou
+- **21:47.68** o quanto a minha carteira tá grande ou
+- **21:49.44** quanto Falaram bem sobre mim depoimento
+- **21:52.00** funciona ali também é uma prova de
+- **21:54.96** autoridade e o terceiro ponto é conexão
+- **21:57.44** pessoal que que conexão pessoal é algo
+- **22:00.04** da sua vida pessoal é algo do seu
+- **22:03.48** CPF então aqui entraria família aqui
+- **22:07.40** entraria cachorro periquito papagaio
+- **22:10.12** marido para que que serve aquilo ali
+- **22:13.04** para você a pessoa gerar uma conexão
+- **22:15.16** pessoal com você e sentir que você é
+- **22:16.92** confiável porque quem eu não conheço o
+- **22:19.12** pessoal quem eu não conheço a intimidade
+- **22:21.28** eu não sinto que é confiável então
+- **22:23.28** muitas vezes as pessoas podem achar até
+- **22:25.12** o teu conteúdo legal mas como elas não
+- **22:27.24** sentem que confiam suficiente em você
+- **22:29.76** automaticamente elas não compram faz
+- **22:32.04** sentido sim ou não automaticamente elas
+- **22:35.04** não compram então a estrutura que eu
+- **22:37.60** preciso usar dentro do meu feed é uma
+- **22:41.08** estrutura em Z onde eu tenho uma
+- **22:43.84** personalidade forte na foto de perfil eu
+- **22:46.76** tenho uma autoridade muito forte uma
+- **22:49.28** prova de autoridade uma chamada de
+- **22:50.88** autoridade alguma autoridade que eu
+- **22:52.20** tenho eu trago uma promessa de onde você
+- **22:55.44** sai aonde eu te levo e eu trago uma
+- **22:57.48** chamada pra pessoa poder comprar de mim
+- **22:59.64** depois no primeiro post fixado anota aí
+- **23:03.08** eu trago doutrinação rápida rapidamente
+- **23:06.60** eu falo sobre o que eu acredito pode ser
+- **23:08.44** um Manifesto pode ser um texto bonito
+- **23:10.96** pode ser um carrossel mas eu tenho que
+- **23:12.76** Expor os meus valores o que eu
+- **23:14.60** acredito no segundo post uma prova de
+- **23:17.20** autoridade no terceiro conexão pessoal
+- **23:20.36** algo do teu
+- **23:21.88** CPF Onde tá o ouro aqui tá isso aqui não
+- **23:26.28** vai funcionar se eu tiver no os quatro
+- **23:28.96** tipos ruins de expert Por que que isso
+- **23:31.28** aqui não funciona com ferante porque o
+- **23:33.48** ferante o primeiro post dele vai ser um
+- **23:35.92** desconto Oi gente agenda aberta 50% off
+- **23:40.64** quem que vai confiar num cara desse o
+- **23:42.80** professor aqui ele vai ter uma linguagem
+- **23:45.12** super técnica ele vai ter uma aula um
+- **23:47.36** Carrossel de 20 páginas que ninguém
+- **23:49.44** nunca vai ler e que tá com 13
+- **23:52.36** curtidas porque ele não sabe engajar as
+- **23:55.36** pessoas o atrasado ainda tá com post que
+- **23:58.56** funcionava em 2010 Sabe aqueles posts
+- **24:01.20** motivacionais quem é que já seguiu
+- **24:02.80** página motivacional o cara vai estar com
+- **24:05.04** um post motivacional olha ele tá na onda
+- **24:07.00** de trás ainda e o vitimista nem faz isso
+- **24:09.72** aqui o vitimista nem posta Stories
+- **24:11.84** porque ele fala assim Davi mas eu tenho
+- **24:13.60** pouca audiência quem que vai querer me
+- **24:14.96** ouvir
+- **24:15.76** Davi mas eu não tenho muitos
+- **24:18.92** seguidores por que que eu vou fazer Live
+- **24:20.80** Davi mas é pouca gente no meu perfil
+- **24:23.28** como é que eu vou conseguir vender aí o
+- **24:25.20** cara tá lá com 100 seguidores e eu te
+- **24:26.84** pergunto você já fez 100 vendas
+- **24:30.08** já fez 100 vendas 100 vendas inteiras do
+- **24:32.52** seu produto não então por que tá
+- **24:34.32** reclamando de 100 seguidores é o que eu
+- **24:36.48** já falei lá dentro do ato final se você
+- **24:38.64** não participou ficou para
+- **24:41.44** trás permitam-se ser pequenos senão
+- **24:45.56** vocês nunca vão ser grandes entende que
+- **24:49.40** se você faz uma Live para 10 pessoas
+- **24:51.52** são 10 pessoas que deram para
+- **24:53.84** você a atenção delas então entrega o
+- **24:56.12** máximo que você puder para essas 10
+- **24:57.80** pessoas
+- **25:00.04** então ensina de forma abundante essas 10
+- **25:04.04** pessoas não existe número de seguidores
+- **25:06.52** certo para fazer dinheiro é uma crença
+- **25:08.08** errada achar que você precisa ter muita
+- **25:10.48** audiência você não precisa ter muita
+- **25:12.80** audiência para vender muito na internet
+- **25:14.76** você precisa ter a audiência certa a
+- **25:17.28** gente já teve lá dentro do e Academy que
+- **25:19.60** é o nosso programa de formação de
+- **25:21.16** líderes de movimento cases que começaram
+- **25:23.56** do absoluto zero de audiência e hoje
+- **25:26.60** faturam mais de R 100.000 a gente a
+- **25:28.36** gente já teve pessoas que começaram com
+- **25:29.68** muita audiência e não conseguiam vender
+- **25:31.72** pesso entrou lá com 100.000 seguidores e
+- **25:33.64** não conseguia ter resultado por porque
+- **25:36.84** ela era muito boa em construir audiência
+- **25:38.76** só que de nada adianta ter muito
+- **25:39.96** seguidor seguidor eu posso comprar
+- **25:41.72** seguidor se você fizer uma Trend Amanhã
+- **25:43.72** você vai ter seguidor o lance é esses
+- **25:47.28** seguidores são as pessoas certas como é
+- **25:49.52** que eu atraio as pessoas certas através
+- **25:51.60** dessa estrutura Davi Isso é tudo que eu
+- **25:54.24** tenho que fazer no meu Instagram não
+- **25:56.20** isso é só a primeira parte isso é a
+- **25:58.64** primeira parte Davi aonde eu aprendo as
+- **26:00.92** outras partes dentro do ether Academy o
+- **26:03.60** e Academy ele é a nossa plataforma de
+- **26:06.28** Formação você tem mais de 70 aulas
+- **26:08.88** práticas comigo trilhas de implementação
+- **26:11.96** mentoria comigo uma vez por mês
+- **26:13.56** acompanhamento individual com meu time
+- **26:15.44** uma plataforma material de apoio
+- **26:17.88** que que você vai fazer meu time vai
+- **26:19.56** colocar daqui a pouquinho o Car code na
+- **26:21.88** tela e vai jogar aí
+- **26:24.12** no nos comentários um link para você
+- **26:27.28** falar com meu time Davi eu não posso
+- **26:30.28** comprar direto não você teve a
+- **26:31.88** oportunidade de comprar direto lá dentro
+- **26:33.48** do ato final agora se você quiser tá
+- **26:35.68** junto com a gente você precisa ser
+- **26:37.28** selecionado Então você vai mandar a
+- **26:39.36** mensagem eu quero pro meu time num link
+- **26:42.76** que o meu time vai mandar aí no grupo
+- **26:44.52** você vai chamar as pessoas do meu time
+- **26:47.08** esse link vai mandar uma mensagem direta
+- **26:49.12** para um consultor meu que tá pronto para
+- **26:50.80** te atender esse consultor vai entender o
+- **26:52.68** teu momento e se você for o tipo de
+- **26:54.12** pessoa que não tá nos quatro piores
+- **26:56.32** tipos de expert a gente vai te atender e
+- **26:58.04** vai te ajudar agora não adianta você
+- **27:01.88** entrar se você quiser ser só um
+- **27:03.60** professor se você quiser ser um ferante
+- **27:06.04** se você quiser ser um vitimista um
+- **27:07.68** atrasado a gente não vai vender para
+- **27:09.00** você e nem adianta o dinheiro que você
+- **27:10.92** quer pagar
+- **27:12.00** Davi pago aí para você o dobro do que
+- **27:15.12** custa o produto mas aí a gente vai olhar
+- **27:17.52** o cara e você vem reclamar para mim que
+- **27:20.12** comprou várias mentorias e nenhuma delas
+- **27:22.52** funcionou Será que nenhuma delas
+- **27:24.60** funcionou ou você que é um vitimista que
+- **27:27.36** não aplica nada aí não adianta quem não
+- **27:30.24** aplica nunca tem resultado ou não Ou
+- **27:32.96** você é o tipo de pessoa que não acha que
+- **27:34.60** investir em conhecimento é um bom
+- **27:35.92** investimento eu só tô onde eu tô hoje
+- **27:37.80** porque eu investi em conhecimento então
+- **27:39.92** meu time vai mandar aí nos comentários e
+- **27:42.72** vai botar o care code na tela para você
+- **27:45.20** conseguir falar diretamente com o meu
+- **27:47.68** time falar diretamente com um dos meus
+- **27:49.40** Consultores que vai te explicar tudo
+- **27:51.24** sobre essa oferta especial de lançamento
+- **27:53.04** da ether Academy onde eu te ensino todos
+- **27:55.60** os passos isso aqui que eu mostrei para
+- **27:57.80** você é só o primeiro passo que é geração
+- **28:00.80** de autoridade imediata que que eu
+- **28:02.80** preciso fazer esse primeiro passo muito
+- **28:05.08** bem feito porque é esse primeiro passo
+- **28:07.96** que vai fazer um outro passo funcionar
+- **28:10.20** Qual que é o outro passo Davi são os
+- **28:12.24** funis de
+- **28:13.36** doutrinação Normalmente quando eu vou
+- **28:15.80** produzir conteúdo Normalmente quando eu
+- **28:18.60** vou produzir conteúdo eu tenho três
+- **28:20.28** níveis de conteúdo eu tenho conteúdo de
+- **28:23.72** atração que ele é para construir
+- **28:26.12** audiência para trazer gente
+- **28:29.12** nova eu tenho o conteúdo de
+- **28:33.40** consciência que ele é para educar as
+- **28:36.24** pessoas e
+- **28:37.64** engajar e eu tenho o conteúdo de
+- **28:40.04** aquecimento que ele serve para gerar
+- **28:42.36** desejo de
+- **28:44.44** compra só que a pessoa só vai ver o meu
+- **28:47.96** conteúdo de consciência e de aquecimento
+- **28:51.08** se a pessoa chegar pelo meu conteúdo de
+- **28:53.36** atração e ver um perfil bem posicionado
+- **28:56.64** e ver uma geração de autoridade senão
+- **28:59.12** não vai funcionar foi por isso que eu
+- **29:00.48** quis te entregar isso aqui de presente
+- **29:02.08** nessa Live esse conteúdo de autoridade
+- **29:04.44** imediata ele é uma das trilhas é um dos
+- **29:07.44** pedaços da
+- **29:08.68** metodologia que a gente tem dentro da
+- **29:10.68** heter Academy que é o nosso programa de
+- **29:12.72** formação para líderes de movimento Nossa
+- **29:14.92** comunidade plataforma
+- **29:17.24** mentoria programa mais rápido de você
+- **29:19.48** bater R 100.000 por mês então se você
+- **29:21.92** quer se posicionar como líder de
+- **29:23.24** movimento se você é alguém que tá doido
+- **29:25.56** para ter resultado talvez tenha feito V
+- **29:28.40** cursos já mas entendeu que não é
+- **29:30.08** simplesmente sobre um método não é
+- **29:31.60** simplesmente sobre vender uma mentoria é
+- **29:33.60** sobre construir um movimento se você
+- **29:35.72** entendeu isso Academy é para você meu
+- **29:38.56** time vai te chamar e você vai falar com
+- **29:40.40** eles vai mandar eu quero e
+- **29:42.32** automaticamente vai poder garantir a sua
+- **29:45.00** vaga Caso seja o seu momento e a gente
+- **29:48.24** entenda que você é o tipo de pessoa que
+- **29:49.72** a gente quer lá dentro porque senão o
+- **29:52.40** que acontece naturalmente eu percebo que
+- **29:56.48** geração de autoridade posicionamento no
+- **29:58.64** Instagram são coisas simples se você
+- **30:00.72** entende o princípio todo só que se eu
+- **30:02.48** não entendo o princípio das coisas eu
+- **30:03.88** não consigo executar então por exemplo
+- **30:06.20** por que que aquela parada que eu mostrei
+- **30:07.56** para vocês aqui na prática Funciona
+- **30:09.04** porque a mente escan em Z isso é um
+- **30:11.32** princípio humano isso é um princípio do
+- **30:13.84** comportamento humano então Davi como é
+- **30:16.16** que eu fico bom de marketing eu fico bom
+- **30:18.24** de marketing quando eu entendo os
+- **30:19.68** princípios do comportamento
+- **30:24.08** humano toda essa metodologia é baseada
+- **30:26.68** em princípios do comportamento humano
+- **30:28.44** por isso que ela nunca vai deixar de
+- **30:29.72** funcionar é muito difícil que ela deixe
+- **30:32.00** de funcionar porque o humano ele sempre
+- **30:34.44** funciona da mesma maneira e os seus
+- **30:36.48** clientes eles são humanos sim ou não se
+- **30:39.24** eles são humanos se eu percebo o formato
+- **30:41.92** de comunicação do humano se eu sei como
+- **30:43.68** o humano age se eu sei quais são os
+- **30:47.00** padrões que fazem as pessoas comprar
+- **30:48.80** coisas e eu aplico na prática com o meu
+- **30:51.96** acompanhamento esses padrões
+- **30:54.68** automaticamente eu tenho muito mais
+- **30:56.36** resultado tá fazendo sentido ou não
+- **30:59.44** detalhe vocês já enviam o link galera eu
+- **31:02.04** vou eu vou criar um bônus aqui na hora
+- **31:03.76** posso eu vou inventar um bônus Quem tá
+- **31:06.60** aí ao vivo quer que eu invente um bônus
+- **31:08.16** vou inventar um negócio qual vai ser o
+- **31:10.76** negócio só para quem tá aqui nessa Live
+- **31:13.12** tá ela não vai ficar salva se você A
+- **31:16.28** partir dessa Live clicando no link
+- **31:19.00** mandando eu quero pro meu time fechar
+- **31:21.48** com a gente cair para dentro da ether
+- **31:23.16** Academy eu vou fazer um dia inteiro de
+- **31:26.48** implementação só de análise de perfil
+- **31:29.16** vai ser na semana que vem então eu vou
+- **31:31.28** fazer um dia inteiro de implementação
+- **31:33.04** onde eu vou entrar ao vivo com você vou
+- **31:36.72** entregar Toda a Minha estratégia de
+- **31:38.88** posicionamento no Instagram desde foto
+- **31:41.40** de perfil Bio posts fixados como é que
+- **31:45.12** tem que ser post como é que tem que ser
+- **31:46.52** roteiro de conteúdo como é que faz para
+- **31:48.52** viralizar como é que faz para educar
+- **31:49.92** como é que faz para engajar a Live para
+- **31:51.44** bombar eu vou te entregar ao
+- **31:54.48** vivo toda essa estrutura ainda fazer
+- **31:56.92** análise de perfil ao vivo para você
+- **31:58.76** entender na prática essa aplicação vai
+- **32:00.76** ser um bootcamp um treinamento prático
+- **32:02.92** de implementação no Instagram para quem
+- **32:04.92** tiver ao vivo comigo e para quem entrar
+- **32:07.04** no ether Academy hoje só através dessa
+- **32:09.76** Live então clica no link que tá aí no
+- **32:11.88** comentário e manda mensagem do pro meu
+- **32:13.28** time clica no link que tá no comentário
+- **32:15.96** manda mensagem pro meu time que o meu
+- **32:18.16** time ele vai te chamar que você vai
+- **32:21.00** conseguir falar com o meu time e ele vai
+- **32:23.88** falar com você trocar essa ideia
+- **32:25.68** perceber se é o seu momento e garantir a
+- **32:27.96** sua vaga dentro da ether Academy Davi
+- **32:31.68** como é que eu sei que eu tô gerando
+- **32:33.80** autoridade autoridade é confiança então
+- **32:37.16** se a autoridade é autoritas attis Ou
+- **32:39.92** seja aquele que faz eu sei que eu tô
+- **32:42.32** gerando autoridade quando eu consigo
+- **32:44.20** gerar confiança quando eu consigo fazer
+- **32:47.24** as pessoas confiarem em mim se as
+- **32:50.20** pessoas não Confiam em mim eu não sou
+- **32:51.88** autoridade só que a autoridade não tem
+- **32:54.28** nada a ver
+- **32:56.12** com quanto de dinheiro você mostra que
+- **32:58.76** tem Ostentação as pessoas viram para
+- **33:02.04** você e dizem assim autoridade é mostrar
+- **33:04.40** resultado e você fica na cabeça que a
+- **33:06.36** autoridade é ostentação você fica na
+- **33:08.80** cabeça que para ter autoridade eu
+- **33:10.16** preciso mostrar viagem eu preciso
+- **33:11.72** mostrar liberdade eu preciso Ostentar
+- **33:13.80** carro casa esse tipo de coisa só que se
+- **33:17.12** eu vendo Algo Se eu vendo um nicho
+- **33:21.04** específico autoridade não é mostrar
+- **33:23.44** dinheiro a não ser que você venda
+- **33:25.64** dinheiro e mesmo assim tem gente que
+- **33:27.36** vende dinheiro não precisa de ostentação
+- **33:29.88** a autoridade é mostrar que você tem o
+- **33:31.92** resultado que você promete que as
+- **33:33.08** pessoas vão ter a autoridade é mostrar
+- **33:35.36** que você faz aquilo que você promete que
+- **33:37.52** as pessoas vão fazer então quando eu
+- **33:40.68** falo sobre prova de autoridade no feed
+- **33:43.84** não é nada de outro mundo percebem não é
+- **33:46.40** nada de outro mundo não é nada de outro
+- **33:48.44** planeta prova de autoridade é
+- **33:50.28** simplesmente eu provar aquilo que eu tô
+- **33:52.64** te prometendo se eu falo que você vai
+- **33:54.40** emagrecer eu mostro que eu sou magro se
+- **33:56.64** eu falo que você vai Enrique
+- **33:58.24** eu mostro que eu enriqueci se eu a provo
+- **34:00.60** e digo que você vai aprender inglês eu
+- **34:02.64** mostro que eu sei inglês que eu falo
+- **34:04.12** inglês que eu frequento países que falam
+- **34:06.56** inglês eu provo isso para você isso é
+- **34:08.36** prova de autoridade que que é
+- **34:10.28** doutrinação rápida que é o primeiro post
+- **34:13.00** que tem que estar fixado doutrinação
+- **34:15.12** rápida é mostrar os meus valores
+- **34:16.72** claramente é mostrar claramente aquilo
+- **34:18.28** que eu acredito se eu sei mostrar
+- **34:20.12** claramente aquilo que eu acredito eu
+- **34:21.44** atrao pessoas certas porque elas são
+- **34:24.28** pessoas que conectam com isso tem uma
+- **34:26.40** história muito doida cara
+- **34:28.60** de cliente meu e de mentoria que eu já
+- **34:31.96** lotei de imersão que eu já lotei onde
+- **34:34.16** tiveram várias pessoas que já compraram
+- **34:36.36** de mim sem saber o que eu vendia Imagina
+- **34:39.24** você teria isso agora alguém entrar no
+- **34:41.64** teu Instagram um ou dois minutos depois
+- **34:44.12** ir no teu Direct e falar que que tu
+- **34:45.64** vende que que tu faz Me vende alguma
+- **34:49.12** coisa aí qual que é a coisa qual que é o
+- **34:53.24** rolê o grande rolê
+- **34:55.76** é a pessoa ela te
+- **34:58.92** compra não há
+- **35:01.32** necessidade dela saber inicialmente o
+- **35:04.08** que você faz o que você faz é diferente
+- **35:08.48** o que você faz só faz sentido depois que
+- **35:13.20** você diz quem é você faz
+- **35:19.76** sentido que
+- **35:21.92** foi comercial acabou dear uma condição
+- **35:24.40** uma oferta especial para quem tá
+- **35:25.56** reclamando que não consegue pagar o Ahã
+- **35:27.92** nosso começo acabou de BR condição
+- **35:29.20** especial de pagamento pra galera então
+- **35:30.68** para avisar a galera tem condição
+- **35:32.28** especial de pagamento
+- **35:35.32** também
+- **35:37.04** manda o link só clicar no link já o Code
+- **35:41.04** na tela clica no link tá no comentário
+- **35:42.88** tem condição especial de pagamento se
+- **35:44.76** você diz ahav tô sem dinheiro eu sei que
+- **35:47.00** é mentira tá eu sei que é mentira que
+- **35:49.44** você tá sem dinheiro e eu sei que na
+- **35:52.00** hora de investir num
+- **35:53.52** método recurso rápido resultado rápido e
+- **35:56.64** fácil is aquio é enganado mas não é
+- **35:59.36** questão de dinheiro é questão de decisão
+- **36:02.00** é uma questão de decisão só que para
+- **36:04.68** você que tá com essa treta de não ter o
+- **36:07.12** dinheiro e talvez na verdade você S
+- **36:08.40** esteja com medo de
+- **36:09.96** investir vai ter uma condição especial
+- **36:12.40** de pagamento que meu time vai entregar
+- **36:14.08** para você uma condição especialíssima
+- **36:16.60** para você ter acesso à plataforma
+- **36:19.00** completa com todas as metodologias todo
+- **36:21.48** pedaço da minha metodologia velho você
+- **36:23.12** vai ter lá dentro criação de movimento
+- **36:25.12** ecossistema de comunidade funis dout in
+- **36:27.84** ação e uma trilha prática de como chegar
+- **36:30.28** do zero a R 100.000 por mês se
+- **36:32.64** posicionando como líder de movimento no
+- **36:35.52** orgânico 100% no orgânico se você fizer
+- **36:38.64** essa trilha de 10 semanas durante 10
+- **36:40.92** semanas 100% no orgânico em 10 seman
+- **36:43.96** você atinge seus primeiros R 100.000 aí
+- **36:46.48** depois você escala isso e vai chegar a
+- **36:48.52** 100.000 por mês nas próximas
+- **36:50.56** semanas Ok Além disso você tem mentoria
+- **36:54.48** todo mês comigo você tem material de
+- **36:56.56** apoio você tem pasta secreta com todos
+- **36:58.92** os scripts playbooks da minha
+- **37:00.48** metodologia então você não fica para
+- **37:02.20** trás é diferente de um curso teórico
+- **37:04.56** onde eu viro para você eu falo assim
+- **37:06.60** olha você vai assistir as aulas vai se
+- **37:08.64** virar e depois tu vê o que tu faz não é
+- **37:12.00** metodologia é prática é exercício é
+- **37:15.80** ferramenta Então quem entra É quem
+- **37:17.96** decide aplicar clica no link agora lê o
+- **37:20.64** care code chama o meu time que eles vão
+- **37:24.56** liberar uma oferta especial e uma
+- **37:26.80** condição especial de pagamento para você
+- **37:29.48** e aí você vai perceber que gerar
+- **37:31.08** autoridade é muito mais simples do que
+- **37:32.56** você imagina porque tem a ver com a sua
+- **37:35.72** história nada te dá mais autoridade nada
+- **37:39.88** nessa vida te dá mais respaldo do que a
+- **37:42.28** sua história porque ninguém da tua
+- **37:44.04** audiência viveu sua história faz sentido
+- **37:45.64** isso ou
+- **37:46.64** não ninguém da tua audiência viveu a tua
+- **37:49.84** história e ninguém do seu mercado viveu
+- **37:52.88** a sua história então mesmo que você fale
+- **37:54.80** Davi o meu mercado é muito concorrido
+- **37:56.68** tem vários profissionais como eu nenhum
+- **37:59.64** desses profissionais viveu a sua
+- **38:01.68** história então nenhum deles tem a sua
+- **38:04.12** trajetória tem a sua visão de mundo tem
+- **38:06.16** as suas experiências e essa é sua
+- **38:08.36** história essa sua visão de mundo essas
+- **38:11.08** suas experiências elas servem de valor
+- **38:13.68** para um monte de gente então você tem
+- **38:16.04** noção de que existem várias pessoas no
+- **38:17.76** mundo que pagariam para ouvir a tua
+- **38:19.60** história e que a sua história podia ser
+- **38:22.60** uma história de identificação que essas
+- **38:25.08** pessoas elas vão se identificar com essa
+- **38:26.96** história elas vão perceber o quanto essa
+- **38:30.96** história inspira elas e por isso elas
+- **38:33.20** vão pagar para
+- **38:34.48** você porque é ela que te dá autoridade e
+- **38:37.36** às vezes a gente não reconhece a própria
+- **38:39.00** história então a gente acha que a nossa
+- **38:40.72** história não dá autoridade pra gente a
+- **38:42.84** gente acredita que tudo aquilo que a
+- **38:44.20** gente viveu não é suficiente pra gente
+- **38:45.92** chegar estender a mão para uma pessoa e
+- **38:47.80** dizer que a gente pode ajudar ela você
+- **38:49.92** acha que a tua história ela não é
+- **38:51.00** suficiente para isso mas ela é toda a
+- **38:53.00** história é suficiente porque se você
+- **38:55.68** viveu uma série de experiências várias
+- **38:58.40** pessoas no mundo não
+- **38:59.96** viveram e não tiveram os resultados que
+- **39:02.56** você teve Então você consegue embalar e
+- **39:04.48** vender isso PR as pessoas
+- **39:07.20** facilmente quando eu reconheço a minha
+- **39:09.68** própria história e como é que eu
+- **39:10.72** reconheço minha própria história me
+- **39:12.36** enxergando como
+- **39:13.60** autoridade que que é autoridade
+- **39:15.68** autoritas ates o autor de um ato aquele
+- **39:18.56** que faz então qual é a melhor forma de
+- **39:20.48** Me enxergar como autoridade é muito
+- **39:22.12** simples é só viver aquilo que eu prego é
+- **39:24.96** só simplesmente continuar seguindo a
+- **39:26.44** minha vida e dando exemplo as pessoas do
+- **39:28.24** resultado que elas vão ter se elas me
+- **39:30.16** seguirem quando eu trago isso pro meu
+- **39:32.48** conteúdo as pessoas não questionam mais
+- **39:34.04** a minha autoridade e se elas param de
+- **39:36.08** questionar minha autoridade
+- **39:37.48** automaticamente elas param de questionar
+- **39:39.08** meu
+- **39:40.92** preço Se as pessoas param de questionar
+- **39:43.84** minha autoridade automaticamente elas
+- **39:46.32** param de questionar meu preço então o
+- **39:48.48** processo é eu tô aqui no meu feed né tô
+- **39:53.00** aqui no meu feed eu vou gerar uma forte
+- **39:58.00** na foto de
+- **39:59.80** perfil eu vou gerar na bio autoridade um
+- **40:03.84** argumento de autoridade uma
+- **40:07.44** promessa e uma
+- **40:10.88** chamada depois eu tenho aqui três postes
+- **40:15.16** fixados
+- **40:17.68** doutrinação prova de autoridade e
+- **40:21.08** conexão
+- **40:23.52** pessoal aqui embaixo eu vou postar
+- **40:25.80** atração consciência aquecimento atração
+- **40:28.00** consciência
+- **40:31.56** aquecimento só que é eu primeiro atraí
+- **40:34.24** as pessoas e elas passaram por esse Z e
+- **40:37.48** elas confiaram em mim ou não se as
+- **40:40.00** pessoas não confiarem em você pela
+- **40:42.16** primeira linha do teu perfil
+- **40:44.20** automaticamente elas não ficam ali para
+- **40:47.64** ouvir o resto do seu conteúdo e aí você
+- **40:49.84** tem aquela dificuldade caramba dav mas
+- **40:52.20** eu sou muito
+- **40:54.32** bom eu sou muito bom no que eu faço poss
+- **40:57.60** ajudar as pessoas por que que as pessoas
+- **40:59.72** não reconhecem meu valor você não
+- **41:02.04** reconhece teu valor pô você não
+- **41:04.88** reconhece teu valor não é culpa sua te
+- **41:08.52** ensinaram a não reconhecer o seu valor
+- **41:10.60** te falaram modela o seu concorrente vê o
+- **41:13.12** que tá funcionando no mercado e copia
+- **41:15.52** Óbvio aí você virou um dos tipos de
+- **41:17.24** expert ruim que é o atrasado você copiou
+- **41:20.20** tanta
+- **41:21.12** gente modelou tanta gente que você
+- **41:23.64** perdeu sua identidade As pessoas olham
+- **41:25.32** para você e vem alguém UZ indo o padrão
+- **41:28.28** de outras
+- **41:30.44** pessoas e aí você dá desculpa virando
+- **41:33.28** ferante Então olha como ele se
+- **41:35.68** confundem eu chego atrasado chego
+- **41:39.08** atrasado no rolê não consegui entrar Deu
+- **41:41.92** Merda Ih caramba vou ter que copiar
+- **41:44.44** outra pessoa não deu para chegar cedo na
+- **41:47.24** tendência aí eu tento compensar virando
+- **41:49.96** ferante e começo a dizer gente quase
+- **41:52.60** quase fazendo assim ó vê se dá para me
+- **41:54.04** pegar aí quase fazendo assim ó gente por
+- **41:56.56** favor compra de mim o meu abar barato e
+- **41:59.64** eu começo a chamar a atenção assim
+- **42:01.44** achando que isso vai chamar a atenção
+- **42:03.00** das pessoas achando que isso vai vender
+- **42:04.72** ajoelhando no chão e dizendo por favor
+- **42:06.60** clientes apareçam por favor pessoas
+- **42:08.76** comprem por favor audiência engaje e as
+- **42:11.76** pessoas até engajam mas engajam com
+- **42:14.28** palminha diz ah muito bom seu conteúdo e
+- **42:17.00** na hora de comprar
+- **42:18.84** nada porque você tenta compensar ter
+- **42:21.84** chegado atrasado sendo um ferante ou
+- **42:24.76** você fica vitimista e diz para mim não
+- **42:27.68** funciona para mim não dá certo nada que
+- **42:29.28** eu fizer vai dar certo chora chora chora
+- **42:31.20** chora chora enquanto tem gente
+- **42:32.84** explodindo de ganhar
+- **42:34.88** dinheiro e aí eu entendo o seguinte que
+- **42:38.68** a solução para esse problema todo não é
+- **42:41.76** persistir no problema mas tomar a
+- **42:43.40** decisão de resolver de uma vez por todas
+- **42:45.28** como é que eu tomo a decisão de dar de
+- **42:48.32** uma vez por todas a resolução não
+- **42:50.44** adianta eu fazer isso dando dois passos
+- **42:51.92** paraa
+- **42:52.72** frente porque eu quero dar um salto
+- **42:54.88** paraa frente escreve E eu aí quem quer
+- **42:58.00** dar um salto de resultado se você quer
+- **43:00.80** dar um salto de resultado que que você
+- **43:02.80** faz antes do salto você dá dois passos
+- **43:06.00** para trás eu dou dois passos para trás e
+- **43:09.80** aí eu consigo
+- **43:11.20** saltar que que são dois passos para trás
+- **43:13.68** bota assim aprender e
+- **43:16.64** aplicar o resultado é o salto só que eu
+- **43:21.52** só consigo ter o resultado depois do
+- **43:23.44** aprender e do aplicar aí eu tenho
+- **43:27.20** impulso para dar o salto o grande
+- **43:28.92** problema é que você tenta resolver um
+- **43:30.68** problema com outro então em vez de você
+- **43:33.12** investir em você mesmo sentar a bunda na
+- **43:35.80** cadeira executar as coisas ter acesso a
+- **43:38.28** um mentor ter acesso ao acompanhamento
+- **43:40.92** você fala vou tentar sozinho vou copiar
+- **43:42.68** o método do outro vou tentar na unha aí
+- **43:45.56** você vai tentar na unha para sempre e
+- **43:47.80** sabe o pior você vai tentar na unha
+- **43:49.40** tentar na unha tentar na unha vai dar
+- **43:51.52** duas semanas vai aparecer um novo
+- **43:53.80** método aí você vai chegar atrasado nesse
+- **43:56.36** novo método de de novo tentando copiar
+- **43:58.20** as pessoas é uma tendência natural é um
+- **44:01.04** ciclo vicioso e eu só saio desse ciclo
+- **44:03.16** vicioso dando dois passos para trás
+- **44:05.08** aprendendo e aplicando quando eu aprendo
+- **44:06.64** e aplico meu impulso é muito maior você
+- **44:09.00** tá tendo a oportunidade agora de
+- **44:10.28** aprender e aplicar o que você precisa é
+- **44:12.20** entrar dentro da comunidade fazer parte
+- **44:14.56** da e Academy q code tá na tela acredito
+- **44:18.36** eu não tô vendo aquii mas acredito que
+- **44:19.96** sim qu code tá na
+- **44:21.88** tela na tela então escaneia
+- **44:26.04** aí cheg no WhatsApp fala com o meu time
+- **44:28.68** automaticamente a mensagem vai mandar lá
+- **44:30.52** eu quero meu time vai chamar você vai
+- **44:34.32** trocar essa ideia vai te fazer uma
+- **44:36.40** oferta especial com uma condição super
+- **44:38.80** especial de pagamento para você não ter
+- **44:40.88** só método para aprender e aplicar porque
+- **44:42.96** a e Academy não é aprende aplica sozinho
+- **44:45.08** a ether Academy é você vai aprender em
+- **44:48.48** cada trilha de aprendizado vai ter uma
+- **44:50.40** ferramenta você vai executar e eu vou te
+- **44:53.28** acompanhar durante 12
+- **44:55.32** meses para que se você executar você vai
+- **44:58.64** ter resultado eu vou ser pessoalmente o
+- **45:00.72** seu
+- **45:01.44** mentor eu vou ser pessoalmente a pessoa
+- **45:03.88** que vai te ajudar que vai pegar na sua
+- **45:05.12** mão que vai dizer Veli vamos dar dois
+- **45:07.08** passos para trás para eu te dar o
+- **45:08.64** impulso para você e para outro lado isso
+- **45:10.92** eu garanto para você mas você tem que
+- **45:12.60** tomar decisão e fazer o investimento
+- **45:14.36** isso eu garanto para você mas não
+- **45:16.20** adianta você dar desculpa de que não é
+- **45:17.60** para você isso eu garanto para você mas
+- **45:19.44** não adianta você falar que não tem
+- **45:21.28** dinheiro porque se você não tem dinheiro
+- **45:23.80** para investir em você como é que você
+- **45:25.80** espera que o teu cliente tenha
+- **45:28.36** as pessoas investem em quem investe em
+- **45:30.12** si mesmo tá guarda isso na cabeça para
+- **45:32.96** não esquecer as pessoas investem em quem
+- **45:35.28** investe em si
+- **45:39.00** mesmo Que isso fique claro se isso fica
+- **45:42.68** claro eu consigo dar um salto muito
+- **45:45.00** maior reconhecer minha história me ver
+- **45:48.00** como autoridade construir um
+- **45:50.16** posicionamento Idealista deixar de ser
+- **45:52.60** um professor deixar de ser um feirante
+- **45:55.20** deixar de ser um atrasado deixar ser um
+- **45:57.64** vitimista e pensar tem um mercado
+- **46:00.40** enorme para desbravar tem milhões para
+- **46:02.84** faturar e tudo que eu preciso é de um
+- **46:05.40** método mas as pessoas acham errado o que
+- **46:08.76** que é Método tá as pessoas não sabem o
+- **46:10.96** que que é Método método é quando tem
+- **46:13.32** teoria prática e ferramenta E é isso que
+- **46:15.48** você vai ter dentro da plataforma teoria
+- **46:17.84** prática e
+- **46:20.04** ferramenta toda trilha dentro da nossa
+- **46:22.28** plataforma ela tem exercício toda trilha
+- **46:25.12** dentro da nossa plataforma tem Fer enta
+- **46:27.48** e tem o meu acompanhamento e o
+- **46:29.40** acompanhamento individual do meu time
+- **46:31.84** para você conseguir ter resultado Qual
+- **46:34.80** que é a promessa Davi R 100.000 por mês
+- **46:37.76** em 10 semanas Davi como isso é possível
+- **46:40.20** isso é matematicamente comprovado que
+- **46:42.00** promessa maluca é essa se você fizer a
+- **46:44.52** trilha de 0 a 100.000 por mês e repetir
+- **46:49.56** o que eu te ensino na trilha durante 10
+- **46:51.84** semanas seguidas vendendo um produto ou
+- **46:54.56** serviço acima de R 1000
+- **46:58.40** matematicamente você consegue esse
+- **47:00.72** resultado aí você tem uma decisão você
+- **47:04.08** pode fazer isso sozinho ou a gente pode
+- **47:06.36** fazer junto muitos de vocês aqui
+- **47:07.72** assistiram o ato final quem assistiu o
+- **47:09.76** ato final escreve eu se você assistir o
+- **47:13.08** ato final lá eu entreguei a teoria de
+- **47:15.60** como fazer 100000 em 10 semanas só que a
+- **47:19.20** Teoria é o seguinte você vai lá e vai
+- **47:21.16** aplicar sozinho tá tudo bem O lance é
+- **47:24.60** talvez você R no processo quer dizer
+- **47:27.08** talvez Provavelmente você vai errar no
+- **47:28.72** processo Não por culpa sua Mas porque é
+- **47:30.84** um método novo que tem ferramentas que
+- **47:33.32** tem
+- **47:34.08** detalhes que tem coisas que você ainda
+- **47:36.64** não pegou aí você tem uma escolha ou
+- **47:39.40** você vai fazer sozinho ou a gente vai
+- **47:41.36** fazer junto ou eu vou sentar com você
+- **47:43.12** uma vez por mês e vou alinhar tua rota
+- **47:45.28** ou eu vou construir com você as coisas
+- **47:48.28** ou você vai me acompanhar durante um
+- **47:51.08** ano da tua Jornada para explodir no
+- **47:53.96** digital é uma escolha Você vai clicar
+- **47:56.32** agora no care code aqui lê o link aí em
+- **47:58.68** qualquer lugar dessa tela vai falar com
+- **48:00.52** o meu time meu time vai falar com você
+- **48:03.32** te dar uma oferta especial uma condição
+- **48:05.56** especial de pagamento e a possibilidade
+- **48:08.88** de você nos próximos TR meses
+- **48:11.16** desbloquear o seu 100000 na internet
+- **48:13.52** Davi que que tem aqui nessa imersão que
+- **48:16.52** você tá São pessoas que já desbloquearam
+- **48:18.92** esse resultado e subiram pro próximo
+- **48:20.96** passo e talvez você possa ser o próximo
+- **48:23.72** ataque só que você precisa tomar essa
+- **48:25.52** decisão
+- **48:27.36** e ela não é uma decisão que vai te
+- **48:28.72** esperar é como se toda decisão ela é
+- **48:31.16** como se fosse um trem que tá passando
+- **48:33.32** ele para uma vez trem acabou de parar
+- **48:36.44** você tem uma opção ou você entra no trem
+- **48:38.28** e vem junto ou você espera o próximo
+- **48:40.28** passar só que o próximo pode não passar
+- **48:42.20** de um jeito tão fácil e aí mais uma vez
+- **48:44.36** você vai ter caído no atrasado e quando
+- **48:47.36** você cai no atrasado você volta pro
+- **48:49.36** vitimista ou você tenta ser o ferante Ou
+- **48:52.68** acha que o natural é ser um professor no
+- **48:55.24** final de toda a história você continua
+- **48:57.48** frustrado no final de toda a história
+- **48:59.60** você Continua sem resultado no final de
+- **49:01.52** toda a história você fala assim caramba
+- **49:03.52** tanta gente fazendo tanta grana na
+- **49:05.84** internet que que eles sabem que eu não
+- **49:08.48** sei que que eles fazem que eu não
+- **49:11.20** faço só que como você não investiu em
+- **49:14.00** você e não pagou para jogar um jogo que
+- **49:16.08** ainda não é o seu como você não pagou o
+- **49:18.84** preço do resultado que você quer ter
+- **49:21.16** automaticamente o outro vai ser sempre
+- **49:22.84** mais fácil que você mas é porque ele tem
+- **49:25.52** outro conhecimento que você ainda não
+- **49:27.08** acessou lê o care code E você tem a
+- **49:29.04** possibilidade de acessar Davi Me
+- **49:31.88** responde uma coisa mas e se eu achar que
+- **49:37.40** não é para
+- **49:38.40** mim mas se eu achar que no meu nicho é
+- **49:41.08** difícil de executar cara na última
+- **49:43.24** imersão presencial aqui a pessoa pagando
+- **49:45.48** R 15.000 18 na real tinha uma mentorada
+- **49:49.04** nossa muito massa que o nicho dela é
+- **49:51.32** venda de terra para
+- **49:53.76** mulheres e fatura múltiplos seis
+- **49:57.60** dígitos no digital a gente já pegou
+- **50:00.24** nicho de cultivo de cogumelo
+- **50:05.48** micropigmentação
+- **50:08.56** lábios proteção jurídica para
+- **50:10.96** harmonização facial inclusive esse Case
+- **50:13.52** da proteção jurídica para profissionais
+- **50:15.44** da Beleza fez quase r$ 40000000 no
+- **50:17.84** primeiro lançamento que ele fez pô Davi
+- **50:21.16** mas é que com o caso dele é diferente
+- **50:22.68** que que tem de diferente a única
+- **50:24.04** diferença dele para você é que ele pagou
+- **50:25.40** o preço
+- **50:27.96** num nicho Ultra específico e ultra
+- **50:29.88** diferente Aí você fala pro meu nicho não
+- **50:32.60** funciona não é que pro seu nicho não
+- **50:34.12** funciona é que você prefere continuar no
+- **50:36.12** vitimista só que beleza é uma escolha
+- **50:38.68** Você vai ter essa escolha ou não se você
+- **50:41.08** tiver essa escolha Você continua nela e
+- **50:43.48** tá tudo bem só que não adianta você vir
+- **50:45.56** aqui na live e querer conteúdo
+- **50:47.48** gratuito você sempre vai me perguntar
+- **50:49.72** Davi mas como Davi mais como Davi mais
+- **50:51.72** como o como eu te entrego dentro da
+- **50:53.72** Academy
+- **50:55.64** beleza ó estão recapitulando o conteúdo
+- **50:58.68** de hoje tá para eu gerar autoridade no
+- **51:02.56** Instagram
+- **51:04.52** imediatamente eu só preciso
+- **51:06.92** de um
+- **51:09.40** z eu só preciso de uma letra Z que que é
+- **51:13.52** a letra z vai começar daqui vem para cá
+- **51:16.64** vem para cá vem para cá isso é a maneira
+- **51:19.08** que o olho humano escaneia tá Então
+- **51:21.32** imagina que é um olho humano e esse olho
+- **51:23.04** humano vai escanear dessa forma eu
+- **51:25.28** começo com uma personalid Clara na foto
+- **51:27.52** de
+- **51:28.92** perfil eu passo PR um argumento de
+- **51:32.16** autoridade na
+- **51:33.60** bio uma promessa na
+- **51:36.80** bio e uma chamada na
+- **51:40.44** bio depois eu tenho os três posts
+- **51:47.28** fixados primeiro post fixado doutrinação
+- **51:53.28** rápida segundo post fixado
+- **51:56.84** prova de
+- **52:00.76** autoridade terceiro post fixado conexão
+- **52:06.60** pessoal então a pessoa se identifica com
+- **52:09.32** a minha personalidade vê que eu sou
+- **52:11.56** autoridade em algo vê na promessa que eu
+- **52:13.76** tenho algo para entregar para ela vê que
+- **52:15.68** tem uma chamada talvez ela não clique de
+- **52:18.16** primeira nessa chamada Então ela vê
+- **52:19.84** claramente na primeiro post o que eu
+- **52:21.64** acredito ela vê claramente no segundo
+- **52:23.76** post uma prova da Minha autoridade e ela
+- **52:25.92** vê Clara no terceiro post algo de
+- **52:28.04** conexão pessoal comigo que faz ela dizer
+- **52:30.36** posso confiar nesse
+- **52:31.96** cara Essa é a estrutura para gerar
+- **52:34.52** autoridade imediata Davi e depois disso
+- **52:37.28** eu vou produzir conteúdo de atração
+- **52:38.96** consciência e aquecimento e depois disso
+- **52:41.40** eu vou produzir um tipo de conteúdo para
+- **52:43.56** cada fase de consciência do meu cliente
+- **52:45.68** Davi e depois disso eu vou analisar isso
+- **52:48.40** e transformar Isso numa máquina de
+- **52:50.08** crescimento de audiência tá onde você me
+- **52:52.60** ensina isso dentro da heter Academy o
+- **52:54.28** care code tá na tela e só quem tá nessa
+- **52:57.08** Live tem um
+- **52:58.24** bônus eu vou fazer um dia inteiro de
+- **53:01.00** implementação para todo mundo que
+- **53:02.84** comprar através dessa Live de Instagram
+- **53:05.84** na prática Então você vai entrar a gente
+- **53:08.56** vai fazer algumas análises de perfil ao
+- **53:10.76** vivo fechadas no
+- **53:12.84** Zoom e eu vou implementar junto com
+- **53:15.48** vocês o Instagram de vocês vão estar só
+- **53:18.28** alunos só mentorados e se você fechar
+- **53:21.12** hoje você consegue garantir esse bônus
+- **53:23.44** além da plataforma completa com todos os
+- **53:25.36** bônus além da plataforma completa com
+- **53:27.40** todas as trilhas além de ter acesso à
+- **53:30.04** ferramentas as fases do método e o meu
+- **53:32.40** acompanhamento por 12 meses tudo que
+- **53:34.48** falta agora é uma decisão lê o QR Code
+- **53:37.56** clica no link e estamos junto beleza
+- **53:40.36** minha gente aplica isso aqui depois não
+- **53:42.16** fala que eu não avisei Davi não entendia
+- **53:44.96** porque Talvez você precise de
+- **53:45.88** acompanhamento aí a escolha é sua fechou
+- **53:49.56** tamo junto boa noite contem comigo
+- **53:51.72** serviço é visto e ser
+- **53:55.44** lembrado i
+<!-- TRANSCRIPT-END -->

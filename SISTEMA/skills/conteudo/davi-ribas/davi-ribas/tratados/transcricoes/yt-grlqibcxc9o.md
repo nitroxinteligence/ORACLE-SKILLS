@@ -1,0 +1,895 @@
+---
+id: "dr-tratados-transcricoes-yt-grlqibcxc9o"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/grLqIbcXC9o.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=grLqIbcXC9o"
+source_path: "brutos/davi/youtube_native/grLqIbcXC9o.json"
+captured_at: "2026-10-21T18:59:32-03:00"
+sha256: "6f87ff59b81088ff562fe84efd7698e705cfd833380883b5455545d4b8befb4a"
+trust_status: "unreviewed"
+source_id: "yt:grLqIbcXC9o"
+source_date: "2025-02-21"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2239
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# O ERRO que impede você de virar Referência | Hora Idealista #48
+
+Fonte: [O ERRO que impede você de virar Referência | Hora Idealista #48](https://www.youtube.com/watch?v=grLqIbcXC9o). Publicação: 2025-02-21. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/grLqIbcXC9o.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/mito-rito-doutrina|Mito, rito e doutrina]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/funis-de-doutrinacao|Funis de doutrinação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/simbolos-e-linguagem|Símbolos e linguagem]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.52** Bom dia tudo bem com
+- **00:03.04** vocês e aí minha gente como é que vocês
+- **00:06.40** estão sejam bem-vindos a mais uma live
+- **00:09.48** obviamente ao vivo e obviamente diária
+- **00:12.80** aqui nesse nosso YouTube aqui nesse
+- **00:14.68** nosso Instagram de todos os dias como é
+- **00:17.64** que vocês estão vocês estão bem minha
+- **00:19.56** gente vocês estão bem de verdade fala
+- **00:21.76** assim eu tô bem de verdade deixa eu ver
+- **00:24.32** a carinha de vocês aqui no
+- **00:27.44** YouTube pra gente começar a nossa Live
+- **00:30.36** hoje eu vou falar do principal erro que
+- **00:31.96** impede vocês descerem referências no
+- **00:34.80** mercado de vocês e o principal motivo
+- **00:37.44** pelo qual você vende muito menos do que
+- **00:40.16** você gostaria você não atrai os clientes
+- **00:42.24** certos você vê um concorrente que muitas
+- **00:44.88** vezes ele é muito pior do que você em
+- **00:47.40** todos os sentidos mas é um produto pior
+- **00:49.76** é um conteúdo pior é menos
+- **00:51.56** especialização é menos coisa para fazer
+- **00:54.00** é menos capacidade só que no final do
+- **00:56.20** dia você vende menos por um único motivo
+- **00:58.92** você ahi foi colocado num tipo de
+- **01:02.16** posicionamento que a gente chama de
+- **01:04.04** posicionamento de professor né tipo de
+- **01:06.52** comunicação que é a comunicação de
+- **01:08.12** professor que que é comunicação de
+- **01:09.68** professor e por que que a comunicação de
+- **01:11.52** professor ela é tão ruim pro mercado
+- **01:13.44** digital porque que os professores
+- **01:16.68** eles ah são eles T tanta dificuldade em
+- **01:21.36** atrair as pessoas certas Por que que os
+- **01:23.08** professores vendem tão mal né Por mais
+- **01:26.24** que sejam muito bons no que fazem por
+- **01:27.80** mais que tenham muito conhecimento e às
+- **01:29.68** vezes vezes o cara é um especialista
+- **01:31.28** absurdo num assunto escreve aqui para
+- **01:33.12** mim no Instagram escreve aqui para mim
+- **01:34.92** no YouTube Você é um especialista muito
+- **01:37.08** absurdo no seu
+- **01:39.40** assunto você manja mesmo do que você faz
+- **01:42.36** você domina mesmo o que você ensina Você
+- **01:44.20** sabe mesmo porque Possivelmente sim
+- **01:46.92** Possivelmente você que tá me assistindo
+- **01:48.68** aqui você sabe mesmo do que você faz
+- **01:50.56** você sabe mesmo do que você fala você
+- **01:53.04** realmente eh entende você realmente
+- **01:55.72** domina esse assunto você realmente tem
+- **01:57.68** conteúdo você realmente tem o que
+- **01:59.20** entregar só que acontece um grande
+- **02:02.44** problema aí acontece o grande grande
+- **02:04.72** grande problema aí que é você entra no
+- **02:07.60** posicionamento do professor o que que é
+- **02:10.20** o posicionamento do Professor tem três
+- **02:12.00** tipos errados tá de comunicação na
+- **02:15.04** internet três tipos errados O primeiro é
+- **02:19.72** o Marquise né o posicionamento Marquise
+- **02:23.36** o posicionamento vitrine o terceiro é o
+- **02:26.24** posicionamento ferante e o terceiro é o
+- **02:28.32** posicionamento vend
+- **02:30.64** quer dizer professor e a gente poderia
+- **02:32.84** resumir na verdade entre esses dois
+- **02:34.84** Professor ou ferante o que que é o
+- **02:37.72** professor o professor ele é o cara que
+- **02:40.32** ele acha que dá aula na internet que
+- **02:42.32** entregar conteúdo técnico que fic
+- **02:44.32** ensinando é a melhor forma que ele tem
+- **02:47.40** de atrair as pessoas certas só que a
+- **02:49.96** verdade é que quanto mais você ensina
+- **02:52.88** menos você atrai as pessoas
+- **02:55.72** certas quanto mais você ens menos você
+- **02:59.44** mais você ensina mais chata a sua
+- **03:01.32** comunicação fica não porque o conteúdo
+- **03:03.68** que você tem para entregar seja ruim não
+- **03:06.28** é por isso mas porque a função
+- **03:09.64** primordial da rede social não é essa
+- **03:12.92** então Davi quer dizer que eu não devo
+- **03:14.72** mais ensinar quer dizer que ensinar é
+- **03:16.76** ruim quer dizer que ensinar é errado que
+- **03:18.44** lógica é essa não cara não é isso Você
+- **03:20.32** deve ensinar sim dentro do seu produto
+- **03:22.36** dentro da sua sala de aula quando a
+- **03:24.64** gente tá falando de internet quando a
+- **03:27.76** gente tá falando de digital
+- **03:30.40** quando a gente tá falando sobretudo de
+- **03:32.52** comunicação
+- **03:34.08** digital você não tá numa sala de
+- **03:37.36** aula a comunicação digital ela é muito
+- **03:40.80** mais funcional e ela é muito mais
+- **03:44.56** parecida com palanque político ela é
+- **03:47.40** muito mais parecida com um discurso
+- **03:53.12** n
+- **03:54.84** ideológico do que necessariamente com
+- **03:57.88** uma sala de aula é muito mais um palan
+- **04:00.48** político do que uma sala de aula se você
+- **04:02.12** parar para pensar porque qual é a função
+- **04:04.80** de um professor numa sala de aula vamos
+- **04:06.68** lá vamos discutir sobre isso a função de
+- **04:08.68** um professor numa sala de aula é
+- **04:10.52** entregar o conteúdo da forma mais
+- **04:12.56** organizada possív pensando em levar os
+- **04:16.92** alunos a maior clareza possível de
+- **04:19.48** implementação daquilo então eu tô
+- **04:21.12** ensinando para alguém que foi convencido
+- **04:23.12** a querer isso um aluno que tá na sala de
+- **04:25.64** aula de um professor ele quer aprender
+- **04:28.48** aquele conteúdo
+- **04:30.72** ele quer aplicar aquilo na vida dele ele
+- **04:33.84** quer dominar sobre aquela sobre aquela
+- **04:35.76** parte específica da informação né ele
+- **04:38.32** quer ele quer dominar sobre aquela área
+- **04:40.24** da
+- **04:41.20** informação então o aluno que tá na sala
+- **04:43.60** de aula com o professor ele tem um nível
+- **04:45.76** de conexão com esse professor e ele tem
+- **04:48.00** um nível de necessidade de tá ali que na
+- **04:51.16** internet as pessoas não têm um aluno que
+- **04:54.04** entra na sala de aula com professor ele
+- **04:56.00** entra para quê Qual é a finalidade de um
+- **04:58.40** aluno na sala de aula como professor
+- **05:00.40** estudar ou não é não é
+- **05:04.28** estudar Essa é a
+- **05:06.96** função as pessoas não entram na na rede
+- **05:11.40** social para estudar elas não estão na
+- **05:14.12** rede social para estudar a função a
+- **05:16.12** finalidade que elas entraram nesse lugar
+- **05:18.08** não foi o
+- **05:19.24** estudo percebe então se você começa a
+- **05:23.32** dar aula na internet se você começa a
+- **05:26.08** dar aula na internet ensinar aprofundar
+- **05:28.36** nos temos no termos e no conteúdo
+- **05:31.12** técnico e ir muito pra prática pra
+- **05:33.64** técnica pra prática pra técnica pro
+- **05:35.72** conteúdo e a explicação e e e tiveram
+- **05:38.44** uma coisa muito educativa e
+- **05:39.68** informacional o que que vai
+- **05:41.60** acontecer o que vai acontecer é que você
+- **05:44.40** vai tá indo contra a
+- **05:47.76** finalidade pela qual as pessoas estão
+- **05:50.68** ali quer dizer as pessoas estão na rede
+- **05:53.08** social Para quê Para concordar discordar
+- **05:55.08** se entreter e pertencer pode anotar isso
+- **05:58.20** aqui as pessoas estão na rede social
+- **06:00.64** para essas quatro coisas concordar
+- **06:03.52** discordar se entreter e pertencer porque
+- **06:07.12** é uma rede
+- **06:08.64** social social por ser uma rede social
+- **06:12.92** ela é social n Óbvio ou seja trata da
+- **06:19.16** comunicação de opinião de valores de
+- **06:21.96** crenças de narrativas de histórias entre
+- **06:26.00** pessoas a função da rede social não é
+- **06:29.60** aprendizado a função da rede social é o
+- **06:33.12** engajamento a função da rede social é o
+- **06:35.12** pertencimento a função da rede social é
+- **06:36.80** o entretenimento é a concordância é a
+- **06:38.40** discordância Então a partir do momento
+- **06:40.24** que
+- **06:41.80** eu foco a minha linha editorial ensinar
+- **06:45.72** a partir do momento que eu foco o meu
+- **06:47.36** conteúdo em entregar informação densa
+- **06:50.00** pro meu
+- **06:51.32** cliente que que
+- **06:54.44** acontece é tipo entrar de terno na
+- **06:57.56** natação você vai paraa natação de terno
+- **07:00.32** você vai pra praia de
+- **07:04.28** kimono
+- **07:05.96** percebe você trabalha de
+- **07:09.76** sunga não né um amigo seu vai casar te
+- **07:14.40** chamou pro
+- **07:16.64** casamento Você vai ao casamento do seu
+- **07:20.12** amigo com roupa de praia
+- **07:25.72** não num numa festa num churrasco da
+- **07:30.36** família você vai discutir sobre
+- **07:33.92** filosofia
+- **07:35.92** aristotélica não porque qual é a função
+- **07:38.48** qual é a finalidade dessa festa Qual é a
+- **07:40.44** circunstância tem um filósofo chamado
+- **07:44.08** Ortega e g e o orteg GAC ele diria o
+- **07:47.16** seguinte eu sou eu em minhas
+- **07:48.40** circunstâncias que que isso significa no
+- **07:50.60** final do dia o eu ele é
+- **07:54.76** formado pelo indivíduo e pela
+- **07:57.16** circunstância em que o indivíduo tá
+- **08:00.32** não existe a circunstância sem um
+- **08:01.96** indivíduo nem um indivíduo sem a
+- **08:04.72** circunstância então se eu estou numa
+- **08:06.88** rede social e se o canal de comunicação
+- **08:10.32** que eu escolhi é a rede social eu
+- **08:13.36** preciso corresponder à circunstâncias de
+- **08:15.72** uma rede social que é um lugar onde as
+- **08:17.84** pessoas estão
+- **08:20.32** para concordar
+- **08:22.68** discordar se entreter
+- **08:27.32** pertencer e não para
+- **08:31.16** aprender aprender tem que ser uma coisa
+- **08:34.48** indireta Então escreve assim ó
+- **08:36.56** aprendizado indireto então por exemplo a
+- **08:38.48** Pri perguntou aqui para mim esse
+- **08:40.12** aprofundamento deve acontecer nas lives
+- **08:42.32** sim e não na verdade todo o conteúdo seu
+- **08:44.72** deve ensinar alguma coisa ué Davi Você
+- **08:46.92** acabou de dizer que eu não tenho que
+- **08:48.24** ficar ensinando como o conteúdo meu tem
+- **08:50.04** que ensinar alguma coisa ele tem que
+- **08:51.88** ensinar indiretamente alguma coisa ele
+- **08:54.44** tem que contar uma história que tem uma
+- **08:55.80** moral da história ele tem que apontar
+- **08:57.20** uma crença cuja essa crença Muda alguma
+- **08:59.00** coisa na na vida desse cliente ele tem
+- **09:02.00** que conscientizar a pessoa para ela
+- **09:03.48** perceber a necessidade de aprender
+- **09:05.00** aquilo isso é ensinar também só que eu
+- **09:07.56** não estou com a finalidade de de ensinar
+- **09:09.68** eu tô com a finalidade de convencer eu
+- **09:11.52** tô com a finalidade de doutrinar e se
+- **09:13.32** você aprender alguma coisa no meio do
+- **09:14.60** caminho que bom mas essa não é a minha
+- **09:16.28** finalidade aqui ela é uma finalidade
+- **09:18.16** indireta ela é uma finalidade secundária
+- **09:20.28** não é uma finalidade
+- **09:22.84** primária faz
+- **09:25.32** sentido então o objetivo de uma marca ob
+- **09:30.00** de um Expert na rede social não deve ser
+- **09:33.16** da aula porque as pessoas que estão na
+- **09:36.08** rede social não estão para aprender
+- **09:38.64** então é igual o professor querer dar
+- **09:40.64** aula numa balada ou um DJ querer tocar
+- **09:43.96** numa sala de aula imagina se no meio de
+- **09:46.44** uma
+- **09:47.44** rave no meio de uma rave um
+- **09:50.60** professor desliga o som Fala galera
+- **09:53.60** agora nós vamos aprender
+- **09:57.40** química meave por
+- **09:59.84** eu não quero aprender química Poxa mas
+- **10:02.44** química é interessante eu vim
+- **10:04.20** para uma riv irmão eu quero encher meu
+- **10:06.48** cu de droga e fazer assim
+- **10:13.20** ó entendeu é isso que eu quero rave não
+- **10:15.96** rave toca esse tipo de coisa aqui ó toca
+- **10:18.32** esse tipo de coisa aqui
+- **10:22.96** ó ó
+- **10:26.40** só não vai tocar Mas é isso num
+- **10:29.92** rave gente toca tomar um banho de chuva
+- **10:34.16** um banho de
+- **10:35.50** [Música]
+- **10:36.92** chuva tá todo mundo muito louco né
+- **10:39.96** ninguém vai sentar no meio de uma rave e
+- **10:42.00** vai sentar para dar uma aula de química
+- **10:44.04** do mesmo jeito que você não vai
+- **10:45.68** chegar no meio de uma aula de química e
+- **10:47.44** vai botar tomar um banho de chuva um
+- **10:49.88** banho de chuva porque não é a
+- **10:52.12** finalidade desse lugar é simples de
+- **10:55.00** entender para não é a finalidade
+- **10:56.64** desse lugar entendeu então a finalidade
+- **10:59.28** da rede social é fazer com que as
+- **11:01.96** pessoas concordem discordem pertençam e
+- **11:05.80** se entretenham
+- **11:08.76** e se elas aprenderem alguma coisa com
+- **11:11.84** isso esse aprendizado ele é
+- **11:17.32** indireto entendeu elas vão aprender vão
+- **11:21.04** mas é um aprendizado indireto não é a
+- **11:22.60** função sua função é convencê-las d Então
+- **11:24.92** pensa que a rede social ela é é ó vou
+- **11:27.44** trazer uma metáfora agora que vai fazer
+- **11:28.76** total
+- **11:30.00** vocês tá
+- **11:34.08** e a função da rede social é como se
+- **11:36.72** fosse o seguinte cara o professor ele
+- **11:39.12** quer dar uma aula de química
+- **11:41.56** correto
+- **11:44.36** beleza e aí imagina que tem um monte de
+- **11:47.00** jovens numa
+- **11:51.08** praça Esse professor ele vai sair da
+- **11:55.24** sala de aula dele e vai lá na praça
+- **11:58.28** convencer as pessoas a quererem aprender
+- **12:01.16** química Então quais são os conteúdos que
+- **12:03.80** esse professor vai trazer ali são
+- **12:05.92** conteúdos sobre química sim só que não
+- **12:09.00** conteúdos ensinando química mas sim
+- **12:11.72** conteúdos explicando Por que a química é
+- **12:13.56** importante pra vida da pessoa e quais
+- **12:15.84** coisas ela vai conseguir fazer se ela
+- **12:17.52** aprender química e como a vida dela vai
+- **12:20.20** mudar se ela aprender química e o quanto
+- **12:22.04** a química é importante porque que a
+- **12:23.48** química é indissociável
+- **12:25.44** ela vai trazer crenças sobre química ele
+- **12:28.52** vai dizer que química é mais importante
+- **12:30.60** do que português sei lá ele vai
+- **12:33.32** convencer esses alunos a quererem
+- **12:35.20** aprender química e aí quando essas
+- **12:37.32** alunos agora querem aprender química Aí
+- **12:39.32** sim O professor
+- **12:40.60** vende chama os alunos PR sala de aula e
+- **12:44.20** na sala de aula ele da aula de química
+- **12:46.04** vamos lá galera Ó que acontece CO2 o
+- **12:48.16** A4 aqui e o bário e a tabela
+- **12:50.52** periódica e o cete A4 ele vai pro
+- **12:52.32** conteúdo técnico entendeu só que antes
+- **12:55.16** ele teve que convencer aquela audiência
+- **12:59.32** antes ele teve que convencer aquela
+- **13:00.76** audiência que é uma audiência audiência
+- **13:02.60** é alguém que te assiste ele teve que
+- **13:04.40** convencer aquela audiência a querer
+- **13:06.68** aprender
+- **13:10.44** química entendeu ele teve que convencer
+- **13:13.52** a audiência a querer aprender química e
+- **13:15.80** não ensinar química então o teu
+- **13:17.88** Instagram é como se fosse você na
+- **13:26.32** praça entendeu
+- **13:29.72** o teu Instagram é você falando na praça
+- **13:32.04** não dentro da tua sala de aula a
+- **13:33.84** internet ela é uma praça Ela é uma
+- **13:35.44** grande praça onde tem milhares de
+- **13:37.20** pessoas passando todos os dias e essas
+- **13:39.64** milhares de pessoas não necessariamente
+- **13:42.00** estão interessadas em aprender química
+- **13:43.80** agora elas não estão ali para aprender
+- **13:45.60** química elas podem se interessar por
+- **13:47.52** Química sim Elas seriam o cliente ideal
+- **13:50.96** da sua aula de Química
+- **13:53.60** sim mas eu preciso convencê-las disso eu
+- **13:56.80** preciso mostrar para elas isso eu
+- **13:58.16** preciso fazer com que elas tenham
+- **14:00.20** porques necessários para querer aprender
+- **14:04.00** química então química é o quê a aula de
+- **14:08.08** química é o como só que o conteúdo da
+- **14:10.72** rede social ele não é focado no o qu nem
+- **14:13.32** no como ele é focado no porqu Como assim
+- **14:15.52** no Porquê nos motivos emocionais e
+- **14:19.36** existenciais nos desejos filosóficos que
+- **14:22.16** fazem química ser interessante como
+- **14:24.28** assim desejo filosófico Davi o que que é
+- **14:26.16** um desejo filosófico Liberdade amor
+- **14:31.12** poder enriquecimento família felicidade
+- **14:35.44** todas essas coisas todas essas coisas
+- **14:37.12** todos esses conceitos absolutos todos
+- **14:39.80** esses
+- **14:40.92** valores honestidade eles são desejos
+- **14:44.48** filosóficos do ser humano eles não são
+- **14:46.48** desejos práticos vocês desejam amor sim
+- **14:49.16** ou
+- **14:55.28** não vocês desejam a liberdade
+- **15:03.56** vocês desejam o amor vocês desejam a
+- **15:05.44** liberdade vocês desejam a
+- **15:07.96** felicidade percebam esses desejos eles
+- **15:11.28** não são desejos
+- **15:13.32** concretos esses desejos eles não são
+- **15:16.60** desejos
+- **15:18.64** práticos o amor O amor é um desejo
+- **15:22.44** concreto não cara O amor é um desejo
+- **15:25.80** filosófico é um conceito
+- **15:29.96** Então o meu conteúdo ele tem que ser
+- **15:32.08** muito mais focado no conceito do que
+- **15:35.28** especificamente na solução concreta a
+- **15:38.72** tabela periódica ela é o quê Ela é a
+- **15:41.04** solução
+- **15:43.20** concreta da
+- **15:45.20** química mas ela não é o desejo
+- **15:47.84** filosófico que faz a química ser
+- **15:49.84** interessante talvez eu queira comprar um
+- **15:52.16** curso de química porque eu tenho o
+- **15:53.92** desejo filosófico de querer transformar
+- **15:56.12** o mundo através da química ou porque eu
+- **15:59.56** acho que ser professor de química vai me
+- **16:01.32** dar mais
+- **16:02.36** dinheiro ou porque a química vai me dar
+- **16:05.00** a possibilidade de aprender a fazer
+- **16:08.76** metanfetamina E aí eu vou ficar rico
+- **16:11.40** vendendo
+- **16:13.04** drogas e vou enriquecer e dar liberdade
+- **16:15.96** paraa minha família talvez esse seja o
+- **16:17.76** desejo filosófico Mas mesmo que eu
+- **16:20.72** esteja comprando uma aula de química
+- **16:23.12** para aprender a fazer
+- **16:26.04** metanfetamina virar o maior traficante
+- **16:28.36** da América Latina e assim comprar a
+- **16:30.36** liberdade da minha família o desejo ele
+- **16:32.76** ainda assim é
+- **16:38.48** filosófico
+- **16:40.04** entendeu o desejo ainda assim é
+- **16:46.04** filosófico
+- **16:54.44** entende faz sentido Então é isso que eu
+- **16:58.04** quero colocar na cabeça de vocês é por
+- **16:59.60** isso que o professor e o posicionamento
+- **17:01.32** de professor ele é
+- **17:02.76** ruim não é que a seu conteúdo é ruim não
+- **17:07.04** é que as pessoas não querem saber do seu
+- **17:08.44** conteúdo não é que você não deve dar
+- **17:09.80** aula mas é porque o professor não deve
+- **17:11.84** dar aula na
+- **17:12.92** praça assim como não deve ter uma rave
+- **17:16.00** dentro de uma sala de aula eu preciso
+- **17:18.16** cumprir a finalidade da rede social
+- **17:20.72** assim como na rede social Eu também não
+- **17:23.68** posso ir para o posicionamento diferente
+- **17:26.92** que ele é um outro lado da história
+- **17:29.48** mais complexo ainda do que o professor
+- **17:31.52** que que é a comunicação do ferante a
+- **17:34.00** comunicação do ferante é o
+- **17:35.88** seguinte Ei compra o meu ele é mais
+- **17:39.24** barato Ei agenda aberta Ei compre Ei
+- **17:43.36** compre Ei compre Ei compre Ei estou
+- **17:46.60** vendendo Ei estou vendendo Ei estou
+- **17:48.48** vendendo Ei estou
+- **17:50.72** vendendo compre o meu compre o meu
+- **17:52.96** compre o meu ele é mais barato compre o
+- **17:54.52** meu compre o meu compre o meu ele tem
+- **17:55.92** mais benefícios compre o meu compre o
+- **17:57.48** meu compre o meu ele é diferente parece
+- **17:59.52** aquele feirante no meio da feira de
+- **18:01.00** domingo dizendo Ei pra dona de casa é
+- **18:04.00** mais barato mulher bonita não paga mas
+- **18:07.08** também não leva olha o alface Olha o
+- **18:15.76** alface
+- **18:17.36** percebe água coca latão água coca latão
+- **18:20.88** água coca latão exatamente ou seja esse
+- **18:23.44** é o ferante ele é o cara que ele tá se
+- **18:25.32** comunicando no Instagram desse jeito
+- **18:27.28** água coca latão água
+- **18:30.00** latat OC
+- **18:32.92** lat E aí por isso que ele não vende
+- **18:35.56** porque as pessoas assim como el não
+- **18:37.16** estão nae social
+- **18:39.04** aprend el também não estão nae social
+- **18:42.12** compr apr acontecer de forma
+- **18:47.20** indireta a compr ela acontecer porque a
+- **18:50.52** fun da sua estratégia de marketing É no
+- **18:53.36** final do dia gerar receita Óbvio É no
+- **18:56.28** final do dia gerar venda óbvio mas a
+- **18:59.72** função da rede social não é vender é
+- **19:02.96** isso que tem que tá claro a função da
+- **19:05.12** rede social é doutrinar e gerar desejo é
+- **19:08.16** construção de crença construção de
+- **19:10.40** comunidade construção de movimento e a
+- **19:13.72** venda ela se torna uma
+- **19:16.24** consequência de um bom processo de
+- **19:18.56** doutrinação e de um bom processo de
+- **19:22.04** conversão de um bom funil de uma boa
+- **19:24.96** campanha o que vende é campanha não é
+- **19:27.48** conteúdo
+- **19:30.04** conteúdo não serve para vender campanha
+- **19:32.12** serve para vender funil serve para
+- **19:34.08** vender relacionamento serve para vender
+- **19:36.96** a função da rede social é criar
+- **19:39.60** comunidade e ponto final o nome da rede
+- **19:43.68** é rede social a palavra social ela vem
+- **19:47.28** do latim soci Logos né ou seja vem da
+- **19:50.76** sociologia ou seja rede social qual é a
+- **19:54.56** disciplina da Inteligência humana que
+- **19:56.84** rege a rede social é a
+- **19:59.64** sociologia Sociologia na etimologia vem
+- **20:02.36** da palavra scio que é uma determinação
+- **20:04.64** de algo coletivo e vem de Logos que é
+- **20:07.68** palavra discurso então a função da rede
+- **20:10.28** social é gerar discursos compartilhados
+- **20:13.76** discursos coletivos que que é um
+- **20:15.88** discurso coletivo é uma tribo é
+- **20:18.64** uma
+- **20:20.56** comunidade isso é um discurso coletivo é
+- **20:23.52** uma tribo é uma comunidade então a
+- **20:25.72** função do do seu Instagram a função da
+- **20:29.36** sua comunicação deve ser gerar
+- **20:36.28** tribo
+- **20:40.56** entendeu a função da rede social é gerar
+- **20:43.56** tribo a função da rede social gera
+- **20:45.04** comunidade é por isso que quanto mais
+- **20:47.48** você tenta ensinar menos você vende É
+- **20:49.60** por isso que você fica perdido nesse
+- **20:51.40** posicionamento de
+- **20:53.12** professor faz sentido galera faz sentido
+- **20:56.48** porque vou explicar para vocês como
+- **20:58.04** resolver isso
+- **20:59.24** isso fazendo sentido eu vou explicar
+- **21:01.80** para vocês como resolver isso escreve aí
+- **21:03.72** se fez sentido que aí eu mostro para
+- **21:05.92** vocês como isso pode ser resolvido como
+- **21:08.72** você pode mudar
+- **21:09.84** isso primeira coisa você precisa mudar o
+- **21:13.52** kpi Da sua rede social como assim o kpi
+- **21:17.08** o indicador principal que você avalia
+- **21:19.40** Quais são os indicadores principais que
+- **21:21.08** vocês avaliam na rede social de vocês
+- **21:22.76** escreve aí quais são as métricas
+- **21:25.08** principais que vocês
+- **21:26.56** olham escreve aí no YouTube escreve no
+- **21:30.08** Instagram quero que as nossas aulas aqui
+- **21:32.36** nossos conteúdos elas sejam interativos
+- **21:34.80** tá então escreve aí qual é qual
+- **21:39.08** é a métrica principal que vocês olham na
+- **21:42.96** rede social é número de seguidores é
+- **21:46.64** visualização Qual a métrica principal da
+- **21:49.96** rede social de
+- **21:55.12** vocês eu vou falar agora o que que eu
+- **21:57.72** acredito seu indicador principal para
+- **22:00.28** comunicação digital não só para
+- **22:02.56** instagram ou para YouTube ou para tiktok
+- **22:05.68** porque YouTube Instagram tiktok são
+- **22:08.88** canais são só
+- **22:11.48** canais canais para uma mesma coisa
+- **22:14.12** comunicação digital e comunicação é a
+- **22:18.00** forma que eu faço para chegar nos meus
+- **22:20.20** clientes Beleza então ah Davi mas e eu
+- **22:24.36** vou pro Instagram ou eu vou pro tiktok
+- **22:26.20** ou vou é tudo canal o que depende é em
+- **22:28.88** qual canal as pessoas que você quer
+- **22:30.48** atingir
+- **22:32.12** estão Quais são os indicadores
+- **22:34.76** principais que eu olho são quatro e
+- **22:36.72** esses quatro formam um que eu chamo de
+- **22:39.16** índice de movimento beleza ou índice de
+- **22:42.96** doutrinação da tribo
+- **22:45.32** IDT tá então ou é IDT índice de
+- **22:48.56** doutrinação da tribo ou é movimento mas
+- **22:50.96** eu gosto de chamar de índice de
+- **22:52.48** movimento porque doutrinação é uma outra
+- **22:54.24** taxa são quatro taxas que eu
+- **22:56.88** olho doutrina
+- **23:00.36** a
+- **23:04.08** retenção
+- **23:06.32** interação e
+- **23:08.80** conversão só que a conversão ela não
+- **23:11.48** acontece diretamente pela rede social
+- **23:13.40** então eu tiro ela que a conversão que
+- **23:15.60** vai fazer é a campanha Então olha essas
+- **23:17.92** três taxas índice de doutrinação da
+- **23:21.52** tribo índice de retenção e índice de
+- **23:25.76** interação e é isso aqui que importa no
+- **23:28.12** final do dia e o mais difícil de medir é
+- **23:31.24** o tal do índice de doutrinação que que é
+- **23:33.60** o índice de doutrinação na minha visão
+- **23:35.72** eu entender o quanto o meu padrão de
+- **23:38.28** linguagem ele é penetrante no meu
+- **23:40.32** público alvo o quanto o meu padrão de
+- **23:42.76** linguagem é penetrante na minha
+- **23:44.36** audiência Porque toda audiência ela é
+- **23:47.52** construída toda tribo é construída com
+- **23:49.64** padrão de linguagem onde que criação de
+- **23:51.76** movimento Mex na
+- **23:56.28** linguagem entendeu ação de movimento
+- **23:59.32** mexe nisso na
+- **24:00.88** linguagem não é só na imagem né Igual a
+- **24:04.48** galera de posicionamento e arquétipos
+- **24:06.12** não é só na imagem não é só na cópia da
+- **24:08.52** página não é só no conteúdo é no padrão
+- **24:11.00** de linguagem como um todo Porque você só
+- **24:12.84** cria tribo com linguagem movimentos eles
+- **24:15.76** são padrões linguísticos eles são
+- **24:17.76** padrões de
+- **24:19.64** linguagem conjuntos de ideias capazes de
+- **24:22.52** gerar conjuntos de significados e
+- **24:24.40** conjuntos de associações que levam o
+- **24:26.64** cliente a uma única conclusão então o
+- **24:28.88** que que eu vou mexer eu vou mexer nessa
+- **24:30.60** identidade
+- **24:33.12** linguística beleza Ou seja no final do
+- **24:36.64** dia o que acontece que que é o índice de
+- **24:39.00** doutrinação é entender o quanto essa
+- **24:40.88** linguagem é penetrante Na audiência como
+- **24:43.52** é que eu
+- **24:45.16** metrificadas pessoas repetem minhas
+- **24:48.12** frases de efeito o quantoas pessoas
+- **24:50.96** replicam meus rituais o quanto as
+- **24:53.64** pessoas se comunicam comigo quanto a
+- **24:55.84** minha audiência ela se comunica comigo
+- **24:57.24** no mesmo Campo semântico quer dizer o
+- **24:59.40** que que é um campo semântico é o tipo de
+- **25:01.56** palavra que entra né é o tipo de palavra
+- **25:05.08** que Eu comunico o quanto o meu campo
+- **25:07.92** semântico e o campo semântico da
+- **25:10.48** audiência são parecidos o quanto o meu
+- **25:13.72** campo semântico e o campo semântico da
+- **25:15.76** audiência estão penetrantes o quanto o
+- **25:18.12** meu campo semântico consegue penetrar no
+- **25:19.76** campo semântico da audiência no final do
+- **25:21.20** dia quer dizer né Eu comunico algo e
+- **25:23.68** esse algo penetra na audiência de uma
+- **25:25.60** forma que a audiência agora replica esse
+- **25:28.40** Campo semântico de uma forma que a
+- **25:30.08** audiência agora replica o que que é
+- **25:31.84** replicar ela se comunica comigo da mesma
+- **25:34.36** maneira que eu me comunico com ela com
+- **25:36.40** as mesmas palavras com os mesmos jargões
+- **25:38.28** com os mesmos símbolos eu percebo o
+- **25:40.28** nível de consciência dessa audiência
+- **25:42.12** aumentando e ela engajando comigo e
+- **25:44.80** interagindo comigo no mesmo padrão
+- **25:47.08** linguístico que eu impus que eu criei
+- **25:50.68** que eu comuniquei com ela isso é o
+- **25:52.64** índice de doutrinação então assim eu
+- **25:55.00** entendo o quanto o meu padrão de
+- **25:56.72** linguagem tá sendo penetrante porque no
+- **25:58.48** final do dia esse é o 8020 para criar
+- **26:00.60** marca Esse é o 8020 para atrair as
+- **26:02.84** pessoas certas Esse é o 8020 para vender
+- **26:05.04** não é imagem a imagem ela faz parte da
+- **26:08.00** linguagem a imagem ela é um dos
+- **26:10.48** elementos da linguagem tem quatro
+- **26:12.32** elementos cinco elementos da
+- **26:14.56** linguagem Quais são os cinco elementos
+- **26:16.88** da linguagem
+- **26:21.32** imagem
+- **26:23.84** postura tom de voz
+- **26:30.08** verbo e
+- **26:32.60** subtexto Nossa que aula hein Quais
+- **26:37.20** são os cinco elementos que formam uma
+- **26:41.56** linguagem
+- **26:43.68** imagem
+- **26:46.00** postura tom de
+- **26:49.76** voz verbo e
+- **26:52.76** subtexto anota aí linguagem postura tom
+- **26:56.00** de voz imagem postura Tom dez voz verbo
+- **26:58.80** e subtexto imagem postura tom de voz
+- **27:01.64** verbo subtexto que que é
+- **27:04.64** imagem aquilo que Eu comunico
+- **27:07.16** visualmente
+- **27:09.36** cores símbolos fotografia padrão de
+- **27:15.20** enquadramento beleza que que é postura
+- **27:20.68** olhar postura
+- **27:24.08** corporal gesticulação
+- **27:29.24** que que
+- **27:30.28** é tom de voz tom de voz entonação
+- **27:37.12** vocal
+- **27:39.04** pausa
+- **27:41.72** energia que que é verbo Campo semântico
+- **27:44.72** palavras que que é subtexto as
+- **27:47.52** entrelinhas a intenção por trás então
+- **27:51.24** tanto a imagem quanto o tom de voz
+- **27:54.48** quanto a postura quanto as palavras e o
+- **27:57.36** subtexto devem ser conectados com o
+- **28:00.00** mesmo discurso central assim eu crio uma
+- **28:02.52** identidade linguística e eu só consigo
+- **28:05.88** criar um movimento se há essa identidade
+- **28:08.32** linguística sendo repetida ao longo de
+- **28:11.20** muito tempo para que a comunidade Comece
+- **28:14.56** a ter penetração nessa identidade
+- **28:17.28** linguística Então as pessoas que me
+- **28:19.60** seguem começam a ter o mesmo padrão de
+- **28:22.72** imagem o mesmo padrão de subtexto o
+- **28:25.64** mesmo padrão verbal o mesmo padrão de
+- **28:28.20** postura Eu percebo uma uniformização das
+- **28:32.92** massas eu percebo a comunidade se
+- **28:37.12** adentrando
+- **28:39.16** uniformemente à minha identidade de
+- **28:42.36** linguagem isso Média a minha taxa de
+- **28:45.04** doutrinação dentro dos nossos programas
+- **28:46.96** de acompanhamento das minhas mentorias
+- **28:49.12** individuais e por aí vai eu tenho uma
+- **28:51.72** métrica mesmo tem uma planilha que tem
+- **28:53.48** como metrificar
+- **28:54.84** isso Isso é o índice de doutrinação é a
+- **28:57.72** primeira coisa você tem que
+- **29:00.16** olhar segunda coisa eu preciso olhar o
+- **29:02.68** índice de
+- **29:04.00** retenção das pessoas que passam quantas
+- **29:07.00** ficam uma das paradas que me faz ser o
+- **29:09.08** expert que eu sou não é o número de
+- **29:10.92** pessoas que eu coloco numa Live não é o
+- **29:12.52** número de pessoas que eu que eu tenho em
+- **29:14.84** lançamentos não é o número de seguidores
+- **29:16.68** que eu tenho porque é claramente cara o
+- **29:19.16** meu conteúdo ele é um conteúdo fundo de
+- **29:21.08** funil né Eu não falo pra massa eu não
+- **29:24.44** falo pra gente Boba eu não falo pra
+- **29:26.44** gente idiota eu falo pra gente
+- **29:28.40** inteligente eu falo pra gente com um
+- **29:30.28** nível intelectual um pouco mais profundo
+- **29:32.28** eu falo pra gente com um nível de
+- **29:34.04** capacidade de abstração um pouco mais
+- **29:35.60** profunda eu falo PR gente que já ganha
+- **29:37.24** um pouco mais de dinheiro eu falo para
+- **29:38.88** empresários para experts para donos de
+- **29:40.68** marca Esse é o meu público alvo então Eh
+- **29:44.16** naturalmente bicho
+- **29:46.52** né eu não vou ter milhões de pessoas tão
+- **29:50.12** rápido me assistindo porque existem
+- **29:52.44** poucas pessoas desse tipo Mas tem uma
+- **29:54.72** coisa que todos os caras que eu conheço
+- **29:56.28** em masterminds e que me encontram em
+- **29:58.04** mastermind invejam do David Ribas é o a
+- **30:00.68** minha taxa de
+- **30:02.32** retenção quem entra fica a minha
+- **30:05.20** retenção é muito alta e esse é o segundo
+- **30:07.72** indicador que você tem que olhar
+- **30:09.16** retenção não adianta quantas pessoas
+- **30:11.48** passaram ali adianta quantas pessoas
+- **30:14.12** ficaram ali não é quantas pessoas
+- **30:16.44** pararam na porta da sua loja é quantas
+- **30:19.16** pessoas pararam para te ouvir passar na
+- **30:21.84** sua frente qualquer pessoa passa olhar o
+- **30:23.80** teu perfil no Instagram qualquer pessoa
+- **30:26.28** olha passar o olho nos teus Stories
+- **30:29.04** qualquer pessoa passa passa o olho na
+- **30:30.60** sua Live qualquer pessoa passa mas
+- **30:32.24** quantas dessas pessoas pararam para te
+- **30:35.00** ouvir quantas dessas pessoas ficaram ali
+- **30:37.92** com você essa é a pergunta isso é fácil
+- **30:41.64** de medir é só você
+- **30:45.52** observar o tempo de tela que você tem
+- **30:48.96** baseado no número de audiência que você
+- **30:51.56** tem então por exemplo pega seus posts do
+- **30:55.08** Instagram Isso aqui vai ser bem prático
+- **30:56.60** para vocês tá para meditar de retenção
+- **30:58.92** pega seus posts do Instagram e faz o
+- **31:00.80** seguinte vê lá o número de horas vê lá o
+- **31:04.48** número de horas todo post do Instagram
+- **31:06.40** que você posta tem lá o número de horas
+- **31:08.52** que as pessoas assistiram aí pega esse
+- **31:11.00** número de horas e divide pelo número de
+- **31:14.76** visualizações tá E pelo tempo do vídeo
+- **31:17.68** Pode pedir pro chat GPT fazer essa conta
+- **31:20.52** então você pega o número de horas o
+- **31:22.44** tempo do vídeo
+- **31:24.44** eh e o número de visualizações únicas E
+- **31:28.36** aí você consegue entender o tempo médio
+- **31:30.36** de visualizações por visualizador sacou
+- **31:33.68** ou seja cada pessoa que visualizou
+- **31:36.44** quanto tempo em média cada pessoa ficou
+- **31:39.24** uma retenção considerada boa no mercado
+- **31:41.44** digital é acima de 20 30% tá abaixo de
+- **31:45.80** 30 40% tá ruim
+- **31:48.72** entendeu 30 a 40 já é muito já já é alto
+- **31:52.28** então assim abaixo de 20 é ruim 20 a 30
+- **31:55.24** é o normal 40 é é bom acima de 40 tu é
+- **32:00.80** lenda beleza 40 50 é bom é bom acima de
+- **32:04.68** 50% de retenção média é bom e a taxa de
+- **32:08.36** interação que é mais fácil de medir né
+- **32:10.40** só ver o alcance total da sua
+- **32:11.92** comunicação quantas pessoas você
+- **32:13.48** alcançou com essa postagem quantas
+- **32:15.44** pessoas você alcançou com essa parada e
+- **32:18.76** você simplesmente colocar lá
+- **32:21.76** a o número de pessoas que interagiram
+- **32:24.68** com você então são essas três métricas
+- **32:27.12** que eu sempre vou o índice de
+- **32:29.00** doutrinação da tribo é o mais
+- **32:39.64** importante entendeu o índice de
+- **32:42.80** doutrinação da
+- **32:43.99** [Música]
+- **32:45.12** tribo ele é o índice de doutrinação
+- **32:50.00** da tribo ele é o que importa porque ele
+- **32:52.68** mede a aderência
+- **32:55.76** linguística da sua comunicação na sua
+- **32:58.56** comunidade ele mede a aderência
+- **33:00.76** linguística da sua comunicação no seu
+- **33:02.76** cliente se eu entendo essa aderência
+- **33:05.12** linguística eu consigo entender o quanto
+- **33:07.36** os elementos do meu movimento estão
+- **33:09.12** sendo comunicados da forma correta e o
+- **33:11.40** quanto eu tô conseguindo
+- **33:14.32** penetrar
+- **33:19.68** entendeu o mental o comportamental e o
+- **33:22.96** Moral da minha audiência o quanto eu
+- **33:24.48** consigo penetrar o território mental
+- **33:26.28** dessas pessoas o quanto eu consigo
+- **33:28.60** penetrar o território comportamental
+- **33:30.28** dessas pessoas o quanto eu consigo
+- **33:32.16** penetrar o território moral dessas
+- **33:33.96** pessoas é isso que importa no final do
+- **33:36.28** dia por isso que o indicador principal
+- **33:39.00** da rede social tem que ser criação de
+- **33:43.24** comunidade esse tem que ser o indicador
+- **33:45.20** principal do conteúdo esse tem que ser o
+- **33:46.92** indicador
+- **33:48.68** principal da comunicação digital e aí
+- **33:52.04** conversão preço por Lead e tal isso é
+- **33:54.16** indicador de campanha não é indicador de
+- **33:55.76** comunicação não é indicador de audiência
+- **33:58.16** indicador de audiência é criação de
+- **33:59.28** comunidade acabou esse é o indicador
+- **34:01.16** entendeu porque aí que você para E você
+- **34:03.48** começa a metrificar de forma mais
+- **34:06.20** prática sair da comunicação do professor
+- **34:08.96** porque o professor o que acontece ele
+- **34:11.08** não tem capacidade de gerar aderência
+- **34:13.20** linguística na tribo entendeu Essa é a
+- **34:15.52** parada o professor não costuma ter essa
+- **34:17.04** capacidade o professor ele tem
+- **34:18.32** dificuldade de gerar aderência
+- **34:19.84** linguística porque como ele só entrega
+- **34:21.84** conteúdo técnico Ele não cria um padrão
+- **34:23.52** de comportamento e um padrão de
+- **34:24.68** linguagem para essa audiência ele vai
+- **34:26.28** ter um índice de doutrinação
+- **34:28.48** baixo e se o índice de doutrinação
+- **34:31.20** abaixa naturalmente a retenção e a
+- **34:33.44** interação
+- **34:34.92** acompanham porque é a doutrinação que
+- **34:37.28** mede a qualificação da retenção e da
+- **34:39.08** interação então quanto maior o índice de
+- **34:41.28** doutrinação maior a retenção e a
+- **34:44.16** qualificação da interação o engajamento
+- **34:46.56** ele é mais qualificado por mais que ele
+- **34:48.40** seja menor numericamente ele é mais
+- **34:49.96** qualificado E aí eu sei que eu tenho uma
+- **34:52.04** base de pessoas certas uma tribo correta
+- **34:54.68** me seguindo E que tudo que eu preciso
+- **34:56.40** agora é fazer uma campanha é fazer um
+- **34:58.72** CTA é vender para essas pessoas entendeu
+- **35:01.32** Então essa é a função primordial do
+- **35:03.20** conteúdo e é por isso que se comunicar
+- **35:05.52** como professor não vai te levar a lugar
+- **35:07.36** nenhum tá Davi qual tipo de conteúdo eu
+- **35:10.48** tenho que produzir usa a seguinte regra
+- **35:14.32** 60 30
+- **35:16.72** 10 60 30 10 60% do conteúdo é um
+- **35:21.20** conteúdo de
+- **35:22.52** por 30% do conteúdo é um conteúdo de o
+- **35:26.64** 10% do conteúdo é um conteúdo de como
+- **35:30.20** por é o conteúdo que explica o porquê
+- **35:32.24** das coisas ou seja
+- **35:33.92** ele responde as perguntas que a
+- **35:36.44** audiência ainda nem se fez ele mostra
+- **35:38.64** porque a pessoa não consegue porque ela
+- **35:40.44** não dá certo porque ela deveria prestar
+- **35:42.04** atenção nisso
+- **35:45.28** ela constrói o raciocínio e constrói
+- **35:48.92** crenças na cabeça da
+- **35:50.80** audiência 30% do teu conteúdo tem que
+- **35:53.44** mostrar sua solução explicar sua solução
+- **35:55.56** e para que ela serve e 10% sendo do seu
+- **35:58.08** conteúdo tem que explicar como fazer as
+- **36:00.36** coisas tem que entregar conteúdo de fato
+- **36:02.44** técnico conteúdo que você teria dentro
+- **36:04.68** do seu produto conteúdo que você teria
+- **36:06.88** dentro do seu curso
+- **36:09.20** né ou vender diretamente Beleza então
+- **36:13.24** normalmente a função da rede social ela
+- **36:15.08** vai ser essa construir crença na cabeça
+- **36:18.92** das pessoas para que elas se tornem uma
+- **36:21.00** comunidade engajada com as mesmas
+- **36:23.28** crenças porque se eu consigo construir
+- **36:25.36** as crenças certas na cabeça da audiência
+- **36:27.72** e torno essa audiência uma comunidade
+- **36:30.60** engajada em volta das minhas crenças eu
+- **36:33.20** consigo portanto vender
+- **36:35.44** mais faz sentido minha gente sim ou
+- **36:39.20** não assiste essa Live aí de novo medita
+- **36:42.76** sobre ela voltar anotando implementa o
+- **36:46.88** que eu falei isso aqui foi uma
+- **36:48.80** aula muito mais valiosa do que muito
+- **36:51.32** produto caro que vocês compram aí na
+- **36:53.08** internet mas vocês T que aprender a
+- **36:54.48** prestar
+- **36:55.36** atenção beleza
+- **37:00.68** fechou é nós gente até amanhã amanhã
+- **37:04.20** mesmo bate horário mesmo bate canal
+- **37:06.32** temos react aqui ao
+- **37:08.88** vivo no YouTube e no
+- **37:11.72** Instagram um beijo para vocês tamo junto
+- **37:15.08** até
+- **37:16.48** amanhã Valeu galera do
+<!-- TRANSCRIPT-END -->

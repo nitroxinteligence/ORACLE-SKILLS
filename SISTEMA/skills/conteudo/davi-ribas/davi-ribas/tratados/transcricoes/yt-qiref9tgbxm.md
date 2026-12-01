@@ -1,0 +1,1577 @@
+---
+id: "dr-tratados-transcricoes-yt-qiref9tgbxm"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/QIreF9tGbxM.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=QIreF9tGbxM"
+source_path: "brutos/davi/youtube_native/QIreF9tGbxM.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "4c9882a7fef00d03fc89f442b3d5ad3d81734aa7cb9c28c550547ab9d0378734"
+trust_status: "unreviewed"
+source_id: "yt:QIreF9tGbxM"
+source_date: "2024-09-28"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3849
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #12: PROPÓSITO | Como compreender o propósito do seu negócio.
+
+Fonte: [Hora Idealista #12: PROPÓSITO | Como compreender o propósito do seu negócio.](https://www.youtube.com/watch?v=QIreF9tGbxM). Publicação: 2024-09-28. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/QIreF9tGbxM.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.20** estamos ao
+- **00:02.48** vivo como é que vocês estão beleza na
+- **00:06.84** Live de ontem a gente teve eu tive uma
+- **00:10.28** um desabafo no final né rolou um
+- **00:12.36** desabafo no final rolaram algumas coisas
+- **00:14.64** que eu falei que muita gente precisava
+- **00:16.52** ouvir e teve uma História bonita que
+- **00:18.60** aconteceu Quero compartilhar essa
+- **00:20.52** história com
+- **00:21.72** vocês não estou ao vivo abre no YouTube
+- **00:25.68** aí no canal do YouTube e caça lá no
+- **00:30.28** e não tem nada ao vivo
+- **00:32.16** aí deixa eu ver
+- **00:34.32** aqui que a princípio é para tá ao
+- **00:41.20** vivo a princípio é para estar ao vivo
+- **00:44.76** agora entrou ao vivo perfeito me manda o
+- **00:47.56** link aí no WhatsApp por
+- **00:49.44** favor me manda o link aí no WhatsApp por
+- **00:52.64** favor eu já
+- **00:54.72** vou disparar pro pessoal
+- **00:57.80** aqui e aí gente como que vocês estão
+- **01:00.48** buenas
+- **01:04.48** tardes
+- **01:08.60** mandou no
+- **01:10.72** WhatsApp agora
+- **01:13.72** chegou agora sim deixa eu jogar lá no
+- **01:16.56** nosso canal privado do
+- **01:21.00** Instagram estou ao
+- **01:23.52** vivo Bora propósito vamos falar sobre
+- **01:26.96** propósito esse assuntinho tão tão tão
+- **01:30.12** tão tão prostituído e aí agora sim agora
+- **01:33.84** sim eu estou ao vivo agora sim consigo
+- **01:36.20** ver vocês bem e olhar aqui os
+- **01:38.20** comentários minha gente ontem rolou um
+- **01:41.64** desabafo Ô Vick uma coisa fecha a porta
+- **01:44.16** aqui para mim por favor obrigado ontem
+- **01:47.12** rolou um desabafo aqui na nossa Live
+- **01:50.24** diária quem tava presente eu fiquei bem
+- **01:52.56** puto no final da Live dei umas porrada
+- **01:54.16** num cara e aconteceu uma coisa
+- **01:55.80** interessante cara uma coisa bonita uma
+- **01:57.36** coisa interessante naquele momento em
+- **01:59.56** que eu fui e falei de fato o que eu
+- **02:02.44** pensava sobre propósito falei de fato
+- **02:04.36** que eu pensava sobre a finalidade de um
+- **02:06.36** negócio sobre a utilidade que uma
+- **02:08.96** empresa tem no mundo aconteceram duas
+- **02:11.36** coisas de um lado uma pessoa que tava
+- **02:14.84** conversando com meu comercial para
+- **02:16.92** fechar com a gente um programa de
+- **02:18.84** implementação essa mesma pessoa ela
+- **02:21.52** desistiu ela mandou mensagem pra Vick
+- **02:23.92** que é a nossa Red comercial aqui e falou
+- **02:26.52** cara depois daquela humilhação na Live
+- **02:29.92** humilhação na Live eu não quero mais
+- **02:32.12** fazer parte de nenhum programa de vocês
+- **02:33.84** Quero manter distância Enquanto ao mesmo
+- **02:36.52** tempo do outro lado uma outra pessoa que
+- **02:39.44** tava aqui na live presente eu não lembro
+- **02:41.96** o nome exato da pessoa mas uma outra
+- **02:45.00** pessoa que não tava presente veio pra
+- **02:47.68** gente e disse eu quero entrar no
+- **02:49.56** programa de vocês porque eu me conectei
+- **02:52.20** super com o que o Davi falou e fez todo
+- **02:54.36** sentido para mim e eu vi verdade nas
+- **02:56.12** palavras dele então vocês percebem como
+- **02:58.16** isso tangibilização de forma muito
+- **03:00.44** prática aquilo que a gente fala aqui
+- **03:02.08** todos os dias sobre liderança de
+- **03:03.68** movimento e sobre você não ter medo de
+- **03:05.80** se posicionar sobre você não ter medo de
+- **03:08.48** dizer o que você pensa porque ao mesmo
+- **03:10.08** tempo que eu fui lá e eu falei uma coisa
+- **03:11.88** que queimava no meu coração eu disse uma
+- **03:13.88** coisa que para mim era verdade eu disse
+- **03:15.36** uma coisa que eu realmente estava
+- **03:16.92** sentindo eu fiquei puto na Live eu eu eu
+- **03:19.20** me estressei na Live eu gritei com vocês
+- **03:21.48** na Live eu xinguei na Live porque eu
+- **03:23.20** realmente sinto no fundo do coração um
+- **03:25.52** profundo repúdio quando eu vejo algumas
+- **03:28.04** pessoas agindo daquela forma eo aquele
+- **03:30.16** tipo de pensamento né não entendendo com
+- **03:32.84** profundidade Qual a real função de uma
+- **03:34.72** empresa no mundo e aí vocês percebem que
+- **03:36.84** ao mesmo tempo ao mesmo tempo que uma
+- **03:40.08** pessoa se desconectou completamente
+- **03:42.04** outra se conectou completamente e
+- **03:43.76** comprou da gente então vocês não tem que
+- **03:45.80** ter medo de dizer o que vocês pensam E
+- **03:47.28** isso tem muito a ver com o tema da Live
+- **03:49.40** de hoje que é propósito e eu quero que
+- **03:51.92** seja uma live mais séria que seja uma
+- **03:53.52** live mais profunda onde eu não vou
+- **03:55.96** rabiscar tanto no iPad e eu vou
+- **03:57.72** conversar de igual para igual com você
+- **03:59.88** que tá aqui muitos de vocês não t uma
+- **04:04.24** clareza do que que de fato significa
+- **04:07.00** essa tal dessa coisa que a gente chama
+- **04:08.80** de propósito né É é um termo
+- **04:11.32** extremamente prostituído no mercado é um
+- **04:14.16** terma extremamente prostituído no mundo
+- **04:16.76** as pessoas
+- **04:18.28** elas ficaram escravas de um mercado que
+- **04:21.68** é o mercado do propósito e nesse ano no
+- **04:24.64** ano em que a gente vive na década que a
+- **04:26.44** gente vive na época da história que a
+- **04:28.52** gente vive o propósito
+- **04:30.44** infelizmente ele se tornou um produto E
+- **04:33.36** por que que o propósito se tornou um
+- **04:34.92** produto o propósito se tornou um produto
+- **04:38.08** porque as pessoas elas estão cada vez
+- **04:40.00** mais sem sentido na vida as pessoas elas
+- **04:43.20** estão cada vez mais escravas da dopamina
+- **04:45.36** barata as pessoas elas estão cada vez
+- **04:48.64** mais
+- **04:50.44** n fechadas à
+- **04:54.44** verdade e aí as pessoas Elas compram
+- **04:57.36** propósito de vida porque elas não sabem
+- **04:59.08** mais Qual o sentido delas elas não
+- **05:01.40** conseguem mais meditar sobre a
+- **05:03.68** finalidade delas no mundo porque elas
+- **05:05.32** passam tempo demais no celular porque
+- **05:07.80** elas passam tempo demais vendo a vida
+- **05:09.40** dos outros porque elas passam tempo
+- **05:11.20** demais se comparando perdem tempo demais
+- **05:14.12** com coisas líquidas e não meditam sobre
+- **05:17.60** a coisa básica não tem a capacidade de
+- **05:19.48** pensar sobre a coisa básica que é o que
+- **05:22.00** de fato eu tô fazendo aqui qual de fato
+- **05:25.32** é a finalidade do meu trabalho qual de
+- **05:27.80** fato é a finalidade de eu acordar todo
+- **05:29.72** todos os dias e liderar as pessoas que
+- **05:31.60** eu lidero construir a audiência que eu
+- **05:33.28** construo vender os produtos que eu vendo
+- **05:35.92** pagar minha folha de pagamento pagar
+- **05:37.48** meus impostos construir a minha empresa
+- **05:39.80** qual é a finalidade disso que a gente
+- **05:41.52** vive que chama-se empreendedorismo qual
+- **05:43.68** é a finalidade disso que a gente vive
+- **05:45.20** que chama-se
+- **05:47.72** liderança as pessoas simplesmente não
+- **05:50.04** pensam simplesmente não meditam sobre
+- **05:51.92** isso e por não meditarem sobre isso elas
+- **05:55.20** se tornam escravas disso que eu gosto de
+- **05:57.92** chamar de mercado do propósito que que é
+- **06:01.68** o mercado do Propósito o mercado do
+- **06:04.12** propósito é quando as pessoas elas
+- **06:06.48** precisam que alguém venda para elas Qual
+- **06:08.48** o sentido da vida delas só que esse é o
+- **06:10.16** sentido
+- **06:12.08** plastificado e elas ficam afetadas
+- **06:15.00** demais e não percebem a verdadeira
+- **06:17.60** finalidade das coisas então o objetivo
+- **06:19.72** dessa Live aqui é muito simples O
+- **06:22.16** objetivo dessa aula de hoje é explicar
+- **06:25.28** para vocês o que diabos é propósito O
+- **06:28.60** que diabos é propósito E como vocês
+- **06:31.04** farão para de fato encontrar o propósito
+- **06:33.92** do negócio de vocês compreender o que é
+- **06:38.48** propósito porque só com um propósito
+- **06:41.04** Claro você de fato consegue crescer as
+- **06:43.44** empresas que elas não têm um propósito
+- **06:45.56** Claro Elas têm uma dificuldade muito
+- **06:47.04** grande de escalar isso acontece por um
+- **06:49.80** motivo simples imagina que você tá
+- **06:52.92** indo de Florianópolis do Rio de Janeiro
+- **06:56.08** de Belo Horizonte para São Paulo e você
+- **06:59.32** até tá indo em direção a São Paulo mas
+- **07:01.88** você não sabe que você tá indo para São
+- **07:03.68** Paulo como você não sabe que você tá
+- **07:05.96** indo para São Paulo você não sabe quais
+- **07:08.72** decisões tomar por quais caminhos ir
+- **07:10.92** quais placas
+- **07:12.96** seguir porque não tá claro para você que
+- **07:15.60** você tá indo para São
+- **07:17.36** Paulo então todas as suas decisões e
+- **07:20.24** toda a sua forma de gerir o seu negócio
+- **07:22.16** ela vai ser
+- **07:23.52** turva sobretudo no fim das contas eu não
+- **07:26.48** vou conseguir ter clareza do que eu tô
+- **07:28.32** fazendo
+- **07:30.68** porque a clareza precisa de caminho
+- **07:33.36** clareza precisa de caminho escreve isso
+- **07:35.68** aí clareza precisa de caminho então eu
+- **07:38.96** preciso saber qual o propósito Qual a
+- **07:42.12** finalidade daquilo que eu tô
+- **07:44.48** construindo para que eu possa então
+- **07:46.84** direcionar as pessoas que estão vindo
+- **07:48.68** comigo para onde nós estamos indo e eu
+- **07:51.24** consiga tomar decisões mais inteligentes
+- **07:53.60** para crescer a minha empresa para
+- **07:55.08** crescer o meu negócio para construir o
+- **07:57.04** meu movimento para cuidar da minha comun
+- **08:02.96** para escalar o meu negócio então vamos
+- **08:06.04** lá sem muito mais delongas que que é
+- **08:08.28** propósito para vocês vamos trocar essa
+- **08:10.68** ideia que que é propósito para vocês que
+- **08:13.08** que significa propósito para vocês que
+- **08:16.56** que é isso que que é isso que a gente
+- **08:19.12** chama de
+- **08:20.24** propósito o que para vocês significa
+- **08:22.80** propósito escreve
+- **08:24.84** aí
+- **08:26.80** propósito propósito ele é seguinte
+- **08:30.72** existem três coisas aqui que vocês não
+- **08:32.80** podem
+- **08:33.88** confundir três coisas aqui que vocês não
+- **08:36.52** podem confundir a primeira dessas coisas
+- **08:39.52** é
+- **08:40.72** vocação
+- **08:43.28** vocação a segunda dessas coisas é
+- **08:47.92** propósito propósito é uma coisa Vocação
+- **08:50.76** É outra
+- **08:53.40** coisa exe uma terceira coisa chamada
+- **08:58.16** zona de genial
+- **09:00.08** que tem a ver com vocação mas que não é
+- **09:02.64** necessariamente
+- **09:04.16** vocação e é importante que vocês
+- **09:06.80** entendam a diferença entre as três
+- **09:10.20** coisas então o que que é propósito o que
+- **09:12.88** que é vocação e o que que é zona de
+- **09:14.56** genialidade vamos desar vamos desar
+- **09:17.24** esses
+- **09:17.96** assuntos propósito é o seguinte
+- **09:20.48** propósito é o seguinte propósito
+- **09:25.88** propósito ele é
+- **09:30.36** uma
+- **09:33.16** finalidade ele é uma finalidade concreta
+- **09:36.64** que que é uma finalidade concreta que é
+- **09:38.72** finalidade concreta D é assim eu tenho
+- **09:42.00** um objetivo a ser cumprido eu tenho uma
+- **09:45.76** ferramenta e essa ferramenta ela é
+- **09:48.44** colocada em função de uma cosmovisão
+- **09:51.28** isso é propósito então resumo de maneira
+- **09:55.36** como descobrir o se propósito vocêis
+- **09:59.40** Qual é a sua cosmovisão qual a sua
+- **10:03.00** ideologia como você enxerga a realidade
+- **10:05.56** is é a primeira coisa para pensar em
+- **10:07.04** propósito é você entender a sua visão
+- **10:09.60** ideológica como eu enxergo o mundo como
+- **10:13.28** eu vejo as coisas Qual a minha
+- **10:15.48** cosmovisão Qual o meu padrão de
+- **10:17.40** pensamento Qual o meu conjunto sobretudo
+- **10:19.56** de
+- **10:20.20** valores porque se eu tenho clareza de
+- **10:22.56** qual é o meu conjunto de valores Quais
+- **10:25.12** são as coisas do mundo que para mim são
+- **10:26.88** centrais Quais são as coisas do mundo
+- **10:28.72** que eu valo
+- **10:29.96** Quais são as coisas do mundo que para
+- **10:31.52** mim são inegociáveis aí
+- **10:34.12** sim aí sim eu
+- **10:38.08** consigo entender em segundo momento qual
+- **10:41.40** a ferramenta que eu tenho e aqui para
+- **10:44.76** nós empresários essa ferramenta vai ser
+- **10:47.04** o nosso produto essa ferramenta vai ser
+- **10:49.56** a nossa
+- **10:51.40** empresa para nós que vendemos
+- **10:53.76** conhecimento que somos experts
+- **10:56.04** especialistas essa ferramenta vai ser o
+- **10:58.16** nosso
+- **11:00.68** ess conci ele é colocado como produto
+- **11:03.84** dentro das nossas
+- **11:05.88** empresas então ele é uma ferramenta
+- **11:08.96** produto é
+- **11:10.08** ferramenta produto é
+- **11:13.72** ferramenta
+- **11:15.80** ferramenta cumpr no mundo um conjunto
+- **11:19.04** específico de virtudes uma manea
+- **11:21.04** específica de enxergar realidade então o
+- **11:23.60** que que é propósito quando eu sei que o
+- **11:25.76** meu negócio ele está em propósito
+- **11:29.96** a primeira coisa que eu tenho que
+- **11:31.08** entender é qual é a minha visão de mundo
+- **11:32.80** qual é a minha
+- **11:36.52** ideologia Quais são meus valores
+- **11:38.76** centrais pelo que eu compreendo a minha
+- **11:40.92** ideologia através dos meus valores
+- **11:44.60** centrais Então e se você pudesse mapear
+- **11:48.64** ok cinco coisas e essas cinco coisas são
+- **11:52.72** as coisas centrais para você essas cinco
+- **11:55.52** coisas são as coisas mais importantes da
+- **11:58.08** vida para você são são as virtudes são
+- **12:00.60** os comportamentos são as crenças mais
+- **12:03.24** importantes que mais nascem nesse lugar
+- **12:05.28** chamado âmago desse lugar chamado alma
+- **12:08.56** né são as coisas que você observa no
+- **12:11.24** mundo comportamentos virtudes
+- **12:13.56** pensamentos que você observa no mundo e
+- **12:16.00** que você diz olha isso é o que faz a
+- **12:18.44** vida valer a pena quais são essas coisas
+- **12:21.04** para você escreve aí quais são essas
+- **12:24.32** coisas para
+- **12:26.92** você Quais são as cinco coisas cinco
+- **12:30.00** palavras que para você fazem a vida
+- **12:31.80** valer a pena pode escrever aqui nos
+- **12:33.40** comentários Se quiserem senão tomem nota
+- **12:35.92** aí nos seus cadernos e naquilo que vocês
+- **12:37.68** estão tão usando aí para anotar essa
+- **12:39.88** aula aqui é importante que vocês tomem
+- **12:41.40** nota então assim ó o que que é valores
+- **12:44.84** basicamente o que eu valorizo são as
+- **12:46.68** minhas crenças são os meus princípios
+- **12:48.96** são as coisas das quais eu não abro mão
+- **12:50.96** Eu tenho cinco valores muito claros eu
+- **12:53.16** Davi Ribas e nós idealistas aqui temos
+- **12:55.68** cinco valores muito
+- **12:57.32** claros coragem
+- **13:01.40** convicção
+- **13:05.16** entusiasmo percebe são três coragem
+- **13:09.00** convicção entusiasmo
+- **13:12.88** Bondade e
+- **13:17.08** resiliência se eu olho pro mundo com
+- **13:19.92** coragem se eu olho pro mundo com
+- **13:23.28** convicção se eu olho pro
+- **13:26.08** mundo com resiliência se se eu olho pro
+- **13:29.64** mundo com entusiasmo se eu olho pro
+- **13:31.96** mundo
+- **13:33.12** com bondade eu sou um sujeito Idealista
+- **13:36.60** eu sou um sujeito que olha pro mundo e
+- **13:39.00** vê
+- **13:40.28** esperança isso é o quê isso são valores
+- **13:44.16** Então qual é que é a função do meu
+- **13:46.08** trabalho e qual é que é o meu propósito
+- **13:48.44** meu propósito é pegar a minha ferramenta
+- **13:51.32** que é pegar a minha ferramenta que é
+- **13:55.16** liderança de movimento pegar a minha
+- **13:56.88** ferramenta que é marketing e
+- **14:00.76** ideológico criação de
+- **14:03.04** movimento construção de tribo essa
+- **14:05.80** ferramenta que eu tenho que é o produto
+- **14:07.56** que eu
+- **14:08.88** vendo e colocar em função de desenvolver
+- **14:12.72** no mundo essas virtudes Então qual o meu
+- **14:15.08** propósito o meu propósito
+- **14:17.92** é reunir e formar os idealistas do nosso
+- **14:22.52** tempo trazendo para eles mais coragem
+- **14:25.24** trazendo para eles mais convicção
+- **14:26.96** trazendo para eles mais bondade trazendo
+- **14:29.12** para eles mais
+- **14:31.32** resiliência trazendo para eles mais
+- **14:34.88** entusiasmo trazendo para eles estratégia
+- **14:37.44** trazendo para eles clareza trazendo para
+- **14:39.12** eles método para que eles possam liderar
+- **14:41.04** os seus movimentos para que eles possam
+- **14:42.76** desenvolver os seus negócios botar a
+- **14:44.56** cara construir empresas
+- **14:46.24** sérias e manifestar no mundo essas
+- **14:49.20** coisas tornar o mundo mais corajoso
+- **14:51.28** tornar o mundo mais entusiasta tornar o
+- **14:54.12** mundo mais convicto tornar o mundo mais
+- **14:56.24** bom mais esperançoso mais feliz mais AM
+- **14:59.04** amoroso então por exemplo vocês estão
+- **15:00.92** escrevendo aí autenticidade Deus
+- **15:03.20** Liberdade virtudes
+- **15:05.36** honestidade Liberdade alegria leveza
+- **15:07.96** criatividade resiliência ou seja esse é
+- **15:10.92** o propósito do seu
+- **15:13.20** negócio o propósito do seu negócio é o
+- **15:16.56** qu Qual é a ferramenta que você tem por
+- **15:18.72** exemplo aqui eu tô vendo a Ítala falar
+- **15:21.12** ela é uma psicanalista né especialista
+- **15:23.92** em Saúde da Mulher pic que atende
+- **15:27.12** mulheres que ajuda mulheres beleza
+- **15:30.20** Então qual o propósito dela se os
+- **15:33.00** valores dela são desenvolver alegria
+- **15:35.32** desenvolver leveza desenvolver
+- **15:37.32** criatividade desenvolver Liberdade
+- **15:39.40** nessas pessoas para que ela
+- **15:42.32** serve no que que ela tem que acordar
+- **15:44.68** pensando todos os
+- **15:49.12** dias Qual é a finalidade do negócio dela
+- **15:52.12** é desenvolver isso no mundo com a
+- **15:54.08** finalidade da Saúde da Mulher é
+- **15:55.64** desenvolver isso no mundo com a
+- **15:57.08** finalidade dela contratar os
+- **15:58.36** colaboradores que contrata dela fazer o
+- **16:00.56** dinheiro que faz dela construir a
+- **16:02.20** empresa que constrói essa é a finalidade
+- **16:04.48** ponto final Essa é a finalidade
+- **16:07.44** desenvolver mulheres mais Livres
+- **16:09.48** desenvolver mulheres mais alegres
+- **16:11.04** desenvolver mulheres mais
+- **16:12.72** leves um sujeito que ele é movido por
+- **16:15.56** esses
+- **16:17.52** anseios anseios concretos mesmo Ou seja
+- **16:20.76** quando eu sei que o meu negócio está
+- **16:22.36** dando
+- **16:23.20** certo quando eu sei que o meu negócio
+- **16:25.52** está dando certo quando as mulheres que
+- **16:27.24** eu ajudo estão se tornando mais leves
+- **16:29.16** quando as mulheres que eu tô ajudo estão
+- **16:30.68** se tornando mais alegres quando as
+- **16:32.80** mulheres que eu ajudo estão se tornando
+- **16:34.28** mais
+- **16:35.88** Livres quando elas estão tendo mais
+- **16:38.04** qualidade de vida quando elas estão
+- **16:39.92** tendo mais
+- **16:41.20** criatividade aí eu sei que o meu negócio
+- **16:43.56** tá dando certo essa é a minha
+- **16:46.08** meta Esse é o objetivo de existência do
+- **16:49.84** meu
+- **16:51.08** negócio esse é o objetivo de existência
+- **16:54.04** do meu produto Esse é o objetivo de
+- **16:56.44** existência do meu trabalho no mundo
+- **16:59.52** percebem como a coisa ela ganha um outro
+- **17:01.20** significado ela ganha um outra cor ela
+- **17:02.76** ganha outro cheiro quando eu penso dessa
+- **17:05.88** forma isso é propósito é coisa simples
+- **17:08.80** galera é coisa simples observa sua
+- **17:13.04** cosmovisão porque toda visão de uma
+- **17:15.48** empresa toda a ideologia de um movimento
+- **17:19.24** todo discurso de um movimento nasce
+- **17:21.20** primeiro da cosmovisão de um líder de
+- **17:22.96** como um líder enxerga a realidade então
+- **17:25.72** você enxerga a realidade assim aer
+- **17:28.96** realidade dessa forma ela enxerga que na
+- **17:31.44** realidade a leveza a liberdade
+- **17:35.48** a criatividade a resiliência Então se
+- **17:39.88** ela tem esses valores se essas são as
+- **17:42.04** coisas centrais para ela ela vai colocar
+- **17:45.32** o trabalho
+- **17:46.92** dela deve ser Saúde pessoal feminina
+- **17:50.20** Saúde Mental para mulheres
+- **17:51.68** desenvolvimento pessoal para mulheres
+- **17:53.48** psicanalista né então vai trabalhar com
+- **17:55.52** a
+- **17:56.84** mente e ela vai montar esse trabalho pra
+- **18:00.28** manifestação desses valores isso forma
+- **18:02.32** uma ideologia forma um propósito Claro
+- **18:04.92** consequentemente é mais fácil criar um
+- **18:08.32** movimento consequentemente é mais fácil
+- **18:10.60** criar um movimento porque tá claro Qual
+- **18:12.56** a minha função a minha
+- **18:15.16** função
+- **18:17.44** imaterial toda empresa tem duas
+- **18:20.76** funções toda empresa tem uma função
+- **18:23.20** material e uma função imaterial o que as
+- **18:26.72** pessoas compram o que os seus
+- **18:29.00** funcionários e colaboradores vão
+- **18:30.52** trabalhar por o que tem que te tirar da
+- **18:33.12** cama todo
+- **18:36.52** dia é a função imaterial da sua empresa
+- **18:40.52** a função material ela é um meio para
+- **18:42.40** atingir a função imaterial Então você
+- **18:45.04** começa a ter uma meta de manifestação
+- **18:47.60** dessa função imaterial eu tô conseguindo
+- **18:50.24** tornar essas mulheres mais leves eu tô
+- **18:52.44** conseguindo tornar mais mulheres mais
+- **18:54.36** Livres eu tô conseguindo tornar essas
+- **18:56.28** mulheres mais resilientes eu tô
+- **18:58.04** conseguindo tornar as mais
+- **19:00.32** felizes tô conseguindo Ótimo então meu
+- **19:03.60** propósito está sendo
+- **19:05.84** cumprido então o propósito é valores
+- **19:09.68** manifestados no mundo através de
+- **19:12.72** ferramenta isso é propósito para mim tá
+- **19:15.80** aqui a gente vê propósito dessa forma
+- **19:18.16** valores manifestados no mundo através de
+- **19:21.12** ferramenta então através da criação de
+- **19:24.00** movimentos liderança de movimentos
+- **19:25.72** marketing ideológico eu estou tornando
+- **19:27.68** as pessoas mais cor
+- **19:30.32** eu estou fazendo as pessoas se tornarem
+- **19:31.88** mais convictas dos seus ideais eu tô
+- **19:34.28** fazendo as pessoas se tornarem mais
+- **19:35.64** resilientes eu tô fazendo as pessoas
+- **19:37.40** terem mais entusiasmo mais imaginação
+- **19:39.60** diante da vida mais
+- **19:41.88** bondade
+- **19:44.20** Tô ótimo então meu propósito está sendo
+- **19:49.76** cumprido é só isso podia acabar a Live
+- **19:52.48** aqui Claro que não vai mas ó é só isso
+- **19:55.08** vocês compreendem o que eu tô dizendo
+- **19:56.52** não é difícil de entender o que eu tô
+- **19:57.72** dizendo
+- **19:59.16** Cara isso te dá uma outra
+- **20:02.16** energia isso te dá outra energia isso D
+- **20:05.12** outra cara D outra corpo mundo velho é
+- **20:06.84** muito bonito é bonito é bonito eu me
+- **20:08.76** empolgo eu xingo eu grito porque essa
+- **20:10.60** [ __ ] é bonita isso queima no meu
+- **20:12.52** coração porque você olha pro mundo de
+- **20:14.24** uma outra forma cara você olha pro
+- **20:18.00** mundo você olha pro mundo e você não
+- **20:22.20** vê sabe dinheiro apenas você olha pro
+- **20:26.04** mundo e você não vê apenas uma função
+- **20:27.76** material da sua empresa a função
+- **20:29.72** material é importante é óbvio que você
+- **20:31.60** precisa de cliente é óbvio que você
+- **20:33.36** precisa de dinheiro nós aqui por exemplo
+- **20:35.36** estamos com esse escritório Maravilhoso
+- **20:37.20** aqui que eu vejo todos os dias aqui na
+- **20:38.96** minha frente cara o nosso escritório
+- **20:40.64** aqui a gente tá com ele há três meses
+- **20:42.00** ele tá ficando pequeno já a gente tá
+- **20:44.04** começando a contratar a gente para
+- **20:45.36** [ __ ] aqui daqui a pouco vamos pegar a
+- **20:47.32** sala da frente pro comercial foi agora
+- **20:49.40** com os mentorados que vieram aqui me
+- **20:51.04** visitar o Pedro aana e a Marcela já tava
+- **20:54.08** mostrando para eles o quarto andar desse
+- **20:56.24** prédio que eu quero pegar e transformar
+- **20:59.16** no meu parque de diversões na minha sala
+- **21:00.92** de evento Cara isso vai me custar
+- **21:03.32** milhões isso vai me custar milhões eu
+- **21:06.20** acho que vai a gente vai gastar pelo
+- **21:08.16** menos uns R milhões de reais para montar
+- **21:10.64** aquele quarto andar com a sala de
+- **21:13.00** eventos que eu quero o evento presencial
+- **21:15.36** que nós vamos fazer para vocês ali no
+- **21:17.20** final do ano o e summit para mais de
+- **21:19.80** 1000 idealistas cara esse evento vai
+- **21:22.00** custar pra gente mais de R Milhão deais
+- **21:24.04** com certeza absoluta
+- **21:25.92** também e é óbvio que lá no evento no
+- **21:28.76** palco eu vou fazer um pit eu vou vender
+- **21:30.24** para uma galera e eu vou trazer vocês
+- **21:32.16** para dentro do Nossos programas os
+- **21:33.52** ingressos vão ser pagos é óbvio o mundo
+- **21:35.24** é capitalista é assim que ele funciona
+- **21:36.84** ponto final nós temos que crescer ganhar
+- **21:38.92** dinheiro cuidar das nossas famílias
+- **21:41.32** enriquecer construir patrimônio isso é a
+- **21:44.48** base só que isso é a base não a
+- **21:46.88** motivação Vocês estão entendendo onde eu
+- **21:48.68** quero chegar isso é a base isso é o
+- **21:50.48** recurso Mas isso não é o motivo o motivo
+- **21:54.16** para todo esse recurso acontecer o
+- **21:56.44** motivo para tá vindo tanto patrocinador
+- **21:58.28** que quer dar dinheiro pra gente a gente
+- **22:00.16** não vai precisar tirar esse Milhão do
+- **22:01.60** nosso caixa o motivo pelo qual tem tanta
+- **22:04.56** gente boa vindo em volta da gente
+- **22:06.16** querendo crescer com a gente é que o
+- **22:07.92** nosso objetivo aqui é reunir e
+- **22:10.80** desenvolver os idealistas desse tempo o
+- **22:13.48** nosso objetivo aqui é
+- **22:17.12** construir coragem é construir convicção
+- **22:20.24** é construir entusiasmo é construir
+- **22:24.44** resiliência através da criação de
+- **22:26.88** movimentos através da liderança de
+- **22:28.92** movimentos através do marketing
+- **22:30.60** ideológico que é a nossa metodologia o
+- **22:33.28** nosso produto é o que a gente vende aqui
+- **22:35.04** na
+- **22:35.76** empresa vai ser em floraline todos vocês
+- **22:38.68** estão convidados quem já for meu aluno
+- **22:40.48** no Academy ganha o ingresso tá Quem
+- **22:43.44** ainda não é meu aluno pode comprar o
+- **22:44.96** ingresso a gente vai começar a abrir os
+- **22:46.32** lotes agora em outubro tá o evento vai
+- **22:48.52** ser dias 7 e 8 de dezembro
+- **22:52.28** Beleza então isso é propósito cara
+- **22:55.68** propósito nada mais é do que
+- **22:57.20** simplesmente isso eu entender que eu
+- **22:59.40** tenho uma ferramenta e eu ter clareza de
+- **23:01.64** que ferramenta é essa eu tenho que saber
+- **23:03.52** o que eu faço e até onde eu vou Isso é
+- **23:05.08** coisa básica todo mundo que vende algum
+- **23:06.92** produto tem que saber o que que eu vendo
+- **23:08.80** especificamente o que que eu entreg pras
+- **23:10.44** pessoas o que que eu tenho aqui eu tenho
+- **23:12.40** isso Sei lá eu ajudo as pessoas com
+- **23:14.52** saúde mental eu vendo [ __ ]
+- **23:16.40** implementação de placa de luz solar
+- **23:18.56** [ __ ] entendeu [ __ ] [ __ ] Pode
+- **23:21.56** ser implementação de placa de luz
+- **23:25.44** solar agora vamos lá você é líder você
+- **23:29.20** dono dessa empresa que vende a
+- **23:30.72** implementação E a consultoria de placa
+- **23:32.76** de luz solar Quais são os seus valores
+- **23:35.92** Quais são as suas crenças o seu sistema
+- **23:38.60** de crenças a sua maneira de enxergar o
+- **23:40.84** mundo ah eu acredito em energia
+- **23:43.60** renovável Eu acredito em em um Ar
+- **23:49.84** limpo eu acredito nas pessoas terem mais
+- **23:52.68** saúde eu acredito nas pessoas terem mais
+- **23:54.56** felicidade legal então você com essa tua
+- **23:57.96** consult Oria tá sendo capaz de trazer
+- **24:01.04** pro mundo um ar mais limpo tá sendo
+- **24:03.36** capaz de trazer pro mundo mais
+- **24:05.12** felicidade tá sendo capaz de trazer pro
+- **24:07.92** mundo mais saúde estou Ok então você tá
+- **24:10.80** cumprindo seu propósito E aí há
+- **24:13.92** necessidade e há possibilidade de
+- **24:15.64** existir um movimento porque o que que é
+- **24:17.52** um movimento um movimento nada mais é
+- **24:20.40** criar uma comunidade em torno de um
+- **24:22.40** propósito cara criar uma comunidade que
+- **24:24.64** vai se movimentar em direção a esse
+- **24:26.32** propósito então o movimento não é
+- **24:27.56** estático
+- **24:28.88** não pode ter movimento estático se você
+- **24:32.00** não coloca a tua audiência em movimento
+- **24:34.00** em direção ao propósito você não
+- **24:35.56** consegue criar movimento que para criar
+- **24:37.92** movimento é que preciso colocar a
+- **24:40.12** audiência em movimento n o movimento
+- **24:43.80** simbolicamente tem um movimento mesmo
+- **24:45.56** movimentar né mexer para ter movimento a
+- **24:49.20** comunidade precisa estar em movimento em
+- **24:51.36** direção ao propósito é por isso que se
+- **24:53.00** chama criação de movimento [ __ ]
+- **24:55.76** né não é criação de é criação de
+- **25:01.32** movimento então se a [ __ ] do meu
+- **25:03.48** propósito tá claro o que que eu consigo
+- **25:05.12** fazer virar pra minha tribo e dizer
+- **25:06.96** galera O Nosso propósito aqui é esse
+- **25:09.00** aqui a nossa finalidade é essa aqui
+- **25:11.88** vamos vamos pronto eu criei um movimento
+- **25:13.84** é fácil [ __ ] entendeu então propósito
+- **25:17.16** é só isso O que é diferente de vocação e
+- **25:19.16** é diferente de zona de
+- **25:21.68** genialidade vocação é o que a sua alma
+- **25:25.12** veio fazer na
+- **25:26.52** terra tá Vocação É como se fosse a sua
+- **25:30.76** missão dada por
+- **25:33.24** Deus e a sua vocação pode ou não ter a
+- **25:36.76** ver com seu propósito as pessoas mais
+- **25:39.04** completas são aquelas que alinham
+- **25:40.80** propósito e
+- **25:42.44** vocação Ok mas Vocação É assim ó o que
+- **25:47.16** você veio aqui para
+- **25:49.68** fazer o que você veio à terra para
+- **25:53.52** fazer o que você veio para concluir e
+- **25:57.08** talvez o propósito do seu negócio hoje
+- **25:59.84** ele seja uma parte do projeto para viver
+- **26:03.00** a sua vocação propósito é algo que se
+- **26:05.88** completa vocação só se vive É ISO você
+- **26:08.40** tem que entender você não completa a sua
+- **26:10.36** vocação então por exemplo a minha
+- **26:12.64** vocação cara a minha vocação é
+- **26:15.68** comunicar é ensinar é trazer consciência
+- **26:19.36** isso é a minha vocação é conscientizar
+- **26:22.52** as pessoas S uma coisa que eu sei por
+- **26:26.88** direção espiritual e Por
+- **26:28.44** autoconhecimento que eu vim fazer aqui
+- **26:30.96** eu me irritava muito eu sofria muito
+- **26:32.88** falava [ __ ] a minha audiência é muito
+- **26:34.24** inconsciente cara os caras são bons eles
+- **26:35.84** são competências podiam ter muito mais
+- **26:38.28** resultado Mas eles são perdidos e hora
+- **26:40.32** entendi cara a minha vocação A Minha
+- **26:42.40** Vocação É
+- **26:45.52** ensinar a minha vocação é comunicar A
+- **26:48.40** Minha Vocação É escrever A Minha Vocação
+- **26:50.52** É dizer eu tenho algo a
+- **26:53.20** dizer então tudo relacionado a expressão
+- **26:56.04** e comunicação acaba entrando na minha
+- **26:58.40** zona de genialidade que tem a ver com
+- **27:01.64** vocação mas não é a mesma coisa zona de
+- **27:05.32** genialidade são as habilidades que você
+- **27:07.84** tem facilidade de desenvolvimento com
+- **27:11.00** base na maneira com que o teu cérebro
+- **27:12.96** foi
+- **27:13.96** formado então É como se você tivesse
+- **27:16.60** quatro zonas você tem a zona de
+- **27:19.64** incompetência a zona de
+- **27:21.96** mediocridade a zona de excelência e a
+- **27:25.04** zona de
+- **27:27.16** genialidade o que que é a zona de
+- **27:29.12** incompetência a zona de incompetência
+- **27:31.16** são aquelas habilidades são aquelas
+- **27:33.56** Skills que nem se tu se esforçar muito
+- **27:36.20** você consegue ser bom né Tem coisas que
+- **27:39.52** tão na minha zona de incompetência que
+- **27:41.88** para ficar ruim eu preciso me esforçar
+- **27:43.92** muito porque a neuroplasticidade do meu
+- **27:46.92** cérebro durante toda a minha vida não
+- **27:49.32** foi desenvolvida para isso então eu vou
+- **27:51.72** ter muito mais trabalho para ficar bom
+- **27:53.16** nisso que é um exemplo gestão financeira
+- **27:55.68** que é um exemplo fazer conta que é um
+- **27:57.68** exemplo deixi em planilha é um negócio
+- **28:00.08** que eu contrato aqui na empresa boas
+- **28:02.32** pessoas que fazem para mim porque eu não
+- **28:04.08** sou bom posso ficar bom posso mas a
+- **28:07.04** energia que eu vou gastar para ficar bom
+- **28:08.84** vai me fazer continuar
+- **28:10.60** incompetente isso é a zona de
+- **28:12.84** incompetência aí em cima você tem a zona
+- **28:15.32** de mediocridade que é assim ó se eu me
+- **28:17.44** esforçar muito eu fico mediocre eu fico
+- **28:19.56** mais ou meno para mim é tipo matemática
+- **28:21.88** no meu caso fazer conta e tal sou bom
+- **28:25.40** mas assim tem que gastar muita energia
+- **28:28.88** zona de excelência é o seguinte se eu me
+- **28:31.12** esforçar muito eu fico muito bom um
+- **28:34.48** exemplo tá um exemplo que eu me tornei
+- **28:37.40** muito bom
+- **28:39.36** escrita copywriting construção de
+- **28:42.12** narrativas uma coisa que eu me esforcei
+- **28:44.08** muito que eu estudei muito e que eu
+- **28:45.28** fiquei realmente muito bom vendas foi
+- **28:47.64** uma coisa que eu estudei muito que eu me
+- **28:49.20** esforcei muito e que eu fiquei muito bom
+- **28:51.28** agora Davi e zona de genialidade no meu
+- **28:54.20** caso específico comunicação cara
+- **28:56.68** comunicação negócio tá
+- **28:58.84** generalidade Eu sou filho de uma atriz
+- **29:01.28** cara eu sou filho de um Palhaço ambos
+- **29:03.28** professores de circo e de teatro eu
+- **29:05.80** nasci no palco desde criança era palco e
+- **29:08.28** plateia palco e plateia falar em público
+- **29:10.56** é um negócio que tá na minha zona de
+- **29:12.24** genialidade o que que é a zona de
+- **29:14.36** genialidade tem a ver com aquilo que a
+- **29:16.72** plasticidade do teu cérebro é otimizada
+- **29:19.36** para
+- **29:21.96** fazer então você é bom naquilo sem fazer
+- **29:24.72** muito esforço se tu faz esforço tu vira
+- **29:26.64** gênio Você fica muito bom
+- **29:31.08** percebe Então isso é zona de genialidade
+- **29:35.52** Davi a minha zona de genialidade pode
+- **29:38.04** ter a ver com a minha vocação
+- **29:41.28** pode pode mas não necessariamente vai
+- **29:45.00** est
+- **29:46.40** conectado porque a vocação na minha
+- **29:48.72** visão é uma coisa muito mais espiritual
+- **29:50.84** enquanto a zona de genialidade é uma
+- **29:52.56** coisa muito mais neurológica zona de
+- **29:55.04** genialidade é uma questão de memórias
+- **29:59.08** e
+- **30:00.36** neuroplasticidade São coisas que No Teu
+- **30:03.76** DNA você foi formado para
+- **30:06.60** fazer vocação não tá muito ligado na
+- **30:10.16** minha visão a DNA físico a vocação ela
+- **30:12.56** já é mais ligada a um DNA espiritual
+- **30:14.96** seria a tua né a tua finalidade de alma
+- **30:17.88** no mundo o que você veio trazer para
+- **30:19.76** essa terra mas aí já é uma coisa mais
+- **30:21.60** filosófica e que também você não precisa
+- **30:23.84** descobrir agora meio que [ __ ]
+- **30:25.56** entendeu cumpre o teu propósito
+- **30:28.56** Essa é a
+- **30:30.52** parada zona de genialidade vai te fazer
+- **30:33.56** ser muito bom em alguma coisa descobrir
+- **30:35.88** tua zona de genialidade vai te fazer
+- **30:37.84** delegar tudo que você não ama e tudo que
+- **30:40.36** você não é muito bom entendeu então é
+- **30:43.00** bom descobrir zona de genialidade porque
+- **30:45.28** se eu descubro a minha zona de
+- **30:46.84** genialidade ou seja as Skills que eu
+- **30:49.48** domino sem fazer muito esforço eu
+- **30:51.48** consigo colocar esforço nelas para que
+- **30:53.40** eu fique muito acima da média enquanto
+- **30:55.56** eu delego as outras skills
+- **30:59.08** eu delego as outras Skills por exemplo
+- **31:01.00** eu nunca vou delegar a direção criativa
+- **31:04.00** e a direção de comunicação do meu
+- **31:06.12** negócio não vou porque para ser melhor
+- **31:09.28** que eu nisso meu irmão tu tem que voar
+- **31:11.52** muito velho eu sou melhor do que isso em
+- **31:14.48** todo mundo todo mundo aqui entendeu
+- **31:17.04** tenho vários colaboradores aqui que são
+- **31:19.24** muito melhores do que eu em outras
+- **31:20.68** coisas mas nisso nenhum me
+- **31:24.28** bate Entendeu Ou seja é uma coisa que eu
+- **31:26.76** não preciso delegar porque o eu sou
+- **31:28.24** muito bom seu especialista criar
+- **31:31.32** metodologia estudar desenvolver dar aula
+- **31:34.64** fazer comunicação lives [ __ ] isso
+- **31:36.68** para mim é fácil Tô aqui brincando tem a
+- **31:38.40** menor dificuldade beleza só que tem
+- **31:40.56** coisas que eu delego completamente que
+- **31:42.72** eu não mexo eu só olho e reviso por quê
+- **31:44.68** Porque eu não sei E aí ao invés de eu
+- **31:47.20** gastar o meu
+- **31:48.88** tempo desenvolvendo o que eu não sou bom
+- **31:51.76** eu vou esquecer o que eu não sou bom e
+- **31:53.72** gastar o meu tempo desenvolvendo que eu
+- **31:55.28** sou bom para que eu seja muito acima da
+- **31:57.08** média nessa ferramenta então a zona de
+- **32:00.00** genialidade ela é um pedaço do Propósito
+- **32:03.52** propósito nada mais é do que colocar a
+- **32:06.20** sua zona de genialidade que é a sua
+- **32:08.64** ferramenta e é interessante que o
+- **32:10.80** produto que você vende no seu negócio
+- **32:12.96** tem a ver com a tua zona de generalidade
+- **32:14.76** Afinal você vai conseguir entregar algo
+- **32:16.20** com excelência pras
+- **32:18.12** pessoas porque se eu tô na minha zona de
+- **32:20.96** generalidade eu perform para [ __ ]
+- **32:22.80** concordam então se eu perform muito na
+- **32:24.92** minha zona de genialidade fica fácil
+- **32:27.32** entregar um trabalho excelente fica
+- **32:29.44** fácil entregar um trabalho genial porque
+- **32:31.36** aquilo faz parte do que eu sou otimizado
+- **32:33.20** para fazer mas isso eu descubro com base
+- **32:36.08** nas minhas vivências com base na minha
+- **32:38.48** vida uma coisa neurológica e científica
+- **32:40.52** percebe propósito é o que vem depois da
+- **32:43.88** zona de genialidade que é entendendo o
+- **32:46.76** que o meu produto faz o que eu tenho
+- **32:48.56** para entregar pro mundo qual ferramenta
+- **32:50.36** eu tenho que
+- **32:51.80** vale qual valor eu tenho para entregar
+- **32:54.44** para as pessoas entende qual valor eu
+- **32:56.92** tenho para entregar PR as pessoas o que
+- **32:58.64** eu tenho que as pessoas precisam o nome
+- **33:00.60** disso é ferramenta E é assim que você
+- **33:02.76** pensa para criar produto como é que eu
+- **33:05.00** penso para criar
+- **33:06.20** produto pris uma ferramenta né eu priso
+- **33:09.76** uma ferramenta que é aquilo que eu tenho
+- **33:13.00** dentro de preferência da minha zona de
+- **33:16.24** genialidade que serve para alguma coisa
+- **33:19.24** que é útil pras pessoas que é realmente
+- **33:22.24** útil pras pessoas e eu coloco essa minha
+- **33:25.56** utilidade pública eu coloco esse meu
+- **33:28.16** trabalho eu coloco essa minha zona de
+- **33:31.56** genialidade em função de manifestar um
+- **33:35.40** conjunto específico de valores no mundo
+- **33:38.44** de fazer os meus clientes desenvolverem
+- **33:41.52** valores específicos para que eles façam
+- **33:43.44** parte da minha tribo isso é propósito
+- **33:46.64** acabou Davi mas e vocação [ __ ] a
+- **33:49.60** vocação vocação vai falar com Deus vai
+- **33:52.28** pra [ __ ] da religião que tu quiser
+- **33:55.48** negócio entendeu vai atrás de Jesus me
+- **33:58.32** Amor procura a tua vocação você não
+- **34:00.12** precisa descobrir vocação para construir
+- **34:03.48** negócio Vocação É outra coisa é um outro
+- **34:06.20** lugar a vocação Ela Vem de um lugar
+- **34:08.96** muito mais espiritual um lugar muito
+- **34:11.52** mais
+- **34:13.68** filosófico que se for alinhado com o teu
+- **34:16.36** negócio que delícia tu tu vai gozar da
+- **34:18.76** vida como um como um como um eterno
+- **34:21.12** Dionísio a vida vai ser uma maravilha
+- **34:23.12** para você você nunca mais vai ter
+- **34:25.52** tristeza entendeu a a vida ela se torna
+- **34:28.36** uma coisa Bela demais quando você alinha
+- **34:30.36** vocação e e e propósito né mas são
+- **34:35.28** coisas em princípio diferentes o que nós
+- **34:38.32** estamos falando aqui é sobre propósito o
+- **34:40.64** que eu tô dizendo é para criar um
+- **34:43.72** movimento você precisa ter um propósito
+- **34:46.48** lembra que tem aquele exercício na
+- **34:48.40** metodologia que é o exercício da do
+- **34:50.88** discurso ideológico a primeira coisa que
+- **34:52.76** eu preciso para criar um movimento uma
+- **34:55.36** comunidade engajada em volta de um
+- **34:57.84** discurso é o quê é um propósito porque
+- **35:02.20** eu tenho a causa que é o porquê da
+- **35:04.52** existência que é a motivação de
+- **35:07.04** existência eu tenho a luta que é a
+- **35:09.72** indignação de existência e eu tenho o
+- **35:12.36** propósito que é a finalidade da
+- **35:15.64** existência um discurso precisa de três
+- **35:18.56** coisas um Porquê Claro um problema claro
+- **35:21.96** e um propósito claro se não tiver essas
+- **35:24.40** três coisas não dá para criar movimento
+- **35:26.24** porque você não vai saber para onde a
+- **35:28.08** sua comunidade a sua comunidade não vai
+- **35:30.16** saber para onde ela tá indo portanto ela
+- **35:32.12** não vai te seguir a comunidade ela só
+- **35:35.00** vai ter a clareza de te seguir os seus
+- **35:36.92** clientes a sua tribo ela só vai ter
+- **35:38.96** clareza para te seguir se você souber
+- **35:41.28** porque você existe o que no mundo você
+- **35:43.68** tá combatendo E qual é o propósito de
+- **35:46.16** tudo isso qual é a finalidade da sua
+- **35:48.88** existência Para quê Para que as pessoas
+- **35:51.08** possam junto com você viver esse
+- **35:54.04** propósito junto com você ajudar a
+- **35:56.56** cumprir esse propósito
+- **35:58.40** propósito Vocês estão entendendo então
+- **36:01.88** propósito é uma coisa simples propósito
+- **36:04.56** é uma coisa
+- **36:05.64** simples quem que normalmente não
+- **36:08.16** desenvolve negócio Quem que normalmente
+- **36:11.12** não consegue construir Império quem que
+- **36:13.24** não passa do 1 milhão Zinho 2 milhão
+- **36:15.00** Zinho por
+- **36:17.24** ano
+- **36:19.84** percebe quem não passa de 1 2 milhõe
+- **36:23.00** zinhos por ano é quem não tem propósito
+- **36:26.76** ou seja sua empresa não serve para nada
+- **36:29.12** no mundo o único objetivo da sua empresa
+- **36:31.72** é enriquecer o seu bolso entendeu esse
+- **36:34.44** tipo de pessoa para no ponto esse tipo
+- **36:36.68** de pessoa desiste esse tipo de pessoa
+- **36:38.96** cansa esse tipo de pessoa tem Crise
+- **36:40.60** existencial porque não tem um motivo de
+- **36:42.64** existência daquele negócio como ele não
+- **36:44.60** tem um motivo de existência em pouco
+- **36:46.48** tempo ele deixa de
+- **36:49.00** existir porque o valor que ele gera
+- **36:51.28** paraa sociedade é um valor única e
+- **36:53.56** exclusivamente material ele é um valor
+- **36:56.20** pequeno ele é um valor que ele gera
+- **36:57.64** valor para uma pessoa só né aquela
+- **36:59.28** empresa que para que que ela serve para
+- **37:00.96** enriquecer a [ __ ] do dono ou
+- **37:03.36** seja entendem que uma empresa que ela só
+- **37:06.20** serve para enriquecer o dono ela tem
+- **37:08.92** data de
+- **37:10.84** validade isso é claro para vocês ou isso
+- **37:13.40** não é claro para vocês eu eu não sei eu
+- **37:15.72** sinto no fundo do meu coração que isso
+- **37:17.12** não é claro para
+- **37:18.72** vocês escreve aí para mim por favor isso
+- **37:22.48** é claro ou não é claro para vocês se uma
+- **37:25.96** das bases da liderança de movimento é a
+- **37:27.92** comunicação Você acredita que quem está
+- **37:31.08** na zona de incompetência na comunicação
+- **37:33.48** nunca vai ter nunca vai conseguir
+- **37:34.96** liderar o movimento cara é que assim que
+- **37:37.56** que
+- **37:38.28** acontece comunicação é uma habilidade
+- **37:41.24** obrigatória não d na zona de
+- **37:43.80** incompetência para comunicação ela pode
+- **37:45.92** não a sua zona de
+- **37:47.68** genialidade mas tem que tá no mínimo na
+- **37:50.24** tua excelência você tem que no mínimo
+- **37:52.84** trabalhar para ficar bom nisso e quando
+- **37:54.52** eu falo em comunicação Não tô falando em
+- **37:56.28** oratória
+- **37:58.56** eu tô falando em saber apresentar ideias
+- **38:00.96** de uma forma convincente é muito mais
+- **38:02.80** dominar técnica de retórica do que ser
+- **38:05.20** um orador perfeito só que a comunicação
+- **38:08.28** ela é natural do ser humano entendeu É
+- **38:10.16** isso que é a parada é que tem
+- **38:12.04** habilidades que não são naturais do ser
+- **38:13.96** humano tem habilidade que o ser humano
+- **38:15.52** desenvolveu comunicação é uma habilidade
+- **38:18.08** natural do ser humano bebê qual que é a
+- **38:20.68** primeira coisa que o bebê faz qual é a
+- **38:23.68** primeira coisa que o bebê faz quando ele
+- **38:25.56** nasce gente
+- **38:27.56** para saber se o bebê tá bem quem tem
+- **38:29.24** filho aí para saber se o bebê tá bem a
+- **38:32.72** primeira coisa que a gente faz com o
+- **38:34.16** bebê que ele nasce é o bebê fazer o
+- **38:36.28** quê
+- **38:37.88** chorar ou seja ele nasce
+- **38:41.28** comunicando o comunicar é algo natural
+- **38:44.40** do ser humano O problema é que vocês são
+- **38:47.48** muito tomados por uma coisa chamada medo
+- **38:50.28** do
+- **38:51.40** julgamento E é isso que te impede de se
+- **38:54.64** comunicar de se posicionar de dizer o
+- **38:57.92** que você pensa inclusive de deixar claro
+- **39:00.96** o propósito da sua
+- **39:04.48** existência o propósito da existência da
+- **39:06.84** sua
+- **39:07.84** empresa o propósito da existência do seu
+- **39:10.52** movimento por isso você não atrai as
+- **39:12.76** pessoas certas Porque como não tá claro
+- **39:14.64** fica difícil atrair as
+- **39:16.44** pessoas só que o que que é o medo do
+- **39:18.72** julgamento o medo do julgamento na
+- **39:20.84** verdade ele é um negócio que não
+- **39:22.92** existe idealistas desse Brasil me
+- **39:25.60** escutem me escut é [ __ ] né me escu aí me
+- **39:29.24** escutem ou me escute idealistas desse
+- **39:31.92** Brasil me
+- **39:33.20** escutem né me
+- **39:37.04** escutem o que acontece é o seguinte medo
+- **39:39.52** do julgamento é uma coisa que não existe
+- **39:41.04** medo do julgamento ele é o seguinte ele
+- **39:43.72** é um distúrbio de uma coisa chamada
+- **39:46.48** autoimagem que que é autoimagem é a
+- **39:49.20** maneira com que eu me enxergo no mundo o
+- **39:52.28** que é o medo do julgamento medo do
+- **39:54.08** julgamento é assim ó eu tô aqui fazendo
+- **39:55.40** a Live e eu tô preocupado com que a Vick
+- **39:58.12** que tá ali na minha frente que é a nossa
+- **39:59.44** rede comercial tá pensando sobre
+- **40:02.04** mim só que agora deixa eu fazer uma
+- **40:04.48** pergunta para você eu tenho controle
+- **40:06.52** dessa
+- **40:07.88** [ __ ] eu tenho controle do que a Vick
+- **40:10.76** pensa sobre mim não não tenho controle
+- **40:13.36** do que a Vick pensa sobre mim então para
+- **40:16.00** que que vale gastar meio neurônio com
+- **40:18.00** esta [ __ ] se eu não tenho controle do
+- **40:19.72** que ela tá pensando sobre mim eu não
+- **40:21.44** consigo ir lá na abduzi como um capeta
+- **40:25.60** entrar dentro do cérebro dela e falar
+- **40:27.32** falar olha aqui você está me vendo não
+- **40:30.16** não consigo não
+- **40:31.80** consigo que que eu consigo fazer me
+- **40:35.32** olhar na [ __ ] do espelho e entender que
+- **40:37.00** sentimento vem o que eu consigo ajustar
+- **40:39.16** é a minha autoimagem é a maneira com que
+- **40:41.88** eu me vejo então o medo do julgamento
+- **40:43.96** ele nada mais é do que o seguinte medo
+- **40:46.40** do julgamento é assim ó você tem uma
+- **40:47.88** autoimagem zoada E você tem medo que as
+- **40:50.48** pessoas percebam quanto você se sente
+- **40:52.40** inferior isso é medo do
+- **40:54.44** julgamento isso é medo do julgamento
+- **40:57.76** que tu não tem controle pelo que as
+- **40:59.24** pessoas pensam de você então meio que
+- **41:00.92** [ __ ] no final das contas né ah o que
+- **41:03.40** que as pessoas vão pensar mes irmão
+- **41:04.84** caguei porque as pessoas vão pensar tô
+- **41:07.28** pensando no quê na [ __ ] do meu
+- **41:10.44** propósito dá um grito para vocês
+- **41:12.80** acordarem entendeu nisso que eu tô
+- **41:15.56** pensando é na [ __ ] do meu propósito
+- **41:17.56** então não tô nem aí porque as pessoas
+- **41:19.28** vão pensar de mim eu tô pensando cara
+- **41:20.64** todos os dias [ __ ] o meu trabalho tá
+- **41:22.76** tornando as pessoas mais corajosas o meu
+- **41:24.80** trabalho tá tornando as pessoas mais
+- **41:26.32** convictas o meu trabalho tá tornando as
+- **41:28.40** pessoas melhores mais boas mais
+- **41:31.56** esperançosas tá trazendo mais bondade tá
+- **41:34.64** trazendo mais amor pro mundo tá trazendo
+- **41:36.88** mais resiliência tá fazendo essa [ __ ]
+- **41:38.96** dessa realidade um lugar um pouquinho
+- **41:40.48** melhor eu tô conseguindo ser útil PR as
+- **41:42.32** pessoas eu tô conseguindo acredito tô
+- **41:45.12** Então [ __ ] todo o resto é só isso que
+- **41:46.92** importa é por isso que eu tô falando
+- **41:48.28** entendeu que o propósito é o que você
+- **41:50.92** precisa se preocupar
+- **42:00.00** Beleza o propósito é o que você precisa
+- **42:03.08** se preocupar o propósito é o que você
+- **42:05.44** precisa est Claro
+- **42:07.92** escrito a função da ferramenta tal é
+- **42:12.32** fazer com que as pessoas tenham x p t o
+- **42:17.84** concretamente como é que eu mapei o
+- **42:19.64** propósito você vai listar os seus
+- **42:21.24** principais valores seus princípios
+- **42:23.48** princípio e valor para mim é a mesma
+- **42:24.96** coisa tá coisa princípio valor crença
+- **42:28.44** positiva é tudo a mesma coisa é a
+- **42:30.44** maneira com que eu enxergo a realidade a
+- **42:31.96** minha cosmovisão as coisas que eu
+- **42:33.72** valorizo que são centrais são
+- **42:36.04** principais que são inegociáveis E aí
+- **42:39.52** obviamente eu preciso ser congruente e
+- **42:41.76** eu preciso ser Impecável com a minha
+- **42:43.44** palavra então se eu falo que esses são
+- **42:46.28** os meus valores eu preciso vivê-los e eu
+- **42:48.36** preciso fazer com que as outras pessoas
+- **42:50.52** vivam então o que que eu vou fazer muito
+- **42:53.08** simples eu vou colocar o meu trabalho
+- **42:55.52** como ferramenta de fazer com que esses
+- **42:57.48** valores sejam mais vividos no mundo
+- **42:59.40** porque afinal se essas coisas são
+- **43:01.72** valorizadas por mim o que que eu quero
+- **43:03.92** eu quero que o meu arredor né Eu quero
+- **43:07.36** que tudo que há em meu a
+- **43:09.32** redor seja a presença desses valores eu
+- **43:12.20** quero que tudo que existe em volta de
+- **43:13.80** mim seja dessa forma então o que que eu
+- **43:15.80** faço eu vou lá e coloco o meu trabalho o
+- **43:18.12** meu ofício a minha Cruz em direção a
+- **43:22.44** isso e é assim que eu vejo se eu tô no
+- **43:24.96** caminho certo ou não E aí pode existir a
+- **43:27.76** possibilidade de existir um movimento e
+- **43:29.64** aí na real [ __ ] o Meo do julgamento
+- **43:31.88** [ __ ] a internet [ __ ] a [ __ ] da da
+- **43:35.24** mídia e e tudo
+- **43:37.36** entendeu E a comparação e os outros
+- **43:40.32** players e o dinheiro tudo isso é meio do
+- **43:42.40** caminho cara tudo isso é meio do caminho
+- **43:45.64** a única preocupação é eu tô cumprindo a
+- **43:47.68** finalidade do meu negócio Davi mesmo com
+- **43:50.32** você falando eu não consigo compreender
+- **43:52.92** a finalidade do meu negócio
+- **43:57.32** tu sai da [ __ ] do celular entendeu sai
+- **44:01.00** da [ __ ] do celular
+- **44:02.92** cara sai da [ __ ] do celular e medita
+- **44:07.28** mano sai da [ __ ] do celular e aprende a
+- **44:10.60** pensar para de ver a vida alheia de
+- **44:13.08** ficar escutando essas músicas
+- **44:14.52** capirotadas aí de Hollywood Vocês estão
+- **44:17.08** vendo o negócio que tá acontecendo com
+- **44:18.40** pedir e lá né Vocês estão vendo eu aviso
+- **44:21.44** isso H tempo cara a indústria da música
+- **44:24.28** ela é comprada por fundos de
+- **44:26.04** investimento que tem uma agenda de
+- **44:29.00** destruição dos valores e Virtudes do
+- **44:34.28** mundo
+- **44:38.36** entendeu a indústria da música ela é
+- **44:41.44** comprada por uma agenda tem uma
+- **44:44.88** agenda são fundos de investimento e
+- **44:47.44** grandes empresas que ninguém nunca vai
+- **44:49.72** saber quem são os acionistas porque são
+- **44:51.56** SS que tem uma agenda de destruição de
+- **44:54.88** tradições tem uma agenda de destruição
+- **44:57.52** de Cultura tem uma agenda de destruição
+- **44:59.80** da arte de destruição da beleza de
+- **45:01.80** destruição do intelecto Por que que
+- **45:03.76** vocês acham que pornografia e chat chpt
+- **45:06.08** são de graça que Davi chat chpt chat
+- **45:10.12** chpt b a
+- **45:12.52** ferramenta Mas você fica escravo dela e
+- **45:15.24** dá seus dados para eles para de aprender
+- **45:17.32** a
+- **45:18.40** pensar é uma ótima ferramenta para quem
+- **45:21.08** sabe pensar para quem não sabe pensar
+- **45:22.56** não deveria usar
+- **45:24.00** I por quê Porque você des aprende a
+- **45:26.64** pensar
+- **45:27.96** E aí você vai ser substituído quem que
+- **45:30.72** não vai ser substituído pela
+- **45:34.48** ia
+- **45:37.44** percebe que que não vai ser substituído
+- **45:40.04** pela i o que não vai ser substituído
+- **45:42.20** pela i é o que pensa ó Eduarda cela eu
+- **45:46.88** adoro concordo com tudo que você diz faz
+- **45:48.92** sentido para mim porém metade das coisas
+- **45:50.52** boas que você fala outra metade é
+- **45:51.96** palavrão não aguenta ouvir tanto
+- **45:53.28** palavrão porque você é afetada querida
+- **45:57.20** é porque você é afetada provavelmente
+- **45:59.44** assim eu vou falar isso com todo amor do
+- **46:01.08** mundo tá com todo o amor do mundo mesmo
+- **46:03.20** essas coisas que eu falo são com amor
+- **46:05.08** gente são com
+- **46:06.84** amor são Com
+- **46:08.80** Amor Se o seu incômodo é com meu
+- **46:12.36** palavrão você tá escutando esse monte de
+- **46:14.64** coisa que eu tô dizendo E o que você
+- **46:16.04** presta atenção é o
+- **46:17.92** palavrão Com todo amor do mundo mesmo to
+- **46:20.60** amor do mundo com todo tudo que eu tenho
+- **46:22.76** de coração para passar para vocês se o
+- **46:26.04** que incomoda é o
+- **46:27.56** palavrão É porque você tá vendo a [ __ ]
+- **46:30.00** do mundo com intestino cara é porque
+- **46:32.12** você é uma pessoa afetada você é uma
+- **46:33.64** pessoa
+- **46:35.28** emocional não dá para uma [ __ ] de uma
+- **46:37.56** palavra te afetar tanto cara [ __ ] de um
+- **46:39.40** palavrão [ __ ] [ __ ] filha da [ __ ] a
+- **46:41.76** palavra [ __ ] é uma linguagem é uma
+- **46:44.68** linguagem só uma linguagem é só uma
+- **46:46.08** linguagem é só uma linguagem só
+- **46:47.96** linguagem só uma junção de palavras é
+- **46:54.28** gíria entendeu assim como um gaúcho
+- **46:57.24** assim como um gaúcho ele fala masb a
+- **46:59.64** cada 5 segundos n um carioca ele fala
+- **47:03.24** [ __ ] a cada 5 segundos [ __ ] do Carioca
+- **47:07.56** é o bá do gaúcho é sério
+- **47:10.64** mesmo o gaúcho mas
+- **47:18.48** B
+- **47:21.44** né
+- **47:23.40** n o paulista é me me me me Ô meu ô meu ô
+- **47:28.20** meu ô meu se for na quebrada é tiu
+- **47:32.36** né Se for na quebrada é tiu ou tio ou
+- **47:36.00** tio ou tio e você vai se incomodar com a
+- **47:39.20** [ __ ] de um palavrão olha me ppe
+- **47:40.96** entendeu olha me ppe gente gente que se
+- **47:44.00** incomoda com palavrão ou que tem essa
+- **47:45.92** necessidade de afeto comigo vocês não
+- **47:49.00** tem que ter afeto comigo não cara Vocês
+- **47:51.44** não tem que ter afeto comigo vocês T que
+- **47:53.04** escutar o que eu tô falando fazer e ter
+- **47:54.60** resultado [ __ ] entendeu é só isso vocês
+- **47:57.72** T que
+- **47:59.16** fazer é só isso vocês tem que fazer
+- **48:01.76** escuta essa merda aplica e tem resultado
+- **48:04.28** é só isso que vocês têm que fazer sabe
+- **48:07.48** para de ser tão viciado em afetos
+- **48:09.68** humanos e tão viciado em sentimentos e e
+- **48:13.36** e em ser aceito reconhecido e amado isso
+- **48:16.08** vai acabar com a tua vida cara isso vai
+- **48:17.76** acabar com a tua vida ninguém que é
+- **48:19.48** afetado demais constrói [ __ ] nenhuma
+- **48:21.24** cara eu nunca vi um sujeito afetados
+- **48:23.84** construir [ __ ] nenhuma entendeu não
+- **48:25.64** consegue porque o mundo para assim ó é
+- **48:28.32** que
+- **48:29.08** existem camadas de maturidade né camadas
+- **48:33.20** de consciência o o o Olavo chamava isso
+- **48:37.60** de camadas da personalidade né o DOC o
+- **48:40.40** Ítalo Marcílio também né O que que é uma
+- **48:44.28** camada de maturidade é assim tem algumas
+- **48:46.60** pessoas que elas ainda vivem uma coisa
+- **48:49.32** meio mesmo sendo pessoas jovens de 20 30
+- **48:52.32** 40 anos elas vivem uma coisa meio senil
+- **48:54.84** diante da vida assim elas prec precisam
+- **48:57.32** de um afeto muito grande
+- **49:01.60** né elas precisam de um afeto muito
+- **49:04.96** grande de um abraço muito grande do
+- **49:07.76** mundo elas parecem sabe a [ __ ] de uma
+- **49:11.28** mulher de 30 anos que se sente dentro de
+- **49:13.88** um útero de uma mãe ela acha que o mundo
+- **49:15.64** é útero de uma mãe ela precisa ser
+- **49:17.92** abraçada e todo mundo tem que ser
+- **49:20.00** educado com ela e ninguém pode falar a
+- **49:22.32** [ __ ] da Verdade ela tá numa Live o
+- **49:24.96** sujeito tá na Live falando um negócio
+- **49:27.36** para ela profundo que faz ela refletir
+- **49:29.68** sobre o negócio dela e ao invés dela
+- **49:31.68** refletir sobre o negócio dela o que que
+- **49:33.24** ela faz ela se incomoda com o
+- **49:35.64** palavrão ela se incomoda com o palavrão
+- **49:38.28** e ela se incomoda com o palavrão por
+- **49:39.80** causa disso que eu tô falando porque lá
+- **49:41.52** no fundo ela não consegue olhar pro
+- **49:44.28** próprio
+- **49:45.28** coração lá no fundo os afetos do mundo
+- **49:48.44** ainda mexem muito com ela esse tipo de
+- **49:51.12** pessoa é uma pessoa que
+- **49:54.00** desiste É uma pessoa que desiste fácil é
+- **49:57.24** uma pessoa que a Primeira porrada que
+- **49:58.64** tomar desiste é a pessoa que se vitimiza
+- **50:00.96** é a pessoa que sabe que dá desculpa para
+- **50:03.52** não conseguir é a pessoa que
+- **50:06.92** reclama reclama reclama reclama é a
+- **50:10.68** pessoa que não se importa com a [ __ ] do
+- **50:12.32** resultado do
+- **50:13.88** cliente é pessoa que não gera valor pras
+- **50:17.00** pessoas é pessoa que não pensa em ser
+- **50:18.64** útil pra sociedade ela tá pensando em
+- **50:20.80** ser aceita não em ser útil só que as
+- **50:23.52** pessoas úteis não são aceitas gente me
+- **50:25.40** desculpa [ __ ] vocês são vocês tem que
+- **50:27.20** acordar para essa merda entendeu ninguém
+- **50:28.84** que foi útil foi aceito e amado ninguém
+- **50:31.44** que foi útil foi aceito e amado ou você
+- **50:33.64** é útil ou você é amado [ __ ] porque a
+- **50:35.84** sociedade não gosta de quem é útil ela
+- **50:38.44** gosta depois
+- **50:40.08** né Depois que ela sugou a [ __ ] do teu
+- **50:42.76** trabalho ela ela ela gosta Aí você fica
+- **50:45.48** famoso né o pessoal se impressionou eu
+- **50:48.00** tava lá no empreenda summit no evento da
+- **50:49.88** revista empreenda e lá eu era uma [ __ ]
+- **50:52.08** de uma celebridade né que eu tinha sido
+- **50:53.84** a última capa daquela revista tinha Liv
+- **50:56.64** livro meu vendendo lá um monte de fã meu
+- **50:58.92** no evento uns alunos cara é uma
+- **51:02.16** maravilha conhe conversar com os alunos
+- **51:04.24** almoçar com os alunos abraçar os alunos
+- **51:06.12** Eu amo meus alunos só gente boa Só gente
+- **51:08.20** legal amo meus alunos de paixão cheguei
+- **51:10.68** lá conversando com os alunos mas quem
+- **51:12.72** não era aluno me tratou meio com A
+- **51:14.12** Celebridade assim [ __ ] segurança e
+- **51:16.36** Davi Davi Davi aí fiz um pit no palco
+- **51:18.96** vendi todos os livros soldout dos livros
+- **51:22.60** né acabaram os livros ali em poucos
+- **51:24.76** minutos e aí autografo revista eu era
+- **51:27.24** capa da revista e não sei o que Davi
+- **51:28.76** Ribas Davi Ribas Davi Ribas né E aí cara
+- **51:32.12** me perguntaram num
+- **51:34.12** podcast Me perguntaram num podcast assim
+- **51:36.96** e Davi como você lida com toda essa fama
+- **51:40.00** e todo esse sucesso eu respondi cara é
+- **51:42.72** divertido mas não tô nem aí para essa
+- **51:44.24** merda entendeu que essa é a realidade é
+- **51:46.00** maneiro é maneiro é legal é legal mas
+- **51:48.56** não é por causa disso entendeu você
+- **51:50.88** quando você começou você imaginou que
+- **51:52.68** você ia ter tanto sucesso eu falei
+- **51:54.36** imaginei É óbvio que eu imaginei porque
+- **51:57.56** o objetivo da minha existência é outro
+- **52:00.00** entendeu é maneiro é maneiro mas não é
+- **52:02.32** aí que tá a coisa entendeu é
+- **52:05.40** maneirinho é maneirinho é maneirinho é
+- **52:08.16** divertidinho é show de bolinha sabe é
+- **52:11.12** legal é legal reconhecimento é sempre
+- **52:13.20** legal não vamos mentir reconhecimento é
+- **52:15.92** sempre legal plateia lotada é sempre
+- **52:17.96** legal gente vindo dizer que adora o seu
+- **52:20.52** trabalho gente vindo dizer que ama o teu
+- **52:23.32** livro gente vindo dizer que leu tua
+- **52:25.28** revista que assistiu uma live que
+- **52:26.80** comprou teu curso cara é maravilhoso é
+- **52:28.64** maneiro mas não é por causa disso
+- **52:30.08** entendeu então um negócio que tá show
+- **52:33.00** legal maneiro não mas [ __ ] né
+- **52:38.20** perguntaram como você lida com com esse
+- **52:40.28** com todo esse sucesso isso te
+- **52:42.08** impressiona eu falei não normal
+- **52:44.48** [ __ ] normal é o pós de todo mundo que é
+- **52:47.88** útil pra sociedade né todo mundo que é
+- **52:50.68** útil pra sociedade uma hora é
+- **52:52.16** reconhecido por isso alguns não são e
+- **52:53.92** não foram mas outros são com a internet
+- **52:56.56** pessoas acabam sendo só
+- **52:59.08** que só que o foco é ser útil entendeu o
+- **53:02.96** reconhecimento ele é uma consequência
+- **53:05.16** normal então tem gente que tá buscando
+- **53:07.60** mais reconhecimento mais amor humano e
+- **53:09.96** mais sabe por favor me vejam e por favor
+- **53:12.64** me aceitem por favor vai vai ai me
+- **53:14.84** abracem e me deem
+- **53:16.72** carinho e não pensando em [ __ ] eu vou
+- **53:19.88** criar um negócio concreto Eu Vou liderar
+- **53:22.68** a minha empresa Eu Vou liderar a minha
+- **53:24.12** família eu vou liderar os meus
+- **53:25.40** colaboradores eu vou Lider na minha
+- **53:26.88** comunidade eu vou construir um um
+- **53:29.04** movimento realmente verdadeiro que
+- **53:31.68** coloque propósito que tenha motivação de
+- **53:34.16** existência verdadeira que de fato sirva
+- **53:36.76** para manifestar naquela tribo que me
+- **53:38.56** segue um conjunto específico de valores
+- **53:40.84** para fazer essas pessoas serem melhores
+- **53:42.64** de alguma forma para fazer elas terem
+- **53:44.16** mais resultado para fazer elas
+- **53:45.76** melhorarem a vida delas e que é essa
+- **53:47.20** [ __ ] dessa ferramenta essa [ __ ] desse
+- **53:48.96** conhecimento que eu desenvolvi que eu
+- **53:50.64** estudei e esse suor que eu tive para
+- **53:52.60** construir patrimônio tudo isso sirva de
+- **53:54.64** fato para alguma coisa [ __ ] é o básico
+- **53:59.52** entendeu o nome disso é
+- **54:02.76** maturidade quando chega o livro tá
+- **54:05.88** chegando a gente tá mandando tá indo aí
+- **54:08.84** é que é livro para [ __ ] né cara que
+- **54:11.80** aconteceu ali ô ô Lucas vou vou abrir
+- **54:13.88** bastidor aqui com vocês o que aconteceu
+- **54:15.92** ali com o envio do livro de presente pra
+- **54:18.96** galera do ato final foi o seguinte cara
+- **54:21.80** é vendeu mais do que a gente imaginava
+- **54:24.48** entendeu muito mais a gente tá tava
+- **54:26.60** esperando 10% de conversão daquela Live
+- **54:28.52** eu fiz 40 então foi quatro vezes a
+- **54:30.56** demanda que a gente esperava pra gente
+- **54:32.96** foi de boa só que a [ __ ] da
+- **54:34.76** transportadora surtou né então assim a a
+- **54:37.92** gente deu uma certa
+- **54:39.72** over oversized na na na Como é que é o
+- **54:44.80** nome
+- **54:46.76** na na operação da transportadora né E aí
+- **54:50.12** eles atrasaram um pouquinho para enviar
+- **54:51.84** pra galera entendeu mas tá sendo enviado
+- **54:54.04** aí um monte de gente não mandou o
+- **54:55.40** endereço a gente foi a trás mas tá sendo
+- **54:57.56** enviado chegar vai questão é quando aí
+- **55:00.04** quando depende só de onde você mora tem
+- **55:02.00** uma galera que já tá recebendo
+- **55:05.04** né Vocês estão entendendo galera então
+- **55:07.60** assim cara sabe [ __ ] o palavrão Gente
+- **55:09.80** pelo amor de Deus
+- **55:11.68** sabe sabe para parem parem parem cresçam
+- **55:16.32** cresçam cresçam vocês são empresários
+- **55:18.84** [ __ ] que eu mais vejo é gente com
+- **55:20.96** potencial [ __ ] gente com a baita do
+- **55:23.68** produto e baita do conhecimento e bom
+- **55:26.40** para caramba um monte de especialista
+- **55:28.72** bom para caramba competente que gera
+- **55:31.00** resultado PR os clientes e se preocupa
+- **55:32.96** em gerar valor de verdade mas que cai
+- **55:35.68** nessas
+- **55:36.76** armadilhas não caiam nessas armadilhas
+- **55:39.84** não caiam nessas armadilhas afetivas é
+- **55:43.16** tudo ilusão é tudo ilusão e é uma ilusão
+- **55:46.64** Projetada mediaticamente mesmo já falei
+- **55:49.04** tem uma agenda da indústria da música da
+- **55:53.32** pornografia das inteligências
+- **55:55.32** artificiais da própria mídia do próprio
+- **55:57.72** digital que é feito para te deixar
+- **56:00.40** afetivo sabe viciar em açúcar vivendo a
+- **56:05.00** vida com
+- **56:06.08** intestino porque isso te faz ser mais
+- **56:08.36** facilmente manipulável e você perde essa
+- **56:10.60** possibilidade que você tem que é a da
+- **56:12.56** liderança
+- **56:13.88** entendeu porque a liderança ela
+- **56:16.20** necessita de um alto nível de
+- **56:17.72** desenvolvimento pessoal Acabou acabou
+- **56:21.08** liderança é para os desenvolvidos
+- **56:23.80** pessoalmente não existe liderança sem
+- **56:25.64** aut envolvimento Por que que o digital
+- **56:27.80** para mim é moile É porque no offline eu
+- **56:29.40** faço DV de casa [ __ ] eu vivo de verdade
+- **56:31.36** esse negócio que eu tô falando para
+- **56:32.56** vocês não é coisa que eu li num livro
+- **56:34.72** não é coisa que eu li num livro né mas
+- **56:36.92** falando em ler num livro eu
+- **56:38.96** quero indico esse livro aqui para todos
+- **56:41.36** vocês tá não é um livro fácil não essas
+- **56:44.52** porras desses livrinhos bestseller de
+- **56:46.80** autoajuda aí que vocês estão acostumado
+- **56:48.44** a comprar não todos vocês eu sei que tem
+- **56:50.84** vários de vocês aqui que realmente
+- **56:52.32** estudam vários de vocês aqui que
+- **56:53.72** realmente se dedicam mas assim não é
+- **56:56.80** esses livr bosta tá livro você tem que
+- **56:59.40** pensar Você tem que saber pensar né Você
+- **57:03.04** tem que sair dessa [ __ ] desse celular e
+- **57:05.08** passar tempo meditando de verdade sobre
+- **57:07.24** a finalidade do seu negócio Então olha
+- **57:09.36** só assim falou zaratustra do Frederick
+- **57:13.08** niet tá e tem uma passagem tem uma
+- **57:17.68** passagem que ele fala assim ó ele fala
+- **57:21.72** assim
+- **57:23.16** ó
+- **57:25.16** atenção meu
+- **57:27.12** irmão se tens uma
+- **57:30.00** virtude e essa virtude é tua Então não é
+- **57:34.88** não a tens em comum com
+- **57:39.52** ninguém certamente queres chamá-la pelo
+- **57:42.76** nome e
+- **57:44.52** afaga queres puxá-las
+- **57:55.12** puxar-me em comum com o povo e te
+- **57:59.76** tornaste povo e rebanho com tua
+- **58:05.32** virtude melhor
+- **58:07.24** Faria melhor Farias se dissesses é
+- **58:11.60** inefável e inominado aquilo que causa
+- **58:16.04** torturas e doçuras à minha alma e que
+- **58:20.20** ainda é a fome de minhas
+- **58:23.52** entranhas que tua virtude
+- **58:27.00** seja demasiado
+- **58:30.12** elevada para a fiabilidade dos nomes e
+- **58:34.44** se precisar e se precisares falar
+- **58:37.92** dela não te envergonhe se
+- **58:43.80** gaguejar vou repetir vou
+- **58:47.64** repetir meu irmão se tens uma virtude e
+- **58:52.72** essa virtude é tua então não em comum
+- **58:56.60** com
+- **58:59.00** ninguém certamente querem chamá-la pelo
+- **59:03.12** nome e
+- **59:05.96** afaga queres puxar lhe a orelha e passar
+- **59:10.68** o tempo com ela e olha só agora tem seu
+- **59:15.20** nome em comum com o povo e te tornaste
+- **59:18.24** povo e rebanho com tua
+- **59:20.64** virtude melhor faria se
+- **59:23.92** dissesses é inefável
+- **59:26.76** inominado aquilo que causa torturas e
+- **59:29.44** doçuras à minha alma e que ainda é a
+- **59:33.40** fome das minhas
+- **59:35.52** entranhas que tua virtude seja demasiado
+- **59:39.56** elevada para a fiabilidade dos nomes e
+- **59:42.84** se precisares falar dela não te
+- **59:45.00** envergonhe se gaguejar e vocês meditem
+- **59:49.12** sobre isso que vocês meditem sobre isso
+- **59:52.68** que vocês meditem sobre isso de verdade
+- **59:57.32** não vou explicar não tá
+- **59:59.64** bom hoje eu vou fazer um bem para vocês
+- **01:00:02.76** Leiam a [ __ ] do livro assim falou
+- **01:00:04.80** zaratustra tá do niet um baita livro
+- **01:00:07.72** filosófico próprio niet diz que é uma
+- **01:00:10.88** das melhores obras dele talvez a melhor
+- **01:00:14.40** e
+- **01:00:16.64** agora pensem pensem pensem pensem agora
+- **01:00:20.84** é isso aí agora você vai assistir essa
+- **01:00:23.04** Live você vai reassistir essa Live se
+- **01:00:25.48** você não entendeu Você vai reassistir
+- **01:00:27.16** essa Live várias vezes não pega a [ __ ]
+- **01:00:29.68** do chat GPT vai pensar vai pensar vai
+- **01:00:32.60** meditar sobre o que eu falei vai meditar
+- **01:00:35.76** sobre o que eu falei aqui é importante
+- **01:00:37.64** que vocês aprendam a pensar senão vocês
+- **01:00:39.80** não vão conseguir diferenciar vocês não
+- **01:00:41.88** vão conseguir se destacar quem não pensa
+- **01:00:44.32** não se destaca quem não pensa Vai ser
+- **01:00:46.28** mais um E aí você vai continuar perdendo
+- **01:00:48.28** para concorrentes piores do que você
+- **01:00:50.16** você vai continuar não sendo visto por
+- **01:00:52.12** pessoas que deveriam estar esperando
+- **01:00:53.72** pela tua mensagem tem gente agora gente
+- **01:00:56.56** esperando pelo conteúdo de vocês pelo
+- **01:00:58.52** pior conteúdo de vocês tem gente agora
+- **01:01:00.92** que adoraria pagar uma grana pelo pior
+- **01:01:03.20** produto de vocês mas para isso vocês T
+- **01:01:05.56** que ter propósito
+- **01:01:08.48** verdadeiro vocês tem que ter propósito
+- **01:01:12.60** verdadeiro tem que ter virtude
+- **01:01:14.64** verdadeira tem que fazer o dever de casa
+- **01:01:16.56** no
+- **01:01:17.68** offline senão não vai senão não vai não
+- **01:01:20.64** vai
+- **01:01:21.48** funcionar se a tua vida ela é toda
+- **01:01:23.76** digitalizada não vai funcionar você você
+- **01:01:26.12** precisa fazer o dever de casa do offline
+- **01:01:27.92** para que o online seja uma
+- **01:01:29.88** expansão aí você só expande a semente
+- **01:01:32.76** que já brotou e aí você
+- **01:01:35.44** explode Então o que eu quero que vocês
+- **01:01:37.92** saiam da Live daqui tendo hoje
+- **01:01:40.20** propósito meditem sobre essa frase e
+- **01:01:43.08** meditem sobre a
+- **01:01:44.56** finalidade da empresa de vocês o
+- **01:01:47.36** propósito é uma coisa concreta que é
+- **01:01:50.60** alcançada e que se eu fizer a ferramenta
+- **01:01:53.60** manifestar no mundo os valores eu estou
+- **01:01:55.28** cumprindo meu propósito E esse deve ser
+- **01:01:57.64** o motivo de
+- **01:01:59.60** existência essa deve ser a finalidade
+- **01:02:01.96** não o motivo mas a finalidade de
+- **01:02:04.56** existência essa tem que ser para onde a
+- **01:02:06.96** gente tá indo tem que ser o que a gente
+- **01:02:08.32** quer concretizar tem que ser a o caminho
+- **01:02:11.48** que a sua comunidade vai seguir junto
+- **01:02:13.36** com
+- **01:02:15.04** você
+- **01:02:16.88** ok
+- **01:02:19.64** Ok segunda-feira estamos junto de novo
+- **01:02:22.88** em mais uma live obviamente ao vivo e
+- **01:02:25.28** mais uma live obviamente diária aqui
+- **01:02:28.28** através do YouTube fechou Pois eu vou
+- **01:02:31.64** pegar lá e a gente no nosso canal
+- **01:02:33.60** fechado do Instagram discute o tema da
+- **01:02:36.76** segunda-feira contem comigo e lembrem de
+- **01:02:40.32** uma coisa muito simples cara lembrem de
+- **01:02:43.20** uma coisa muito simples quanto mais
+- **01:02:45.20** vocês se integrarem aos valores de vocês
+- **01:02:47.96** e quanto mais vocês colocarem a visão de
+- **01:02:50.36** mundo de vocês como motivo real de
+- **01:02:54.00** existência e finalidade real de
+- **01:02:56.24** existência do negócio de vocês mais
+- **01:02:58.52** vocês explodem porque Vocês conseguem
+- **01:03:01.00** construir nesse negócio uma motivação e
+- **01:03:04.08** uma finalidade imaterial e é essa
+- **01:03:06.76** finalidade imaterial que vai ser
+- **01:03:08.24** comprada pela tua comunidade tua
+- **01:03:10.16** comunidade não compra finalidade
+- **01:03:11.84** material um líder de movimento ele nunca
+- **01:03:14.08** vai conseguir liderar um movimento se o
+- **01:03:16.00** único motivo pro movimento existir é
+- **01:03:18.00** botar dinheiro no bolso do líder que a
+- **01:03:19.80** comunidade se sente
+- **01:03:21.92** usada a comunidade se sente usada e você
+- **01:03:25.28** vai est de de fato usando essas pessoas
+- **01:03:26.80** você não vai estar liderando elas porque
+- **01:03:28.52** liderar é guiar e
+- **01:03:30.92** desenvolver liderar é tirá-las de um
+- **01:03:33.84** problema é guiá-las para um propósito
+- **01:03:37.52** desenvolver nelas
+- **01:03:40.80** valores e ajudar a resolver uma
+- **01:03:43.44** indignação que há no mundo um problema
+- **01:03:45.08** que há no
+- **01:03:47.08** mundo é isso que para isso que serve um
+- **01:03:50.08** movimento e É Para Isso serve uma
+- **01:03:53.72** empresa só que para isso Vocês precisam
+- **01:03:57.24** clareal de vocês
+- **01:04:00.40** beleza nos vemos
+- **01:04:02.92** na segunda-feira tchau tchau para vocês
+- **01:04:06.84** beijo avante
+<!-- TRANSCRIPT-END -->

@@ -1,0 +1,1300 @@
+[
+  {
+    "source_id": "4enmJpzDezI",
+    "title": "COMO CRIAR UM MOVIMENTO E DOUTRINAR UMA TRIBO",
+    "url": "https://www.youtube.com/watch?v=4enmJpzDezI",
+    "channel": "Davi Ribas",
+    "upload_date": "20220810",
+    "reading_mode": {
+      "type": "thematic_segments",
+      "selection_rule": "segment.start in [start,end)",
+      "windows_seconds": [
+        [
+          300,
+          540
+        ],
+        [
+          610,
+          930
+        ],
+        [
+          995,
+          1460
+        ],
+        [
+          2300,
+          2430
+        ],
+        [
+          2610,
+          2760
+        ],
+        [
+          2880,
+          3140
+        ]
+      ],
+      "segments_read": 653,
+      "available_segments": 1485
+    },
+    "summary": "Explica o movimento por ideal, liderança, inimigo e comunidade. Relaciona pertencimento e identificação à formação da tribo; recomenda apresentar crenças antes do conteúdo. A exposição de 2022 contém um desdobramento próprio da organização comunitária.",
+    "concepts": [
+      "grande ideal",
+      "líder forte",
+      "inimigo comum",
+      "comunidade",
+      "identificação"
+    ],
+    "timestamps": [
+      {
+        "label": "Quatro pilares",
+        "start_seconds": 639.36,
+        "url": "https://www.youtube.com/watch?v=4enmJpzDezI&t=639"
+      },
+      {
+        "label": "Componentes comunitários",
+        "start_seconds": 2374.44,
+        "url": "https://www.youtube.com/watch?v=4enmJpzDezI&t=2374"
+      },
+      {
+        "label": "Crença e conteúdo",
+        "start_seconds": 2630.7,
+        "url": "https://www.youtube.com/watch?v=4enmJpzDezI&t=2630"
+      },
+      {
+        "label": "Cliente ideal",
+        "start_seconds": 2953.8,
+        "url": "https://www.youtube.com/watch?v=4enmJpzDezI&t=2953"
+      }
+    ],
+    "confidence": {
+      "documented_concepts": "alta",
+      "transcription_accuracy": "media_sem_revisao_humana",
+      "empirical_claims": "nao_validados"
+    },
+    "provenance": {
+      "method": "native_youtube_captions_json3",
+      "human_review": "not_completed",
+      "speaker_identification": "not_diarized",
+      "source_file_sha256": "7ff5af229caf2744ea9aaeb201d12e93eeabd20629e1dbdcca23f9642dd8acc3"
+    },
+    "publication_date": "2022-08-10"
+  },
+  {
+    "source_id": "mwVbNDa-FhI",
+    "title": "O SEGREDO PARA ESCALAR SEU NEGÓCIO DIGITAL (Masterclass Secreta)",
+    "url": "https://www.youtube.com/watch?v=mwVbNDa-FhI",
+    "channel": "Davi Ribas",
+    "upload_date": "20231128",
+    "reading_mode": {
+      "type": "thematic_segments",
+      "selection_rule": "segment.start in [start,end)",
+      "windows_seconds": [
+        [
+          530,
+          830
+        ],
+        [
+          1400,
+          2160
+        ],
+        [
+          2500,
+          2690
+        ],
+        [
+          2770,
+          2910
+        ]
+      ],
+      "segments_read": 580,
+      "available_segments": 2038
+    },
+    "summary": "Organiza marketing ideológico em movimento, ecossistema de produtos e funis de doutrinação. Distingue ecossistema de uma escada isolada e apresenta CNP como sequência de comunicação.",
+    "concepts": [
+      "criação de movimento",
+      "ecossistema de produtos",
+      "funis de doutrinação",
+      "CNP",
+      "MRD",
+      "visão de mundo"
+    ],
+    "timestamps": [
+      {
+        "label": "Três frentes",
+        "start_seconds": 731.24,
+        "url": "https://www.youtube.com/watch?v=mwVbNDa-FhI&t=731"
+      },
+      {
+        "label": "Visão de mundo",
+        "start_seconds": 1401.6,
+        "url": "https://www.youtube.com/watch?v=mwVbNDa-FhI&t=1401"
+      },
+      {
+        "label": "Ecossistema",
+        "start_seconds": 1617.96,
+        "url": "https://www.youtube.com/watch?v=mwVbNDa-FhI&t=1617"
+      },
+      {
+        "label": "Função do CNP",
+        "start_seconds": 1938.24,
+        "url": "https://www.youtube.com/watch?v=mwVbNDa-FhI&t=1938"
+      },
+      {
+        "label": "Contagem não detalhada",
+        "start_seconds": 2613.72,
+        "url": "https://www.youtube.com/watch?v=mwVbNDa-FhI&t=2613"
+      }
+    ],
+    "confidence": {
+      "documented_concepts": "alta",
+      "transcription_accuracy": "media_sem_revisao_humana",
+      "empirical_claims": "nao_validados"
+    },
+    "provenance": {
+      "method": "native_youtube_captions_json3",
+      "human_review": "not_completed",
+      "speaker_identification": "not_diarized",
+      "source_file_sha256": "c8e8e4b22d444276480269cf8200190187c3a6612953ccbb409d737df3f6a623"
+    },
+    "publication_date": "2023-11-28"
+  },
+  {
+    "source_id": "dPdZBBFWnKo",
+    "title": "ARQUÉTIPOS PELA ÓTICA DO MARKETING IDEOLÓGICO | Aula Avançada",
+    "url": "https://www.youtube.com/watch?v=dPdZBBFWnKo",
+    "channel": "Davi Ribas",
+    "upload_date": "20240131",
+    "reading_mode": {
+      "type": "entire_available_captions",
+      "selection_rule": "segment.start in [start,end)",
+      "windows_seconds": [
+        [
+          0,
+          1407.001
+        ]
+      ],
+      "segments_read": 603,
+      "available_segments": 603
+    },
+    "summary": "Apresenta arquétipos como ferramenta subordinada ao posicionamento do líder. Distingue personalidade, propósito e energia, defendendo expressão intencional da identidade em vez de personagem fabricado. Insere crenças e atmosfera simbólica na composição do posicionamento.",
+    "concepts": [
+      "personalidade",
+      "propósito",
+      "energia",
+      "crenças",
+      "atmosfera simbólica"
+    ],
+    "timestamps": [
+      {
+        "label": "Grupos arquetípicos",
+        "start_seconds": 481.039,
+        "url": "https://www.youtube.com/watch?v=dPdZBBFWnKo&t=481"
+      },
+      {
+        "label": "Fixo e mutável",
+        "start_seconds": 739.44,
+        "url": "https://www.youtube.com/watch?v=dPdZBBFWnKo&t=739"
+      },
+      {
+        "label": "Precedência das crenças",
+        "start_seconds": 1283.679,
+        "url": "https://www.youtube.com/watch?v=dPdZBBFWnKo&t=1283"
+      }
+    ],
+    "confidence": {
+      "documented_concepts": "alta",
+      "transcription_accuracy": "media_sem_revisao_humana",
+      "empirical_claims": "nao_validados"
+    },
+    "provenance": {
+      "method": "native_youtube_captions_json3",
+      "human_review": "not_completed",
+      "speaker_identification": "not_diarized",
+      "source_file_sha256": "0802feb0965a61b44d201954b40884269e20870fc5bae51bca594d6b9ea620b3"
+    },
+    "publication_date": "2024-01-31"
+  },
+  {
+    "source_id": "ZxkcivZPQZk",
+    "title": "É ASSIM QUE A APPLE E A IGREJA CATÓLICA FAZEM SEUS FIÉIS PASSAREM O CARTÃO: O MÉTODO DAS RELIGIÕES",
+    "url": "https://www.youtube.com/watch?v=ZxkcivZPQZk",
+    "channel": "Davi Ribas",
+    "upload_date": "20240528",
+    "reading_mode": {
+      "type": "entire_available_captions",
+      "selection_rule": "segment.start in [start,end)",
+      "windows_seconds": [
+        [
+          0,
+          865.001
+        ]
+      ],
+      "segments_read": 426,
+      "available_segments": 426
+    },
+    "summary": "Compara marcas e religiões para explicar pertencimento e fidelidade. Apresenta níveis de discurso e valor, quatro componentes de movimento e a organização comunitária em mito, rito e doutrina. Os exemplos são analogias do autor.",
+    "concepts": [
+      "sofisticação do discurso",
+      "valor identitário",
+      "grande ideal",
+      "MRD"
+    ],
+    "timestamps": [
+      {
+        "label": "Níveis de discurso",
+        "start_seconds": 212.44,
+        "url": "https://www.youtube.com/watch?v=ZxkcivZPQZk&t=212"
+      },
+      {
+        "label": "Valor intrínseco",
+        "start_seconds": 370.08,
+        "url": "https://www.youtube.com/watch?v=ZxkcivZPQZk&t=370"
+      },
+      {
+        "label": "Movimento e MRD",
+        "start_seconds": 480.48,
+        "url": "https://www.youtube.com/watch?v=ZxkcivZPQZk&t=480"
+      },
+      {
+        "label": "Progressão organizacional",
+        "start_seconds": 745.28,
+        "url": "https://www.youtube.com/watch?v=ZxkcivZPQZk&t=745"
+      }
+    ],
+    "confidence": {
+      "documented_concepts": "alta",
+      "transcription_accuracy": "media_sem_revisao_humana",
+      "empirical_claims": "nao_validados"
+    },
+    "provenance": {
+      "method": "native_youtube_captions_json3",
+      "human_review": "not_completed",
+      "speaker_identification": "not_diarized",
+      "source_file_sha256": "74aad5adca389330436f781049651fd57e9d5212e6aab4b64ab8f6b6131e2914"
+    },
+    "publication_date": "2024-05-28"
+  },
+  {
+    "source_id": "Wqxd7vk3eHc",
+    "title": "COMO VIRALIZAR EM 2024 (revelei meus bastidores!)",
+    "url": "https://www.youtube.com/watch?v=Wqxd7vk3eHc",
+    "channel": "Davi Ribas",
+    "upload_date": "20240119",
+    "reading_mode": {
+      "type": "entire_available_captions",
+      "selection_rule": "segment.start in [start,end)",
+      "windows_seconds": [
+        [
+          0,
+          1358.001
+        ]
+      ],
+      "segments_read": 615,
+      "available_segments": 615
+    },
+    "summary": "Distingue alcance qualificado de visualizações isoladas. Apresenta cinco recursos de abertura para captação e separa essa função da conversão. Sugere gerar temas a partir de crenças sobre o mundo e o mercado, sem comprovar garantia de viralização.",
+    "concepts": [
+      "captação",
+      "conversão",
+      "contágio social",
+      "crenças de mundo",
+      "crenças de mercado"
+    ],
+    "timestamps": [
+      {
+        "label": "Cinco recursos",
+        "start_seconds": 275.72,
+        "url": "https://www.youtube.com/watch?v=Wqxd7vk3eHc&t=275"
+      },
+      {
+        "label": "Captação e conversão",
+        "start_seconds": 1087.08,
+        "url": "https://www.youtube.com/watch?v=Wqxd7vk3eHc&t=1087"
+      },
+      {
+        "label": "Mundo e mercado",
+        "start_seconds": 1127.559,
+        "url": "https://www.youtube.com/watch?v=Wqxd7vk3eHc&t=1127"
+      }
+    ],
+    "confidence": {
+      "documented_concepts": "alta",
+      "transcription_accuracy": "media_sem_revisao_humana",
+      "empirical_claims": "nao_validados"
+    },
+    "provenance": {
+      "method": "native_youtube_captions_json3",
+      "human_review": "not_completed",
+      "speaker_identification": "not_diarized",
+      "source_file_sha256": "170da2339d4dfc65e408d4af8ca9294b7893e2c7d90ef41af01bd55ffa9cd77c"
+    },
+    "publication_date": "2024-01-19"
+  },
+  {
+    "source_id": "TdznIiSEq1w",
+    "title": "Cancelamento Estratégico: como transformar seus haters em vendas",
+    "url": "https://www.youtube.com/watch?v=TdznIiSEq1w",
+    "channel": "Davi Ribas",
+    "upload_date": "20240126",
+    "reading_mode": {
+      "type": "entire_available_captions",
+      "selection_rule": "segment.start in [start,end)",
+      "windows_seconds": [
+        [
+          0,
+          792.001
+        ]
+      ],
+      "segments_read": 345,
+      "available_segments": 345
+    },
+    "summary": "Define descrentes como opositores à ideologia do movimento e apresenta cancelamento estratégico como difusão por oposição. Defende identidade e valores antes da definição de público e produtos; não dispensa pesquisa posterior da comunidade.",
+    "concepts": [
+      "descrentes",
+      "cancelamento estratégico",
+      "ideologia de marca",
+      "identidade"
+    ],
+    "timestamps": [
+      {
+        "label": "Descrentes",
+        "start_seconds": 196.64,
+        "url": "https://www.youtube.com/watch?v=TdznIiSEq1w&t=196"
+      },
+      {
+        "label": "Identidade primeiro",
+        "start_seconds": 264.52,
+        "url": "https://www.youtube.com/watch?v=TdznIiSEq1w&t=264"
+      },
+      {
+        "label": "Sequência de posicionamento",
+        "start_seconds": 538.92,
+        "url": "https://www.youtube.com/watch?v=TdznIiSEq1w&t=538"
+      }
+    ],
+    "confidence": {
+      "documented_concepts": "alta",
+      "transcription_accuracy": "media_sem_revisao_humana",
+      "empirical_claims": "nao_validados"
+    },
+    "provenance": {
+      "method": "native_youtube_captions_json3",
+      "human_review": "not_completed",
+      "speaker_identification": "not_diarized",
+      "source_file_sha256": "ef3f562a186a4b1f2177c982dc93d4c04f51a9d239899e61684fe32fbabe5cf5"
+    },
+    "publication_date": "2024-01-26"
+  },
+  {
+    "source_id": "fltvaSReQEI",
+    "title": "Será o fim do marketing digital? (Davi Ribas)",
+    "url": "https://www.youtube.com/watch?v=fltvaSReQEI",
+    "publication_date": "2022-08-15",
+    "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+    "reading_ranges_seconds": [
+      [
+        350,
+        415
+      ],
+      [
+        1555,
+        1750
+      ],
+      [
+        3350,
+        3730
+      ]
+    ],
+    "summary": "Apresenta movimento como alternativa centrada em pertencimento, retenção e continuidade. Organiza o trabalho em alicerce, doutrinação e escala; o alicerce reúne ideal, líder, inimigo e identidade comunitária. Histórias, linguagem e rituais aparecem como mecanismos de coesão.",
+    "concepts": [
+      "alicerce",
+      "doutrinação",
+      "escala",
+      "pertencimento"
+    ],
+    "timestamps": [
+      {
+        "seconds": 3422.2,
+        "label": "três etapas"
+      },
+      {
+        "seconds": 3440.98,
+        "label": "componentes do alicerce"
+      },
+      {
+        "seconds": 3532.849,
+        "label": "história e coesão"
+      }
+    ],
+    "confidence": {
+      "content": "média: erros de legenda; conceitos recorrentes corroborados em outras fontes",
+      "human_review": false
+    },
+    "speaker_attribution": "Sem diarização. Resposta metodológica provavelmente de Davi pelo contexto; intervenções dos apresentadores permanecem sem atribuição individual."
+  },
+  {
+    "source_id": "EPkIG3ZdD_Y",
+    "title": "Ele Gerou Mais De R$50 Milhões Com O Marketing Ideológico | Davi Ribas - Kiwicast #200",
+    "url": "https://www.youtube.com/watch?v=EPkIG3ZdD_Y",
+    "publication_date": "2023-10-10",
+    "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+    "reading_ranges_seconds": [
+      [
+        445,
+        1020
+      ],
+      [
+        2055,
+        2210
+      ]
+    ],
+    "summary": "Define marketing ideológico como comunicação de uma visão de mundo anterior à venda. Distingue empresa, marca, tribo e movimento; explica MRD como histórias, práticas e regras. Descreve CNP, crença, narrativa e promessa, usando sua própria aquisição de clientes como relato.",
+    "concepts": [
+      "marketing ideológico",
+      "MRD",
+      "CNP",
+      "quatro níveis"
+    ],
+    "timestamps": [
+      {
+        "seconds": 476.4,
+        "label": "definição"
+      },
+      {
+        "seconds": 897.36,
+        "label": "MRD"
+      },
+      {
+        "seconds": 2097.64,
+        "label": "CNP"
+      }
+    ],
+    "confidence": {
+      "content": "média-alta para as definições textuais; resultados comerciais não verificados",
+      "human_review": false
+    },
+    "speaker_attribution": "Sem diarização. Perguntas dirigidas a Davi e respostas subsequentes permitem atribuição contextual; elogios e reformulações dos hosts não foram incorporados como fala dele."
+  },
+  {
+    "source_id": "w9ZcuLWTVSM",
+    "title": "Ads Cast #24 - Davi Ribas (Criação de movimentos)",
+    "url": "https://www.youtube.com/watch?v=w9ZcuLWTVSM",
+    "publication_date": "2024-05-02",
+    "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+    "reading_ranges_seconds": [
+      [
+        720,
+        1075
+      ]
+    ],
+    "summary": "Contrasta comunicação utilitária, aspiracional e identitária até a causa que mobiliza uma comunidade. Explicita sete elementos: ideal, líder, inimigo, comunidade e MRD. Exemplos de marcas e religiões ilustram sua interpretação; benefícios de conversão são alegações do entrevistado.",
+    "concepts": [
+      "sete elementos",
+      "causa",
+      "comunicação identitária",
+      "MRD"
+    ],
+    "timestamps": [
+      {
+        "seconds": 732.519,
+        "label": "quatro níveis"
+      },
+      {
+        "seconds": 953.839,
+        "label": "sete elementos"
+      },
+      {
+        "seconds": 1011.199,
+        "label": "doutrina"
+      }
+    ],
+    "confidence": {
+      "content": "média: legenda e alternância de vozes não revisadas",
+      "human_review": false
+    },
+    "speaker_attribution": "Sem diarização. Exposição metodológica provavelmente de Davi; exemplos e concordâncias em sequência têm alternância de locutores incerta."
+  },
+  {
+    "source_id": "xABBcZGLEcw",
+    "title": "A 4ª Onda do Marketing Digital: Movimento!–Especialista: Davi Ribas",
+    "url": "https://www.youtube.com/watch?v=xABBcZGLEcw",
+    "publication_date": "2024-11-30",
+    "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+    "reading_ranges_seconds": [
+      [
+        530,
+        1015
+      ],
+      [
+        1220,
+        1350
+      ],
+      [
+        2230,
+        2350
+      ]
+    ],
+    "summary": "Propõe quatro ondas do digital brasileiro: lançamentos, perpétuo, high ticket e comunidades/movimentos. Nomeia comunicação utilitária, emocional, identitária e ideológica. Defende conteúdo orientado a desejo e mudança de crenças. A periodização e os efeitos comerciais são sua tese.",
+    "concepts": [
+      "quatro ondas",
+      "níveis de comunicação",
+      "crenças",
+      "desejo"
+    ],
+    "timestamps": [
+      {
+        "seconds": 531.959,
+        "label": "ondas do digital"
+      },
+      {
+        "seconds": 1237.559,
+        "label": "níveis de comunicação"
+      },
+      {
+        "seconds": 2268.319,
+        "label": "mudança de crenças"
+      }
+    ],
+    "confidence": {
+      "content": "média-alta para a taxonomia textual; história econômica não verificada",
+      "human_review": false
+    },
+    "speaker_attribution": "Sem diarização. Respostas longas contextualizadas como exposição de Davi; comentários breves do entrevistador não foram atribuídos individualmente."
+  },
+  {
+    "source_id": "vybEx4_sZ2s",
+    "title": "A Arte de Engajar Multidões - Davi Ribas",
+    "url": "https://www.youtube.com/watch?v=vybEx4_sZ2s",
+    "publication_date": "2024-12-17",
+    "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+    "reading_ranges_seconds": [
+      [
+        1520,
+        1630
+      ],
+      [
+        1890,
+        2080
+      ],
+      [
+        2700,
+        2820
+      ],
+      [
+        4580,
+        4745
+      ]
+    ],
+    "summary": "Defende extrair a causa das convicções reais do líder, sem fabricar personagem ou antagonismo. Destaca continuidade e paciência, reapresenta MRD e associa liderança a responsabilidade moral. Comparações com neurotransmissores e estudos citados são explicações dele, sem conferência científica nesta leitura.",
+    "concepts": [
+      "extração do movimento",
+      "convicção",
+      "continuidade",
+      "MRD"
+    ],
+    "timestamps": [
+      {
+        "seconds": 1912.2,
+        "label": "extração, não fabricação"
+      },
+      {
+        "seconds": 2720.079,
+        "label": "metodologia e livro"
+      },
+      {
+        "seconds": 4658.88,
+        "label": "doutrina e dialeto"
+      }
+    ],
+    "confidence": {
+      "content": "média-alta para critérios explícitos; exemplos científicos não verificados",
+      "human_review": false
+    },
+    "speaker_attribution": "Sem diarização. O host pergunta sobre erros e sobre a empresa; respostas são atribuíveis contextualmente a Davi. Algumas intervenções morais pertencem ao diálogo, com atribuição individual incerta."
+  },
+  {
+    "source_id": "dxn9lBuuzPU",
+    "title": "COMO GANHAR UMA ELEIÇÃO",
+    "url": "https://www.youtube.com/watch?v=dxn9lBuuzPU",
+    "publication_date": "2022-09-30",
+    "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+    "reading_ranges_seconds": [
+      [
+        0,
+        150
+      ],
+      [
+        870,
+        975
+      ],
+      [
+        1340,
+        1480
+      ],
+      [
+        1760,
+        1890
+      ]
+    ],
+    "summary": "Ensaio que aproxima movimentos políticos, marcas e mobilização coletiva. Reúne ideal, líder, inimigo, comunidade e nome; também menciona MRD. Sustenta que comunicação deve servir a uma mensagem e legado. Análises eleitorais e previsões permanecem interpretações datadas do autor.",
+    "concepts": [
+      "nome do movimento",
+      "mobilização",
+      "MRD",
+      "legado"
+    ],
+    "timestamps": [
+      {
+        "seconds": 886.94,
+        "label": "cinco definições"
+      },
+      {
+        "seconds": 1360.74,
+        "label": "coesão simbólica"
+      },
+      {
+        "seconds": 1794,
+        "label": "síntese dos elementos"
+      }
+    ],
+    "confidence": {
+      "content": "média: legenda com erros e montagem; não verifica as teses históricas",
+      "human_review": false
+    },
+    "speaker_attribution": "Apresentador identifica-se como Davi no início. Narração principal atribuível a ele; arquivos de campanha e vozes inseridas não foram tratados como falas autobiográficas."
+  },
+  {
+    "source_id": "UIhu9IZyYdk",
+    "title": "A verdade INDIGESTA sobre os CASSINOS ONLINE | Casas de Aposta",
+    "url": "https://www.youtube.com/watch?v=UIhu9IZyYdk",
+    "publication_date": "2024-04-29",
+    "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+    "reading_ranges_seconds": [
+      [
+        0,
+        210
+      ],
+      [
+        350,
+        520
+      ],
+      [
+        755,
+        935
+      ],
+      [
+        1130,
+        1320
+      ]
+    ],
+    "summary": "Critica especialmente a publicidade enganosa de apostas. Propõe relevância material, social e espiritual: dinheiro, benefício coletivo e legado entre gerações. Liga empresas e educação à transformação cultural. É uma posição normativa; afirmações históricas e setoriais não foram verificadas.",
+    "concepts": [
+      "relevância material",
+      "relevância social",
+      "relevância espiritual",
+      "responsabilidade"
+    ],
+    "timestamps": [
+      {
+        "seconds": 150.04,
+        "label": "objeto da crítica"
+      },
+      {
+        "seconds": 377.919,
+        "label": "três relevâncias"
+      },
+      {
+        "seconds": 1200.96,
+        "label": "tese institucional"
+      }
+    ],
+    "confidence": {
+      "content": "média-alta para a posição explícita; dados externos não verificados",
+      "human_review": false
+    },
+    "speaker_attribution": "Narração principal atribuível ao apresentador do canal. Há depoimentos e vozes inseridos, sem diarização; relatos de sofrimento no início não foram atribuídos a Davi."
+  },
+  {
+    "source_id": "MOoEao4ghQo",
+    "title": "Os 12 mais importantes leads de Jesus",
+    "url": "https://www.youtube.com/watch?v=MOoEao4ghQo",
+    "publication_date": "2024-06-17",
+    "reading_mode": "integral apenas do texto da legenda; sem revisão do áudio ou do contexto original do corte",
+    "reading_ranges_seconds": [
+      [
+        0,
+        85
+      ]
+    ],
+    "summary": "Relaciona identificação coletiva à defesa do grupo e alerta para o uso destrutivo de técnicas de mobilização. Emprega analogias religiosas e históricas provocativas para exigir responsabilidade ética de quem aplica o método.",
+    "concepts": [
+      "identidade coletiva",
+      "mobilização",
+      "ética"
+    ],
+    "timestamps": [
+      {
+        "seconds": 7.16,
+        "label": "identidade coletiva"
+      },
+      {
+        "seconds": 65.28,
+        "label": "exigência ética"
+      }
+    ],
+    "confidence": {
+      "content": "média: corte curto, sem contexto anterior; analogias não validadas como equivalência histórica",
+      "human_review": false
+    },
+    "speaker_attribution": "Fala publicada no canal de Davi, contextualmente compatível com sua exposição; ausência de diarização e de contexto original impede autenticação pela legenda."
+  },
+  {
+    "source_id": "4FGE3UNmxCY",
+    "title": "Nosso manifesto.",
+    "url": "https://www.youtube.com/watch?v=4FGE3UNmxCY",
+    "publication_date": "2024-01-19",
+    "reading_mode": "integral apenas do texto da legenda; sem revisão audiovisual",
+    "reading_ranges_seconds": [
+      [
+        0,
+        76
+      ]
+    ],
+    "summary": "Manifesto institucional que associa liderança de movimentos, protagonismo brasileiro e legado. Organiza uma identidade coletiva em torno de empresas que pretendem produzir efeitos além de dinheiro e status.",
+    "concepts": [
+      "manifesto",
+      "identidade coletiva",
+      "Brasil",
+      "legado"
+    ],
+    "timestamps": [
+      {
+        "seconds": 14.28,
+        "label": "visão de Brasil"
+      },
+      {
+        "seconds": 40.64,
+        "label": "legado"
+      }
+    ],
+    "confidence": {
+      "content": "alta quanto aos temas explícitos da legenda; locução não autenticada",
+      "human_review": false
+    },
+    "speaker_attribution": "Voz institucional em primeira pessoa do plural. Não interpretar automaticamente cada frase como depoimento biográfico pessoal de Davi."
+  },
+  {
+    "source_id": "EkIaPFPPOis",
+    "title": "A ENCOMENDA - EP 01 | Websérie - A Onda Invisível",
+    "url": "https://www.youtube.com/watch?v=EkIaPFPPOis",
+    "publication_date": "2025-01-24",
+    "reading_mode": "integral apenas do texto da legenda; lacunas audiovisuais importantes",
+    "reading_ranges_seconds": [
+      [
+        0,
+        403
+      ]
+    ],
+    "summary": "Primeiro episódio ficcional: cenas cotidianas e uma encomenda constroem suspense até o anúncio de um encontro em Brasília. Serve como exemplo de narrativa seriada, sem comprovar acontecimentos da vida real.",
+    "concepts": [
+      "ficção",
+      "suspense",
+      "serialização"
+    ],
+    "timestamps": [
+      {
+        "seconds": 24,
+        "label": "abertura dramatizada"
+      },
+      {
+        "seconds": 375.36,
+        "label": "gancho para Brasília"
+      }
+    ],
+    "confidence": {
+      "content": "média-baixa para detalhes do enredo: muitas cenas sem fala; gênero ficcional explícito no título",
+      "human_review": false
+    },
+    "speaker_attribution": "Personagens e vozes não diarizados. O personagem chamado Davi não é evidência autobiográfica do autor."
+  },
+  {
+    "source_id": "znnM_sJwsqk",
+    "title": "A CAPITAL - EP 02 | Websérie - A Onda Invisível",
+    "url": "https://www.youtube.com/watch?v=znnM_sJwsqk",
+    "publication_date": "2025-01-26",
+    "reading_mode": "integral apenas do texto da legenda; sem revisão audiovisual",
+    "reading_ranges_seconds": [
+      [
+        0,
+        483
+      ]
+    ],
+    "summary": "Segundo episódio ficcional: uma jornada simbólica liga propósito e descoberta a uma narrativa de potencial brasileiro. É material dramatizado que mobiliza temas institucionais, sem documentar fatos ou convicções privadas.",
+    "concepts": [
+      "ficção",
+      "jornada simbólica",
+      "causa",
+      "Brasil"
+    ],
+    "timestamps": [
+      {
+        "seconds": 65.4,
+        "label": "jornada simbólica"
+      },
+      {
+        "seconds": 297.8,
+        "label": "narrativa sobre Brasil"
+      }
+    ],
+    "confidence": {
+      "content": "média: texto disponível, narrativa dramatizada e vozes sem identificação",
+      "human_review": false
+    },
+    "speaker_attribution": "Narrador e personagens sem identificação inequívoca por legenda. Não converter suas falas em fatos biográficos ou crenças pessoais de Davi."
+  },
+  {
+    "source_id": "6uV0GUQgulo",
+    "title": "O DEBATE - EP 03 | Websérie - A Onda Invisível",
+    "url": "https://www.youtube.com/watch?v=6uV0GUQgulo",
+    "publication_date": "2025-01-28",
+    "reading_mode": "integral apenas do texto da legenda; sem revisão audiovisual",
+    "reading_ranges_seconds": [
+      [
+        0,
+        548
+      ]
+    ],
+    "summary": "Terceiro episódio ficcional: vozes contrapõem lucro, verdade, silêncio e responsabilidade. O desfecho enfatiza pertencimento. A sequência internet, redes sociais e funis difere da classificação do Sem Groselha; preservar contexto em vez de fundir taxonomias.",
+    "concepts": [
+      "ficção",
+      "debate moral",
+      "pertencimento",
+      "variante das ondas"
+    ],
+    "timestamps": [
+      {
+        "seconds": 315.96,
+        "label": "ondas na ficção"
+      },
+      {
+        "seconds": 520.719,
+        "label": "reconhecimento e pertencimento"
+      }
+    ],
+    "confidence": {
+      "content": "média para a síntese textual; sem identificação audiovisual das vozes",
+      "human_review": false
+    },
+    "speaker_attribution": "Argumentos de personagens em debate, sem locutores inequívocos. Uma fala isolada não representa necessariamente posição do autor."
+  },
+  {
+    "source_id": "w6rXI2nLtVk",
+    "title": "Como construir e monetizar sua Marca Autoral - ETER Ao Vivo | 005",
+    "url": "https://www.youtube.com/watch?v=w6rXI2nLtVk",
+    "publication_date": "2026-07-30",
+    "summary": "Davi articula autoralidade por repertório, visão de mundo e identidade de expressão. Refina autenticidade como percepção posterior, distinta de autoria, originalidade e qualidade. Apresenta repertório em T, formulação de tese por gatilho e convicções e um exercício para extrair opiniões e encontrar seu eixo comum. A expressão combina narrativa visual, verbal e comportamental.",
+    "concepts": [
+      "Autoralidade: contribuição pessoal reconhecível na obra, sem garantia automática de qualidade ou de novidade.",
+      "Autenticidade: percepção de coerência consigo mesmo; necessária à expressão, insuficiente como medida central de diferenciação.",
+      "Três pilares: repertório, visão de mundo e identidade de expressão.",
+      "Repertório em T: amplitude de interesses e aprofundamento de um núcleo ligado ao trabalho; três a cinco áreas amplas aparecem como recomendação inicial neste contexto.",
+      "Causador, eixo e tese: gatilho externo ou peça de repertório interpretados por convicções e valores para formular uma ideia.",
+      "Exercício de visão de mundo: explicitar convicções já existentes, formular discordâncias com clareza e procurar o eixo comum.",
+      "Expressão autoral: traduzir a visão de mundo por linguagem visual, verbal e comportamental."
+    ],
+    "timestamps": [
+      {
+        "start": 420,
+        "end": 885,
+        "topic": "Contribuição pessoal e apresentação dos pilares"
+      },
+      {
+        "start": 1040,
+        "end": 1385,
+        "topic": "Distinções entre autenticidade, autoria, originalidade e qualidade"
+      },
+      {
+        "start": 1460,
+        "end": 1870,
+        "topic": "Repertório, articulação de ideias, visão de mundo e expressão"
+      },
+      {
+        "start": 1930,
+        "end": 2150,
+        "topic": "Repertório em T e núcleo de aprofundamento"
+      },
+      {
+        "start": 2350,
+        "end": 2460,
+        "topic": "Causador, eixo de convicções e tese"
+      },
+      {
+        "start": 2810,
+        "end": 3180,
+        "topic": "Extração de convicções, narrativa e autenticidade na expressão"
+      }
+    ],
+    "reading_mode": "thematic_native_caption_reading",
+    "reading_ranges_seconds": [
+      [
+        420,
+        885
+      ],
+      [
+        1040,
+        1385
+      ],
+      [
+        1460,
+        1870
+      ],
+      [
+        1930,
+        2150
+      ],
+      [
+        2350,
+        2460
+      ],
+      [
+        2810,
+        3180
+      ]
+    ],
+    "speaker_attribution": {
+      "principal": "Davi Ribas, atribuição pelo contexto da publicação e pela apresentação; não houve diarização nem conferência audiovisual.",
+      "other_voices": "Perguntas de participantes são enunciados da audiência. Referências a músicos, pensadores e profissionais são exemplos ou comentários apresentados por Davi.",
+      "examples": "Exemplos profissionais e clínicos servem à explicação do método; não são comprovação de resultados nem orientação clínica."
+    },
+    "caveats": [
+      "Fonte: work/davi/youtube_native/w6rXI2nLtVk.json, normalizada de legendas nativas do YouTube em JSON3. Revisão humana do áudio e do vídeo não realizada.",
+      "Leitura temática: 1.920 segundos de intervalos analíticos em vídeo de 3.396 segundos. Amostras curtas de navegação fora desses intervalos não são contadas como leitura analítica integral.",
+      "Os limites são janelas aproximadas; foram lidos os segmentos de legenda iniciados dentro delas. Trechos não listados não sustentam a síntese.",
+      "Legendas apresentam ruídos e nomes ou etimologias incertos. A síntese não valida etimologias, juízos estéticos ou alegações de ausência de concorrência.",
+      "Davi corrige a própria formulação sobre cópia por volta de 1343 segundos: a posição final admite semelhança e menor originalidade, sem definir uma cópia como autoral.",
+      "A autenticidade reaparece ao final como qualidade da identidade de expressão; a crítica anterior não equivale a rejeitá-la.",
+      "Relações entre coerência, diferenciação, memória e vendas são proposições do autor. Não foram medidas ou verificadas nesta leitura.",
+      "A quantidade de áreas do repertório é uma orientação situada desta aula, não um limite universal harmonizado com todas as outras fontes."
+    ]
+  },
+  {
+    "source_id": "ayZck963Vg4",
+    "title": "ETER Ao Vivo | 006",
+    "url": "https://www.youtube.com/watch?v=ayZck963Vg4",
+    "publication_date": "2026-08-04",
+    "summary": "Na leitura de artigo coassinado com Lídia Brito, Davi estende a autoralidade à identidade brasileira. Usa individuação como analogia para integrar contradições e critica futuros importados. Defende inovação situada e unidade que preserve diferenças, associada ao seu sintropismo. A exposição é uma interpretação cultural e política, sem demonstrar causalidades históricas ou econômicas.",
+    "concepts": [
+      "Ampliação da autoralidade: da pessoa e da marca à identidade de um país.",
+      "Crescimento e constituição de identidade são processos distintos na tese apresentada.",
+      "Individuação e integração das sombras como analogias para reconhecer contradições nacionais.",
+      "Crítica à adoção de modelos de futuro que desconsiderem a formação e as necessidades locais.",
+      "Inovação situada: Plano Real e Pix são exemplos usados por Davi para defender soluções adaptadas ao contexto brasileiro.",
+      "Sintropismo: nome que Davi dá à sua proposta de unidade coletiva com preservação das individualidades.",
+      "Coautoria editorial: membros da comunidade participam da curadoria e podem colaborar em artigos."
+    ],
+    "timestamps": [
+      {
+        "start": 120,
+        "end": 240,
+        "topic": "Apresentação do artigo Tornar-se Brasil e da coautoria com Lídia Brito"
+      },
+      {
+        "start": 280,
+        "end": 640,
+        "topic": "Autoralidade nacional e analogia com individuação"
+      },
+      {
+        "start": 1320,
+        "end": 1560,
+        "topic": "Futuros importados e exemplos de inovação situada"
+      },
+      {
+        "start": 1880,
+        "end": 2044,
+        "topic": "Virtudes, improviso e contradições nacionais na interpretação do autor"
+      },
+      {
+        "start": 2044,
+        "end": 2242,
+        "topic": "Integração de contradições, unidade na multiplicidade e sintropismo"
+      },
+      {
+        "start": 2242,
+        "end": 2324,
+        "topic": "Conclusão e crítica a promessas de ruptura imediata"
+      }
+    ],
+    "reading_mode": "thematic_native_caption_reading",
+    "reading_ranges_seconds": [
+      [
+        120,
+        240
+      ],
+      [
+        280,
+        640
+      ],
+      [
+        1320,
+        1560
+      ],
+      [
+        1880,
+        2324
+      ]
+    ],
+    "speaker_attribution": {
+      "principal": "Davi Ribas, atribuição pelo contexto da publicação e pela apresentação; não houve diarização nem conferência audiovisual.",
+      "coauthored_material": "Davi apresenta o artigo Tornar-se Brasil como trabalho em coautoria com Lídia Brito e alterna sua leitura com comentários próprios. Não se atribui a ele sozinho todo o texto lido.",
+      "references": "Jung e Darcy Ribeiro são referências comentadas ou parafraseadas por Davi; não são falas desses autores na gravação.",
+      "other_voices": "Há intervenções da audiência e possível inserção breve na legenda; elas não são usadas como posições de Davi."
+    },
+    "caveats": [
+      "Fonte: work/davi/youtube_native/ayZck963Vg4.json, normalizada de legendas nativas do YouTube em JSON3. Revisão humana do áudio e do vídeo não realizada.",
+      "Leitura temática: 1.164 segundos de intervalos analíticos em vídeo de 2.324 segundos. Amostras curtas de navegação fora desses intervalos não são contadas como leitura analítica integral.",
+      "Os limites são janelas aproximadas; foram lidos os segmentos de legenda iniciados dentro delas. Trechos não listados não sustentam a síntese.",
+      "Diagnósticos sobre identidade nacional, grupos políticos, história, economia e futuro são teses ou avaliações do expositor e do artigo, não conclusões desta pesquisa.",
+      "A analogia entre individuação individual e identidade nacional não é apresentada aqui como explicação psicológica validada de um país.",
+      "As referências a entropia, biologia e natureza no sintropismo são analogias do autor; não constituem demonstração científica.",
+      "Plano Real e Pix são exemplos mobilizados retoricamente. Não foram verificadas suas origens, causalidades nem alegações sobre adoção internacional.",
+      "Legendas contêm erros, ruídos e uma aparente contradição local sobre identidade por volta de 2024 a 2027 segundos. A síntese usa a formulação contextual repetida, sem transformar esse trecho isolado em mudança de posição."
+    ]
+  },
+  {
+    "source_id": "kkHiSoHty98",
+    "title": "A Teoria das Bolhas e uma introdução à Autoralidade - ETER Ao Vivo | 004",
+    "url": "https://www.youtube.com/watch?v=kkHiSoHty98",
+    "publication_date": "2026-07-29",
+    "summary": "Descreve bolhas como metáfora da disputa por atenção, incluindo fusão, domínio e interferência. Defende autoria orientada por repertório e critérios próprios, evitando reproduzir um caminho validado. Distingue originalidade de qualidade e admite incorporar referências sem perder o caráter da marca.",
+    "concepts": [
+      "bolhas",
+      "inteligência cultural",
+      "autoralidade",
+      "critério qualitativo"
+    ],
+    "timestamps": [
+      {
+        "label": "Premissas versus caminho pronto",
+        "start_seconds": 635.16,
+        "url": "https://www.youtube.com/watch?v=kkHiSoHty98&t=635"
+      },
+      {
+        "label": "Repertório e julgamento",
+        "start_seconds": 1486.24,
+        "url": "https://www.youtube.com/watch?v=kkHiSoHty98&t=1486"
+      },
+      {
+        "label": "Relações entre bolhas",
+        "start_seconds": 2282.8,
+        "url": "https://www.youtube.com/watch?v=kkHiSoHty98&t=2282"
+      },
+      {
+        "label": "Autoria não garante qualidade",
+        "start_seconds": 2723.44,
+        "url": "https://www.youtube.com/watch?v=kkHiSoHty98&t=2723"
+      }
+    ],
+    "reading_mode": "thematic_native_captions",
+    "reading_ranges_seconds": [
+      [
+        620,
+        780
+      ],
+      [
+        1480,
+        1740
+      ],
+      [
+        1980,
+        2430
+      ],
+      [
+        2480,
+        2760
+      ]
+    ],
+    "speaker_attribution": "Apresentação no canal Davi Ribas; vozes não diarizadas nem verificadas no áudio.",
+    "caveats": [
+      "Legendas nativas sem revisão humana; leitura parcial registrada.",
+      "Obras e publicações mencionadas não foram lidas por esta análise.",
+      "Alegações históricas, econômicas e tecnológicas não foram validadas."
+    ]
+  },
+  {
+    "source_id": "iJ2eop4cnSE",
+    "title": "O Tecnofeudalismo e a Semiótica dos Algoritmos  - ETER Ao Vivo | 003",
+    "url": "https://www.youtube.com/watch?v=iJ2eop4cnSE",
+    "publication_date": "2026-07-28",
+    "summary": "Apresenta tecnofeudalismo como interpretação da dependência de plataformas e semiótica dos algoritmos como leitura de signos e interações. Relaciona estímulos, comportamento e retenção; distingue atributos do conteúdo de reações subjetivas inferidas por métricas. As descrições tecnológicas e históricas são teses do apresentador, não verificadas nesta pesquisa.",
+    "concepts": [
+      "tecnofeudalismo",
+      "signos",
+      "proxies comportamentais",
+      "retenção"
+    ],
+    "timestamps": [
+      {
+        "label": "Plataformas e dependência",
+        "start_seconds": 859.639,
+        "url": "https://www.youtube.com/watch?v=iJ2eop4cnSE&t=859"
+      },
+      {
+        "label": "Semiótica",
+        "start_seconds": 1889.559,
+        "url": "https://www.youtube.com/watch?v=iJ2eop4cnSE&t=1889"
+      },
+      {
+        "label": "Interação como aproximação",
+        "start_seconds": 3096.119,
+        "url": "https://www.youtube.com/watch?v=iJ2eop4cnSE&t=3096"
+      },
+      {
+        "label": "Interpretação do compartilhamento",
+        "start_seconds": 3215.4,
+        "url": "https://www.youtube.com/watch?v=iJ2eop4cnSE&t=3215"
+      }
+    ],
+    "reading_mode": "thematic_native_captions",
+    "reading_ranges_seconds": [
+      [
+        760,
+        1030
+      ],
+      [
+        1640,
+        1940
+      ],
+      [
+        2700,
+        2880
+      ],
+      [
+        2980,
+        3260
+      ],
+      [
+        3580,
+        3720
+      ]
+    ],
+    "speaker_attribution": "Apresentação no canal Davi Ribas; vozes não diarizadas nem verificadas no áudio.",
+    "caveats": [
+      "Legendas nativas sem revisão humana; leitura parcial registrada.",
+      "Obras e publicações mencionadas não foram lidas por esta análise.",
+      "Alegações históricas, econômicas e tecnológicas não foram validadas."
+    ]
+  },
+  {
+    "source_id": "R5JJeWzcjPE",
+    "title": "ETER Ao Vivo | 001- A Década do Brasil, Tecnofeudalismo e Criatividade",
+    "url": "https://www.youtube.com/watch?v=R5JJeWzcjPE",
+    "publication_date": "2026-07-24",
+    "summary": "Interpreta sinais culturais e econômicos como abertura de uma década do Brasil. Define tecnofeudalismo como extração de dados, atenção e subjetividade pelas plataformas. Contrapõe a essa concentração uma criatividade brasileira baseada em sínteses culturais. São diagnóstico e prognóstico do autor, sem comprovação independente nesta leitura.",
+    "concepts": [
+      "espírito do tempo",
+      "tecnofeudalismo",
+      "colonização cognitiva",
+      "criatividade por síntese",
+      "brasilidade"
+    ],
+    "timestamps": [
+      {
+        "seconds": 988.16,
+        "label": "espírito do tempo"
+      },
+      {
+        "seconds": 2303.8,
+        "label": "tecnofeudalismo"
+      },
+      {
+        "seconds": 2516,
+        "label": "colonização cognitiva"
+      },
+      {
+        "seconds": 3203.96,
+        "label": "criatividade como combinação"
+      }
+    ],
+    "reading_mode": "leitura temática de legendas nativas; sem leitura integral ou revisão do áudio",
+    "reading_ranges_seconds": [
+      [
+        822.519,
+        1206
+      ],
+      [
+        2141.079,
+        2714.64
+      ],
+      [
+        2741.96,
+        3463.559
+      ]
+    ],
+    "speaker_attribution": "Exposição atribuível a Davi pelo contexto da live; sem diarização ou conferência audiovisual.",
+    "caveats": [
+      "Analogias históricas, estatísticas, alegações sobre terceiros e previsões são posições não verificadas.",
+      "Há nomes e datas truncados nas legendas; livros citados e edição da revista não foram lidos."
+    ]
+  },
+  {
+    "source_id": "pGX8-7p60XI",
+    "title": "ETER Ao Vivo | 002 - As Vantagens Injustas do Brasil entre 2027 a 2034",
+    "url": "https://www.youtube.com/watch?v=pGX8-7p60XI",
+    "publication_date": "2026-07-25",
+    "summary": "Defende que recursos naturais e ativos culturais dariam vantagem ao empreendedor brasileiro. Contrapõe originalidade à produção homogênea por IA e propõe usá-la como ferramenta, preservando autonomia de pensamento. Apresenta a Éter como formação de uma vanguarda cultural, intelectual e econômica.",
+    "concepts": [
+      "ativos culturais",
+      "modelo mental brasileiro",
+      "originalidade",
+      "soberania cognitiva",
+      "vanguarda criativa"
+    ],
+    "timestamps": [
+      {
+        "seconds": 533.44,
+        "label": "recursos e ativos culturais"
+      },
+      {
+        "seconds": 1384.159,
+        "label": "automação de padrões"
+      },
+      {
+        "seconds": 1578.919,
+        "label": "tecnologia como ferramenta"
+      },
+      {
+        "seconds": 2964.92,
+        "label": "soberania cognitiva"
+      },
+      {
+        "seconds": 3291.2,
+        "label": "projeto de vanguarda"
+      }
+    ],
+    "reading_mode": "leitura temática de legendas nativas; sem leitura integral ou revisão do áudio",
+    "reading_ranges_seconds": [
+      [
+        370.199,
+        842.16
+      ],
+      [
+        1182.72,
+        1704.279
+      ],
+      [
+        2361.16,
+        2622.28
+      ],
+      [
+        2940.72,
+        3343.2
+      ]
+    ],
+    "speaker_attribution": "Exposição atribuível a Davi pelo contexto da live; sem diarização ou conferência audiovisual.",
+    "caveats": [
+      "Generalizações nacionais, comparações linguísticas, dados e previsões não foram validados.",
+      "O período 2027 a 2034 consta do título; a fala contém datas truncadas. Revistas mencionadas não foram lidas."
+    ]
+  }
+]

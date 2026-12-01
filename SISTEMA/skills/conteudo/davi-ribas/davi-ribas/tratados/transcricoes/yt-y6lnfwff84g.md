@@ -1,0 +1,1722 @@
+---
+id: "dr-tratados-transcricoes-yt-y6lnfwff84g"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Y6LNFwfF84g.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=Y6LNFwfF84g"
+source_path: "brutos/davi/youtube_native/Y6LNFwfF84g.json"
+captured_at: "2026-10-21T18:59:31-03:00"
+sha256: "df9657bfe3290cd8e28e52e483dd91c50be36766460b8d0361772b6ec43dd194"
+trust_status: "unreviewed"
+source_id: "yt:Y6LNFwfF84g"
+source_date: "2024-09-25"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 4490
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #9: Como postar Stories que criam comunidade e vendem
+
+Fonte: [Hora Idealista #9: Como postar Stories que criam comunidade e vendem](https://www.youtube.com/watch?v=Y6LNFwfF84g). Publicação: 2024-09-25. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Y6LNFwfF84g.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao|Atenção e viralização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/vendas-e-confianca|Vendas e confiança]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.28** meu povo como é que vocês estão
+- **00:02.44** bem-vindos a mais uma live
+- **00:05.68** Oi show
+- **00:07.80** tranquilo e aí galera como é que vocês
+- **00:12.12** estão mais uma live obviamente ao vivo
+- **00:15.32** mais uma live obviamente diária aqui no
+- **00:18.32** YouTube como é que vocês estão tudo bem
+- **00:21.20** Ó hoje estamos aqui para fazer uma aula
+- **00:25.12** muito especial sobre Stories assunto que
+- **00:28.72** vocês me pedem
+- **00:30.56** demais cara muito impressionante eu
+- **00:32.40** abrir eu sempre abro lá no nosso canal
+- **00:34.16** fechado né quais são os temas que vocês
+- **00:36.52** querem que eu trate aqui nas nossas
+- **00:39.04** aulas ao vivo e eu ouvi vocês falando
+- **00:42.88** Davi como é que faz Stories como é que
+- **00:44.48** faz Stories como é que faz Stories tá
+- **00:47.12** bonitinha essa Live né a gente melhorou
+- **00:49.24** aqui um pouquinho a lógica do estúdio
+- **00:51.40** Vocês acreditam que aquele aquela aquele
+- **00:54.64** crop mais de perto com aquela lente
+- **00:56.56** aquela luz antes fui eu mesmo que montei
+- **01:00.44** eu pessoalmente tinha montado e eu sou
+- **01:02.76** eu não sou videomaker né Eu sou
+- **01:04.64** marqueteiro então obviamente eu não
+- **01:06.64** sabia como é que montava uma luz mas
+- **01:08.64** enfim meu videomaker tava em São Paulo
+- **01:10.56** tava viajando na semana e eu precisava
+- **01:12.72** montar eu mesmo peguei botei soft Box
+- **01:15.00** aqui do jeito que eu achei melhor aí
+- **01:17.04** chega o meu videomaker aqui e fala para
+- **01:18.76** mim ah Davi esse layout de luz tá
+- **01:22.20** completamente errado é por isso que você
+- **01:23.64** tá ficando pálido nas lives é por isso
+- **01:25.80** que a definição tá baixando quando chega
+- **01:28.32** perto de você é por isso que Quando você
+- **01:30.28** puxa o iPad tua cara fica do lado da da
+- **01:33.80** tela e ninguém consegue te ver aí ele
+- **01:36.08** veio e montou esse layout Zinho aqui
+- **01:38.32** muito mais bonito muito mais maneiro
+- **01:40.20** onde a gente consegue de fato fazer as
+- **01:42.04** nossas lives diárias vou est vendo os
+- **01:44.52** comentários de vocês aqui através Desse
+- **01:48.28** nosso maravilhoso ó vou apoiar aí São
+- **01:51.44** Francisco você vai apoiar meus
+- **01:52.88** comentários fechou Oi tá baixo ou você
+- **01:56.64** tá longe do microfone provavelmente tá
+- **01:59.44** baixo pera aí deixa eu tentar aumentar o
+- **02:01.36** volume do microfone
+- **02:03.52** aqui alô alô alô pera
+- **02:11.88** aí segura aí que eu acho que o meu time
+- **02:14.52** colocou
+- **02:15.36** uma um filtro de ruído aqui
+- **02:21.56** nele aí vê se melhora Vê se melhora
+- **02:25.84** melhorou
+- **02:27.44** né melhorou né
+- **02:30.84** ele tá suprimindo os ruídos da do que tá
+- **02:34.24** em volta né aí se eu falar daqui ele
+- **02:36.08** fica meio suprimido Mas se eu falar
+- **02:37.64** pertinho do microfone aí o áudio fica
+- **02:41.32** Perfeitamente perfeito tinha que tirar o
+- **02:45.16** o tinha que tirar o o bagulho de volume
+- **02:48.32** aqui o limite de volume mas vocês estão
+- **02:50.40** me ouvindo bem né Vocês estão me ouvindo
+- **02:53.36** bem
+- **02:54.08** né Fala aí se vocês estão me ouvindo bem
+- **02:57.60** através dos comentários tá ótimo ótimo
+- **03:00.16** som Então fechou botem fone de ouvido aí
+- **03:03.36** aumentem o volume dos seus devidos
+- **03:06.00** computadores e
+- **03:08.08** celulares preguiça de lá pegar o tripé
+- **03:10.44** vou apoiar no no meu querido São
+- **03:12.80** Francisco que fica aqui do meu lado para
+- **03:15.40** ele trazer paz e harmonia pra nossa Live
+- **03:18.16** meus queridos Stories né assunto
+- **03:21.32** extremamente interessante é assunto
+- **03:23.04** extremamente polêmico também porque o
+- **03:25.16** que falam de besteira sobre esse tema na
+- **03:27.00** internet é um negócio que não tá escrito
+- **03:28.60** cara todo dia
+- **03:30.80** eu vejo alguém no nicho de marketing
+- **03:33.00** digital vendendo algum playbook ou algum
+- **03:35.88** formato específico de construção de
+- **03:37.96** Stories ou cagando alguma regra muito
+- **03:41.24** louca tipo assim olha se o novo
+- **03:43.80** algoritmo fala que se você não postar 50
+- **03:47.68** Stories por dia 20 Stories por dia 15
+- **03:50.20** Stories por dia você não vai crescer e
+- **03:52.88** que agora você precisa usar as músicas
+- **03:54.76** que estão em alta e agora você precisa
+- **03:57.80** usar Stories a cada 3 horas e aí você
+- **04:00.92** posta de manhã aí espera 3 horas posta
+- **04:03.56** de novo e quando você quiser postar de
+- **04:05.56** novo Olha só você precisa apagar todos
+- **04:08.24** os Stories Ok se você não apagar todos
+- **04:12.04** os Stories do dia anterior você não vai
+- **04:14.80** conseguir você não vai
+- **04:17.44** conseguir escalar os teus Stories você
+- **04:20.12** não vai conseguir vender e por aí vai aí
+- **04:22.68** eu falo cara bicho isso não faz o menor
+- **04:24.28** sentido primeiro por por dois motivos tá
+- **04:26.72** primeiro motivo é o seguinte gente o
+- **04:29.08** Story o Stories como ferramenta do
+- **04:32.24** Instagram ele tem uma devida função cara
+- **04:35.52** o Stories como ferramenta do Instagram
+- **04:37.48** ele tem uma devida função por ter uma
+- **04:41.24** devida função deixa eu tentar tirar a
+- **04:43.08** supressão de ruído
+- **04:45.44** aqui vê se melhora o áudio melhorou o
+- **04:48.20** áudio né vê se melhora o áudio
+- **04:51.52** agora vê se melhora o áudio agora ou não
+- **04:54.88** mudou [ __ ] nenhuma e é no volume ali
+- **04:57.84** mesmo porque se for no volume ali eu eu
+- **04:59.92** levanto e mexo Rapidão eu acho que não
+- **05:01.36** era na supressão de ruído
+- **05:03.32** não mudou nada né é o áudio que tá baixo
+- **05:06.16** mesmo deixa
+- **05:07.28** eu deixa eu fazer uma brincadeira aqui
+- **05:09.64** dá um
+- **05:18.80** segundo aumenta o áudio ali pô alguém
+- **05:21.84** diminuiu esse áudio e fica controlado
+- **05:24.76** Não sei acho que o Bruno colocou um
+- **05:27.00** áudio colocou um áudio controlado deixa
+- **05:29.72** torando no não deixando talo esse não tá
+- **05:31.84** não olha ali olha ali eu tô falando alto
+- **05:34.48** e não tá aumentando mais do que o verde
+- **05:36.16** Tem que est no laranja quase no vermelho
+- **05:38.12** para eu poder falar isso assim porque aí
+- **05:41.08** eu venho aqui e boto a supressão de
+- **05:42.48** ruído Aí sim aí sim melhorou galera aí
+- **05:48.48** aí vai reclamar que tá alto demais ai tá
+- **05:51.12** alto demais vocês são [ __ ] bicho ó deixa
+- **05:55.40** eu tentar mexer
+- **05:57.32** aqui filtro de ruído
+- **06:02.48** Ok isso E aí melhorou agora sim né Agora
+- **06:08.84** sim agora tá dentro da alma de vocês me
+- **06:11.52** ouvirem bem aí Eu não precisa falar tão
+- **06:14.00** alto assim
+- **06:23.68** né pronto agora sim agora ele tá alto
+- **06:28.08** agora ele tá alto e com supressão de
+- **06:30.32** ruído eu prefiro deixar ele no talo
+- **06:32.52** porque aí eu resolvo aqui no obs ó aí
+- **06:34.68** aqui no obs eu diminuo se liga pronto ó
+- **06:37.16** agora ficou perfeito Entendeu agora
+- **06:39.84** ficou perfeito que eu estouro lá na
+- **06:42.60** caixinha que fica ali e aqui no obs eu
+- **06:45.04** deixo ele bonitinho
+- **06:48.44** né agora o áudio Tá bom agora vocês
+- **06:51.08** estão me ouvindo bem ele tá no meio do
+- **06:52.64** Amarelinho que é o ideal Beleza então
+- **06:55.12** vamos lá vamos entender uma coisa aqui
+- **06:56.88** Stories tá cara tem ciência para criar
+- **07:00.32** Stories tem ciência para criar Stories e
+- **07:02.48** tem formato para criar Stories tem
+- **07:04.20** lógica para criar Stories tem método
+- **07:05.80** para criar Stories tem um tem um uma
+- **07:07.76** coisa específica para qual o Story serve
+- **07:10.40** né se você olhar PR as ferramentas do
+- **07:12.60** Instagram e agora cara vocês vão rir
+- **07:14.04** dessa [ __ ] dessa aula aqui tá vocês vão
+- **07:16.24** rir dessa [ __ ] dessa aula sobretudo
+- **07:18.40** desse começo da aula porque eu vou falar
+- **07:20.36** uns negócios para vocês que eles são
+- **07:21.88** profundamente óbvios Tá mas
+- **07:24.20** profundamente Óbvio os negócios aqui não
+- **07:26.20** faz menor sentido eu tá falando isso
+- **07:28.76** numa Live do do YouTube para pessoas do
+- **07:30.88** nível de consciência que vocês têm só
+- **07:32.60** que é necessário falar é necessário
+- **07:34.84** falar sobretudo porque são princípios
+- **07:37.96** básicos que são tão básicos e tão básico
+- **07:40.40** do básico do básico do básico que a
+- **07:41.88** gente ignora bicho e a gente ignora
+- **07:44.08** esses princípios mais básicos o que
+- **07:45.92** acaba fazendo com que a escala dos
+- **07:47.60** nossos negócios fique muito difícil
+- **07:49.72** porque a gente se Prende muito a novas
+- **07:51.16** técnicas a novos funis a novas
+- **07:53.00** complicações e quer sofisticar cada vez
+- **07:55.40** mais a nossa operação se esquecendo dos
+- **07:57.48** princípios básicos Davi de qual
+- **07:59.56** princípio básico você quer falar eu
+- **08:01.16** quero falar sobre a função de cada coisa
+- **08:03.92** dos Stories e a função de cada coisa do
+- **08:06.72** Instagram o Instagram Ele tem cinco
+- **08:08.56** frentes né quando a gente olha pra
+- **08:10.08** plataforma Instagram em si ela tem cinco
+- **08:12.48** frentes a gente tem o feed né então
+- **08:15.64** vamos vamos jogar aqui no iPad para que
+- **08:17.24** vocês possam tomar nota dessa
+- **08:19.44** brincadeira vamos lá no instagram a
+- **08:22.48** gente tem cinco ferramentas não é no
+- **08:25.84** Instagram no geral a gente tem cinco
+- **08:27.44** ferramentas quais são essas cinco
+- **08:29.60** ferramentas a gente tem a primeira
+- **08:31.04** ferramenta que é o feed correto a gente
+- **08:35.24** tem a primeira ferramenta que é o
+- **08:40.92** feed a gente tem a segunda ferramenta
+- **08:43.56** que são os
+- **08:46.56** Stories a gente tem a terceira
+- **08:49.16** ferramenta que são os
+- **08:52.76** RS a gente tem a quarta
+- **08:56.08** ferramenta que são as lives
+- **08:59.84** e a gente tem a quinta ferramenta que é
+- **09:02.36** o
+- **09:04.36** Direct então o Instagram ele é uma
+- **09:06.76** ferramenta de comunicação ele é um canal
+- **09:08.76** de aquisição de atenção e um canal de
+- **09:10.64** aquisição de cliente que tem essas cinco
+- **09:13.60** frentes que a gente pode trabalhar qual
+- **09:15.68** a melhor frente Qual a pior frente qual
+- **09:17.56** frente eu trabalho primeiro qual frente
+- **09:19.16** eu trabalho depois o certo é trabalhar
+- **09:20.52** todos ao mesmo tempo porque cada uma
+- **09:22.36** delas tem uma função específica por
+- **09:24.60** exemplo a função do
+- **09:26.88** feed qual é a função dos Stories Qual é
+- **09:30.68** a função do RS qual é a função das lives
+- **09:34.44** qual é e a função do Direct Qual
+- **09:36.88** é aí vamos lá se você manja o básico de
+- **09:39.68** inglês você entende que o nome de cada
+- **09:41.48** uma dessas ferramentas querendo ou não
+- **09:43.60** se você parar para pensar ele é auto
+- **09:45.44** explicativo não precisamos de 5 minutos
+- **09:47.48** nesse conteúdo Raso aqui que é o
+- **09:49.92** seguinte cara feed o feed serve para que
+- **09:51.68** o feed ele é um Feed de notícia o feed
+- **09:54.28** ele é como um Feed de
+- **09:57.04** notícia então ou ele é ou ele serve como
+- **10:00.32** mural ou ele serve como timing post
+- **10:04.00** Então vamos lá ou é mural ou é
+- **10:09.92** timing ou seja ou são notícias timing ou
+- **10:13.56** são
+- **10:14.36** notícias né contínuas notícias sobre o
+- **10:17.80** qu Davi notícias sobre a vida não
+- **10:19.28** notícias sobre você notícias sobre o seu
+- **10:21.20** movimento notícias sobre o seu conteúdo
+- **10:23.52** ele é um conteúdo crônico Ou seja que
+- **10:26.12** deve ser um cronismo que que você tem
+- **10:29.16** que pensar no teu feed imagina que o seu
+- **10:31.52** feed ele é uma coluna de jornal ou uma
+- **10:34.52** coluna de
+- **10:36.56** revista então sua função no feed é ter
+- **10:40.52** uma coluna sobre a sua vida uma coluna
+- **10:43.88** sobre algum tipo de conteúdo uma coluna
+- **10:47.00** que chama mais atenção uma coluna que
+- **10:48.80** aprofunda mais Pensa como colunas de
+- **10:51.00** revista você tem que pensar que a sua
+- **10:52.80** função no feed é se tornar um cronista
+- **10:55.20** um colunista da
+- **10:57.20** vida então eu vou tanto comentando
+- **11:00.08** assuntos que estão no mundo e assuntos
+- **11:02.68** que estão acontecendo na realidade à
+- **11:04.56** minha volta quanto falando de assuntos
+- **11:06.64** que eu quero falar que eu acredito que
+- **11:08.00** são importantes pros leitores daquela
+- **11:09.56** revista quanto falando sobre mim
+- **11:11.36** contando histórias minhas mostrando
+- **11:13.00** histórias
+- **11:14.28** minhas o feed ele é uma grande coluna de
+- **11:17.28** revista com fotos e vídeos ele é uma
+- **11:19.92** coluna multimídia digamos assim né são
+- **11:23.28** colunas de revista multimídia e é
+- **11:26.36** interessante que eu use o máximo de
+- **11:28.20** mídia que fornece a
+- **11:29.84** mas a função dele é ser uma coluna onde
+- **11:33.12** diariamente duas três vezes na semana eu
+- **11:35.44** vou lá e eu apresento ideias sobre o
+- **11:37.72** mundo que as pessoas vão curtir
+- **11:40.12** compartilhar
+- **11:41.80** salvar ou comentar e conversar comigo
+- **11:46.00** sobre essas colunas que eu estou fazendo
+- **11:49.28** sobre a
+- **11:51.52** realidade faz sentido Essa é a função do
+- **11:54.36** feed é se tornar é a sua coluna de
+- **11:57.20** revista é onde você expõe as suas ideias
+- **12:00.92** é onde você expõe o seu conteúdo é onde
+- **12:03.48** você expõe os seus resultados é onde
+- **12:05.80** você expõe as suas histórias de uma
+- **12:07.88** maneira fixa para ficar ali como um
+- **12:09.68** grande mural eu quero que vocês Imaginem
+- **12:11.96** o feed de vocês como se ele literalmente
+- **12:14.12** fosse uma coluna na Forbes uma coluna na
+- **12:16.92** est tué se você tivesse uma coluna na
+- **12:18.88** Forbes uma coluna da esté o que você
+- **12:20.92** escreveria nessa coluna Isso é o que
+- **12:22.60** você precisa escrever no feed levando em
+- **12:24.68** consideração que é algo que vai ficar
+- **12:26.36** ali que vai perpetuar com o tempo né uma
+- **12:28.52** coluna de uma revista ela não some em 24
+- **12:30.96** horas você escreve aquela coluna e ela
+- **12:33.24** vai ficar publicada naquela revista
+- **12:35.00** durante todo o tempo que aquela revista
+- **12:37.16** existir concorda comigo ou não Então
+- **12:39.88** essa é a função do feed Cara essa é a
+- **12:42.04** função do feed é ser a sua coluna de
+- **12:45.00** revista beleza essa é a sua coluna de
+- **12:48.12** revista qual é a função dos
+- **12:51.28** Stories o próprio nome ele dita pra
+- **12:55.60** gente se o feed ele é como Feed de uma
+- **12:58.08** revista né O que que é um feed de
+- **12:59.60** notícia é aquela página da revista com
+- **13:02.76** várias colunas e as pessoas lá escrevem
+- **13:06.32** coisas sobre a vida e eu acompanho o que
+- **13:08.32** elas estão escrevendo e mostrando sobre
+- **13:10.36** a vida como numa revista como num jornal
+- **13:13.20** Isso é um feed já o Stories ele tem uma
+- **13:16.40** função muito simples Story são histórias
+- **13:19.88** são narrativas então a função do Stories
+- **13:23.76** é a contação de histórias a função do
+- **13:27.64** story é o
+- **13:34.57** [Música]
+- **13:36.08** doing vai falar muito sobre esse
+- **13:38.00** conceito aqui na live de hoje porque
+- **13:40.12** existe storytelling e o Story doing a
+- **13:43.24** função do story é Story doing que é
+- **13:45.52** literalmente fazer Stories Mas vocês vão
+- **13:48.20** entender o que é fazer stor e qual é a
+- **13:50.80** lógica né o padrão principiológico pors
+- **13:54.20** dessa Ide de fazer
+- **13:57.08** Stories doing escreve aí escreve aí
+- **14:01.08** Story doing Story doing is é a função
+- **14:06.00** dos Stories Tá qual a função dos reals
+- **14:10.08** cenas o reals ele é uma cena Então qual
+- **14:13.00** que a função da cena mostrar cenas da
+- **14:14.96** sua vida mostrar cenas do seu conteúdo
+- **14:17.88** são cenas
+- **14:20.28** rápidas com objetivo de chamar
+- **14:23.28** atenção são conteúdos rápidos coisas
+- **14:27.04** pílulas coisas com objetivo
+- **14:30.64** viral que chame atenção rápido não
+- **14:34.16** necessariamente coisas tão Profundas
+- **14:36.16** muitas
+- **14:38.00** vezes a função das lives é o ao vivo e a
+- **14:42.16** função do Direct é a conversa direta né
+- **14:46.12** é a relação direta entre duas pessoas é
+- **14:48.60** é auto explicativo mas é legal a gente
+- **14:51.16** entender então o Instagram ele dá pra
+- **14:53.40** gente essas ferramentas e hoje
+- **14:55.32** especificamente a gente vai est falando
+- **14:56.92** sobre Stories se a gente olhar PR
+- **14:59.60** Stories a gente entende que a gente tem
+- **15:01.92** a palavra Story
+- **15:04.96** né que diferente da palavra
+- **15:09.44** history no inglês eu não estou falando
+- **15:12.20** de a história da humanidade porque no
+- **15:15.16** inglês History é a história da
+- **15:18.16** humanidade enquanto History são pequenas
+- **15:25.96** histórias Só que tem um pulo do gato
+- **15:28.24** aqui
+- **15:29.88** a função do
+- **15:31.96** Stories não é
+- **15:36.28** contar pequenas
+- **15:40.08** histórias a função do Stories não é
+- **15:42.76** contar pequenas
+- **15:44.96** histórias a função do Stories é
+- **15:49.96** viver pequenas
+- **15:54.16** histórias viver pequenas histórias
+- **15:57.44** crônicas
+- **16:00.40** é se tornar um cronista da
+- **16:04.76** realidade Essa é a literalmente a função
+- **16:07.72** de um Story a função da ferramenta
+- **16:10.56** Stories é transformar pessoas comuns
+- **16:14.08** criadores de conteúdo empresários
+- **16:17.16** cronistas da
+- **16:19.52** realidade o que que é uma
+- **16:22.32** crônica o que que é uma
+- **16:24.76** crônica beleza uma crônica é algo muito
+- **16:28.36** simples uma crônica é uma história ela é
+- **16:30.96** uma
+- **16:32.84** narrativa uma crônica ela é uma
+- **16:37.16** narrativa com
+- **16:40.76** moral que que são as crônicas de nán São
+- **16:43.84** pequenas histórias que cada história tem
+- **16:45.60** uma moral da história se você for olhar
+- **16:47.60** para NN pras Crônicas de Narnia como
+- **16:51.60** ferramenta né quem escreveu Narnia foi o
+- **16:55.04** CS Lewis grande filósofo e escritor
+- **16:59.12** quando
+- **16:59.96** lees ele escreve Narnia ele embute
+- **17:04.08** naquela história né Qual é a história de
+- **17:05.96** Nárnia o tema Geral de Nárnia o tema
+- **17:08.44** Geral de Nárnia é você tem lá o Pedro né
+- **17:12.04** o o o Peter King o rei Peter Você tem o
+- **17:15.40** rei Edmundo você tem a rainha Suzana
+- **17:18.64** você tem a rainha Lúcia
+- **17:20.48** né e cada um deles representa uma camada
+- **17:24.56** específica da nossa personalidade e uma
+- **17:27.20** uma maneira específica de estar no mundo
+- **17:30.20** todos eles vão para um lugar paradisíaco
+- **17:33.24** para um lugar fantasioso que tá dentro
+- **17:35.80** do nosso próprio guarda-roupa né então
+- **17:38.44** dentro do nosso próprio guarda-roupa a
+- **17:40.88** gente encontra um mundo diferente onde
+- **17:45.36** nós entendemos que somos
+- **17:48.00** Reis entendendo que somos reis e rainhas
+- **17:51.64** né entendendo que somos reis e rainhas
+- **17:55.32** agora somos obrigados e e temos o dever
+- **17:59.72** na verdade temos o dever moral de salvar
+- **18:02.64** aquele lugar e a gente vai salvar aquele
+- **18:05.44** lugar através do poder divino do Sol o
+- **18:09.96** sol representado por
+- **18:12.68** Aslan que podia também ser a figura do
+- **18:15.48** próprio Cristo né o o Aslan ele também é
+- **18:19.04** uma metáfora com o próprio Cristo que
+- **18:22.20** essa figura do Sol a adoração a Cristo é
+- **18:24.96** uma adoração solar Cristo é uma figura
+- **18:28.04** solar
+- **18:30.04** não é então através do Poder do Sol que
+- **18:33.28** é o poder de
+- **18:34.88** Aslan que é o filho de Deus encarnado
+- **18:37.96** aquele Leão
+- **18:40.00** né eles conseguem ter toda a magia
+- **18:43.84** daquele lugar só que aquele lugar vai
+- **18:47.12** perdendo a magia quando o gelo está
+- **18:50.40** congelando
+- **18:52.20** corações existe um inimigo existe um
+- **18:54.92** inimigo
+- **18:55.84** ameaçador uma rainha de gelo que gela os
+- **18:59.32** corações das pessoas tira dos corações
+- **19:02.48** dessas pessoas o
+- **19:04.12** amor e essa rainha ela é tão convincente
+- **19:07.40** que ela consegue convencer até um dos
+- **19:09.32** Reis que é o Edmundo e esse Edmundo trai
+- **19:12.16** a
+- **19:16.04** Cristo mas depois ele é
+- **19:18.88** perdoado ele é perdoado pelo próprio
+- **19:22.68** Cristo então assim uma [ __ ] de uma
+- **19:25.92** simbólica n é maneiro para caramba o era
+- **19:29.52** um dos grandes pensadores conservadores
+- **19:32.20** desse tempo tá mas você percebe que há
+- **19:35.84** um movimento Claro é nisso que eu queria
+- **19:38.20** chegar tem um movimento claro né Você
+- **19:41.40** tem os reis do
+- **19:45.24** bem contra n o gelo contra a rainha de
+- **19:50.88** gelo do
+- **19:52.76** mal e esses Reis T que libertar um povo
+- **19:56.08** dessa rainha de gelo só dentro da
+- **20:00.32** narrativa geral ou seja dentro daquela
+- **20:03.24** grande história que é
+- **20:05.68** contada Existem várias crônicas várias
+- **20:09.44** pequenas histórias que vão formando a
+- **20:12.20** linha do tempo do dia a dia desses
+- **20:15.16** personagens e essa linha do tempo do dia
+- **20:17.92** a dia desses personagens é que monta pra
+- **20:21.32** gente as lições de moral que o filme
+- **20:24.52** tem então a função do Stories é
+- **20:29.32** você se tornar um cronista da
+- **20:32.40** realidade onde a partir das suas
+- **20:36.72** vivências Então vamos lá qual que é a
+- **20:39.08** função do Stories stories é igual a
+- **20:44.72** crônicas eu preciso me tornar um
+- **20:47.04** cronista da realidade e a partir da
+- **20:50.32** minha vivência cotidiana usada essa
+- **20:53.40** vivência cotidiana para servir de lição
+- **20:59.48** tá para trazer
+- **21:03.16** lição
+- **21:05.88** intelectual do ponto de vista de
+- **21:07.80** conteúdo mesmo e moral para as pessoas
+- **21:12.56** Então essa é a função de uma crônica é
+- **21:16.16** ser uma narrativa com uma lição uma
+- **21:18.88** lição intelectual né um conteúdo em si
+- **21:21.28** que você aprende ou uma lição
+- **21:24.20** moral ou uma lição
+- **21:26.88** moral tá bom
+- **21:31.52** aí o que que eu vou fazer
+- **21:33.48** aqui que que eu vou fazer
+- **21:35.96** aqui muito simples
+- **21:40.28** através dessas crônicas que são vividas
+- **21:43.40** por mim então eu sou tá eu sou o centro
+- **21:48.40** e ao mesmo tempo não sou o centro dessa
+- **21:50.36** história vou explicar vocês vão entender
+- **21:51.92** Olha só existem três coisas quando a
+- **21:55.04** gente fala de Stories lifestyle
+- **22:02.08** conteúdo e
+- **22:04.88** opinião
+- **22:06.48** correto só dá para fazer essas três
+- **22:08.96** coisas nos Stories correto ou não tem
+- **22:12.36** mais alguma coisa que dê para fazer nos
+- **22:17.12** Stories
+- **22:18.72** Ô Gabriel Lourenço se você continuar
+- **22:21.72** enchendo o saco assim nas lives mano e e
+- **22:24.00** e fazendo esse monte de comentários
+- **22:26.20** quase como querendo a atenção das
+- **22:27.88** pessoas eu vou ser obrigado a te
+- **22:29.72** expulsar das minhas lives mano porque as
+- **22:32.32** outras pessoas elas acabam não
+- **22:34.00** interagindo com a gente e a gente acaba
+- **22:36.16** não tendo uma sala legal de aula quando
+- **22:38.88** tem uma pessoa opinando e comentando o
+- **22:41.44** tempo todo a troca é é legal mas ela
+- **22:43.88** precisa ser haver uma troca não pode
+- **22:45.44** haver um monólogo entendeu senão é um
+- **22:48.28** saco cara senão é um saco senão é um
+- **22:50.32** saco você parece que tá querendo a
+- **22:51.80** atenção das pessoas e aí se você quer
+- **22:53.80** atenção das pessoas cara consiga a
+- **22:55.36** atenção das pessoas na sua Live no seu
+- **22:57.68** Instagram no seu YouTube não na minha
+- **22:59.80** Live entendeu para de querer a atenção
+- **23:02.32** da minha audiência e deixa as pessoas
+- **23:03.96** prestarem atenção e se você for
+- **23:05.80** inteligente cara preste atenção toma
+- **23:08.12** nota mas não fique spamando comentário
+- **23:09.88** senão vou ser obrigado a te expulsar da
+- **23:11.72** Live porque enfim o Instagram ele é meu
+- **23:16.88** né Ele é meu beleza o YouTube ele é meu
+- **23:21.16** então as regras aqui são minhas ou a
+- **23:22.92** gente tem uma interação contínua uma
+- **23:25.08** conversa maneira entre as pessoas aqui
+- **23:27.24** ou a gente de fato não vai conseguir
+- **23:29.80** manter aqui quem tiver enchendo o saco
+- **23:32.52** Beleza então vamos lá vamos lá qual é a
+- **23:36.44** função do Stories a gente tem três
+- **23:38.92** coisas conteúdo lifestyle e opinião
+- **23:41.92** essas três coisas levam à venda então ó
+- **23:45.24** muito legal o JK ele comentou aqui com a
+- **23:49.08** gente dá para fazer venda também nos
+- **23:51.12** Stories dá para fazer venda só que é
+- **23:53.56** isso que vocês têm que entender eu não
+- **23:55.72** posso tratar o meu Stories do Instagram
+- **23:58.68** como uma grande de uma vitrine comercial
+- **24:02.24** onde a única função é ficar fazendo Pit
+- **24:04.72** o pior tipo de pessoa que produz Stories
+- **24:07.44** são dois tem aquele que o primeiro Story
+- **24:10.32** do filho da [ __ ] é um pit ele acorda de
+- **24:12.20** manhã bom dia tá aqui o link do meu
+- **24:14.64** curso comprem aí o cara é um ferante
+- **24:17.12** entendeu ele não usa pro que a
+- **24:20.60** plataforma foi
+- **24:22.36** criada percebe ele não usa porque a
+- **24:24.76** plataforma foi criada e ele fica
+- **24:27.40** querendo desesperar
+- **24:28.88** vender isso faz ele ter pouca
+- **24:30.40** visualização faz as pessoas acompanharem
+- **24:32.56** pouco porque é chato quando você fica
+- **24:34.88** fazendo um pit o tempo todo e tem outro
+- **24:37.08** tipo de pessoa que é até um pouquinho
+- **24:38.72** menos pior mas continua sendo uma merda
+- **24:40.68** do mesmo jeito que é a pessoa que ela
+- **24:42.48** faz até boas sequências de hisor mas
+- **24:44.92** todas elas terminam com um pit sempre ou
+- **24:48.24** seja ele começa a falar de algum assunto
+- **24:50.44** Fica previsível que ele vai fazer um pit
+- **24:53.36** então exe uma forma correta de fazer eu
+- **24:56.08** vou ensinar nessa Live aqui eu tô dando
+- **24:58.80** todo esse contexto para poder ensinar na
+- **25:01.00** prática para vocês Qual é a forma
+- **25:03.00** correta de fazer Então essas três coisas
+- **25:05.48** o lifestyle o estilo de vida o conteúdo
+- **25:09.64** técnico e a opinião as suas visões sobre
+- **25:13.12** o mundo eles vão formar no final os
+- **25:16.64** artifícios que você precisa para levar o
+- **25:18.80** seu cliente à venda
+- **25:21.64** Beleza o lance é que vocês dividem essas
+- **25:25.08** três coisas como três coisas diferentes
+- **25:27.80** e e esse é o principal erro de vocês na
+- **25:29.76** hora de produzir Stories vocês tratam
+- **25:32.60** lifestyle conteúdo e opinião como sendo
+- **25:35.96** três coisas diferentes sendo que eles
+- **25:38.80** são uma coisa só eles são uma coisa só
+- **25:43.52** livestyle conteúdo e opinião não tão
+- **25:46.16** separados por quê Porque aqui existe
+- **25:49.44** você e você é um
+- **25:53.12** líder você é um líder um guia de uma
+- **25:56.84** audiência específica
+- **25:58.76** e você como líder você guia uma
+- **26:01.88** audiência uma comunidade uma
+- **26:07.88** tribo em direção a um grande
+- **26:12.16** propósito em direção a uma transformação
+- **26:15.16** em direção a um sonho em direção a uma
+- **26:18.68** promessa e você no meio do caminho
+- **26:21.52** combate um
+- **26:25.72** inimigo então você leva sua
+- **26:29.88** audiência para uma promessa você é um
+- **26:32.56** líder você atrai uma comunidade através
+- **26:36.48** da sua personalidade você atrai uma
+- **26:39.20** comunidade e você aponta para essa
+- **26:41.72** comunidade um propósito a ser seguido um
+- **26:45.00** fim a ser alcançado E no meio do caminho
+- **26:47.68** vocês têm que combater um inimigo a
+- **26:49.56** venda ela acontece aqui no meio do
+- **26:51.28** caminho porque a venda o que que ela é
+- **26:53.92** nada mais é do que a [ __ ] da
+- **26:56.72** ferramenta ela nada mais é do que a
+- **26:59.20** ferramenta que você vai entregar paraa
+- **27:01.44** sua audiência para que ela consiga
+- **27:03.60** chegar junto com você no propósito Esse
+- **27:06.68** é o principal erro narrativo que vocês
+- **27:08.68** que vocês cometem Cara vocês colocam o
+- **27:11.00** produto como
+- **27:13.20** fim na sua comunicação o produto jamais
+- **27:16.80** pode ser o fim ele sempre tem que ser o
+- **27:19.48** meio o meio para atingir alguma coisa o
+- **27:22.44** meio para chegar em algum lugar o meio
+- **27:24.24** para completar uma missão que você como
+- **27:26.80** líder deixou Clara para
+- **27:29.60** audiência então o conteúdo o que que ele
+- **27:32.64** é dentro dessa história porque isso aqui
+- **27:34.72** é a história de um movimento cara um
+- **27:36.84** movimento ele é isso é uma tribo
+- **27:38.80** engajada que segue um
+- **27:41.52** líder em direção a um propósito uma
+- **27:45.24** causa e no meio do caminho combate um
+- **27:48.16** inimigo isso é um movimento Ok Isso é
+- **27:51.92** criação de
+- **27:53.44** movimento como é que eu uso então de
+- **27:56.84** forma prática isso aqui nos Stories
+- **27:58.84** vamos entender o seguinte a minha função
+- **28:01.32** nos Stories é criar
+- **28:03.56** crônicas E essas crônicas elas servem
+- **28:06.72** para quê elas servem para atrair a
+- **28:12.20** atenção elas servem para elevar a
+- **28:18.04** consciência e elas servem para aquecer
+- **28:20.96** as
+- **28:23.52** pessoas para que depois eu possa fazer a
+- **28:26.40** última fase que é a conversão
+- **28:30.28** que é onde eu vendo para essas pessoas
+- **28:32.08** de fato Só que essa conversão ela é só o
+- **28:34.52** meio do caminho porque ela não é o fim o
+- **28:37.12** produto é a fera que você como líder
+- **28:39.68** entrega PR audiência chegar no propósito
+- **28:41.72** junto com você por isso o que que eu
+- **28:44.68** preciso
+- **28:45.72** entender que a minha fun nos Stories é
+- **28:48.44** unir lifestyle conteúdo e opinião em
+- **28:52.32** crônicas da realidade porque concorda
+- **28:55.84** comigo concorda comigo concorda comigo
+- **29:00.64** que concorda comigo que você como um
+- **29:04.72** líder Ok você como um
+- **29:08.32** líder você tem um
+- **29:11.36** discurso e esse discurso ele não é sobre
+- **29:14.48** o seu produto esse discurso ele é sobre
+- **29:16.92** um propósito ele é sobre um sonho ele é
+- **29:21.32** sobre uma
+- **29:23.52** transformação ele não pode ser sobre um
+- **29:26.44** produto o produto
+- **29:28.60** ele é só o
+- **29:30.96** meio PR as pessoas alcançarem essa
+- **29:33.88** transformação então por exemplo a
+- **29:36.20** Marília perguntou aqui Como assim o fim
+- **29:38.68** seria para depois da compra a pessoa
+- **29:40.52** continuar sendo LTV cara para de ter
+- **29:42.76** pensamento só de negócio LTV ele também
+- **29:44.88** é uma consequência de você de fato estar
+- **29:47.28** levando a audiência para uma causa maior
+- **29:49.96** você precisa ter um projeto por trás do
+- **29:52.08** seu produto todo produto atenção nisso
+- **29:55.00** aqui galera todo produto ele tem que ter
+- **29:57.52** um por
+- **29:59.36** trás o produto ele tem um objetivo maior
+- **30:02.68** ele tá levando as pessoas para algum
+- **30:04.96** lugar PR Onde você tá levando a sua
+- **30:07.96** audiência comprando uma vez comprando a
+- **30:10.48** segunda vez fazendo parte dos seus
+- **30:12.92** outros programas renovando com você
+- **30:15.68** acendendo nas tuas ofertas tudo que o
+- **30:18.00** cliente tá fazendo é ficar no mais
+- **30:19.68** próximo dessa grande Roma desse grande
+- **30:22.72** sonho dessa grande transformação na vida
+- **30:25.60** deles que você prometeu e que você como
+- **30:28.60** líder diz que vocês vão alcançar então
+- **30:30.88** vocês precisam aumentar a visão de vocês
+- **30:33.76** PR entender que quando eu tô vendendo um
+- **30:35.48** produto vender o produto é o meio do
+- **30:37.96** caminho é só a aceitação do chamado que
+- **30:40.40** a audiência tem para me seguir em
+- **30:42.32** direção a um projeto uma finalidade
+- **30:44.40** concreta que a gente tem pro mundo uma
+- **30:47.08** coisa que a gente realmente quer
+- **30:48.44** conquistar seja a riqueza seja a
+- **30:50.64** liberdade seja uma maior valorização
+- **30:53.04** profissional mas é sempre um objetivo
+- **30:55.20** filosófico que é o propósito do
+- **30:56.76** movimento
+- **30:58.40** e é para ele que o discurso tem que
+- **30:59.80** apontar não pro produto
+- **31:02.64** entendeu a comunicação ela aponta pro
+- **31:05.56** propósito do movimento e o produto é só
+- **31:07.72** o meio do caminho para que esse
+- **31:09.12** propósito para que essa causa para que
+- **31:11.24** esse sonho de transformação dessas
+- **31:13.68** pessoas dessa audiência seja com mais
+- **31:16.24** dinheiro seja com mais saúde seja com
+- **31:17.92** mais valorização profissional seja
+- **31:19.84** alcançado
+- **31:22.60** entendeu Essa é a parada então se eu
+- **31:25.84** tenho isso claro o que que eu entendo
+- **31:27.44** que esse Líder ele tem um discurso e o
+- **31:30.00** que que é o lifestyle do líder o
+- **31:33.80** lifestyle cara é só uma forma de você
+- **31:36.16** mostrar que você vive o seu
+- **31:38.24** discurso lifestyle nada mais é do que
+- **31:41.20** isso cara lifestyle nada mais é do que
+- **31:44.56** você conseguir mostrar na prática que
+- **31:46.68** você vive aquilo que você promete então
+- **31:49.56** não tem mistério para criar lifestyle
+- **31:51.68** tem método eu vou ensinar nessa Live
+- **31:54.08** ainda mas não tem mistério não é um
+- **31:55.80** troço difícil lifestyle é só entender
+- **31:58.48** que você vive aquilo que você promete
+- **32:00.56** então se eu prometo aquilo eu preciso
+- **32:02.04** viver Davi eu não vivo o que eu prometo
+- **32:03.92** [ __ ] então o seu lugar não é no digital
+- **32:07.28** criança então seu lugar não é no
+- **32:13.16** digital
+- **32:15.00** beleza e aí beleza eu tenho aqui o meu
+- **32:17.40** discurso meu lifestyle ele é uma forma
+- **32:19.28** de tangibilizar o meu discurso de
+- **32:21.44** mostrar que eu vivo o que eu tô te
+- **32:23.12** prometendo as minhas opiniões
+- **32:26.16** o que que elas são
+- **32:28.96** elas são só ramificações desse discurso
+- **32:32.64** porque se eu tenho um discurso sobre uma
+- **32:34.60** audiência específica concorda comigo que
+- **32:37.04** as minhas opiniões elas também são
+- **32:39.08** conectadas com esse discurso
+- **32:41.20** principal óbvio que elas são conectadas
+- **32:43.68** com esse discurso principal Afinal eu
+- **32:45.84** acredito nisso se eu acredito nisso
+- **32:48.44** todas as minhas opiniões pessoais vão
+- **32:50.80** levar ao meu
+- **32:53.88** propósito todas as opiniões pessoais vão
+- **32:56.84** levar a minha causa vão levar ao minha
+- **32:59.64** finalidade no mundo vão levar aquilo que
+- **33:01.68** eu quero construir na vida das pessoas
+- **33:04.80** Óbvio e o meu conteúdo Davi o meu
+- **33:08.12** conteúdo ele é
+- **33:11.44** também pílulas né então ele é também uma
+- **33:14.48** forma de entregar pras pessoas pequenas
+- **33:17.24** pílulas e ferramentas que ajudem ela
+- **33:19.68** compreender melhor as minhas opiniões
+- **33:21.56** compreender melhor o meu estilo de vida
+- **33:24.24** compreender melhor a transformação
+- **33:30.56** que eu tenho para entregar para essas
+- **33:32.12** pessoas sendo assim conteúdo vida
+- **33:35.32** pessoal E opinião são uma coisa só tudo
+- **33:38.96** é você e tudo é como você mostra que
+- **33:43.12** você é de fato um guia confiável para
+- **33:46.16** falar sobre a vida e as questões da vida
+- **33:49.44** da audiência e que realmente pode
+- **33:52.56** resolver os problemas que as pessoas têm
+- **33:54.48** em relação a essas questões
+- **33:58.20** faz sentido Essa é a forma correta de
+- **34:00.56** pensar por isso o que que eu preciso
+- **34:03.60** fazer nos Stories na prática essas
+- **34:06.48** crônicas onde eu misturo então eu sempre
+- **34:10.28** eu nunca vou fazer nos Stories
+- **34:18.16** lifestyle ou
+- **34:23.12** conteúdo ou opinião
+- **34:28.84** eu vou imaginar que os meus Stories eles
+- **34:31.36** são cenas dessas
+- **34:33.92** crônicas o meu lifestyle o que que ele
+- **34:37.96** é o meu
+- **34:40.12** lifestyle ele é o
+- **34:48.16** cenário
+- **34:50.64** percebe ele é o
+- **34:53.20** cenário as minhas opiniões
+- **34:58.44** são a moral da
+- **35:04.88** história e os meus conteúdos técnicos
+- **35:08.72** mesmo as coisas que eu ensino nos
+- **35:11.24** Stories eles são o quê eles são as
+- **35:16.88** missões eles são os trabalhos eles são
+- **35:19.96** as
+- **35:21.32** ferramentas ferramentas para quê para
+- **35:24.44** compreender a minha moral da história
+- **35:26.88** Então vou dar um exemplo simples eu
+- **35:28.92** quero falar para você que a moral da
+- **35:30.92** história é nada vale mais do que
+- **35:32.84** autenticidade então eu vou lá e eu vou
+- **35:34.88** te entregar nos Stories um conteúdo te
+- **35:37.24** explicando o que é a autenticidade e
+- **35:39.28** como construir uma personalidade
+- **35:40.84** magnética como líder para que no final
+- **35:43.32** você perceba isso entenda que a
+- **35:46.72** autenticidade vale muito mais agora eu
+- **35:48.68** quero fazer um uma outra moral da
+- **35:50.44** história vocês pensam Marketing com
+- **35:52.52** cabeça de engenheiro e eu quero que
+- **35:54.20** vocês pensem com cabeça de sociólogo
+- **35:56.16** cabeça de líder [ __ ] Beleza então vou
+- **35:59.60** fazer um conteúdo explicando como criar
+- **36:02.20** comunidades e a lógica por trás das
+- **36:04.20** redes sociais para que no final vocês
+- **36:06.52** compreendam o marketing de forma mais
+- **36:08.64** humana o meu conteúdo ele é um meio para
+- **36:11.60** que você compreenda a minha visão de
+- **36:13.04** mundo e o meu estilo de vida ele é o
+- **36:15.76** cenário onde essa visão de mundo
+- **36:17.44** acontece Claro é onde você vai conseguir
+- **36:19.76** ver que eu de fato estou vivendo aquilo
+- **36:22.96** ali que eu tô te
+- **36:25.64** prometendo que eu de fato faço aquilo
+- **36:28.80** que eu tô te dizendo que você vai fazer
+- **36:30.52** então as três coisas elas são conectadas
+- **36:33.32** e elas formam uma coisa chamada elas
+- **36:37.44** formam uma coisa chamada Story
+- **36:41.96** doing Porque se o lugar é o
+- **36:46.08** Stories Ele deveria ser um lugar de
+- **36:48.72** storytelling não é Ou seja de contar
+- **36:51.68** histórias mas não o Stories não é um
+- **36:54.68** lugar de storytelling o Stories é um
+- **36:56.84** lugar de
+- **36:58.56** ou seja ser a história viver a história
+- **37:01.96** fazer a história e trazer o meu cliente
+- **37:04.04** junto comigo para que eu desbloquei nele
+- **37:06.00** uma coisa chamada epicidade
+- **37:08.68** e faça ele se sentir dentro de uma
+- **37:12.08** jornada Épica junto comigo eu sou um
+- **37:15.64** guia e eu trago esse herói para dentro
+- **37:18.40** de uma jornada Épica onde eu tiro ele da
+- **37:20.36** realidade comum e ele passa a viver
+- **37:22.40** dentro da minha atmosfera da minha
+- **37:24.56** atmosfera de conteúdo da minha atmosfera
+- **37:26.48** de opinião da minha atmosfera de estilo
+- **37:28.80** de vida ele passa a querer ser daquele
+- **37:30.76** jeito a pertencer à aquela comunidade
+- **37:32.44** por isso ele gera conexão
+- **37:34.52** comigo não é difícil de entender então
+- **37:37.28** isso é Story doing o líder de movimento
+- **37:39.96** ele não ensina ele
+- **37:41.64** documenta então pare de produzir
+- **37:44.88** conteúdo pros
+- **37:48.64** Stories pare de produzir conteúdo pros
+- **37:52.40** Stories e comece a documentar conteúdo
+- **37:56.48** pros Stories
+- **37:59.72** que que é documentar conteúdo tu vai
+- **38:01.84** viver a tua vida vai fazer o que tu
+- **38:03.44** acredita vai em direção ao seu propósito
+- **38:05.64** vai comunicar isso pro mundo e vai
+- **38:07.28** trazer a audiência junto com você e ela
+- **38:09.12** vai
+- **38:10.12** comprar é simples o processo cara é
+- **38:13.00** simples o processo você como um
+- **38:15.08** Idealista você está indo para algum
+- **38:17.12** lugar não é você tá indo para algum
+- **38:19.72** lugar se você tem algum conhecimento
+- **38:22.08** esse conhecimento ele te leva a algum
+- **38:24.08** lugar ele te faz conseguir algo a mais
+- **38:26.64** no mundo no
+- **38:27.96** não faz naturalmente Você tá indo para
+- **38:30.04** lá você tá se desenvolvendo em direção a
+- **38:32.72** isso você tá vivendo aquilo que você
+- **38:35.52** aprendeu então por exemplo se eu sou um
+- **38:37.52** cara que eu ensino as mulheres a serem
+- **38:39.32** mais elegantes Eu sou uma mulher e eu
+- **38:41.04** ensino as mulheres a serem mais
+- **38:42.48** elegantes né Tem até uma mentorada nossa
+- **38:44.96** incrível a DD a DD ela tem um movimento
+- **38:48.16** que chama-se elegante do seu jeito então
+- **38:51.56** ela desconstrói os
+- **38:53.48** padrões vigentes de elegância E cria uma
+- **38:56.76** forma de elegância é muito mais
+- **38:58.32** autêntica tem um movimento que é
+- **39:00.28** elegante do seu jeito então para onde a
+- **39:02.80** Dedê está indo ela tá indo para um mundo
+- **39:06.28** onde as pessoas podem ser elegantes do
+- **39:08.60** seu jeito se sentem bonitas na frente do
+- **39:10.96** espelho onde todas as mulheres vestem o
+- **39:13.36** que querem se sentem
+- **39:15.80** bem entendem de vestimento entendem de
+- **39:18.80** coloração entendem as melhores roupas
+- **39:20.60** para elas beleza é um mundo onde há mais
+- **39:23.24** elegância um mundo onde há mais beleza é
+- **39:26.68** isso para lá que ela tá indo então o que
+- **39:29.72** que ela vai fazer então o que que ela
+- **39:31.80** vai fazer ela vai mostrar isso cara é
+- **39:34.28** muito simples ela mostrar isso ela vai
+- **39:36.08** mostrar ela sendo elegante ela
+- **39:38.92** aprendendo mais sobre elegância ela
+- **39:40.92** frequentando lugares elegantes ela vai
+- **39:43.08** no
+- **39:44.28** lifestyle que é um dos pilares do story
+- **39:46.92** doing doing lembra tem três pilares
+- **39:49.56** lifestyle opinião e conteúdo no
+- **39:51.96** lifestyle que é o primeiro Pilar do
+- **39:54.12** story doing ela vai fazer o quê mostrar
+- **40:03.08** nas opiniões o que que ela vai fazer
+- **40:05.16** comentar então ela não só vai mostrar
+- **40:07.76** ela num restaurante luxuoso mas ela vai
+- **40:10.16** lá e vai publicar uma sequência falando
+- **40:12.32** sobre a importância do Luxo a
+- **40:14.12** importância de frequentar lugares
+- **40:15.68** elegantes e o quanto como quando você se
+- **40:17.88** acostuma com lugares ruins e com coisas
+- **40:20.56** não elegantes e com coisas sem beleza a
+- **40:23.32** sua vida vai ficando ruim vai ficando
+- **40:25.12** sem elegância vai ficando sem beleza e
+- **40:26.92** depois depois ela entra com conteúdo
+- **40:29.00** explicando como entender o seu estilo e
+- **40:32.16** como e como não
+- **40:36.24** é viver isso na prática que ela ensina a
+- **40:39.48** viver e não tem nada a ver com
+- **40:41.48** ostentação não tem nada a ver com
+- **40:43.60** mostrar luxo só não tem nada a ver com
+- **40:46.44** mostrar um estilo de vida milionário tem
+- **40:48.72** a ver com mostrar o que você promete O
+- **40:50.92** problema é que vocês querem desculpa
+- **40:52.44** para ser incongruentes então vocês
+- **40:54.44** querem ficar prometendo coisas que vocês
+- **40:56.12** não TM como mostrar
+- **40:59.92** E aí vocês ficam com medo de aparecer
+- **41:03.00** nos Stories porque vocês estão querendo
+- **41:05.52** prometer uma coisa que vocês não dão
+- **41:07.16** conta de mostrar você não precisa ser
+- **41:09.24** multimilionário se você vende vendas
+- **41:11.68** mostre-se vendendo mostra você fazendo
+- **41:14.56** reuniões e fechando todos os dias mostra
+- **41:17.16** você conversando com clientes viajando
+- **41:19.28** para falar com
+- **41:20.80** cliente vivendo a vida de um vendedor
+- **41:23.44** transformado vivendo a vida de alguém
+- **41:25.52** que domina Skills das vendas como é que
+- **41:27.72** é a vida de quem domina vendas ué se
+- **41:30.16** você domina vendas você sabe [ __ ] como
+- **41:33.36** é que é a vida de uma mulher que tem
+- **41:35.00** saúde mental e que resolveu suas doenças
+- **41:40.44** crônicas como é que eu consigo viver né
+- **41:42.88** a a a a Ítala psicanalista perguntou
+- **41:45.64** aqui Davi como fazer isso com a saúde da
+- **41:48.60** mulher que tem doenças crônicas do
+- **41:51.52** feminino isso impede ela de viver
+- **41:54.24** qualidade de vida mas como é a vida essa
+- **41:56.60** mulher ela vai morrer ela vai cometer
+- **41:58.28** suicídio não vai cara como vive essa
+- **42:00.64** mulher como essa mulher vive lidando com
+- **42:03.04** a doença dela Como ela deve viver uma
+- **42:06.68** pergunta simples como você vive você é
+- **42:08.84** exatamente o tipo de pessoa que você
+- **42:10.44** ajudou não é você sabe como resolver
+- **42:12.36** então é só mostrar como você
+- **42:15.88** vive percebe que não tem dificuldade
+- **42:18.36** Cara isso aqui extremamente simples
+- **42:20.96** extremamente
+- **42:22.88** simples como vive como age e como
+- **42:28.12** enxerga não só como vive mas como
+- **42:30.48** enxerga a vida o campo dos Stories ele é
+- **42:33.84** muito baseado nos significados Então
+- **42:35.96** quais significados você dá paraas
+- **42:38.64** coisas que a sua audiência precisa dar
+- **42:41.24** também se ela quiser viver dessa forma
+- **42:43.36** se ela quiser adquirir essa
+- **42:45.60** transformação tá essa é a parte mais
+- **42:48.04** teórica agora vamos pra parte um pouco
+- **42:50.12** mais prática tá Vocês entenderam isso
+- **42:52.48** aqui escreve
+- **42:53.92** sim Vocês entenderam Story doing aluma
+- **42:57.48** dúvida sobre Story doing é simples cara
+- **43:00.40** o lifestyle é
+- **43:02.32** mostrar no lifestyle você
+- **43:07.12** mostra na opinião você dá sentido e no
+- **43:11.92** conteúdo você ensina a viver aquilo
+- **43:14.60** pronto
+- **43:15.52** resolvido quando que vai dar crise
+- **43:18.12** Quando que vai ser difícil quando você
+- **43:19.60** quer prometer uma coisa que você não
+- **43:21.36** vive quando você quer ensinar uma coisa
+- **43:23.68** que você não sabe ensina o que tu sabe
+- **43:25.80** [ __ ] não Tem uma galera que vem pro
+- **43:28.24** digital não sei fazer o qu mas as
+- **43:30.32** pessoas que realmente são Donas de
+- **43:31.72** negócio as pessoas que realmente são
+- **43:33.92** sérias aqui no digital elas vão
+- **43:35.72** compreender o que eu tô falando essa
+- **43:37.64** essa Live ela é pra gente séria né o meu
+- **43:39.72** conteúdo ele é pra gente séria não é
+- **43:41.24** para a charar latão que quer vender um
+- **43:43.28** negócio que não sabe entendeu Você tem
+- **43:45.80** que de fato saber o que você tá dizendo
+- **43:48.36** porque aí você consegue
+- **43:50.08** eh facilmente mostrar isso pras
+- **43:53.24** pessoas mostrar como é tá aí como é tá
+- **43:56.00** aí como éessa
+- **43:58.00** como é a vida de quem sabe disso mostra
+- **44:00.32** E aí a audiência naturalmente ela vai
+- **44:02.12** querer seriada por você pertencer a essa
+- **44:05.36** vida que você vive Beleza então
+- **44:08.00** entendendo a lógica do story doing a
+- **44:10.16** gente consegue entrar na parte mais
+- **44:12.44** prática Tá o que que eu preciso fazer um
+- **44:15.52** Story
+- **44:18.12** doing então a função dos Stories é fazer
+- **44:21.56** um Story doing de
+- **44:25.36** doutrina é um de doutrinação doutrinação
+- **44:28.96** como vocês sabem é implantar
+- **44:33.20** crenças quais crenças eu tenho que
+- **44:35.64** implantar ora todas que a sua audiência
+- **44:38.64** precisa ter na cabeça para ter desejo de
+- **44:40.88** comprar o seu produto o que que é
+- **44:43.36** doutrinação a gente já entendeu já deu
+- **44:45.08** uma aula sobre isso doutrinação é atrair
+- **44:47.84** a atenção elevar o nível de consciência
+- **44:50.20** aí aquecer a pessoa para uma oferta para
+- **44:52.44** Que ela possa depois ser convertida que
+- **44:55.16** é o que vem depois da doutrinação
+- **44:59.00** Beleza então o que que eu preciso fazer
+- **45:01.92** nos
+- **45:04.32** Stories beleza que que eu preciso fazer
+- **45:07.72** nos Stories muito simples eu preciso
+- **45:11.40** atrair a
+- **45:14.40** atenção tá preciso atrair a
+- **45:20.28** atenção eu preciso elevar
+- **45:23.44** consciência Eu preciso aquecer para uma
+- **45:26.24** oferta
+- **45:30.00** E aí no meio
+- **45:33.28** aqui eu coloco o
+- **45:38.12** mrd que o que que é o mrd eu já dei uma
+- **45:41.00** aula sobre isso sobre construção de
+- **45:42.68** comunidade para construir uma comunidade
+- **45:44.84** forte eu tenho que ter mito rito e
+- **45:48.96** doutrina Só que tem uma formaa prática
+- **45:51.52** de fazer isso que é a seguinte vocês vão
+- **45:54.40** fazer assim ó vamos na prática de como é
+- **45:56.52** que você vai construir bons
+- **45:58.76** Stories passo
+- **46:00.96** um passo um você vai mapear você vai
+- **46:04.80** mapear os seus principais
+- **46:08.16** valores podem ser 5 6 7 8 valores
+- **46:11.96** centrais Quais são os seus principais
+- **46:15.96** valores passo dois você vai mapear
+- **46:19.64** pontos de
+- **46:23.20** desejo passo três você vai mapear pontos
+- **46:26.56** de
+- **46:30.92** conexão beleza e aí que que você vai
+- **46:34.24** fazer na prática que que você vai fazer
+- **46:36.08** na prática com isso mapeado eu não
+- **46:38.72** acredito que você tenha que postar
+- **46:40.04** Stories todos os dias não acredito não
+- **46:42.20** acredito nesse negócio ai você precisa
+- **46:44.16** postar 15 Stories todo dia não precisa
+- **46:47.08** ser todo dia precisa ser com estratégia
+- **46:49.28** com intencionalidade né postar menos mas
+- **46:52.72** com uma intencionalidade maior é muito
+- **46:55.12** mais inteligente do que postar [ __ ]
+- **46:57.96** sem saber o que tá fazendo Então qual é
+- **46:59.76** que é a lógica a lógica dos Stories é só
+- **47:02.36** uma cara a lógica dos Stories é só uma
+- **47:05.20** eu tenho uma linha do tempo OK e essa
+- **47:08.64** linha do tempo representa o ciclo de um
+- **47:11.24** dia essa linha do tempo representa o
+- **47:14.00** ciclo de um dia que que eu preciso fazer
+- **47:17.16** nos Stories muito simples eu preciso
+- **47:20.04** atrair a atenção elevar o nível de
+- **47:23.32** consciência aquecer as pessoas
+- **47:27.24** e às vezes fazer um CTA e às vezes
+- **47:31.72** converter mas eu não converto sempre
+- **47:34.16** Então existe Story
+- **47:38.72** doing fora de
+- **47:42.60** campanha quando eu não tô em lançamento
+- **47:45.28** quando eu não tô vendendo nenhum
+- **47:47.44** evento quando eu não tenho um produto
+- **47:50.00** que eu tô o tempo todo vendendo ali e
+- **47:52.52** existe o Story doing dentro de campanha
+- **47:55.12** eu vou falar primeiro fora de campanha
+- **47:56.88** Depois eu falo dentro de campanha como é
+- **47:58.88** que é o fora de campanha muito simples
+- **48:01.32** eu começo os primeiros Stories do dia
+- **48:04.00** imagina que eu separe blocos assim
+- **48:07.44** ó então eu vou ter
+- **48:10.36** aqui sempre quando eu começo meus
+- **48:12.92** Stories não adianta eu ir direto ao
+- **48:14.80** assunto cara não adianta eu ir lá e
+- **48:16.64** falar diretamente o que eu quero falar
+- **48:18.16** porque eu preciso chamar a atenção das
+- **48:19.68** pessoas Então os meus primeiros Stories
+- **48:22.44** eles têm que ser sempre de
+- **48:24.88** atração onde eu vou usar um dos cinco
+- **48:28.44** elementos um dos cinco elementos um dos
+- **48:31.40** seis elementos perdão de atração
+- **48:36.72** polêmica crença
+- **48:39.28** forte afirmação
+- **48:43.32** contraintuitiva recompensa
+- **48:46.12** rápida
+- **48:47.76** lembra
+- **48:51.60** curiosidade ou
+- **48:55.00** identificação então sempre nos primeiros
+- **48:59.24** três a cinco
+- **49:02.28** Stories sempre nos seus primeiros três a
+- **49:05.08** cinco Stories você vai trazer uma
+- **49:07.32** temática Você vai trazer um gancho de
+- **49:10.00** polêmica crença forte afirmação contra
+- **49:11.96** intuitiva recompensa rápida ou
+- **49:14.08** curiosidade que chame a atenção das
+- **49:16.28** pessoas para um
+- **49:18.08** tema
+- **49:20.00** beleza três a cinco Stories vou dar um
+- **49:22.60** exemplo o Vanderson tá falando que ele
+- **49:25.16** vem ele vende então a rotina dele é em
+- **49:27.64** casa beleza se a tua rotina é em casa
+- **49:29.56** Você acredita que os empresários devem
+- **49:31.16** ter rotina em casa Você acredita que
+- **49:33.08** eles devem passar mais tempo com a
+- **49:34.44** família você acredita que a verdadeira
+- **49:36.88** rotina luxuosa e que a verdadeira
+- **49:39.08** ostentação é tempo para ficar com as
+- **49:41.24** mulheres e os filhos e não comprar carro
+- **49:43.40** de luxo acredito ótimo esse é seu
+- **49:45.52** movimento aí vocês entendem bicho você
+- **49:48.92** tem que pegar a maneira que você vive e
+- **49:50.40** entender que ela por si só já é
+- **49:52.00** ideológica todo ser que age é um ser
+- **49:54.32** ideológico toda atitude é uma opinião
+- **49:56.96** não existe atitude sem opinião em toda
+- **49:59.00** atitude você se posiciona então se você
+- **50:01.20** é um cara que não trabalha no escritório
+- **50:03.20** trabalha em casa e tem tempo para
+- **50:04.60** família isso é uma opinião e agora é sua
+- **50:06.40** função ensinar todo mundo a ser assim
+- **50:07.92** também agora é sua função ir lá e dizer
+- **50:10.12** Olha eu acho que esse é o melhor para as
+- **50:11.48** pessoas e se os pais de família
+- **50:13.20** estivessem mais tempo se as pessoas
+- **50:14.76** trabalhassem em casa e elas conseguissem
+- **50:16.96** ter mais Liberdade Elas seriam pessoas
+- **50:18.44** mais felizes eu vou ensinar isso para
+- **50:19.72** elas é minha função porque se eu não
+- **50:20.96** disser ninguém vai dizer então o que que
+- **50:23.08** ele faz ele vai lá e ensina
+- **50:24.80** isso mostra a rotina dele em casa só que
+- **50:28.00** ele primeiro começa com gancho de
+- **50:29.88** atração Então os primeiros três a c
+- **50:32.04** Stories eles precisam chamar a
+- **50:35.12** atenção aí postei esses TRS a c Stories
+- **50:39.20** eu vou colocar aqui alguma
+- **50:44.08** interação essa interação pode ser
+- **50:48.80** resposta pode ser
+- **50:52.20** caixinha pode ser
+- **50:55.64** enquete pode ser a interação que você
+- **50:57.96** quiser então estabelece um
+- **51:00.80** tema estabelece um tema chama atenção e
+- **51:06.28** traz uma
+- **51:08.96** interação
+- **51:10.76** tá depois espera algumas horas e aqui no
+- **51:14.88** meio da interação você pode colocar
+- **51:16.64** interação mais ritual que que é um
+- **51:19.20** ritual é quando você mostra alguma coisa
+- **51:21.72** do seu lifestyle então você tem uma
+- **51:25.56** prática e essa prática é a forma de você
+- **51:28.40** viver um
+- **51:30.16** valor e você vive esse valor associado a
+- **51:33.60** essa prática colocando um mantra então
+- **51:36.68** por exemplo imagina que eu tenho um dos
+- **51:38.32** meus valores que é
+- **51:41.56** entusiasmo e eu acredito que a vida pode
+- **51:43.84** ser entusiasmada que a vida pode ser
+- **51:45.40** mais feliz então eu acredito que a vida
+- **51:47.16** não é
+- **51:50.84** triste então o que que eu
+- **51:54.72** faço que que eu faço
+- **51:58.00** não
+- **52:00.08** é
+- **52:01.92** eu mostro lá posto a praia que eu corro
+- **52:05.32** todos os
+- **52:08.24** dias mostro a praia que eu corro todos
+- **52:10.88** os dias mostro o céu bonito e coloco a
+- **52:14.16** vida não é triste a vida não é triste é
+- **52:16.36** um mantra Esse mantra reforça o meu
+- **52:19.16** valor de entusiasmo
+- **52:27.40** tá reforço o meu valor de entusiasmo e a
+- **52:31.40** prática que eu uso para tangibilizar
+- **52:33.12** Esse mantra é tá perto da natureza é
+- **52:35.24** correr na praia todo dia de manhã então
+- **52:38.28** eu associo isso isso cria uma coisa de
+- **52:40.52** lifestyle mais
+- **52:42.76** opinião cria uma coisa Onde existe uma
+- **52:45.16** associação direta de
+- **52:50.20** lifestyle né E opinião a ele vira um
+- **52:54.40** Story doing mesmo
+- **52:58.64** então eu posto aqui eu começo o dia com
+- **53:02.48** atração depois eu venho pros elementos
+- **53:04.96** de
+- **53:06.00** consciência Educacional de problema
+- **53:08.60** Educacional de solução Deixa eu voltar
+- **53:11.88** aqui
+- **53:12.88** pro cois que a canetinha bugou pera aí
+- **53:17.60** ó aí eu venho PR os elementos de
+- **53:20.52** consciência Educacional de problema
+- **53:27.80** Educacional de
+- **53:32.96** solução quebra de
+- **53:36.28** paradigma análise ao estudo de caso
+- **53:39.56** conteúdo técnico onde eu vou elevar o
+- **53:43.00** nível de consciência vou dar pequenas
+- **53:45.76** pílulas da minha ferramenta e da minha
+- **53:48.08** transformação para que as pessoas
+- **53:49.44** entendam que eu possa ajudá-las E aqui
+- **53:51.76** depois vem outra interação vem mais
+- **53:55.04** uma vem V mais uma resposta caixinha ou
+- **53:58.92** enquete e mais um algo do mrd símbolo
+- **54:04.00** ritual por aí vai entendeu E aí depois
+- **54:07.68** eu uso essas ferramentas eu uso essas
+- **54:11.32** ferramentas de interação Eu uso as
+- **54:14.20** respostas do
+- **54:17.92** Direct Eu uso as respostas da caixinha
+- **54:21.08** para quê Eu uso as respostas do Direct
+- **54:24.44** Eu uso as respostas da caixinha Eu uso o
+- **54:27.00** resultado da enquete para quebrar
+- **54:28.96** objeções e gerar desejo cara então eu
+- **54:31.68** pego desses
+- **54:33.36** elementos e trago aqui quebra de
+- **54:35.92** objeções
+- **54:38.72** e geração de
+- **54:43.16** desejo e aí no meio desse aquecimento
+- **54:46.28** não preciso terminar o aquecimento para
+- **54:47.96** depois fazer um CTA se eu quero vender
+- **54:50.64** alguma coisa quero te levar para algum
+- **54:52.36** menat quero te levar para dentro de
+- **54:54.72** alguma de alguma o que que eu vou fazer
+- **54:57.60** no meio desse aquecimento onde depois de
+- **55:00.64** ter estabelecido a chamada de atenção
+- **55:03.12** elevado o nível de consciência Eu vou
+- **55:06.52** usar das suas interações eu vou usar das
+- **55:10.04** respostas da Galera no Direct das coisas
+- **55:12.40** que o pessoal me manda para conversar
+- **55:14.36** com a audiência quebrando objeção e
+- **55:16.56** gerando
+- **55:21.56** desejo
+- **55:23.32** percebe vou quebrar objeção e gerar
+- **55:25.68** desejo mostrar PR as pessoas o que elas
+- **55:27.68** ganham se elas ouvirem o que eu falei e
+- **55:30.04** o que elas perdem se elas não ouvirem o
+- **55:31.96** que eu falei e aí naturalmente eu vou
+- **55:33.84** gerar desejo eu vou gerar aquecimento eu
+- **55:36.08** vou quebrar objeções eu vou mostrar
+- **55:38.52** autoridade e aí que que eu faço logo em
+- **55:40.64** seguida no meio do aquecimento eu faço
+- **55:43.28** um CTA se eu quiser vender as pessoas ou
+- **55:46.04** levar a galera para algum lugar eu faço
+- **55:47.80** um Call to Action uma chamada para
+- **55:51.20** ação aí eu faço esse Call to Action essa
+- **55:55.32** chamada para ação
+- **55:58.92** beleza E continuo gerando aquecimento o
+- **56:02.32** que que eu fiz aqui eu vendi sem vender
+- **56:04.40** Então vou dar um exemplo para vocês na
+- **56:06.80** prática disso aqui imagina que eu começo
+- **56:08.92** meu dia não começo lá meu dia e aí eu
+- **56:11.44** posto lá um Stories eu começo o dia
+- **56:14.40** postando Stories assim por exemplo eu
+- **56:16.40** fui para São Paulo essa semana né Eu fui
+- **56:19.64** para São Paulo essa
+- **56:22.08** semana eu comecei o dia fazendo o qu eu
+- **56:26.64** o dia eu comecei o dia com uma chamada
+- **56:30.08** de atenção de curiosidade dizendo Hoje
+- **56:32.00** eu vou ser hipócrita adivinha por era
+- **56:34.12** porque eu tava indo para São Paulo e eu
+- **56:35.68** brinco que a vida não é triste é você
+- **56:37.16** que mora em São Paulo porque eu moro na
+- **56:38.84** frente do mar em juran internacional
+- **56:40.72** Então eu fui lá e falei assim ó Hoje eu
+- **56:42.68** vou ser hipócrita aí ó Isso foi o qu
+- **56:45.00** atenção atração de
+- **56:47.28** atenção entendeu logo em seguida eu vou
+- **56:50.76** mostrar para vocês aqui deixa eu ver se
+- **56:52.32** eu
+- **56:53.96** consigo mais do que falar mostrar para
+- **56:56.92** vocês na prática Esse dia foi meus
+- **56:59.28** Stories foram muito bons
+- **57:01.36** cara nesse dia meus Stories foram muito
+- **57:08.56** bons Olha só deixa eu catar aqui para
+- **57:11.80** vocês entenderem do que eu tô falando Ah
+- **57:15.88** não meu stó meu coisa não tá logado aqui
+- **57:18.44** calma aí calma aí calma aí calma aí
+- **57:20.68** deixa eu ver se eu consigo fazer um
+- **57:22.12** negócio
+- **57:23.92** aqui deixa eu ver se eu consigo fazer um
+- **57:27.08** negócio legal
+- **57:33.40** aqui não vai dar não vai dar tentei
+- **57:35.92** fazer um negócio mas vou ter que fazer
+- **57:38.08** isso aqui depois pois eu mostro para
+- **57:40.00** você enfim vê meus histórias de sábado
+- **57:41.68** lá vê meas histórias de sábado que vocês
+- **57:43.52** vão entender eu comecei o dia mostrando
+- **57:45.56** que eu ia para São Paulo aí abri uma
+- **57:47.52** caixinha de pergunta aí o pessoal
+- **57:49.08** começou a interagir e uma pessoa
+- **57:50.88** específica o que que ela fez ela foi lá
+- **57:52.76** e me mandou assim Davi o que você achou
+- **57:55.32** do
+- **57:56.88** ter falado que mulher não pode ser ce
+- **58:00.16** né que que você achou lá da treta do
+- **58:02.96** thalis Gomes aí que que eu fiz que que
+- **58:05.24** eu fiz eu abri um looping de consciência
+- **58:10.12** e usei dessa treta do Talis que é o
+- **58:12.44** negócio que chama atenção para elevar o
+- **58:15.04** nível de consciência da Galera então eu
+- **58:16.60** comecei o dia mostrando ó Hoje eu vou
+- **58:18.56** ser hipócrita e terei que contra as
+- **58:20.56** minhas próprias palavras que que é isso
+- **58:22.16** é um gatilho de atração usando o gancho
+- **58:24.92** de atenção da ade aí logo depois da
+- **58:28.04** Atração eu poderia ter demorado três a
+- **58:30.92** cinco Stories para fazer isso mas eu
+- **58:32.56** decidi fazer em em em um Story só em
+- **58:37.08** seguida caixinha de pergunta a vida não
+- **58:39.28** é triste e para onde eu estou indo aí o
+- **58:41.60** pessoal começou PR para uma frequência
+- **58:44.48** de conflito que é São Paulo aí eu botei
+- **58:46.68** Bora respirar o ar mais puro do Brasil e
+- **58:49.52** possivelmente encontrar o futuro
+- **58:51.24** perfeito ou seja continuei com
+- **58:54.32** curiosidade continuei com Curiosidade
+- **58:57.12** você ainda não sabe para onde eu tô indo
+- **58:59.40** aí Eles continuam prestando atenção aí
+- **59:01.60** em seguida eu fui lá e divulguei o
+- **59:02.96** evento eu falei futuro Prefeito porque
+- **59:05.24** eu acredito realmente que o Pablo Marçal
+- **59:08.20** tem uma chance muito grande de ganhar a
+- **59:09.52** eleição e eu ia palestrar no mesmo
+- **59:11.76** evento que ele então eu fui lá e postei
+- **59:13.76** né o a lineup eu do lado lá do
+- **59:18.28** do do Pablo enfim aí São Paulo eu
+- **59:21.56** continuei Já estou com saudade da praia
+- **59:23.72** aí alguém foi lá e perguntou o que achou
+- **59:25.64** do posicionamento do thalis nisso que a
+- **59:27.76** pessoa comentou eu usei da própria
+- **59:31.08** caixinha de pergunta eu usei da própria
+- **59:33.64** caixinha de pergunta para começar a
+- **59:36.08** elevar o nível de consciência da
+- **59:37.80** audiência sobre um assunto específico
+- **59:40.40** que eu só ia terminar de falar no dia
+- **59:43.72** seguinte só que eu já usei eu já usei a
+- **59:49.08** a a a caixinha de pergunta para isso fui
+- **59:51.92** lá e botei então a minha opinião aí o
+- **59:54.00** que que eu fui eu fui expressei a minha
+- **59:55.44** opinião só que como eu sou um líder de
+- **59:57.24** movimento a minha opinião também é
+- **59:59.04** conteúdo porque a maneira que eu vejo o
+- **01:00:01.32** mundo ensina vocês a ver o mundo como
+- **01:00:03.16** Idealista isso que é massa quando você
+- **01:00:06.32** se posiciona como líder de movimento as
+- **01:00:08.12** suas opiniões também ensinam alguma
+- **01:00:10.04** coisa pra audiência aí eu fui lá falou
+- **01:00:12.36** merda foi tirado de contexto pediu
+- **01:00:13.88** desculpa mas isso não é motivo para
+- **01:00:15.24** vocês quererem cancelar o G4 o G4 tem
+- **01:00:17.84** várias mulheres trabalhando Mães de
+- **01:00:20.00** família que precisam da empresa e
+- **01:00:22.16** cancelar a empresa inteira por causa da
+- **01:00:23.80** fala de um cara é um [ __ ] do mimimi e fi
+- **01:00:25.96** foi lá né fazendo uma sequência de
+- **01:00:28.40** histórias sobre um líder ter que tomar
+- **01:00:32.84** decisões difíceis para salvar sua
+- **01:00:36.08** comunidade então no fundo eu tô dando
+- **01:00:38.32** uma lição de moral nessa sequência de
+- **01:00:40.20** histórias do thalis Ali mostrando Por
+- **01:00:42.72** que foi coerente ele ser afastado e
+- **01:00:46.60** porque que no final das contas quando
+- **01:00:49.24** ele faz aquilo ali ele não pode deixar a
+- **01:00:51.52** Corporação inteira que é o G4 se [ __ ]
+- **01:00:54.16** por causa do erro dele percebe
+- **01:00:56.60** aí depois eu mostro lá lifestyle mostro
+- **01:01:00.04** eu indo pro evento mostro eu
+- **01:01:01.64** autografando o livro da Galera n pessoal
+- **01:01:04.84** tirando foto comigo e no meio eu vou
+- **01:01:07.20** respondendo também caixinhas de pergunta
+- **01:01:10.08** então que que é importante vocês
+- **01:01:12.28** entenderem que as interações da
+- **01:01:14.24** audiência de vocês são a maior aliada
+- **01:01:18.32** são o maior aliado que você tem cara
+- **01:01:20.84** Parem de querer que o stor seja um
+- **01:01:23.04** monólogo o Stories do Instagram ele
+- **01:01:26.16** precisa ser um diálogo que que isso quer
+- **01:01:28.96** dizer cara que que isso quer dizer que
+- **01:01:30.96** você precisa conversar com as pessoas
+- **01:01:33.36** Então sempre que vocês estabelecerem uma
+- **01:01:36.32** conversa trouxerem uma crença forte uma
+- **01:01:38.96** polêmica uma curiosidade uma recompensa
+- **01:01:41.00** rápida chamarem a atenção das pessoas
+- **01:01:43.64** Tragam logo em seguida dos blocos tem
+- **01:01:45.84** três blocos durante o dia então tem um
+- **01:01:47.84** bloco que é o bloco de atração né Tem um
+- **01:01:50.68** bloco que é o bloco de
+- **01:01:52.08** atração outro bloco que é o bloco de
+- **01:01:54.36** consciência e outro bloco que é o bloco
+- **01:01:56.16** de aquecimento então normalmente num dia
+- **01:01:58.60** de Stories eu vou fazer atração três a
+- **01:02:01.76** cinco Stories eu vou fazer consciência
+- **01:02:05.40** três a cinco Stories entre atração e
+- **01:02:09.32** consciência eu vou colocar mais um a
+- **01:02:11.76** dois
+- **01:02:12.88** Stories de
+- **01:02:16.12** ritual ou de
+- **01:02:19.56** interação de ritual ou de interação
+- **01:02:23.04** quando eu falo interação é qualquer tipo
+- **01:02:25.20** de interação
+- **01:02:28.60** qualquer tipo de
+- **01:02:30.68** interação E aí usando as interações eu
+- **01:02:34.64** vou fazer o
+- **01:02:37.20** aquecimento então o aquecimento que é a
+- **01:02:40.44** parte de geração de
+- **01:02:45.84** desejo e de quebra de
+- **01:02:52.72** objeção ele é feito utilizando as
+- **01:02:56.24** interações das pessoas ou seja
+- **01:02:59.48** utilizando as caixinhas de pergunta
+- **01:03:01.44** utilizando as coisas que as pessoas me
+- **01:03:03.04** enviam no Direct utilizando os
+- **01:03:05.00** resultados das enquetes eu pego temas do
+- **01:03:07.64** mundo e temas da realidade e da vida da
+- **01:03:10.16** minha audiência
+- **01:03:12.80** entendeu pego temas do mundo e temas da
+- **01:03:15.68** realidade da vida da minha audiência
+- **01:03:18.16** passo crônicas sobre esses temas então
+- **01:03:20.60** coloco a minha opinião e o meu conteúdo
+- **01:03:23.08** em cima desses temas que são temas da
+- **01:03:25.00** vida da audiência
+- **01:03:26.36** dando a minha visão implementando as
+- **01:03:28.72** minhas crenças para que a audiência
+- **01:03:30.16** acredite no que eu acredito e no meio do
+- **01:03:33.76** caminho eu coloco
+- **01:03:36.04** rituais e eu coloco na
+- **01:03:41.04** interação então principalmente aqui tem
+- **01:03:43.92** que ter uma interação tem três a cinco
+- **01:03:46.88** hisor de atração aí eu tenho alguma
+- **01:03:50.08** interação depois três a cinco Stories de
+- **01:03:53.16** consciência outra interação
+- **01:03:58.36** em seguida os Stories de aquecimento
+- **01:04:00.80** eles são feitos dentro dessa interação
+- **01:04:03.40** então eles são feitos ou dentro da
+- **01:04:05.24** caixinha de pergunta que é o jeito que
+- **01:04:07.60** eu mais gosto de fazer ou printando ali
+- **01:04:10.20** as respostas da Galera printando o
+- **01:04:12.52** resultado de enquete printando
+- **01:04:14.12** comentário e conversando sobre o assunto
+- **01:04:17.28** com a audiência a audiência ela tem que
+- **01:04:19.84** se sentir conversando com você e aí eu
+- **01:04:22.24** faço esse ciclo é um ciclo aca
+- **01:04:26.44** eu atraio a atenção elevo a consciência
+- **01:04:28.76** e faço o aquecimento Davi e se eu quiser
+- **01:04:31.20** vender com isso não é e se eu quiser
+- **01:04:34.68** vender cara é fácil vender com isso aqui
+- **01:04:37.48** é só no meio do aquecimento você fazer
+- **01:04:39.64** um CTA mas depois continuar o
+- **01:04:42.08** aquecimento você nunca termina os
+- **01:04:44.20** Stories com o pit o pit ele tem que ser
+- **01:04:46.60** sempre no meio dos Stories do dia para
+- **01:04:48.72** que depois você volte a entregar
+- **01:04:50.92** conteúdo volte a mostrar lifestyle
+- **01:04:53.08** resete a atenção e não fique aquela
+- **01:04:56.00** coisa que ai meu Deus ele fez tudo isso
+- **01:04:57.72** para no final fazer um pit porque senão
+- **01:04:59.80** toda vez que você começar uma sequência
+- **01:05:01.56** de histórias a sua audiência vai est
+- **01:05:03.36** acostumada ela já vai com repertório
+- **01:05:05.88** cognitivo
+- **01:05:08.76** comportamental percebe ela vai com
+- **01:05:11.28** repertório cognitivo
+- **01:05:15.76** comportamental de que toda vez que você
+- **01:05:18.68** fala de um assunto você faz um pit no
+- **01:05:20.60** final agora se eu fizer o pit no meio
+- **01:05:26.00** eu tenho uma conversa diária com a
+- **01:05:27.80** audiência Eu tenho um Story doing e uma
+- **01:05:30.04** conversa diária com a audiência eu
+- **01:05:31.92** mostro eu vivendo a minha transformação
+- **01:05:34.24** eu vivendo a minha visão de
+- **01:05:36.60** mundo eu vivendo que eu
+- **01:05:40.08** acredito eu pego coisas da realidade da
+- **01:05:43.80** audiência tanto coisas que vocês me
+- **01:05:46.24** mandam quanto coisas que eu tô
+- **01:05:47.96** observando no mundo e eu comento em cima
+- **01:05:50.60** dessas coisas eu dou a minha visão sobre
+- **01:05:52.56** essas coisas e eu sempre mesclo opinião
+- **01:05:54.88** com conteúdo Porque para mim opinião e
+- **01:05:57.12** conteúdo são uma coisa só sua opinião é
+- **01:05:59.80** a sua forma de ver o mundo seu conteúdo
+- **01:06:02.32** é a forma de tornar o mundo aquilo que
+- **01:06:04.76** você
+- **01:06:06.92** vê percebe Então eu tenho uma opinião
+- **01:06:09.80** todos TM que ser autênticos eu vou
+- **01:06:11.36** ensinar vocês a serem autêntico eu tenho
+- **01:06:13.48** uma opinião rede social é feita para
+- **01:06:15.64** criar comunidade eu te ensino a criar
+- **01:06:17.48** comunidade eu tenho uma opinião o mundo
+- **01:06:19.96** precisa resgatar a beleza eu faço as
+- **01:06:22.00** minhas coisas com beleza eu tenho uma
+- **01:06:23.60** opinião sertanejo é a música de cor eu
+- **01:06:26.24** continuo não escutando sertanejo e eu
+- **01:06:28.76** digo para vocês o que é música de
+- **01:06:31.64** verdade e vocês não precisam e nem podem
+- **01:06:34.88** ter medo de sair do tema principal de
+- **01:06:37.04** vocês que tem alguns de vocês que tem
+- **01:06:39.00** esse medo escreve aí quem é que tem esse
+- **01:06:41.08** medo de ficar falando demais sobre as
+- **01:06:43.08** coisas da vida e acabar saindo do tema
+- **01:06:46.04** principal do Instagram de
+- **01:06:48.96** vocês esse medo no final é um medo burro
+- **01:06:51.52** cara porque assim todo líder e todo
+- **01:06:54.20** nicho querendo ou não é um nicho de
+- **01:06:56.04** desenvolvimento
+- **01:07:00.92** pessoal na minha visão não
+- **01:07:03.68** existe nenhum conteúdo que não seja de
+- **01:07:06.72** desenvolvimento
+- **01:07:08.88** pessoal todo conteúdo ele é de
+- **01:07:11.36** desenvolvimento
+- **01:07:13.40** pessoal porque não adianta você só ir lá
+- **01:07:16.52** e entregar uma técnica você precisa
+- **01:07:18.44** entregar toda a mentalidade relacionada
+- **01:07:20.44** à aquela técnica mesmo que você ensine
+- **01:07:22.44** um negócio besta tipo tráfego pago
+- **01:07:26.00** se você olhar as lives semanais do Pedro
+- **01:07:29.36** Sobral ele fez Live toda quinta-feira
+- **01:07:32.08** durante anos e você vê que o ouro ali
+- **01:07:35.44** que tornou a comunidade dos subidos tão
+- **01:07:37.56** engajada não era só as aulas técnicas
+- **01:07:39.96** Que ele dava mas ele exponha a visão de
+- **01:07:42.44** mundo dele sobre aquilo ali ele mostrava
+- **01:07:45.52** as coisas que ele acreditava sobre o
+- **01:07:47.28** mercado que ele acreditava sobre o
+- **01:07:48.96** trabalho que ele acreditava sobre o
+- **01:07:51.20** enriquecimento toda a mentalidade que
+- **01:07:53.56** fez ele ter resultado com aquilo porque
+- **01:07:55.80** conteúdo sem comportamento é terra
+- **01:07:58.64** infértil Ninguém Vive só de técnica
+- **01:08:01.28** então vocês têm que parar de ter medo de
+- **01:08:03.52** desenvolver pessoalmente a audiência de
+- **01:08:05.52** vocês até porque a função do líder é
+- **01:08:07.92** essa sobretudo guiar e desenvolver as
+- **01:08:10.48** pessoas essa é a função de um líder
+- **01:08:13.56** guiar e desenvolver as pessoas Então
+- **01:08:15.64** todo nicho é um nicho de desenvolvimento
+- **01:08:17.48** pessoal eu ensino criação de movimento
+- **01:08:19.60** mas eu tenho que desenvolver vocês como
+- **01:08:20.96** líderes se eu ensino inglês eu tenho que
+- **01:08:23.44** desenvolver as pessoas como a cabeça
+- **01:08:24.88** bilíngues
+- **01:08:25.96** se eu ensino dieta eu ten que
+- **01:08:28.16** desenvolver as pessoas com uma cabeça
+- **01:08:29.96** saudável se eu ensino vendas as pessoas
+- **01:08:32.80** TM que ter mentalidade de performance
+- **01:08:34.60** mentalidade de enriquecimento e é por
+- **01:08:37.56** isso por exemplo Vanderson que você não
+- **01:08:39.56** consegue criar uma comunidade é porque a
+- **01:08:41.48** sua comunicação ela tá utilitária demais
+- **01:08:44.68** então você tá no Instagram mesmo
+- **01:08:46.36** vendendo e mesmo a conta sendo grande
+- **01:08:48.20** dando aula você precisa começar a
+- **01:08:51.44** entender que o seu conteúdo ele só se
+- **01:08:53.64** torna realmente atraente quando você
+- **01:08:56.60** traz para ele uma coisa chamada
+- **01:08:58.76** personalidade e a personalidade ela é
+- **01:09:01.44** opinião o que forma a sua personalidade
+- **01:09:04.16** são suas opiniões são as coisas que você
+- **01:09:06.88** observa no mundo é a maneira com que
+- **01:09:09.88** você enxerga são os significados que
+- **01:09:12.52** você dá e o trabalho do líder de
+- **01:09:14.56** movimento nos Stories é compartilhar
+- **01:09:16.68** esses significados com a audiência de
+- **01:09:18.72** forma que ele cria uma conversa com uma
+- **01:09:20.64** mesma
+- **01:09:22.24** linguagem Então qual é que é o ciclo que
+- **01:09:24.68** eu tenho que fazer nos Stories eu
+- **01:09:26.08** preciso chamar atenção elevar o nível de
+- **01:09:28.36** consciência sobre algum tema no meio eu
+- **01:09:30.44** ten que ter interação e depois eu vou
+- **01:09:32.56** fazendo o aquecimento que é o quê
+- **01:09:34.80** quebrar objeções antecipar objeções e
+- **01:09:37.20** gerar desejo a partir da conversa da
+- **01:09:39.36** audiência
+- **01:09:41.64** comigo e aí você passa a dissertar sobre
+- **01:09:44.52** a realidade todo líder de movimento ele
+- **01:09:47.36** é enviesado ele precisa trazer o seu
+- **01:09:49.36** viés e as pessoas começam a acreditar
+- **01:09:51.28** naquele
+- **01:09:52.64** viés então conteúdo lifestyle E opinião
+- **01:09:56.08** são uma coisa só isso forma uma coisa
+- **01:09:58.12** chamada Story doing você vive a história
+- **01:10:00.40** e traz o seu cliente para dentro da
+- **01:10:02.04** história você documenta a história que
+- **01:10:04.40** você tá
+- **01:10:07.08** vivendo mostrando como é viver a vida
+- **01:10:10.72** desse jeito então eu ensino vendas como
+- **01:10:13.88** é que é a vida de alguém que dominou
+- **01:10:15.16** vendas Olha eu dominei vendas E hoje
+- **01:10:16.68** olha como é que é a minha vida e olha
+- **01:10:18.60** como é que é a cabeça de um vendedor e
+- **01:10:20.12** olha como é que é a rotina de um
+- **01:10:21.32** vendedor
+- **01:10:25.52** Você tem algum curso online sobre criar
+- **01:10:27.28** movimento tenho ether Academy ether
+- **01:10:30.24** Academy eu vou fazer o seguinte eu vou
+- **01:10:32.72** deixar aqui embaixo na
+- **01:10:36.08** descrição depois quando eu salvar o
+- **01:10:38.52** vídeo eu vou colocar aqui embaixo na
+- **01:10:39.96** descrição um link para vocês fazerem um
+- **01:10:42.36** Call com meus Consultores e ele pode
+- **01:10:44.60** pode vender esse curso aí para vocês que
+- **01:10:46.32** é o ether Academy nosso programa de
+- **01:10:49.28** formação de líderes de
+- **01:10:51.48** movimento
+- **01:10:53.32** tá vocês estão entendendo o que eu tô
+- **01:10:56.08** falando gente assim para mim isso é
+- **01:10:58.60** extremamente Óbvio mas eu percebo cada
+- **01:11:01.24** vez mais que vocês veem o marketing de
+- **01:11:03.36** uma maneira muito esquisita muito pouco
+- **01:11:07.44** humana muito dissociada do que é
+- **01:11:11.48** liderar vocês ainda não entenderam qual
+- **01:11:14.16** é o significado qual a diferença do éter
+- **01:11:17.24** Academy do Arte de fascinar Multidões
+- **01:11:19.04** cara o arte de fascinar Multidões é um
+- **01:11:20.88** curso de oratória de comunicação e
+- **01:11:22.48** oratória o eter acada é minha plataforma
+- **01:11:24.20** completa criação de movimento
+- **01:11:25.64** ecossistema de comunidade PIS
+- **01:11:28.28** doutrinação esses produtinhos de R 400
+- **01:11:31.04** que eu vendo eles são pedaços eter acado
+- **01:11:33.76** é meu todo custa R 5000 por ano para
+- **01:11:37.28** entrar é o meu programa mais acessível
+- **01:11:39.84** meu programa principal mais acessível
+- **01:11:41.76** então assim galera Vocês entenderam
+- **01:11:44.08** escreve aí sim sim se Vocês entenderam
+- **01:11:48.48** Se fez sentido para
+- **01:11:50.60** vocês o meu objetivo é que com essas
+- **01:11:53.64** lives e e sobretudo com essa Live de
+- **01:11:56.16** Stories porque eu quero que para vocês
+- **01:11:58.32** fique mais fácil de fazer Stories com
+- **01:12:01.08** essa estratégia com essa estrutura que
+- **01:12:02.72** eu mostrei fica mais fácil você só
+- **01:12:04.52** precisa de três a cinco Stories para
+- **01:12:06.76** chamar atenção três a cinco Stories para
+- **01:12:08.92** elevar o nível de consciência e usando
+- **01:12:11.20** as interações e a conversa com a sua
+- **01:12:13.72** audiência você gera o nível de
+- **01:12:15.64** consciência e o
+- **01:12:19.32** aquecimento
+- **01:12:21.72** percebe se eu faço isso no mínimo três
+- **01:12:24.72** vezes na semana é impossível no final eu
+- **01:12:26.72** não ter uma audiência extremamente
+- **01:12:28.44** engajada que compra minha visão de mundo
+- **01:12:30.12** compra meus valores e consequentemente
+- **01:12:31.56** compra o meu
+- **01:12:34.76** produto porque o meu formato de
+- **01:12:38.36** comunicação ele é um formato que
+- **01:12:42.32** documenta a minha liderança Eu Não sento
+- **01:12:45.40** para gravar conteúdo Eu vivo ativamente
+- **01:12:47.76** o conteúdo e Documento isso acontecendo
+- **01:12:51.60** isso coloca a audiência em movimento
+- **01:12:53.64** isso faz a audiência perceber que Você
+- **01:12:55.44** tá indo para onde ela quer ir ou que
+- **01:12:57.12** você já chegou lá ou que você tá indo
+- **01:12:59.00** para lá e se você tá indo para lá você
+- **01:13:00.52** tá indo para um nível muito maior então
+- **01:13:03.16** por exemplo lá no e Academy a gente
+- **01:13:04.96** ensina a galera a bater 100.000 por mês
+- **01:13:07.44** mesmo começando do do de níveis mais
+- **01:13:10.48** baixos faturando 10 15.000 todos os
+- **01:13:13.16** meses né Eu já cheguei ao 100.000 por
+- **01:13:15.24** mês faz muito tempo a gente tá indo
+- **01:13:17.16** agora para 1 milhão por mês H só que eu
+- **01:13:20.60** passei por esse lugar eu posso guiar
+- **01:13:22.20** você até
+- **01:13:23.48** lá percebe
+- **01:13:26.84** eu passei por esse lugar eu posso guiar
+- **01:13:28.32** você até lá então eu documento a vida
+- **01:13:30.68** como é que é a vida de um líder de
+- **01:13:32.12** movimento você vai ver meus Stories de
+- **01:13:33.84** sábado você vê cara eu vou lá palestro
+- **01:13:36.12** autografo livro faço Live Essa é a minha
+- **01:13:38.52** vida é me comunicar com a minha
+- **01:13:39.60** audiência a minha vida é essa a minha
+- **01:13:41.64** vida é isso aqui cara é me comunicar com
+- **01:13:43.48** a minha audiência eu mostro isso e as
+- **01:13:45.48** pessoas olham eu me comunicando com a
+- **01:13:46.96** audiência e falam Nossa caramba faz
+- **01:13:48.76** sentido é isso que eu quero também eu
+- **01:13:50.40** quero viver uma vida onde o meu trabalho
+- **01:13:52.60** é Expor a minha visão sobre as coisas
+- **01:13:54.28** onde o meu é ensinar onde meu trabalho é
+- **01:13:56.56** guiar onde meu trabalho é
+- **01:14:02.48** desenvolver ou seja
+- **01:14:05.96** funciona E aí pessoas que reconhecem
+- **01:14:09.64** isso também como o próprio trabalho vão
+- **01:14:11.84** olham e vê cara tá bom esse cara sabe o
+- **01:14:13.80** que ele tá falando esse cara faz o que
+- **01:14:17.12** ele ensina a
+- **01:14:19.84** fazer faz sentido ou não
+- **01:14:24.04** amanhã mesmo horário no mesmo bate canal
+- **01:14:27.92** ao vivo ao meio-dia estamos aqui
+- **01:14:30.04** novamente para mais uma live obviamente
+- **01:14:32.52** ao vivo mais uma live obviamente diária
+- **01:14:34.80** meio-dia no YouTube beleza meus queridos
+- **01:14:38.92** apliquem o que eu tô falando façam e ten
+- **01:14:43.28** um resultado amanhã estamos ao vivo
+- **01:14:45.76** novamente beijo para vocês
+<!-- TRANSCRIPT-END -->

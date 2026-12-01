@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-3150fad77923b27d8048
+name: cro-conversao
 description: "Diagnosticar fricções de páginas e formulários e priorizar hipóteses. Use em Conversão / Funis."
 metadata:
   departamento: conversao
   especialista: peep-laja
   skill-id: CNV-FUN-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # cro
 
 ## Especialista e contexto

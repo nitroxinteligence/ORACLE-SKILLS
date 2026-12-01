@@ -1,0 +1,1265 @@
+---
+id: "dr-tratados-transcricoes-yt--claoeh8lgo"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/_ClAoeh8LGo.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=_ClAoeh8LGo"
+source_path: "brutos/davi/youtube_native/_ClAoeh8LGo.json"
+captured_at: "2026-10-21T18:59:32-03:00"
+sha256: "8d306f449601865196299f49e0139c21c8960ea7aa0f69a0d298a6cc7d96beea"
+trust_status: "unreviewed"
+source_id: "yt:_ClAoeh8LGo"
+source_date: "2024-10-01"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3282
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #13: Como atingir os R$ 100mil de faturamento mensal com Criação de Movimento
+
+Fonte: [Hora Idealista #13: Como atingir os R$ 100mil de faturamento mensal com Criação de Movimento](https://www.youtube.com/watch?v=_ClAoeh8LGo). Publicação: 2024-10-01. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/_ClAoeh8LGo.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/planejamento-editorial|Planejamento editorial]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/funis-de-doutrinacao|Funis de doutrinação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/jornada-do-heroi|Jornada do herói]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:02.32** Fala meu povo como é que vocês estão
+- **00:05.28** estamos ao vivo em mais uma live
+- **00:08.16** obviamente ao vivo mais uma live
+- **00:10.32** obviamente
+- **00:11.92** diária como é que vocês estão beleza
+- **00:16.12** vamos ver se já estamos ao vivo
+- **00:18.80** aqui o ideal é que a latência esteja
+- **00:22.08** baixa que vocês consigam me ver
+- **00:26.36** bem me digam aí vocês estão me vendo bem
+- **00:29.16** vocês estão ou vindo
+- **00:31.52** bem Estamos entrando aqui ao vivo talvez
+- **00:34.20** tenha um atras inho aí para vocês hoje
+- **00:38.04** vocês vão compreender a matemática
+- **00:40.80** completa Qual é a conta Qual é o
+- **00:43.24** racional por trás de como você utiliza
+- **00:46.04** criação de movimento para atingir os
+- **00:48.40** seus R 100.000 de faturamento né não
+- **00:51.64** necessariamente os primeiros r$ 1.000
+- **00:53.36** você pode pode fazer isso aqui que eu
+- **00:55.16** vou falar para atingir os primeiros r$
+- **00:57.12** 1.000 mas porm entretanto se você já já
+- **01:00.08** bateu seus R 100.000 de faturamento
+- **01:02.16** Então esse mesmo racional serve para
+- **01:05.20** quem quer bater o seu 100.000 por mês Ô
+- **01:08.96** Luiz verifica se eu já tô ao vivo
+- **01:11.88** aí não mas verifica se eu tô ao vivo
+- **01:14.76** porque aqui é para mim para mim aparece
+- **01:16.96** que eu não tô mas aí depois aparece que
+- **01:18.60** eu tô ó aí apareceu e aí como é que
+- **01:21.80** vocês estão agora sim e aí mais uma live
+- **01:24.60** obviamente ao vivo mais uma live
+- **01:26.32** obviamente diária vamos falar sobre essa
+- **01:28.96** matemática que existe
+- **01:31.12** existe por trás dos R 100.000 por mês de
+- **01:36.28** faturamento através de criação de
+- **01:39.32** movimento eu realmente acredito e
+- **01:41.72** realmente vendo isso afinal em criação
+- **01:44.68** de movimento como a melhor estratégia de
+- **01:46.60** comunicação para você rampar rápido para
+- **01:49.32** você se destacar rápido no mercado para
+- **01:51.16** você criar uma comunidade engajada para
+- **01:53.36** você transformar audiência em dinheiro
+- **01:55.92** transformar audiência em dinheiro é a
+- **01:58.28** habilidade mais poderosa desse século
+- **02:00.64** porque a audiência é igual a atenção
+- **02:02.80** então se eu sou capaz de transformar
+- **02:04.76** audiência em dinheiro eu tenho a
+- **02:06.72** habilidade mais importante que eu
+- **02:08.24** preciso quando o assunto é fazer grana
+- **02:10.20** quando o assunto é adquirir recurso
+- **02:12.28** quando o assunto é cumprir o propósito
+- **02:13.88** da minha empresa quando o assunto é
+- **02:15.36** ajudar as pessoas através do meu
+- **02:17.28** conteúdo Essa é a habilidade principal
+- **02:19.52** converter audiência em dinheiro ser
+- **02:22.68** capaz de construir uma comunidade
+- **02:25.32** engajada e se destacar isso que criação
+- **02:27.20** de movimento entrega para você de fato
+- **02:29.32** criação de de movimento é a estratégia
+- **02:31.32** de comunicação mais poderosa que existe
+- **02:33.92** não existe nenhuma estratégia de
+- **02:35.84** comunicação de narrativa de Copy de
+- **02:37.68** braining mais poderosa que criação de
+- **02:40.00** movimento porque ela afeta ela toca
+- **02:42.84** diretamente nos anseios nos desejos
+- **02:45.40** naquelas princípios mais profundos do
+- **02:48.16** comportamento humano os princípios
+- **02:50.40** relacionados à fé os princípios
+- **02:51.96** relacionados à Esperança os princípios
+- **02:54.16** relacionados aos sonhos aos medos das
+- **02:56.08** pessoas as pessoas elas querem fazer
+- **02:58.48** parte de algo maior do que elas elas
+- **03:00.88** querem fazer parte de movimentos elas
+- **03:02.64** querem fazer parte de comunidades onde
+- **03:05.84** elas se sintam de fato pertencentes E se
+- **03:08.00** eu como Expert se eu como líder sou
+- **03:10.72** capaz de fazer isso com elas se eu como
+- **03:13.68** especialista se eu como produtor de
+- **03:15.36** conteúdo sou capaz de gerar esse
+- **03:17.24** sentimento nelas concordam comigo que
+- **03:20.32** fica extremamente mais fácil vender e
+- **03:23.20** fica extremamente mais fácil também
+- **03:24.84** transformar as pessoas através do meu
+- **03:27.40** conteúdo Então dentro de criação de
+- **03:29.80** movimento a gente tem um conjunto
+- **03:31.72** específico de Pilares e quando eu
+- **03:34.36** aprendo a colocar esses Pilares
+- **03:36.76** específicos um no seu devido lugar cada
+- **03:39.36** um no seu lugar eu percebo que faturar
+- **03:42.24** transformar essa galera em cliente
+- **03:44.56** converter esse pessoal em receita pro
+- **03:47.28** meu negócio fica simples porque a
+- **03:48.96** própria estrutura da criação de
+- **03:51.56** movimento por si só ela é 200% otimizada
+- **03:55.40** para conversão 200% otimizada para
+- **03:58.52** conversão beleza
+- **04:00.44** estão me ouvindo bem estão me vendo bem
+- **04:02.28** me fala aí qual que é o nicho de vocês
+- **04:04.00** Qual é que é o nicho de vocês uma
+- **04:07.48** curiosidade Qual o nicho de vocês aqui
+- **04:10.08** no mercado digital vamos entender uma
+- **04:12.92** coisa aqui gente vamos entender uma
+- **04:14.48** coisa aqui será que o meu iPad já está
+- **04:19.08** conectado aqui acredito que sim está
+- **04:22.12** conectado aqui vamos jogar para
+- **04:25.96** uma iPad aqui para vocês entenderem uma
+- **04:28.60** coisa quando gente fala de quando a
+- **04:31.36** gente fala
+- **04:32.72** de
+- **04:35.32** criação de
+- **04:39.36** movimento a gente tá falando de uma
+- **04:41.60** história muito simples que passa a ser
+- **04:43.84** contada dentro da minha rede social uma
+- **04:46.04** história muito simples que passa a ser
+- **04:47.80** contada na comunicação do meu negócio
+- **04:50.48** como um
+- **04:51.76** todo é uma história sobre um
+- **04:55.56** líder esse Líder o que que ele quer ele
+- **05:00.00** quer cumprir um
+- **05:05.00** propósito esse Líder quer cumprir um
+- **05:07.92** propósito esse Líder ele tem um
+- **05:11.80** negócio ele tem uma
+- **05:15.32** empresa e essa empresa que esse líder
+- **05:18.12** tem serve para cumprir esse
+- **05:21.96** propósito serve para fazer as pessoas
+- **05:24.28** chegarem em algum lugar ser para fazer
+- **05:25.96** as pessoas atingirem uma coisa
+- **05:27.92** específica Correto sim ou não toda
+- **05:30.04** empresa tem isso aqui um
+- **05:32.20** propósito esse Líder ele se
+- **05:37.28** comunica se comunica através de um
+- **05:42.80** discurso esse discurso fala a
+- **05:46.00** favor de um
+- **05:49.88** ideal esse discurso fala contra um
+- **05:55.56** inimigo e esse discurso serve para
+- **05:58.64** engajar uma
+- **06:00.64** tribo uma
+- **06:07.16** comunidade ele engaja essa comunidade
+- **06:10.24** envolve e atrai essa comunidade através
+- **06:12.64** desse
+- **06:13.92** discurso que fala sobre esse ideal e
+- **06:16.84** fala sobre esse
+- **06:20.04** inimigo perfeito fala sobre esse
+- **06:25.64** propósito e através de um produto
+- **06:31.52** através de um produto ou
+- **06:35.04** serviço ele cumpre esse
+- **06:40.24** propósito então criação de movimento é
+- **06:44.36** formatar esse Framework aqui é você que
+- **06:48.56** é o dono do negócio você que é a cabeça
+- **06:51.16** da empresa ser percebida como um
+- **06:55.04** líder e através do seu discurso ou
+- **06:59.64** outras palavras da sua
+- **07:03.80** comunicação engajar uma
+- **07:08.36** comunidade e fazer essa comunidade
+- **07:11.08** comprar um produto ou serviço para que
+- **07:13.56** através desse produto ou serviço ela
+- **07:15.72** possa cumprir um propósito específico um
+- **07:18.64** sonho específico um ponto b específico
+- **07:21.56** uma Roma específica um lugar pro Qual
+- **07:25.16** vocês vão né então o líder ele tá indo
+- **07:28.32** para algum lugar olha a função da minha
+- **07:30.68** empresa é trazer mais saúde para os pets
+- **07:35.16** do mundo sei
+- **07:37.68** lá função da min empresa é essa trazer
+- **07:41.16** mais saúde pros pets do mundo é fazer os
+- **07:43.88** animais serem mais bem cuidados Esse é o
+- **07:46.84** seu discurso então o nosso ideal é fazer
+- **07:48.80** os animais serem mais bem cuidados e a
+- **07:51.04** gente luta
+- **07:52.52** contra a maldade do ser humano contra os
+- **07:55.64** animais a gente luta contra a exploração
+- **07:57.88** dos animais
+- **07:59.84** que é o nosso inimigo e o Nosso
+- **08:01.64** propósito Qual é o Nosso propósito é
+- **08:04.20** tornar os animais mais
+- **08:06.92** felizes tornar os animais mais
+- **08:10.64** amados ótimo perfeito então eu vou ter
+- **08:14.16** um produto onde eu ensino as pessoas a
+- **08:17.40** cuidarem dos seus Pets ou eu ajudo as
+- **08:19.72** pessoas a cuidarem dos seus gatos seus
+- **08:21.88** cachorros seus periquitos seus papagaios
+- **08:24.16** para que através desse produto esse
+- **08:26.84** propósito do movimento de tornar os
+- **08:29.60** animais mais amados mais queridos e mais
+- **08:31.76** bem cuidados seja
+- **08:35.68** concretizado isso é criação de movimento
+- **08:38.80** isso é criação de movimento Então vamos
+- **08:41.00** colocar cada coisa no seu lugar porque é
+- **08:43.24** isso aqui que vai definir o que a gente
+- **08:46.52** chama e que Alguns chamam de
+- **08:48.84** posicionamento é isso que vai definir o
+- **08:51.76** que que é um movimento
+- **08:54.12** movimento ele é o eixo central da minha
+- **08:57.04** comunicação Eu tenho um líder que sou eu
+- **08:59.76** e eu preciso ser percebido como esse
+- **09:01.72** Líder que comunica um
+- **09:04.80** discurso esse discurso é sobre um ideal
+- **09:08.96** e um
+- **09:11.32** inimigo que levam a um
+- **09:15.88** propósito o propósito é fazer os animais
+- **09:18.76** mais bem cuidados esse ideal ele é o
+- **09:20.76** propósito eles são a mesma
+- **09:22.96** coisa o ideal é só como Eu comunico o
+- **09:25.68** propósito então eu tenho o ideal de
+- **09:29.44** fazer os animais serem mais bem cuidados
+- **09:31.84** e amados eu tenho o inimigo que é a
+- **09:36.48** exploração dos animais Qual é o meu
+- **09:39.44** objetivo Então o meu objetivo é atingir
+- **09:41.24** esse lugar esse mundo onde os animais
+- **09:43.32** são mais bem cuidados e o meu inimigo é
+- **09:45.60** a exploração dos animais e eu tenho uma
+- **09:48.40** tribo que eu o quê são pessoas que T
+- **09:51.32** animais são pessoas que TM animais de
+- **09:53.76** estimação que amam seus animais e que
+- **09:56.08** também são contra essa exploração e
+- **09:58.12** também querem atingir mundo onde os
+- **10:00.56** animais são mais amados então o que que
+- **10:02.60** eu faço eu engo essa tribo através do
+- **10:04.88** meu discurso esse meu discurso vai ser o
+- **10:07.56** que vai atrair essa comunidade vai ser o
+- **10:09.80** que vai atrair essas pessoas que já se
+- **10:11.52** conectam com essa mensagem e aí através
+- **10:14.40** do meu
+- **10:15.52** produto a gente vai
+- **10:18.84** realizar esse
+- **10:20.84** propósito E a gente vai combater esse
+- **10:23.32** inimigo então o produto dentro da
+- **10:25.56** criação de movimento onde ele entra o
+- **10:28.88** produto ele é um meio ele é um
+- **10:31.92** mecanismo para que a pessoa atinja um
+- **10:34.36** ideal para que a pessoa atinja um ideal
+- **10:36.56** de mundo para que a pessoa atinge um
+- **10:37.96** ideal de vida para que ela atinja um
+- **10:39.72** ideal de pensamento para que ela chegue
+- **10:41.56** de fato em algum lugar seja esse lugar
+- **10:43.84** Um lugar concreto ou um lugar filosófico
+- **10:46.20** mas eu preciso chegar especificamente em
+- **10:48.96** algum
+- **10:51.36** lugar meu movimento se levar a algum
+- **10:54.00** lugar de fato Beleza então o produto ele
+- **10:57.32** não é o fim e a primeira coisa que você
+- **10:59.92** precisa para se destacar no mercado é
+- **11:01.84** entender isso porque se destaca no
+- **11:04.96** mercado facilmente todo mundo que não
+- **11:07.00** coloco o produto como fim quem coloca o
+- **11:08.80** produto como fim é mais um quando eu não
+- **11:10.84** coloco o meu produto como fim e sim
+- **11:13.80** coloco o meu produto como meio meio Para
+- **11:16.92** quê Para cumprir um propósito meio Para
+- **11:18.40** quê Para chegar a algum lugar meio Para
+- **11:20.08** quê Para fazer esse ideal de mundo esse
+- **11:23.28** ideal de vida esse ideal de pensamento
+- **11:25.92** ser concretizado essa é a função do meu
+- **11:28.72** produto
+- **11:29.88** então se eu defino que eu como Líder
+- **11:32.16** Tenho o discurso tenho o discurso de
+- **11:35.24** fazer com que os bons sejam ouvidos de
+- **11:37.72** reunir guiar e desenvolver os idealistas
+- **11:40.08** desse tempo para que eles juntos possam
+- **11:42.56** ajudar na expansão de consciência a
+- **11:45.32** levar as pessoas à verdade a levar as
+- **11:47.04** pessoas à virtude a levar as pessoas ao
+- **11:49.08** intelecto a beleza Qual é a minha função
+- **11:51.24** então meu produto meu produto que são os
+- **11:54.12** meus
+- **11:55.56** programas são as minhas mentorias onde
+- **11:58.84** eu ensino posicionamento criação de
+- **12:01.08** movimento marketing
+- **12:02.64** ideológico funis de conteúdo vendas onde
+- **12:06.40** eu ensino a galera a ganhar dinheiro
+- **12:07.80** mesmo né onde eu ensino a criar suas
+- **12:10.84** comunidades engajadas esses meus
+- **12:13.24** produtos eles são o meio pra gente
+- **12:16.12** atingir esse ideal pra gente atingir
+- **12:17.92** esse propósito assim quando a minha
+- **12:20.48** audiência olha para mim eu começo a ser
+- **12:22.96** percebido como um líder percebe Então
+- **12:25.04** essa é a história é o
+- **12:27.40** eixo central
+- **12:30.00** é o eixo central do meu negócio essa
+- **12:32.96** historinha do líder que engaja a
+- **12:35.40** comunidade a favor de um ideal contra um
+- **12:39.04** inimigo beleza isso é a história o eixo
+- **12:44.28** central do movimento Beleza então quando
+- **12:46.88** a pessoa chegar no seu perfil do
+- **12:48.56** Instagram quando a pessoa começar a te
+- **12:51.00** seguir essa história aqui tem que tá
+- **12:53.32** clara is é a primeira coisa para chegar
+- **12:55.72** no 100k tá is é a primeira coisa é a
+- **12:57.76** parte mais imaterial Tem uma parte mais
+- **12:59.92** prática que eu vou falar ainda nessa
+- **13:01.52** Live Então a primeira coisa é a pessoa
+- **13:03.84** tem que enxergar essa história ela tem
+- **13:06.28** que observar claramente essa história
+- **13:07.80** ela não pode chegar no seu Instagram e
+- **13:09.68** ver um vendedor de curso e ver um
+- **13:11.28** vendedor de mentoria ela precisa
+- **13:13.28** enxergar um líder levando ela para um
+- **13:15.56** ideal de vida e combatendo uma coisa que
+- **13:18.52** impede ela de atingir esse ideal de vida
+- **13:20.68** porque aí ela vai ter uma conexão com
+- **13:22.44** você que é uma conexão muito mais
+- **13:23.72** viceral ela vai ter uma conexão com você
+- **13:25.72** que é uma conexão muito mais
+- **13:27.36** emocional e ela vai se colocar nesse
+- **13:30.04** lugar de tribo que precisa aprender com
+- **13:32.68** o líder e pertencer àquela tribo para
+- **13:35.08** atingir aquele ideal
+- **13:36.96** específico percebem a diferença entre as
+- **13:39.44** duas coisas eu acho que vocês conseguem
+- **13:41.28** perceber muito claramente me fala aí
+- **13:42.84** galera Dos comentários Vocês conseguem
+- **13:44.72** perceber essa diferença Clara quando
+- **13:46.92** você bate o perfil de Instagram de
+- **13:48.96** alguém que é um vendedor de mentoria um
+- **13:51.04** vendedor Zinho de curso e você
+- **13:53.36** bate a o o olho no Instagram de alguém
+- **13:56.28** que é líder de movimento Vocês conseguem
+- **13:57.96** perce perceber essa diferença Clara isso
+- **14:00.52** é claro para vocês dá para enxergar cara
+- **14:03.44** dá para enxergar na energia daquele
+- **14:05.12** lugar dá para enxergar sabe na
+- **14:07.68** comunicação do sujeito que ele não tá
+- **14:09.60** ali para me vender um produto vazio não
+- **14:12.16** é uma conversa vazia não é uma C vazia
+- **14:14.24** só para me vender ele de fato tá
+- **14:16.16** comprometido com a minha transformação e
+- **14:18.24** a me levar a um ideal de de vida
+- **14:20.48** específico que eu quero e por isso eu
+- **14:22.08** sigo por isso eu o sigo Olha a simbólica
+- **14:25.00** do seguir o que que é o follow eu sigo
+- **14:27.52** alguém que eu sinto que me para algum
+- **14:29.64** lugar é por isso que eu sigo eu nunca
+- **14:31.48** vou seguir alguém que não tá me levando
+- **14:33.12** para lugar nenhum então onde é que tá a
+- **14:35.40** sua dificuldade de ganhar seguidores
+- **14:37.48** onde é que tá a tua dificuldade de
+- **14:39.16** construir audiência a pessoa bate o olho
+- **14:41.24** no seu
+- **14:42.24** Instagram e ela não percebe claramente
+- **14:45.12** algum lugar pro qual você está levando
+- **14:47.28** ela ela ganha o qu ela chega onde Qual o
+- **14:50.72** ideal de vida vai ser concretizado
+- **14:52.64** através da sua comunicação é isso que
+- **14:55.16** faz as pessoas te seguirem Porque eu só
+- **14:58.20** sigo quem eu acredito que tá indo para
+- **14:59.84** um lugar que eu quero ir
+- **15:02.28** né eu não vou seguir uma pessoa
+- **15:04.68** aleatória no meio da rua sem saber
+- **15:07.08** exatamente para onde ela tá me levando o
+- **15:08.68** Instagram é essa rua também o Instagram
+- **15:11.20** ele funciona como uma rua extremamente
+- **15:13.08** movimentada onde se alguém vai lá dá um
+- **15:15.52** grito e diz vem comigo eu preciso ver
+- **15:17.76** claramente para onde esse cara tá indo
+- **15:19.48** então essa história tem que tá clara
+- **15:22.32** para isso eu preciso ter essa coisa
+- **15:24.52** clara o meu discurso eu preciso entender
+- **15:27.24** Qual o ideal de vida que eu levo pras
+- **15:30.80** pessoas aonde as pessoas chegam Qual é o
+- **15:33.24** ideal propósito a ser concretizado E
+- **15:35.72** qual é o inimigo porque quem não tem
+- **15:37.84** inimigo não consegue ir pra
+- **15:40.16** guerra todas as minhas ações elas passam
+- **15:43.12** a ser direcionadas a
+- **15:45.32** partir da ideia de ter um inimigo a
+- **15:48.80** partir da ideia de ter alguém com quem
+- **15:52.44** eu possa de fato combater com quem eu
+- **15:54.68** possa de fato lutar Beleza beleza isso é
+- **15:58.48** a primeira a coisa isso é o eixo central
+- **16:01.04** quando esse eixo central tá claro quando
+- **16:04.12** esse eixo central tá claro a pessoa bate
+- **16:06.52** o olho em mim ela escuta eu falar ela
+- **16:09.76** escuta o meu conteúdo ela vê os meus
+- **16:11.24** anúncios e ela observa que H um ideal a
+- **16:13.24** ser cumprido se esse ideal faz sentido
+- **16:14.72** com ela ela me segue ela me acompanha e
+- **16:18.08** nisso que ela começa a me seguir pronto
+- **16:19.84** eu ganhei audiência eu tenho atenção das
+- **16:22.24** pessoas eu consigo reter a atenção das
+- **16:27.00** pessoas entreter que vem do latim
+- **16:29.72** entreter né Por que que a gente chama
+- **16:32.60** por que que a gente chama o mercado
+- **16:34.08** digital de
+- **16:36.00** info
+- **16:37.72** entretenimento vocês sabem por
+- **16:40.28** quê informação vem de informar né info
+- **16:44.36** vem de informação de vender informação
+- **16:47.44** só que entretenimento não é fazer
+- **16:49.76** dancinha não é ficar brincando não é
+- **16:51.64** ficar fazendo piada entretenimento vem
+- **16:54.12** do entreter e entreter em sua etimologia
+- **16:59.00** significa literalmente manter
+- **17:02.20** junto que que é manter junto manter
+- **17:04.68** junto o quê manter junto a atenção das
+- **17:07.04** pessoas Então eu chamo a atenção das
+- **17:09.24** pessoas através de um discurso Claro e
+- **17:11.52** eu mantenho essa atenção junto eu sou
+- **17:14.40** capaz de manter junto essa atenção
+- **17:16.92** quando eu sou capaz de manter junto essa
+- **17:19.56** atenção eu mantenho junto essa atenção
+- **17:22.16** tempo suficiente para colocar ali a
+- **17:24.60** minha mensagem para colocar ali o meu
+- **17:26.24** discurso quando isso acontece quando
+- **17:28.48** isso acontece Aí sim beleza eu sou
+- **17:31.56** posicionado como um líder de movimento
+- **17:33.92** Então qual é que é a primeira coisa
+- **17:37.60** para só utilizando criação de movimento
+- **17:41.12** você atingi os 100.000 ou até mesmo
+- **17:43.24** 100.000 por mês é você ser percebido
+- **17:45.96** pela sua audiência como um líder como é
+- **17:48.32** que eu faço para ser percebido pela
+- **17:49.96** minha audiência como um líder não
+- **17:51.92** comunicar o produto como fim comunicar o
+- **17:53.88** produto como meio Essa é a diferença
+- **17:56.08** Essa é a diferença Davi qual é que é a
+- **17:58.32** diferença do vendedor de curso pro líder
+- **18:01.64** de movimento vendedor de curso comunica
+- **18:03.68** o produto como um fim ele comunica o
+- **18:06.44** produto como um fim ó tudo isso é para
+- **18:08.72** no final você comprar o meu produto o
+- **18:10.52** líder de movimento não comunica o
+- **18:12.24** produto como
+- **18:13.88** fim ele não comunica o produto como fim
+- **18:16.68** o que que ele faz ele comunica o produto
+- **18:18.36** como meio então vamos lá vamos vamos
+- **18:20.28** aprofundar nisso aqui que isso aqui é
+- **18:21.56** interessante Quais são as
+- **18:24.68** diferenças
+- **18:26.52** entre o vendedor de
+- **18:30.76** curso vendedor de mentoria
+- **18:36.56** Tá vou chamar de
+- **18:39.40** vendedor de
+- **18:42.72** curso para o líder de
+- **18:45.92** movimento vamos clarear isso aqui vamos
+- **18:48.40** clarear isso
+- **18:51.80** aqui pro Idealista
+- **18:55.32** né A diferença é a seguinte o vendedor
+- **18:57.96** de curso o produto é o
+- **19:03.88** fim no caso do líder de movimento o
+- **19:06.60** produto é o
+- **19:11.08** meio Ok essa é a principal Essa é a
+- **19:16.76** principal diferença Esse é o principal
+- **19:19.24** eixo central se eu coloco o meu produto
+- **19:22.32** como fim eu Gero um sentimento Na
+- **19:24.88** audiência que não é um sentimento bom
+- **19:27.20** qual é que é o sentimento que eu Gero na
+- **19:29.24** audiência quando eu coloco o meu produto
+- **19:30.76** como fim Sabe aquele Lead chato Sabe
+- **19:33.92** aquele Lead chato aquele aquele aquele
+- **19:36.04** seguidor chato que vê a sua Live de
+- **19:38.00** venda e fala tudo isso foi para
+- **19:39.84** vender no final aí você chama o cara
+- **19:42.56** para uma reunião ele não vai pra tua
+- **19:44.20** sessão estratégica ele não vai para
+- **19:46.00** comprar tua mentoria por qu porque ele
+- **19:47.48** sabe que é uma conversa vazia só para
+- **19:49.08** vender para ele porque em todo o seu
+- **19:51.44** eixo de comunicação você posicionou esse
+- **19:54.56** produto como um fim tudo aquilo ali só
+- **19:57.64** serve para no final vender o seu
+- **20:00.76** produto percebe então o eixo central
+- **20:03.20** fica
+- **20:04.40** confuso já o líder de movimento não ele
+- **20:07.04** deixa Claro na comunicação que a venda
+- **20:11.32** ela é o meio do caminho para que a gente
+- **20:13.04** possa atingir esse ideal de vida o
+- **20:14.52** produto ele é o meio do caminho o
+- **20:15.80** produto ele é sua ferramenta isso fica
+- **20:17.72** claro na comunicação beleza é a primeira
+- **20:20.44** coisa a segunda
+- **20:22.76** diferença o vendedor de curso ele usa
+- **20:25.24** uma ferramenta chamada storytelling
+- **20:30.40** apenas ele só conta histórias ele só
+- **20:33.40** cria narrativas o líder de movimento ele
+- **20:36.28** utiliza o que a gente vai chamar de
+- **20:38.08** Story doing que é o qu ele vive a
+- **20:41.44** narrativa ele tá inserido como
+- **20:44.08** personagem guia ele não tá contando
+- **20:46.92** apenas uma história criando apenas uma
+- **20:49.40** copy para vender para essas pessoas o
+- **20:51.88** que ele tá fazendo é mostrando que ele
+- **20:54.36** vive aquilo que ele
+- **20:56.68** promete e ele sée o cliente na narrativa
+- **21:00.52** como o herói a ser transformado por esse
+- **21:03.28** guia que é você que é o líder que já
+- **21:05.72** passou por esse processo de
+- **21:07.16** transformação que já passou pelo
+- **21:09.28** processo de adquirir esse conhecimento e
+- **21:11.36** agora vai guiá-lo em direção a esse
+- **21:13.36** ideal entendeu por que tem que ter o
+- **21:14.96** ideal tem que ter o ideal porque é esse
+- **21:17.28** ideal que vai fazer com que as pessoas
+- **21:19.12** percebam que elas serão guiadas a partir
+- **21:21.36** desse ideal guiadas a favor desse
+- **21:24.92** ideal e é isso que vai dar valor
+- **21:27.56** percebido pro meu produto quanto mais o
+- **21:30.52** ideal a ser alcançado tá claro maior é o
+- **21:33.72** valor percebido do meu produto e
+- **21:36.00** naturalmente mais caro as pessoas se
+- **21:37.92** tornam dispostas a pagar tá fechando a
+- **21:40.52** conta na cabeça de vocês estão
+- **21:41.76** entendendo o raciocínio o raciocnio é
+- **21:44.16** esse quanto mais claro é o ideal do
+- **21:46.20** outro lado e quanto mais eu mostro na
+- **21:48.44** minha vida que eu passei por essa
+- **21:51.48** transformação mais eu Gero o que a gente
+- **21:53.52** chama de
+- **21:55.08** autoridade autoridade nada mais é do que
+- **21:57.56** o seguinte
+- **21:59.60** aqui é autoridade
+- **22:03.28** percebida enquanto do outro lado o
+- **22:06.00** vendedor de curso Ele tem uma autoridade
+- **22:12.80** declarada O que que é uma autoridade
+- **22:16.04** declarada é quando eu falo eu sou eu sou
+- **22:18.52** eu fiz eu sou eu sou eu fiz o líder de
+- **22:21.68** movimento não ele ele perde muito menos
+- **22:23.32** tempo dizendo eu sou e eu fiz e ele
+- **22:25.76** mostra ele mostra isso na prática ele
+- **22:29.08** mostra como é como é como é a vida nesse
+- **22:33.16** lugar onde o ideal foi concretizado como
+- **22:35.96** é a vida nesse lugar onde você sabe isso
+- **22:38.40** que eu tenho para te ensinar como é a
+- **22:40.24** vida nesse
+- **22:42.20** lugar como é a
+- **22:46.48** vida quando isso clareia maior é é o
+- **22:50.00** valor percebido do produto então por
+- **22:52.16** exemplo quem aqui sofre com as pessoas
+- **22:55.64** pedindo
+- **22:56.72** desconto quem aqui sofre isso as pessoas
+- **22:59.76** pedem para você desconto as pessoas não
+- **23:02.72** observam o valor do seu produto mesmo
+- **23:05.08** que ele seja barato tá porque isso
+- **23:07.56** acontece Cara isso acontece é muito
+- **23:08.96** doido tem gente que mesmo tendo um
+- **23:10.88** produto mais barato as pessoas não
+- **23:13.08** conseguem observar o valor percebido
+- **23:14.76** desse produto e elas não conseguem
+- **23:16.32** observar esse valor percebido do produto
+- **23:18.12** por causa disso porque o produto ele tá
+- **23:20.64** comunicado na história como
+- **23:22.96** fim então para que que eu vou gastar o
+- **23:25.36** meu dinheiro para comprar um produto eu
+- **23:27.20** não quero comprar um produto
+- **23:30.12** eu quero receber o caminho que esse
+- **23:32.36** produto vai me
+- **23:35.48** dar Então essa é a diferença quando que
+- **23:38.04** o valor percebido aumenta quando no eixo
+- **23:39.96** narrativo o produto ele é o meio tá isso
+- **23:42.08** é a primeira coisa isso me faz ser
+- **23:44.48** percebido como um líder de movimento e
+- **23:47.40** não como um vendedor aleatório de curso
+- **23:49.72** o que me dá
+- **23:52.20** destaque eu paro de ser mais um no meio
+- **23:55.00** da multidão E eu começo a me destacar
+- **23:58.56** naturalmente quando eu me destaco eu
+- **24:00.16** atraio mais audiência qualificada eu
+- **24:03.28** engajos mais as pessoas que eu
+- **24:06.24** atraí e eu sou mais capaz de converter
+- **24:09.72** essas
+- **24:11.52** pessoas Beleza
+- **24:14.52** beleza isso é a primeira coisa até aqui
+- **24:17.96** Vocês entenderam escreve assim ó
+- **24:20.40** entendido entendido Eu gosto de dar
+- **24:23.24** esses checkpoints com vocês aqui ao vivo
+- **24:25.12** para eu entender se eu posso continuar a
+- **24:27.68** explicação até aqui alguma
+- **24:33.04** dúvida até aqui alguma dúvida ó a
+- **24:36.36** Valesca perguntou tô com dificuldade de
+- **24:38.44** criar o inimigo do meu movimento mães
+- **24:40.36** que querem enriquecer na internet é
+- **24:42.24** porque você tá querendo criar o inimigo
+- **24:43.88** do seu movimento o grande problema é
+- **24:46.48** você querer criar o inimigo o inimigo
+- **24:48.28** não se cria o inimigo você vai lá e você
+- **24:50.16** identifica o inimigo como é que eu
+- **24:52.16** identifica o inimigo bicho Quais são as
+- **24:55.24** coisas que impedem essa mulher de de
+- **24:58.52** conseguir
+- **24:59.56** enriquecer e De quem é a culpa não
+- **25:02.48** existe problema órfão de Culpado nenhum
+- **25:05.92** problema do mundo ele nasce Porque sim
+- **25:08.60** né todo problema do mundo ele tem uma
+- **25:11.04** causa quem é a causa do problema a sua
+- **25:13.92** audiência ela tem um problema correto
+- **25:16.56** esse problema ele causa dores
+- **25:19.76** específicas então vocês têm que entender
+- **25:22.00** essa diferença entre dor problema e
+- **25:23.72** inimigo dor é o que a audiência sente
+- **25:27.68** problema é o que causa a dor que ela
+- **25:31.12** sente então por exemplo essas mulheres
+- **25:33.16** não conseguem enriquecer dor falta de
+- **25:35.00** dinheiro por elas são pobres dor elas as
+- **25:38.32** contas não dão dor elas batalham demais
+- **25:41.56** para ter muito pouco dinheiro Isso é a
+- **25:43.20** dor isso é a dor beleza problema
+- **25:47.40** problema elas não TM uma fonte de renda
+- **25:49.68** elas não sabem
+- **25:54.12** enriquecer inimigo aí você vai ter que
+- **25:56.64** identificar quem é culpado por elas não
+- **25:58.72** terem aprendido A
+- **26:02.24** enriquecer quem fez isso com
+- **26:06.68** ela percebe Ótimo então isso eu clareio
+- **26:09.80** isso para ela e aí ela passa a engajar
+- **26:11.56** mais comigo Então essa é a primeira
+- **26:13.24** coisa beleza se Vocês entenderam essa
+- **26:15.48** questão do eixo narrativo então a gente
+- **26:17.28** consegue entender a parte inicial da
+- **26:20.24** criação de movimento nós temos aqui um
+- **26:22.76** discurso esse discurso tem um ideal tem
+- **26:26.68** um líder
+- **26:28.76** tem um inimigo e tem uma tribo só que eu
+- **26:31.88** tenho alguns elementos para engajar essa
+- **26:34.32** tribo para engajar essa comunidade como
+- **26:37.84** eu engo essa comunidade eu tenho alguns
+- **26:40.96** elementos eu tenho as
+- **26:45.16** narrativas eu tenho as
+- **26:48.36** práticas e eu tenho as regras só que na
+- **26:52.52** prática tem uma prática específica que
+- **26:54.80** eu preciso ter que chama-se culto que
+- **26:58.40** deve ser o centro da minha linha
+- **27:01.80** editorial vamos vamos observar uma coisa
+- **27:04.28** aqui comigo vamos observar uma coisa
+- **27:05.72** aqui comigo vamos olar PR religião tá
+- **27:08.68** vamos olar PR religião quando a gente ol
+- **27:11.40** PR
+- **27:12.56** religião o centro da religião Qual é o
+- **27:16.84** ponto central da religião Qual é o ponto
+- **27:19.24** central da religião é a missa é o
+- **27:24.56** culto é o momento de encontro da
+- **27:27.04** Comunidade
+- **27:29.76** então o Ponto Central da linha Editorial
+- **27:32.68** de uma religião que é tão forte na
+- **27:35.76** sociedade que consegue tantos fiéis é o
+- **27:38.88** culto sendo assim o Ponto Central da
+- **27:42.36** minha linha editorial para vender tá eu
+- **27:46.28** preciso ter uma linha editorial
+- **27:48.72** Clara linha editorial é a minha
+- **27:51.08** estratégia de doutrinação é a minha
+- **27:52.88** estratégia de comunicação de conteúdo o
+- **27:55.44** ponto central dessa linha editorial deve
+- **27:57.52** ser o
+- **27:59.32** Ou seja eu tenho conteúdo de
+- **28:03.92** atração eu tenho conteúdo de
+- **28:11.08** consciência Eu tenho conteúdo de
+- **28:15.36** aquecimento já fiz uma live aqui sobre
+- **28:18.20** esses três tipos de conteúdo então
+- **28:19.92** assistam a Live que eu fiz aqui no
+- **28:22.16** YouTube sobre esses três tipos de
+- **28:24.04** conteúdo e esses três conteúdos eles
+- **28:26.96** apontam tá eles apontam pro
+- **28:32.88** culto que é uma
+- **28:35.56** live que é uma
+- **28:38.04** live
+- **28:40.88** diária ou no máximo
+- **28:45.00** semanal mas eu preciso ter uma agenda de
+- **28:48.04** Live pelo menos semanal quinzenal já é
+- **28:51.12** preguiça eu preciso ter um ponto de
+- **28:52.52** contato com a minha audiência pelo menos
+- **28:54.08** semanal olha pros players do mercado que
+- **28:57.04** se tornaram mais a longo do tempo Pedro
+- **29:00.84** Sobral Pablo
+- **29:03.24** mararo de
+- **29:07.76** Carvalho Italo
+- **29:10.08** Marc eles T uma agenda fixa Eles já
+- **29:13.52** avisam com antecedência já deixam essa
+- **29:15.68** agenda fixa Ícaro tem lá toda quinta a
+- **29:18.72** aula dele ao vivo o Pedro Sobral tem
+- **29:20.68** toda quinta aula dele ao vivo oo mar
+- **29:23.36** durante muitos anos fez todos os dias
+- **29:25.04** meia 50
+- **29:28.36** o Pablo Marçal durante muitos anos fez
+- **29:30.12** todo dia
+- **29:32.80** 4:59
+- **29:39.68** perfeito todos os dias todos os dias ou
+- **29:42.84** se não é todos os dias é semanal eu
+- **29:44.28** tenho uma agenda semanal fixa de lives
+- **29:47.76** tenho uma agenda semanal fixa de culto
+- **29:51.04** com data fixa com horário fixo é todos
+- **29:53.92** os dias tá o horário todo dia meio-dia
+- **29:55.84** como aqui ou não toda quarta 6 horas da
+- **29:58.80** tarde sei lá você tem que ver o melhor
+- **30:00.00** horário para você o melhor horário pra
+- **30:01.48** sua audiência mas eu preciso ter essa
+- **30:03.60** agenda fixa por quê Porque o foco é
+- **30:07.64** transformar Qual é o meu foco o meu foco
+- **30:10.36** com audiência né
+- **30:17.44** transformar
+- **30:20.52** segundos em
+- **30:24.68** minutos e minutos
+- **30:29.28** em
+- **30:31.12** horas esse é o fundamento do tempo de
+- **30:36.64** tela Correto isso é um fundamento básico
+- **30:39.96** do digital eu preciso transformar
+- **30:42.08** minutos em segundos e transformar quer
+- **30:44.32** dizer segundos em minutos e transformar
+- **30:46.40** minutos em horas então eu atraio as
+- **30:49.24** pessoas transformando segundos em
+- **30:50.84** minutos conscientizo as pessoas e trago
+- **30:53.52** pro culto onde eu oficialmente
+- **30:55.92** transformo minutos em horas e as pessoas
+- **30:58.24** tem um tempo de tela maior é no culto Ou
+- **31:00.92** seja no ao vivo onde eu tenho o meu
+- **31:04.20** maior tempo de
+- **31:06.36** tela é aqui onde eu tenho o meu maior
+- **31:09.56** tempo de
+- **31:13.52** tela agora vamos lá vamos fechar uma
+- **31:16.04** cabecinha aqui comigo se é onde eu tenho
+- **31:19.12** maior tempo de tela concordam comigo que
+- **31:22.92** automaticamente se é o lugar onde eu
+- **31:24.48** tenho o maior tempo de tela eu também
+- **31:26.72** tenho aqui tem tendo o maior tempo de
+- **31:28.88** tela eu também tenho a
+- **31:31.08** maior
+- **31:32.76** consciência Então as pessoas do ao vivo
+- **31:35.48** elas são as pessoas onde eu tenho maior
+- **31:37.56** nível de
+- **31:39.24** consciência e consequentemente se eu
+- **31:41.68** tenho o maior nível de consciência com o
+- **31:43.56** maior tempo de tela naturalmente eu
+- **31:45.60** tenho a maior o quê eu tenho a maior
+- **31:48.16** taxa de
+- **31:54.48** conversão eu tenho a maior taxa de
+- **31:56.76** conversão Ah então a matemática do culto
+- **32:00.84** começa a fechar a matemática do
+- **32:05.64** culto ela começa a fechar a matemática
+- **32:09.32** do culto ela começa a
+- **32:10.84** fechar porque a Live semanal ou a Live
+- **32:13.88** diária ela é o momento onde eu tenho
+- **32:16.08** maior tempo de tela maior curva de
+- **32:18.76** elevação de consciência e ao mesmo tempo
+- **32:21.12** maior taxa de conversão então é o melhor
+- **32:24.20** lugar para transformar essas pessoas em
+- **32:26.72** lista
+- **32:29.24** Porque existe uma estrutura para fazer
+- **32:31.24** grana no digital que que eu preciso
+- **32:33.52** fazer para faturar Alto São só quatro
+- **32:35.80** Passos tá Anota aí Os Quatro Passos
+- **32:39.04** primeiro passo
+- **32:44.52** audiência segundo passo
+- **32:50.24** comunidade terceiro passo
+- **32:54.92** lista terceiro quarto passo
+- **33:01.04** dinheiro Então essa é a estrutura Cara
+- **33:03.56** isso aqui é o
+- **33:04.84** Framework de como é que eu faço dinheiro
+- **33:07.56** de como é que eu faturo quanto eu quiser
+- **33:09.16** então vamos lá 100k por mês o que que eu
+- **33:11.84** preciso para fazer 100k por mês muito
+- **33:15.04** simples eu preciso construir audiência
+- **33:18.80** suficiente aqui a gente tá falando de
+- **33:22.60** atração e consciência
+- **33:28.80** comunidade a gente tá falando de
+- **33:34.12** aquecimento e de
+- **33:40.20** pertencimento e quando a gente fala de
+- **33:42.52** lista nós estamos falando que a gente tá
+- **33:44.20** falando de campanhas e
+- **33:48.00** funis a gente tá falando de campanhas e
+- **33:51.04** funis que vão levar as pessoas a comprar
+- **33:53.84** um
+- **33:54.84** produto seja ele um curso uma mentoria
+- **33:57.88** ISO que é o que de fato vai levar as
+- **33:59.56** pessoas a colocar dinheiro no caixa da
+- **34:01.76** minha empresa
+- **34:03.20** correto então quando eu falo de culto o
+- **34:06.84** que que eu tô falando eu tô falando
+- **34:08.28** desta fase aqui ó eu tô falando da
+- **34:11.28** transfusão da da né do momento de troca
+- **34:15.16** de audiência para a comunidade porque
+- **34:18.04** aqui eu atraio as pessoas e eu construo
+- **34:20.44** audiência Mas onde eu tenho tempo
+- **34:22.52** suficiente para criar comunidade Aonde
+- **34:25.52** eu consigo manter as pessoas ao vivo
+- **34:27.28** junto comigo por um grande espaço de
+- **34:29.44** tempo para que elas tenham uma grande
+- **34:31.08** elevação de consciência Onde eu
+- **34:34.04** consigo fazer isso eu consigo fazer isso
+- **34:36.04** no culto Então o culto ele determina a
+- **34:40.08** força da sua
+- **34:42.80** comunidade porque é no culto que eu
+- **34:44.92** tenho maior nível de aquecimento e
+- **34:47.88** pertencimento E aí por causa
+- **34:51.12** disso quando eu tenho um culto forte
+- **34:53.84** esse público do culto ele se torna um
+- **34:56.04** público
+- **34:58.24** ele se torna um
+- **35:00.72** público público de envolvimento
+- **35:04.04** qualificado famoso PEC ele vira um
+- **35:07.72** público qualificado de envolvimento esse
+- **35:10.40** público qualificado de envolvimento é
+- **35:12.00** mais barato rodar anúncio para ele assim
+- **35:14.36** como ele tem uma tendência psicológica
+- **35:16.36** muito maior a se inscrever em qualquer
+- **35:18.52** lançamento em qualquer campanha em
+- **35:19.92** qualquer funil que eu
+- **35:23.28** faça e assim como ele tem uma chance
+- **35:26.00** maior de se inscrever ele também tem uma
+- **35:28.32** chance maior de se comprar e funil
+- **35:30.36** muitas vezes é uma coisa simples cara é
+- **35:31.72** uma sequência de Stories é uma uma live
+- **35:33.80** que você faz um webinário que você faz
+- **35:35.32** eu vou explicar tá eu vou
+- **35:41.84** explicar então ele é um público mais
+- **35:45.68** consciente por ser mais consciente ele
+- **35:47.92** tem uma chance maior de conversão e é
+- **35:50.92** mais fácil transformar esse cara em
+- **35:52.52** dinheiro e ao mesmo tempo mais barato
+- **35:54.08** transformar ele em dinheiro também então
+- **35:56.64** o culto ele deve ser o Ponto Central ele
+- **35:59.56** deve ser o eixo central da sua linha
+- **36:02.64** editorial o culto ele deve ser o eixo
+- **36:06.64** central o Ponto Central da sua linha
+- **36:09.04** editorial por do culto do culto então
+- **36:13.80** vamos vamos desenhar o Framework aqui
+- **36:15.32** vamos desenhar o Framework aqui eu
+- **36:18.56** tenho
+- **36:22.04** atração
+- **36:24.76** consciência e aquecimento
+- **36:27.84** que são as três linhas de conteúdo já
+- **36:30.52** expliquei isso aqui em outra Live tá
+- **36:32.24** deixa eu puxar um pouquinho mais para cá
+- **36:34.96** pera
+- **36:38.24** aí vê se vocês estão vendo um pouco
+- **36:41.32** melhor ali então né boa são as três
+- **36:44.96** linhas de conteúdo
+- **36:46.96** beleza dessas três linhas de
+- **36:49.80** conteúdo que é a fase de audiência né a
+- **36:53.00** gente tem quatro fases lembra das quatro
+- **36:56.12** fases
+- **36:58.12** primeira fase é a fase de
+- **37:01.64** audiência na fase de
+- **37:04.24** audiência que que eu tenho que fazer
+- **37:06.40** atrair e aquecer atrair até aquecer mas
+- **37:09.88** principalmente atração e
+- **37:13.20** consciência Beleza então eu tenho os
+- **37:16.40** conteúdos esses conteúdos apontam as
+- **37:19.20** pessoas pro
+- **37:21.96** culto onde eu vou gerar aquecimento e
+- **37:25.16** pertencimento
+- **37:33.00** e apontar essas pessoas para
+- **37:39.20** campanhas que é onde vira lista então
+- **37:42.04** aqui no culto elas viram
+- **37:44.56** comunidade e nas campanhas elas viram
+- **37:52.04** lista
+- **37:55.00** beleza e aí cada campanha
+- **37:59.08** tem vários
+- **38:00.48** funis um ou mais
+- **38:02.96** funis cada funil tem uma ou mais jornada
+- **38:06.72** do
+- **38:08.56** cliente e cada jornada tem um ou mais
+- **38:13.64** canais vale uma live só sobre isso
+- **38:16.72** né só sobre fundamentos básicos do
+- **38:19.72** marketing que vocês não
+- **38:22.16** sabem por exemplo por
+- **38:24.64** exemplo vocês sabem a diferença é clara
+- **38:28.32** para vocês a diferença
+- **38:30.04** entre campanha funil canal e
+- **38:33.32** jornada é clara ou não escreve aqui sim
+- **38:35.96** ou não que eu explico rapidão se não
+- **38:37.68** tiver
+- **38:38.72** Clara eu explico rapidão se não tiver
+- **38:41.20** Clara é clara para vocês essa diferença
+- **38:43.24** campanha funil canal e jornada campanha
+- **38:46.32** funil canal e jornada não vamos lá não
+- **38:50.28** ensin isso aqui não gente esses cara
+- **38:52.20** Eric roch esses car eles não essa
+- **38:54.00** não eu não sei eu nunca comprei o curso
+- **38:55.36** da galera mas cara isso aqui é um
+- **38:56.72** negócio um negócio meio básico assim
+- **39:00.08** vamos lá vamos entender uma coisa
+- **39:01.96** específica
+- **39:03.60** aqui vamos vamos entender uma coisa
+- **39:06.08** específica
+- **39:07.36** um
+- **39:09.08** tá
+- **39:10.72** 2 tá 3 tá quatro tá C Beleza o que que é
+- **39:20.96** campanha campanha são as macro ações
+- **39:25.20** dentro da minha agenda de campanha então
+- **39:28.88** quando eu faço meu planejamento de
+- **39:30.36** faturamento eu quero faturar R 100.000
+- **39:33.20** beleza Qual é a primeira coisa que eu
+- **39:34.88** tenho que fazer para faturar R 100.000
+- **39:37.12** traçar uma agenda de campanha que que é
+- **39:39.60** uma agenda de campanha em quanto tempo
+- **39:42.28** em quanto tempo eu quero faturar esses R
+- **39:46.20** 100.000 em quanto tempo eu quero faturar
+- **39:48.92** esses R
+- **39:50.92** 100000 e quais são as
+- **39:53.92** campanhas que eu vou fazer para faturar
+- **39:56.48** esses 100000
+- **39:57.84** então eu monto assim ó Sei lá eu quero
+- **39:59.68** fazer esse dinheiro em 3 meses um
+- **40:02.04** exemplo eu quero fazer esse dinheiro em
+- **40:03.36** 3 meses
+- **40:05.12** ok se eu quero fazer esse dinheiro em
+- **40:07.68** TRS
+- **40:09.44** meses eu posso fazer uma campanha por
+- **40:12.12** mês uma campanha por semana o que que é
+- **40:13.88** uma campanha uma campanha atrair um
+- **40:16.40** grande volume de pessoas transformar
+- **40:18.20** esse grande número de pessoas numa lista
+- **40:20.20** e converter esse grande número de
+- **40:21.76** pessoas então lançamento é um tipo de
+- **40:23.76** campanha Perpétua é outro tipo de
+- **40:26.04** campanha
+- **40:27.68** lançamento não é funil lançamento é um
+- **40:29.60** tipo de campanha Perpétuo não é funil é
+- **40:32.08** um tipo de
+- **40:36.72** campanha evento presencial é um tipo de
+- **40:40.20** campanha Então eu tenho que escolher
+- **40:42.44** qual vai ser a campanha vai ser um
+- **40:45.08** lançamento então nesses três meses vamos
+- **40:47.12** fazer um ex eu vou fazer um webinário
+- **40:49.80** por semana que é uma coisa que eu
+- **40:51.36** recomendo pros meus alunos fazer
+- **40:52.80** webinário semanal que é uma campanha
+- **40:54.76** curta tem dois tipos de campanha
+- **40:56.40** campanha longa campanha curta campanha
+- **40:58.64** longa é o quê mais de 7 dias de de
+- **41:02.32** campanha campanha curta é o quê menos de
+- **41:04.88** 7 dias de campanha Beleza então ten C
+- **41:07.68** curta beleza que é o quê webinário então
+- **41:10.28** são eu tenho três meses se é semanal eu
+- **41:13.36** tenho 4 8 12 eu vou ter 12
+- **41:17.12** campanhas beleza eu tenho 12
+- **41:21.20** campanhas são 12 campanhas são 12
+- **41:24.52** webinários que eu faço numa agenda
+- **41:27.40** semanal Ok Isso é campanha o macro Qual
+- **41:32.36** a campanha a campanha é um webinário
+- **41:34.68** para vender uma mentoria campanha
+- **41:38.12** Ok dentro dessa campanha eu tenho funis
+- **41:43.48** que que é um funil que que é um funil um
+- **41:46.28** funil é isso aqui gente ó Isso aqui é um
+- **41:48.20** funil ou
+- **41:51.44** seja o cara ele vai de inconsciente
+- **41:57.72** paraa consciente do
+- **42:00.96** problema consciente da
+- **42:05.12** solução e consciente do
+- **42:10.64** produto só que eu tenho um ou mais funis
+- **42:15.12** que eu posso fazer isso aqui um ou mais
+- **42:17.52** funis que eu posso fazer isso aqui funil
+- **42:19.96** é o processo de elevação de
+- **42:22.52** consciência então se a campanha é uma
+- **42:25.28** campanha curta semanal
+- **42:27.96** eu posso fazer de várias formas eu posso
+- **42:30.00** fazer com webinário gratuito eu posso
+- **42:31.92** fazer com webinário pago eu posso fazer
+- **42:34.00** com webinário automático eu posso fazer
+- **42:36.20** com desafio pode ser um webinário no
+- **42:38.88** Zoom beleza el pode ser fechado ele pode
+- **42:41.56** ser
+- **42:42.84** aberto isso é o funil Ou seja eu escolhi
+- **42:46.28** que eu vou fazer um
+- **42:48.36** webinário escolhi que eu vou fazer um
+- **42:50.36** webinário
+- **42:53.00** pago vou fazer um webinar
+- **42:58.68** e esse webinar vai ser
+- **43:02.68** pago Então qual vai ser o funil quando a
+- **43:06.00** pessoa tiver inconsciente eu vou elevar
+- **43:09.12** o nível de consciência dela através de
+- **43:11.52** uma
+- **43:12.36** página e um
+- **43:15.32** anúncio ela vai se tornar consciente do
+- **43:18.48** problema e ela vai comprar um webinário
+- **43:21.28** com a promessa de resolver esse
+- **43:23.68** problema nesse webinário eu vou torná-la
+- **43:26.52** cons da
+- **43:30.00** solução que é o meu produto e eu vou
+- **43:33.32** vender o meu
+- **43:35.36** produto vou vender o meu produto nesse
+- **43:38.24** webinário beleza isso é o funil
+- **43:39.80** webinário
+- **43:42.20** pago só que aqui dentro tem uma outra
+- **43:44.60** coisa chamada o quê chamada jornada O
+- **43:48.20** que é jornada é o caminho que esse
+- **43:50.64** cliente passa para chegar nesse
+- **43:53.04** webinário pago então Posso vender esse
+- **43:55.36** webinário pago de várias formas de
+- **43:57.16** diferente eu posso fazer um anúncio que
+- **43:59.16** leva para uma página e que
+- **44:02.20** vende e essa página é uma página com
+- **44:05.08** texto eu posso fazer um anúncio que vai
+- **44:07.64** para uma página com
+- **44:09.44** vídeo um vídeo de
+- **44:12.08** vendas e lá esse vídeo vende eu posso
+- **44:15.60** fazer um anúncio que joga no
+- **44:19.04** chat né que é automação de Instagram do
+- **44:23.00** menat joga para um vídeo e do vídeo
+- **44:25.84** vende
+- **44:27.84** eu posso fazer um anúncio que joga
+- **44:30.04** direto no meu comercial e Lá
+- **44:34.52** vende eu posso fazer um conteúdo
+- **44:39.72** orgânico que joga no m chat né numa
+- **44:44.52** automação e essa automação joga numa
+- **44:48.56** aula e essa aula
+- **44:51.80** vende Ou seja eu tenho várias
+- **44:54.28** possibilidades de jornada do cliente só
+- **44:57.44** que vocês percebem que todas essas
+- **44:59.80** jornadas do cliente elas estão dentro de
+- **45:01.64** um mesmo funil qual funil webinário pago
+- **45:04.52** todas elas vão desembocar no webinário
+- **45:06.64** pago jornada é a forma de captação então
+- **45:09.84** eu defino que a campanha vai ser uma
+- **45:11.32** campanha semanal agenda de campanha Qual
+- **45:14.00** é durante 3S meses nós vamos faturar
+- **45:15.80** 100.000 por mês com picos de venda
+- **45:19.56** semanais beleza isso é agenda de
+- **45:22.96** campanha cheguei na agenda pô beleza eu
+- **45:25.32** quero faturar R 100.000 por mês e eu vou
+- **45:27.48** fazer isso como com a agenda de campanha
+- **45:29.32** semanal ou seja semanalmente eu vou ter
+- **45:31.64** um pico de vendas e esse pico de vendas
+- **45:33.76** eu quero que seja de 25.000 por semana e
+- **45:36.48** o meu produto Ele custa R 1.000 meu
+- **45:39.64** produto custa R 1000 então ten que fazer
+- **45:41.72** e tem que fazer 25 25 vendas por
+- **45:45.56** semana beleza aí OK Legal tem que fazer
+- **45:48.00** 25 vendas por semana qual vai ser o
+- **45:49.64** funil então eu vou precisar aqui ó o que
+- **45:52.04** que é o funil é a conta que eu faço de
+- **45:54.88** como eu vou chegar em 25 vendas
+- **45:59.16** em 25 vendas de R 1000 ou seja se eu
+- **46:02.08** quero 25 vendas de R 1000 eu preciso
+- **46:04.44** atrair sei lá um exemplo 1000 pessoas
+- **46:08.52** inconscientes para que dessas 1000
+- **46:10.64** pessoas
+- **46:12.44** inconscientes 300 dessas
+- **46:16.00** pessoas comprem o
+- **46:19.16** webinário dessas 300 pessoas que
+- **46:21.88** compraram webinário 150 fiquem até o
+- **46:25.48** final
+- **46:30.68** beleza ou compareçam e fiquem até o
+- **46:34.28** final e tornem-se conscientes da solução
+- **46:37.56** e dessas 150 entre 15 e 25 pessoas
+- **46:42.28** comprem o produto que eu vou vender isso
+- **46:44.36** é um funil entendeu isso é um funil eu
+- **46:46.72** vou afunilando ou seja diminuindo o
+- **46:48.80** número de pessoas é por isso chama funil
+- **46:50.96** é isso que é funil funil é só isso funil
+- **46:53.32** é como afunilar a número de pessoas
+- **46:55.36** beleza mais simples de isso aqui só que
+- **46:58.28** para esse funil eu vou ter jornadas mais
+- **47:01.24** caras e mais baratas eu vou ter jornadas
+- **47:03.64** mais longas e jornadas mais
+- **47:05.60** curtas então isso aqui são jornadas e
+- **47:09.52** dentro de cada jornada eu tenho
+- **47:12.48** canais Ou seja eu falei aqui que eu vou
+- **47:14.80** usar Quais canais né que é a parte de
+- **47:17.00** dentro aqui quais são os canais eu vou
+- **47:19.36** dividir em canais se eu quero fazer uma
+- **47:22.04** duas trê 4 5 jornadas quais jornadas eu
+- **47:25.12** tenho aqui quais canais eu tenho aqui
+- **47:26.92** aqui eu tenho o canal
+- **47:28.80** anúncio eu tenho canal
+- **47:31.80** orgânico eu tenho o canal Men
+- **47:35.08** chat eu tenho o canal eh tráfego
+- **47:41.00** direto eu tenho canal
+- **47:45.28** WhatsApp aí eu decido os canais que eu
+- **47:48.76** vou usar para que que eu vou usar os
+- **47:50.40** canais para que as jornadas aconteçam e
+- **47:53.08** para que que eu vou usar as jornadas
+- **47:54.52** para que o funil aconteça e para que que
+- **47:56.48** eu vou usar o funil para que a campanha
+- **47:58.32** seja executada Ok entenderam ou não meu
+- **48:01.84** Deus do céu Acho que em 10 minutos eu
+- **48:03.60** acabei de dar um curso básico do básico
+- **48:06.16** inteiro de
+- **48:10.16** marketing meu Deus valeu r000 essa
+- **48:12.68** aqui cara vocês fazem uma confusão com
+- **48:14.76** isso aqui não só vocês o digital inteiro
+- **48:16.84** faz confusão com isso aqui o digital
+- **48:19.12** inteiro faz confusão com isso aqui eles
+- **48:20.40** não sabem a diferença elementar entre
+- **48:23.44** essas quatro coisas cara campanha funil
+- **48:25.48** jornada e canal deu O que é campanha O
+- **48:27.68** que é funil O que é jornada O que é
+- **48:31.20** canal deu PR entender eu preciso um
+- **48:34.08** desdobramento entendeu do Macro pro
+- **48:36.08** micro campanha
+- **48:38.72** macro a funil é um pouco mais micro
+- **48:43.68** jornada é mais micro ainda canal é mais
+- **48:45.80** micro
+- **48:47.68** ainda e a para
+- **48:51.80** cada cada jornada
+- **48:57.36** nada eu vou ter anúncios copies
+- **49:00.16** narrativas micro narrativas promessas
+- **49:03.12** variações de oferta diferentes mas todas
+- **49:07.40** elas devem contar a história da campanha
+- **49:10.36** então eu posso ter vários tipos de
+- **49:12.12** anúncios diferentes e várias formas de
+- **49:13.88** captação vários tipos de conteúdo
+- **49:15.84** diferente mas todos eles conectam no
+- **49:18.28** final com a mesma narrativa de campanha
+- **49:20.92** com a mesma mesma campanha que você é
+- **49:23.16** para vender o mesmo produto que vai
+- **49:24.28** contar no final da mesma história tá
+- **49:26.76** claro ou não escreve
+- **49:28.88** entendido checkpoint ó eu dei o primeiro
+- **49:31.96** checkpoint agora tem o segundo
+- **49:33.04** checkpoint da Live entendido escreve aí
+- **49:35.52** entendido porque aí nós vamos paraa
+- **49:37.72** terceira coisa essas campanhas vão ser
+- **49:41.16** as formas que eu vou transformar as
+- **49:43.20** pessoas em quê em
+- **49:45.80** lista que é essa terceira
+- **49:50.64** fase E aí depois a gente faz transforma
+- **49:54.08** em dinheiro através de uma oferta
+- **49:57.88** através de um pit de vendas e
+- **49:59.92** normalmente essa oferta ela é feita
+- **50:01.88** baseada em
+- **50:03.88** pesquisar Então vamos vamos vamos aqui
+- **50:05.92** para iPad para vocês entenderem É como
+- **50:07.88** se eu fizesse o seguinte eu produzo
+- **50:12.48** conteúdo só que eu já produzo conteúdo
+- **50:16.00** posicionando o meu produto como meio e
+- **50:19.40** não como fim produzo
+- **50:22.04** conteúdo como líder de movimento existe
+- **50:25.68** método para isso aqui eu produzo
+- **50:27.32** conteúdo como líder de movimento Depois
+- **50:29.80** de produzir conteúdo como líder de
+- **50:31.44** movimento eu engaja as pessoas através
+- **50:34.16** do meu
+- **50:36.84** culto beleza eu engaje as pessoas
+- **50:40.68** através do meu
+- **50:43.64** culto esse público se torna um público
+- **50:46.48** extremamente qualificado e envolvido E
+- **50:48.44** aí o que que eu faço pego essas pessoas
+- **50:51.48** do
+- **50:52.20** culto e jogo elas dentro de uma única
+- **50:55.12** campanha porque antes de 100.000 por mês
+- **50:58.16** eu acredito que a pessoa tem que ter uma
+- **50:59.80** campanha para um
+- **51:02.08** produto tem que ter uma campanha um tipo
+- **51:04.84** de campanha para um produto
+- **51:08.60** só só que detalhe eu não preciso ter
+- **51:11.40** esse produto pronto que que eu vou
+- **51:14.04** fazer eu tô produzindo conteúdo correto
+- **51:16.76** então se eu tô produzindo conteúdo eu tô
+- **51:18.24** gerando o quê audiência
+- **51:20.28** aí eu pego as pessoas que estão
+- **51:22.84** vendo meus
+- **51:24.60** Stories eu pego as pessoas que estão
+- **51:27.08** curtindo meus
+- **51:29.04** posts eu pego as pessoas que estão
+- **51:31.56** assistindo o meu culto e eu faço uma
+- **51:33.76** coisa chamada pesquisar com elas agora
+- **51:37.00** que eu atraí elas através do meu
+- **51:38.84** discurso agora que eu atraí elas através
+- **51:41.08** do meu discurso que o que eu tô
+- **51:42.76** comunicando faz sentido para elas o que
+- **51:44.52** que eu vou fazer com essas pessoas eu
+- **51:46.20** vou perguntar para
+- **51:48.24** elas para cinco pessoas por
+- **51:51.92** dia por elas me seguem Porque elas estão
+- **51:54.64** ali Quais são as maiores dores Quais são
+- **51:56.16** as maiores desejos se eu for inteligente
+- **51:58.16** eu vou planilhar essas
+- **52:01.08** informações e eu vou usar essa pesquisa
+- **52:03.96** para construir uma
+- **52:06.52** oferta que também é diferente de produto
+- **52:10.16** acho que eu vou ter que fazer outra Live
+- **52:11.68** só
+- **52:12.64** sobre mentira não vou fazer não não vou
+- **52:15.04** fazer não não vou fazer não ISO que eu
+- **52:17.20** já ensino dentro da minha comunidade
+- **52:21.24** Inclusive eu tenho alguns programas aqui
+- **52:23.68** onde eu ensino vocês a fazer isso aqui
+- **52:25.16** na prática tá onde eu realmente faço
+- **52:27.00** junto com vocês e tem um link aqui na
+- **52:29.00** descrição para você preencher a
+- **52:30.24** aplicação tá hoje a gente tem dois
+- **52:31.84** programas principais o e Academy que tem
+- **52:34.68** aulas semanais comigo tem mentoria toda
+- **52:38.16** semana toda quarta-feira comigo você tem
+- **52:39.92** um ano de mentoria toda quarta-feira
+- **52:41.48** comigo ajudando você a criar isso aqui
+- **52:43.32** na prática alguém aqui é Academy escreve
+- **52:45.20** sou Academy escreve sou Academy se você
+- **52:48.16** for Academy senão Beleza então tem o
+- **52:50.80** ether Academy que tem aula toda semana
+- **52:52.44** comigo e tem o Eternity que é um
+- **52:54.16** programa de implementação mais avançado
+- **52:55.84** para quem já fatura acima de 50 60
+- **52:59.00** 100.000 por mês tá ó sou
+- **53:02.60** Academy quem aí não é Academy quem já
+- **53:05.24** for Academy eu vou explicar isso aqui
+- **53:07.44** detalhadamente dentro do Academy tá
+- **53:09.04** detalhadamente a diferença
+- **53:11.04** entre campanha jornada canal e e funil
+- **53:15.96** mais detalhado e vou também fazer uma
+- **53:18.88** aula específica sobre a diferença entre
+- **53:23.44** produto oferta
+- **53:26.60** e
+- **53:28.88** entregável que é uma do negócio
+- **53:31.08** que vocês também confundem igual uns
+- **53:33.20** malucos Davi como é que eu faço para me
+- **53:35.68** tornar seu aluno que que você vai fazer
+- **53:37.56** você vai clicar aqui no link que tá na
+- **53:39.88** descrição e vai preencher a aplicação
+- **53:41.40** Davi essa aplicação ela é para qual dos
+- **53:43.76** seus programas pros dois você vai
+- **53:45.80** preencher a
+- **53:46.92** aplicação e o meu time vai entender o
+- **53:49.84** seu momento meu time vai entender o seu
+- **53:52.44** negócio e de maneira personalizada vai
+- **53:55.12** dizer qual o melhor programa pro seu
+- **53:57.88** caso muito melhor do que eu te empurrar
+- **54:00.28** aqui um negócio só para tirar teu
+- **54:01.72** dinheiro que não vai fazer sentido pro
+- **54:03.48** seu momento então você que tá aqui ao
+- **54:05.08** vivo comigo clica aqui embaixo preenche
+- **54:07.28** a aplicação tá meu time vai te chamar e
+- **54:10.68** se você quiser se tornar meu aluno meu
+- **54:12.32** time vai te chamar e vai apontar Qual o
+- **54:15.56** melhor programa para você ó a galera do
+- **54:18.20** Academy dizendo que super recomenda
+- **54:19.96** muito bom então meu time vai dizer qual
+- **54:21.96** o melhor programa para você para isso é
+- **54:23.56** só você clicar aqui embaixo e preencher
+- **54:26.12** a aplicação aí eles vão analisar o seu
+- **54:28.52** negócio te ouvir se importar com você de
+- **54:31.76** verdade coisa que as pessoas no mercado
+- **54:33.48** digital não fazem e
+- **54:37.16** apontar Qual dos nossos três programas
+- **54:40.60** que na verdade são três
+<!-- TRANSCRIPT-END -->

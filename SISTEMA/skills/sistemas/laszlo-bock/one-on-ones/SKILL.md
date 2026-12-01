@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-9b747da986eb2b00efd5
+name: one-on-ones
 description: "Estruturar 1:1 com agenda, escuta, compromissos e follow-up. Use em Sistemas / Pessoas."
 metadata:
   departamento: sistemas
   especialista: laszlo-bock
   skill-id: SIS-PES-03
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # one-on-ones
 
 ## Especialista e contexto

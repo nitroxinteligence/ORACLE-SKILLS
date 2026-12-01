@@ -1,0 +1,19 @@
+{
+  "source_id": "yt-mlBES0qXUJY",
+  "video_id": "mlBES0qXUJY",
+  "url": "https://www.youtube.com/watch?v=mlBES0qXUJY",
+  "title": "ANDRÉ CIA | Hotmart Cast #20",
+  "channel": "Hotmart",
+  "channel_id": "UCtHpJ-e56w6ATVUeoEBJWDg",
+  "duration_seconds": 5192,
+  "priority": 2,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20221102",
+  "caption_files": [
+    "mlBES0qXUJY.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:34:49Z"
+}

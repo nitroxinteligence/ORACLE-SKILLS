@@ -1,0 +1,766 @@
+[
+  {
+    "source": "AREAS/profissional/ai-cowork-2/comunicacao/20-crencas-narrativas-e-promessas-cnp.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/comunicacao/20-crencas-narrativas-e-promessas-cnp.md",
+    "working_copy_sha256": "67ad83e6daa75eefb6265cbe08c93fa5b6df89034232b35abcedd2daf51190cd",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "CNP organiza funções, sem proporção fixa. CEO e funil de referência são históricos."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/comunicacao/21-territorios-editoriais-e-series.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/comunicacao/21-territorios-editoriais-e-series.md",
+    "working_copy_sha256": "2a1b9e00cb82f45d422ad2c15107d532077df62aec31c47d762054aac330ed8a",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Territórios são propostas; cada variação acrescenta situação, argumento ou prova."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/comunicacao/22-retorica-e-aberturas.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/comunicacao/22-retorica-e-aberturas.md",
+    "working_copy_sha256": "70050416b02bf5985c6b51b6a49b4a9cd25888b36732fbe397d51a12f2120d3e",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Ethos/pathos/logos e High Five são referência; operação fragmentada foi superada como oposição."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/comunicacao/23-perfil-instagram-e-jornada-de-entrada.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/comunicacao/23-perfil-instagram-e-jornada-de-entrada.md",
+    "working_copy_sha256": "f479ccc1650287a6f78a856efeb8f2f51c65d0a0f79dd36f4097e7fc65698c40",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Captura parcial do Instagram não é auditoria; bio e fixados são propostas antigas."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/comunicacao/24-provas-e-casos.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/comunicacao/24-provas-e-casos.md",
+    "working_copy_sha256": "44477adee3f6a53a55a31d841d48975f2c36cd26b317967f54ecb313f1d625ed",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Planejamento, uso e resultado medido exigem evidências diferentes; relatos de 60% não são promessa."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/01-direcao-de-trabalho.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/01-direcao-de-trabalho.md",
+    "working_copy_sha256": "b29f124def95b9785bf635cb9dfe9524dacb55d17a752ea5c63bd135f0f7a95a",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Direção histórica contém nome e kit não aprovados; decisões posteriores prevalecem."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/02-lideranca-e-narrativa.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/02-lideranca-e-narrativa.md",
+    "working_copy_sha256": "f3733e926c29bbd049e5f76b5239ae4079ceb14f735dd194e386ee9a1cac3444",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Histórias de proposta/reunião são ilustrativas; fala em primeira pessoa ainda é proposta."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/03-experiencia-da-comunidade.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/03-experiencia-da-comunidade.md",
+    "working_copy_sha256": "6c8cd3edf69b59f1660719ca7aed0a9126058008c637da509f224b3453abcca5",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Sete passos e rito de tarefa são propostas; canal atual WhatsApp alunos tem decisão posterior."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/04-sistema-editorial.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/04-sistema-editorial.md",
+    "working_copy_sha256": "c63157b61f7b2e1e97da7879108aa18d882bcaa2e588e2e5cbacf8893808e661",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "30 peças e CTAs COWORK são lote rejeitado; não reciclar como novo lote aprovado."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/05-kit-10-skills.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/05-kit-10-skills.md",
+    "working_copy_sha256": "518bed86cb6567a0f931d1dc4ae81e45e2cb478a820d5382e25662b56b732a69",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "10 instruções do kit são adaptações simplificadas, não pacotes oficiais nem entrega disponível."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/06-funil-e-mensagens.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/06-funil-e-mensagens.md",
+    "working_copy_sha256": "f2952f3dced4c928e9ab7c9976204ea8dc706076cd2c5cab54424f4edc5eb650",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Funil e liberação 60s são desenho antigo; contagem inclui revisão e falhas propostas."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/07-retornos-dos-especialistas.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/07-retornos-dos-especialistas.md",
+    "working_copy_sha256": "34a1243ad82833ff4c3583d285601886ae2fb6b005b9e9a13a0b4270a27c9ed2",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Retornos documentais não comprovam integração, produto disponível ou aprovação."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/08-consolidacao-da-primeira-rodada.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/08-consolidacao-da-primeira-rodada.md",
+    "working_copy_sha256": "0f2f6cf340ae94f2439ec5894c37749996acd102858d6e1a6692012ce9d01966",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Consolidação histórica e correções intermediárias coexistem; decisões atuais removem evento."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/09-correcao-de-escopo-e-entrevista.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/09-correcao-de-escopo-e-entrevista.md",
+    "working_copy_sha256": "433ae739c33e89d2025ede5b936c78aab46933f8e36c17bd6f15780bd1a9e77b",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Entrevista solicitada após rejeição de superficialidade; Academy substitui evento."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/13-research-e-oposicao-em-revisao.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/13-research-e-oposicao-em-revisao.md",
+    "working_copy_sha256": "56cfc3b2fe5b445730d6ee1c4df256b7e7e220faef67ef69290f71e017b8d380",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Pesquisa qualitativa não mede prevalência; oposição foi escolhida e depois validada."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/16-aproveitamento-pagina-workshop.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/16-aproveitamento-pagina-workshop.md",
+    "working_copy_sha256": "aa95aa95ff0e86381571ca205975e9aebfabfa8019065d217fc5838e1a2db070",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Aproveitamento da página limitado ao movimento; removidos CEO e promessas absolutas."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/17-passagem-entrevista-comercial.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/17-passagem-entrevista-comercial.md",
+    "working_copy_sha256": "5a6b1341296e7dd3eafafe01be474af3c707c9a05089f14c733216a2d4bb5cd3",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Academy em preparação, base comum mais aplicações à escolha; editorial não aguarda comercial."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/20-brief-simbolo-proprio-designer.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/20-brief-simbolo-proprio-designer.md",
+    "working_copy_sha256": "36b4bfba8839be3fa1969ee32a00c381e649df0489550cdffdf49983779d0c9a",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Exploração de símbolo encerrada; trechos restantes são escopo histórico, sem nova autorização."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/conteudos/01-reels.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/conteudos/01-reels.md",
+    "working_copy_sha256": "4b435e7d2d8afd5ddc28cdf260ae1ce1c930901e37e65b0a7a9d50357a0b550b",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "10 Reels são rascunhos repetindo kit; exemplos e direções não são mídia produzida."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/conteudos/02-carrosseis.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/conteudos/02-carrosseis.md",
+    "working_copy_sha256": "be3a1f934c9b92df44da7f033e3daa91c729e9f2284422467e26d233e9c37c16",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "8 carrosséis repetem demonstração/kit; C08 reintroduz CEO e fica histórico."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/conteudos/03-estaticos.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/conteudos/03-estaticos.md",
+    "working_copy_sha256": "f2465fb70feb7dca3070ea4d56ece0a11ac5a15fb1d8060dce4bd595f01c17cc",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "6 estáticos são textos, não artes; dependem de entrega do kit e não foram aprovados."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/conteudos/04-stories.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/conteudos/04-stories.md",
+    "working_copy_sha256": "eceaa80d727a05b76bfe876572ae9e284c005c2a8d8fb1547224fcde6580ac48",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "6 Stories/24 telas são propostas, sem respostas reais da audiência nem automação ativa."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/handoffs/codigo.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/handoffs/codigo.md",
+    "working_copy_sha256": "74197732cf518cf4a89fd47d0d0b11b6beecea3ed4facf48ffb2f623cdd40d69",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Contrato Código é documental; não se transfere instrução histórica para execução atual."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/handoffs/ofertas-hormozi.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/handoffs/ofertas-hormozi.md",
+    "working_copy_sha256": "f83abee7b2fbc9f53fd28ad21cb05a5d8e1c7640f8ca724b781eec3ce90f61fb",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Brief comercial histórico presume curso existente; entrevista posterior corrige ausência de aulas."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/handoffs/sites-lps.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/handoffs/sites-lps.md",
+    "working_copy_sha256": "19d3fc7fa579769a849737c7b6a75d5a7866abe575715eebb5779ced46552d69",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Wireframes propostos sem backend; direção comercial depende da oferta real."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/index.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/execucao/2026-10-22/index.md",
+    "working_copy_sha256": "0a9751858ad10953f23e0d56a1ac62a41365a2a48d74956056bf1cd899527bb6",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Índice acumula versões; nove QAs e trechos primários não equivalem acervo Davi integral."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/experiencia/17-metodo-ceo-e-mecanismo.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/experiencia/17-metodo-ceo-e-mecanismo.md",
+    "working_copy_sha256": "74c9a26f7b0c7e24639ffd1512f114a01ac5453c5c9178c6db3402bc2b7a9316",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "CEO é formulação histórica; princípio de registrar/recuperar não garante autoaprendizado."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/experiencia/18-transformacao-e-aprendizagem.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/experiencia/18-transformacao-e-aprendizagem.md",
+    "working_copy_sha256": "a7d239f27ff735ef5357e47606a80f356a2628a94fabe83222dd3fd3cf3cc71e",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Caminho pedagógico proposto; 35 vagas e mentoria coletiva são históricos."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/experiencia/19-ecossistema-e-papeis-dos-produtos.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/experiencia/19-ecossistema-e-papeis-dos-produtos.md",
+    "working_copy_sha256": "d1a773d1d7b6f7cd316614cfccaef41e1a080de99e62af8aab9ea9ae36429959",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Tabela de produtos/evento/downsells é antiga e superada por Academy e mentoria individual."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/governanca/25-criterios-e-metricas.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/governanca/25-criterios-e-metricas.md",
+    "working_copy_sha256": "03d69375e98deac1192a231d4c0950c0e96ce2449fd4bce6fbf1ea8512ff9c0e",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Métricas por camada não são fórmula oficial; interação não demonstra aprendizado."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/governanca/26-decisoes-e-proximas-validacoes.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/governanca/26-decisoes-e-proximas-validacoes.md",
+    "working_copy_sha256": "f983ab79193e9300da2a70083cfbdd0abfcc7070c5fe382c70923f3afbfacdf9",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Criar pasta irmã preserva histórico; quadro de lançamento antigo não governa nova produção."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/governanca/27-fontes-e-cobertura.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/governanca/27-fontes-e-cobertura.md",
+    "working_copy_sha256": "5e8045e54781ed02941aea24e295e2c1503305d11eae731901e9537ab1cd58c3",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Leitura de 42 originais relatada por Movimento não se torna leitura própria de Gary."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/governanca/28-mapa-metodologia-davi-ribas.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/governanca/28-mapa-metodologia-davi-ribas.md",
+    "working_copy_sha256": "9c36473aed092a7200951d781ce58a9ce1d6fce73a7e5b6631bcb46264c701c3",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Mapa de 34 temas distingue 4/7/8 componentes e documenta apenas janelas primárias."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/governanca/29-briefing-para-producao.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/governanca/29-briefing-para-producao.md",
+    "working_copy_sha256": "099320935fae29257395893e76d7763ec62b5ba02d63618a42515a2c301e79db",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Ficha exige tese, evidência, voz e estágio; escala depende de situações e argumentos distintos."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/lideranca/08-lider-e-historia-de-origem.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/lideranca/08-lider-e-historia-de-origem.md",
+    "working_copy_sha256": "4c2c43edd4fc097ea4c4832f8e90b97188c534e49e6365eadff92610162e5185",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Biografia pública como repertório; origem AI COWORK posterior foi análise de mercado."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/lideranca/09-arquetipos-e-energia.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/lideranca/09-arquetipos-e-energia.md",
+    "working_copy_sha256": "19c06da632baaa64146ea2ba92b59b2e01e7d76d05a5bfee8082fab64bc0f1fd",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Sábio/Criador são hipóteses de expressão, sem teste psicológico nem validação pessoal."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/lideranca/10-identidade-de-expressao.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/lideranca/10-identidade-de-expressao.md",
+    "working_copy_sha256": "9cba217561f5c0fb5a6505341deeea732d2f65a2eaf2b3bd61a541f75566939c",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Voz concreta e oral proposta; imagem/postura/tom/verbo/subtexto com critérios."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/lideranca/11-autoralidade-e-repertorio.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/lideranca/11-autoralidade-e-repertorio.md",
+    "working_copy_sha256": "88d585e84563e7884765ecca229ed589e97f7fe7dda648daa959e3202bc9466f",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Causador/eixo/tese e repertório em T orientam autoria; causa cultural de Davi não passa a Mateus."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/movimento/12-jornada-do-heroi.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/movimento/12-jornada-do-heroi.md",
+    "working_copy_sha256": "b60c7662422dac913efd81943bc704e48ac04670432fe3ceab913565b729bf32",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Público é protagonista; jornada pedagógica proposta e produto não entregou resultados por existir."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/movimento/13-narrativa-mestra-e-historias.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/movimento/13-narrativa-mestra-e-historias.md",
+    "working_copy_sha256": "674c02ab962630b06d152dd063c980dac048008ce8b3bcc7e9a669dcc92e2ffb",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Narrativa-mestra liga conhecimento disperso a condução; exemplos permanecem ilustrativos."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/movimento/14-comunidade-e-pertencimento.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/movimento/14-comunidade-e-pertencimento.md",
+    "working_copy_sha256": "f97d4d5a24818dd4a9a2eb6de2f1cd1afa04d3eab33c232f3a6dd64f7500c8cb",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Participação tem papéis descritivos, sem hierarquia pessoal nem compra obrigatória."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/movimento/15-mito-rito-doutrina.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/movimento/15-mito-rito-doutrina.md",
+    "working_copy_sha256": "a7e883dec5686021892ac48411dc2017b84c7a8b286305a65d093c09b6f5b3cc",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "MRD local com oito itens próprios não é lista privada de Davi nem rotina existente."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/movimento/16-simbolos-e-vocabulario.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/movimento/movimento/16-simbolos-e-vocabulario.md",
+    "working_copy_sha256": "5b20cecf885ac6e25d1eae0e9ee9b2cfedaa1327e149efd00c37f8eb37c70d15",
+    "reading_status": "integral-textual",
+    "reading_updated": "2026-10-22T21:41:21.488962+00:00",
+    "semantic_note": "Nome AI COWORK e identidade atual prevalecem; seção de símbolo pendente é resíduo superado."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/autoralidade-e-autenticidade.md",
+    "working_copy_sha256": "3613e4a80690b43509ce40dbae7e19c7c1cb4b29fac85f1fcede4a15fe35355a",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Repertório, visão de mundo e expressão produzem assinatura; autenticidade é percepção, sem garantia de qualidade/comércio."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/conteudo-de-captacao-e-conversao.md",
+    "working_copy_sha256": "e1dfee6f63f2e7c8c04371f90ab9af2705e77b2b14dfa317404fb1b835c41c7a",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Captação/conversão são funções; fonte propõe dificultar como em conteúdo gratuito, aplicação AI COWORK mantém clareza."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/evolucao-e-contradicoes-do-metodo.md",
+    "working_copy_sha256": "2d9049c7c3a9d2eff7a880faab23b318863a8718a09378611b38b2272dcdbaaf",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Conservar tensões método replicável/adaptação, persona/pesquisa, autenticidade/autoralidade, comunidade/utilidade."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/funil-cnp.md",
+    "working_copy_sha256": "ed3fa387abfab328924637ff0f5809f34a630530a33bcbdf396faf90acd676b3",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Crença/narrativa/promessa não são sistema inteiro; limiar50% e resultados são relatos contextuais."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/narrativa-e-storytelling.md",
+    "working_copy_sha256": "3c0e69765bcdeb36c8d78cb38736cb909b5a970a56d141e4bfd19b56afc57f29",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Herói público, guia marca, veículo produto; problema/inimigo/causa/promessa distintos; micronarrativas dão sentido."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/repertorio-e-criatividade.md",
+    "working_copy_sha256": "7db0500c34aac8b782ca9289a8ac0d181ab761a2aa2dbc5b776fb6d939f69e79",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Repertório em T e causador/eixo/tese; amplitude variável, IA amplia formulação sem fornecer convicção."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/indice.md",
+    "working_copy_sha256": "91ee71d2a7e404aeef0dee97d8cce531b6dd5f99e8e93707183361440e317e12",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Catálogo290 audiovisuais e14 editoriais; livros/revistas sem íntegra."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/livros/book-encontre-sua-marca-3.md",
+    "working_copy_sha256": "7d960040fcaf039775025d58982ee2291f67a2ef43be67ae5de880bbbccfc1f4",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Registro de metadados, sem corpo integral do livro; leitura da ficha não equivale à obra."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/livros/book-marketing-ideologico.md",
+    "working_copy_sha256": "602b86267742fd23afcb28b84ac298715573741f96970586686bfb32a4e71281",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Registro de metadados, sem corpo integral do livro; leitura da ficha não equivale à obra."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/podcasts/indice.md",
+    "working_copy_sha256": "300bf2e030de60f9b7c7268e226edccbf2359d3899df970a331260c7fc5ad054",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Índice de6 participações, títulos comerciais não provam lucros."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/revistas/eter-001.md",
+    "working_copy_sha256": "b492996099c4f97333629a9d01253cb951ddda384d2ce54264f64fb26f10fcda",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Ficha da edição Éter com metadados; texto da revista ausente, sem doutrina extraída do título."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/revistas/eter-002.md",
+    "working_copy_sha256": "05bb72ca97369ee4c43bc781e160a8171b58ea2544d302f6276fc286ae05d828",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Ficha da edição Éter com metadados; texto da revista ausente, sem doutrina extraída do título."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/revistas/eter-003.md",
+    "working_copy_sha256": "490a4d4ba5e1ddb089bd9caac7a8ca676338ae532f4472397a73e0c253308f70",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Ficha da edição Éter com metadados; texto da revista ausente, sem doutrina extraída do título."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/revistas/eter-004.md",
+    "working_copy_sha256": "3c7a4f191c64d41460e599e94b3268dbf1cb8e3e1d59b35463af5205c92f9428",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Ficha da edição Éter com metadados; texto da revista ausente, sem doutrina extraída do título."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/revistas/eter-005.md",
+    "working_copy_sha256": "c845419f7d3c0cb0e9161b2fb7985fbb8f24aeda4cae6a30da55d491ae492227",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Ficha da edição Éter com metadados; texto da revista ausente, sem doutrina extraída do título."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/revistas/eter-006.md",
+    "working_copy_sha256": "395d514fea5212039f3d27ce312d3f5704a76911478e9f38ffd3f691773e7dc7",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Ficha da edição Éter com metadados; texto da revista ausente, sem doutrina extraída do título."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/revistas/eter-007.md",
+    "working_copy_sha256": "09d776cb48f8085d06db8db91a4a12123685dda309b8dd48ec00302daa16a720",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Ficha da edição Éter com metadados; texto da revista ausente, sem doutrina extraída do título."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/revistas/eter-008.md",
+    "working_copy_sha256": "107841504906427210ec7ebf9f9d3e93f98d3d6f8c9f54061c72b274054ee853",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Ficha da edição Éter com metadados; texto da revista ausente, sem doutrina extraída do título."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/revistas/eter-009.md",
+    "working_copy_sha256": "e14ed7caf179c4e4b979174965084af3be7d86790d9dba8f1ff6a66f4c30a55f",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Ficha da edição Éter com metadados; texto da revista ausente, sem doutrina extraída do título."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/revistas/eter-010.md",
+    "working_copy_sha256": "14038611e61022e81e2f424848bb1499edc665aab27927dda38cb12d7555d951",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Ficha da edição Éter com metadados; texto da revista ausente, sem doutrina extraída do título."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/revistas/eter-011.md",
+    "working_copy_sha256": "1bef8e2d25344943bee50d204602f30347f2d037d05e7a123c53d7bd40e3fcc2",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Ficha da edição Éter com metadados; texto da revista ausente, sem doutrina extraída do título."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/revistas/eter-012.md",
+    "working_copy_sha256": "341da8c2fa64a7b80c7e98ae3c5b64ed1ba41461d9ac53735e0b3a21a0c50ae4",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Ficha da edição Éter com metadados; texto da revista ausente, sem doutrina extraída do título."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-10xqsqgaqx0.md",
+    "working_copy_sha256": "a36559bc79c007af1905415ee440625d2a01549b8d40e25ff472d757b0a26547",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "Metáfora loteria e dinheiro para sempre são promessa retórica, sem garantia;20s."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-cq8uwjzdl1o.md",
+    "working_copy_sha256": "9cb08518d4e460a4b4e99deab72dee1a9c28024e9b0561d785ec7bae7d16f88c",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "7s só música e letra isolada; não há ensino recuperável."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-k9olztyx1ig.md",
+    "working_copy_sha256": "ccb00647cda65d25701564a976b0a5cab4dba9800ec351b2fd13bc07662dea52",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "18s contrapõe comunicação racional a desejo; generalização ninguém liga não é fato."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-phjbxil-dea.md",
+    "working_copy_sha256": "00b454f928683f809ef75166bec90d0944f3546993a46b246d7e7fba512bd0c1",
+    "reading_updated": "2026-10-22T21:42:30.619756+00:00",
+    "semantic_note": "26s retórica vanguarda/tendências, sem comprovação financeira."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/arquetipos-e-personagem.md",
+    "working_copy_sha256": "6ce737e90d4ec7086c203f71084f629d9c87047181394f0067c1680516145c72",
+    "reading_updated": "2026-10-22T21:42:54.236033+00:00",
+    "semantic_note": "Arquétipos são lentes simbólicas; personalidade, propósito e energia distintos; sem psicometria."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/bolhas-e-algoritmos.md",
+    "working_copy_sha256": "f28eb18a772230a03b48b120efd515fa9ed33f0cabbd7447e5196b4d7881d487",
+    "reading_updated": "2026-10-22T21:42:54.236033+00:00",
+    "semantic_note": "Bolhas são metáforas culturais; motivação das interações e alegações técnicas não verificadas."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico.md",
+    "working_copy_sha256": "bfb513b11896a50bbce7dda7966adcb877f09b8d81b8840482d08bac8878272f",
+    "reading_updated": "2026-10-22T21:42:54.236033+00:00",
+    "semantic_note": "Terreno/desejo/credo e pesquisa contínua; afinidade não demonstra compra nem cognição individual."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada.md",
+    "working_copy_sha256": "b66e3eb0f17fbb5c368aeac03408ada69545b8a3da52e07f8ed121ae8d0a9f37",
+    "reading_updated": "2026-10-22T21:42:54.236033+00:00",
+    "semantic_note": "Comunidade requer linguagem/práticas compartilhadas; canal e seguidores não bastam; sem LTV garantido."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/construcao-de-clone-digital.md",
+    "working_copy_sha256": "4bf5c9a2242f752a003703e842f566be72233efd0ef815dfa124a28bfe3f9868",
+    "reading_updated": "2026-10-22T21:42:54.236033+00:00",
+    "semantic_note": "Pesquisa externa sobre clones: estilo, contexto e avaliação são capacidades distintas; não é ensino Davi."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade.md",
+    "working_copy_sha256": "898d024cdb6f27d02bc1ae120e3d2cae3a345f75f29e4574fc79774f79f5059a",
+    "reading_updated": "2026-10-22T21:42:54.236033+00:00",
+    "semantic_note": "Tese brasileira e analogias culturais pertencem ao autor, não a Mateus nem a previsão comprovada."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas.md",
+    "working_copy_sha256": "a9d5706dbbfe0cbc3ece00476feee35c1fce2506ae79782c27e574f007dc690e",
+    "reading_updated": "2026-10-22T21:42:54.236033+00:00",
+    "semantic_note": "Crenças articulam visão e práticas; MRD e sete componentes têm escalas distintas; sem compra ilimitada."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/ecossistema-de-produtos.md",
+    "working_copy_sha256": "2bdce8372a17358309d581de66e54b2161a9126c4f68b35c92ae5368360914fc",
+    "reading_updated": "2026-10-22T21:42:59.316304+00:00",
+    "semantic_note": "Ecossistema liga produtos por causa e expressão; recorrência é preferência do autor, não garantia comercial."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/estudos-de-caso.md",
+    "working_copy_sha256": "0c569c5a27c810bc94c5753c53271deb7a514bb1e3b9d6c95d46a2afda8bf90a",
+    "reading_updated": "2026-10-22T21:42:59.316304+00:00",
+    "semantic_note": "Casos e analogias não foram auditados; separar Finchs reproduzidos do analista e contrafactual de receita."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/funis-de-doutrinacao.md",
+    "working_copy_sha256": "6df748dcce87c2813ef52a7239fba8689424541242da180a61ce35711be6c5a6",
+    "reading_updated": "2026-10-22T21:42:59.316304+00:00",
+    "semantic_note": "Funis preparam crenças antes da transação; CNP é exemplo;35% alegado sem base auditável; não introduzir evento no AI COWORK."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/grande-ideal.md",
+    "working_copy_sha256": "509884e3f15414bac491334c596cb543b5f54df78249f5abae77ded66efedd1a",
+    "reading_updated": "2026-10-22T21:43:03.767389+00:00",
+    "semantic_note": "Ideal é horizonte compartilhado distinto da promessa delimitada; valores manifestados por entrega."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/historia-de-origem.md",
+    "working_copy_sha256": "5d22e219a1c0f8318121783b92d63173d8a22a6386f1667d18af669157319e18",
+    "reading_updated": "2026-10-22T21:43:03.767389+00:00",
+    "semantic_note": "Origem dá procedência; não exige trauma ou cena dramática; separar biografia e autoralidade."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/ia-e-soberania-cognitiva.md",
+    "working_copy_sha256": "7a662a1dcc923a0f3b08fb5e60677fa8cdd346eb179069653fd9204003428fca",
+    "reading_updated": "2026-10-22T21:43:03.767389+00:00",
+    "semantic_note": "Autoria da direção e uso instrumental de IA coexistem na fonte; soberania é categoria editorial, não garantia técnica."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/identidade-e-pertencimento.md",
+    "working_copy_sha256": "dba42d4e1f9add04593b5f24f28791a6878e5bd0f07ad81a424ac4a6f7f1e73a",
+    "reading_updated": "2026-10-22T21:43:08.596199+00:00",
+    "semantic_note": "Identidade e pertencimento ligam autodescrição e grupo; nome/sinais não provam permanência nem compra."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/indice.md",
+    "working_copy_sha256": "c450bb7108d27de3573c6a718e3e17b04ea8686690ed18d2b102a64803fa74d7",
+    "reading_updated": "2026-10-22T21:43:08.596199+00:00",
+    "semantic_note": "36 QAs/315 perguntas declarados no índice;2 notas são pesquisa externa, não doutrina Davi."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/inimigo-em-comum.md",
+    "working_copy_sha256": "a73dc1dacbfcecc59650dc26d4b26651afc3d073790a814e2cc3a0b21ab98450",
+    "reading_updated": "2026-10-22T21:43:08.596199+00:00",
+    "semantic_note": "Inimigo é função de oposição à causa, distinto de descrente; narrar não comprova causalidade e não exige ataque pessoal."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/jornada-do-heroi.md",
+    "working_copy_sha256": "fefe42825baf36a1347cede7899fd4da2ce8ec32e77ed60543783e780bd03545",
+    "reading_updated": "2026-10-22T21:43:08.596199+00:00",
+    "semantic_note": "Jornada organiza transformação e retorno em benefício alheio; listas arquetípicas variam e sofrimento não deve ser inventado."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao.md",
+    "working_copy_sha256": "0de00f14b08c6fac0b3319c6bdb724c9b440bdf32334d8cf9fcb74198919ea59",
+    "reading_updated": "2026-10-22T21:43:14.049517+00:00",
+    "semantic_note": "Diferenciação requer causa, modo de fazer e expressão reconhecíveis; nova palavra não cria exclusividade."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico.md",
+    "working_copy_sha256": "e60764371285ac0c0ef08d61f061eed9a08958f23d290cd5f5723730d7101772",
+    "reading_updated": "2026-10-22T21:43:14.049517+00:00",
+    "semantic_note": "Marketing ideológico organiza causa, comunidade, portfólio e funis;4pilares/MRD/8princípios permanecem distintos."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/memoria-rag-e-avaliacao.md",
+    "working_copy_sha256": "03844255ea5219cd459f3645a327deb896c2016b9a16b877fa7841512ec56ecc",
+    "reading_updated": "2026-10-22T21:43:18.375572+00:00",
+    "semantic_note": "RAG/memória são pesquisa externa; persistência, recuperação e leitura são operações distintas e não garantem clone."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/mito-rito-doutrina.md",
+    "working_copy_sha256": "0f56d6ddceacd22b8ea8e5226965874ccae75c278ca92437fcfa499178387060",
+    "reading_updated": "2026-10-22T21:43:18.375572+00:00",
+    "semantic_note": "MRD=histórias/práticas/regras; rito depende de significado; sete componentes não completam oito princípios."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/ofertas-e-monetizacao.md",
+    "working_copy_sha256": "4cddf934b8725a2945993d46eea72b105f384d89f74320f7e8f25b484a20e944",
+    "reading_updated": "2026-10-22T21:43:18.375572+00:00",
+    "semantic_note": "Oferta depende do estágio da relação; recorrência/ascensão são desenho do autor, sem promessa de retorno ou upsell obrigatório."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-cvs1qlpoutz.md",
+    "working_copy_sha256": "0eb47e0f556ee1ee8b9c254ecd3e7605b73c9c6fc4b013efd8d37e24c0106f4b",
+    "reading_updated": "2026-10-22T21:43:34.308427+00:00",
+    "semantic_note": "Singularidade vem de valores e trajetória; ausência de concorrência é retórica, ASR deforma esteira."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-da0-j3lut27.md",
+    "working_copy_sha256": "8d38e379ae15fa34ecce3cb23c5209769a7e9fe0c2a999001df77e5e8135bcec",
+    "reading_updated": "2026-10-22T21:43:34.308427+00:00",
+    "semantic_note": "Sistema de crenças orienta confiança; pergunta final encenada, leitura anterior não documentada."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-da0f1gvovzv.md",
+    "working_copy_sha256": "08e454a9310892d210b7c7209bd84a491241dab7bb5b02d8ba332577c7413e23",
+    "reading_updated": "2026-10-22T21:43:34.308427+00:00",
+    "semantic_note": "Antagonismo deve ser diagnosticado; provocação política retirada do literal; não inferir crença da abertura."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-da0h62uuqjw.md",
+    "working_copy_sha256": "7665f500443b6ab241a9b9b829a38355df681d78930fa90af43f501f4bf7c577",
+    "reading_updated": "2026-10-22T21:43:34.308427+00:00",
+    "semantic_note": "Sujeito-moeda e atenção são tese econômica;4etapas anunciadas sem detalhamento."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-da3isd6ovzy.md",
+    "working_copy_sha256": "eb1e1b1fc4ae141bd7f72c10e1168e013fd1bc611a2a500cc549d79791e799ad",
+    "reading_updated": "2026-10-22T21:43:34.308427+00:00",
+    "semantic_note": "Revista anunciada como atualização do livro;frameworks não expostos."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-daapbqxoj9t.md",
+    "working_copy_sha256": "e1438194902771a2322ae6f83f677cdf11ba7d581a62fdd2bb547f40dab09dcb",
+    "reading_updated": "2026-10-22T21:43:34.308427+00:00",
+    "semantic_note": "Contracorrente exige demonstrar alternativa;consultoria hipotética e inversão do mercado não testada."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-dabdrqmobh-.md",
+    "working_copy_sha256": "5d02cd0c3a24ed15d39a903d8cc9c87af4f08a04859ba769ca07603f4ff409f1",
+    "reading_updated": "2026-10-22T21:43:34.308427+00:00",
+    "semantic_note": "Afetos/coração são tese retórica;história/etimologia não verificadas."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-dad8iziomwy.md",
+    "working_copy_sha256": "7cff3cab0423cf2bd56bcae37e4dd6f537451185c406ef16a50d36741cb2889b",
+    "reading_updated": "2026-10-22T21:43:34.308427+00:00",
+    "semantic_note": "Polaridade/hospitalidade/casa-rua são interpretação do comprador brasileiro, sem universalidade."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-dadbv4iupl2.md",
+    "working_copy_sha256": "188b12518968c69e472ada2c3b66ef2d061fb839089c0a7eff0d0ab4573f7c9b",
+    "reading_updated": "2026-10-22T21:43:34.308427+00:00",
+    "semantic_note": "Futebol é comentário cultural e identidade, sem causalidade de desempenho ou nomes auditados."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-dadcsv8uqyt.md",
+    "working_copy_sha256": "29192ca5746e28ec85d4bd2de2a2c3180415967ab14afcd979764cd727f96810",
+    "reading_updated": "2026-10-22T21:43:50.975060+00:00",
+    "semantic_note": "Estigma do vendedor ligado à Guerra dos Mascates é tese histórica não conferida."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-dadtqdoo12t.md",
+    "working_copy_sha256": "5f56fc367a6c826acbf66748a978a93cacf14b9538943178c87627c56c129b36",
+    "reading_updated": "2026-10-22T21:43:50.975060+00:00",
+    "semantic_note": "Relato isolado versus proposição; não resolve validade da tese nem função lógica de contraexemplo."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-dafs0rtoy-x.md",
+    "working_copy_sha256": "9ed134d1e084308abd1c44e0d8f949f994a9129452743cfb4e5a894bd28d87de",
+    "reading_updated": "2026-10-22T21:43:50.975060+00:00",
+    "semantic_note": "Fé como confiança e pessoa/indivíduo são leitura cultural; referências não verificadas."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-dagmcjbuf7n.md",
+    "working_copy_sha256": "ee0a575a42f2038f74cb434ffbc3174c2d9f1a6420e24d96ad369cf0ac37e516",
+    "reading_updated": "2026-10-22T21:43:50.975060+00:00",
+    "semantic_note": "Elogio da IA não valida ideia; avaliação crítica e linguagem dirigem ferramenta;elogios encenados."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-dagtlouuln2.md",
+    "working_copy_sha256": "4dbe2bc980df994f0598c51012555d6e15f54604d5f5a70d0731e5d7bf22ac9e",
+    "reading_updated": "2026-10-22T21:43:50.975060+00:00",
+    "semantic_note": "Venda relacional/alto contexto é tese cultural;três técnicas enumeradas sem demonstração."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-dai6f6sogez.md",
+    "working_copy_sha256": "c3f388cc52a92dfa18dd2724f8c8bc566b6ae27cb6b39a0154e035a68302f074",
+    "reading_updated": "2026-10-22T21:43:50.975060+00:00",
+    "semantic_note": "Vergonha de vender explicada socioculturalmente como hipótese, sem causalidade comprovada."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-daibpziodnf.md",
+    "working_copy_sha256": "ff2727873ddb4da5ad9e487b79a9fd34be4bbc7e7f5dfe2dee415698ca196398",
+    "reading_updated": "2026-10-22T21:43:50.975060+00:00",
+    "semantic_note": "Perguntas esclarecem experiência/risco; contexto interpretado não lê motivos ocultos."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-daicfg8ogwn.md",
+    "working_copy_sha256": "207d13a5e3c28aed5dfa09f9e135570be7af2b549396c9b3afebd91c3f855798",
+    "reading_updated": "2026-10-22T21:43:50.975060+00:00",
+    "semantic_note": "Genealogia e estatística de confiança são alegações;repetição ASR polar foi excluída da síntese."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/por-fonte/ig-dajtajcuct0.md",
+    "working_copy_sha256": "6262a0eaaa488f48f0925e3b071b877ad9c4863f1d65de9066cbb1808085fec9",
+    "reading_updated": "2026-10-22T21:43:50.975060+00:00",
+    "semantic_note": "Postura/convicção e preço são proposição comercial cultural, sem superioridade auditada."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/posicionamento.md",
+    "working_copy_sha256": "0791cf67e27358190ecbd3f19cc051a178c0a059cc402dc896127def90d1e894",
+    "reading_updated": "2026-10-22T21:44:03.775958+00:00",
+    "semantic_note": "Posicionamento liga visão de mundo e expressão ao público; não dispensa demanda nem exige estética de poder."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/retencao-e-ltv.md",
+    "working_copy_sha256": "7123cc4a7b203597e04a9e81cc9b76cbacad6149bdb65a8589d01db0c3c99602",
+    "reading_updated": "2026-10-22T21:44:07.534417+00:00",
+    "semantic_note": "LTV simplificado como recompra na fala não é cálculo financeiro; clientes vitalícios é hipótese sem seguimento longitudinal."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/simbolos-e-linguagem.md",
+    "working_copy_sha256": "0a331bb8ccd3f3e1e71ca9eb6ca0b6b1743ce3752e3b5ec79e07392ed589680c",
+    "reading_updated": "2026-10-22T21:44:12.792731+00:00",
+    "semantic_note": "Símbolos condensam significados e ritos os praticam; reconhecimento não exige luxo, nem garante adesão."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/vendas-e-confianca.md",
+    "working_copy_sha256": "fc4601ec2aca25912cb50f3998918f4b39f673f39a5a5048f411dddd782a742d",
+    "reading_updated": "2026-10-22T21:44:28.558924+00:00",
+    "semantic_note": "Confiança é percurso de reconhecimento e valores, sem prova de caráter, neuroquímica ou conversão automática; pesquisa contínua preserva contexto."
+  }
+]

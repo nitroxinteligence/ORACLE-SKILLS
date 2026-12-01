@@ -1,0 +1,554 @@
+{
+  "schema_version": 1,
+  "author": "Renan Matheus, @renanmsap",
+  "source_url": "https://docs.google.com/document/d/1L3Ls3pFB06oiN8PWURQBtnjiLrAR0XQcJdGM6WzdcZw/edit",
+  "note": "Perguntas extraídas sem os exemplos fictícios. As regras de entrevista adaptativa são desta integração.",
+  "blocks": [
+    {
+      "number": 1,
+      "title": "Público-alvo",
+      "questions": [
+        {
+          "id": "B01-Q01",
+          "question": "Qual a faixa etária predominante do público?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B01-Q02",
+          "question": "Qual o gênero predominante, se houver?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B01-Q03",
+          "question": "Onde essas pessoas moram (região, cidade, zona urbana/rural)?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B01-Q04",
+          "question": "Qual a profissão ou ocupação mais comum?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B01-Q05",
+          "question": "Qual a faixa de patrimônio ou renda média?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B01-Q06",
+          "question": "Qual o nível de consciência sobre o problema? (não sabem que têm o problema / sabem do problema mas não da solução / conhecem soluções mas não a sua / já conhecem sua solução)",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B01-Q07",
+          "question": "Qual o nível de sofisticação do mercado? (quantas promessas parecidas esse público já viu)",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Anti-ICP",
+      "questions": [
+        {
+          "id": "B02-Q01",
+          "question": "Que tipo de pessoa você não quer atrair?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B02-Q02",
+          "question": "Que comportamento indica que o lead não vai converter ou vai dar trabalho?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B02-Q03",
+          "question": "Existe alguma faixa de renda, idade ou perfil que historicamente não performa bem?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B02-Q04",
+          "question": "Há algum \"cliente problema\" do passado? O que ele tinha em comum?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Desejos",
+      "questions": [
+        {
+          "id": "B03-Q01",
+          "question": "Qual o principal problema que essa pessoa enfrenta hoje?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B03-Q02",
+          "question": "O que mais incomoda no dia a dia por causa desse problema (dor)?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B03-Q03",
+          "question": "Benefício funcional: o que ela quer resolver na prática?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B03-Q04",
+          "question": "Benefício dimensional: quanto, quão rápido, com que frequência?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B03-Q05",
+          "question": "Benefício emocional: como ela quer se sentir depois de resolver isso?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "O que já tentou",
+      "questions": [
+        {
+          "id": "B04-Q01",
+          "question": "Quais soluções ela já tentou antes?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B04-Q02",
+          "question": "Por que essas soluções não funcionaram ou não foram suficientes?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B04-Q03",
+          "question": "Ela já tentou algo parecido com o que você oferece?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Frustrações",
+      "questions": [
+        {
+          "id": "B05-Q01",
+          "question": "O que mais frustra essa pessoa hoje em relação ao problema?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B05-Q02",
+          "question": "Com quem ou o que ela está \"brava\" (mercado, concorrentes, ela mesma)?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B05-Q03",
+          "question": "Que promessas ela já ouviu e não se cumpriram?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Objeções",
+      "questions": [
+        {
+          "id": "B06-Q01",
+          "question": "Tempo: por que ela acha que não tem tempo para isso?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B06-Q02",
+          "question": "Dinheiro: qual objeção de preço/investimento ela costuma ter?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B06-Q03",
+          "question": "Esforço: o que ela teme que seja difícil ou trabalhoso demais?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B06-Q04",
+          "question": "Conhecimento: o que ela acha que precisa saber antes, ou que não sabe?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B06-Q05",
+          "question": "Confiança: por que ela desconfiaria da sua solução especificamente?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Promessa do produto/serviço",
+      "questions": [
+        {
+          "id": "B07-Q01",
+          "question": "Funcional: o que exatamente o produto/serviço entrega na prática?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B07-Q02",
+          "question": "Dimensional: em quanto tempo, quanto, com que frequência?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B07-Q03",
+          "question": "Emocional: como a pessoa vai se sentir ao alcançar o resultado?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Mecanismo do problema",
+      "questions": [
+        {
+          "id": "B08-Q01",
+          "question": "Qual é a causa raiz do problema (não o sintoma)?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B08-Q02",
+          "question": "Por que as outras soluções do mercado não resolvem essa causa?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B08-Q03",
+          "question": "Que crença errada sustenta esse problema?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Mecanismo da solução",
+      "questions": [
+        {
+          "id": "B09-Q01",
+          "question": "Como sua abordagem ataca diretamente essa causa raiz?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B09-Q02",
+          "question": "Que passo, método ou processo específico resolve isso?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B09-Q03",
+          "question": "Por que esse mecanismo é diferente do que já existe no mercado?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Mecanismo único",
+      "questions": [
+        {
+          "id": "B10-Q01",
+          "question": "Qual é o nome ou conceito do seu mecanismo único?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B10-Q02",
+          "question": "Como ele combina \"ataca a causa\" \\+ \"leva ao desejo\"?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B10-Q03",
+          "question": "Em uma frase, como você resumiria esse mecanismo único?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Elementos de credibilidade",
+      "questions": [
+        {
+          "id": "B11-Q01",
+          "question": "Prova social: quais números, resultados ou depoimentos você pode mostrar?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B11-Q02",
+          "question": "Demonstração: dá para mostrar o processo funcionando (bastidor, prints, vídeo)?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B11-Q03",
+          "question": "Depoimentos: quem já usou e pode falar bem?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B11-Q04",
+          "question": "Motivo lógico: por que essa oferta faz sentido racional (ex.: por que o preço, por que agora)?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B11-Q05",
+          "question": "Especificidade: que números ou detalhes aumentam a credibilidade?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B11-Q06",
+          "question": "Reafirme crenças: que crença do público você pode validar?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B11-Q07",
+          "question": "Reconheça a descrença: que ceticismo comum você deve admitir/enfrentar de frente?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B11-Q08",
+          "question": "Autoridade: que credencial, prêmio, mídia ou figura de autoridade valida você?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        },
+        {
+          "id": "B11-Q09",
+          "question": "Humildade: onde você pode admitir limitação ou imperfeição para parecer mais real?",
+          "answer": null,
+          "origin": "desconhecido",
+          "source": null,
+          "date": null,
+          "status": "pendente",
+          "public_use": "nao_definido"
+        }
+      ]
+    }
+  ]
+}

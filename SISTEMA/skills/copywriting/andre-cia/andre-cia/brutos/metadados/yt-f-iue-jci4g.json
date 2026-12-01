@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-F_Iue-JCI4g",
+  "video_id": "F_Iue-JCI4g",
+  "url": "https://www.youtube.com/watch?v=F_Iue-JCI4g",
+  "title": "Bate Papo com André Cia: Mais de 5 milhões em Vendas Online em 6 Meses - ME #66",
+  "channel": "Pedro Quintanilha - ME",
+  "channel_id": "UCElHl9KHPp138GdZpZLt1XA",
+  "duration_seconds": 2417,
+  "priority": 7,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160630",
+  "caption_files": [
+    "F_Iue-JCI4g.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:34:55Z",
+  "platform": "YouTube",
+  "caption_sha256": "6610c5f3e3c4d65781ee5d9db9570355b55e6a2db3de7994ae8f2ade5d2615bc",
+  "transcript_word_count": 6681,
+  "raw_path": "brutos/fontes/yt-f-iue-jci4g.md",
+  "treated_path": "tratados/fontes/yt-f-iue-jci4g.md",
+  "metadata_path": "brutos/metadados/yt-f-iue-jci4g.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

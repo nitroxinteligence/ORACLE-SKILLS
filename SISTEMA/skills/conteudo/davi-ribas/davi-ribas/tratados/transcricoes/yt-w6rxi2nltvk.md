@@ -1,0 +1,1469 @@
+---
+id: "dr-tratados-transcricoes-yt-w6rxi2nltvk"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/w6rXI2nLtVk.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=w6rXI2nLtVk"
+source_path: "brutos/davi/youtube_native/w6rXI2nLtVk.json"
+captured_at: "2026-10-21T18:59:33-03:00"
+sha256: "438277641498a380beaa4783a7bd2eba123643a55b5a89f8b64ffa07926ae89d"
+trust_status: "unreviewed"
+source_id: "yt:w6rXI2nLtVk"
+source_date: "2026-07-30"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3396
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Como construir e monetizar sua Marca Autoral - ETER Ao Vivo | 005
+
+Fonte: [Como construir e monetizar sua Marca Autoral - ETER Ao Vivo | 005](https://www.youtube.com/watch?v=w6rXI2nLtVk). Publicação: 2026-07-30. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/w6rXI2nLtVk.json`)
+
+Notas de revisão textual: `{"speaker_attribution": {"principal": "Davi Ribas, atribuição pelo contexto da publicação e pela apresentação; não houve diarização nem conferência audiovisual.", "other_voices": "Perguntas de participantes são enunciados da audiência. Referências a músicos, pensadores e profissionais são exemplos ou comentários apresentados por Davi.", "examples": "Exemplos profissionais e clínicos servem à explicação do método; não são comprovação de resultados nem orientação clínica."}, "caveats": ["Fonte: work/davi/youtube_native/w6rXI2nLtVk.json, normalizada de legendas nativas do YouTube em JSON3. Revisão humana do áudio e do vídeo não realizada.", "Leitura temática: 1.920 segundos de intervalos analíticos em vídeo de 3.396 segundos. Amostras curtas de navegação fora desses intervalos não são contadas como leitura analítica integral.", "Os limites são janelas aproximadas; foram lidos os segmentos de legenda iniciados dentro delas. Trechos não listados não sustentam a síntese.", "Legendas apresentam ruídos e nomes ou etimologias incertos. A síntese não valida etimologias, juízos estéticos ou alegações de ausência de concorrência.", "Davi corrige a própria formulação sobre cópia por volta de 1343 segundos: a posição final admite semelhança e menor originalidade, sem definir uma cópia como autoral.", "A autenticidade reaparece ao final como qualidade da identidade de expressão; a crítica anterior não equivale a rejeitá-la.", "Relações entre coerência, diferenciação, memória e vendas são proposições do autor. Não foram medidas ou verificadas nesta leitura.", "A quantidade de áreas do repertório é uma orientação situada desta aula, não um limite universal harmonizado com todas as outras fontes."], "reading_mode": "thematic_native_caption_reading", "reading_ranges_seconds": [[420, 885], [1040, 1385], [1460, 1870], [1930, 2150], [2350, 2460], [2810, 3180]]}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/autoralidade-e-autenticidade|Autoralidade e autenticidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/repertorio-e-criatividade|Repertório e criatividade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/evolucao-e-contradicoes-do-metodo|Evolução e contradições do método]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/identidade-e-pertencimento|Identidade e pertencimento]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:04.00** Boa tarde. Boa tarde, meu povo.
+- **00:06.04** Livezinha 4 minutos atrasado, mas agora
+- **00:08.68** sim estamos ao vivo. Me confirma aí, por
+- **00:12.52** favor, se vocês estão me vendo bem, se
+- **00:14.20** vocês estão me ouvindo bem através dos
+- **00:16.88** comentários.
+- **00:18.48** Se eu já me vejo aqui na também
+- **00:20.32** produciono. E aí, galera, como é que
+- **00:22.64** vocês estão? Quem tava ao vivo aqui na
+- **00:24.56** live de ontem, na aula de ontem, que a
+- **00:27.12** gente começou a introduzir o conceito da
+- **00:28.92** autoralidade,
+- **00:30.60** sejam bem-vindos a mais um ao vivo,
+- **00:32.52** programa favorito do empreendedor
+- **00:34.28** criativo brasileiro. E a gente tá
+- **00:36.28** falando nessa sequência, a aula de hoje,
+- **00:38.60** ela vai ser uma sequência da aula de
+- **00:40.52** ontem sobre autoralidade.
+- **00:43.12** que é o maior diferencial competitivo,
+- **00:45.44** que é literalmente a maior vantagem
+- **00:48.48** injusta que você pode ter na nova
+- **00:50.76** economia nesse momento que a gente tá
+- **00:52.32** vivendo, que é um momento de tanta
+- **00:53.36** superficialidade,
+- **00:54.88** de tanto conteúdo gerado por
+- **00:56.08** inteligência artificial, de tanta gente
+- **00:58.28** burra ganhando atenção, justamente
+- **01:01.08** porque, né, depende dessas
+- **01:02.76** ferramentazinhas, desses métodos que são
+- **01:04.96** no fundo tanto rasos, que são no fundo
+- **01:07.28** tanto disfuncionais do ponto de vista de
+- **01:08.96** longo prazo, mas é aquilo, você sempre
+- **01:11.20** tem surfadores de tendências, ganhando
+- **01:14.00** muito eh espaço e sumindo alguns meses
+- **01:18.60** depois. E numa era, onde tá tudo cada
+- **01:20.76** vez mais copiado, onde todo mundo tá
+- **01:23.92** fazendo cada vez mais esforço para
+- **01:26.28** aparecerem cópias uns dos outros,
+- **01:29.12** aqueles que se posicionam de forma
+- **01:30.92** autoral, aqueles que constróem um
+- **01:32.96** vocabulário autoral, um estilo autoral,
+- **01:35.60** uma [roncando] comunicação autoral, uma
+- **01:37.64** marca autoral, se destacam absurdamente.
+- **01:40.92** A gente falou um pouco ontem disso,
+- **01:42.96** falou do valor da autoralidade, do
+- **01:44.76** quanto a autoralidade é um
+- **01:45.76** grandissíssimo de um diferencial para
+- **01:48.20** você que quer se destacar no meio da
+- **01:49.68** multidão, quer ser aquele famoso frango
+- **01:51.96** frito no meio dos congelados, aquela
+- **01:53.76** famosa rosa vermelha no meio das rosas
+- **01:56.76** brancas. E é disso que a gente vai falar
+- **01:58.40** hoje sobre como construir um
+- **02:00.44** posicionamento autoral. E o que que é
+- **02:02.28** esse conceito de autoralidade? Cheguei
+- **02:05.08** agora. Qual o tema da live? Ou é mais
+- **02:06.84** livre? Cara, basicamente os temas dos
+- **02:09.36** éter ao vivos funcionam assim, eu falo
+- **02:11.12** do que eu tô afim, né? Nesse caso, a
+- **02:13.68** gente tá continuando o assunto de ontem,
+- **02:15.32** a gente faz todos os dias. Então, se
+- **02:16.92** você não assistiu as aulas anteriores,
+- **02:19.88** saiba que a gente vai construindo aqui
+- **02:21.60** ao longo do nosso conteúdo um
+- **02:23.40** vocabulário, a gente vai construindo um
+- **02:24.84** certo glossário, vai construindo uma
+- **02:26.36** certa forma de enxergar as coisas. E
+- **02:28.96** naturalmente aquelas pessoas que nos
+- **02:30.88** acompanham todos os dias, elas tendem a
+- **02:32.72** ter muito mais consciência, tendem a ter
+- **02:34.60** muito mais clareza, tendem a ter
+- **02:36.04** naturalmente eh muito mais contexto, né?
+- **02:39.00** Elas sabem do que que a gente tá falando
+- **02:40.76** aqui. Se você tá chegando aqui pela
+- **02:42.68** primeira vez, seja muito bem-vindo. Eu
+- **02:44.68** sou o Davi Ribas, fundador da Éter.
+- **02:47.08** Inclusive, o conteúdo dessas aulas
+- **02:49.60** diárias é sempre um oferecimento da
+- **02:51.88** Éter, a nossa plataforma de inteligência
+- **02:54.72** cultural e comunicação e posicionamento
+- **02:57.00** de marca para empreendedores criativos,
+- **03:00.48** empresários, líderes que querem se
+- **03:02.84** destacar na era da superficialidade,
+- **03:06.28** se destacar na nova economia, construir
+- **03:08.40** uma marca autoral com alta percepção de
+- **03:10.80** valor, fazerem parte da vanguarda
+- **03:13.36** criativa brasileira. Tem aqui em cima o
+- **03:16.24** link para você preencher o formulário de
+- **03:18.56** aplicação e assinar a Éter, se tornando
+- **03:21.40** membro da nossa comunidade e recebendo
+- **03:24.28** semanalmente a nossa revista digital que
+- **03:27.40** te entrega ferramentas aplicáveis e
+- **03:29.72** repertório concreto para que você
+- **03:31.24** consiga se diferenciar. E voltando à
+- **03:33.72** aquele tema da autoralidade, eu quero
+- **03:35.80** inclusive abrir aqui a nossa revista
+- **03:37.92** número dois para vocês. Essa revista
+- **03:41.68** número dois, ela é sobre autoralidade.
+- **03:44.40** Então o nome dessa edição é Torna-te
+- **03:47.64** Quem Tu É. como construir uma marca
+- **03:50.04** autoral e desejada na era
+- **03:52.44** superficialidade. A gente tá
+- **03:54.24** aprofundando um pouco agora nesse
+- **03:56.46** [roncando] assunto. É uma edição
+- **03:58.08** extremamente profunda. a gente traz aqui
+- **04:00.96** dados e pesquisas muito muito muito
+- **04:04.24** muito embasadas sobre como a própria,
+- **04:09.20** o próprio difundir da inteligência
+- **04:11.76** artificial faz com que naturalmente tudo
+- **04:15.52** fique muito clichê, todo mundo
+- **04:17.16** emborreça, todo mundo pareça cópia da
+- **04:19.16** cópia, a gente tenha conteúdos cada vez
+- **04:21.08** mais rasos e cada vez mais fracos sendo
+- **04:23.72** compartilhados e o nível de senso
+- **04:25.24** crítico das pessoas também diminui cada
+- **04:27.48** vez mais, o que gera naturalmente ente
+- **04:29.48** uma grande vantagem competitiva para
+- **04:32.16** aqueles que são autorais, porque pela
+- **04:33.72** própria lei de oferta e demanda do
+- **04:35.08** mercado, toda vez que a demanda por algo
+- **04:37.64** cresce, né, o valor dessa coisa cresce e
+- **04:41.64** quando algo tem muita oferta, mas a
+- **04:43.56** demanda por essa oferta diminui,
+- **04:45.56** naturalmente essa coisa decresce de
+- **04:47.56** valor. Então o que que tá decrescendo de
+- **04:49.20** valor? Tudo aquilo que [roncando] é
+- **04:50.36** cópia, tudo aquilo que é automatizado,
+- **04:52.40** tudo aquilo que é, né, supérfluo demais.
+- **04:56.32** E o que que tá ganhando valor? que tá
+- **04:58.28** ganhando valor é a criatividade, é a
+- **05:00.24** originalidade, a autoralidade, pessoas
+- **05:02.36** que são capazes de criar e adicionar
+- **05:04.04** coisas novas ao mundo, porque essas
+- **05:06.36** pessoas têm aquilo que é a moeda mais
+- **05:08.84** valiosa nesse momento, que é a
+- **05:10.72** capacidade de construir ideias,
+- **05:12.56** produtos, narrativas, conteúdos e marcas
+- **05:15.76** autorais, né? Beleza? E então eu queria
+- **05:19.92** aprofundar com vocês de maneira profunda
+- **05:22.08** e clara sobre o conceito de
+- **05:24.48** autoralidade, né? Que que é esse
+- **05:26.32** conceito de autoralidade? né? Uma
+- **05:28.08** palavra interessante, porque é a
+- **05:29.92** característica de alguém autoral, né?
+- **05:32.16** Então, o que que é autoralidade?
+- **05:33.36** Autoralidade, como tá [roncando]
+- **05:34.88** descrito aqui na nossa própria edição
+- **05:37.48** número dois da Etter, que fica
+- **05:39.60** disponível para todos os assinantes, é o
+- **05:42.32** conjunto de características ou marca
+- **05:44.48** pessoal que um criador imprime em suas
+- **05:47.48** obras, sejam elas artísticas,
+- **05:48.92** científicas ou comerciais. Então,
+- **05:50.52** independente de qual seja o seu
+- **05:51.84** trabalho, [roncando] como desenvolver
+- **05:53.84** autoralidade? O que que é autoralidade?
+- **05:55.52** neutralidade é quando você tem então um
+- **05:57.28** conjunto de características,
+- **06:00.12** né? Conjunto este de características,
+- **06:02.48** deixa eu puxar um pouquinho para cá para
+- **06:03.52** vocês verem. Você tem um conjunto de
+- **06:05.76** características,
+- **06:07.64** né? Uma marca pessoal que você imprime
+- **06:10.76** nas suas obras. Então, quando você
+- **06:12.28** escuta uma música do Chico Boark, quando
+- **06:14.20** você escuta uma música do Caetano
+- **06:16.16** Veloso, quando você escuta uma música do
+- **06:18.84** dos Beatles, ou seja lá de quem for, que
+- **06:20.76** você goste de escutar música, você vai
+- **06:22.28** perceber que se esse artista ele for um
+- **06:24.52** artista bom, o que que ele vai ter na na
+- **06:26.84** obra dele? Ele vai ter autoralidade,
+- **06:28.44** quer dizer, um conjunto de
+- **06:29.48** características que formam a
+- **06:31.64** autoralidade daquele determinado
+- **06:33.12** artista. O mesmo se dá para criador de
+- **06:35.64** conteúdo. Quando você observa um criador
+- **06:36.92** de conteúdo, você fala: "Cara, esse cara
+- **06:38.00** tem um estilo muito legal".
+- **06:40.40** como se ele representasse uma vibe muito
+- **06:42.60** legal. Tem uma forma específica de fazer
+- **06:45.72** as coisas, né? Essa forma específica de
+- **06:48.16** fazer as coisas é autoralidade.
+- **06:49.56** Autoralidade na prática, é o seu estilo
+- **06:52.60** próprio. É você ter um estilo próprio e
+- **06:55.32** esse estilo próprio te diferencia da
+- **06:57.44** multidão. Porque é muito difícil que
+- **06:58.88** você consiga ter um estilo próprio e
+- **07:00.88** outras pessoas terem o mesmo estilo que
+- **07:02.76** você. Você tem um critério de escolha
+- **07:06.40** diferente. As pessoas que vão, venham a
+- **07:08.32** comprar de você, elas têm um critério de
+- **07:10.52** escolha diferente para escolher você,
+- **07:12.44** diferente do que teriam para escolher
+- **07:13.68** outras pessoas. Justamente porque você,
+- **07:15.64** ao invés de tentar repetir um estilo que
+- **07:18.04** já existe no mercado, repetir uma forma
+- **07:20.32** de comunicação que já existe no mercado,
+- **07:23.32** o que você faz na prática é justamente
+- **07:27.12** conseguir literalmente ter um estilo
+- **07:29.24** próprio, né? Esse estilo próprio torna
+- **07:31.60** tudo que você faz muito mais criativo,
+- **07:33.40** muito mais original. Autor vem do
+- **07:36.48** latimor, o verbo algere, que significa
+- **07:39.52** fazer crescer, aumentar, adicionar algo
+- **07:41.92** novo ao mundo. Então, quem é um criador
+- **07:44.56** de conteúdo? Quem é um empreendedor? O
+- **07:46.40** que é uma marca autoral? É aquela marca,
+- **07:48.72** aquele criador de conteúdo, aquele
+- **07:49.88** artista, etc. tal que adiciona algo novo
+- **07:52.48** ao mundo, que traz algo novo, que
+- **07:55.00** apresenta uma nova forma de enxergar, um
+- **07:57.04** novo vocabulário, um novo estilo, uma
+- **07:59.24** nova estética, uma nova forma de
+- **08:01.52** comunicação. E toda vez que alguém faz
+- **08:03.44** isso, esse cara ele tem uma disrupção de
+- **08:05.96** diferenciação absurdo no mercado.
+- **08:07.76** Naturalmente, quem é autoral não tem
+- **08:09.40** concorrência, tá? A maior ferramenta
+- **08:13.04** para você se diferenciar da
+- **08:14.72** concorrência, a maior ferramenta para
+- **08:16.92** você ser percebido literalmente como uma
+- **08:19.16** rosa vermelha em meio às rosas brancas é
+- **08:22.44** a autoralidade.
+- **08:24.44** É você ter um estilo autoral, pô. Porque
+- **08:26.08** se você tem um estilo autoral,
+- **08:27.60** naturalmente esse estilo autoral cria
+- **08:30.08** uma espécie de singularidade, uma
+- **08:31.88** espécie de de chave de acesso a uma
+- **08:34.28** singularidade que faz com que as outras
+- **08:36.28** pessoas só consigam acessar essa
+- **08:37.76** determinada singularidade com você, né?
+- **08:41.52** O grande erro das pessoas quando vão se
+- **08:43.12** posicionar no mercado, quando vão criar
+- **08:44.52** comunicação, quando vão eh crescer os
+- **08:46.68** seus trabalhos, é justamente o erro de
+- **08:48.60** querer se adequar a uma determinada
+- **08:50.52** estética, um determinado estilo, aou uma
+- **08:51.96** determinada forma de comunicação que já
+- **08:53.96** existe. A questão é que fazer isso
+- **08:56.84** justamente te coloca em comparação a
+- **09:00.08** outras pessoas dentro do mesmo espaço,
+- **09:02.88** né? Você vai lá e se posiciona como uma
+- **09:04.80** rosa branca. Você é uma rosa branca?
+- **09:06.64** Não, eu sou uma rosa um pouquinho menos
+- **09:08.00** branca. Olha, eu tenho diferenciais, a
+- **09:09.92** minha rosa é meio bege. O lance é que
+- **09:11.64** você tá num campo de rosas brancas,
+- **09:13.04** Então é natural que seja muito
+- **09:14.92** difícil as pessoas enxergarem você em
+- **09:16.84** relação ao contraste ao resto. Elas
+- **09:18.84** olham para você, não enxergam contraste
+- **09:20.92** com o resto. Então é natural que elas
+- **09:23.44** não venham a ter uma percepção de valor
+- **09:25.40** completamente diferente. É natural que
+- **09:27.40** você não se destaque aos olhos. É
+- **09:29.24** natural que aquilo que você tá fazendo
+- **09:30.92** não chame mais atenção, nem retenha mais
+- **09:33.48** a atenção, porque não há uma
+- **09:34.96** diferenciação radical. Você não vai ser
+- **09:37.04** o que o S Godan chama de vaca roxa.
+- **09:39.52** Então, autoralidade é o mecanismo que te
+- **09:42.92** permite ser uma vaca roxa.
+- **09:45.92** Autoralidade é a ferramenta que te dá
+- **09:48.84** capacidade para ser uma vaca roxa.
+- **09:51.60** Porque afinal quando você determina esse
+- **09:53.92** estilo autoral e todos os seus
+- **09:55.88** conteúdos, todas as comunicações da sua
+- **09:57.96** marca, todos os produtos, tudo que você
+- **10:00.00** cria remetem a esse mesmo estilo, estão
+- **10:02.84** coerentes com esse mesmo estilo, você
+- **10:04.76** vai criando uma coerência de estilo e
+- **10:07.64** essa coerência de estilo cria um
+- **10:09.04** determinado padrão na cabeça das pessoas
+- **10:11.16** que só consegue ser acessado com você.
+- **10:13.48** Então não tem critério de comparação,
+- **10:15.24** você é uma outra coisa. Você não é
+- **10:17.02** [roncando] parte deste mercado onde ela
+- **10:18.80** tá comparando por preço, onde ela tá,
+- **10:20.68** né, onde tá o resto da cena. Você tá no
+- **10:22.84** mercado diferente. Você cria um sistema
+- **10:24.64** diferente, um sistema só seu, um
+- **10:26.24** vocabulário só seu, uma forma só sua de
+- **10:29.28** fazer e construir as coisas. Isso é
+- **10:31.20** autoralidade, né? E por uma coisa
+- **10:33.44** autoral, ela precisa representar em sua
+- **10:37.28** existência uma subjetividade única e
+- **10:40.24** insubstituível. Que que é uma
+- **10:41.56** subjetividade única e insubstituível?
+- **10:43.48** Ela tem uma vibe, ela tem uma essência,
+- **10:46.24** ela tem uma singularidade única e
+- **10:49.16** insubstituível. Mesmo que você, por
+- **10:51.36** exemplo, aprenda todas as músicas do Tom
+- **10:54.12** Jobim que fez a Garota de Panema, tenha
+- **10:56.76** todo o repertório do Tom Jobim, saiba
+- **10:58.84** tocar de cabo a rabo tudo do Tom Jobim,
+- **11:00.84** conheça a história do Tom Jobim, se
+- **11:02.48** vista como Tom Jobim, ande como Tom
+- **11:04.32** Jobim, frequente os bares que o Tom
+- **11:06.28** Jobim frequentava e por aí vai. você não
+- **11:09.00** vai conseguir recompor a garota de
+- **11:11.72** Panema, porque existia ali então uma
+- **11:14.04** subjetividade única e insubstituível,
+- **11:16.92** um aspecto central que o autor imprime
+- **11:19.76** sobre as suas obras, um conjunto de
+- **11:21.32** características que o autor imprime
+- **11:23.04** sobre as suas obras, que naturalmente
+- **11:24.36** faz com que essas obras sejam únicas.
+- **11:26.64** Que que são essas coisas, né? Que que
+- **11:28.24** torna uma obra autoral, essas três
+- **11:30.28** coisas? A pessoalidade, então é a marca,
+- **11:33.96** a obra carregar uma marca pessoal, né?
+- **11:37.24** uma visão de mundo, uma uma biografia,
+- **11:40.20** um determinado conjunto de valores, um
+- **11:42.48** determinado repertório. Dá para ver,
+- **11:44.76** cara, quando você abre o Instagram de
+- **11:46.08** alguém, quando você vê o trabalho de
+- **11:47.96** alguém, você percebe que aquela marca,
+- **11:49.72** que aquele que aquele criador de
+- **11:51.20** conteúdo, que aquele empreendedor,
+- **11:53.60** ele não tá representando a si mesmo
+- **11:55.56** naquilo que ele faz. O conteúdo dele não
+- **11:57.88** é um reflexo de quem ele é. O trabalho
+- **11:59.88** dele não é um reflexo de quem ele é. O
+- **12:01.48** que ele produz não é um reflexo de quem
+- **12:02.88** ele é. É como se ele estivesse tentando
+- **12:05.08** ser um reflexo de uma outra coisa. E aí
+- **12:07.20** ele tá tentando ser um reflexo da
+- **12:08.88** própria marca, ele tá tentando se
+- **12:10.52** adequar a valores, a repertório, a uma
+- **12:12.60** determinada biografia e a uma
+- **12:14.52** determinada visão de mundo, que são as
+- **12:17.48** visões de mundo e os caminhos validados
+- **12:19.28** do mercado, ao invés de fazer o caminho
+- **12:21.40** contrário, que é literalmente criar a
+- **12:23.32** própria categoria, criar o próprio
+- **12:24.80** mercado a partir do que ele tem de mundo
+- **12:27.48** subjetivo dentro de si mesmo, né? Quer
+- **12:30.00** dizer, eu tenho que conseguir
+- **12:31.80** compreender quem é o sujeito específico
+- **12:36.40** por trás da criação.
+- **12:39.04** Eu preciso saber que algo seu é seu.
+- **12:41.36** Como é que eu sei que algo seu é seu?
+- **12:43.36** Como é que eu sei que algo seu é seu e
+- **12:45.00** de mais ninguém? Quais são os aspectos
+- **12:47.40** observáveis daquilo que você cria que
+- **12:50.24** tornam o que é seu, absolutamente seu?
+- **12:54.48** Essa é a pergunta da pessoalidade
+- **12:57.40** e é a pergunta que gera lastro de
+- **12:59.36** confiança.
+- **13:01.36** É a pergunta que faz com que as pessoas
+- **13:03.36** ao longo do tempo gerem marca. Marca é
+- **13:07.32** isso. No fundo, marca é um conjunto de
+- **13:09.72** características pelos quais um ente é
+- **13:12.20** percebido, pelos quais alguém é
+- **13:13.96** percebido, né?
+- **13:16.60** E há ali um lastro, há ali uma
+- **13:18.12** pessoalidade. Isso é do Davi Ribas. Isso
+- **13:20.64** tem o estilo do Davi Ribas, tem o jeito
+- **13:22.36** do Davi Ribas.
+- **13:24.12** né?
+- **13:25.64** Você lê uma coisa do Schopenhauer, sabe
+- **13:27.28** que isso é do Schopenhauer, tem o jeito
+- **13:28.84** do Schopenhauer, tem o estilo do
+- **13:31.16** Schopenhauer. Então, a pessoalidade nada
+- **13:33.28** mais é do que a transmissão dessa visão
+- **13:35.88** de mundo, dessa biografia e desses
+- **13:37.56** valores em um estilo autoral. Davi, se a
+- **13:41.52** alma do autor é o que torna a criação
+- **13:43.52** única, como a pessoa polímata eh
+- **13:47.08** descobre essa alma? Quando gostamos de
+- **13:49.32** muitas áreas e você não encontra uma
+- **13:51.36** obra principal? Então, é que na verdade
+- **13:53.24** a autoralidade você vai perceber que ela
+- **13:55.40** vem da interseção dessas áreas. Ela vem
+- **13:58.32** da interseção dessas áreas. Deixa eu já
+- **14:00.44** mostrar para você aqui, né?
+- **14:03.48** Autoralidade na prática é a junção
+- **14:06.52** dessas três coisas, né? É a junção
+- **14:10.08** dessas três coisas aqui. O repertório, a
+- **14:13.24** visão de mundo e a identidade de
+- **14:15.04** expressão. Então, o que que é algo
+- **14:17.36** autoral? Algo autoral e Jennifer que
+- **14:21.72** perguntou é quando você consegue
+- **14:25.04** articular tudo que você leu, tudo que
+- **14:27.16** você estudou, tudo que você cruzou ao
+- **14:28.84** longo da vida
+- **14:31.24** dentro de uma visão de mundo coerente e
+- **14:34.92** expressar esse repertório e essa visão
+- **14:37.48** de mundo dentro de uma voz própria, de
+- **14:39.96** uma estética própria, de uma
+- **14:41.28** personalidade própria, de atributos
+- **14:43.48** próprios de identidade.
+- **14:47.68** A gente não pode confundir isso
+- **14:48.84** inclusive com autenticidade, que é uma
+- **14:51.52** outra coisa, né? Há uma confusão muito
+- **14:54.60** grande entre autoralidade e
+- **14:57.16** autenticidade. Dizem o seguinte: "Agora,
+- **14:59.72** tá na moda esse negócio de falar que o
+- **15:01.48** segredo para você se diferenciar e tal é
+- **15:04.20** você ser autêntico, né?" Só que a
+- **15:06.64** autenticidade ela tem um grande problema
+- **15:08.92** no fundo. Autenticidade é uma palavra
+- **15:11.16** problemática no fundo. Por quê? Porque
+- **15:14.12** autenticidade, por mais que tenha se
+- **15:15.96** tornado moda nas redes sociais
+- **15:18.36** ultimamente, vem do latim autênticos,
+- **15:21.04** que significa algo que parece genuíno,
+- **15:23.52** que parece verdadeiro, que parece, né,
+- **15:27.24** que tem compromisso com a própria
+- **15:28.88** verdade. Quer dizer, você é o que você
+- **15:31.36** diz ser, você parece ser o que você diz
+- **15:33.64** ser. O grande problema, qual é, né? O
+- **15:37.80** grande problema é que a autenticidade
+- **15:41.16** ela
+- **15:42.68** é uma percepção externa.
+- **15:46.76** Você observa algo como autêntico ou não,
+- **15:51.08** baseado naquilo que você considera
+- **15:53.76** autêntico ou não,
+- **15:56.84** que é o que tá escrito aqui na revista,
+- **15:59.28** né?
+- **16:02.24** A autenticidade, ela é associada a
+- **16:03.96** comportamentos e traços percebidos como
+- **16:06.32** espontâneos. Mas é uma percepção
+- **16:07.96** subjetiva que um outro tem sobre você.
+- **16:10.36** Então, depende completamente da
+- **16:11.80** interpretação individual de quem
+- **16:13.24** assiste. Eu posso ser autêntico, mas
+- **16:15.48** você não me achar autêntico. Porque a
+- **16:17.52** percepção do que você tem enquanto
+- **16:19.28** autenticidade é diferente da minha
+- **16:21.48** percepção de autenticidade. E aí, por
+- **16:23.48** mais que eu seja autêntico, você não
+- **16:24.92** acha? ou não, ou eu posso não ser
+- **16:27.16** autêntico e performar a autenticidade.
+- **16:30.12** Então, a palavra autenticidade, ela é
+- **16:31.92** complexa nesse sentido, porque ela é
+- **16:33.96** dúbia
+- **16:35.96** e porque o conceito de autenticidade,
+- **16:38.12** por ele ser um conceito percebido, ele
+- **16:40.20** carece de uma interpretação.
+- **16:42.48** Então, ele é um critério relativo. Já a
+- **16:44.96** autoralidade, não. A autoralidade, ela é
+- **16:47.88** um critério absoluto,
+- **16:50.72** intransferível e insubstituível, que não
+- **16:53.28** pode ser replicado a não ser pelo
+- **16:54.84** próprio autor. Então, foi o exemplo que
+- **16:56.32** eu dei. Você pode decorar de cabo a rabo
+- **16:58.20** o repertório do Tom Jobim. Você pode se
+- **17:00.16** vestir como ele. Você pode frequentar os
+- **17:02.24** lugares que ele frequentava. Você pode
+- **17:03.96** criar uma página cover no Instagram do
+- **17:06.08** Tom Jobim. Mas por mais autêntico que
+- **17:08.00** isso seja,
+- **17:10.48** né, por mais autêntico que isso seja,
+- **17:15.64** você não vai conseguir compor a garota
+- **17:17.04** de Panema,
+- **17:21.32** né?
+- **17:24.44** você não vai conseguir compor de novo a
+- **17:25.88** garota de Panema, porque tem um outro
+- **17:27.24** critério ali, tem uma outra coisa
+- **17:28.76** mediando esse processo. Autêntico quando
+- **17:31.28** eu pesquisei, fala sobre algo que não
+- **17:32.80** pode mudar, eh, não pode ser mudado, que
+- **17:36.28** é original. Hum, depende. Originalidade
+- **17:40.32** é uma outra coisa, né? Vamos lá. A gente
+- **17:42.36** tem que separar um pouco as palavras
+- **17:44.12** aqui, eh,
+- **17:46.72** pra gente não fazer confusão. É muito
+- **17:48.76** importante que a gente separe as
+- **17:49.92** palavras. Vamos lá. Uma coisa é
+- **17:51.92** autenticidade.
+- **17:53.44** Autenticidade é quando algo parece ser o
+- **17:56.84** que diz ser. Então, pô, o Davi faz, ele
+- **18:00.16** se comunica de forma autêntica. Quer
+- **18:02.24** dizer, o jeito do Davi de se comunicar,
+- **18:04.68** os três jeitos do Davi, parecem
+- **18:07.84** representar aquilo que ele realmente é.
+- **18:10.80** Isso é autenticidade.
+- **18:12.68** Beleza?
+- **18:13.92** Ou por exemplo, nossa, essa pessoa ela
+- **18:16.68** se comporta de um jeito muito autêntico.
+- **18:18.80** Quer dizer, ela parece estar sendo
+- **18:20.84** verdadeira consigo mesmo. É isso. No
+- **18:23.00** fundo, alguém que parece autêntico é
+- **18:25.24** alguém que parece estar sendo verdadeiro
+- **18:27.28** consigo mesmo. Mas é o que eu tô
+- **18:29.04** dizendo, isso é uma percepção subjetiva,
+- **18:31.44** porque depende do critério de quem
+- **18:33.72** percebe. Então, autenticidade é
+- **18:36.32** importante, é necessário ter
+- **18:37.88** autenticidade, mas eu não posso
+- **18:39.68** considerar a autenticidade a métrica
+- **18:42.44** central da minha marca. Eu não posso
+- **18:44.84** buscar a autenticidade
+- **18:47.16** como a a a
+- **18:49.88** como a a medida qualitativa para
+- **18:52.32** entender se eu tô me diferenciando o
+- **18:54.24** suficiente ou não. Por quê? Porque
+- **18:56.36** naturalmente essa autenticidade depende
+- **18:58.44** de uma percepção subjetiva do outro. Eu
+- **19:01.28** posso só não ser percebido como
+- **19:03.36** autêntico, porque eu não tô levando em
+- **19:04.72** consideração variáveis de linguagem, por
+- **19:06.84** exemplo, que eu não controlo, coisa
+- **19:08.72** outras coisas que a pessoa gosta,
+- **19:10.44** experiências que ela tem com que é
+- **19:12.80** autêntico. Então você não tem que buscar
+- **19:14.96** tentar ser autêntico, você tem que ser
+- **19:16.40** autêntico. A autenticidade, ela é uma
+- **19:18.12** coisa póstuma. Quer dizer, eh, eh, você
+- **19:20.60** age no mundo, você comunica-se no mundo,
+- **19:23.12** você cria comunicação no mundo e por
+- **19:25.44** causa disso
+- **19:27.64** você é ou não percebido como autêntico.
+- **19:29.92** Mas não é um critério de input, é um
+- **19:31.48** critério de output, é uma coisa que vem
+- **19:33.24** depois, depois que eu comuniquei, eu sou
+- **19:36.20** ou não percebido como autêntico. Então,
+- **19:38.48** buscar ser mais autêntico acaba sendo um
+- **19:41.04** trabalho subjetivo.
+- **19:43.04** E aqui eu não quero dar para vocês
+- **19:44.68** trabalho subjetivo. O grande trabalho da
+- **19:46.56** éter, inclusive com os empreendedores
+- **19:49.04** desse país, é tirar a subjetividade
+- **19:52.48** daquilo que é subjetivo demais e
+- **19:54.64** transformar repertório profundo em
+- **19:57.16** ferramentas práticas aplicáveis
+- **19:59.96** imediatamente. Então, a autoralidade,
+- **20:02.48** nesse caso, é uma é uma palavra que faz
+- **20:05.08** muito mais sentido, porque é autoral ou
+- **20:07.44** não é autoral?
+- **20:09.48** É copiado de todo mundo ou não é
+- **20:11.76** copiado?
+- **20:13.60** Tem algo seu. Você tá adicionando uma
+- **20:15.92** coisa ao mundo, você tá sendo autor de
+- **20:17.80** algo. Se você não tá sendo autor,
+- **20:20.32** naturalmente você tá sendo uma cópia,
+- **20:21.96** você tá sendo uma uma um sujeito
+- **20:24.56** mimético que tá ali literalmente para
+- **20:26.72** seguir as ondinhas que já estão prontas
+- **20:28.52** e não adicionar nada novo ao mundo.
+- **20:31.52** É uma disposição possível, mas é uma
+- **20:33.36** disposição mesquinha. Foi o que a gente
+- **20:34.76** falou na última aula, né?
+- **20:37.24** Agora, a autoralidade, por outro lado,
+- **20:39.16** ela é um critério absoluto. Ou é autoral
+- **20:41.08** ou não é autoral. Pode ser autoral e ser
+- **20:43.16** ruim, pode ser autoral e ser ruim, mas
+- **20:44.52** isso é outro papo, isso é outro aspecto.
+- **20:47.28** Aqui a gente não tá falando de ruim e
+- **20:48.88** bom, até porque gosto também é um
+- **20:50.96** critério relativo. Pode ter algo bom que
+- **20:53.04** você não gosta, por mais que seja e
+- **20:55.28** tecnicamente bom. E [roncando]
+- **20:57.00** vice-versa pode ter algo que não é tão
+- **20:58.76** tecnicamente bom e as pessoas gostam,
+- **21:00.88** né? Quer dizer, as pessoas gostam de
+- **21:02.80** música sertaneja. É ruim objetivamente.
+- **21:05.52** O sertanejo universitário, do ponto de
+- **21:07.04** vista musical, de quem entende de
+- **21:09.08** música, ele é musicalmente fraco. Agora,
+- **21:11.36** tem gente que gosta, a pessoa tem
+- **21:12.84** direito de gostar. Isso é outra
+- **21:14.32** discussão. O que também é uma discussão
+- **21:16.32** diferente sobre as implicações estéticas
+- **21:18.76** que a hegemonia do sertanejo
+- **21:20.72** universitário tem na identidade e na
+- **21:23.24** cultura brasileira. Também é outra
+- **21:25.04** conversa. A gente tem que aprender a
+- **21:26.20** separar as conversas e não absolutizar
+- **21:28.88** as ideias. Porque quando a gente
+- **21:30.20** absolutiza as ideias e tira a
+- **21:31.88** complexidade dessas ideias, é natural
+- **21:34.04** que a gente fique meio burrinho, é
+- **21:35.52** natural que a gente fique meio lerdinho
+- **21:36.96** e que a gente não consiga observar todos
+- **21:38.84** os lados da questão. Agora,
+- **21:40.76** originalidade,
+- **21:42.56** por outro lado, tem a ver com
+- **21:45.00** autoralidade, mas também não é. Porque o
+- **21:47.24** que que é originalidade? Originalidade é
+- **21:49.56** tem lastro na palavra origem. Quer
+- **21:51.72** dizer, é quando eu crio algo que só
+- **21:54.72** poderia ter nascido de mim e que é novo,
+- **21:58.08** algo original. É algo que nasce de uma
+- **22:01.48** origem percebida, né? Isso é
+- **22:04.24** originalmente brasileiro, isso é
+- **22:06.40** originalmente do Davi, isso é
+- **22:08.28** originalmente, né? Isso é original. Isso
+- **22:11.24** é muito original. O que que é algo
+- **22:12.44** original? É algo novo. É algo que remete
+- **22:15.04** a uma origem específica.
+- **22:17.72** Algo autoral pode não ser muito
+- **22:19.56** original, porque eu posso criar algo
+- **22:21.48** autoral que é uma cópia de uma outra
+- **22:23.12** coisa. Não, não, não, não, perdão. Não
+- **22:26.88** posso criar algo autoral que é uma cópia
+- **22:28.36** de outra coisa. Eu posso criar algo
+- **22:30.28** autoral que não é tão original assim,
+- **22:32.80** porque é parecido com outras coisas que
+- **22:34.60** já foram criadas, por mais que seja
+- **22:36.52** autoral, mas eu posso eh buscar também
+- **22:39.76** ser autoral e mais original, dependendo
+- **22:42.36** do contexto. Então aqui é importante que
+- **22:44.60** a gente gaste energia na palavra
+- **22:47.40** autoralidade, que a palavra autoralidade
+- **22:49.72** é a palavra, nesse caso, mais precisa
+- **22:52.20** para descrever isso que eu tô tentando
+- **22:54.08** comunicar, entende? A palavra
+- **22:56.00** autoralidade, ela é a palavra certa
+- **22:57.80** paraa coisa. Autenticidade não comunica
+- **23:00.76** completamente o que a gente quer dizer
+- **23:02.20** aqui. Originalidade também não.
+- **23:04.60** Autoralidade sim, porque autoralidade é
+- **23:06.68** você ser autor
+- **23:08.88** e não intérprete. Que que é um
+- **23:10.88** intérprete? É o sujeito que pega algo
+- **23:12.84** que um autor escreveu e interpreta. Isso
+- **23:14.96** é pior ou melhor? É menos nobre ou mais
+- **23:16.68** nobre? Não. Mas simplesmente você não
+- **23:18.52** vai conseguir tá na vanguarda da
+- **23:20.68** diferenciação. Você não vai conseguir
+- **23:22.48** ser o sujeito que se destaca. você não
+- **23:24.40** vai conseguir ter um aspecto de de de
+- **23:27.72** real diferenciação, porque essa sua
+- **23:30.68** diferenciação, ela não nasce de um lugar
+- **23:32.92** completamente autoral. E o lugar de
+- **23:34.92** autoralidade é de onde nasce a
+- **23:36.32** singularidade, é de onde nasce a
+- **23:37.76** originalidade, é onde você tem
+- **23:39.36** capacidade de criar coisas novas pro
+- **23:41.88** mundo que naturalmente se destacam de
+- **23:43.80** todas aquelas que já existiam e te
+- **23:45.56** colocam numa posição de maior percepção
+- **23:47.56** de valor no seu mercado, ou seja, lá
+- **23:49.48** onde você esteja. Beleza?
+- **23:52.40** Entenderam? Eh,
+- **23:55.76** entenderam? Então eu eu separo essas
+- **23:58.16** palavras dessa forma. Eu gosto de ser
+- **23:59.80** muito rigoroso com os conceitos, porque
+- **24:01.44** os conceitos eles significam coisas. E
+- **24:03.60** aí muitas vezes a gente tá usando
+- **24:04.88** palavras erradas para descrever as
+- **24:06.48** coisas certas e vice-versa, usando as
+- **24:08.12** palavras certas para descrever coisas
+- **24:09.84** erradas. E aí, naturalmente a gente faz
+- **24:11.16** confusão. Então, para parar de fazer
+- **24:13.00** confusão, vamos focar na palavra
+- **24:15.28** autoralidade, que como eu expliquei, é o
+- **24:17.68** conjunto de características ou a marca
+- **24:20.40** pessoal que um autor imprime sobre as
+- **24:23.04** suas obras. Então, dando um exemplo
+- **24:24.80** prático aqui de criação de conteúdo, de
+- **24:27.04** comunicação, de posicionamento de marca.
+- **24:29.16** Que que é um posicionamento autoral? é
+- **24:31.04** quando o posicionamento daquela
+- **24:32.60** determinada marca ou daquela determinada
+- **24:34.44** marca pessoal tem um conjunto de
+- **24:37.20** características
+- **24:39.96** do autor imprimidas ali. Na prática, se
+- **24:43.44** eu tenho um fundador de uma marca e esse
+- **24:45.24** fundador tem uma determinada
+- **24:46.44** personalidade, não faz sentido que a
+- **24:48.68** personalidade dessa marca não seja
+- **24:51.12** lastreada e tirada da personalidade do
+- **24:53.32** fundador, que ela seja criada de maneira
+- **24:55.44** autoral a partir da personalidade do
+- **24:57.64** fundador. Se o fundador tem um
+- **24:59.12** determinado repertório, não faz sentido
+- **25:01.44** que naquilo que a marca comunica esse
+- **25:03.88** repertório não seja utilizado. Se o
+- **25:06.40** fundador tem uma determinada identidade
+- **25:07.96** de expressão, mesma coisa. Então, a
+- **25:10.16** autoralidade ela é inclusive feita
+- **25:12.48** dessas três coisas:
+- **25:15.24** repertório,
+- **25:18.48** visão de mundo e identidade de
+- **25:21.12** expressão. São esses os três pilares da
+- **25:24.80** autoralidade. Repertório é tudo que você
+- **25:27.32** leu, tudo que você estudou, tudo que
+- **25:28.80** você cruzou ao longo da vida. Visão de
+- **25:31.16** mundo é a forma que você enxerga a
+- **25:33.40** realidade,
+- **25:35.16** é o fio condutor de todas as suas obras.
+- **25:38.40** E a identidade de expressão é o seu tor
+- **25:40.92** de voz, seu estilo, sua estética
+- **25:43.88** própria, sua personalidade, seus
+- **25:46.04** atributos de identidade, sua forma única
+- **25:48.16** de comunicação.
+- **25:50.80** Quando eu construo um posicionamento
+- **25:52.72** autoral, eu construo um posicionamento
+- **25:55.28** autoral quando essas três coisas estão
+- **25:59.40** alinhadas. Quando o meu repertório
+- **26:02.76** é comunicado de forma clara através da
+- **26:05.52** minha visão de mundo e traduzido em uma
+- **26:09.28** identidade de expressão única. Quando
+- **26:12.92** essas três coisas acontecem, há um
+- **26:14.80** posicionamento autoral, há uma
+- **26:16.36** comunicação autoral. Perfeito.
+- **26:21.36** E a gente pode aprofundar em cada uma
+- **26:22.84** dessas coisas, né? Então, como é que
+- **26:24.72** você desenvolve a autoralidade de forma
+- **26:27.20** concreta e de forma prática? Muito
+- **26:29.12** simples. Primeiro você enriquece o seu
+- **26:31.36** repertório,
+- **26:33.04** né? Você enriquece seu repertório. Você
+- **26:34.96** lê, estuda, assiste, frequenta lugares,
+- **26:37.76** vê gente, viaja,
+- **26:41.24** acumula conhecimentos variados sobre os
+- **26:45.20** mais variados assuntos
+- **26:47.40** e depois embala esses conhecimentos,
+- **26:50.04** articula esses conhecimentos, articula
+- **26:52.16** essas ideias. O mundo inteiro ele é
+- **26:54.40** feito de ideias. Todas as coisas que
+- **26:56.84** existem são ideias. Existe aqui na minha
+- **26:59.40** frente uma mesa que tá apoiando o
+- **27:01.64** computador no qual eu tô transmitindo
+- **27:03.20** essa live. E essa mesa antes de existir
+- **27:06.20** como mesa, como objeto, ela é a ideia de
+- **27:09.04** uma mesa e por isso existe a ideia de
+- **27:11.08** mesa na minha cabeça. Senão eu podia
+- **27:13.08** descrever isso de outra forma, como
+- **27:15.08** objeto apoiado em um tripé de tal forma.
+- **27:18.12** Só que veja, até a ideia de um objeto
+- **27:21.24** precisa ver a ideia de objeto. Isso é
+- **27:23.24** Platão, né? Então, quando você vai ler
+- **27:25.00** Platão e você vai entender sobre o mundo
+- **27:27.64** das ideias, sobre a perspectiva
+- **27:29.52** idealista da vida, você vai entender que
+- **27:31.28** todas as coisas do mundo, elas só têm
+- **27:34.12** significado para nós, elas só existem
+- **27:36.32** para nós, porque existe uma ideia da
+- **27:38.32** coisa na nossa cabeça, existe a banana
+- **27:40.68** objetiva que você vê na sua cozinha e
+- **27:43.00** existe a ideia de banana. Para você
+- **27:45.12** compreender que aquela coisa objetiva é
+- **27:47.16** uma banana, você precisa ter a ideia de
+- **27:49.56** banana na sua cabeça. Isso é
+- **27:51.40** naturalmente a embalagem da visão de
+- **27:53.64** mundo. Quer dizer, você pega o seu
+- **27:55.40** repertório, você não só tem um monte de
+- **27:57.36** conhecimentos acumulados e soltos dentro
+- **28:00.00** de uma grande biblioteca mental ou de um
+- **28:01.96** grande fichário da tua cabeça, você
+- **28:04.00** articula essas ideias dentro de uma
+- **28:05.92** visão de mundo,
+- **28:08.20** identificando padrão entre as coisas que
+- **28:10.12** você estuda, correlação entre as coisas
+- **28:12.56** que você estuda, formando hipóteses,
+- **28:15.00** confrontando, construindo uma forma
+- **28:16.76** única de enxergar o mundo que só você e
+- **28:19.88** os seus clientes vão poder entender.
+- **28:22.76** E justamente o que vai fazer com que as
+- **28:24.40** pessoas comprem de você é essa forma
+- **28:26.28** única de enxergar o mundo. Elas vão
+- **28:28.40** querer enxergar o mundo da sua forma,
+- **28:30.48** fazer parte desse seu universo e, por
+- **28:32.84** causa disso, comprar o seu produto. No
+- **28:35.24** fundo, o que as pessoas compram ao
+- **28:36.84** comprarem um produto, o que as pessoas
+- **28:38.56** compram ao seguirem uma marca, ao
+- **28:40.16** seguirem um líder, ao seguirem um
+- **28:41.40** determinado criador de conteúdo, essa
+- **28:43.64** visão única de mundo que é naturalmente
+- **28:45.76** uma articulação de um repertório.
+- **28:49.12** E aí, por fim, traduzir isso em uma
+- **28:51.08** identidade de expressão. Seu repertório
+- **28:53.04** e a sua visão de mundo são traduzidos em
+- **28:54.80** uma narrativa que se manifesta em três
+- **28:58.28** formas de expressão, a visual, a verbal
+- **29:01.12** e a comportamental. Quanto mais coerente
+- **29:03.48** e uníssona for essa dinâmica,
+- **29:07.64** menos esquecível você se torna. É mais
+- **29:10.20** fácil lembrar de você. E o grande game
+- **29:13.60** da nova economia é ser lembrado. A
+- **29:16.16** disputa da nova economia é uma disputa
+- **29:18.20** pela memória, é uma disputa pelo tempo
+- **29:20.56** de atenção, é uma disputa pelo foco das
+- **29:23.08** pessoas. Então, quanto mais coerente é o
+- **29:25.88** meu repertório com a minha visão de
+- **29:27.20** mundo e a minha identidade de expressão,
+- **29:29.04** no fundo o que que eu tô fazendo? Tô me
+- **29:30.36** tornando menos esquecível.
+- **29:33.24** Compreendem? E ao me tornar menos
+- **29:35.52** esquecível,
+- **29:37.76** eu me torno mais relevante.
+- **29:40.96** E ao me tornar mais relevante, eu vendo
+- **29:43.08** mais, me destaco mais, tenho acesso a
+- **29:44.84** mais pessoas, construo audiência,
+- **29:46.72** construo projetos e por aí vai.
+- **29:50.16** Beleza? Então, a autoralidade ela é
+- **29:52.52** feita dessas coisas: repertório, visão
+- **29:55.00** de mundo, identidade de expressão. Sem
+- **29:57.44** os três alinhados não há autoralidade.
+- **30:01.04** Sem os três alinhados não há
+- **30:02.80** autoralidade.
+- **30:04.92** Perfeito. Quando você só tem repertório,
+- **30:06.96** mas você não articula esse repertório
+- **30:08.60** com uma visão de mundo clara, o que
+- **30:10.32** acontece? Você é uma de uma
+- **30:11.48** biblioteca,
+- **30:13.48** você é um fichário ambulante, você não
+- **30:16.08** tem suas próprias ideias, você não chega
+- **30:18.04** nas suas próprias conclusões, você não
+- **30:19.68** tem uma forma única de enxergar o mundo.
+- **30:21.32** Você é um banco de informações. Nossa,
+- **30:23.12** ele tem muita informação. Mas deixa eu
+- **30:24.72** te perguntar um negócio. O Gemini, o
+- **30:26.16** chat EPT e o Claud também não tem muita
+- **30:28.04** informação. Então, o que que te
+- **30:29.40** diferencia de uma ferramenta de IA? Por
+- **30:31.64** que alguém deveria parar para te ouvir e
+- **30:33.36** não perguntar pro GPT? Essa é a
+- **30:34.96** pergunta.
+- **30:36.64** Porque o seu conteúdo tem valor? o valor
+- **30:38.72** do seu trabalho. Então, nesse sentido,
+- **30:41.12** ele tá na visão de mundo que você
+- **30:43.36** articula em volta daquele repertório, no
+- **30:46.00** quanto aquele repertório tá articulado
+- **30:47.56** em cima de uma forma única de enxergar o
+- **30:49.52** mundo que parte de uma interseção dos
+- **30:51.72** elementos daquele repertório que só
+- **30:53.48** poderia ter sido feita por você com base
+- **30:55.76** na sua biografia, na sua origem, na sua
+- **30:57.56** forma única de enxergar as coisas.
+- **31:01.40** Um artista, no fundo, o que que ele faz?
+- **31:03.08** Ele traduz a sua forma única de enxergar
+- **31:05.32** as coisas em palavra, em pintura, em
+- **31:07.32** poesia, em arte, em cinema. Isso faz com
+- **31:10.00** que a obra dele seja bela. A obra de um
+- **31:12.80** autor é bela na medida em que o autor
+- **31:15.48** imprime a sua subjetividade nessa obra.
+- **31:22.20** E essa obra passa a representar uma
+- **31:24.04** visão única de mundo que é comunicada ao
+- **31:28.28** seu público através de uma identidade de
+- **31:30.40** expressão,
+- **31:33.00** que é uma narrativa que se traduz depois
+- **31:35.24** no visual, no verbal e no
+- **31:37.08** comportamental.
+- **31:39.92** Vamos aprofundar.
+- **31:42.48** Aqui, por exemplo, a gente tem um ponto
+- **31:44.56** super interessante que é o repertório.
+- **31:47.52** Então, como é que eu faço para construir
+- **31:49.84** mais repertório, para aumentar o meu
+- **31:52.40** repertório, né? O que que aumenta de
+- **31:54.56** fato o meu repertório? Repertório, eu
+- **31:56.64** costumo dizer que ele funciona a partir
+- **31:59.04** do que a gente chama de tesão, né? Que
+- **32:01.00** que é o tesão? É o framework tesão, que
+- **32:03.04** a gente inclusive colocou nessa edição
+- **32:05.04** da revista. Eu acho que de fato ele é a
+- **32:07.24** ferramenta mais inteligente que você
+- **32:08.88** pode ter acesso na sua mão para
+- **32:10.84** construir repertório. O que que é o
+- **32:12.64** framework tesão, né? O framework tesão é
+- **32:15.16** justamente um T. Imagina que ele forma
+- **32:17.56** um T.
+- **32:19.44** Todo repertório de valor, ele sempre
+- **32:22.84** forma esse T,
+- **32:25.00** que é um T formado pela amplitude e pela
+- **32:27.80** profundidade,
+- **32:29.88** né?
+- **32:31.12** pela amplitude e pela profundidade.
+- **32:34.56** Então, por exemplo, né? Então, por
+- **32:36.60** exemplo, vamos lá.
+- **32:39.72** Eh, amplitude são os conhecimentos
+- **32:44.16** que você tem de forma geral. São
+- **32:47.04** assuntos e áreas diferentes que você
+- **32:49.04** conhece de forma geral. E profundidade é
+- **32:52.60** o núcleo central do seu conhecimento, da
+- **32:56.00** área que você domina. É natural que esse
+- **32:58.96** núcleo central ele seja a área
+- **33:01.68** específica do seu produto, ele seja a
+- **33:04.16** área específica da sua promessa, área
+- **33:06.40** específica da sua marca, do seu
+- **33:08.32** trabalho, daquilo que você objetivamente
+- **33:11.16** vende, daquilo que você objetivamente
+- **33:12.96** defende. Perfeito? Esse núcleo central é
+- **33:16.60** onde você vai ter profundidade,
+- **33:19.44** é o assunto que você vai eh trabalhar
+- **33:22.80** para compreender completamente em todas
+- **33:25.80** as camadas, em todos os detalhes.
+- **33:29.60** Isso por um lado. Enquanto a amplitude
+- **33:32.76** remete as áreas que você conhece de
+- **33:34.84** forma geral,
+- **33:36.88** mas por conhecer essas áreas de forma
+- **33:39.00** geral, você tem a capacidade de
+- **33:41.40** articular essas diferentes áreas a
+- **33:45.36** partir de uma visão única de mundo
+- **33:50.60** com o seu núcleo de profundidade.
+- **33:55.32** E aí você tem ideias autorais, aí o seu
+- **33:57.72** repertório ele passa a ter valor. Porque
+- **33:59.52** não é que eu sou um especialista em
+- **34:01.12** psicologia, eu posso ser um especialista
+- **34:03.48** em psicologia, mas eu sou um
+- **34:05.20** especialista em psicologia que também
+- **34:07.12** estuda dentro do meu repertório história
+- **34:09.00** da arte. E aí o meu conteúdo
+- **34:11.32** naturalmente se torna mais interessante
+- **34:13.08** porque eu começo a articular psicologia
+- **34:14.88** com história da arte.
+- **34:18.20** E por articular psicologia com história
+- **34:20.16** da arte, naturalmente o que acontece?
+- **34:21.88** Meu conteúdo fica diferente. Um monte de
+- **34:24.12** gente fala de psicologia, mas quem fala
+- **34:25.48** de psicologia a partir da ótica da
+- **34:27.12** história da arte?
+- **34:29.68** Quem fala de psicologia a partir da
+- **34:31.32** ótica da culinária?
+- **34:36.24** Entenderam? A lógica? Faz sentido?
+- **34:39.52** Então, o desenvolvimento do repertório
+- **34:41.64** autoral, ele passa por essas três
+- **34:43.56** coisas, por essas duas coisas, amplitude
+- **34:46.64** e a profundidade. Quanto mais amplo
+- **34:51.08** a parte de cima do T, mais assuntos
+- **34:54.20** diferentes você tem para articular. Eu
+- **34:57.08** recomendo que você comece a se
+- **34:58.56** aprofundando em três a cinco assuntos
+- **35:00.96** principais e um núcleo de profundidade.
+- **35:03.36** A ideia é que o núcleo de profundidade
+- **35:04.84** não mude nem se dissolva. ele se
+- **35:06.96** mantenha consistente mesmo ao longo do
+- **35:09.96** tempo, mas que você vá cada vez mais
+- **35:12.12** ampliando mais esse repertório, deixando
+- **35:15.96** a barra de cima do T mais aberta para
+- **35:19.20** que você consiga articular mais assuntos
+- **35:22.24** diferentes com as suas ideias e ter
+- **35:25.16** ideias cada vez mais claras, cada vez
+- **35:27.44** mais inovadoras, cada vez mais
+- **35:29.32** originais,
+- **35:31.60** porque as ideias originais nascem do
+- **35:33.00** cruzamento. né, de onde saem as melhores
+- **35:35.60** ideias, de onde saem as melhores
+- **35:36.80** insightes, de onde saem as melhores
+- **35:38.04** coisas. É justamente da síntese da da
+- **35:41.04** correlação e da combinação de assuntos
+- **35:43.80** diferentes, de áreas diferentes. Se eu
+- **35:46.32** tô falando, por exemplo, para você sobre
+- **35:49.04** medicina preventiva, né, ou sobre, sei
+- **35:52.16** lá, direito, né, direito.
+- **35:55.68** Falar sobre direito pode ser muito bom,
+- **35:58.12** assim como pode ser muito chato. E como
+- **36:00.76** é que eu posso fazer ser muito bom? Por
+- **36:02.56** exemplo, cara, eu posso falar de direito
+- **36:04.84** a partir do cinema
+- **36:07.64** e analisar filmes de temática de direito
+- **36:11.28** para ensinar conceitos de direito a
+- **36:13.36** partir de análise de filmes.
+- **36:16.32** percebe como isso seria um formato
+- **36:18.16** de conteúdo diferente que poderia
+- **36:20.36** diferenciar para nas redes
+- **36:22.36** sociais um advogado
+- **36:25.16** ou um professor de conhecimentos
+- **36:26.88** jurídicos simplesmente porque ele cruzou
+- **36:29.28** algo de amplitude de repertório com o
+- **36:31.92** núcleo de profundidade central, que
+- **36:33.68** nesse caso é a
+- **36:37.52** o direito, né? Então a gente tem aqui a
+- **36:39.92** barra horizontal, que é a parte de cima
+- **36:42.12** do T, que é a amplitude do seu
+- **36:44.72** repertório. Os três a cinco assuntos
+- **36:46.88** diferentes que você vai ter conhecimento
+- **36:48.48** amplo e geral, enquanto a ache vertical,
+- **36:50.92** a perna do T, é a linha de profundidade,
+- **36:53.36** um único assunto específico onde você
+- **36:55.56** será referência, idealmente ligado ao
+- **36:58.60** seu negócio. Quem só tem profundidade vê
+- **37:01.92** o mundo por uma lente só. Então, pessoas
+- **37:04.64** que só tm profundidade, que elas são
+- **37:06.72** especialistas em um assunto, mas não tem
+- **37:09.48** amplitude de repertório, são pessoas, no
+- **37:11.72** geral chatas, por mais que muito
+- **37:13.88** inteligentes, elas vão ter dificuldade
+- **37:16.56** de chamar atenção de formas diferentes,
+- **37:19.60** visto que elas são muito monotemáticas.
+- **37:21.88** Mas por outro lado, pessoas que só têm
+- **37:24.48** vastidão, mas não tem nenhum núcleo de
+- **37:26.92** profundidade, elas acabam sendo
+- **37:28.52** enciclopédias ambulantes, que sabem um
+- **37:31.24** monte de conhecimentos gerais, mas não
+- **37:33.72** conectam esses conhecimentos gerais para
+- **37:36.16** um objetivo específico, para resolver um
+- **37:38.44** problema específico, para levar um
+- **37:40.40** cliente a algo específico e por isso,
+- **37:42.36** naturalmente também não conseguem
+- **37:45.20** desenvolver um posicionamento autoral.
+- **37:47.48** Então, o eixo entre as duas coisas, a
+- **37:49.88** junção da parte de cima do T com a parte
+- **37:52.84** de baixo do T é o que de fato vai
+- **37:55.40** garantir que você tenha um repertório
+- **37:58.24** amplo e profundo ao mesmo tempo. Beleza?
+- **38:02.44** Isso é o primeiro aspecto da
+- **38:04.00** autoralidade, que é o aspecto do
+- **38:06.36** repertório. [roncando] Um segundo
+- **38:08.36** aspecto da autoralidade, nesse caso, é a
+- **38:11.04** visão de mundo, que é o que a gente vai
+- **38:12.80** aprofundar em seguida. Como é que eu
+- **38:14.92** aumento o repertório? Aqui na revista
+- **38:16.72** tem o exercício, né? Então, se você
+- **38:19.08** quiser construir o seu T para ampliar o
+- **38:22.48** seu próprio repertório, na revista
+- **38:24.52** número dois, aí pros assinantes, a gente
+- **38:26.92** tem aqui
+- **38:28.68** o exercício, né, de como você audita, de
+- **38:30.92** como você defina, define cada um dos
+- **38:33.32** temas e de como você eh cria rotinas
+- **38:36.64** dentro do seu dia a dia que possibilitem
+- **38:38.64** que você aprofunde nesse repertório e
+- **38:41.12** tenha cada vez mais domínio dele. Por
+- **38:43.68** outro lado, aqui também a gente tem a
+- **38:45.28** visão de mundo. A visão de mundo, ela é
+- **38:47.40** o segundo passo da autoralidade. Que que
+- **38:49.80** é a visão de mundo, né? É a lente pela
+- **38:51.92** qual você interpreta as coisas.
+- **38:54.80** Como eu disse, o repertório ele é uma
+- **38:57.24** matériapra,
+- **38:59.48** ele faz da sua mente uma biblioteca,
+- **39:02.40** mas é a visão única de mundo que vai
+- **39:04.56** articular esses conceitos entre si
+- **39:08.84** dentro desse determinado cercadinho e
+- **39:11.68** que vai definir como esses elementos do
+- **39:14.16** seu repertório viram produtos,
+- **39:16.64** conteúdos, conceitos, campanhas e por aí
+- **39:19.64** vai.
+- **39:23.16** Ah, nossa, tô bcejando presente hoje,
+- **39:25.80** né?
+- **39:30.40** Então aqui, qual é a coisa, né? Que que
+- **39:33.32** é visão de mundo? Visão de mundo é
+- **39:35.80** simples, tá? Como é que você clareia e
+- **39:37.88** sabe qual a sua visão de mundo? Visão de
+- **39:39.56** mundo é simples. Você precisa de algumas
+- **39:41.80** coisas. A primeira coisa é você entender
+- **39:44.20** que a construção de um repertório, ela é
+- **39:46.32** um processo que nunca termina. É um
+- **39:48.04** estilo de vida de anos. E a mesma coisa
+- **39:50.56** acontece com a sua visão de mundo.
+- **39:52.40** Então, visão de mundo é o seguinte:
+- **39:54.52** sempre há um causador,
+- **39:57.76** sempre há um eixo e sempre há uma tese.
+- **40:01.76** Dá uma olhada nesse framework aqui. O
+- **40:04.64** causador pode ser um gatilho do mundo ou
+- **40:07.52** uma peça do seu próprio repertório que
+- **40:10.40** vão ser interpretados a partir das suas
+- **40:13.16** convicções inegociáveis, do seu conjunto
+- **40:16.40** de valores. E a partir da ótica e da
+- **40:20.28** interpretação tanto dos gatilhos do
+- **40:22.52** mundo quanto dos elementos do seu
+- **40:24.28** repertório, por esse eixo de convicção,
+- **40:27.24** você consegue então formular uma tese
+- **40:29.68** que é um conteúdo, que é um
+- **40:31.16** posicionamento, que é uma determinada
+- **40:33.16** ideia.
+- **40:34.68** Então, uma ideia autoral, ela não nasce
+- **40:36.56** do nada, ela tem um causador. Pode ser
+- **40:39.08** um gatilho do mundo, que é o quê? uma
+- **40:41.04** notícia, uma tendência, um novo desafio,
+- **40:44.64** um novo problema do seu público,
+- **40:47.52** né, ou de dentro do seu próprio
+- **40:50.08** repertório,
+- **40:51.72** algum conteúdo do seu repertório que
+- **40:53.52** você quer articular, que você revisa
+- **40:55.48** para fazer essa articulação. Só que o
+- **40:57.92** que transforma esse gatilho em uma ideia
+- **41:00.12** concreta são as suas convicções, seus
+- **41:03.12** valores, seu sistema de valores, que no
+- **41:05.36** fundo é a lente pela qual você
+- **41:07.24** interpreta e enxerga o mundo. você
+- **41:09.76** interpreta e enxerga o mundo por uma
+- **41:11.72** determinada lente de valores, um
+- **41:13.48** determinado conjunto de valores. E é a
+- **41:16.60** partir desse determinado conjunto de
+- **41:18.48** valores que você consegue pegar as
+- **41:20.52** ideias do seu repertório e articular em
+- **41:23.16** ideias únicas. Vou te dar um exemplo,
+- **41:24.84** né? Eh, eu vejo
+- **41:28.52** que tá acontecendo no Oriente Médio, uma
+- **41:31.28** guerra, né?
+- **41:33.92** Algumas pessoas vão defender que o
+- **41:36.68** Ramais é um grupo terrorista que tem que
+- **41:38.84** ser exterminado por Israel. E o que
+- **41:41.00** Israel tá fazendo na Palestina é
+- **41:43.36** libertar a Palestina do Ramais. Outras
+- **41:46.04** pessoas vão defender que não, que Israel
+- **41:48.52** tá oprimindo a Palestina e que
+- **41:51.68** naturalmente o Ramais é uma forma de
+- **41:55.20** defesa daquele povo da do domínio do
+- **41:58.72** imperialismo de Israel. Não é esse o
+- **42:00.84** tema da live? Então não vou entrar no
+- **42:02.56** mérito dessa discussão específica agora,
+- **42:05.12** mas se você parar para pensar, isso é um
+- **42:07.36** gatilho do mundo.
+- **42:10.16** E aí você vai abrir a internet sobre
+- **42:11.76** esse tema, vai lá na internet e joga lá
+- **42:13.64** na tua barra de pesquisa Israel, você
+- **42:16.28** vai ver um negócio muito interessante.
+- **42:18.32** Tem um monte de gente falando eh
+- **42:21.92** sobre isso e um monte de gente dando
+- **42:23.96** opinião sobre isso e opiniões diferentes
+- **42:25.88** sobre isso, ou seja, posições ocupando
+- **42:28.44** posições diferentes no mercado e
+- **42:31.20** posições diferentes dentro do debate
+- **42:33.80** público sobre esse determinado assunto.
+- **42:36.84** E cada uma dessas pessoas, se você olhar
+- **42:39.04** o que que faz elas terem uma opinião ou
+- **42:42.04** outra, o que que faz elas terem uma
+- **42:43.72** percepção ou outra? o eixo de
+- **42:46.28** convicções, o conjunto de valores a
+- **42:49.32** partir do qual
+- **42:52.16** elas interpretam aquele gatilho do
+- **42:54.04** mundo, assim como acontece com os seus
+- **42:56.72** conhecimentos. Você tem um determinado
+- **42:59.04** conjunto de conhecimentos dentro da sua
+- **43:01.20** própria cabeça e você vai articular
+- **43:03.72** esses conhecimentos para formar teses,
+- **43:06.04** né? Então você conhece um pouco de
+- **43:09.72** economia, você lê um pouco de Marx, você
+- **43:12.12** lê um pouco de Mes, por exemplo, né? E
+- **43:14.88** aí, vamos lá. Se você lê um pouco de
+- **43:16.96** Marx, se você lê um pouco de M, aí você
+- **43:18.64** vê que os dois eles estão partindo de
+- **43:20.48** premissas, eixos de valores diferentes.
+- **43:23.20** Então, a tua percepção, as suas opiniões
+- **43:25.68** e a sua posição sobre economia vão
+- **43:28.52** depender desse eixo moral.
+- **43:33.16** Imagina, sei lá, um médico que além da
+- **43:35.44** medicina ele sempre se interessou por
+- **43:37.40** urbanismo
+- **43:39.12** e sobre como o desenho das cidades molda
+- **43:41.92** a vida das pessoas.
+- **43:44.16** Esse repertório formou nele uma
+- **43:46.20** convicção raiz. A saúde, antes de tudo,
+- **43:48.96** é um problema de ambiente, não de força
+- **43:50.96** de vontade. Então, se esse médico ele
+- **43:53.96** tem essa convicção de que a saúde pode
+- **43:57.40** ser uma questão de ambiente,
+- **44:00.88** olha que interessante o que acontece.
+- **44:04.28** Ele pode então criar um formato de
+- **44:06.16** conteúdo,
+- **44:08.80** né? Ele pode então criar um formato de
+- **44:10.76** conteúdo.
+- **44:12.88** E aí sai na semana seguinte uma notícia.
+- **44:15.04** A obesidade bateu recorde no país e as
+- **44:17.08** manchetes, como sempre culpam a falta de
+- **44:19.00** disciplina das pessoas. Todo método vai
+- **44:22.36** dizer o quê? Coma menos. Todo médico,
+- **44:25.76** né?
+- **44:27.28** mexa-se mais, faça tal protocolo de
+- **44:29.76** tratamento.
+- **44:31.52** Mas esse médico específico, ele vai lá e
+- **44:33.64** cruza essa notícia de que a obesidade tá
+- **44:36.36** aumentando em todo o país
+- **44:40.28** com o seu repertório
+- **44:44.20** e a sua convicção
+- **44:46.52** que por ele estudar
+- **44:48.88** arquitetura e urbanismo, mobilidade
+- **44:50.76** urbana, ele sabe que há ali uma questão
+- **44:52.88** de ambiente.
+- **44:55.68** Então ele pode criar um formato de
+- **44:57.48** conteúdo em carrossel.
+- **45:01.24** explicando como cada tipo de cidade
+- **45:04.92** influencia diretamente na saúde física e
+- **45:07.48** emocional.
+- **45:09.64** ideia de conteúdo.
+- **45:12.56** Imagina um médico começa a fazer um
+- **45:14.80** conteúdo mostrando por São Paulo, porque
+- **45:17.00** morar em tal bairro de São Paulo é mais
+- **45:18.68** saudável do que morar em tal bairro de
+- **45:20.28** São Paulo? Rio de Janeiro ou São Paulo.
+- **45:23.96** Apartamento de qual tipo? Com janela ou
+- **45:25.96** sem janela? ele começa a falar de
+- **45:27.80** arquitetura a partir da ótica da
+- **45:30.60** medicina
+- **45:32.20** e do emagrecimento.
+- **45:36.76** percebe que seria muito simples um
+- **45:39.72** médico
+- **45:41.24** de emagrecimento, que a gente sabe que
+- **45:42.64** existem 1 milhão de médicos de
+- **45:43.88** emagrecimento no Brasil, se destacar
+- **45:47.40** se ele consegue articular esse
+- **45:50.88** repertório a partir de uma determinada
+- **45:53.52** convicção, formulando então uma tese.
+- **45:57.36** Tem lógica, gente. Escreve aí. Vocês
+- **45:59.60** estão entendendo?
+- **46:01.96** Isso faria esse médico ter um conteúdo
+- **46:03.88** autoral.
+- **46:05.72** Isso faria esse médico ter uma
+- **46:06.92** comunicação mais autoral,
+- **46:09.28** ele teria um formato autoral de conteúdo
+- **46:13.16** que automaticamente o diferenciaria da
+- **46:15.16** grande maioria dos médicos.
+- **46:20.32** Por quê? Porque ele cruzou
+- **46:22.84** o assunto principal dele. Lembra lá no
+- **46:25.76** no tesão? ele cruzou o assunto principal
+- **46:28.52** dele,
+- **46:31.32** que é medicina,
+- **46:33.56** com um dos assuntos da amplitude de
+- **46:36.60** repertório, que nesse caso é arquitetura
+- **46:38.32** e urbanismo, e formulou uma convicção.
+- **46:44.52** Qual convicção?
+- **46:46.48** formulou a convicção de que saúde é um
+- **46:49.72** problema de ambiente.
+- **46:51.72** Se saúde é um problema de ambiente e a
+- **46:54.80** obesidade no Brasil tá subindo e surge a
+- **46:57.36** notícia de que a obesidade no Brasil tá
+- **46:59.32** subindo, então ele pode criar um formato
+- **47:02.56** de conteúdo falando sobre como cada tipo
+- **47:05.08** de cidade influencia diretamente o
+- **47:07.64** emagrecimento.
+- **47:15.28** Percebe?
+- **47:18.16** E aí, como é que eu faço para ter
+- **47:19.20** clareza de quais são essas convicções?
+- **47:23.40** É você pensar assim, cara, convicções
+- **47:25.16** elas são nada mais do que bandeiras, né?
+- **47:28.44** Do que coisas que você defende. E você
+- **47:31.04** não precisa inventar nenhuma delas. Você
+- **47:33.04** precisa extrair de vocês quais são as
+- **47:35.32** bandeiras que você já defende, quais são
+- **47:37.56** as convicções inegociáveis e
+- **47:39.92** irrevogáveis da sua comunicação. E aí
+- **47:42.44** tem um exercício aqui pro pessoal que
+- **47:44.60** for assinante da Ether fazer, que é
+- **47:46.36** listar suas opiniões mais fortes. Então,
+- **47:49.16** sei lá, imagina uma mesa cheia de outros
+- **47:51.92** empreendedores e profissionais como você
+- **47:55.84** da sua área e se pergunta quais opiniões
+- **47:59.24** vão contra o senso comum e geram
+- **48:01.24** discordância em grande parte da mesa.
+- **48:03.12** Beleza, você lista
+- **48:05.40** e aí vocês podem usar esse templatezinho
+- **48:07.32** se vocês quiserem. Aqui, ó, todo mundo
+- **48:09.04** acredita que, mas eu
+- **48:12.12** Todo mundo no meu trabalho acredita que,
+- **48:13.60** mas eu acho que a maioria faz a, mas eu
+- **48:15.76** faço B. Dizem que é preciso A, mas na
+- **48:18.44** verdade B. A supervalorizado e B é
+- **48:21.92** subestimado. As pessoas acham que o meu
+- **48:24.16** trabalho é sobre B, mas no fundo é sobre
+- **48:26.04** C,
+- **48:27.64** né?
+- **48:30.56** Percebe?
+- **48:33.08** E aí depois de você escrever cada uma
+- **48:35.32** dessas ideias, você limpa elas como um
+- **48:38.12** discurso.
+- **48:39.92** Deixa de dizer: "Eu acho que as pessoas
+- **48:41.88** estão focadas demais na coisa errada e
+- **48:44.96** troca para focar nisso é uma perda de
+- **48:47.04** tempo." Simplifica a comunicação.
+- **48:48.92** Pronto, você tem teses claras.
+- **48:52.16** E aí, que que você vai fazer? Você vai
+- **48:53.52** observar todas essas convicções que você
+- **48:56.00** anotou e encontrar um eixo entre elas.
+- **48:59.20** quer dizer, uma coerência entre elas.
+- **49:01.92** Qual é o eixo central que todas essas
+- **49:06.12** coisas dizem juntas? O eixo central que
+- **49:09.28** todas as suas opiniões dizem juntas é a
+- **49:11.72** sua visão de mundo. Sua visão de mundo
+- **49:14.12** nada mais é do que essa intersecção, do
+- **49:16.28** que esse eixo central do que você
+- **49:19.36** acredita.
+- **49:23.76** Eu encontro esse eixo
+- **49:26.52** e vou evoluindo essa lista. ao longo do
+- **49:29.40** tempo, vou aumentando o número de
+- **49:31.72** convicções e formulando teses em cima
+- **49:34.68** dessas convicções.
+- **49:39.40** Percebe?
+- **49:42.72** Porque aí fica fácil construir
+- **49:46.44** uma
+- **49:48.40** identidade de expressão autoral,
+- **49:51.32** porque a sua identidade de expressão
+- **49:53.16** autoral, no fundo, vai precisar ser o
+- **49:54.68** quê? vai precisar ser justamente essa
+- **49:57.16** narrativa, quer dizer, essa visão de
+- **49:59.28** mundo que nasce do seu repertório,
+- **50:02.24** articulada em uma história
+- **50:05.44** e traduzida de forma visual, verbal e
+- **50:08.56** comportamental.
+- **50:10.88** Aí você cria uma identidade de expressão
+- **50:12.48** autoral. Isso tudo que vocês estão vendo
+- **50:14.28** na tela aqui é a revista éter sobre esse
+- **50:16.44** tema, tá? A gente tem uma edição da
+- **50:18.04** Ether que é só sobre autoralidade. Tudo
+- **50:20.64** sobre autoralidade você encontra nessa
+- **50:22.16** edição da éter.
+- **50:24.04** inclusive os exercícios, porque a as as
+- **50:27.76** revistas da éter elas servem para serem
+- **50:30.08** ferramentas de trabalho, para você
+- **50:32.28** utilizar essas ferramentas, para você
+- **50:34.56** aplicar na prática do dia a dia. Então,
+- **50:37.24** cada um dos conceitos que a gente traz
+- **50:40.20** nas edições tem método, tem processo,
+- **50:44.20** tem passo a passo para você executar,
+- **50:46.68** não como um passo a passo engessado,
+- **50:49.12** onde você tem um único caminho a seguir,
+- **50:51.04** porque eu não acredito nisso, mas
+- **50:53.40** princípios fundamentais e exercícios
+- **50:55.84** concretos para você pensar melhor,
+- **50:58.44** desenvolver melhor suas próprias ideias
+- **51:01.00** e ter capacidade de transformá-las,
+- **51:02.80** então, em uma identidade de expressão
+- **51:05.36** autoral.
+- **51:07.72** que é naturalmente você ser capaz de
+- **51:10.16** traduzir
+- **51:12.28** sua visão de mundo, esse seu eixo moral
+- **51:15.32** e as suas convicções
+- **51:17.96** em uma narrativa
+- **51:21.20** e traduzir essa narrativa
+- **51:24.24** em verbal, em visual e em
+- **51:26.12** comportamental.
+- **51:31.28** Entenderam?
+- **51:36.92** Então, uma identidade de expressão
+- **51:38.64** realmente autoral acontece quando a
+- **51:40.80** visão de mundo é transformada numa
+- **51:42.40** narrativa. E essa narrativa se comunica
+- **51:45.08** por três canais: visual, verbal e
+- **51:47.84** comportamental. Então, recapitulando
+- **51:50.04** aqui, Davi, como construir um
+- **51:51.52** posicionamento mais autoral? Muito
+- **51:53.36** simples. Eu preciso primeiro ampliar e
+- **51:57.36** aprofundar meu repertório.
+- **51:59.88** No cruzamento do meu repertório, eu vou
+- **52:01.92** encontrar o quê? Eu vou encontrar minha
+- **52:03.32** visão de mundo. Essa visão de mundo vai
+- **52:05.68** ser o eixo pelo qual eu articulo o meu
+- **52:08.52** repertório para falar de assuntos
+- **52:10.80** concretos da realidade. E a identidade
+- **52:13.28** de expressão é o como, é como eu
+- **52:16.96** articulo essas ideias de forma verbal,
+- **52:20.00** visual e comportamental para traduzir,
+- **52:23.00** transmitir, clarificar essa visão de
+- **52:25.28** mundo para quem observa. E aí sim entra
+- **52:29.16** a autenticidade pro pessoal que que
+- **52:31.36** perguntou no começo, né? A identidade de
+- **52:33.92** expressão deve ser autêntica
+- **52:36.84** sempre. Always. A identidade de
+- **52:40.44** expressão precisa ser autêntica.
+- **52:46.04** Então a autenticidade em alguma camada
+- **52:47.92** tá dentro da ideia de autoralidade.
+- **52:55.48** Percebe?
+- **52:58.08** Leonardo 20 é um exemplo em todos os
+- **53:00.20** pontos aqui. Penso que repertório em
+- **53:02.32** áreas diferentes também se
+- **53:03.48** retroalimentam. Um afia os outros mesmo
+- **53:05.72** que conscientemente. Exatamente,
+- **53:07.72** seguinte. Exatamente. Exatamente. E por
+- **53:10.24** isso que é importante est sempre
+- **53:11.92** aumentando a amplitude do próprio
+- **53:13.60** repertório, porque é ampliando o seu
+- **53:16.44** próprio repertório que você vai ter mais
+- **53:18.32** base criativa,
+- **53:20.44** mais elementos para você criar por cima
+- **53:23.08** deles,
+- **53:28.44** sacou?
+- **53:32.72** Amanhã
+- **53:34.60** nós vamos aprofundar mais detalhadamente
+- **53:37.84** nesse assunto
+- **53:39.76** e a gente vai entrar em cada um dos
+- **53:41.88** exercícios. Então, hoje foi uma rápida
+- **53:44.20** introdução.
+- **53:45.92** Tô precisando nessa, nesse dia de ontem,
+- **53:48.80** no dia de hoje, fazer as lives mais
+- **53:50.68** curtas aqui por conta de uma grande
+- **53:52.32** bateria de reuniões. Mas eu quero deixar
+- **53:55.04** essa pulga atrás da orelha de vocês.
+- **53:57.20** Então, vocês entenderam o que é
+- **53:58.44** autoralidade, que é a marca pessoal que
+- **54:00.88** um criador imprime sobre a sua criação.
+- **54:04.08** Você entendeu que a autoralidade é
+- **54:05.60** diferente de autenticidade, que a
+- **54:07.76** autenticidade ela é parte da
+- **54:09.76** autoralidade, mas que ela não é
+- **54:11.40** metodológica como a autoralidade é.
+- **54:14.16** Então, a autoralidade é uma ferramenta
+- **54:15.80** muito mais metodológica para você se
+- **54:17.96** destacar e que a autoralidade é feita de
+- **54:20.44** repertório, visão de mundo, identidade
+- **54:22.52** de expressão, sendo o repertório
+- **54:24.48** construído a partir desse framework ter
+- **54:27.56** amplitude e profundidade, sendo visão de
+- **54:30.60** mundo, você puxar gatilhos do mundo e do
+- **54:33.72** seu repertório, interpretá-los a partir
+- **54:36.84** das suas convicções e formular teses,
+- **54:39.24** ideias, bandeiras. E essas bandeiras vão
+- **54:42.76** ser comunicadas através de uma
+- **54:45.76** identidade única de expressão, essa sim
+- **54:48.16** autêntica. Se eu tenho repertório, se eu
+- **54:51.88** tenho identidade de expressão e se eu
+- **54:53.84** tenho visão de mundo e minhas obras, meu
+- **54:56.88** conteúdo, meus produtos, minha marca
+- **54:59.60** representam esse repertório, essa visão
+- **55:02.20** de mundo e essa identidade de expressão,
+- **55:04.68** é extremamente natural que isso dê muito
+- **55:07.88** certo e que fique fácil você se
+- **55:10.68** destacar, chamar mais atenção que a
+- **55:12.72** maioria das pessoas e ter uma marca que
+- **55:14.88** de fato se destaca no meio da
+- **55:16.48** superficialidade. Se você tem interesse
+- **55:18.72** em ter acesso a esse conteúdo na íntegra
+- **55:21.00** e no conteúdo que eu mostro em todas as
+- **55:22.84** lives, é só você clicar no primeiro link
+- **55:25.64** da descrição ou ler o QR code aqui para
+- **55:28.36** preencher o formulário e assinar é. No
+- **55:30.92** segundo link da descrição tem a primeira
+- **55:33.44** edição da Ether 100% gratuita para você
+- **55:36.64** acessar. E amanhã no mesmo bate horário,
+- **55:39.56** no mesmo bate canal ao meioia e 12,
+- **55:42.48** amanhã no meio e 12 em ponto nós estamos
+- **55:45.16** aqui novamente ao vivo. Fechou meu povo.
+- **55:53.92** É nós. Amanhã meioia:1 estamos aqui ao
+- **55:57.48** vivo de novo e a gente vai aprofundar na
+- **55:58.92** parte prática. Eu vou explicar exercício
+- **56:00.88** por exercício para vocês, para vocês
+- **56:03.60** fazerem esses exercícios e saírem das
+- **56:06.60** minhas lives diárias com uma comunicação
+- **56:08.92** muito mais autoral. Um beijo para vocês,
+- **56:12.44** grande gratidão. Amanhã meio e 12 aqui
+- **56:15.16** ao vivo de novo, hein, essa live
+- **56:17.84** conhecimento sensacional. Vocês estão
+- **56:19.40** gostando, gente? Que bom que vocês estão
+- **56:20.80** gostando. Faz o seguinte, deixa o like e
+- **56:23.04** deixa também um comentário na live salva
+- **56:25.16** e assiste as lives anteriores que
+- **56:27.24** ficaram para trás pra gente estar aqui
+- **56:29.56** na mesma continuidade e ter essa aulinha
+- **56:31.92** maravilhosa todo dia meio e1. Beijo para
+- **56:34.00** vocês. Até amanhã, meu povo.
+<!-- TRANSCRIPT-END -->

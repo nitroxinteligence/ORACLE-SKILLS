@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-bmmzF3maW0c",
+  "video_id": "bmmzF3maW0c",
+  "url": "https://www.youtube.com/watch?v=bmmzF3maW0c",
+  "title": "Dúvidas dos Snappers: O que Toda Copy Precisa Ter",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 34,
+  "priority": 41,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160506",
+  "caption_files": [
+    "bmmzF3maW0c.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:30Z",
+  "platform": "YouTube",
+  "caption_sha256": "9e2245a1d2bc942f869e160a403941a9e9404254454d28c2e71b322dfb6e78c9",
+  "transcript_word_count": 111,
+  "raw_path": "brutos/fontes/yt-bmmzf3maw0c.md",
+  "treated_path": "tratados/fontes/yt-bmmzf3maw0c.md",
+  "metadata_path": "brutos/metadados/yt-bmmzf3maw0c.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

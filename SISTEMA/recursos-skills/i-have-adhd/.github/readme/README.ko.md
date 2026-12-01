@@ -60,7 +60,7 @@
 
 ## 규칙
 
-10가지 규칙. 전문은 [SKILL.md](../../skills/i-have-adhd/SKILL.md)에 있습니다.
+10가지 규칙. 전문은 [SKILL.md](../../skills/i-have-adhd/UPSTREAM-SKILL.md)에 있습니다.
 
 1. 다음 행동부터 말하기.
 2. 다단계 작업은 번호로.

@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-aVpt7WGNn_8",
+  "video_id": "aVpt7WGNn_8",
+  "url": "https://www.youtube.com/watch?v=aVpt7WGNn_8",
+  "title": "Marketing Digital 4: Produtos Perpétuos Que Vendem",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 210,
+  "priority": 47,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160503",
+  "caption_files": [
+    "aVpt7WGNn_8.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:35Z",
+  "platform": "YouTube",
+  "caption_sha256": "9a96cc04aa81ed672b326af9439485ba942a5ee8ea2f3637770b5e12053eb8b9",
+  "transcript_word_count": 573,
+  "raw_path": "brutos/fontes/yt-avpt7wgnn-8.md",
+  "treated_path": "tratados/fontes/yt-avpt7wgnn-8.md",
+  "metadata_path": "brutos/metadados/yt-avpt7wgnn-8.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

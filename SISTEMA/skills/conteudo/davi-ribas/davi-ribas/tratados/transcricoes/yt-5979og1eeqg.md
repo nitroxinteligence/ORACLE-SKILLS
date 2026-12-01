@@ -1,0 +1,782 @@
+---
+id: "dr-tratados-transcricoes-yt-5979og1eeqg"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_local_asr/5979Og1EEqg.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=5979Og1EEqg"
+source_path: "brutos/davi/youtube_local_asr/5979Og1EEqg.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "e14cbfb43c897bb054e1cadf9df71f4372e2fc10da01f06da454e6dc4abd92b5"
+trust_status: "unreviewed"
+source_id: "yt:5979Og1EEqg"
+source_date: "2025-02-18"
+capture_method: "local_mlx_whisper_small"
+search_status: "indexed_with_caveats"
+duration_seconds: 2805
+quality_flags: ["repeated_consecutive_segments_excluded_from_search", "repetitive_asr_segment_excluded_from_search", "repetitive_asr_suffix_excluded_from_search"]
+normalization_changes: ["consecutive_asr_repeat_removed", "dominant_repeated_token_segment_removed", "obvious_asr_loop_suffix_removed"]
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Análise de Negócio | Hora Idealista #45
+
+Fonte: [Análise de Negócio | Hora Idealista #45](https://www.youtube.com/watch?v=5979Og1EEqg). Publicação: 2025-02-18. Método: local_mlx_whisper_small. Estado de busca: indexed_with_caveats.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_local_asr/5979Og1EEqg.json`)
+
+Ressalvas automáticas/editoriais: repeated_consecutive_segments_excluded_from_search, repetitive_asr_segment_excluded_from_search, repetitive_asr_suffix_excluded_from_search.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.00** E aí, minha gente, como é que vocês estão?
+- **00:04.88** Sejam bem-vindos a mais uma live, obviamente ao vivo, obviamente diária,
+- **00:10.44** aqui neste nosso Instagram, aqui neste nosso YouTube.
+- **00:16.08** Olha a idealista, mais uma segunda-feira, mais uma análise de negócio.
+- **00:20.08** Vocês estão bem? Diz aí pra mim.
+- **00:22.28** Vocês estão bem? Acima do excelente, acima do excelente, eu tinha um copywriter que
+- **00:31.12** trabalhava comigo, não deu Elvis, o pai dele deu, deu não deu Elvis por algum tipo
+- **00:37.24** zóbis, né? Por conta do Elvis Presley, e aí ele, ele falava, a gente perguntava, Elvis,
+- **00:42.76** como é que tá? Ele fala, acima do excelente, tu dá acima do excelente, eu adorei, tanto
+- **00:48.28** que eu peguei esse acima do excelente pra mim, a pessoa perguntava, eu não sei, tá,
+- **00:52.08** Acima do excelente, não é nem excelente, é acima do excelente.
+- **00:59.58** Hernão Mucano, gente fino, cachacinho, casado.
+- **01:04.08** Casou, cara era bom.
+- **01:06.58** Foi meu primeiro...
+- **01:08.58** Primeiro copyrighter, cara, porque foi meu sóso no tempo, era massa.
+- **01:13.08** E aí, meu povo, temos agora análise de negócio de toda segunda-feira saudável e querida do
+- **01:23.30** nosso coração.
+- **01:24.78** Nosso objetivo aqui hoje é um só, cara, a gente vai olhar o conteúdo de um cara maneiro,
+- **01:30.18** de um cara incrível, de um cara bom, de direcso responso, esse senhor Pedro Andrade mandou
+- **01:35.14** aqui pra gente pra ser analisado, pra entender o conteúdo dele e pra entender...
+- **01:41.26** Você conhece, não conhece?
+- **01:42.88** Ó, foi que foi arremetido.
+- **01:44.38** Então, Luiz, conhece.
+- **01:45.88** Bravo! A gente vai analisar o Pedrão hoje, mano.
+- **01:48.58** Massa, Luiz.
+- **01:49.72** A gente vai analisar o Pedrão aqui hoje, olhar o conteúdo dele,
+- **01:52.98** olhar o que ele está construindo para tirar os gestores de tráfego do operacional,
+- **01:56.76** nosso marco da metade dele, inclusive.
+- **01:59.76** É, nosso marketing está na metade dele, Luiz falou.
+- **02:02.58** Pedrão é brabo, a gente vai analisar o conteúdo dele aqui hoje.
+- **02:05.66** Vocês estão bem, gente?
+- **02:06.78** Segundinha, feira daquela tremula, laizinha, de gado, de meio dia, de todo dia.
+- **02:14.28** Tudo bem galera, no Instagram, tudo bem galera do YouTube, vamos embora.
+- **02:18.48** Deixa eu puxar aqui a nossa porta.
+- **02:22.08** Sr. Pedro Andrade.
+- **02:27.28** Vamos embora.
+- **02:28.28** Tá aqui todas as coisas dele, né, Cris?
+- **02:30.28** O que?
+- **02:31.28** Então é nóis, então vamos compartilhar até ela.
+- **02:33.68** O nosso querido Pedro Andrade é esse cara aqui, ó.
+- **02:40.68** Opa, cadê?
+- **02:42.68** Sai da frente.
+- **02:44.68** Ótimo.
+- **02:45.68** Estamos falando desse cara aqui, ó.
+- **02:47.68** Cara incrível, Pedro Andrade.
+- **02:49.68** Vamos dar uma olhada no conteúdo dele, no que falta para ele conseguir criar um maior
+- **02:54.68** movimento de direto responso deste país.
+- **02:57.68** Vamos dar uma olhada aqui.
+- **02:59.68** libertando os gestores de tráfego da prestação de serviço
+- **03:03.26** através do Direct Response desde 2022.
+- **03:08.68** Tem aqui um YouTubezinho, né?
+- **03:13.76** Afiliado na gringa, pare de ser escravo da prestação de serviço.
+- **03:20.16** Então, aqui é a página de captura dele.
+- **03:23.56** Vamos dar uma olhada no conteúdo.
+- **03:25.36** Ah, ó, podcast UVTour, meu do nosso querido amigo João Campos.
+- **03:29.06** Beijo pra você, olha que que é bonito!
+- **03:32.06** Manda um beijo pro João Campos!
+- **03:34.06** João Campos, adoro você, meu irmão!
+- **03:36.06** Tamo junto, cara!
+- **03:37.06** Meu brother aqui, lhe paga!
+- **03:41.06** Vamos dar uma olhada.
+- **03:42.06** O Pedro disse pra gente que ele quer criar um movimento
+- **03:45.06** fácil de ser identificado.
+- **03:48.06** Criar um movimento fácil de ser identificado e forte.
+- **03:52.06** Então vamos entender se ele tá no caminho certo pra isso.
+- **03:55.06** Por cento das ofertas hoje em dia, não há nem um dia que tá um dia que tá.
+- **03:58.06** Ah, é?
+- **03:59.06** É.
+- **04:00.06** Pedro Idrade, um dos maiores gestores de tráfego para direct o exposto do mercado.
+- **04:04.36** Ele já administrou mais de 35 milhões de reais em anúncios.
+- **04:08.06** E criou a maior comunidade de tráfego direto focado em Facebook e L.
+- **04:12.06** Antes de você descartar, que é a sua fereta, realmente, não tem nada vertical.
+- **04:16.06** Você precisa fazer um teste que eu chamo de teste de...
+- **04:18.06** Caramba, eu estou entregando todo o ouro aqui.
+- **04:20.06** Entrega, mano. Abra a boca, mano.
+- **04:22.06** Olha aí, você está falando de...
+- **04:23.06** Tá na boca, mano.
+- **04:24.06** Massa, podcastzinho do VTARV.
+- **04:28.06** com o veio antitocô de que é de do Detâmbio, como é que era o conteúdo do vídeo?
+- **04:30.66** Consegou dar a operação sozinho, buscar o que o faturamento considerável?
+- **04:33.40** Fabião, não segue fácil.
+- **04:35.90** A operação que hoje o grupo já está com sete dias de faturamento,
+- **04:39.60** sou eu, o editor Júnior e o editor de vídeo, tá?
+- **04:42.90** Mas por muito tempo eu fui só o logo.
+- **04:46.60** Abrir uma oportunidade, a primeira coisa que você tem que fazer é se emigrar de um mercado.
+- **04:51.10** Foque no mercado de uma esposta direta,
+- **04:53.10** o mercado de direct em esconsum é uma alumina de ouro para os gestores de tráfego.
+- **04:58.06** Isso é verdade.
+- **05:00.06** Abrir uma oportunidade, a primeira coisa que você tem que...
+- **05:04.06** Cara, um lá.
+- **05:07.06** Então você faz um salário mínimo aqui no Brasil,
+- **05:09.06** você tem que faturar R$1412,00.
+- **05:12.06** É de ser frustrante, se matar, de trabalhar.
+- **05:15.06** Quando eu mesmo era doido de agência, passar a vaca.
+- **05:19.06** Eu tenho diversos, né?
+- **05:21.06** Vou mercado na cama.
+- **05:23.06** Alterando o VCL, pegando o VCL, escalado e bocado.
+- **05:27.06** Eu nunca consegui acertar ele.
+- **05:29.06** Cara, vamos falar primeiro do Instagram aqui, depois a gente assiste o vídeo no YouTube dele.
+- **05:35.06** Massa! A proposta é de liberar, né, de libertar os gestores de tráfico da prestação do serviço, mas tem um grande problema aqui,
+- **05:43.06** que é o problema que a maior parte das pessoas que têm um conteúdo técnico muito bom,
+- **05:47.06** e o conteúdo técnico do Pedro é muito bom. Deve como você sabe o conteúdo técnico do Pedro é muito bom.
+- **05:52.06** Bom, meu marketing está no mentoriadeiro, vocês entendem?
+- **05:54.80** Galera que toca o meu funil que entende o processo de escala de funil, de oferta, de
+- **06:00.64** VSL, o cara da 4 que a gente roda aqui, acompanha o conteúdo desse cara e aprende com esse
+- **06:04.66** cara.
+- **06:05.66** Só que, tem um problema aqui, que é, se ele quer criar um movimento forte, ele não
+- **06:14.54** pode focar a limita do tutorial do conteúdo técnico, porque o conteúdo técnico estritamente
+- **06:19.98** educacional, quando a maior parte da linha editorial, ela é focada em conteúdo técnico, você
+- **06:24.82** não consegue gerar identificação com seu cliente ideal, você não consegue fazer o
+- **06:30.30** seu cliente ideal se admirar e te admirar pela ideia que você proponha a ele.
+- **06:35.58** Então é como se você tivesse o tempo todo dando aula, o que vai contra a política e
+- **06:40.94** vai contra a função sociológica direta da rede social.
+- **06:45.46** A rede social tem a função de ser social.
+- **06:49.22** E quando a gente fala de social, a gente fala de 4 pontos.
+- **06:52.90** Já anota aí.
+- **06:53.90** Concordar, discordar, se entreter e pertencer.
+- **06:57.30** Se as pessoas estão na rede social para concordar, discordar, se entreter e pertencer,
+- **07:03.78** se eu crio uma linha editorial que ela tem conteúdo técnico como foco, o que vai acontecer
+- **07:11.02** na prática?
+- **07:12.02** O que vai acontecer?
+- **07:13.02** O que vai acontecer é que possivelmente eu não consiga atrair mais gente
+- **07:17.68** e eu vou ficar escravo sempre de ter que trazer uma explicação técnica mais profunda
+- **07:22.32** e de me diferenciar simplesmente pelo conteúdo técnico.
+- **07:25.44** Então, o propósito de libertar gestores de trafes e mudar a prestação de serviço é muito bom.
+- **07:32.28** A ideia de libertar os gestores de trafes, o que é que isso nos mostra?
+- **07:37.36** Nos mostra que há aqui um ideal de liberdade.
+- **07:40.24** que o ideal sendo criado através do movimento, o ideal que o movimento defende é o ideal de liberdade.
+- **07:46.84** Só que vocês conseguem perceber que o Instagram dele não comunica esse ideal de liberdade?
+- **07:53.04** Liberta o gestor de tráfego de onde?
+- **07:56.44** E o que é a vida de alguém que foi liberto?
+- **08:00.04** O que é a vida de alguém que foi liberto? Se eu oro...
+- **08:02.84** Cara, o negócio cresceu muito, mano, cresceu muito.
+- **08:05.04** E essa parada de te dar mais dinheiro sem dúvida alguma,
+- **08:07.64** que o gestor de tráfego na frente vai capturar uma porrentagem do valor que ele gera.
+- **08:12.64** Então acho que o caminho do cara foi muito mais curto, com esse mercado que já filhado,
+- **08:16.64** e alongando mesmo.
+- **08:18.64** Ó, ó, técnico, técnico, técnico, técnico, técnico.
+- **08:22.64** Segunda coisa, não sei se a história de tráfego vai lançar, mas a história de tráfego vai lançar mesmo.
+- **08:27.64** O que melhor, o que mais crença, mesmo assim, muito técnico.
+- **08:31.64** Primeira coisa, não presta serviço para negócio local,
+- **08:35.64** Melhorzinho, você vê.
+- **08:39.64** Pouco melhor, mais crença.
+- **08:41.64** Falta, primeira coisa que falta aqui, cara, conteúdo de crença, que é o que a gente
+- **08:46.16** chama dentro da nossa metodologia, como a primeira linha de conteúdo dentro de um movimento
+- **08:51.56** que é um conteúdo de atração.
+- **08:53.72** Você nunca vai conseguir atrair mais pessoas para o seu movimento se você não for capaz
+- **08:59.28** de criar conteúdo de atração.
+- **09:00.76** O conteúdo de atração é sempre um conteúdo de crença, de creno, de opinião, porque as
+- **09:05.20** as pessoas estão na internet para quatro coisas, concordar, discordar, se entreter e pertencer.
+- **09:10.80** Então é um conteúdo que eu não consigo concordar, nem consigo discordar, não consigo
+- **09:16.62** pertencer, não consigo me identificar, não consigo ter conexão emocional, está muito
+- **09:20.98** lógico, muito racional, muito técnico e essa técnica faz você só conseguir falar com
+- **09:26.62** um fundo furio, só com um cara que é profundamente técnico, só com um cara que entende perfeitamente
+- **09:32.86** todos os jargões, todos os bordões, todas as palavras de quem já domina o mercado direct
+- **09:38.06** responso.
+- **09:39.06** Então, eu não consigo expandir para todos os gestores de tráfego.
+- **09:43.46** Eu não consigo pegar a sobra do Pedro Sobral e transformar essa sobra do Pedro Sobral em
+- **09:48.66** direit responso.
+- **09:49.66** Quantas pessoas formam as gestores de tráfego todos os dias?
+- **09:53.66** São muitos gestores de tráfego no mercado digital.
+- **09:56.22** O mercado digital é dominado por gestores de tráfego.
+- **10:00.00** Mas se eu crio um conteúdo que ele é técnico, ele é fundo de funil, ele é ensinativo,
+- **10:05.28** ele é só educativo,
+- **10:09.56** Eu estou indo contra o comportamento primordial que as pessoas querem ter na rede social.
+- **10:15.04** E o comportamento primordial que é o comportamento de uma rede social que é um comportamento de opinião.
+- **10:20.28** Então, a primeira coisa que falta aqui no Instagram do Pedrão, cara, conteúdo de atração.
+- **10:25.28** e, além de conteúdo de atração,
+- **10:27.28** transgibilização visual e verbal e simbólica
+- **10:31.76** do que é ser livre, do que é essa liberdade.
+- **10:35.18** Ele diz que ele liberta o gestor de tráfego do operacional,
+- **10:38.64** só que eu não vejo ele com essa liberdade.
+- **10:41.14** Que liberdade é essa?
+- **10:43.14** Qual liberdade eu vou ter? Eu estou te prometendo uma liberdade.
+- **10:46.66** Concorda que eu preciso mostrar a liberdade que eu estou prometendo?
+- **10:49.92** Se eu não mostro a liberdade que eu estou prometendo,
+- **10:51.92** vocês não fazem parte do visual da minha linha editorial, automaticamente eu não tenho como
+- **10:57.36** gerar identificação suficiente, porque eu estou te prometendo uma volante, eu estou te prometendo
+- **11:02.48** um ideal, que é essa vida ideal, esse outro lado da ponte, só que eu não mostro o outro
+- **11:08.32** lado da ponte, então a minha audiência ela vai ter dificuldade de compreender esse outro
+- **11:12.48** lado da ponte e ela vai me comparar com todos os outros ensinadores técnicos.
+- **11:17.20** Pedro, como eu conheço ele no Baixo do Eu Sei, cara, fatura muito mais do que muito
+- **11:22.40** gurú de agência de tráfego aí do mercado digital, só que você olha pra ele e você
+- **11:27.20** não consegue perceber claramente, você não consegue perceber claramente liberdade, alguém
+- **11:37.20** que foi liberto do operacional, o que é ser liberto do operacional, o que é essa vida,
+- **11:42.12** O que essas pessoas que se libertaram do operacional pensam?
+- **11:45.96** Quais são as opiniões que eu tenho que dar?
+- **11:48.60** Quais são as ideias que eu tenho que atacar?
+- **11:50.90** Quais são as crenças erradas que eu tenho que quebrar
+- **11:54.16** para conseguir atrair esses gestores de tráfego que está preso no operacional?
+- **11:58.96** Percebe?
+- **12:00.04** Então são dois eixos aqui.
+- **12:01.96** É, ativar o...
+- **12:03.96** A edução de Guido.
+- **12:05.24** Tá com a...
+- **12:06.10** Com a luz?
+- **12:07.20** Com a microfone.
+- **12:08.54** Tá saindo...
+- **12:10.08** Tá pegando minha luz.
+- **12:41.88** Esse visual, tudo aquilo que você promete, toda a história que você conta, ela precisa
+- **12:49.68** ser tangibilizada visualmente.
+- **12:52.88** Então isso aqui que ele tem nos destaques, isso aqui que ele tem nos destaques.
+- **12:59.48** As viagens, o lifestyle, o potodump, a vida dele, olha só, olha como é a minha vida,
+- **13:09.68** como é que é, porra, as coisas que eu vivo, os lugares que eu frequento, as paisagens bonitas,
+- **13:17.90** sendo feliz com a minha mulher, a galera que coloca o meu, aproveita a minha vida, como
+- **13:21.64** o meu negócio que me dá a possibilidade de aproveitar a minha vida, como não sou um
+- **13:25.28** escrevo do Operacional, ele vive essa vida, ele tem esse resultado.
+- **13:30.12** Só que isso aqui precisa vir para o FIDE.
+- **13:36.22** Isso aqui precisa vir para o FIDE.
+- **13:40.24** Eu preciso mostrar para onde eu viajo, eu preciso mostrar as experiências que eu vivo,
+- **13:45.62** eu preciso mostrar a minha rotina aqui.
+- **13:47.80** Quando eu prometo a liberdade, a pessoa bata o olho nesse meu cartão de visita que é
+- **13:53.40** o FIDE e tem a cara de liberdade.
+- **13:55.68** Eu tenho tecana do que eu prometo.
+- **13:58.24** Se eu estou prometendo liberdade, eu tenho que ter cara de liberdade.
+- **14:01.44** Faz sentido?
+- **14:05.44** Então essa seria a primeira coisa, que é esse eixo visual.
+- **14:09.16** Como é que eu agudo esse eixo visual trazendo o lifestyle dos histórias para o feed, deixando
+- **14:18.52** o lifestyle marcado?
+- **14:19.52** Você precisa tratar o seu pide como se fosse uma abada do Pinterest.
+- **14:25.52** Trate o seu pide como abada do Pinterest.
+- **14:29.52** Tangem-lize visualmente seu movimento.
+- **14:32.52** Porque todo movimento tem uma identidade estética.
+- **14:37.52** Atenção a esse vídeo que eu contei no denso.
+- **14:39.52** Todo movimento tem uma identidade estética.
+- **14:43.52** Tem um estilo próprio, uma estética própria.
+- **14:47.52** Eu preciso deixar claro para a minha audiência
+- **14:50.62** qual é a identidade estética do meu convimento,
+- **14:53.32** ou seja, se é uma identidade estética de liberdade,
+- **14:57.98** se é uma identidade estética de curtir a vida,
+- **15:02.26** se é uma identidade estética de viagem, de exploração,
+- **15:07.32** de felicidade, de tranquilidade, de conforto, eu preciso mostrar isso.
+- **15:11.22** Porque isso é a vida de alguém que foi liberta do operacional.
+- **15:14.16** E é difícil tangibilizar isso aqui
+- **15:16.92** Automaticamente eu vou ter uma atração de pessoas muito menor.
+- **15:20.34** Eu gosto até de estar em um público qualificado, mas ele vai ser um público técnico demais.
+- **15:27.14** Então essa é a primeira coisa, tá?
+- **15:29.54** Isso é o que é o mesmo.
+- **15:34.04** Isso aqui é o...
+- **15:36.04** Então não...
+- **15:41.04** Isso é o...
+- **15:42.44** Falta mais isso aqui.
+- **15:44.44** É, ele tá mais fora, é que isso não é o que eu digo ele.
+- **15:48.44** Ah, qual o cubo, Laura? Deixa ele edicionar o meu jeito que tá.
+- **15:51.44** O que é que se foda?
+- **15:52.44** Entendeu? Depois a gente mexe nisso na próxima, senão eu vou perder o rato do filho.
+- **15:56.44** Entendeu? Então essa...
+- **15:59.44** Falta trazer mais isso aqui.
+- **16:02.44** Falta trazer mais estilo de vida. Falta trazer mais...
+- **16:06.44** ...momento. Isso que é...
+- **16:14.44** O th th
+- **16:44.44** que engajou com esse vídeo a quantidade de gente que se interessou por esse vídeo.
+- **16:48.28** Tá muito técnico, ele tem muito conteúdo de consciência, o conteúdo de consciência
+- **16:53.32** dele é bom, mas falta um pouco de vida.
+- **16:55.68** Falta para mostrar como é a gente, como é depois, e é a vida de alguém que ele bebe
+- **17:01.60** tudo o internacional, como é a vida de alguém que saiu do subido pro como ele brinca e foi
+- **17:08.12** pro direct responso, como é a vida livre de alguém que consegue aproveitar a vida, que
+- **17:13.04** tem um negócio de chuto, isso aqui precisa vir para o feed, só que isso aqui não tem
+- **17:17.42** que vir para o feed sozinho.
+- **17:18.80** Por exemplo, onde ele erra nesse apostagem aqui?
+- **17:22.56** Onde ele morre?
+- **17:23.56** Onde ele pôr o DEI lá?
+- **17:26.56** Falta, cansa, falta de escorrer da arte, realmente, sobre isso.
+- **17:31.56** Falta ele contar uma história nesse lugar?
+- **17:33.76** Cara, eu nunca imaginei que eu conseguisse ter essa vida.
+- **17:36.56** Tem tempo lá atrás, eu passava o dia inteiro na frente do computador e atendia 20 clientes
+- **17:40.88** para conseguir ganhar a gente, mas agora eu entendi que a resposta direta é o melhor
+- **17:45.10** recado para eu conseguir ter liberdade pelo nosso entorno, tipo a minha família, e ter
+- **17:50.50** a visita que realmente me traz o conforto de liberdade, felicidade, qualquer rechato
+- **17:54.78** de tráfego, pode acessar isso com os comigo.
+- **17:57.78** Entenderam?
+- **17:58.78** Eu preciso disso, eu preciso estar o tempo inteiro trazendo narrativas ideológicas
+- **18:03.56** que reforcem esse eixo de discurso, que é um discurso sobre liberdade, então se o discurso
+- **18:08.96** sobre liberdade, eu preciso de que o estimativo visual e também verá o tempo todo, tangibilize
+- **18:16.40** isso, lembre disso, lembre disso, lembre disso e bata nessa mesma tema. Beleza? Então,
+- **18:22.24** Pedro, falta investir mais em tangibilizar qual é o life-style do direto responso,
+- **18:31.00** Do gestor da ideia, isso é a primeira coisa.
+- **18:33.28** A segunda coisa.
+- **18:35.80** Mais crença, mais opinião.
+- **18:38.16** O Instagram é um lugar de opinião.
+- **18:40.24** Você precisa que as pessoas concordem com você, se identificam com você, te sigam
+- **18:45.60** porque você dá opiniões, porque você traz crenças, você traz uma visão que se conectam
+- **18:52.76** muito com as frustrações mais profundas e com os sonhos mais profundos dessas pessoas.
+- **18:58.92** Você precisa criar uma conexão, seja visceral com a audiência, não só lógica.
+- **19:02.92** Se eu crie uma conexão que é só lógica, eu não consigo criar movimento.
+- **19:06.82** Porque o movimento tem uma característica visceral e essencial.
+- **19:11.12** Todo movimento tem. Todo movimento tem.
+- **19:13.52** Não existe movimento sem característica visceral e essencial.
+- **19:17.92** Sem uma identificação profunda.
+- **19:22.12** Não existe movimento, eu não consigo fazer.
+- **19:25.92** Então, naturalmente, é necessário, é necessário.
+- **19:30.22** E eu, por que, nesta conexão mais emocional,
+- **19:33.72** por que, nessa conexão mais visceral,
+- **19:35.72** que eu posso fazer esse gestão de tráfego, bater em olho,
+- **19:38.12** e falar em caramba, esse cara via exatamente a vida que eu quero ver,
+- **19:41.22** e olha só, olha como as opiniões dele estão aquilo que eu acreditava,
+- **19:45.52** e não tinha coragem de dizer.
+- **19:47.32** Era várias coisas que eu pensava, mas eu pensava que ninguém pensava assim.
+- **19:53.52** Percebe?
+- **19:54.52** Então, de um estúdio de tráfego, ele tem que bater o olho e falar com um caraca bicho.
+- **20:00.00** achava que ninguém pensava assim, esse é o único cara que me entende.
+- **20:03.76** Aí, pronto, pronto.
+- **20:05.50** Entendeu?
+- **20:06.30** Tem pedra a trair.
+- **20:07.56** Isso foi uma aventura individual aqui pra gente.
+- **20:09.36** Obrigado, David.
+- **20:10.16** Tamo junto só o começo, mano.
+- **20:11.50** Conta comigo, velho.
+- **20:12.40** Tá massa, velho.
+- **20:14.56** Então, aí, isso é ajustar o eixo visual
+- **20:17.16** pra tangibilidade, mas é mais visual,
+- **20:19.70** o que é a vida do gestor DR.
+- **20:22.26** Juntar isso com uma narrativa mais clara
+- **20:25.36** de reforçar as crianças sempre,
+- **20:27.50** todo o post que mostrar de lifestyle,
+- **20:29.40** explico por que a arte da criação de um movimento é a arte dos contextos.
+- **20:34.44** Eu estava explicando isso para o meu social mídia esta semana.
+- **20:37.60** Não é só sobre o que eu mostro, é sobre o por que é por trás do que eu mostro.
+- **20:41.56** E é sobre o que eu explicava, porque é por trás de tudo.
+- **20:44.16** Porque é por trás de tudo.
+- **20:45.68** Porque é por trás de tudo.
+- **20:48.00** E por outro lado, mais opinião.
+- **20:50.60** Mais crença.
+- **20:52.00** Mais aquele tipo de coisa que você fala e que o gestor de tráfego olha e diz.
+- **20:57.12** Caramba, esse cara me entende, cara, esse cara está comigo,
+- **20:59.58** cara, esse cara é exatamente quem eu preciso.
+- **21:03.28** Entende?
+- **21:05.24** Você precisa gerar isso na sua audiência para criar movimento,
+- **21:08.50** você não consegue criar movimento se você não quiser.
+- **21:11.88** Se o seu servidor olhar para você e sentir que você o representa.
+- **21:18.32** Beleza?
+- **21:19.72** Então, representatividade é a escala da criação do movimento.
+- **21:24.12** Eu só consigo ter uma comunidade engajada a partir do momento que a minha audiência
+- **21:28.68** olha pra mim e fala, esse cara me representa, esse cara diz o que eu penso, esse cara
+- **21:35.72** sabe dar força aos meus sonhos, esse cara remedia minha frustração.
+- **21:40.80** Aí começa a ver uma conexão existencial, quando essa conexão existencial começa a
+- **21:45.60** ver, começaram a ver pertencimento, se o conteúdo ele é exclusivamente técnico, não tem pertencimento
+- **21:51.52** Porque eu não consigo pertencer ao mensagem racional.
+- **21:54.28** Ninguém pertence a nada racional.
+- **21:56.80** Me diz as coisas que vocês pertencem, família.
+- **21:59.48** Não é um conceito racional.
+- **22:00.96** Tipo de futebol, não é um conceito racional.
+- **22:03.72** Tem uma memória efetiva, tem uma questão emocional.
+- **22:08.76** Religião, isso não vir será o também.
+- **22:11.60** Percebe?
+- **22:13.24** Então sobre o Instagram é um trazer o Lifestyle Life Confid,
+- **22:18.52** Investir mais em mostrar o lifestyle, o conteúdo técnico e quando trouxer conteúdo
+- **22:26.36** lifestyle, é acompanhado de crença.
+- **22:29.44** Investir mais em conteúdo de afração, conteúdo de crença, conteúdo de opinião, que passa
+- **22:35.44** ao gestor de tráfego, olhar pra você e dizer, esse cara me representa, esse cara diz o
+- **22:41.12** que eu penso.
+- **22:42.62** Esse é o eixo principal da parada, entendeu?
+- **22:46.16** hoje o principal da parada.
+- **22:48.16** Vou me dar uma olhada no YouTube aqui.
+- **22:58.16** Se você quer começar a receber um dólar todos os meses e ser realmente valorizado com a
+- **23:03.16** justiça de tráfego, fica até o fim desse vídeo.
+- **23:06.16** Eu vou te ensinar.
+- **23:07.16** E aí beleza? Aqui é o Pedro e hoje eu sou o...
+- **23:10.16** O título é muito bom, mas no início não foi legal.
+- **23:14.16** A maneira que você constrói copie é que eu acabo com a maneira que não é ideal
+- **23:21.88** se você tem um objetivo de criar movimento.
+- **23:24.96** Beleza?
+- **23:25.96** Eu vou explicar por que.
+- **23:26.96** O título foi muito bom.
+- **23:27.96** Pare de ser inscrito da apresentação do serviço e ganhe dinheiro de verdade.
+- **23:31.96** Mas quando você começa a ter...
+- **23:32.96** Você quer começar a receber um dólar todos os meses e ser realmente valorizado para
+- **23:37.44** o gestor de tráfego, fica até o fim desse vídeo.
+- **23:40.56** E aí, meu amigo, esse vídeo teria 4 mil visualizações e não 400,
+- **23:48.20** se você tivesse mudado para o negativo no começo.
+- **23:51.26** Vou explicar, o adreno-mar que está explicando no YouTube, posso ensinar no Instagram,
+- **23:56.26** você também pode ensinar, não é sobre não poder ensinar, é sobre ensinar dentro de um
+- **24:01.52** contexto ideológico, é sobre colocar o conteúdo técnico, como ferramenta para se alcançar
+- **24:07.76** uma vida que eu estou mostrando, é colocar o conteúdo técnico como entendimento obrigatório
+- **24:13.64** para fazer parte daquele estilo de vida, para fazer parte daquela tribo, para acreditar
+- **24:18.02** que a comunidade apresenta, entendeu? O conteúdo técnico é a moral da história.
+- **24:24.60** Só que a moral da história tem que estar dentro de um contexto. O contexto é o movimento.
+- **24:29.88** O movimento é a contexto para que o conteúdo técnico, para que o tema central fique técnico,
+- **24:34.96** Para que o tema central fique sexy.
+- **24:36.96** Então, não é que quando eu crie o movimento eu deixo de trazer o meu tema técnico.
+- **24:41.26** Eu trago o meu tema técnico através da lente do movimento.
+- **24:45.66** O movimento serve como lente, ele serve como atmosfera,
+- **24:49.56** ele serve como cenário para que o tema técnico tenha um contexto ideológico.
+- **24:54.06** Porque o tema técnico sem contexto ideológico é lógica sem antigo.
+- **24:58.86** A lógica sem motivação, intrínseco, existencial,
+- **25:01.86** ela é simplesmente lógica, ela é simplesmente conteúdo,
+- **25:04.82** ela é simplesmente conhecimento.
+- **25:06.46** Conhecimento tem no chat PT.
+- **25:09.38** Conhecimento tem no Google.
+- **25:11.66** O parto de eu comprar um expert,
+- **25:14.06** o motivo pelo qual eu vou acreditar no cara específico,
+- **25:18.10** é porque esse cara específico me mostra uma ideia,
+- **25:21.78** o que é uma ideia? É uma visão de um mundo,
+- **25:24.22** uma percepção ideal da realidade.
+- **25:26.74** O que é uma ideologia, né?
+- **25:29.06** Ideias logos, ou seja, é a palavra de uma visão de mundo.
+- **25:33.34** Sou eu criando narrativas que te mostram que essa minha ideia, essa minha visão ideal
+- **25:39.74** de mundo é o que você deveria ver.
+- **25:42.26** É o ideal para você também.
+- **25:44.42** E é o conteúdo técnico, ele está bem como argumento lógico para que você consiga alcançar
+- **25:51.22** essa ideia que eu estou te prometendo.
+- **25:54.18** Entendeu?
+- **25:56.18** Essa é a parte.
+- **25:58.18** Essa é a parte.
+- **26:00.18** Entendeu?
+- **26:02.18** Então aqui se ele começasse esse vídeo no negativo,
+- **26:04.18** ficaria muito melhor.
+- **26:06.18** Como assim começar esse vídeo no negativo?
+- **26:08.18** Algo do tipo assim...
+- **26:14.18** Todos os restores de tráfego
+- **26:16.18** sabem a gravidão que é a prestação de ser revisto.
+- **26:18.18** Então dá todos os dias
+- **26:20.18** a atender clientes
+- **26:22.18** o dia todo.
+- **26:26.18** E dormir com medo de não conseguir pagar as pontas no final do mês, ganhando a mesma
+- **26:34.08** coisa que o CRT e trabalhando mais no filme de grava.
+- **26:37.94** Sei lá, uma coisa desse tipo.
+- **26:39.50** Pra ti, bruxa o cara no começo.
+- **26:42.86** Bruxa o cara no começo.
+- **26:44.62** Os gestores de tráfego, porque isso é o que está o seguinte.
+- **26:47.74** Sente que você trabalha com um público muito grande.
+- **26:51.90** O gestor maior como ele...
+- **26:53.30** Sempre você trabalha com um público muito grande,
+- **26:55.34** sempre você trabalha com um público que ele é muito numeroso,
+- **27:00.14** como eu faço o meu canal dos gestores de trato,
+- **27:02.70** e o que é que acontece?
+- **27:05.30** Eu preciso primeiro
+- **27:08.50** tocar na frustração desse cara e mostrar para ele
+- **27:11.70** o quanto ele está dentro de uma ilusão.
+- **27:17.30** Entendeu?
+- **27:18.30** fazer pra ele uma promessa, porque senão tem uma chance grande desse cara não acreditar
+- **27:24.78** na promessa, por mais que ela seja verdadeira.
+- **27:27.54** Então, quando eu digo, você quer ganhar em dólar de uma maneira muito mais simples,
+- **27:33.14** o cara fica com a négita.
+- **27:35.14** Porque tá, tá, tá, pra ele é fácil, mas pra mim que atendo padaria, trafando pra
+- **27:40.66** negócio local o dia inteiro, não vai ser tão simples assim, porra.
+- **27:44.62** Eu estou atendendo o padrário, eu estou atendendo o parmaço, eu estou atendendo o concessionário
+- **27:51.32** com um contratinho de 600 de 2000 reais por mês no máximo.
+- **27:57.12** Desconecta muito a realidade dele.
+- **27:59.82** Se eu começo o vídeo explicando a realidade dele,
+- **28:03.42** se eu começo o vídeo mostrando que eu entendo a realidade desse cara,
+- **28:08.62** se a ansiedade dele parar por vir logo em seguida é muito maior,
+- **28:11.72** Porque ele entende que eu entendo ele, e aí ativa que ele mesmo é um gatilho de representatividade.
+- **28:16.72** Vai sentido, galera? Vai sentido?
+- **28:19.72** A cidade de direita e de resposta focada na Facebook Ads do mundo.
+- **28:23.72** Somos mais de mil membros ativos, só que hoje eu não tô aqui pra falar.
+- **28:28.72** Por exemplo, a própria maneira que você apresenta a sua comunidade.
+- **28:31.72** Olha, mas fala de detalhezinhos, né?
+- **28:33.72** Nós somos a maior comunidade de Facebook Ads focada em direita e de resposta.
+- **28:39.72** é massa, mas é muito difunido, é técnico. Nós somos a maior comunidade de gestores
+- **28:52.56** de tráfego livres do mundo, a maior comunidade de gestores de tráfego livre,
+- **28:58.20** dentro do operacional, e está bem o seu valor e que ganham um dólar através da direita
+- **29:05.16** que a resposta é outra parada.
+- **29:08.96** Porque eu coloco aqui a liberdade do gestor de tráfego
+- **29:11.86** como centro da narrativa.
+- **29:14.06** E não o Facebook é, o Facebook é uma ferramenta.
+- **29:17.26** O Direct Responsa é ferramenta.
+- **29:19.06** O que você está vendendo para o gestor DR?
+- **29:21.56** Não é a ferramenta, gestor DR.
+- **29:24.76** Não é a ferramenta, DSL.
+- **29:27.16** Não é a ferramenta, tráfego.
+- **29:30.06** É a liberdade.
+- **29:31.46** É a lei áudio.
+- **29:32.66** É a cebra das correntes.
+- **29:34.46** É a saída da escravidão, através de uma ferramenta que é o Direct Response.
+- **29:39.48** Então a ferramenta, ela não tem de ser o eixo.
+- **29:43.08** A ferramenta é só o como, mas no maior foco tem de estar sempre no porquê.
+- **29:47.88** E o porquê? Porquê? Por causa da liberdade.
+- **29:50.68** Por causa de si libertado operacional.
+- **29:53.04** Por causa de não ficar escravo de clientes, de não ficar escravo de negócio físico.
+- **29:56.52** Proval o seu valor.
+- **29:59.24** Construir a...
+- **30:00.00** vida que as tua família merece, é esse tipo de coisa que precisa estar mais latente.
+- **30:05.68** Porque é isso que prende o cara, é isso que diferencie o cara, é isso que toca no
+- **30:11.08** coração do cara e faz o cara olhar para os 3 e dizer, por que vai ver esse cara e não
+- **30:16.12** entende.
+- **30:17.12** Então, tudo é traje.
+- **30:18.12** Então eu vou direto ao ponto, fechou?
+- **30:22.12** Nesse vídeo eu vou te mostrar exatamente como fazer pra ganhar um dólar em todos os
+- **30:26.52** meses e com apenas três rengins por dia colocar búticos seis gestos no bolso e parar de ganhar
+- **30:33.12** essa moeda fudida aqui á oca-á.
+- **30:34.80** A primeira coisa que eu vou falar é que o gestor...
+- **30:37.08** Outra coisa do seu movimento humano começa a falar mais mal do Brasil.
+- **30:41.64** Bate mais nisso aqui.
+- **30:43.56** Trabalhar no Brasil é perder tempo.
+- **30:45.56** Se você é gestor de gráfico e atende cliente brasileiro,
+- **30:48.44** isso não vai sentido nenhum.
+- **30:49.90** Esquece o Brasil, vai para o mundo, vai para o mundo,
+- **30:53.32** vai para a vida, ganhe um noio da forte, investe mais nisso.
+- **30:57.72** Mas não isso no ponto técnico de Facebook é $100,
+- **31:02.12** mas no ponto mais cognativo mesmo de cara,
+- **31:04.56** se você ficar tendendo um monte de cliente local no Brasil,
+- **31:07.72** você está ganhando em moeda desvalorizada.
+- **31:10.36** Você está desvalorizando seu trabalho,
+- **31:12.42** você está desvalorizando seu tempo,
+- **31:14.42** Você está desvalorizando a sua vida.
+- **31:20.42** E aí, se você não toma essa decisão, eu te pergunto.
+- **31:23.72** Se você é casado, como a sua esposa vai olhar para você,
+- **31:27.92** está vendo que você preferiu ficar onde você está?
+- **31:33.52** Que você preferiu ganhar em moeda fraca?
+- **31:37.72** Que você preferiu não ter a melhor vida possível para a sua família?
+- **31:41.22** Você está escolhendo a escravidão?
+- **31:43.52** Você acha que coline dois pôs correntes?
+- **31:47.32** Eu estou aqui para te fazer tomar a desejão do contrário.
+- **31:50.32** Tem que ser...
+- **31:51.32** O cara tem que se sentir dentro de uma batalha épica.
+- **31:53.82** O eixo central da criação de movimento
+- **31:56.72** é sempre convidar a audiência para uma grande revolução.
+- **32:00.32** É muito difícil criar movimento
+- **32:02.82** se eu não convido a audiência para uma grande revolução.
+- **32:05.72** Como assim? Grande revolução, David?
+- **32:07.32** O cara só quer ganhar um pouco mais de dinheiro.
+- **32:09.02** E só quer estar um pouco mais dente.
+- **32:10.32** Então, isso é uma grande revolução na vida dele.
+- **32:13.52** O fato do cara ganhar em dólar, o fato do cara poder viver viajando, o fato do cara poder comprar as coisas que ele quer, o fato do cara poder dar segurança para a mulher dele, tudo isso, tudo isso.
+- **32:24.52** Se libertado para esta mal aparágio é tendo um monte de cliente, viver uma vida um pouco mais leve, tudo isso faz parte de uma grande revolução na vida do cara.
+- **32:34.52** Uma grande revolução, quando eu digo todo movimenta, ele convida a audiência para uma grande revolução.
+- **32:39.52** não quer dizer que essa grande revolução ela precisa ser
+- **32:43.12** megalomaniaca, gigantesco, social, pode ser uma grande
+- **32:47.72** revolução individual na vida destes de historias de tráfico.
+- **32:51.72** O problema é que você não está fazendo isso, você não está convidando a
+- **32:56.68** audiência com uma grande revolução, você está apresentando pra audiência uma nova técnica.
+- **33:00.52** Então entende isso aqui, tudo muda. Nas suas produções de conteúdo tudo muda, nas sua
+- **33:06.72** ali em historial de Instagram, de YouTube, do que quer que seja.
+- **33:12.12** O eixo central, o objetivo central
+- **33:15.12** é convidar a audiência por uma grande revolução
+- **33:18.62** e apresentar uma ferramenta no mecanismo, no tema técnico,
+- **33:22.12** no conhecimento ou no produto específico,
+- **33:25.12** como meio para que essa revolução aconteça.
+- **33:28.92** Mas o foco é sem um vídeo de audiência por uma grande revolução,
+- **33:32.92** prometendo um mundo melhor que vai acontecer
+- **33:35.12** depois daquela revolução.
+- **33:38.38** Então o foco sai do produto, o foco sai do método, o foco sai do mecanismo
+- **33:44.88** e o foco vem pro movimento.
+- **33:46.72** E o mecanismo é só a ferramenta que os membros dessa comunidade,
+- **33:50.84** que os membros dessa tribo utilizam para fazer essa revolução.
+- **33:58.24** Essa é de tráfego, tem que parar de focar no mercado brasileiro.
+- **34:01.82** Pra isso acontecer, ele tem que sair dessa ideia de continuar fazendo lançamento,
+- **34:05.74** trafegando pra negócio local e de tentar escalar em real.
+- **34:09.00** Cara, não faz sentido algum você continuar gastando energia pra escalar.
+- **34:12.90** É uma moeda fraca.
+- **34:14.24** Você liga isso aqui.
+- **34:15.26** O momento em que estamos gravando esse vídeo, o dólar está valendo praticamente R$ 6.
+- **34:19.76** E a tendência dessa disqualidade é aumentar mais demais.
+- **34:23.76** Pra você fazer um salário mínimo aqui no Brasil, você tem que faturar R$ 1.412.
+- **34:29.06** Sabe com quantos dólares você bate 200 em parênteses?
+- **34:32.46** Deve ser frustrante se matar de trabalhar para 200 mil e achar que está rica um.
+- **34:37.46** Cara, sair dessa de gestor que insiste nisso vai se afundar em um buraco sem fim.
+- **34:42.46** Você tem que dolarizar seu cofrimônio e jogar tudo em uma moeda forte.
+- **34:46.26** E esse é só um dos problemas de rodar aqui no Brasil.
+- **34:49.46** Eu nem entrei no fato de que todo gestor é visto como apertador de botões, completamente desvalorizado.
+- **34:55.86** Isso deve estar no começo, entendeu?
+- **34:58.86** Você tem que meter isso aqui, mano, em todo o real seu.
+- **35:01.36** Você tem que intupir de real de caixinha de pergunta,
+- **35:04.36** batendo em tráfego para negócio local,
+- **35:07.86** batendo em gestor apertador de botão.
+- **35:13.36** Ó, a libertação do gestor de tráfego é mais isso aqui, entendeu?
+- **35:17.36** É mais isso aqui.
+- **35:21.36** É investir mais no ideal?
+- **35:23.86** Isso aqui, isso aqui, isso que você está trazendo na COP,
+- **35:28.22** tem que ir pro teu Instagram, tem que ir pro teu YouTube, entendeu?
+- **35:31.26** A sua comunicação inteira tem que ficar mais nesse tom.
+- **35:35.06** Uma declaração de guerra contra o negócio do local.
+- **35:38.16** Uma declaração de guerra contra a escravidão.
+- **35:42.76** O EOC tem na mão a liberdade de mão, isso tem que estar mais claro.
+- **35:49.86** Tem que estar mais afirmado.
+- **35:53.86** Você tem que virar o representante ideológico dessa libertação, o representante ideológico
+- **36:07.90** dessa revolução.
+- **36:08.90** Ó, aqui por exemplo, um pouco mais mais identificável como minha vida ficou maravilhosa, Deus
+- **36:15.42** tem sido muito generoso comigo, pô, tô tão feliz que Márcia me ia dizer que eu
+- **36:22.42** O que é isso, mano?
+- **36:23.42** Pelo filhote, aqui falando especificamente de conteúdo, é um momento para fazer o
+- **36:29.38** testão muito foda sobre, cara, eu não estou aqui orgulho, eu vou ter de poder criar o
+- **36:33.28** meu filho, está vendo que eu ganho numa mulher da forte e que eu não preciso ficar escravo
+- **36:37.90** de 20 clientes igual quando eu era subido pro pro.
+- **36:41.38** Tudo tem que bater na mesma tecla.
+- **36:43.38** Conteúdo e doutrinação, não tem isso aqui, cara.
+- **36:48.50** Doutrinação não é arte de falar mil coisas.
+- **36:51.70** Doutrinação é arte de falar uma única coisa,
+- **36:54.80** mil vezes, duas mil vezes, três mil vezes.
+- **36:57.40** Eu vou voltar sempre ao mesmo ponto.
+- **36:59.50** Eu vou reforçar sempre a mesma moral da história.
+- **37:01.90** Sempre a mesma moral da história.
+- **37:03.40** É sempre o mesmo ponto, a mesma moral da história.
+- **37:05.70** E tudo que eu faço reforça a essa mesma crença.
+- **37:09.10** E tudo que eu faço conta essa mesma história.
+- **37:11.80** E tudo que eu faço levanta essa mesma bandeira.
+- **37:15.50** E convida a audiência para essa grande revolução
+- **37:18.10** que a gente vai fazer junto.
+- **37:19.30** convido a audiência para essa grande revolução na vida dele,
+- **37:21.80** é um fundamento.
+- **37:22.62** E eu toda live, galera, vou voltar a esse fundamento.
+- **37:27.30** Toda live eu vou voltar a esse fundamento,
+- **37:29.10** porque ele é o fundamento mais importante.
+- **37:30.98** Eu não posso focar a minha linha editorial
+- **37:34.98** em apresentar para a audiência
+- **37:37.94** um método ou um produto.
+- **37:40.02** Eu preciso focar a minha linha editorial
+- **37:42.66** em convidar a audiência para uma grande revolução.
+- **37:46.42** E a partir do momento que essa tribo,
+- **37:49.02** que essa comunidade aceita esse convite para uma grande revolução,
+- **37:53.38** aí sim eu apresento um meio para essa revolução acontecer,
+- **37:58.36** esse meio para a revolução acontecer com o produto.
+- **38:01.16** É o mecânico bonito, é o méto, esse mesmo que for.
+- **38:05.28** Então eu nunca vou sair desse fundamento,
+- **38:09.60** eu nunca vou abandonar esse fundamento,
+- **38:11.76** eu nunca posso abandonar esse fundamento,
+- **38:14.06** porque ele é um fundamento que não muda,
+- **38:16.12** não muda nunca,
+- **38:17.18** Não muda nunca, não muda nunca, não muda nunca.
+- **38:22.18** Parem de apresentar para a audiência uma oportunidade que compra e começa
+- **38:26.94** a convidá-la a uma grande revolução.
+- **38:29.66** Com o NIC com o líder revolucionário.
+- **38:32.54** Com o NIC com o erro de um povo.
+- **38:35.10** Alguém está pegando para dizer, cabou o risco de país, chega.
+- **38:39.58** Então tem que ser mais visceral, tem que ser mais emocional.
+- **38:43.18** É assim que você atinge taxas de conversão mais altas.
+- **38:46.22** É assim que você atrai clientes mais palificados,
+- **38:49.22** é assim que você quer ir em uma comunidade mais engajada,
+- **38:52.02** que as pessoas batem o olho e sabem que é a sua tribo.
+- **38:56.22** Porque há ali um apelo, que é um apelo visceral,
+- **38:59.72** um apelo existencial,
+- **39:01.22** uma apelo de emoção de que essas pessoas sentem,
+- **39:03.42** as constrações, indignações que eles têm.
+- **39:06.52** E aí você aponta essas indignações,
+- **39:16.22** Você aponta essas indignações e essas indignações são apontadas para um inimigo em comum.
+- **39:24.22** Você mostra que existe um inimigo em comum, entendeu?
+- **39:31.22** Culpa esse inimigo em comum pelos problemas da comunidade.
+- **39:37.22** Bate ele como inimigo em comum.
+- **39:46.22** E a presença é uma grande diferença, uma grande causa, um grande outro lado.
+- **39:52.12** E aí, o seu produto, ele é só o caminho para o cara de pensar.
+- **39:56.02** Lá, do outro lado.
+- **40:00.00** Isso não muda, gente. Eu vou ensinar esse princípio para vocês 25 milhões de vezes.
+- **40:07.00** Quantas vezes forem necessárias? Eu vou ensinar esse mesmo princípio para vocês.
+- **40:13.00** Eu não vou esquecer esse princípio. Você não pode esquecer esse princípio.
+- **40:19.00** Porque esse princípio determina o tom da narrativa.
+- **40:24.00** Esse princípio determina o tom da comunicação.
+- **40:27.00** para criar um movimento, o tom da comunicação tem que sempre ser épico.
+- **40:31.52** Isso não quer desglitar, não quer dizer falar alto, não quer dizer fazer polêmica, não é isso?
+- **40:37.80** Mas o que é ter um tom de narrativa épico?
+- **40:40.32** É que pessoas olharem para a sua comunicação e se verem convidadas para uma grande aventura.
+- **40:47.00** Se verem convidadas para uma grande transformação.
+- **40:49.60** E não simplesmente sendo apresentadas num produto, porque esses produtos mudam de significado na cabeça delas.
+- **40:57.00** Entendeu?
+- **40:59.96** Esse produto muda de significado na cabeça das pessoas.
+- **41:05.16** David, explica mais sobre isso.
+- **41:06.96** Tem uma live minha aqui no YouTube, fala sobre discurso.
+- **41:09.96** Tem 30 lives, 44 lives, né, ó.
+- **41:13.00** Você olha, tem 44 horas de conteúdo atrático.
+- **41:16.80** Eu faço live todos os dias aqui no YouTube, então tem 44 horas de conteúdo mesmo.
+- **41:22.00** se quiser aprender mais um de todos os custos da internet de comunicação de marketing,
+- **41:27.56** só assistir.
+- **41:28.56** Vou dar um exemplo, o Miler, para você entender, mano.
+- **41:34.80** Proprio Pedro do Direto em Responses, beleza?
+- **41:38.60** O que é que a comunicação só apresenta uma oportunidade?
+- **41:43.36** Quer saber como criar um dólar de qualquer lugar do mundo, como gestores de tráfego,
+- **41:49.60** Você está com duro pela sinal?
+- **41:51.04** O que é isso?
+- **41:51.70** Estou apresentando uma oportunidade de compra.
+- **41:56.50** Agora eu falo assim, ó.
+- **41:59.00** Chegou a hora de você sair dessa escravidão.
+- **42:05.20** Chegou a hora de mudar.
+- **42:08.40** Você saiu da CLT e se tornou empreendedor para ser livre,
+- **42:11.50** mas parece que essa liberdade foi roubada
+- **42:14.40** pelos milhares de clientes que você atende
+- **42:16.60** para terminar o mês com menos não pagar as contas.
+- **42:24.00** O Brasil está difícil, o governo está difícil, eu sei.
+- **42:28.88** Mas é sua escolha, e com a manada, ou fazer diferente.
+- **42:34.60** Descubrindo um oceano azul de possibilidades que te faz
+- **42:39.72** poder ter a liberdade, o conforto
+- **42:43.20** E a felicidade que você sempre sonhou para as pessoas que você mais ama.
+- **42:49.60** Então não passa por você, faça por ela, se liberte agora das amarras das cravidão.
+- **42:54.40** Porra, o que que converte mais?
+- **42:56.60** Que chama mais a atenção?
+- **42:59.60** Apresentar um ponto de unidade como ganhar um dólar ou libertar alguém das amarras
+- **43:04.40** das cravidão?
+- **43:05.40** É óbvio que libertar alguém das amarras das cravidão.
+- **43:08.20** No fundo eu estou falando sobre a mesma coisa.
+- **43:11.84** No mundo, no mundo, eu estou falando sobre a mesma coisa.
+- **43:14.14** É sobre o tom que o tom se torna épico.
+- **43:17.26** Entende?
+- **43:17.76** O tom se torna épico.
+- **43:19.90** De um lado, estou apresentando um cursinho de como ganhar em dólar.
+- **43:23.10** Do outro lado, estou convidando esse gestor de tráfico para a revolução e para a transformação
+- **43:27.14** mais importante da vida dele.
+- **43:29.74** Para apresentar um produto, um serviço.
+- **43:33.14** Para colocar o produto de vocês como este na parada.
+- **43:36.46** Apresenta para a sua audiência a decisão mais importante da vida dele.
+- **43:40.94** A maior redução do setor de todos os tempos, a maior regulância, a maior transformação.
+- **43:47.38** Quem fala que o produto ali é como um meio?
+- **43:49.38** Fala que o produto ali é como um como?
+- **43:51.08** Só o como, é só o vírgulo.
+- **43:52.88** Entendeu?
+- **43:53.78** Pouco importa.
+- **43:55.18** Pouco importa.
+- **43:56.02** Quando você cria um movimento, o pouco importa o produto no final do dia.
+- **44:01.68** Pouco importa o produto. Por que que pouco importa o produto?
+- **44:04.62** Porque se o produto é com direto resposta, o produto é cópico, o produto é tráfico,
+- **44:09.22** Se o produto é investimento, se o produto é reórgico.
+- **44:13.44** A gente pode trazer a mesma conjuntura de discurso.
+- **44:19.52** Eu posso trazer a mesma arquitetura de discurso para falar de qualquer produto,
+- **44:25.38** porque mais sobre o produto, mas tem arquitetura do discurso ideológico.
+- **44:29.22** E parte com que essa pessoa olhe para mim,
+- **44:32.14** se sinta representada, diga, que ali existe uma comunidade de pessoas libertas
+- **44:36.90** como eu gostaria de ser. Então é pra lá que eu vou. São as pessoas que eu vou ouvir.
+- **44:43.54** É esse cara que vai me liderar. E aí comprar o seu curso, comprar a sua mentoria, comprar
+- **44:49.46** o seu produto, se torna só um detalhe ínfimo no processo de fazer parte dessa grande revolução.
+- **44:58.10** Por isso o tom tem que sempre ser épico, entendeu? Se parecer cotidiano, não perde a
+- **45:02.74** e para ser cotidiano se tornar parinal.
+- **45:05.74** A minha vida é cotidiana, a minha vida é normal, ok?
+- **45:08.74** A minha vida também é normal, mas eu soube dar um tom cotidiano,
+- **45:11.74** dar um tom é que compare a vida cotidiana.
+- **45:14.74** Eu não preciso deixar de viver uma vida cotidiana.
+- **45:16.74** Toda vida cotidiana, cotidiana, eu não quero que você fizes todos os dias.
+- **45:19.74** Só que vocês esquecem muitas vezes que o seu cotidiano e o seu normal
+- **45:24.74** são ações de muita gente.
+- **45:26.74** Vocês esquecem disso e vocês não podem se esquecer disso.
+- **45:29.74** isso.
+- **45:30.74** Vocês não podem esquecer de cotidiano de vocês e o normal de vocês.
+- **45:34.78** Eu sonho de muita gente.
+- **45:37.86** Ele é o sonho de muita gente.
+- **45:39.90** Muita gente quer ter o seu normal, muita gente quer ter o seu cotidiano.
+- **45:43.46** Você apresenta esse cotidiano crotométrico, você apresenta esse cotidiano como apresenta
+- **45:49.26** uma grande revolução, como apresenta uma grande informação na vida das pessoas,
+- **45:53.94** elas não caram assim.
+- **45:55.42** Elas olham para você e vêm como prioridade.
+- **45:58.34** Então, nas páramas, compraram-se os teus concorrentes, porque por mais que eles tenham
+- **46:01.94** um conteúdo técnico e um produto parecido com o seu, ninguém foi capaz de tocar o
+- **46:07.06** coração das pessoas como você e esse é o seu diferencial.
+- **46:11.94** Faz sentido, minha gente.
+- **46:14.46** Amanhã vou dar uma aula sobre isso.
+- **46:17.02** Amanhã vou dar uma aula sobre isso.
+- **46:18.14** Vou aprofundar um pouco mais nessa ideia de apresentar uma grande revolução
+- **46:24.54** sobre a ideia de como criar um movimento e por que criar um movimento é a melhor forma
+- **46:29.88** de você conseguir vender o seu produto.
+- **46:31.54** Eu vou explicar isso para vocês detalhadamente na aula de aula do meu aqui no Youtube.
+- **46:37.22** Beleza minha gente?
+- **46:38.30** Beijo para vocês, estamos no tamanho do meu do Baturado, no meu do Batucanal, meio
+- **46:43.42** de hoje estamos aqui ao ouvi...
+<!-- TRANSCRIPT-END -->

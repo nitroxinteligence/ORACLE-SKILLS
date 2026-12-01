@@ -1,0 +1,19 @@
+{
+  "source_id": "yt-V_Qb4ZDPBh8",
+  "video_id": "V_Qb4ZDPBh8",
+  "url": "https://www.youtube.com/watch?v=V_Qb4ZDPBh8",
+  "title": "Copyclinic #1",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 599,
+  "priority": 23,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160531",
+  "caption_files": [
+    "V_Qb4ZDPBh8.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:12Z"
+}

@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-dFYaSyb-t-M",
+  "video_id": "dFYaSyb-t-M",
+  "url": "https://www.youtube.com/watch?v=dFYaSyb-t-M",
+  "title": "Marketing Digital 6: Copywriting ANTES da Venda",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 171,
+  "priority": 45,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160505",
+  "caption_files": [
+    "dFYaSyb-t-M.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:33Z",
+  "platform": "YouTube",
+  "caption_sha256": "687f117fed33be342374ab99fbc66544610a19fe0d225fd2fb2f0646b3334b03",
+  "transcript_word_count": 437,
+  "raw_path": "brutos/fontes/yt-dfyasyb-t-m.md",
+  "treated_path": "tratados/fontes/yt-dfyasyb-t-m.md",
+  "metadata_path": "brutos/metadados/yt-dfyasyb-t-m.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

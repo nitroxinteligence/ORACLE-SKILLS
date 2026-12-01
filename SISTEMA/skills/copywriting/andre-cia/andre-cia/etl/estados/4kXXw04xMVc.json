@@ -1,0 +1,19 @@
+{
+  "source_id": "yt-4kXXw04xMVc",
+  "video_id": "4kXXw04xMVc",
+  "url": "https://www.youtube.com/watch?v=4kXXw04xMVc",
+  "title": "10 GRANDES Perguntas Respondidas!",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 586,
+  "priority": 22,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160601",
+  "caption_files": [
+    "4kXXw04xMVc.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:10Z"
+}

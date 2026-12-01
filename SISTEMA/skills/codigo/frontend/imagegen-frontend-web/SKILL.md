@@ -1,5 +1,5 @@
 ---
-name: oracle-skill-bcd155a3a4b27f9da7df
+name: imagegen-frontend-web
 description: Elite frontend image-direction skill for generating premium, conversion-aware
   website design references. CRITICAL OUTPUT RULE — generate ONE separate horizontal
   image FOR EVERY section. A landing page with 8 sections produces 8 images. Never
@@ -12,12 +12,11 @@ metadata:
   departamento: codigo
   especialista: frontend
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 # imagegen-frontend-web
 
 Especialista digital: Frontend.
 
-Leia e aplique o [procedimento completo](../../../../recursos-skills/frontend/skills/imagegen-frontend-web/SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/frontend/skills/imagegen-frontend-web`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
+Leia e aplique o [procedimento completo](../../../../recursos-skills/frontend/skills/imagegen-frontend-web/UPSTREAM-SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/frontend/skills/imagegen-frontend-web`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
 
 [[SISTEMA/skills/codigo/frontend/indice|Especialista]] · [[SISTEMA/skills/codigo/indice|Departamento]]

@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-3ak4qYr-s9U",
+  "video_id": "3ak4qYr-s9U",
+  "url": "https://www.youtube.com/watch?v=3ak4qYr-s9U",
+  "title": "VÍDEOS QUE CONVERTEM PARTE 2",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 156,
+  "priority": 21,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160602",
+  "caption_files": [
+    "3ak4qYr-s9U.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:10Z",
+  "platform": "YouTube",
+  "caption_sha256": "cd5e12024a8834a60b758d72de92ee269c2977e7ed0c3c3c7e88696024101e07",
+  "transcript_word_count": 495,
+  "raw_path": "brutos/fontes/yt-3ak4qyr-s9u.md",
+  "treated_path": "tratados/fontes/yt-3ak4qyr-s9u.md",
+  "metadata_path": "brutos/metadados/yt-3ak4qyr-s9u.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

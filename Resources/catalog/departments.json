@@ -35,6 +35,29 @@
       "aliases": []
     },
     {
+      "id": "department/copywriting",
+      "name": "Copywriting",
+      "icon": "note",
+      "color": "#e5a87a",
+      "collection_ids": [],
+      "aliases": [
+        "Copywriting"
+      ]
+    },
+    {
+      "id": "department/research",
+      "name": "Pesquisa",
+      "icon": "search",
+      "color": "#7fb8e8",
+      "collection_ids": [
+        "deep-research"
+      ],
+      "aliases": [
+        "Pesquisa",
+        "Deep Research"
+      ]
+    },
+    {
       "id": "department/entrega",
       "name": "Entrega",
       "icon": "folder",

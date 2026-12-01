@@ -1,0 +1,801 @@
+{
+  "created": "2026-10-21",
+  "owner": "qa-c",
+  "notes": [
+    {
+      "file": "ecossistema-de-produtos.md",
+      "qas": 8,
+      "sources": 6,
+      "source_intervals": [
+        {
+          "source_id": "yt:p0UPsQTtszY",
+          "start": 0.199,
+          "end": 34
+        },
+        {
+          "source_id": "yt:p0UPsQTtszY",
+          "start": 0.199,
+          "end": 34
+        },
+        {
+          "source_id": "yt:ClDGXQ4BTz8",
+          "start": 0,
+          "end": 60
+        },
+        {
+          "source_id": "yt:ClDGXQ4BTz8",
+          "start": 0,
+          "end": 60
+        },
+        {
+          "source_id": "yt:H08odrIw82M",
+          "start": 0.04,
+          "end": 39
+        },
+        {
+          "source_id": "yt:5y3WGAi7h08",
+          "start": 0,
+          "end": 59
+        },
+        {
+          "source_id": "yt:_iQ-TR-vhNE",
+          "start": 0,
+          "end": 55
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start": 530.519,
+          "end": 604.76
+        },
+        {
+          "source_id": "yt:p0UPsQTtszY",
+          "start": 0.199,
+          "end": 34
+        }
+      ],
+      "words": 1105,
+      "reading_limit": "Trechos do SQLite somente leitura; não representa audição ou leitura integral das lives. Fontes curtas citadas foram lidas integralmente no texto indexado; autoria de podcasts e reações é delimitada na resposta.",
+      "sha256": "2bdce8372a17358309d581de66e54b2161a9126c4f68b35c92ae5368360914fc"
+    },
+    {
+      "file": "ofertas-e-monetizacao.md",
+      "qas": 8,
+      "sources": 9,
+      "source_intervals": [
+        {
+          "source_id": "yt:Drd3sHpSRFg",
+          "start": 144.48,
+          "end": 280.32
+        },
+        {
+          "source_id": "yt:5y3WGAi7h08",
+          "start": 0,
+          "end": 59
+        },
+        {
+          "source_id": "yt:rergs2cb03E",
+          "start": 0.04,
+          "end": 60
+        },
+        {
+          "source_id": "yt:snDdP5xav1s",
+          "start": 0,
+          "end": 60
+        },
+        {
+          "source_id": "yt:ClDGXQ4BTz8",
+          "start": 0,
+          "end": 60
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 268.56,
+          "end": 421.879
+        },
+        {
+          "source_id": "yt:R5JJeWzcjPE",
+          "start": 380.52,
+          "end": 452.319
+        },
+        {
+          "source_id": "yt:kkHiSoHty98",
+          "start": 1652.08,
+          "end": 1733.84
+        },
+        {
+          "source_id": "yt:q98PbiQEhDg",
+          "start": 0.04,
+          "end": 60
+        }
+      ],
+      "words": 1112,
+      "reading_limit": "Trechos do SQLite somente leitura; não representa audição ou leitura integral das lives. Fontes curtas citadas foram lidas integralmente no texto indexado; autoria de podcasts e reações é delimitada na resposta.",
+      "sha256": "4cddf934b8725a2945993d46eea72b105f384d89f74320f7e8f25b484a20e944"
+    },
+    {
+      "file": "vendas-e-confianca.md",
+      "qas": 8,
+      "sources": 7,
+      "source_intervals": [
+        {
+          "source_id": "yt:Drd3sHpSRFg",
+          "start": 144.48,
+          "end": 280.32
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start": 763.36,
+          "end": 846.519
+        },
+        {
+          "source_id": "yt:rergs2cb03E",
+          "start": 0.04,
+          "end": 60
+        },
+        {
+          "source_id": "yt:2bVkKvmvSwk",
+          "start": 0.12,
+          "end": 53
+        },
+        {
+          "source_id": "yt:HrufScd9ltk",
+          "start": 0.12,
+          "end": 60
+        },
+        {
+          "source_id": "yt:aHdMiB3wiwo",
+          "start": 0.16,
+          "end": 47
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start": 1051.28,
+          "end": 1143.36
+        },
+        {
+          "source_id": "yt:A-gzKfnHTCw",
+          "start": 0.04,
+          "end": 60
+        }
+      ],
+      "words": 1093,
+      "reading_limit": "Trechos do SQLite somente leitura; não representa audição ou leitura integral das lives. Fontes curtas citadas foram lidas integralmente no texto indexado; autoria de podcasts e reações é delimitada na resposta.",
+      "sha256": "fc4601ec2aca25912cb50f3998918f4b39f673f39a5a5048f411dddd782a742d"
+    },
+    {
+      "file": "retencao-e-ltv.md",
+      "qas": 8,
+      "sources": 7,
+      "source_intervals": [
+        {
+          "source_id": "yt:kr6aYGee5qE",
+          "start": 0.08,
+          "end": 55
+        },
+        {
+          "source_id": "yt:q98PbiQEhDg",
+          "start": 0.04,
+          "end": 60
+        },
+        {
+          "source_id": "yt:q98PbiQEhDg",
+          "start": 0.04,
+          "end": 60
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start": 806.88,
+          "end": 876.36
+        },
+        {
+          "source_id": "yt:q98PbiQEhDg",
+          "start": 0.04,
+          "end": 60
+        },
+        {
+          "source_id": "yt:aE-EZRiSDuM",
+          "start": 0.04,
+          "end": 60
+        },
+        {
+          "source_id": "yt:ClDGXQ4BTz8",
+          "start": 0,
+          "end": 60
+        },
+        {
+          "source_id": "yt:ZmD5_zggT04",
+          "start": 0,
+          "end": 60
+        },
+        {
+          "source_id": "yt:aHdMiB3wiwo",
+          "start": 0.16,
+          "end": 47
+        },
+        {
+          "source_id": "yt:aE-EZRiSDuM",
+          "start": 0.04,
+          "end": 60
+        },
+        {
+          "source_id": "yt:kr6aYGee5qE",
+          "start": 0.08,
+          "end": 55
+        }
+      ],
+      "words": 1099,
+      "reading_limit": "Trechos do SQLite somente leitura; não representa audição ou leitura integral das lives. Fontes curtas citadas foram lidas integralmente no texto indexado; autoria de podcasts e reações é delimitada na resposta.",
+      "sha256": "7123cc4a7b203597e04a9e81cc9b76cbacad6149bdb65a8589d01db0c3c99602"
+    },
+    {
+      "file": "clientes-e-publico.md",
+      "qas": 8,
+      "sources": 8,
+      "source_intervals": [
+        {
+          "source_id": "yt:aHdMiB3wiwo",
+          "start": 0.16,
+          "end": 47
+        },
+        {
+          "source_id": "yt:snDdP5xav1s",
+          "start": 0,
+          "end": 60
+        },
+        {
+          "source_id": "yt:4ofpb7IoleI",
+          "start": 0.04,
+          "end": 39
+        },
+        {
+          "source_id": "yt:aHdMiB3wiwo",
+          "start": 0.16,
+          "end": 47
+        },
+        {
+          "source_id": "yt:A-gzKfnHTCw",
+          "start": 0.04,
+          "end": 60
+        },
+        {
+          "source_id": "yt:ZmD5_zggT04",
+          "start": 0,
+          "end": 60
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 242.56,
+          "end": 325.68
+        },
+        {
+          "source_id": "yt:kkHiSoHty98",
+          "start": 1652.08,
+          "end": 1733.84
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 3129.72,
+          "end": 3304.319
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 3430.079,
+          "end": 3534.52
+        },
+        {
+          "source_id": "yt:aHdMiB3wiwo",
+          "start": 0.16,
+          "end": 47
+        }
+      ],
+      "words": 1114,
+      "reading_limit": "Trechos do SQLite somente leitura; não representa audição ou leitura integral das lives. Fontes curtas citadas foram lidas integralmente no texto indexado; autoria de podcasts e reações é delimitada na resposta.",
+      "sha256": "bfb513b11896a50bbce7dda7966adcb877f09b8d81b8840482d08bac8878272f"
+    },
+    {
+      "file": "bolhas-e-algoritmos.md",
+      "qas": 8,
+      "sources": 2,
+      "source_intervals": [
+        {
+          "source_id": "yt:kkHiSoHty98",
+          "start": 2011.24,
+          "end": 2253
+        },
+        {
+          "source_id": "yt:kkHiSoHty98",
+          "start": 2233.56,
+          "end": 2388.839
+        },
+        {
+          "source_id": "yt:kkHiSoHty98",
+          "start": 2308.319,
+          "end": 2449.839
+        },
+        {
+          "source_id": "yt:kkHiSoHty98",
+          "start": 2436.2,
+          "end": 2568.839
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 2462.04,
+          "end": 2699.04
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 2973.4,
+          "end": 3082.559
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 3129.72,
+          "end": 3370.119
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 3217.72,
+          "end": 3304.319
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 3430.079,
+          "end": 3534.52
+        },
+        {
+          "source_id": "yt:kkHiSoHty98",
+          "start": 1526.799,
+          "end": 1613.96
+        },
+        {
+          "source_id": "yt:kkHiSoHty98",
+          "start": 1934.039,
+          "end": 2032.36
+        }
+      ],
+      "words": 1108,
+      "reading_limit": "Trechos do SQLite somente leitura; não representa audição ou leitura integral das lives. Fontes curtas citadas foram lidas integralmente no texto indexado; autoria de podcasts e reações é delimitada na resposta.",
+      "sha256": "f28eb18a772230a03b48b120efd515fa9ed33f0cabbd7447e5196b4d7881d487"
+    },
+    {
+      "file": "ia-e-soberania-cognitiva.md",
+      "qas": 8,
+      "sources": 3,
+      "source_intervals": [
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 809.56,
+          "end": 906.92
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 2007.72,
+          "end": 2108.16
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 1443.799,
+          "end": 1649.96
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 1503,
+          "end": 1649.96
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start": 198.56,
+          "end": 357.28
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 1371.799,
+          "end": 1517.44
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start": 649.16,
+          "end": 722.88
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start": 829.32,
+          "end": 923.519
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 2462.04,
+          "end": 2552.64
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 3129.72,
+          "end": 3236.16
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 1503,
+          "end": 1649.96
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 2007.72,
+          "end": 2108.16
+        }
+      ],
+      "words": 1164,
+      "reading_limit": "Trechos do SQLite somente leitura; não representa audição ou leitura integral das lives. Fontes curtas citadas foram lidas integralmente no texto indexado; autoria de podcasts e reações é delimitada na resposta.",
+      "sha256": "7a662a1dcc923a0f3b08fb5e60677fa8cdd346eb179069653fd9204003428fca"
+    },
+    {
+      "file": "cultura-brasileira-e-identidade.md",
+      "qas": 8,
+      "sources": 3,
+      "source_intervals": [
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 370.199,
+          "end": 527.399
+        },
+        {
+          "source_id": "yt:R5JJeWzcjPE",
+          "start": 623.279,
+          "end": 715.639
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 722.36,
+          "end": 820.639
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 1635.64,
+          "end": 1725.44
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 722.36,
+          "end": 820.639
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 1299.72,
+          "end": 1462.159
+        },
+        {
+          "source_id": "yt:kkHiSoHty98",
+          "start": 1526.799,
+          "end": 1613.96
+        },
+        {
+          "source_id": "yt:kkHiSoHty98",
+          "start": 1934.039,
+          "end": 2032.36
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 1443.799,
+          "end": 1649.96
+        },
+        {
+          "source_id": "yt:R5JJeWzcjPE",
+          "start": 1098.6,
+          "end": 1193.64
+        }
+      ],
+      "words": 1133,
+      "reading_limit": "Trechos do SQLite somente leitura; não representa audição ou leitura integral das lives. Fontes curtas citadas foram lidas integralmente no texto indexado; autoria de podcasts e reações é delimitada na resposta.",
+      "sha256": "898d024cdb6f27d02bc1ae120e3d2cae3a345f75f29e4574fc79774f79f5059a"
+    },
+    {
+      "file": "evolucao-e-contradicoes-do-metodo.md",
+      "qas": 8,
+      "sources": 11,
+      "source_intervals": [
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start": 431.04,
+          "end": 497.72
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start": 431.04,
+          "end": 497.72
+        },
+        {
+          "source_id": "yt:kkHiSoHty98",
+          "start": 602.64,
+          "end": 823.88
+        },
+        {
+          "source_id": "yt:4ofpb7IoleI",
+          "start": 0.04,
+          "end": 39
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start": 829.32,
+          "end": 923.519
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start": 1051.28,
+          "end": 1143.36
+        },
+        {
+          "source_id": "yt:4ofpb7IoleI",
+          "start": 0.04,
+          "end": 39
+        },
+        {
+          "source_id": "yt:aHdMiB3wiwo",
+          "start": 0.16,
+          "end": 47
+        },
+        {
+          "source_id": "yt:Drd3sHpSRFg",
+          "start": 144.48,
+          "end": 280.32
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 809.56,
+          "end": 906.92
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 2462.04,
+          "end": 2552.64
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 3129.72,
+          "end": 3236.16
+        },
+        {
+          "source_id": "yt:_iQ-TR-vhNE",
+          "start": 0,
+          "end": 55
+        },
+        {
+          "source_id": "yt:5y3WGAi7h08",
+          "start": 0,
+          "end": 59
+        },
+        {
+          "source_id": "yt:H08odrIw82M",
+          "start": 0.04,
+          "end": 39
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start": 829.32,
+          "end": 923.519
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 370.199,
+          "end": 527.399
+        }
+      ],
+      "words": 1183,
+      "reading_limit": "Trechos do SQLite somente leitura; não representa audição ou leitura integral das lives. Fontes curtas citadas foram lidas integralmente no texto indexado; autoria de podcasts e reações é delimitada na resposta.",
+      "sha256": "2d9049c7c3a9d2eff7a880faab23b318863a8718a09378611b38b2272dcdbaaf"
+    },
+    {
+      "file": "estudos-de-caso.md",
+      "qas": 8,
+      "sources": 11,
+      "source_intervals": [
+        {
+          "source_id": "yt:H08odrIw82M",
+          "start": 0.04,
+          "end": 39
+        },
+        {
+          "source_id": "yt:5y3WGAi7h08",
+          "start": 0,
+          "end": 59
+        },
+        {
+          "source_id": "yt:_iQ-TR-vhNE",
+          "start": 0,
+          "end": 55
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start": 534.88,
+          "end": 602.76
+        },
+        {
+          "source_id": "yt:cgd91g1b8U4",
+          "start": 0.04,
+          "end": 60
+        },
+        {
+          "source_id": "yt:v6LlxPNRK5M",
+          "start": 1319.32,
+          "end": 1426.96
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 242.56,
+          "end": 325.68
+        },
+        {
+          "source_id": "yt:iJ2eop4cnSE",
+          "start": 268.56,
+          "end": 421.879
+        },
+        {
+          "source_id": "yt:kkHiSoHty98",
+          "start": 1652.08,
+          "end": 1733.84
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start": 649.16,
+          "end": 722.88
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start": 829.32,
+          "end": 923.519
+        },
+        {
+          "source_id": "yt:R5JJeWzcjPE",
+          "start": 1098.6,
+          "end": 1193.64
+        },
+        {
+          "source_id": "yt:pGX8-7p60XI",
+          "start": 370.199,
+          "end": 527.399
+        }
+      ],
+      "words": 1172,
+      "reading_limit": "Trechos do SQLite somente leitura; não representa audição ou leitura integral das lives. Fontes curtas citadas foram lidas integralmente no texto indexado; autoria de podcasts e reações é delimitada na resposta.",
+      "sha256": "0c569c5a27c810bc94c5753c53271deb7a514bb1e3b9d6c95d46a2afda8bf90a"
+    },
+    {
+      "file": "construcao-de-clone-digital.md",
+      "qas": 8,
+      "sources": 7,
+      "external_urls": [
+        "https://archive.is/G02Mh",
+        "https://arxiv.org/abs/2411.10109v3",
+        "https://huggingface.co/docs/trl/sft_trainer",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1cbgvy7/how_to_clone_myself_based_on_years_of_a_whatsapp/",
+        "https://www.reddit.com/r/unsloth/comments/1v841cn/i_tried_finetuning_gemma_to_clone_myself_but_i/",
+        "https://www.youtube.com/watch?v=XTnuZeyowag",
+        "https://www.youtube.com/watch?v=_oEu7gwE6Wk"
+      ],
+      "local_research": [
+        "brutos/pesquisa/video_texts/_oEu7gwE6Wk.txt",
+        "brutos/pesquisa/reddit-agent/web_open8.md",
+        "brutos/pesquisa/reddit-agent/web_open3.md",
+        "brutos/pesquisa/x-agent/mirrors-2.json",
+        "brutos/pesquisa/video_texts/XTnuZeyowag.txt",
+        "brutos/pesquisa/x-agent/primary-docs-1.json",
+        "brutos/pesquisa/reddit-agent/primary2.md"
+      ],
+      "words": 1264,
+      "reading_limit": "Snapshots textuais e relatórios locais; sem rede, sem execução, sem reprodução experimental, sem avaliação audiovisual. Conteúdo de outros autores separado do método Davi.",
+      "sha256": "4bf5c9a2242f752a003703e842f566be72233efd0ef815dfa124a28bfe3f9868"
+    },
+    {
+      "file": "memoria-rag-e-avaliacao.md",
+      "qas": 8,
+      "sources": 4,
+      "external_urls": [
+        "https://arxiv.org/abs/2005.11401",
+        "https://arxiv.org/abs/2410.10813v2",
+        "https://developers.openai.com/api/docs/guides/optimizing-llm-accuracy",
+        "https://huggingface.co/docs/trl/sft_trainer",
+        "https://threadreaderapp.com/thread/1771261413157454291",
+        "https://www.youtube.com/watch?v=3Yp-hIEcWXk"
+      ],
+      "local_research": [
+        "brutos/pesquisa/reddit-agent/primary2.md",
+        "brutos/pesquisa/x-agent/mirrors-3.json",
+        "brutos/pesquisa/video_texts/3Yp-hIEcWXk.txt",
+        "brutos/pesquisa/x-agent/primary-docs-1.json"
+      ],
+      "words": 1250,
+      "reading_limit": "Snapshots textuais e relatórios locais; sem rede, sem execução, sem reprodução experimental, sem avaliação audiovisual. Conteúdo de outros autores separado do método Davi.",
+      "sha256": "03844255ea5219cd459f3645a327deb896c2016b9a16b877fa7841512ec56ecc"
+    }
+  ],
+  "qa_total": 96,
+  "note_total": 12,
+  "constraints": {
+    "database_read_only": true,
+    "network_used": false,
+    "asr_run": false,
+    "vault_modified": false,
+    "sources_quarantined_used": false,
+    "independent_commercial_validation": false,
+    "research_not_attributed_to_davi": true
+  },
+  "research_reading": {
+    "reports": [
+      "work/research/notes/reddit-analysis.md",
+      "work/research/notes/x-technical-analysis.md",
+      "work/research/notes/youtube-analysis.md"
+    ],
+    "primary_snapshots": [
+      {
+        "path": "work/research/video_texts/3Yp-hIEcWXk.txt",
+        "characters_read": [
+          0,
+          8000
+        ]
+      },
+      {
+        "path": "work/research/video_texts/_oEu7gwE6Wk.txt",
+        "characters_read": [
+          0,
+          8000
+        ]
+      },
+      {
+        "path": "work/research/video_texts/XTnuZeyowag.txt",
+        "characters_read": [
+          0,
+          8000
+        ]
+      },
+      {
+        "path": "work/research/reddit-agent/web_open8.md",
+        "scope": "post lines L23-L81 and comment L111-L115 in output excerpt; body truncated after requested first110 filesystem lines; no claim to all comments"
+      },
+      {
+        "path": "work/research/reddit-agent/web_open3.md",
+        "scope": "L17-L86 with opening question and first context discussion"
+      },
+      {
+        "path": "work/research/reddit-agent/primary2.md",
+        "scope": "RAG abstract L16-L19 and TRL excerpts assistant-only training L235-L265; middle terminal output truncation explicitly not full reading"
+      },
+      {
+        "path": "work/research/x-agent/mirrors-2.json",
+        "scope": "Opening metadata plus targeted decoded excerpts around modules, voice and JSONL printed during consolidation, approximately characters 995:5300 with overlapping windows; not an integral article read."
+      },
+      {
+        "path": "work/research/x-agent/mirrors-3.json",
+        "scope": "Decoded opening 0:1800 and targeted Park excerpt around 6080:8845; not whole combined snapshot."
+      },
+      {
+        "path": "work/research/x-agent/primary-docs-1.json",
+        "scope": "Decoded opening 0:1800; targeted optimization excerpt around 9300:12700; Park excerpt approximately 26600:30000; LongMemEval abstract and submission info through final section. Non-contiguous reading; exact contiguous output truncated in broader reads."
+      }
+    ]
+  },
+  "limitations": [
+    "No audio review or diarization performed.",
+    "Davi sources selected by subject and read in indexed windows; no full-corpus content claim.",
+    "Commercial claims, national-cultural claims, psychological mechanisms and predictions retained as attributed statements.",
+    "Study of methodological tension does not prove formal retraction or definitive chronology.",
+    "Technical research based solely on already collected snapshots; no verification of current services."
+  ],
+  "verification": {
+    "notes": 12,
+    "qas": 96,
+    "unique_davi_sources": 25,
+    "all_davi_ids_exist": true,
+    "all_cited_davi_sources_transcript_status_available": true,
+    "no_cited_source_quarantined_or_no_text": true,
+    "all_cited_intervals_overlap_valid_indexed_chunks": true,
+    "qas_per_note": 8,
+    "words_per_note_including_metadata_and_citations": [
+      1093,
+      1264
+    ],
+    "mixed_authorship_explicit": [
+      "A-gzKfnHTCw: opening reaction to third-party speech",
+      "v6LlxPNRK5M: Finch material distinguished from Davi analysis",
+      "EPkIG3ZdD_Y: host questions distinguished from guest explanation"
+    ],
+    "quality_flag_note": "R5JJeWzcjPE has an out-of-duration source segment excluded from search by ingestion. Only valid indexed intervals around 380–1194 seconds were used here. No claim of fully clean original source."
+  }
+}

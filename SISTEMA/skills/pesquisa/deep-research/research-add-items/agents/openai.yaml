@@ -1,0 +1,3 @@
+interface:
+  display_name: "Research Add Items"
+  short_description: "Add items (research objects) to existing research outline."

@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-49b70d524c4c49622b78
+name: offers-oferta
 description: "Construir proposta de valor, bônus, garantia, prova e redução de risco. Use em Oferta / Estratégia da oferta."
 metadata:
   departamento: oferta
   especialista: alex-hormozi
   skill-id: OFE-EST-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # offers
 
 ## Especialista e contexto

@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-TlC0xk8OD_8",
+  "video_id": "TlC0xk8OD_8",
+  "url": "https://www.youtube.com/watch?v=TlC0xk8OD_8",
+  "title": "Como melhorar a sua conversão usando copywriting e inteligência artificial. Comando completo!",
+  "channel": "André Cia",
+  "channel_id": "UCnz_Ii_zBRZGbZYyKozLc0A",
+  "duration_seconds": 91,
+  "priority": 80,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20230223",
+  "caption_files": [
+    "TlC0xk8OD_8.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:36:10Z",
+  "platform": "YouTube",
+  "caption_sha256": "a29c20460447adbaeca0b0ae49ef55c84b690a762e25c90884f8587e0da7d8ad",
+  "transcript_word_count": 298,
+  "raw_path": "brutos/fontes/yt-tlc0xk8od-8.md",
+  "treated_path": "tratados/fontes/yt-tlc0xk8od-8.md",
+  "metadata_path": "brutos/metadados/yt-tlc0xk8od-8.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

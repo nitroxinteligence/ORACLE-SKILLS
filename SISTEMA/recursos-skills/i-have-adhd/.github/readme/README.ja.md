@@ -62,7 +62,7 @@ Install the i-have-adhd skill/plugin from https://github.com/ayghri/i-have-adhd,
 
 ## 10のルール
 
-ルールは10個。全文は [SKILL.md](../../skills/i-have-adhd/SKILL.md) を参照してください。
+ルールは10個。全文は [SKILL.md](../../skills/i-have-adhd/UPSTREAM-SKILL.md) を参照してください。
 
 1. 次に取る行動から始める。
 2. 複数ステップの作業には番号を付ける。

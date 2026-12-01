@@ -1,0 +1,1528 @@
+---
+id: "dr-tratados-transcricoes-yt-4enmjpzdezi"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/4enmJpzDezI.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=4enmJpzDezI"
+source_path: "brutos/davi/youtube_native/4enmJpzDezI.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "99aab9b35137acff5940d577dc9b53cbddabc7d36568fbb1a4c54f7da79cd7e1"
+trust_status: "unreviewed"
+source_id: "yt:4enmJpzDezI"
+source_date: "2022-08-10"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3699
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# COMO CRIAR UM MOVIMENTO E DOUTRINAR UMA TRIBO
+
+Fonte: [COMO CRIAR UM MOVIMENTO E DOUTRINAR UMA TRIBO](https://www.youtube.com/watch?v=4enmJpzDezI). Publicação: 2022-08-10. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/4enmJpzDezI.json`)
+
+Notas de revisão textual: `{"reading_mode": {"type": "thematic_segments", "selection_rule": "segment.start in [start,end)", "windows_seconds": [[300, 540], [610, 930], [995, 1460], [2300, 2430], [2610, 2760], [2880, 3140]], "segments_read": 653, "available_segments": 1485}}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/inimigo-em-comum|Inimigo em comum]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.00** tudo em Ribas a Carli fez parte uma das
+- **00:02.88** minhas ventoinhas quando ela falou desse
+- **00:04.26** novo sexo esse Rider novo sexo foi tudo
+- **00:06.06** que não é bom
+- **00:07.92** que nome bom ah não mas não sei
+- **00:10.52** ah muito tempo estava até escrevendo um
+- **00:13.38** livro mas não sei se vai pegar o [ __ ]
+- **00:14.88** que nome bom e assim quando o nome do
+- **00:16.74** movimento é bom para não ter nada
+- **00:20.04** já vai e quando tem o nome bom e a
+- **00:23.28** mensagem também é [ __ ] pronto Store não
+- **00:25.56** é à toa que vocês estão aqui isso Davi
+- **00:27.30** Ribeiro sou especialista em criação de
+- **00:28.68** movimento eu ajudo pessoas como vocês
+- **00:30.54** que tem mensagem para passar para o
+- **00:32.82** mundo e pensa assim tá legal marketing
+- **00:36.06** digital lançamento mentoria beleza isso
+- **00:40.74** são estratégias operacionais mas o que
+- **00:43.86** que é o foco da coisa
+- **00:45.66** fora a todas as estratégias operacionais
+- **00:47.82** Qual que é o grande foco da coisa qual
+- **00:50.10** que é o grande meio do caminho Qual que
+- **00:51.36** é o grande propósito único de você ir lá
+- **00:54.36** colocar a cara numa câmera e vender a
+- **00:57.60** sua ideia e vender para as pessoas e
+- **00:59.34** fazer uma mentoria e fazer um curso o
+- **01:01.08** foco de ser um movimento foco disse é
+- **01:03.78** você fazer com que as pessoas se tornem
+- **01:06.00** fiéis e evangelizadoras da sua marca
+- **01:09.18** pera aí deve estar longe demais essa
+- **01:11.10** história para mim então vamos para onde
+- **01:12.96** ela começou
+- **01:13.94** a ideia do movimento ela nasce de uma
+- **01:16.50** coisa muito interessante que chama-se
+- **01:18.12** the Dream On thousand de Thousand os mil
+- **01:21.48** dos sonhos quando a gente entra na
+- **01:23.82** internet hoje a gente vê um mundo em que
+- **01:26.34** parece que tem cliente infinito e uma
+- **01:28.74** cena azul e um monte de lixo um monte de
+- **01:30.48** gente um monte de coisa e a gente não
+- **01:32.70** sabe muito bem para onde
+- **01:35.34** e vocês já devem ter caído naquele
+- **01:38.10** contínuo de que preciso ter clientes
+- **01:39.90** infinitos precisa investir milhões em
+- **01:42.30** tráfego preciso fazer lançamentos
+- **01:44.16** gigantescos tem mais e mais clientes e o
+- **01:47.34** final das contas e suíte frustrando e a
+- **01:49.14** cada vez mais te deixando travado e a
+- **01:50.64** cada vez mais deixando o teu Business
+- **01:52.34** num platô quem é que já sentiu isso de
+- **01:55.80** pensar que tinha que escalar
+- **01:56.82** infinitamente e não sabe para onde
+- **01:59.16** sabe o que acontece o conceito do
+- **02:01.26** dreaminghausente ele vem para mudar isso
+- **02:03.32** vinha montar é você entender que você
+- **02:06.12** não precisa ter clientes infinitos você
+- **02:09.12** precisa de mil fãs
+- **02:11.64** com mil fãs fiéis você tem um negócio
+- **02:13.44** multimilionário para o resto da vida
+- **02:16.50** eu sei que tem um monte de Guru na
+- **02:18.06** internet fica falando assim kkk
+- **02:20.48** que é custo de aquisição por cliente tá
+- **02:22.92** quero que vocês primeiro fiquem com
+- **02:25.56** amizade com intimidade com esses dois
+- **02:27.12** termos que eu vou usar bastante caqui
+- **02:28.74** que é o custo de aquisição por cliente e
+- **02:30.78** LTV que é o Lifetime que é basicamente
+- **02:33.80** quanto tempo aquela pessoa compra de
+- **02:36.24** novo de novo de novo de você muita gente
+- **02:38.70** acha e os gurus pregam isso que na
+- **02:41.22** internet você tem clientes infinitos
+- **02:43.38** pessoas infinitas você pode investir
+- **02:46.08** tráfego até o talo que você sempre vai
+- **02:47.52** ter gente comprando de você mas isso é
+- **02:48.90** mentira
+- **02:50.64** chega uma hora que tem um platô chega
+- **02:53.40** uma hora que tem uma bolha chega uma
+- **02:55.68** hora que acaba a quantidade de pessoas
+- **02:57.12** que estão dispostas a pagar seja o preço
+- **02:59.64** que for pela tua mensagem pelo pela
+- **03:01.68** mensagem que tem um negócio de entrega
+- **03:03.90** então foco de vocês tem que ser parar de
+- **03:08.22** pensar em ter cá que baixo
+- **03:11.04** e começar a pensar em ter LTV alto
+- **03:16.86** se eu pago
+- **03:18.72** r$ 100 por um cliente e esse cliente
+- **03:21.90** compra quatro vezes a mil reais de mim
+- **03:25.68** faz sentido ter pagado 100 por ele sim
+- **03:27.54** ou não
+- **03:29.94** agora se eu pago r$ 10 por um cliente
+- **03:31.80** que paga 100 uma vez só
+- **03:33.96** não faz sentido né
+- **03:35.88** Então você percebe que esse jogo
+- **03:39.48** desbalanceado e o foco tem que ser
+- **03:41.64** sempre no aumento do LTV e não não
+- **03:44.40** abaixo do crack não ia baixar o crack
+- **03:46.14** porque chega um momento que não tem mais
+- **03:49.32** para onde abaixar o crack que você já
+- **03:51.72** todo mundo que já tinha que te ver te
+- **03:53.16** viu
+- **03:54.96** aí duas opções você se candidata a
+- **03:57.24** presidente igual Paulo Marcelo fez para
+- **03:58.98** furar a bolha e falar [ __ ] pelo amor de
+- **04:00.84** Deus tem ninguém mais nessa internet que
+- **04:02.76** não me conheça ou me ama ou me odeiam
+- **04:04.50** mas me conhecer todo mundo conhece então
+- **04:06.18** espera aí ô quem é do da casa do não sei
+- **04:09.60** o quê lá no quando esse aí não me
+- **04:11.52** conhece né E aí vai vender curso para
+- **04:13.98** quem não sabe o que que é curso
+- **04:15.78** só que é muito mais caro fazer isso e
+- **04:18.06** dentro de uma escala de curto Médio
+- **04:19.98** prazo o teu foco tem que ser sempre
+- **04:23.58** fidelizar quem já está dentro
+- **04:27.54** eu quero que vocês falem assim ó fala
+- **04:29.16** assim quando eu falar você repetem andar
+- **04:31.26** com quem quer andar
+- **04:34.44** animação Gente pelo amor de Deus [ __ ]
+- **04:37.40** eu sei que vocês almoçaram agora andar
+- **04:39.90** tem que andar
+- **04:42.12** correr com quem quer correr
+- **04:45.18** voar com quem quer voar
+- **04:47.88** Então você separa as suas audiências
+- **04:49.98** todo o teu público todo o teu cliente
+- **04:52.02** ideal nesses três pontinhos Você anda
+- **04:54.54** com quem quer andar corre com quem
+- **04:56.34** correr vou com o que quer voar só Qual
+- **04:59.34** que é o grande segredo desse game todo é
+- **05:01.44** a pessoa andar com você várias vezes
+- **05:03.86** correr com você várias vezes voar com
+- **05:07.38** você várias vezes a mesma pessoa
+- **05:09.50** assim você nunca mais tem que se
+- **05:11.46** preocupar com preço de Lead em
+- **05:12.90** lançamento E é isso que construiu um
+- **05:15.12** movimento faz por você
+- **05:16.46** quando você constrói o movimento eu já
+- **05:18.66** vou chegar nos quatro pilares para você
+- **05:20.34** qualquer uma de vocês sai daqui como o
+- **05:21.78** vento pronto quando você constrói um
+- **05:23.70** movimento você faz com que quem não te
+- **05:25.68** conhece veja aquilo ali identifica uma
+- **05:28.68** tribo
+- **05:29.58** e quando alguém de fora identifica uma
+- **05:31.56** tribo acontece o que existe uma coisa
+- **05:33.12** que acontece na tua cabeça que chama-se
+- **05:34.68** fumo
+- **05:35.78** Fear of Missing out ou seja medo de
+- **05:39.30** ficar de fora sabe quando você tava no
+- **05:41.34** colégio e tinham várias amiguinhas na
+- **05:42.84** rodinha e você ficava de fora você ah
+- **05:44.42** queria ser amiga delas acontece a mesma
+- **05:47.28** coisa com o teu cliente quando ele
+- **05:48.48** identifica uma tribo
+- **05:50.46** quando ele vê que tem pessoas ali
+- **05:51.90** pessoas que se parecem pessoas que
+- **05:53.88** pertencem entre si e essa pessoa tá de
+- **05:55.86** fora quando você cria um nome para o seu
+- **05:58.08** movimento uma identidade para essa tribo
+- **05:59.64** todo mundo que tá de fora começa a olhar
+- **06:02.04** para você não porque você fez alguma
+- **06:04.74** coisa bombástico ou investir milhões em
+- **06:06.54** tráfego mas porque existe uma coisa
+- **06:08.10** muito antropológica
+- **06:09.98** inconsciente no ser humano que é ver um
+- **06:12.84** grupinho e pensar Hum quero pertencer
+- **06:16.14** então aí você já basta teu Card querendo
+- **06:18.24** ou não
+- **06:19.44** só que vai além
+- **06:21.42** no momento em que essa pessoa entra
+- **06:24.96** nesse processo
+- **06:27.06** ela se sente tão acolhida
+- **06:29.30** ela sente que o mundo ali dentro é tão
+- **06:31.92** diferente do mundo lá fora que ela não
+- **06:34.50** quer mais sair é o que as igrejas
+- **06:36.00** evangélicas fazem é o que as ordens
+- **06:37.80** iniciais fazem é que os partidos
+- **06:39.78** políticos fazem
+- **06:42.66** tem movimentos grandes tribos grandes
+- **06:46.20** ordens iniciais que até muda o nome da
+- **06:48.72** pessoa quando a pessoa entra
+- **06:50.94** agora você não é mais Natália você é
+- **06:53.28** codinome e tal Porque aí você corrompe
+- **06:56.16** até a identidade da pessoa para ela
+- **06:57.72** sentir que é uma pessoa diferente
+- **06:59.66** a pessoa entra na tribo indígena ganha o
+- **07:02.28** nome Guarani Pronto já é outra pessoa
+- **07:04.50** fodeu ela sente uma identidade muito
+- **07:07.08** mais forte com aquilo ali e fica muito
+- **07:08.94** mais difícil para ela separar a
+- **07:11.22** identidade dela a identidade da tribo
+- **07:13.02** quando você faz isso você tem dinheiro
+- **07:14.82** infinito Davi [ __ ] técnica de
+- **07:16.74** manipulação é
+- **07:18.02** Hitler fez a mesma coisa
+- **07:21.66** E você tem que fazer também
+- **07:23.94** só que para tua mensagem do bem a
+- **07:26.22** estratégia é a mesma o modelo é o mesmo
+- **07:29.22** porque o pertencimento do ser humano é
+- **07:30.96** um só e uma das coisas mais naturais do
+- **07:33.24** ser humano tem nada mais natural nada
+- **07:35.70** mais antropológico do ser humano do que
+- **07:38.46** o pertencimento do que fazer parte de
+- **07:41.22** alguma coisa do que dizer eu sou isso
+- **07:43.50** aqui o ser humano ele tem uma tendência
+- **07:47.24** a precisar da identidade
+- **07:51.06** a gente não consegue não se dar nome
+- **07:53.48** percebe todo mundo aqui tem nome quando
+- **07:56.88** você nasce você não é nada você é o
+- **08:00.00** filho de um nada com outro nada e se
+- **08:02.94** nada e esse outro nada só são alguma
+- **08:04.38** coisa porque eles têm nome e vem a
+- **08:06.36** pessoa te dar um nome aí você passa a
+- **08:09.06** ser alguma coisa e você pode dizer eu
+- **08:10.98** sou
+- **08:12.72** poder dizer eu sou tem a ver com ego do
+- **08:16.02** ser humano tem a ver com a identidade
+- **08:17.16** tem a ver com aquilo que é mais
+- **08:18.66** importante para ele que é o entendimento
+- **08:20.76** próprio a gente só não é o chimpanzé
+- **08:23.22** porque a gente tem entendimento próprio
+- **08:25.26** faz sentido sim ou não
+- **08:27.42** pronto
+- **08:29.04** então a gente passa a não trabalhar mais
+- **08:31.08** com marketing digital
+- **08:32.72** Mas trabalhar com que existe de mais
+- **08:35.46** profundo na consciência humana e na
+- **08:39.36** inconsciência humana que a identidade é
+- **08:41.76** o eu sou é o eu faço parte é a tribo
+- **08:44.78** E aí existe o seguinte tá
+- **08:47.48** ela parte por três pilares o
+- **08:50.46** pertencimento a identificação
+- **08:53.52** e a comunidade eu vou chegar na
+- **08:55.26** Constância da comunidade já já
+- **08:57.30** vocês lembram quando quem aqui tava vivo
+- **09:00.84** tava vivo todo mundo tava vivo mas assim
+- **09:03.00** quem que tava ligado na época que todo
+- **09:06.06** fone de ouvido era preto vocês lembram
+- **09:08.82** que o fone de ouvido do Alckmin
+- **09:11.24** que que a Apple fez para revolucionar
+- **09:13.74** isso aí ela criou um fone de ouvido
+- **09:16.02** branco
+- **09:17.46** o primeiro fone de ouvido branco foi o
+- **09:19.56** fone de ouvido da Apple
+- **09:21.12** e que acontecia quando você tava lá
+- **09:22.80** correndo no parque Ouvindo uma
+- **09:25.86** musiquinha e via outra pessoa de fone
+- **09:27.72** branco
+- **09:28.92** essa pessoa é parecida comigo
+- **09:32.70** ela comprou o mesmo produto que eu
+- **09:36.24** é por isso que quando você vê alguém com
+- **09:37.74** iPhone parecido com teu você vê alguém
+- **09:39.84** com uma roupa parecida e as mulheres do
+- **09:42.00** blazerzinho né você sente essa
+- **09:44.94** identificação você pensa [ __ ] ela é
+- **09:46.26** parecida comigo deixa eu me conectar
+- **09:47.28** você fica uma coisa extremamente natural
+- **09:50.88** Então você percebe como o processo de
+- **09:54.48** identificação com a pessoa para que você
+- **09:56.40** não precisa gastar muita cop não precisa
+- **09:59.04** gastar muita energia e muito compra tem
+- **10:01.80** desconto é muito mais inconsciente do
+- **10:04.08** que parece
+- **10:05.64** E aí que nascem os pilares
+- **10:08.52** são cinco mas eu vou falar os primeiros
+- **10:11.28** quatro e depois vou voltar para o quinto
+- **10:12.84** porque eu já falei dele
+- **10:15.42** Quatro Pilares para você construir o
+- **10:18.18** movimento para você fazer com que as
+- **10:20.82** pessoas que não te conhecem sim então
+- **10:23.34** fomos e queiram te conhecer e as pessoas
+- **10:26.10** que estão ali dentro
+- **10:29.36** sintam-se fiéis e evangelizadores
+- **10:32.10** daquilo ali e passou-se uma luz na minha
+- **10:35.16** frente
+- **10:36.02** sinta-se fiéis evangelizadores daquilo
+- **10:38.28** ali
+- **10:39.36** o primeiro Pilar chama-se ideal
+- **10:42.02** grande ideal escreve assim ó grande
+- **10:44.52** ideal fala grande ideal
+- **10:47.28** que vocês falarem eu falo vocês falarem
+- **10:49.44** que quando você fala uma coisa que você
+- **10:50.88** escuta você absorve muito mais um grande
+- **10:53.76** ideal na Copa e chamam de Big é dia sabe
+- **10:57.42** o lançamento
+- **10:58.82** seu grande ideal o grande ideal é tudo
+- **11:01.86** aquilo que você acredita porque as
+- **11:03.66** pessoas elas não compram um produto elas
+- **11:06.48** não compram serviços muito mais do que
+- **11:08.94** produto serviço garrafinha caderninho
+- **11:10.92** mentoria Elas compram ideologia
+- **11:14.94** que tem a ver com a identidade que é o
+- **11:17.64** processo de você olhar para aquilo ali e
+- **11:19.14** falar [ __ ] eu faço parte disso aqui eu
+- **11:20.64** sou isso aqui eu acredito nisso aqui eu
+- **11:22.80** sou eu faço parte eu acredito é sempre
+- **11:25.02** aquela coisa do ser humano órfão
+- **11:27.06** inconsciente dele mesmo que não consegue
+- **11:28.98** se entender internamente e por isso
+- **11:30.90** surge a necessidade do preciso ser
+- **11:32.52** alguma coisa preciso pertencer alguma
+- **11:34.20** coisa preciso dizer que eu acredito em
+- **11:36.18** alguma coisa
+- **11:37.74** né a gente não tem opinião política
+- **11:42.18** a gente tem pertencimento com opiniões
+- **11:44.28** criadas com ideologias e mesmo que não
+- **11:47.70** eu sou isento você faz parte da tribo
+- **11:49.86** dos 200 os 200 também são uma tribo que
+- **11:52.56** escolheram ser exemplos atribulando as
+- **11:55.02** coisas mais inconscientes do ser humano
+- **11:56.40** então o primeiro Pilar é o grande ideal
+- **11:59.78** segundo Pilar é um líder forte fala
+- **12:02.34** assim ó Líder forte
+- **12:04.62** pessoas se identificam com pessoas não
+- **12:07.80** adianta você ir lá e botar uma marquinha
+- **12:09.60** bonitinha uma logo bonitinha com as
+- **12:12.36** letrinha bonitinha que a pessoa fala tá
+- **12:13.98** uma marca agora se chega você
+- **12:17.40** com teus defeitos com a tua vida com os
+- **12:19.74** teus princípios com aquilo que você
+- **12:20.82** acredita com as suas crenças que
+- **12:22.20** acontece a pessoa Ah gostei dessa pessoa
+- **12:25.02** fonezinho branco da Apple ela é parecida
+- **12:27.24** comigo e aí existe identificação com o
+- **12:30.36** líder então grande ideal e um líder
+- **12:32.04** forte não existe Movimento Sem Líder
+- **12:34.44** forte não nazismo é Adolf Hitler não é
+- **12:36.90** cristianismo é Jesus Cristo não é o
+- **12:39.60** movimento pelos negros nos Estados
+- **12:40.74** Unidos é Martin Luther King é mal com x
+- **12:43.34** São pessoas que passam suas mensagens e
+- **12:46.50** as pessoas se identificam com elas e
+- **12:48.36** remetem a elas essa mensagem certo
+- **12:51.78** já existe o terceiro Pilar fala assim ó
+- **12:54.96** inimigo comum
+- **12:57.84** Davi mas eu não tenho inimigos tem mas
+- **13:01.44** eu não quero ter [ __ ] você tem mesmo
+- **13:05.46** que você diga Eu não tenho inimigos você
+- **13:07.68** dizer que não tem inimigos já é você ser
+- **13:10.98** inimigo de quem tem inimigo
+- **13:13.44** você sempre está a favor de algo e
+- **13:15.24** contra algo não existe a isenção
+- **13:16.74** completa da moral cara eu não estou em
+- **13:19.26** lugar nenhum agora eu não tenho nem
+- **13:20.58** Aliados nem inimigos se você defende um
+- **13:24.00** lado você é inimigo do lado que não
+- **13:25.92** defende esse lado e ponto final e o
+- **13:28.26** inimigo comum ele é um dos pontos de
+- **13:30.66** maior movimentação
+- **13:33.36** de seres humanos que existe eu fui na
+- **13:36.36** Paulista esse final de semana lá em São
+- **13:38.52** Paulo detesto São Paulo mas foi
+- **13:40.20** interessante ver a FIESP Onde colocar o
+- **13:43.32** pato para tirar o PT do poder e a galera
+- **13:46.02** fala Dilma Ei Dilma tomar no cu os
+- **13:50.28** liberais e os conservadores juntos
+- **13:53.46** tantos liberais quantos conservadores
+- **13:55.86** sempre sediaram era um Deus para família
+- **13:58.86** aquela coisa meio sabe engessada e o
+- **14:01.74** outro livro em mercado tudo certo regula
+- **14:03.84** [ __ ] e os dois se uniram para tirar o
+- **14:07.14** PT do poder é porque ele se gostam sim
+- **14:09.54** ou não eu quero do quê Porque é do
+- **14:11.64** inimigo comum
+- **14:13.56** você tem um inimigo comum
+- **14:16.32** duas pessoas que talvez não se gostam
+- **14:18.36** tanto vão junto
+- **14:21.66** Então como é que você faz para União
+- **14:23.10** comunidade fala assim ó inimigo comum
+- **14:26.12** mesmo que as pessoas
+- **14:29.70** [ __ ] derrubando as coisas mesmo que as
+- **14:32.04** pessoas elas olham para você e não se
+- **14:35.58** identificam de primeira
+- **14:38.04** e não se identificam de primeira mesmo
+- **14:40.02** que as pessoas olhem para você e pensem
+- **14:41.64** assim porque não gostei da carne tá ela
+- **14:44.10** tá falando um negócio interessante mas
+- **14:45.66** não foi com a cara dela se ela vai e
+- **14:47.58** bate no inimigo que você também tem você
+- **14:49.08** fala oi tudo bem cadê custa justamente
+- **14:51.90** porque você tem essa tendência muito
+- **14:54.96** mais facilmente querer lutar contra
+- **14:58.56** o teu inimigo do que a favor dos seus
+- **15:01.08** ideais a guerra ela é uma coisa muito
+- **15:03.96** interna do ser humano a gente gosta de
+- **15:06.90** lutar contra alguma coisa é muito mais
+- **15:08.64** fácil para a gente apontar o dedo do que
+- **15:10.26** criar uma coisa nova né
+- **15:12.24** usa isso a seu favor inimigo comum um
+- **15:15.66** dos grandes motivos pelo qual
+- **15:16.92** especialistas líderes de movimento hoje
+- **15:18.96** não conseguem escalar
+- **15:22.26** é porque tá muito paz e amor não tem
+- **15:25.44** muro alto e o que que o muro alto faz
+- **15:28.20** com você você vai imaginar agora aqui na
+- **15:30.30** frente ó mas tem que ter um
+- **15:32.94** se nesse feudo os muros são altos quem
+- **15:36.12** tá fora não consegue entrar porque o
+- **15:37.68** muro é alto mas quem tá dentro também
+- **15:39.30** não consegue sair
+- **15:41.16** quanto mais baixo o muro mais fácil quem
+- **15:44.04** tá fora entra Mas você agrada todo mundo
+- **15:45.80** mas mais a pessoa de dentro pode cagar
+- **15:48.36** para você ir para o concorrente
+- **15:50.94** aí a gente volta ao conceito do Dream On
+- **15:53.40** thousand
+- **15:55.20** você não precisa ter todo mundo dentro
+- **15:56.76** do teu mundo até porque todo mundo vai
+- **15:58.14** encher a [ __ ] do teu saco nem todo
+- **16:00.54** mundo é o teu cliente ideal
+- **16:02.64** o teu cliente ideal é o teu Lan housente
+- **16:04.92** é quem tá ali dentro daquele feudo e é
+- **16:07.26** para eles que você fala e só para eles
+- **16:08.70** ah mas tem pessoas Davi que estão me
+- **16:10.68** seguindo E essas pessoas não são os meus
+- **16:14.28** clientes ideais Mas elas estão ali sabe
+- **16:16.20** eu ficaria tão triste se elas parassem
+- **16:18.66** de me assistir entendeu Onde tá o
+- **16:20.88** problema
+- **16:22.26** você tá querendo falar fino para todo
+- **16:24.24** mundo ao invés de falar Grosso para uma
+- **16:25.86** galera só
+- **16:27.30** você falar Grosso para uma galera só tô
+- **16:29.16** Impacto maior ou menor muito maior
+- **16:31.46** porque é para aquela galera
+- **16:33.24** identificação é com aquela galera
+- **16:36.18** aí que nasce o quarto Pilar a comunidade
+- **16:39.02** fala assim ó comunidade
+- **16:42.54** fala assim ó
+- **16:45.18** o nick ação
+- **16:49.32** comunicação que comunicação senão a
+- **16:53.10** linguagem para criar comunidades
+- **16:58.22** com unidade que que é uma comunidade
+- **17:02.70** são pessoas com a mesma linguagem que
+- **17:05.28** agem com unidade
+- **17:07.80** Então quais são os quatro pilares que
+- **17:09.54** construiu o movimento um grande ideal
+- **17:13.14** é quando eu digo Brasil acima de todos
+- **17:15.48** Deus acima de tudo isso é o grande ideal
+- **17:18.86** é quando eu digo por exemplo
+- **17:22.34** seja mudança que você quer no mundo
+- **17:24.48** grande ideal
+- **17:27.08** isso é um grande ideal é você ter uma
+- **17:29.70** ideia
+- **17:30.78** utópica isso aqui é segredo lembra o
+- **17:33.66** tópica para que as pessoas tenham que
+- **17:35.46** infinitamente correr atrás dela o
+- **17:37.44** impossível só o impossível nos interessa
+- **17:39.18** é um baita do ideal top que ninguém
+- **17:41.28** nunca vai atingir o impossível porque
+- **17:42.48** que [ __ ] é impossível mas eu quero eu
+- **17:43.74** tô indo entendeu as pessoas gostam dessa
+- **17:46.14** [ __ ] de querer e alguma coisa que não
+- **17:47.70** existe [ __ ] a gente Reza para Deus cara
+- **17:49.92** e não que Deus não existe ele existe mas
+- **17:52.14** que que é Deus não sei mas eu tô indo
+- **17:53.40** porque eu me sinto bem esse é o ideal
+- **17:56.46** tópico
+- **17:57.62** é você ir para alguma coisa que você
+- **17:59.82** realmente acredita mas que deixa
+- **18:03.74** todo mundo ali cada um interpreta como
+- **18:06.48** quem tá todo mundo feliz esse é o grande
+- **18:08.52** ideal
+- **18:10.32** só que para esse grande ideal ser
+- **18:12.18** plausível
+- **18:14.70** precisa existir um líder que a
+- **18:16.74** representação
+- **18:18.20** arquetípica desse grande ideal
+- **18:22.80** Ou seja eu represento tudo aquilo que eu
+- **18:24.84** acredito de maneira tangível na terra
+- **18:27.42** para que você chegue até mim você fale
+- **18:29.04** [ __ ] não entendi nada lá mas gostei
+- **18:30.36** desse cara aí você continua indo e esse
+- **18:34.14** cara ele aponta o inimigo ele fala sobre
+- **18:36.00** os teus problemas suas sombras mais
+- **18:37.56** profundas e ele apontam o inimigo ele
+- **18:39.06** falar com o pé daquele cara ali você
+- **18:41.70** fala é mesmo vamos matar ele Pronto seu
+- **18:44.34** une uma comunidade
+- **18:45.68** tem isso depois é muito mais pessoas
+- **18:48.00** pela raiva do que pelo amor
+- **18:50.34** muito mais fácil que as pessoas se movem
+- **18:53.34** muito mais pela raiva é o princípio
+- **18:54.66** humano mais perto do mundo que é o
+- **18:56.94** princípio de quando o cu fecha a mente
+- **18:58.20** abre
+- **18:59.82** Esse é o princípio mais mas todos os
+- **19:03.30** princípios do ser humano que é o
+- **19:04.62** princípio do cara tô com medo tô indo Ah
+- **19:06.84** não tô de boa porque a zona de
+- **19:08.10** desconforto ela faz a gente querer agir
+- **19:10.56** e quando a gente ouve um inimigo quando
+- **19:13.08** a gente ouve o nome de alguma coisa que
+- **19:14.46** dói na gente a gente quer ir atrás a
+- **19:16.02** gente quer bater a gente quer matar isso
+- **19:17.70** engaja as pessoas
+- **19:19.62** E aí existe a comunidade
+- **19:22.80** que é você doutrinar internamente as
+- **19:26.22** pessoas para seguirem você
+- **19:30.54** o princípio da comunidade ele parte do
+- **19:32.46** princípio chamado ldt fala assim ó ldt
+- **19:35.36** linguagem de doutrinação de tribo
+- **19:39.66** que que você tem que fazer no Instagram
+- **19:41.40** você tem que fazer conteúdo Ou você tem
+- **19:43.98** que fazer ldt ldt
+- **19:47.22** você tem que dar dica você não tem que
+- **19:49.38** ensinar só ensinar igual Professor
+- **19:51.00** sentar aqui eu vou ficar então porque os
+- **19:53.58** padrões antropológicos do ser humano
+- **19:55.38** todo mundo dormiu o que que tem fazer
+- **19:57.00** linguagem de doutrinação de tribo é para
+- **20:00.00** alguma coisa por alguma coisa é contra
+- **20:01.74** alguma coisa é conosco pronto
+- **20:05.84** na cabeça um grande ideal eu sou a líder
+- **20:10.50** forte tem um inimigo comum tem um ali
+- **20:12.78** uma identidade da comunidade Mas beleza
+- **20:14.34** o que sou eu aí vem o que um pilar o
+- **20:16.50** nome
+- **20:18.78** Lembra que eu falei que o que tem nome
+- **20:20.40** não existe
+- **20:22.56** que que fez a Carline e do ponto a ao
+- **20:25.08** ponto b do ideal dela ela sempre teve
+- **20:27.96** esse grande ideal das mulheres líderes
+- **20:29.82** só que da onde que a parada começou a
+- **20:31.98** andar o novo sexo
+- **20:34.68** porque você tem todo uma carga simbólica
+- **20:36.90** em cima de um nome quando você é um ser
+- **20:41.16** feito de carne e osso é muito difícil de
+- **20:42.84** explicar agora você fala Maria pronto
+- **20:47.22** com o nome forte com o nome impactante
+- **20:49.74** as coisas ficam muito mais fáceis de
+- **20:52.20** explicar
+- **20:53.82** e quanto mais Óbvio impactante épico for
+- **20:57.00** o nome mais as pessoas
+- **20:58.92** dão aquela respirada Funda quando
+- **21:00.84** escutam seu nome fala Não sei o que que
+- **21:02.22** é mas tô querendo esse não sei o que que
+- **21:04.74** é mas tô querendo é tudo que você
+- **21:05.88** precisa para baixar teu
+- **21:08.40** e o LTV vem Justamente na doutrina
+- **21:12.36** Vocês pegaram grande ideal
+- **21:15.20** Líder forte inimigo e comunidade
+- **21:19.50** pegaram guarde isso aqui agora eu vou
+- **21:22.56** falar para vocês um pouquinho mais
+- **21:23.70** profundo dá para ir mais profundo dá
+- **21:25.02** para ir pouquinho mais vamos falar da
+- **21:27.60** doutrinação
+- **21:29.58** a doutrinação em si ela acontece por
+- **21:32.58** sete Pilares
+- **21:34.38** não são mais quatro são sete
+- **21:37.92** e sete Pilares são os mesmos Pilares que
+- **21:40.44** fazem a religião católica ser tão antiga
+- **21:46.56** quando você
+- **21:49.20** entra na igreja
+- **21:51.72** Qual que é a primeira coisa que você tem
+- **21:53.34** contato
+- **21:55.68** quando você começa a ler a Bíblia Nana
+- **21:57.72** não a primeira coisa que você tem
+- **21:59.46** contato quando você é criancinha e você
+- **22:01.74** pergunta papai de onde eu vim porque a
+- **22:05.16** primeira coisa que você tem contato
+- **22:06.00** Gênesis
+- **22:08.84** Vamos mudar para mito
+- **22:12.42** mito Vamos mudar para história de
+- **22:14.76** criação
+- **22:16.92** o primeiro dos pilares é história de
+- **22:18.96** criação fala assim ó história de criação
+- **22:21.68** que que é uma história de criação quando
+- **22:24.36** eu falo para você oi compre a minha
+- **22:27.78** mentoria só falar Tá bom mas quem é você
+- **22:30.02** aí que que eu vou fazer eu vou contar da
+- **22:32.22** onde eu vim eu vou contar pelo que eu
+- **22:34.74** passei eu vou contar o que me faz ser
+- **22:36.78** autoridade para dizer o que eu digo
+- **22:37.86** certo ou errado
+- **22:39.48** que que faz história de criação história
+- **22:41.34** de criação faz procedência e procedência
+- **22:43.26** faz confiança
+- **22:45.72** sabe quando você tava sentado eu ia
+- **22:48.36** sentar ali mas tem a câmera Eu quero
+- **22:49.50** aparecer na câmera Tudo bem acontece
+- **22:51.54** quando você estava sentado estava lá
+- **22:54.78** sentada com teu pai e chegou aquele teu
+- **22:57.72** namoradinho
+- **22:59.22** aí teu pai virou faz o que da vida
+- **23:01.62** moleque
+- **23:02.30** onde é que você vem Isso é o que é isso
+- **23:05.22** é história de criação
+- **23:08.58** isso é o pai perguntando
+- **23:11.94** para o namorado ou prospect a namorado
+- **23:16.58** da onde é que ele vem e a história de
+- **23:19.98** criação ela vai criar procedência que
+- **23:21.72** você precisa para confiar em alguém
+- **23:22.86** então talvez por que que o teu cliente
+- **23:24.60** não está comprando de você porque não
+- **23:25.98** conhece a tua história
+- **23:29.16** Ah como é que eu conto minha história
+- **23:30.60** jornada do Herói depois vocês procuram
+- **23:32.34** isso aí não vou aprofundar Nisso porque
+- **23:33.72** senão seria outra palestra de 3 horas
+- **23:35.00** então vai anota aí a história de criação
+- **23:37.32** Tá qual que é o segundo ponto de
+- **23:40.08** doutrinação da comunidade crenças
+- **23:44.36** crenças grita para o mundo que você
+- **23:46.50** acredita a Davi mas eu acho que vão
+- **23:48.78** discordar de mim a minha audiência é tão
+- **23:51.12** rare boa e eu sou bolsonarista que que
+- **23:52.86** eu faço fala que é bolsonaro
+- **23:55.68** porque uma hora a máscara cai
+- **23:58.14** e quando a máscara cair Pode ser que tem
+- **23:59.94** um negócio caia junto então começa a
+- **24:02.22** doutrinação desde o começo dizendo que
+- **24:03.72** eu acredito nisso eu sou isso aqui
+- **24:07.22** crenças unem pessoas
+- **24:10.44** Quais são os teus amigos são as pessoas
+- **24:12.00** têm as mesmas crenças
+- **24:14.94** quando você é evangélico você consegue
+- **24:16.80** casar com umbandista
+- **24:18.84** porque não porque não tem as mesmas
+- **24:21.12** crianças quando você é umbandista Você
+- **24:23.22** consegue casar com evangélico também não
+- **24:24.62** Então as crianças elas unem as pessoas
+- **24:27.92** então primeiro história de criação
+- **24:30.06** segundo crenças terceiro se não falar
+- **24:31.92** assim ó
+- **24:32.82** ícones
+- **24:34.14** fala mais alto ícones
+- **24:37.08** ícones
+- **24:39.06** um Rolex por exemplo um relógio que esse
+- **24:42.48** aqui não é Rolex mas o Rolex um relógio
+- **24:44.82** Que custa 70 mil reais quando você chega
+- **24:47.70** no lugar com Rolex no pulso você gastou
+- **24:50.94** muito mais do que vale realmente um
+- **24:52.20** relógio só que ele é só um relógio que
+- **24:54.06** faz o Rolex ou Rolex se não são relógio
+- **25:00.96** os ícones remetem emoções remetem uma
+- **25:04.32** coisa chamada simbólica fala assim ó
+- **25:06.42** simbólica fala assim ó diabólica fala
+- **25:10.86** assim ó simbólica
+- **25:13.10** diabólica é a comunicação que separa
+- **25:15.24** esse aqui esse aqui que é simbólica é a
+- **25:18.00** comunicação que une
+- **25:19.92** uma comunicação simbólica é eu chegar
+- **25:22.20** aqui de sapato de terno e você falar
+- **25:23.76** esse cara é [ __ ] porque não porque eu
+- **25:26.16** sou [ __ ] mas porque sapato eterno Sem
+- **25:28.08** consciência são roupas de gente [ __ ]
+- **25:30.36** isso é que ícone faz
+- **25:33.42** ícone faz economizar palavra porque é
+- **25:35.64** uma linguagem não verbal é uma linguagem
+- **25:38.16** invisível é uma linguagem simbólica do
+- **25:40.80** inconsciente
+- **25:42.42** a gente já tem no inconsciente coletivo
+- **25:44.94** que é como se fosse aquela pastinha do
+- **25:47.10** teu computador cheia de drivezinhos onde
+- **25:49.44** você armazena tuas coisas você já tem
+- **25:51.96** todos esses drivers você já tem todas as
+- **25:53.76** pastinhas e quando você vê um símbolo é
+- **25:55.74** como se o grande Deus do da tua cabeça
+- **25:58.20** eu tenho inconsciente ele fosse lá abrir
+- **25:59.82** essa faixinha abrisse o arquivo uh aí
+- **26:01.68** volta aquela emoção você tem que limpar
+- **26:03.06** então
+- **26:04.80** ícone ele faz isso
+- **26:06.66** que que é um tipo de roupa que que é um
+- **26:08.82** relógio específico o que que é um óculos
+- **26:10.62** escuro
+- **26:12.18** É um ícone os ícones por repetição eles
+- **26:15.78** geram comunicação simbólica por que que
+- **26:18.96** eu compro uma Lamborghini e não Fusca
+- **26:22.76** sendo que o Fusca bebe menos e até mais
+- **26:25.26** estilo
+- **26:27.30** porque a Lamborghini ela é um ícone E se
+- **26:31.14** eu chego numa reunião de negócio de
+- **26:32.34** Lamborghini o cara já vem com a caneta
+- **26:35.10** sacou aí o próximo Pilar então a
+- **26:38.04** história de criação crianças ícones
+- **26:39.78** próximo Pilar rituais
+- **26:45.96** você vai mudar ritual por hábito para
+- **26:48.90** ficar mais fácil entender
+- **26:51.18** Você só fica na igreja e você continue
+- **26:53.10** no rezar ou você reza de vez em quando
+- **26:54.66** você tem um tercinho Ave Maria que você
+- **26:56.40** pelo menos passa na frente faz assim se
+- **26:58.74** você não vai mais para igreja
+- **27:00.54** porque você não compartilha daqueles
+- **27:02.40** rituais
+- **27:04.14** O Ritual ele une as pessoas por isso que
+- **27:06.78** a bebida alcoólica a maconha o cigarro
+- **27:08.52** une as pessoas porque é um ritual um
+- **27:10.80** ritual que tem um significado e esse
+- **27:12.84** significado remete a emoções
+- **27:16.50** então Toda vez que você mapeia um ritual
+- **27:18.96** lá na tua rede social e todo dia eu
+- **27:21.06** acordo e mostro meu café da manhã tá
+- **27:22.74** porque não sei Rafa que legal
+- **27:29.22** agora se você pensa todo dia eu acordo
+- **27:32.36** com um cara que sensação ele é um
+- **27:35.28** [ __ ] não Santos
+- **27:37.50** público dele masculino homem
+- **27:39.66** bolsonarista de 25 anos ele morava na
+- **27:42.54** Rússia num prédio de frente para um
+- **27:44.40** World Trade Center ele acordava todo dia
+- **27:45.96** e balançava o pau na janela assim oh CLT
+- **27:48.42** ali ó ha ha ha ha ha
+- **27:50.81** [Música]
+- **27:51.98** extremo para [ __ ] péssimo só que
+- **27:54.96** assim ritual entende a simbólica por
+- **27:57.36** trás da coisa o público dele é homem
+- **27:59.84** bolsonarista gosta de humor negro sabe
+- **28:04.08** de 25 anos quer viajar o mundo ganhar
+- **28:06.12** dinheiro fazer sexo ele vai lá e faz um
+- **28:08.94** negócio Pronto ele conseguiu o que ele
+- **28:11.58** quer que eletrificar o cara logo de
+- **28:13.38** manhã e nisso ele vende sacou e se é
+- **28:16.80** ritual ritual não é sei lá e repetir a
+- **28:19.02** mesma coisa aleatoriamente todo dia é
+- **28:21.06** você fazer uma coisa que tem um
+- **28:22.32** significado para aquela tribo
+- **28:25.02** por mais imbecil que seja essa coisa Às
+- **28:27.72** vezes é dia 8
+- **28:29.90** tem algum significado para aquela tribo
+- **28:32.04** funcionou é só um ponto de identificação
+- **28:35.34** sacou não precisa ser nada uau
+- **28:40.82** poder mostrar lá
+- **28:44.64** Olha não precisa não precisa Às vezes o
+- **28:47.04** fato de você tomar o mesmo café todo dia
+- **28:48.42** e perguntar com açúcar ou sem açúcar né
+- **28:51.54** dona Letícia já é um ritual porque
+- **28:54.00** público dela homem se ele ter a maioria
+- **28:57.84** toma café de manhã e tomar café ou com
+- **29:00.96** açúcar ou sem açúcar pronto resolveu o
+- **29:03.60** raio do ritual Então vamos lá história
+- **29:05.34** de criação rituais e cones crenças
+- **29:10.68** foi na ordem errada né Qualquer ordem
+- **29:13.08** certa
+- **29:16.08** isso próximo
+- **29:17.96** palavras sagradas
+- **29:20.84** glória aleluia Yahoo como é que é outra
+- **29:25.92** lá é host House
+- **29:29.54** o que que é o que que é palavra Sagrada
+- **29:32.64** palavra Sagrada é dialeto é idioma
+- **29:34.98** quando você chega na França Você fala
+- **29:36.78** francês francês respeita né
+- **29:39.72** quando você chega na França não fala
+- **29:41.22** francês o francês não precisa ser bem
+- **29:43.56** assim
+- **29:44.66** eu não gosto muito de você porque porque
+- **29:47.70** a linguagem identifica uma tribo a
+- **29:51.36** linguagem identifica o movimento Então
+- **29:53.52** quando você tem palavras sagradas quando
+- **29:55.80** você chama as pessoas do mesmo jeito
+- **29:56.94** sempre você repete o Júnior bordões
+- **29:59.16** sempre você vai criando Piada Interna
+- **30:01.50** palavra Sagrada quem que segue o cara de
+- **30:04.56** Carvalho
+- **30:10.08** palavras Sagrada
+- **30:11.78** Instagram
+- **30:15.14** e toda vez que alguém fazer uma pergunta
+- **30:17.04** idiota para ele ele bota uma foto de um
+- **30:18.84** cachorro cagando assim
+- **30:21.60** isso
+- **30:25.68** não verbal Mas é uma repetição é uma
+- **30:28.20** linguagem a piadinha interna que a tribo
+- **30:30.36** entende quem tá fora olha aquela porta
+- **30:31.98** que cachorro e fala
+- **30:33.66** que botou um cachorro cara por que não
+- **30:35.22** respondeu só quem tá dentro de falar
+- **30:38.34** e acontece o quê
+- **30:40.04** pertencimento e quem tá dentro fomos em
+- **30:42.84** quem tá fora pertencimento e quem tá
+- **30:44.76** dentro fome em quem está fora caqui
+- **30:47.40** baixo LTV alto sacou E aí nasce o
+- **30:52.08** próximo passo então história de criação
+- **30:53.52** crianças ícones palavras sagradas e
+- **30:56.40** agora vem descrentes
+- **30:59.34** isso aqui é importante Davi descrente é
+- **31:02.46** a mesma coisa que inimigo comum não o
+- **31:05.04** inimigo comum ele deve ser mais poderoso
+- **31:07.26** que o líder porque senão para que
+- **31:10.02** [ __ ] eu preciso de uma comunidade
+- **31:13.32** faz sentido se o inimigo comum é menos
+- **31:16.98** poderoso que o líder eu não preciso ter
+- **31:18.96** uma comunidade para derrotar esse
+- **31:21.18** inimigo é só ir lá e derrotar ele
+- **31:23.34** sozinho né
+- **31:25.56** O descrente quem que ele é é o rei Hater
+- **31:28.22** é aquele cara que vai lá comenta na tua
+- **31:31.80** postagem quatro vezes igual aconteceu
+- **31:33.00** comigo tá número eu falei com a Letícia
+- **31:34.20** ou morando aqui o cara comentou quatro
+- **31:38.40** vezes quatro cocozinho no meu rios e
+- **31:42.60** botou Dispensa comentários
+- **31:48.02** quatro quatro vezes no quinto Dispensa
+- **31:51.12** comentários Esse é o descrente ele é o
+- **31:53.76** Hater e ele é extremamente necessário
+- **31:56.22** para o teu movimento virar
+- **31:58.98** o melhor jeito de você crescer rápido
+- **32:00.84** chama cancelamento estratégico é quando
+- **32:04.20** você é cancelado pelo teu descrente para
+- **32:05.82** o que seu cliente Delta
+- **32:08.58** sacou de novo cancelado pelo teu vídeo
+- **32:11.76** de crente para que seu cliente ideal te
+- **32:13.86** descubra
+- **32:15.06** Qual que é o negócio que acontece quando
+- **32:17.82** vem uma feminista falar mal de alguma
+- **32:19.92** coisa com bolsonarista fez todos os
+- **32:22.14** bolsonaristas vão ver quem é aquele cara
+- **32:24.72** entendeu o Hater ele é o teu maior
+- **32:26.94** divulgador ele é mais barato e mais
+- **32:29.58** engraçado que qualquer Facebook ads ele
+- **32:32.40** é o melhor jeito de chegar nas pessoas
+- **32:33.60** porque imagina eu odeio a Carline eu
+- **32:36.18** detesto a Carline eu vou chegar aqui na
+- **32:38.04** rodinha que você aquela Karine [ __ ] que
+- **32:40.44** pariu é uma merda uma pessoa daqui vai
+- **32:42.96** olhar Tá mas quem é é vai seguir na
+- **32:46.20** semana seguinte vira cliente entendeu
+- **32:48.74** Você entendeu o uso do X clientes é você
+- **32:52.20** pensar assim ó uso do descrente como os
+- **32:54.30** atos dos descrente entender o uso dos
+- **32:56.40** seus clientes é você pensar assim cara
+- **32:59.82** numa rodinha de cinco pessoas que alguém
+- **33:02.34** fala mal de mim sempre tem a
+- **33:04.86** oportunidade de alguém a viver a cliente
+- **33:08.10** e qual que é o melhor jeito de alguém
+- **33:09.60** evangelizar sua mensagem é porque gostam
+- **33:11.40** que eu odeia
+- **33:12.90** você fala mais do que você gosta do que
+- **33:14.76** você não gosta você não gosta tal o dia
+- **33:17.34** inteiro compartilhando no WhatsApp um
+- **33:18.78** monte de coisa que você achou um absurdo
+- **33:19.86** Ah que absurdo pronto descrente você tá
+- **33:23.46** sendo descrente de alguma mensagem está
+- **33:24.84** crescendo por causa de você sacou então
+- **33:27.42** usem seu haters abusem deles deixa o teu
+- **33:31.68** Hater te divulgar passar uma estratégia
+- **33:33.72** de hack de engajamento no Instagram
+- **33:36.24** usando Hater toda vez que o Hater é para
+- **33:38.52** você te xingar você bota É mesmo Como
+- **33:40.50** assim
+- **33:41.42** conte-me mais aí ele começa
+- **33:45.66** lá lá lá ah é que doideira ele lá
+- **33:50.04** lá quando você vê o teu comentário virou
+- **33:51.96** o chat da UOL tem um monte de gente
+- **33:53.70** concordo não concordo concorda Não
+- **33:55.38** concordo que o algoritmo assim pô isso
+- **33:56.70** aqui é relevante né Deixa eu divulgar
+- **33:57.90** para mais pessoas entendeu
+- **34:00.50** o algoritmo das redes sociais ele não
+- **34:03.12** sabe se o comentário é positivo ou
+- **34:05.52** negativo se alguém te xinga ou se alguém
+- **34:07.02** bota um coração ele entende como
+- **34:08.64** interação você tem interação ele divulga
+- **34:12.24** sacou
+- **34:14.22** então não
+- **34:15.98** esqueçam dos descrentes Onde existe
+- **34:18.66** crença existe descrente
+- **34:21.60** e existe boi de piranha que que é boi de
+- **34:24.00** piranha é aquele descrente mais
+- **34:25.20** famosinho
+- **34:26.76** que você vai olhar para ele vai apontar
+- **34:28.32** tudo que deu merda no mundo vai falar ah
+- **34:29.82** Sabe aquele sobrinho degenerado da tua
+- **34:32.58** tia
+- **34:33.78** Sabe aquele irmão da família meio que
+- **34:35.94** for para as drogas se fodeu foi preso e
+- **34:38.76** a tua avó senta na mesa de família e
+- **34:40.44** fala o Juninho
+- **34:44.04** Juninho foi para as drogas junina
+- **34:48.02** olha ele não estudou não fez faculdade
+- **34:51.62** não cresceu na vida não era trabalhador
+- **34:54.42** e você tá lá escutando Ah então eu tenho
+- **34:55.92** que estudar eu tenho interesse de fazer
+- **34:57.60** faculdade entendeu como é que a tua
+- **34:59.64** tribo funciona
+- **35:01.26** funciona exatamente assim se você aponta
+- **35:04.14** um descrente mais famosinho você Ancora
+- **35:06.72** nele tudo que é para tua galera não
+- **35:08.16** fazer
+- **35:11.54** E aí vem
+- **35:14.28** o próximo passo então crianças
+- **35:17.88** ícones palavras sagradas descrentes
+- **35:21.36** e uma liderança a liderança é a mesma
+- **35:23.70** coisa que um líder não necessariamente
+- **35:27.48** você ser
+- **35:29.96** apresentado como líder de um movimento
+- **35:32.22** não quer dizer que necessariamente você
+- **35:34.56** lidere
+- **35:37.44** certo
+- **35:39.42** a Carlinhos deve ter falado várias vezes
+- **35:41.28** para vocês não seja produtor de conteúdo
+- **35:43.08** seja líder de movimento
+- **35:45.12** seja Pajé de tribo
+- **35:48.00** seja o cara que arrasta Multidões
+- **35:49.86** esquece a [ __ ] do contra o técnico
+- **35:52.68** vai pelas crenças vai pelos valores vai
+- **35:55.02** para aquilo que você acredita Porque aí
+- **35:56.40** as pessoas te amam
+- **35:58.32** o papel de liderança ele é um papel em
+- **36:01.74** que você arrasta pelo exemplo e manda se
+- **36:04.14** [ __ ] tua reputação Como assim
+- **36:07.02** primeiro você vai arrastar pelo exemplo
+- **36:08.82** um líder arrasta pelo exemplo ele não é
+- **36:11.52** alguém que fala ó vai falar tchau
+- **36:16.28** primeiro e isso chama-se autoridade fala
+- **36:21.66** assim ó autoritário
+- **36:26.12** artes
+- **36:28.04** autoritas do latim autor de um ato
+- **36:31.44** autoridade
+- **36:34.88** autoridade é um autoritas artes é um
+- **36:37.92** autor de um ato a quem faz
+- **36:42.06** quem faz é autoridade então autoridade
+- **36:45.42** ela vem pelo exemplo só que para a
+- **36:47.70** autoridade vir por exemplo você tem que
+- **36:49.14** estar cagando para sua reputação quem
+- **36:51.78** aqui já deixou alguma vez de postar
+- **36:53.58** alguma coisa de fazer uma live de fazer
+- **36:55.02** um pit porque teve medo da reputação
+- **37:00.48** e você sabe que você perdeu o dinheiro
+- **37:04.02** o lance é o seguinte quando você se
+- **37:05.64** preocupa com outra reputação se não se
+- **37:07.08** preocupa com a tua transformação e está
+- **37:09.42** sendo uma egocêntrica chata
+- **37:12.42** quando você se preocupa com a tua
+- **37:14.52** reputação você esquece da tua
+- **37:16.80** transformação
+- **37:20.04** a mensagem é maior ou não
+- **37:22.68** o maior da mensagem o maior não é a
+- **37:25.08** entrega o maior não é a tribo a tribo
+- **37:26.94** não é maior do que o líder
+- **37:28.92** Por que que você está se preocupando com
+- **37:30.54** a merda da sua reputação se preocupar
+- **37:33.54** com reputação é coisa de gente comum é
+- **37:36.36** quando a gente está preocupado com que o
+- **37:37.74** vizinho da frente é aquela vizinha A
+- **37:39.06** Janeide
+- **37:44.10** a pessoa tá preocupada com a Janeide com
+- **37:46.86** a Janeide com a novela fofoca aquela
+- **37:48.84** coisa de gente Medíocre a pessoa que tá
+- **37:51.18** em outro nível da vida
+- **37:53.34** cagando para fofoca da gente Medíocre a
+- **37:55.92** gente Medíocre o que diz crente
+- **37:58.98** você se coloca como líder e todos os
+- **38:01.92** fofoqueiros Medíocre você coloca no
+- **38:03.36** papel da Janeide fala ah diz que nem
+- **38:05.10** chato vai me reter vai vai o quê bicho
+- **38:09.54** todo Marçal cantando do dia que ele foi
+- **38:12.84** cancelado por causa da montanha lá ele
+- **38:14.76** foi cancelado porque na montanha falou
+- **38:16.14** eu subindo uma montanha e me perseguiram
+- **38:18.84** por causa da montanha mas eu não vou
+- **38:20.58** perseguir você eu vou acabar com a
+- **38:22.44** montanha de lixo que tá na sua vida
+- **38:23.52** pronto arrasta para cima 40 milhões em
+- **38:26.28** um dia
+- **38:29.58** porque que tá cagando porque as pessoas
+- **38:31.62** acham
+- **38:33.84** entendeu Sabe aquela música da Melody
+- **38:36.54** falei bem eu falei mal mas falem de mim
+- **38:39.84** esse é o jogo do movimento
+- **38:42.78** Falem bem ou falem mal mas falem de mim
+- **38:44.82** porque a sua mensagem não é maior tu
+- **38:47.76** fala assim ó a mensagem é maior
+- **38:51.84** você
+- **38:52.94** centraliza ou você é mensageiro
+- **38:55.20** mensageiro
+- **38:57.90** sabe aquelas pessoas que tem uma lápide
+- **39:00.24** aquela foto preto e branca com um
+- **39:02.28** negócio escrito do lado a [ __ ] frase
+- **39:03.96** maneira e a pessoa que eu faço pra
+- **39:05.64** explicação já morreu né você quer ter
+- **39:09.24** aquela foto preto e branca ou você quer
+- **39:11.16** ser influencer de Instagram
+- **39:13.32** a pessoa que tem a foto preto e branca
+- **39:14.88** tava cagando porque as pessoas iam
+- **39:16.20** pensar ela foi lá e jogou a mensagem
+- **39:17.28** porque a mensagem é maior
+- **39:20.70** e o que as pessoas Acharam a mensagem é
+- **39:23.52** maior
+- **39:25.38** Então dentro de toda a conjuntura de uma
+- **39:27.42** tribo tanto novo vamos recapitular aqui
+- **39:29.34** grande ideal Líder inimigo comunidade
+- **39:34.44** história de criação crenças ícones
+- **39:36.60** rituais palavras sagradas descrentes e
+- **39:38.34** um líder tá isso aqui são as definições
+- **39:40.68** que você tem tanto para criação do teu
+- **39:42.78** movimento quanto a doutrinação da tua
+- **39:44.70** comunidade
+- **39:46.14** quando você tem isso
+- **39:48.36** o que você tem que ter na tua cabeça é
+- **39:50.04** que a mensagem é maior
+- **39:52.20** isso tudo é para passar uma mensagem
+- **39:54.56** é para que as pessoas venham você
+- **39:58.20** e pense assim fone branco
+- **40:00.90** lembra do fone Branco seja o fone branco
+- **40:03.00** de alguém
+- **40:04.32** entendeu algo que você tem tem que ser o
+- **40:06.90** fone Branco foi outra pessoa para aquela
+- **40:09.00** bato o ano em você e fale quero você vai
+- **40:12.54** ver que no momento que você tirar da tua
+- **40:14.52** cabeça o pensamento de vou produzir um
+- **40:18.18** conteúdo vou fazer um lançamento e
+- **40:20.58** colocar a tua cabeça eu vou fazer uma
+- **40:22.56** revolução
+- **40:25.16** Vou destruir o meu inimigo impor os meus
+- **40:28.20** ideais ao mundo você vê que começa
+- **40:32.24** seguidor chegar e o Kaká e o tráfego
+- **40:35.94** fica barato que que as pessoas têm
+- **40:37.68** tráfego caro Tem tráfego caro porque não
+- **40:40.38** é por ideal é por marketing só que o
+- **40:44.04** marketing ele é sobre o quê gente
+- **40:45.24** pessoas
+- **40:48.18** o marketing ele só serve para você pegar
+- **40:50.88** a atenção das pessoas
+- **40:53.46** captar para você reter para você e jogar
+- **40:56.70** para frente
+- **40:58.86** certo
+- **41:00.90** e as pessoas são seres transcendentais
+- **41:04.74** não são seres estáticos
+- **41:08.40** Ai que vem um jogo quando você entende
+- **41:10.62** que a pessoa ela quer pertencer ela quer
+- **41:12.78** se achar alguma coisa ela quer dizer eu
+- **41:15.18** sou eu acho eu pertenço fala assim ó eu
+- **41:18.00** sou eu acho eu pertenço
+- **41:21.66** as pessoas querem dizer isso o tempo
+- **41:23.88** todo elas estão esperando para alguém
+- **41:25.74** que diga você é isso Você acha isso Você
+- **41:28.20** pertence a isso mestre a maioria das
+- **41:31.56** pessoas devia ter mais nada elas querem
+- **41:33.12** ser lideradas as pessoas esperam para
+- **41:35.58** serem lideradas faltam você ir lá sentar
+- **41:37.98** na cadeirinha do líder e falar assim ó
+- **41:39.62** bora botar ordem nessa [ __ ]
+- **41:45.30** Como está o tempo
+- **41:47.16** tranquilo
+- **41:48.72** eu sou eu sou veloz não
+- **41:52.14** isso é estratégia para vomitar gerar
+- **41:53.94** catarro Parece que foi muita coisa foi
+- **41:55.26** mesmo ó seguinte alguém tem alguma
+- **41:57.78** pergunta
+- **41:59.28** nenhuma pergunta
+- **42:01.38** respira
+- **42:04.02** responde
+- **42:08.70** Pronto agora surgiram
+- **42:14.52** [Música]
+- **42:23.52** simples assim comecem a entender as
+- **42:27.12** crenças
+- **42:28.32** o que que vocês acreditam lembra Davi a
+- **42:30.60** maioria da diferença era assim que que
+- **42:33.60** eu posto
+- **42:34.64** o que que o produto de conteúdo
+- **42:37.68** tá aí o Davi em 45 minutos ele passou a
+- **42:43.68** estratégia de milhões
+- **42:45.90** Você tem noção disso sabe Todas aquelas
+- **42:48.60** dúvidas voltam nas suas anotações e
+- **42:50.94** agora perceba
+- **42:54.00** porque as pessoas elas vão se conectar
+- **42:55.92** por esse dela elas vão se conectar por
+- **42:58.02** isso
+- **42:59.82** então se você agora olhar para o seu
+- **43:02.76** movimento olhar para sua liderança que
+- **43:05.22** foi que a gente conversou amanhã toda a
+- **43:06.90** gente alinou tudo mentalidade do líder
+- **43:08.52** pensamento Líder como você olha para
+- **43:11.46** frente e conduz essas pessoas
+- **43:14.28** não é sobre ser influenciador
+- **43:17.22** não é criadora de conteúdo
+- **43:20.76** quais são os passos que você tá pulando
+- **43:23.22** olha de novo
+- **43:27.06** que seu método o grande game aí você
+- **43:30.84** entendeu o seguinte tá então a frase que
+- **43:33.42** a frase que eu repito o tempo todo para
+- **43:34.92** doutrinar comunidade que assim ó que
+- **43:37.02** constrói lucro não é influência não é
+- **43:39.90** tráfego não é produto que constrói lucro
+- **43:42.12** é movimento constrói o lucro é grande
+- **43:44.82** frase
+- **43:48.36** que que você precisa entender
+- **43:50.70** que no momento que você capta pela
+- **43:52.74** crença e doutrina pelo conteúdo
+- **43:56.04** você não tem pessoas que te conhecem
+- **43:57.66** você tem pessoas que te amam
+- **44:01.14** só que se você catar pelo conteúdo fica
+- **44:03.66** muito difícil doutrinar pela criança
+- **44:05.34** Porque vão ser pessoas muito desinchadas
+- **44:09.30** faz sentido isso
+- **44:11.40** Então você primeiro expõe a crença você
+- **44:13.74** primeiro levanta muito em volta do seu
+- **44:15.78** feudo para que só esteja ali dentro quem
+- **44:19.50** é da tribo quem concorda quem quer
+- **44:21.60** aquilo ali
+- **44:22.92** tá virando uma chave muito louca
+- **44:27.36** você pensa assim eu vou doutrinar pela
+- **44:29.94** crença para depois
+- **44:32.88** entendeu jogar conteúdo porque se você
+- **44:36.24** já é da minha crença você já é do meu
+- **44:37.92** cubinho o que eu falar para você é
+- **44:39.48** conteúdo o que eu falar [ __ ] Por que
+- **44:43.32** que faz sentido para você
+- **44:45.84** o segredo do game todo tá no micro nicho
+- **44:49.02** tá no mecanismo único tá em você ser a
+- **44:52.02** única do teu nicho Como assim a única do
+- **44:54.06** meu nicho Davi eu falo de finanças
+- **44:59.58** como é que eu sou a única do meu nicho
+- **45:01.32** muito simples
+- **45:03.12** Você é a única com aquele grande ideal
+- **45:05.34** dentro do nicho de Finanças Eu não falo
+- **45:08.22** de marketing
+- **45:11.46** e quando eu trago movimento como meu
+- **45:14.76** eu não tenho concorrência mas faz
+- **45:16.62** sentido porque você tem uma coisa que
+- **45:18.54** ninguém tem que a tua quintessência Os
+- **45:21.96** alquimistas antigos fiz até um post
+- **45:24.24** maravilhoso foto da Bruna
+- **45:26.46** foto que eu tava igual um dom Coronel em
+- **45:28.92** Monaco linda linda linda olha o Diana
+- **45:31.82** postagem ontem onde eu falei sobre isso
+- **45:34.74** usar alquimistas antigos eles
+- **45:36.12** acreditavam que a união dos quatro
+- **45:38.28** elementos criava a Pedra Filosofal que
+- **45:42.18** era Pedra Filosofal a Pedra Filosofal
+- **45:44.10** era uma quinta matéria capaz de
+- **45:46.26** transformar chumbo em Ouro qualquer
+- **45:48.54** outra matéria em ouro é que chumbo era a
+- **45:50.34** matéria é uma merda da época ele fala ah
+- **45:51.78** chumbo essa merda aí em Ouro Mas
+- **45:54.72** qualquer é qualquer coisa qualquer coisa
+- **45:56.52** pode ser transformada em Ouro a partir
+- **45:58.32** da Pedra Filosofal
+- **46:00.48** Qual que é a tua Pedra Filosofal
+- **46:01.98** movimento
+- **46:04.08** e quais são os seus quatro elementos
+- **46:05.96** dois deles são posicionamento
+- **46:09.44** conexão relacionamento
+- **46:12.90** quando você se posiciona água
+- **46:17.28** quer dizer quando você se posiciona
+- **46:18.84** Terra isso se relaciona água
+- **46:23.58** você cria fogo transformação
+- **46:28.04** entendeu E aí é que existe a grande
+- **46:31.86** parada
+- **46:32.90** muita gente vinha tem uma história tão
+- **46:36.60** interessante de como a Lara nesteruke
+- **46:38.16** conheceu o Ícaro de Carvalho Eles foram
+- **46:40.26** grandes amigos depois a Lara odiava
+- **46:43.92** marketing digital mas ela viu um post do
+- **46:47.16** Ícaro sobre família começou a seguir o
+- **46:49.98** Ícaro porque você mais depois ela tava
+- **46:52.14** lançando um curso online
+- **46:54.56** olha como é que você doutrina pelo
+- **46:57.54** conteúdo depois de captar pela crença
+- **47:01.68** o que que vai te engajar mais
+- **47:04.98** fazer o que que vai te engajar mais eu
+- **47:07.44** chegar e dizer eu acho que tinha que ter
+- **47:09.72** alvará para ter filho eu tenho um
+- **47:12.48** podcast meu dizendo isso eu acho que
+- **47:14.70** tinha que ter alvará para ter filho
+- **47:15.90** exame psicotécnico e compra uma ação de
+- **47:18.30** renda
+- **47:19.68** sacou
+- **47:23.04** pá se você não tem dinheiro para comer e
+- **47:26.22** se você não tem Inteligência Emocional
+- **47:27.72** mínima você não pode ter um filho
+- **47:35.78** outro posicionamento Anita você top um
+- **47:39.06** do mundo é uma aberração contra a
+- **47:41.40** cultura
+- **47:48.20** crença a pessoa começa a me seguir
+- **47:51.60** pensando assim [ __ ] eu concordo que
+- **47:53.40** esse cara aí falou um negócio que é [ __ ]
+- **47:54.60** mesmo e logo depois que acontece
+- **47:58.32** ela fala criação de momentos
+- **48:00.38** linguagem de doutrinação de tribo copy
+- **48:04.46** branding Bonito nossa que legal
+- **48:11.58** E aí você começa a ter cliente que não
+- **48:14.16** compra de você depois você precisa fazer
+- **48:15.84** um lançamento entregar muito conteúdo
+- **48:18.00** até a reciprocidade fica tão grande que
+- **48:20.22** ele tem pena de você e compra não
+- **48:22.92** coisa tem um movimento forte acontece do
+- **48:24.96** cliente comprar pelo contato ele entra
+- **48:27.36** assiste duas três coisas e vai no teu
+- **48:29.16** Direct
+- **48:32.40** porque ele já tá preparado pelas crenças
+- **48:34.92** anteriormente Lembra que eu falei que a
+- **48:38.04** identificação do movimento ela é
+- **48:39.90** identificação com o líder primeiro
+- **48:45.12** então é um caminho que a pessoa faz ela
+- **48:47.10** vê a crença relaciona a crença ao Líder
+- **48:51.30** E aí se identifica
+- **48:55.20** e o que que falta
+- **48:57.24** aí vou passar a chave final que que
+- **49:00.18** falta o líder tá com fone branco
+- **49:03.60** Como assim fone branco
+- **49:05.42** sua estratégia de dominação de massa
+- **49:07.80** avançada tá
+- **49:09.72** você vai olhar a tribo que você quer
+- **49:11.64** quem é o seu cliente ideal Davi como é
+- **49:13.80** que eu descubro meu cliente ideal quem
+- **49:15.06** paga mais enche menos o saco você
+- **49:16.50** gostaria de ver amigo
+- **49:18.24** tá é só isso quem paga mais enche menos
+- **49:21.72** o saco você gostaria de virar amigo é
+- **49:24.00** pessoa que você gosta da pessoa sendo
+- **49:26.10** para cliente Esse é o teu cliente ideal
+- **49:27.72** para essa pessoa que você quer falar não
+- **49:30.06** é para todo o resto aparece a pessoa
+- **49:32.58** aí você fazer equação não é no nome não
+- **49:34.98** vai ser a mesma pessoa que vai pagar
+- **49:35.88** mais é difícil né o cliente perfeito ele
+- **49:38.46** paga não enche o saco e vira amigo se
+- **49:40.86** você fazer uma equação procurar Quais
+- **49:43.32** meus clientes pagaram mais
+- **49:45.72** Quais meus clientes encheram mesmo nossa
+- **49:47.94** cobraram menos sugaram menos quais
+- **49:51.66** clientes eu gostaria de tomar cerveja um
+- **49:53.28** café um vinho Aí faz a equação Você tem
+- **49:56.22** o teu cliente ideal
+- **49:58.80** como é que você faz para chegar nesse
+- **50:00.84** cliente ideal
+- **50:03.12** fone branco
+- **50:05.70** pode ser um fone Branco Realmente você
+- **50:07.74** vende marketing digital o airpods é
+- **50:10.20** maravilhoso porque todo mundo que vende
+- **50:12.12** marketing digital tem Iphone airports
+- **50:13.68** então é ponto de identificação a pessoa
+- **50:15.84** vê uma live de acordes
+- **50:19.32** Mas podem ser outros dependendo do seu
+- **50:21.54** nicho de atuação você pode ver um nicho
+- **50:23.88** você pode ver uma galera e eu quero essa
+- **50:25.44** galera que que essa galera usa que que
+- **50:27.36** essa galera come
+- **50:29.76** isso vai fazer a estratégia do camaleão
+- **50:31.62** social se você quer esse cliente você
+- **50:34.98** vai se apropriar dos símbolos dele para
+- **50:37.68** que ele te respeite como líder Hitler
+- **50:39.60** austríaco gente
+- **50:41.70** eu pensava nisso Hitler não era alemão
+- **50:44.30** Hitler austríaco como é que ele fez para
+- **50:47.88** se apropriar da Alemanha se apropriando
+- **50:49.62** dos símbolos se apropriando das crenças
+- **50:51.24** da mensagem do inimigo comum
+- **50:54.86** culpa dos judeus
+- **50:58.02** entendeu
+- **50:59.82** isso aqui é estratégia avançada quando
+- **51:01.68** você se apropria
+- **51:04.08** dos pontos de identificação de uma tribo
+- **51:06.90** é muito mais fácil que essa tribo veja
+- **51:08.94** você como líder Porque existe a
+- **51:11.60** identificação que a identificação
+- **51:14.22** identidade é uma ação de identidade
+- **51:17.78** então eu vou olhar para você e eu vou
+- **51:20.82** ver como parecido com Meu Ego e eu vou
+- **51:23.58** ver como parecido comigo e como a gente
+- **51:26.28** pensa 90% dos nossos pensamentos sobre
+- **51:29.34** nós mesmos
+- **51:31.20** quando tiver alguém parecido na verdade
+- **51:33.36** a gente vê um espelho da gente
+- **51:36.06** e a gente gostaria de se relacionar mais
+- **51:38.04** com a gente então a identificação nada
+- **51:40.80** mais é do que a falta do
+- **51:41.82** autoconhecimento
+- **51:43.16** no momento em que você precisa da
+- **51:45.36** identificação é porque você quer buscar
+- **51:47.28** a tua Solitude no outro
+- **51:49.86** você quer buscar o espelho de você no
+- **51:51.96** outro o que você deveria encontrar
+- **51:53.58** dentro você encontra fora e todo mundo é
+- **51:55.50** assim duas ou três pessoas não são mas
+- **51:57.00** esses moram no meio do mato são
+- **51:58.88** andarilhos eu quero que já tá
+- **52:00.90** transcendente
+- **52:02.52** fora isso todas as pessoas elas querem
+- **52:04.50** ver espelhos de si mesmo nas outras
+- **52:06.12** pessoas
+- **52:07.56** é por isso que a gente gosta de usar
+- **52:08.82** uniforme
+- **52:09.98** se a gente gosta de usar roupinha que a
+- **52:12.54** galera daquele estilo musical usa É
+- **52:15.36** porque no fundo a gente quer ser
+- **52:16.50** reconhecido
+- **52:19.26** por causa daquele orfanato inconsciente
+- **52:21.90** que eu falei no meio do começo da
+- **52:23.34** palestra
+- **52:25.62** a gente é tão órfão inconsciente que eu
+- **52:27.66** quero ser reconhecido eu quero que a
+- **52:29.58** outra pessoa me veja me acolha me aceite
+- **52:33.60** me ame me libere
+- **52:37.14** sacou aí você tem uma estratégia de
+- **52:40.74** marketing de dominação Deixa de ser sob
+- **52:43.62** conteúdo com essas sobre movimento
+- **52:45.26** alguma dúvida para finalizar
+- **52:49.04** tem pode falar
+- **53:03.36** [Música]
+- **53:08.70** Tá mas por exemplo o meu produto por
+- **53:11.58** exemplo eu não consigo vender ele é o
+- **53:13.32** quê teu produto
+- **53:15.54** tá consórcio Imobiliário
+- **53:18.36** que outras que outras estratégias você
+- **53:20.94** pode criar ali dentro para fidelizar
+- **53:22.44** esse cliente pequenas recorrências
+- **53:23.88** clubinhos masterminds
+- **53:28.02** se o cliente ele já comprou não é que
+- **53:29.82** ele tem que comprar o mesmo produto
+- **53:30.66** várias vezes ele tem que ficar comprando
+- **53:33.54** de você mesmo que seja uma recorrência
+- **53:35.94** você pode fazer esse cliente pagar um
+- **53:37.86** clubinho de quem comprou tal carro
+- **53:40.74** para ir numa casa começa aqui beber e
+- **53:43.02** começar com outras pessoas que compraram
+- **53:44.70** o mesmo carro Quem compra porte
+- **53:47.64** ou quem compra casa
+- **53:50.82** né Comprei uma cobertura no Jardim sei
+- **53:53.58** lá um exemplo eu quero estar perto de
+- **53:57.60** pessoas que também compram cobertura no
+- **53:59.40** jardim
+- **54:01.56** porque as pessoas compram cobertura
+- **54:04.46** poucas pessoas compram casa
+- **54:07.62** que elas querem tá perto de pessoas
+- **54:13.52** tá eu quero estar perto de pessoas que
+- **54:16.50** também pagar esse ticket
+- **54:18.42** Então nesse caso eu teria que por
+- **54:20.94** exemplo sair com você é meu cliente você
+- **54:24.66** comprou que você deveria sair comigo por
+- **54:26.88** exemplo em algum vídeo para que eu
+- **54:29.28** pudesse acessar essas outras pessoas
+- **54:30.60** Exatamente porque existe o teu tipo de
+- **54:33.66** cliente não tem
+- **54:36.72** então homens empresários Olha aí cara eu
+- **54:40.44** vou falar um segredo para vocês sabe
+- **54:42.24** porque que a galera que tem mais tem
+- **54:43.50** mais ganha tanta grana que é difícil
+- **54:45.60** empresário ter amigo
+- **54:49.20** quem é acima da média não consegue ter
+- **54:51.72** amigo porque você é muito acima da média
+- **54:53.28** então o que que você faz você paga para
+- **54:55.02** ter amigo recorrência 40 mil por ano até
+- **54:59.16** amigo
+- **55:00.54** sacou É sério isso existe muitos existem
+- **55:05.16** assim lugares onde pessoas que não
+- **55:08.94** conseguem ter amigos porque são Acima da
+- **55:11.22** Média ou porque são muito mais ricos ou
+- **55:13.20** que trabalham demais vão para beber
+- **55:14.58** cerveja e falar de travesti homem no
+- **55:16.50** caso
+- **55:18.68** Flamengo
+- **55:20.24** o cara gostaria de ter esse amigo só que
+- **55:23.34** esse amigo ele só encontra no
+- **55:24.48** mastermagenzinha
+- **55:26.34** o game não é qual o produto
+- **55:29.22** o game é qual cliente quando você
+- **55:31.86** entende o cliente é só você ver as
+- **55:34.20** necessidades do mesmo criando um produto
+- **55:36.18** a Deus Dará Ah mas só tem uma opção
+- **55:38.88** recorrência sacou
+- **55:42.80** aí procura alguma coisa que possa vender
+- **55:45.48** para esse cara entendeu
+- **55:52.38** procura alguma coisa
+- **56:07.52** [Música]
+- **56:26.28** mas eu digo no sentido porque hoje eu
+- **56:29.10** tava compartilhando com as gurias até me
+- **56:30.72** espere minha voz melhorou gente
+- **56:32.79** [Música]
+- **56:39.08** eu tenho uma loja infantil Eu trabalho
+- **56:41.40** com vendas no Instagram e aí eu tava
+- **56:43.44** comentando que eu fiquei indignado que o
+- **56:45.18** processo seletivo que eu tava fazendo
+- **56:46.14** preparo das pessoas e eu fui lá e abri e
+- **56:50.00** fui falar nos Stories eu tava bem
+- **56:53.10** tranquilo não estava bravo mas eu estava
+- **56:54.96** indignação então eu falei minha
+- **56:57.06** indignação com amor
+- **56:59.70** e pela primeira vez eu Perseguidores e
+- **57:03.32** bom parabéns
+- **57:06.95** [Música]
+- **57:09.00** e
+- **57:10.22** [Música]
+- **57:11.40** aquilo foi mais natural
+- **57:13.80** sem pensar tanto no conteúdo em si e
+- **57:17.52** agora como tu estava falando isso de
+- **57:19.08** crenças eu pensei que foi a primeira vez
+- **57:21.18** tirando Quando eu for lá no arquétipo do
+- **57:23.58** bobo foi a vez que eu fui mais natural
+- **57:26.46** tipo vi e falei mas não falei de forma
+- **57:28.80** agressiva mas falei fazendo meu matemão
+- **57:31.94** enfim né porque eu tava pensando E aí
+- **57:35.40** aconteceu isso sabe e que ele andou não
+- **57:38.40** ali ele tava criando uma criança né e de
+- **57:40.56** uma forma muito natural e que eu não
+- **57:42.84** tinha feito isso ainda a crença ela tem
+- **57:44.94** que vir de dentro
+- **57:46.28** Ok existem Camaleões sociais narcisistas
+- **57:50.34** que pegam crenças que eles não têm usam
+- **57:52.32** para vender existem mas não sustenta por
+- **57:54.36** muito tempo tá É muito difícil você
+- **57:56.52** conseguir defender uma bandeira que não
+- **57:58.44** é sua então quando eu falo de crença já
+- **58:00.72** pega em como natural porque não dá para
+- **58:02.34** se defender uma maneira que nem a sua
+- **58:03.48** por muito tempo é difícil uma hora vamos
+- **58:06.48** começar a te fazer pergunta demais você
+- **58:08.28** vai começar a se contra dizer porque
+- **58:09.54** você não acredita de verdade
+- **58:11.46** tem que vir de dentro então uma coisa
+- **58:13.08** que você acredita só que detalhe você
+- **58:15.78** tem que acreditar na sombra Como assim é
+- **58:18.60** aquela coisa que você não acredita Você
+- **58:20.64** acredita mas tem vergonha de acreditar
+- **58:23.30** só que tá audiência também acredita e
+- **58:25.68** também tem vergonha de acreditar de
+- **58:27.84** dizer que acredita é aquela coisa que
+- **58:30.12** todo mundo concorda em silêncio
+- **58:33.78** é a bunda da Anitta entendeu é a bunda
+- **58:36.06** da Anitta é o sertanejo a música de
+- **58:37.74** corno é o deveria ter alvará para ter
+- **58:39.54** filho são coisas que eu sei que o meu
+- **58:42.30** cliente ideal pensa
+- **58:44.12** só que ele não sai expondo isso na
+- **58:46.50** internet não precisa ser agressivo assim
+- **58:48.66** tá gente quando eu faço as coisas sou eu
+- **58:49.92** mas eu sou agressivo eu sou a polêmico
+- **58:52.56** eu gosto dessa comunicação não precisa
+- **58:54.56** às vezes é uma criança simples por
+- **58:57.84** exemplo a Letícia tem uma crença
+- **58:58.92** extremamente simples mas já segmenta o
+- **59:01.62** público dela ela fala de relacionamento
+- **59:02.70** e ela diz no tinder não tem pessoas de
+- **59:05.88** alto valor
+- **59:07.20** não tinder não tem pessoas não precisa
+- **59:09.60** gritar para fazer isso mas é uma criança
+- **59:11.42** é uma criança de que olha não use tinder
+- **59:14.16** não tinder não tem pessoas que ela falou
+- **59:15.36** quem que segue a Letícia quem também
+- **59:17.22** acha a mesma coisa e talvez vários
+- **59:19.20** homens já tenham reclamado com os amigos
+- **59:20.52** [ __ ] não tinha ainda só tem mulher da
+- **59:21.84** vida cara [ __ ] não tira ninguém eu não
+- **59:24.30** consigo pegar ninguém para todo mundo
+- **59:25.68** interessante que acontece a audiência
+- **59:28.92** dela ela acredita nisso mas não conta e
+- **59:31.32** esse é o melhor tipo de criança é
+- **59:33.18** aquelas que a tua audiência tem mas não
+- **59:34.86** diz que tem aí quando você vai lá e
+- **59:36.24** revelar
+- **59:37.82** ela estava esperando só alguém falar
+- **59:40.34** Faltava só alguém dizer
+- **59:42.84** sabe aquela coisa você precisava dizer
+- **59:44.52** que todo mundo tava esperando alguém
+- **59:45.66** dizer a maioria dos engajamentos eles
+- **59:47.34** nascem daí é do reprimido isso é outro
+- **59:50.00** mais profundo nessa cor fez sentido é a
+- **59:53.58** criança que vem de dentro e essa capta
+- **59:55.98** primeiro pela criança vem de dentro não
+- **59:58.20** tenho medo gente de dar opinião sobre as
+- **01:00:00.12** coisas tem opinião é bom funciona
+- **01:00:01.76** marketing de opinião marketing que
+- **01:00:04.02** existe a mulher dúvida
+- **01:00:07.80** s
+- **01:00:17.40** auditoria de protagonismo que já vai
+- **01:00:19.80** para o lado de já vai para aquela
+- **01:00:21.72** questão de trabalhar na internamente
+- **01:00:24.24** preços
+- **01:00:29.10** maiores
+- **01:00:30.84** compradores do da mentoria de porque
+- **01:00:33.48** percebe né que tem ali muitos desafios
+- **01:00:35.76** também para outra mentoria eu crio dois
+- **01:00:38.46** movimentos ou é movimento só para isso é
+- **01:00:41.46** uma estrela de produtos o movimento é um
+- **01:00:43.50** produto movimento é tudo
+- **01:00:46.92** ele faz parte todo o teu posicionamento
+- **01:00:51.08** entendeu e não produto
+- **01:00:54.18** Você pode ter um movimento e é certo que
+- **01:00:56.58** você tenha um movimento e uma gama de
+- **01:00:59.22** produtos que pega dores diferentes
+- **01:01:02.22** dentro da mesma tribo porque a mesma
+- **01:01:04.20** tribo que é várias coisas dentro de uma
+- **01:01:06.00** mesma coisa dentro de um mesmo grande
+- **01:01:07.20** ideal uma mesma Big pode ter várias
+- **01:01:10.86** promessas não pode é isso uma vez no dia
+- **01:01:14.58** a dia tem várias promessas então mesmo
+- **01:01:17.10** movimento ele pode te trazer captando
+- **01:01:20.52** pela necessidade do Tarô e ali dentro
+- **01:01:22.50** [ __ ] agora você precisa de tal coisa e
+- **01:01:24.48** aí você cria ele te vê em cima disso
+- **01:01:25.86** dentro da esteira
+- **01:01:31.20** fechou é sobre isso movimento
+- **01:01:35.45** [Aplausos]
+<!-- TRANSCRIPT-END -->

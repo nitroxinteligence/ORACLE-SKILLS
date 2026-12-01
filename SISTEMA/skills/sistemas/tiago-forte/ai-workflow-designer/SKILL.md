@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-786e455fb5f13429631c
+name: ai-workflow-designer
 description: "Projetar workflow IA com entradas, saídas, ferramentas, falhas e HITL. Use em Sistemas / Tecnologia."
 metadata:
   departamento: sistemas
   especialista: tiago-forte
   skill-id: SIS-TEC-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # ai-workflow-designer
 
 ## Especialista e contexto

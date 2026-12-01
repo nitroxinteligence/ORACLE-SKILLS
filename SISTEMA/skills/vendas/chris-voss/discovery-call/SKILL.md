@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-f86a3974e1537ca03f34
+name: discovery-call
 description: "Planejar descoberta, diagnosticar situação, impacto e decisão. Use em Vendas / Negociação."
 metadata:
   departamento: vendas
   especialista: chris-voss
   skill-id: VEN-NEG-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # discovery-call
 
 ## Especialista e contexto

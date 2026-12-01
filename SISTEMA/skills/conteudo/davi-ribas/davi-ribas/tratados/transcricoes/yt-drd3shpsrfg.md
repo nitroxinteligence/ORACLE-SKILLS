@@ -1,0 +1,988 @@
+---
+id: "dr-tratados-transcricoes-yt-drd3shpsrfg"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Drd3sHpSRFg.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=Drd3sHpSRFg"
+source_path: "brutos/davi/youtube_native/Drd3sHpSRFg.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "ac1c186ac00236e8e85bdd2506ff3c0d507769357baf56188b6a53b17e76ef0c"
+trust_status: "unreviewed"
+source_id: "yt:Drd3sHpSRFg"
+source_date: "2024-11-05"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2520
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #32: Como vender mais
+
+Fonte: [Hora Idealista #32: Como vender mais](https://www.youtube.com/watch?v=Drd3sHpSRFg). Publicação: 2024-11-05. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Drd3sHpSRFg.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/vendas-e-confianca|Vendas e confiança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/ofertas-e-monetizacao|Ofertas e monetização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:05.04** sejam muito bem-vindos a mais uma live
+- **00:07.20** obviamente ao vivo mais uma live
+- **00:09.00** obviamente diária nesse nosso YouTube
+- **00:11.72** como é que vocês estão minha gente
+- **00:13.92** senhoras e
+- **00:15.00** senhores tudo bem segunda-feira
+- **00:18.20** abençoada para todos nós vocês estão me
+- **00:20.84** vendo bem Vocês estão me ouvindo bem me
+- **00:22.52** falem aí me falem se me vem bem me falem
+- **00:26.12** se me ouvem bem falem se eu tô bonito
+- **00:31.04** estou ao vivo falando sobre como vender
+- **00:36.16** mais aí ó vamos falar sobre como vender
+- **00:40.16** mais quem quer vender mais
+- **00:42.48** aí eu quero vender
+- **00:45.44** mais
+- **00:48.24** beleza cara tava com saudade de fazer
+- **00:51.56** uma livezinha hein sexta-feira não fiz
+- **00:54.52** Live não fiz Live sexta-feira mas foi
+- **00:57.16** por um ótimo motivo motivo maravilhoso
+- **01:00.32** meus pais vieram me visitar fiquei o
+- **01:02.12** final de semana inteiro offline 100%
+- **01:04.72** dando atenção pros velos meus queridos
+- **01:07.68** pais que vieram me visitar aqui em
+- **01:09.56** Floripa e vamos falar sobre como vender
+- **01:12.12** mais quem aí quer vender mais vender
+- **01:14.84** mais é mais fácil que vender menos você
+- **01:17.88** vai entender isso aqui em algum momento
+- **01:19.60** não é tão simples de entender não mas
+- **01:21.76** essa é a realidade né Às vezes a gente
+- **01:25.00** tem uma percepção de que o processo de
+- **01:28.08** venda ele é o processo mais comp do
+- **01:30.40** negócio né Isso é um vício errado do
+- **01:32.24** digital na realidade o digital tem esse
+- **01:34.60** vício errado quanto mais eu converso com
+- **01:36.20** grandes empresários sabe que eu percebo
+- **01:38.72** conversando com Big empresários mesmo
+- **01:40.60** não não não Big Player do digital tá Big
+- **01:44.08** Player do digital inclusive Muitos são
+- **01:45.60** meus mentorados mas conversando com Big
+- **01:47.88** empresários mesmo gente do mundo físico
+- **01:50.84** gente que tem negócio gente que faz
+- **01:52.64** muito dinheiro uma coisa que é muito
+- **01:55.20** impressionante é como esses caras não
+- **01:57.36** tem dificuldade com venda e a maior
+- **01:59.96** parte do problema dos car tá em gestão
+- **02:01.84** cultura governança financeiro e por aí
+- **02:04.32** vai só que a galera do digital por ser
+- **02:06.80** um um mercado que vende terreno no céu
+- **02:09.88** né
+- **02:11.32** o o mercado digital no geral ele vende
+- **02:15.36** terreno no céu
+- **02:16.76** né só que qual que é a ideia cara vender
+- **02:20.56** é um processo que não começa pela venda
+- **02:22.76** então na realidade já vou entregar o
+- **02:24.48** gold para vocês e a gente discute sobre
+- **02:26.96** esse Gold ao longo da Live vender mais é
+- **02:30.24** vender menos e vai ter gente que vai
+- **02:31.60** falar o contrário tá vai ter gente que
+- **02:33.48** vai chegar aqui para você e vai dizer
+- **02:34.88** assim ó como vender mais ofereça mais
+- **02:37.52** oferte mais fale mais sobre o seu
+- **02:39.64** produto isso até pode ser verdade tá
+- **02:42.48** isso não é de toda mentira não isso é
+- **02:44.48** uma meia verdade por quê se a sua
+- **02:46.60** audiência e o seu cliente ele já tem um
+- **02:48.76** nível de consciência muito grande se a
+- **02:51.28** sua audiência e o seu cliente já são
+- **02:52.92** absolutamente consciente sobre o seu
+- **02:55.08** produto sobre a sua solução sobre aquilo
+- **02:56.80** que você vende Sim nesse caso vender
+- **03:00.00** mais é só ofertar mais e quanto mais
+- **03:02.60** você ofertar Mais Você vai vender Isso é
+- **03:05.56** uma realidade Isso é uma verdade não
+- **03:07.12** podemos dizer que iso é uma mentira mas
+- **03:09.16** isso não é a realidade A Mai parte das
+- **03:10.84** pessoas não é realidade é ma parte de
+- **03:12.40** negócios a ma parte do negócios dos
+- **03:14.12** profissionais das marcas não tem
+- **03:16.20** clientes extremamente conscientes
+- **03:17.76** prontos para comprar pelo contrário você
+- **03:19.72** precisa ir lá atrás dos cliente você
+- **03:22.40** precisa produzir conteúdo você precisa
+- **03:24.68** se posicionar você precisa chamar a
+- **03:26.64** audiência você precisa ser respeitado no
+- **03:28.76** seu segmento portanto não adianta você
+- **03:31.88** simplesmente ficar oferecendo o seu
+- **03:34.08** produto e o seu serviço pensando que
+- **03:36.76** ofertar mais faz você vender mais não é
+- **03:40.72** uma realidade senão todo vendedor porta
+- **03:43.40** em porta tava milionário sim ou não é eu
+- **03:46.16** sei que é um exemplo Chulo Mas é uma
+- **03:48.52** verdade se simplesmente ofertar mais te
+- **03:51.76** fizesse vender mais todo o profor do
+- **03:54.28** vendedor porta em porta estaria cheio do
+- **03:57.60** dinheiro os maiores empresários do
+- **03:59.04** Brasil seriam vendedores porta em porta
+- **04:01.12** só que não é a realidade por que que não
+- **04:02.52** é a realidade por que que não é a
+- **04:04.08** realidade porque tem um detalhe aí tem
+- **04:06.24** um detalhe chamado desejou então toma
+- **04:09.48** nota Aí pode anotar venda não é um
+- **04:12.88** processo de oferta a oferta é a última
+- **04:17.32** parte da venda e é a menos importante tá
+- **04:20.44** a parte menos importante é o ofertar é o
+- **04:23.76** ato de ofertar a parte mais importante é
+- **04:25.92** tudo que acontece antes fala Dr
+- **04:28.68** Frederico
+- **04:30.20** fala multifacetas fala Cláudia fala xari
+- **04:33.60** e aí minha gente como é que vocês estão
+- **04:35.48** Então vamos lá vamos entender o negócio
+- **04:37.16** aqui ó a oferta a construção da oferta
+- **04:40.32** construir bem a oferta é muito
+- **04:41.76** importante só que a oferta só vai
+- **04:44.88** funcionar se todo o processo antes da
+- **04:48.24** oferta tivesse sido bem feito Beleza
+- **04:50.96** então a nota assim ó toda
+- **04:53.08** venda que que é uma venda uma
+- **04:55.96** venda é uma venda Só quando eu falo
+- **04:59.20** venda não tô falando de uma venda no
+- **05:00.80** sentido de vender mas no sentido literal
+- **05:03.00** mesmo uma venda de olhos Ok então que eu
+- **05:06.04** quero que você imagine uma pessoa
+- **05:07.44** vendada com os olhos vendados Esse é o
+- **05:10.08** seu cliente seu cliente é uma pessoa com
+- **05:12.32** os olhos vendados e a venda ela é um
+- **05:15.24** processo de desvenda de uma realidade
+- **05:17.68** que aparentemente era inexistente antes
+- **05:20.96** de você aparecer então vende mais quem
+- **05:24.80** desvenda
+- **05:26.16** mais pega isso vende mais quem desvenda
+- **05:29.32** mais Como assim desvenda você pode
+- **05:32.00** desvendar o problema que o outro tem
+- **05:34.04** você pode desvendar uma solução que o
+- **05:35.80** cara não conhece você pode desvendar a
+- **05:37.76** realidade que ele não achava ser
+- **05:39.28** possível Mas no geral vende mais quem
+- **05:42.00** desvenda melhor quem tira a venda dos
+- **05:45.00** olhos do outro então vender é um
+- **05:48.32** processo de tirar a venda dos olhos do
+- **05:51.12** outro tô aqui lendo os comentários de
+- **05:52.92** vocês ó tá vender um processo de tirar a
+- **05:56.76** venda dos olhos do outro fazer a pessoa
+- **05:59.24** enxergar como você enxerga porque pensa
+- **06:01.24** comigo você dono do seu negócio você
+- **06:04.80** enxerga a realidade o seu mercado e o
+- **06:07.64** seu produto de um jeito correto e por
+- **06:10.40** você enxergar desse jeito você valoriza
+- **06:13.88** Hã eu quando eu vou vender o meu produto
+- **06:16.56** para alguém eu acho que o meu produto é
+- **06:18.28** o melhor de todos que aquilo que eu
+- **06:20.76** vendo é o melhor de todos que o que eu
+- **06:22.24** tenho para entregar é o melhor de
+- **06:24.68** todos só que só
+- **06:27.96** que eu
+- **06:30.20** não tenho como garantir que o sujeito do
+- **06:33.04** outro
+- **06:33.88** lado também visualiza esse produto como
+- **06:36.56** o melhor de todos também visualiza esse
+- **06:38.88** serviço como melhor de todos pelo
+- **06:41.24** contrário Possivelmente ele ainda não
+- **06:43.92** consegue ver o que eu vejo então o meu
+- **06:46.56** trabalho é convencer ele de uma oferta
+- **06:48.80** Não o meu trabalho é desvendá-lo é tirar
+- **06:52.40** dos olhos dele a venda que impede ele de
+- **06:55.32** ver o valor que eu vejo naquilo que
+- **06:57.48** impede ele de ver o valor que eu vejo
+- **06:59.12** naquele produto você que tá aqui você vê
+- **07:01.96** valor no teu produto não vê escreve aí
+- **07:03.92** sim ou não teu produto é valioso o que
+- **07:07.28** você vende tem valor vale mais do que o
+- **07:09.48** dinheiro do seu cliente sim ou
+- **07:13.04** não Sim Davi Pô o que eu tenho tem faz
+- **07:16.12** muito o que eu tenho tem muito valor o
+- **07:18.00** que eu tenho é muito bom meu produto é o
+- **07:20.16** melhor do meu Mercado minha mentoria
+- **07:22.40** mais completa do meu Mercado o que eu
+- **07:24.40** vendo ninguém tem igual [ __ ] eu
+- **07:26.32** acredito mas só eu acredito sua
+- **07:28.40** audiência não então então De que Adianta
+- **07:30.84** De que adianta me responde do que
+- **07:33.56** adianta só você saber só você
+- **07:37.60** saber tá pera
+- **07:44.92** aí De que adianta só você
+- **07:50.00** saber que a sua
+- **07:52.48** audiência que o Seu produto é o melhor
+- **07:54.84** de que adianta só eu sei só eu conheço e
+- **07:58.88** só eu tenho essa certeza o meu produto é
+- **08:00.88** o melhor de todos a é quem disse eu
+- **08:03.04** [ __ ] bicho concorda comigo é muito
+- **08:05.80** difícil que você consiga ser um dos
+- **08:08.20** maiores do seu mercado é muito difícil
+- **08:10.40** que você consiga se tornar referência
+- **08:12.16** por melhor que você seja E olha que
+- **08:14.72** coisa interessante cara isso é um dado é
+- **08:17.20** um dado que eu que eu peguei conversando
+- **08:19.52** com vários clientes os melhores são os
+- **08:21.96** menos reconhecidos sabe aquela coisa do
+- **08:24.32** mais conhecido vence o melhor do Joel J
+- **08:27.08** o Joel J fala isso né Ele fala o mais
+- **08:29.56** conhecido vence o melhor isso é uma
+- **08:31.04** verdade o mais conhecido vence o melhor
+- **08:33.56** só que o mais conhecido vence o melhor
+- **08:35.84** porque os melhores são tão certos da sua
+- **08:42.16** melhoria né ou seja eles são tão certos
+- **08:44.92** que eles são melhores que eles têm
+- **08:46.84** dificuldade de transmitir
+- **08:48.64** isso então gera uma [ __ ] de um paradoxo
+- **08:51.64** percebe o mais conhecido vence o melhor
+- **08:55.04** porque os melhores não sabem ficar mais
+- **08:57.68** conhecidos ou tem algum bloqueio que a
+- **08:59.88** falta de conhecimento na hora de ficarem
+- **09:02.04** mais conhecidos por isso apesar de serem
+- **09:04.56** melhores eles são os mais frustrados e
+- **09:06.92** acabam sendo os menos conhecidos A não
+- **09:10.40** ser que eles entendam uma única coisa
+- **09:12.92** 90% do seu conteúdo e 90% do seu tempo
+- **09:17.52** você
+- **09:18.92** fala sobre os motivos que geram as
+- **09:23.24** pessoas que fazem as pessoas gerarem
+- **09:26.12** desejo por aquilo que você entrega e só
+- **09:29.40** 10% do tempo você fala sobre aquilo de
+- **09:32.84** fato 90 10 então 90% do tempo você gera
+- **09:38.12** desejo 10% do tempo você
+- **09:41.56** oferta 90% do tempo você gera desejo 10%
+- **09:45.80** do tempo ser oferta Qual que é o
+- **09:47.52** problema as pessoas fazem o contrário
+- **09:50.04** elas passam 10% do tempo gerando desejo
+- **09:53.40** e 90% do tempo
+- **09:55.48** ofertando e aí elas mesmas não conseguem
+- **09:58.44** compreender que elas não vendem é uma
+- **10:00.56** [ __ ] é óbvio que elas não vendem compra
+- **10:02.76** essa caneta compra essa caneta compra
+- **10:05.00** essa caneta compre Olha que caneta
+- **10:06.68** bonita olha olha é momblan olha que
+- **10:08.96** bonita olha aqui ó ela é dourada ó
+- **10:11.04** compra a caneta ela é dourada gente ó
+- **10:12.88** uma caneta Dourada sabe o que que ela
+- **10:14.32** faz ela escreve compre essa caneta
+- **10:16.56** Dourada que escreve Você quer uma caneta
+- **10:18.80** Dourada que escreve Então esse vídeo é
+- **10:20.68** para você [ __ ] eu não quero uma
+- **10:22.08** caneta Dourada que escreve me faça
+- **10:24.72** querer uma caneta Dourada que escreve
+- **10:30.68** me faça querer agora imagina se eu digo
+- **10:32.64** o seguinte você
+- **10:35.08** sabia que aquilo que era espada na Idade
+- **10:38.00** Média Hoje é a caneta que a caneta ela é
+- **10:40.88** a espada dos Reis atuais os antigos Reis
+- **10:44.36** tinham suas espadas muitas vezes
+- **10:46.64** banhadas a ouro com pedras preciosas e
+- **10:49.72** eles usavam essas espadas para eleger
+- **10:51.68** cavalheiros para cortar cabeça de
+- **10:53.92** inimigos para tomar territórios para
+- **10:56.48** tornar seus países maiores para
+- **10:58.24** engrandecer suas famílias para honrar a
+- **11:00.12** Deus e suas Nações e hoje a caneta é a
+- **11:03.44** espada dos Reis modernos e nada melhor
+- **11:06.64** do que uma momblan para se tornar a
+- **11:09.16** espada dos Reis modernos com a qual você
+- **11:12.40** vai cortar os papéis com a qual você vai
+- **11:15.04** assinar seus negócios mais importantes
+- **11:18.40** com a qual você vai escrever seus
+- **11:20.60** pensamentos mais importantes e construir
+- **11:23.40** o seu império Essa é a espada que vai
+- **11:26.48** construir o seu império porque Imperador
+- **11:30.76** de armas Leais e
+- **11:35.40** fortes compra essa caneta é uma
+- **11:41.72** mbl qual a
+- **11:44.56** diferença a diferença é que não importa
+- **11:46.84** se a caneta escreve ou não escreve a
+- **11:49.16** caneta não importa o material que ela é
+- **11:51.16** feita pouco importa o que mais importa
+- **11:54.12** do que tudo é o
+- **11:55.92** motivo intangível
+- **11:59.28** por trás do desejo que eu tenho nessa
+- **12:03.16** caneta o motivo intangível não motivo
+- **12:07.60** tangível
+- **12:08.60** então eu passo 90% do meu tempo e tenho
+- **12:12.84** 90% do meu conteúdo falando sobre os
+- **12:16.72** motivos as motivações e as emoções os
+- **12:19.92** sentimentos as realidades intangíveis
+- **12:22.48** que existem em volta do meu produto para
+- **12:25.76** depois aterrizar no meu produto
+- **12:29.64** na minha oferta e falar olha agora que
+- **12:31.84** você já conhece os motivos intangíveis
+- **12:34.56** que fazem isso aqui ser isso agora que
+- **12:37.32** você já criou na tua cabeça o sentimento
+- **12:39.96** associado a essa caneta aí sim aí sim eu
+- **12:42.60** vou te destacar o ouro que ela tem eu
+- **12:45.28** vou te destacar o quanto ela bonita eu
+- **12:47.32** vou te destacar que a marca dela é aan e
+- **12:50.36** você vai poder então comprar e pagar
+- **12:53.24** muito mais caro nessa caneta do que
+- **12:54.64** pagaria na caneta normal mas não porque
+- **12:56.80** ela tem nada de diferente
+- **12:59.40** de uma caneta normal mas porque ela foi
+- **13:01.60** capaz de gerar em mim sentimentos
+- **13:05.72** existenciais que não são facilmente
+- **13:08.12** reproduzíveis por uma caneta BIC né
+- **13:10.96** quanto vale essa
+- **13:13.32** caneta essa caneta aqui custa sei lá R
+- **13:16.32** 1,90 essa aqui deve custar sei lá R
+- **13:21.40** 10.000 1,90 R 10.000 r90 R 10.000 pô
+- **13:26.20** pera aí
+- **13:29.44** que que tem de diferente acho que é
+- **13:31.16** menos R 10.000 na real não
+- **13:33.32** lembro que que tem de diferente de uma
+- **13:35.84** outra nada de diferente isso é você e
+- **13:38.76** seu concorrente nada de diferente ó
+- **13:41.56** ambas escrevem ambas tem uma tampinha ó
+- **13:44.00** eu tiro a tampinha dessa e eu tiro a
+- **13:46.24** tampinha dessa pronto Ambas estão sem
+- **13:48.88** tampinha E se eu pegar um papel
+- **13:52.28** ó catar um
+- **13:55.08** papel sei lá
+- **13:59.64** [ __ ] uma correspondência aqui pego
+- **14:03.16** essa correspondência ó e vou rabiscar
+- **14:05.80** essa correspondência beleza ó com essa
+- **14:09.40** aqui rabisque correspondência ó agora
+- **14:13.08** vou pegar essa outra caneta eu vou
+- **14:14.28** rabiscar correspondência também
+- **14:17.04** ó diferença entre as duas Uma é azul
+- **14:19.76** outra é preta e a tinta da preta é até
+- **14:22.16** melhor ou talvez esteja acabando a tinta
+- **14:24.68** da minha M não a tinta é mais fraquinha
+- **14:27.48** mesmo a da Bica é até mais
+- **14:30.64** forte a tinta da Bica é até mais
+- **14:33.76** forte que que isso quer dizer para de
+- **14:37.12** prender o teu processo de venda em
+- **14:39.16** desejos utilitários
+- **14:42.00** bicho a tinta da Bica é melor que a da
+- **14:44.80** momblan mas não importa tinta da bink é
+- **14:47.92** melhor do que moman não
+- **14:49.92** importa não
+- **14:51.68** importa porque essa aqui não me desperta
+- **14:54.88** nenhum sentimento intangível
+- **14:57.52** essa B ela não tem a capacidade de me
+- **15:01.32** colocar em um segundo
+- **15:06.04** mundo e esse é o poder das maiores
+- **15:08.52** marcas do mundo Elas vendem sonhos
+- **15:10.72** compartilhados pegou ou não que que são
+- **15:13.16** sonhos compartilhados sonhos
+- **15:15.00** compartilhados é a capacidade que você
+- **15:16.60** tem de colocar tua audiência num segundo
+- **15:18.56** mundo quando ela entra em contato com
+- **15:19.92** você
+- **15:21.12** anota o que faz você vender mais é você
+- **15:24.84** passar a maior parte do seu tempo quanto
+- **15:28.44** como é que você vai vender mais vai
+- **15:29.84** passar mais tempo colocando a sua
+- **15:32.12** audiência em um segundo
+- **15:35.24** mundo essa escreve essa me traz para um
+- **15:39.84** segundo mundo onde eu sou
+- **15:42.52** rei essa me faz me sentir um
+- **15:45.56** rei então pelo que que eu pago mais caro
+- **15:49.04** por uma que escreve ou por uma que faz
+- **15:52.00** me sentir um Rei por qual pago mais
+- **15:56.32** caro Só que talvez hoje você seja caneta
+- **15:59.32** BIC do seu mercado você queria se tornar
+- **16:01.12** mom Blan só que para se tornar mom Blan
+- **16:03.96** você precisa contar as histórias que uma
+- **16:06.12** mom Blan conta e você precisa entender
+- **16:09.32** que a maior parte do seu tempo não é
+- **16:11.12** falando sobre o quão bem você escreve o
+- **16:13.40** quão bom é o mas levando a sua audiência
+- **16:17.72** para um segundo mundo como é que eu
+- **16:21.12** monto esse segundo mundo na galera na na
+- **16:23.32** cabeça da galera fala assim ó
+- **16:26.76** sonho frustração e paradigma você só
+- **16:30.28** precisa entender essas três coisas para
+- **16:31.84** vender mais sonho frustração e
+- **16:36.84** paradigma beleza aí você bota assim ó de
+- **16:40.24** um lado sonho desse lado aqui imagina
+- **16:43.00** aqui ó sonho aqui frustração e aqui no
+- **16:46.92** meio entre os dois
+- **16:49.20** paradigma sonho frustração paradigma faz
+- **16:53.80** assim com a mão ó sonho frustração
+- **16:56.68** paradigma
+- **16:58.96** processo de venda é só isso por isso que
+- **17:00.32** eu falei que é um desvendar que que é um
+- **17:01.96** desvendar é quebrar paradigma desvendar
+- **17:06.00** é quebrar paradigma então assim ó eu
+- **17:08.04** tenho um
+- **17:10.08** sonho eu tenho uma frustração porque eu
+- **17:13.16** não consigo alcançar esse sonho e esse
+- **17:15.92** sonho não é só meu ele é um sonho
+- **17:18.68** compartilhado por ser um sonho
+- **17:20.80** compartilhado ele se torna então um
+- **17:22.40** movimento um movimento nada mais é do
+- **17:24.72** que um sonho compartilhado por uma
+- **17:26.44** audiência por você e pela sua audiência
+- **17:28.48** você vai compartilhar o seu sonho com a
+- **17:30.72** sua audiência a sua audiência vai junto
+- **17:32.28** com você para esse sonho isso é um
+- **17:34.00** movimento Beleza então eu tenho um sonho
+- **17:37.00** esse cliente ele tem um
+- **17:38.72** sonho e se ele tá afim de comprar se ele
+- **17:41.76** é qualificado para comprar é porque ele
+- **17:43.80** tem uma frustração que impede ele de
+- **17:46.20** alcançar esse sonho senão ele já teria
+- **17:47.80** alcançado e não precisaria de você então
+- **17:50.00** por que que ele precisa de você porque
+- **17:51.64** ele tem uma frustração que ele não
+- **17:53.28** consegue alcançar esse sonho só que
+- **17:55.68** entre esse sonho e essa frustração
+- **17:58.24** existe um paradigma que mantém ele na
+- **18:00.28** frustração então ele tá frustrado mas
+- **18:02.36** ele tá frustrado Não por culpa dele ele
+- **18:04.48** tá frustrado por culpa do paradigma que
+- **18:06.48** ele tem que é uma crença errada ele tem
+- **18:08.92** uma crença errada sobre aquele
+- **18:11.04** determinado tema por causa disso ele não
+- **18:14.36** consegue atingir o sonho que ele
+- **18:16.72** gostaria de atingir portanto eu tenho
+- **18:18.80** aqui o
+- **18:19.92** desenho de uma comunicação que gera
+- **18:23.84** desejo o que que eu preciso tocar na
+- **18:26.36** frustração apontar pro sonho e quebrar o
+- **18:28.80** paradigma
+- **18:31.84** acabou pir a frustração apontar pro
+- **18:35.32** sonho e quebrar o paradigma imagina o
+- **18:38.20** seguinte ó vou dar um exemplo prático eu
+- **18:40.48** sou um personal trainer eu ajudo gente a
+- **18:43.76** emagrecer né sonho corpo dos sonhos
+- **18:48.76** ah ficar bonita pelada botar um biquíni
+- **18:51.80** na praia beleza botar um biquíni no
+- **18:54.92** verão isso é o sonho frustração
+- **18:59.68** frustração me achar gorda me achar feia
+- **19:02.72** achar que eu não sou atraente não
+- **19:04.76** consigo emagrecer sou descontrolada com
+- **19:06.92** a comida isso é frustração paradigma
+- **19:09.88** fazer dieta difícil
+- **19:12.84** bingo então o teu rolê é bater na
+- **19:16.68** frustração apontar pro sonho e quebrar
+- **19:19.44** fazer dieta não é difícil se ela
+- **19:22.16** entender que fazer dieta não é difícil
+- **19:23.84** ela
+- **19:24.60** compra ela relembra o sonho isso aqui é
+- **19:28.28** o corpo do dos sonhos você não quer
+- **19:30.60** emagrecer ninguém quer emagrecer pessoa
+- **19:33.40** quer ficar gostosa ela quer ficar bonita
+- **19:35.40** ela quer botar um biquíni se lá qu isso
+- **19:37.72** é o sonho a sonha em chegar magra em
+- **19:40.88** casa depois de um dia de praia
+- **19:43.24** bronzeadinha e o namorado virar para ela
+- **19:45.64** e falar meu amor tu tá uma gata mulher
+- **19:48.64** da minha vida tu é incrível el qu é
+- **19:51.80** isso e essa tela mental que eu vou
+- **19:54.16** pintar na cabeça dela ó
+- **19:56.60** sonho você vai ser mais desejadas vai
+- **19:59.72** ser mais bonita vai ter uma cara mais
+- **20:01.24** saudável vai est mais jovem frustração e
+- **20:04.40** você não vai precisar ficar tão
+- **20:05.64** descontrolada com a comida por quê
+- **20:07.24** Porque fazer dieta não é
+- **20:09.48** difícil eu falei sobre a dieta eu
+- **20:12.64** expliquei Quais são os dias e as horas e
+- **20:16.36** os cardápios do que ela vai comer não eu
+- **20:18.16** disse olha fazer dieta não é difícil
+- **20:20.32** pode ser muito mais fácil que você
+- **20:21.68** imagina só precisa vir comigo então Eu
+- **20:24.08** aponto para um sonho toco numa
+- **20:26.92** frustração e quebro um paradigma a
+- **20:28.92** estrutura de venda é sempre essa eu
+- **20:30.84** preciso fazer isso em massa repetindo
+- **20:32.76** várias vezes ou com forte Impacto
+- **20:34.44** emocional porque só existem duas formas
+- **20:37.96** duas formas de você gerar isso nas
+- **20:40.32** pessoas ou você vai fazer isso através
+- **20:42.76** de um forte Impacto emocional então ou
+- **20:45.00** você vai criar um momento de forte
+- **20:46.80** Impacto emocional apontar pro sonho
+- **20:49.08** tocar na frustração e quebrar o
+- **20:50.60** paradigma ou você vai fazer isso
+- **20:53.28** repetidas vezes bater várias vezes no
+- **20:56.68** mesmo sonho várias vezes na na mesma
+- **20:58.96** frustração várias vezes no mesmo
+- **21:00.88** paradigma várias vezes nos mesmos sonhos
+- **21:03.28** várias vezes nas mesmas frustrações
+- **21:05.64** várias vezes nos mesmos paradigmas que
+- **21:08.72** que eu te recomendo fazer os
+- **21:10.52** dois os
+- **21:13.08** dois crie momentos de forte Impacto
+- **21:18.20** emocional e nesse momento venda Só que
+- **21:22.00** não é fazer oferta desvende que é aponta
+- **21:25.08** pro sonho toca na frustração quebra o
+- **21:28.28** par toca na frustração aponta pro sonho
+- **21:30.52** quebra o paradigma isso é a primeira
+- **21:31.88** coisa no momento de forte Impacto
+- **21:34.12** emocional num vídeo bonito num palco num
+- **21:36.76** evento num discurso inspirador num
+- **21:39.40** momento que emociona no momento que tira
+- **21:41.24** as pessoas do Norte dela e no Aude da
+- **21:43.68** Catarse emocional As pessoas olham para
+- **21:46.36** você e falam [ __ ] entendi é isso que
+- **21:48.08** eu quero você gera desejo ou você vai
+- **21:50.48** fazer isso
+- **21:53.44** repetidamente mesmo sonho mesmo sonho
+- **21:55.80** mesmo sonho mesma frustração mesma
+- **21:58.04** frustração mesma frustração mesmo
+- **22:00.48** paradigma mesmo paradigma mesmo
+- **22:02.12** paradigma só que aí vai
+- **22:03.72** Gold você precisa falar isso de formas
+- **22:06.28** diferente não adianta você bater no
+- **22:08.60** mesmo sonho do mesmo jeito na mesma
+- **22:11.00** frustração do mesmo jeito e nos mesmos
+- **22:13.36** paradigmas do mesmo jeito você tem que
+- **22:15.40** escolher um sonho principal uma
+- **22:17.28** frustração principal e um paradigma
+- **22:19.64** principal e você vai bater neles de
+- **22:21.56** formas diferentes você vai arrumar
+- **22:24.80** várias formas diferentes de sempre
+- **22:27.20** chegar ao mesmo sonho de sempre apontar
+- **22:29.64** pra mesma frustração e de sempre quebrar
+- **22:32.20** o mesmo paradigma porque se a pessoa
+- **22:34.88** tiver a frustração ferida vê que você
+- **22:37.28** tem o caminho pro sonho e quebrar o
+- **22:39.36** paradigma de que ela não consegue ela
+- **22:41.04** vai lá e
+- **22:45.16** compra entendeu ou não Vocês estão
+- **22:47.64** entendendo galera manda assim ó tá pago
+- **22:49.84** vocês estão aqui há 20 minutos manda
+- **22:51.84** assim ó tá pago em 20 minutos é sem com
+- **22:55.20** toda humildade do mundo mas assim em 20
+- **22:57.16** minutos isso aqui já valeu mais que
+- **22:58.68** muito mastermind caro do digital
+- **23:01.96** tá tá fazendo
+- **23:04.72** sentido Então essa é a cabeça é um uma
+- **23:08.88** mesma frustração aí a pergunta é Qual a
+- **23:11.28** frustração qual frustração que você Sana
+- **23:16.12** ah Davi como é que eu sei a frustração
+- **23:18.60** que eu sano é a frustração que tu tinha
+- **23:20.88** antes de você criar o seu produto antes
+- **23:23.40** de você criar o seu seu negócio Qual era
+- **23:26.40** essa frustração qual frustração que quem
+- **23:28.92** me derrete o coração qual frustração
+- **23:31.12** torna o seu cliente revoltado com a
+- **23:33.00** realidade que ele tá vivendo bate nessa
+- **23:35.60** frustração qual sonho qual sonho você
+- **23:38.16** tem qual sonho você compartilha com a
+- **23:39.80** sua audiência qual sonho Essas pessoas
+- **23:41.84** vão alcançar junto com
+- **23:44.04** você que sonho é esse Você vai bater
+- **23:47.76** sempre nesse mesmo sonho de forma
+- **23:49.60** diferente e qual que é o
+- **23:51.84** paradigma com a crença limitante que
+- **23:54.76** impede a pessoa de ver o sonho porque eu
+- **23:56.40** vou te falar a realidade muita gente
+- **23:58.48** acha que as pessoas não compram porque
+- **24:00.04** não acreditam na promessa só que isso é
+- **24:01.76** a maior mentira
+- **24:03.36** tá as pessoas não compram não é porque
+- **24:05.96** elas não acreditam na promessa as
+- **24:08.52** pessoas não compram porque elas não
+- **24:10.16** sentem que elas são
+- **24:15.52** capazes pega essa as pessoas não compram
+- **24:20.28** não porque elas não acreditam na
+- **24:22.08** promessa as pessoas não compram porque
+- **24:24.44** elas não conseguem visualizar o outro
+- **24:26.72** lado justamente por causa de uma crença
+- **24:28.96** limitante de um paradigma o que que é um
+- **24:31.36** paradigma é uma crença
+- **24:36.68** limitante
+- **24:43.44** percebe aí lá vai Qual é a crença
+- **24:47.24** principal que impede o seu cliente de
+- **24:49.32** comprar de você Qual a crença principal
+- **24:52.68** a crença errada principal que impede o
+- **24:55.24** seu cliente de acreditar na sua promessa
+- **24:57.44** o ponto é cara se tu souber essas três
+- **24:59.72** coisas
+- **25:01.04** Acabou acabou você vende muito só
+- **25:04.80** batendo essas três coisas mesmo sonho
+- **25:07.80** mesma frustração mesmas promessas ah
+- **25:10.44** Davi mas como é que eu faço para fazer
+- **25:11.92** isso e vender muito sempre eu preciso
+- **25:14.36** calcificar isso na mente do meu cliente
+- **25:15.96** aí lá vai
+- **25:17.68** repetição repetição é a
+- **25:23.16** parada
+- **25:24.84** beleza repetição é a parada ou forte
+- **25:28.56** Impacto emocional só que forte Impacto
+- **25:31.24** emocional tem um trabalho muito maior
+- **25:33.96** para fazer tem uma barra de entrada
+- **25:35.80** muito maior é difícil criar ponto de
+- **25:38.00** contato de forte Impacto emocional o
+- **25:39.76** tempo todo principalmente no digital
+- **25:42.24** você pode fazer isso com audiovisual
+- **25:43.96** você pode fazer isso como narrativa
+- **25:45.76** vocês viram aquele vídeo que eu postei
+- **25:47.80** dos meus pais e tal então aquele vídeo
+- **25:49.88** lá é um vídeo com objetivo de forte
+- **25:51.84** Impacto
+- **25:53.60** emocional se você assistir aquele vídeo
+- **25:56.20** comigo ele é um vídeo ele é um vídeo que
+- **25:59.20** bate nas dores e frustrações ele é um
+- **26:02.28** vídeo que aponta para um sonho e ele é
+- **26:04.96** um vídeo que quebra um paradigma sim ou
+- **26:06.68** não só que ele faz isso com forte
+- **26:08.32** Impacto emocional ó vamos lá eu vou
+- **26:10.40** mostrar o vídeo para vocês eu vou
+- **26:12.52** mostrar o vídeo para vocês foi um vídeo
+- **26:14.84** que eu produzi e postei essa semana
+- **26:18.08** tá que eu produzi e postei essa
+- **26:23.56** semana cadê ele aqui deixa eu pegar eu
+- **26:27.12** vou mostrar ele para você para vocês
+- **26:29.04** entenderem do que eu tô falando eu vou
+- **26:31.16** mostrar para vocês agora na
+- **26:34.00** prática na
+- **26:35.92** prática que que eu fiz que que eu faço
+- **26:38.68** para vender sem
+- **26:40.32** vender
+- **26:42.40** tá na prática deixa eu achar
+- **26:51.64** aqui olha só
+- **26:59.64** se
+- **27:10.04** liga Por que que tá abrindo
+- **27:18.44** lá tá abrindo em outro doc
+- **27:25.20** né tá abrindo em outro doc por aqui pera
+- **27:29.36** aí que doque é esse que tá aberto tá uma
+- **27:32.24** porrada de aba aberta aqui pera
+- **27:35.28** aí deixa eu finalizar as abas todas aqui
+- **27:40.56** para mostrar para
+- **27:43.92** vocês
+- **27:47.00** Cadê Por que que tá aqui e não
+- **27:51.96** aqui segura aí
+- **28:01.48** tô tentando entender porque que ele tá
+- **28:03.08** mostrando um troço que não tá mais
+- **28:04.60** aberto
+- **28:08.28** pô
+- **28:14.08** ó ele tá mostrando a [ __ ] de negócio
+- **28:17.04** que não tá mais aberto é um print essa
+- **28:18.80** merda é ó ele tá mostrando um print
+- **28:23.16** bicho
+- **28:25.92** [ __ ] que doideira
+- **28:29.80** pera
+- **28:31.40** aí tela
+- **28:34.72** PC que que isso aqui tá na tela do meu
+- **28:37.20** PC ah sei lá pois eu mostro o vídeo
+- **28:40.76** então que o PC não quer compartilhar a
+- **28:43.00** tela
+- **28:44.56** bicho olha só que loucura ele fica
+- **28:48.88** aparecendo meus criativos aqui ó que eu
+- **28:51.72** tava escrevendo nesse final de
+- **28:54.52** semana isso aqui é anúncio ó só que eu
+- **28:56.80** não consigo mexer deu merda no obs tem
+- **28:59.72** que mexer tem que pedir pro meu time
+- **29:02.00** mexer nisso aqui depois vai lá pô é o
+- **29:04.32** último vídeo que eu postei no meu no meu
+- **29:06.68** Instagram depois vocês assistem lá ou de
+- **29:09.24** repente em algum dia dessa semana eu
+- **29:11.24** faço uma autoanálise deixa eu tentar
+- **29:13.64** fazer uma outra coisa aqui pera aí vou
+- **29:15.76** tentar resolver aqui dá um segundinho
+- **29:19.08** só aqui apaga isso aqui apaga isso aqui
+- **29:22.72** aí vai ficar sumido aí pega aqui captura
+- **29:26.52** de tela macos é não reutilizar existente
+- **29:30.84** tornar fonte visível criar nova pronto
+- **29:33.88** agora foi ah
+- **29:36.60** moleque agora foi
+- **29:40.32** ó uh estão vendo bastidores aqui ó
+- **29:44.88** beleza aí pega isso aqui bota em cima ó
+- **29:49.28** agora sim agora vai agora vai agora
+- **29:52.96** segura aí deixa eu puxar o vídeo aqui
+- **29:58.16** aqui agora vai dar bom vocês vão ver o
+- **30:00.08** vídeo ó vai dar bom vocês vão ver o
+- **30:04.68** vídeo carregou
+- **30:06.88** abriu boa ó agora sim
+- **30:13.68** [ __ ]
+- **30:15.20** aí como é que eu faço aqui aqui
+- **30:21.88** não tô descobrindo aqui como é que
+- **30:25.08** mexe
+- **30:26.96** ó quem sabe fazer essa [ __ ] aqui
+- **30:30.44** eh grupar itens
+- **30:35.56** selecionados
+- **30:40.16** filtros Não sei não sei como é que faz
+- **30:42.76** aparecer só minha tela pô ah já entendi
+- **30:46.52** é aqui ó é só Minimizar O OBS bom
+- **30:50.80** perfeito Vocês estão vendo agora se liga
+- **30:53.00** isso aqui isso aqui é um vídeo tá que
+- **30:58.48** vende sem vender Tá bom vou mostrar para
+- **31:02.04** vocês agora é um vídeo que vende sem
+- **31:04.20** vender cara você vai perceber que ele
+- **31:06.36** toca numa frustração ele bate num sonho
+- **31:10.68** e ele vende um produto sem
+- **31:13.64** vender ó vamos lá isso aqui serve para
+- **31:17.36** vender o ether summit tá evento que a
+- **31:19.36** gente tá fazendo dias 7:8 de dezembro
+- **31:22.72** vai rolar aqui em Florianópolis se você
+- **31:24.40** inclusive não garantiu o seu ingresso
+- **31:25.92** Garanta vai ser o meu melhor e maior
+- **31:27.32** evento até hoje hoje dá uma
+- **31:30.50** [Música]
+- **31:33.80** olhada Davi
+- **31:37.85** [Música]
+- **31:44.96** chegou a real é que eu sou um dos
+- **31:48.56** maiores estrategistas do Brasil tá
+- **31:50.72** ligado então tipo quem quiser meu
+- **31:52.56** conteúdo sério quem quiser aprender de
+- **31:54.28** verdade minhas estratégias vai pagar por
+- **31:56.36** isso tá ligado
+- **31:59.12** naquele momento mesmo com todas as
+- **32:01.20** dúvidas ao meu redor Eu senti alguma
+- **32:03.04** coisa pulsando forte dentro de mim eu
+- **32:05.36** sabia que não se tratava apenas de uma
+- **32:07.36** loucura da minha cabeça mas de um
+- **32:09.40** chamado para transformar minha vida a
+- **32:12.00** vida dos meus e do mundo a minha volta
+- **32:14.16** esse vídeo não é apenas um símbolo da
+- **32:16.52** minha vitória ele representa anos de
+- **32:18.68** luta conquistas aprendizados desafios
+- **32:22.04** erros e acertos e hoje mais do que nunca
+- **32:25.52** eu entendo que o preço para alcançar
+- **32:27.04** Essa visão não é algo que se paga com
+- **32:29.24** dinheiro mas com coragem disciplina e
+- **32:31.96** uma fé inabalável em quem você pode se
+- **32:35.00** tornar quando eu decidi vir pra internet
+- **32:37.92** nunca foi pensando em convencer alguém a
+- **32:39.80** me seguir mas sobre inspirar cada um a
+- **32:42.52** encontrar o seu próprio motivo para não
+- **32:44.68** desistir e liderar os
+- **32:46.33** [Música]
+- **32:48.64** seus um verdadeiro Líder não apenas
+- **32:51.48** lidera ele é um espelho de
+- **32:53.20** possibilidades um lembrete constante de
+- **32:55.56** que todos nós somos Cap
+- **32:58.04** pras sem medo de sermos aticos não é
+- **33:01.08** sobre o poder que conquistamos mas sobre
+- **33:03.48** o poder que despertamos no coração dos
+- **33:06.28** outros porque no fim não se trata só de
+- **33:08.60** vencer se trata de tornar-se uma
+- **33:11.04** inspiração viva para todos que assim
+- **33:13.48** como eu um dia tiveram que acreditar
+- **33:16.36** primeiro em si mesmos antes de serem
+- **33:19.24** acreditados e creditados pelo mundo meu
+- **33:23.16** ele nem imagina que a gente tá aqui nem
+- **33:26.16** imagina
+- **33:28.04** praticamente nasceu no tempo C né nasceu
+- **33:30.96** a gente vivia disso né então ele
+- **33:33.40** pequenininho assim a gente botava um
+- **33:35.20** tamborzinho assim no po Botar ele no
+- **33:38.16** cantinho do cenário pessoal jogava muita
+- **33:40.28** moeda tem uma foto dele pequenininho
+- **33:41.76** catando as moedas no chão que
+- **33:44.32** bonitinho anos ele nessa época mesmo ele
+- **33:47.60** já demonstr mãozinho dele o dom dele do
+- **33:50.32** Oratório né ele se apresentar com a
+- **33:52.12** gente esse é o nosso cenário pai dele
+- **33:54.36** tocando tambur verdadeira palhaço né
+- **33:57.80** Colocaram um chapeu que é a perna de pau
+- **34:00.16** dele que era o monociclo dele também ele
+- **34:02.92** toca violão desde 7 anos néha que ele
+- **34:05.96** tocava quando ele era pequeninin de Essa
+- **34:08.64** aqui era a camiseta dele ele era dess
+- **34:10.40** meu time de audiovisual
+- **34:12.36** gravou coisa interessante a gente gente
+- **34:15.16** continuar meu time de audiovisual gravou
+- **34:17.08** isso aqui tudo sem eu saber tá sem eu
+- **34:19.60** saber Eles foram lá na casa dos meus
+- **34:21.12** pais A Letícia minha mulher ligou pra
+- **34:23.32** minha mãe e disse ó pessoal tá indo aí
+- **34:25.52** gravar a história do Davi dos bastidores
+- **34:27.36** e tal tal eu não sabia disso aqui eu
+- **34:29.16** fiquei sabendo só quando o vídeo saiu F
+- **34:32.12** emocionada ele segurava essa guitarra
+- **34:33.88** desse tamanho fazia show no palco ele
+- **34:36.00** eraa uma coisinha assim que cabia nessa
+- **34:37.96** camisa tinha essa coisa do kung fu e do
+- **34:40.32** ninjutsu né foi muito importante PR ele
+- **34:42.72** então as faixas o pimon São coisas que a
+- **34:45.20** gente ainda aga faz o que a gente diz
+- **34:47.84** sabe muito bem né tava falando do
+- **34:51.12** trabalho as oportunidades só que era
+- **34:53.00** pandemia ainda não tinha Sao vacina e aí
+- **34:55.40** ele ia para uma cidade onde a gente não
+- **34:56.88** conhecia ninguém el sozinho não disse o
+- **34:59.56** que estava acontecendo disse que era
+- **35:00.96** trabalho o primeiro passo para tudo isso
+- **35:02.76** é você simplesmente se jogar agora a
+- **35:04.52** gente olha a coragem que ele teve mas
+- **35:05.92** naquela época a gente ficou apavorado
+- **35:07.40** fazer as pessoas se conectarem com a tua
+- **35:09.52** verdade eu fiquei em Pânico assim eu
+- **35:11.28** chorei uma noite depois eu falei pô a
+- **35:13.20** vida é dele se conectarem com a tua
+- **35:15.44** biografia e se conectarem com o que você
+- **35:17.24** quer entregar para elas você tem que
+- **35:18.88** criar as regras do teu próprio jogo seu
+- **35:20.88** sentido da tua própria vida e [ __ ] o
+- **35:23.72** resto parar de pensar o tempo inteiro do
+- **35:26.04** que os outros estão pensando sobre você
+- **35:28.00** começar a fazer aquilo que você teve
+- **35:29.36** vontade é conquistar pessoas magnetizar
+- **35:32.16** grupos a vida é uma só e a gente não vai
+- **35:34.80** sair Vivo dela Oh yeah baby vergonha na
+- **35:38.08** cara é o
+- **35:43.49** [Música]
+- **35:51.68** [ __ ] agora aterrisa no produto 4
+- **35:56.16** minutos sem falar de produto melhor de
+- **35:58.12** tudo
+- **35:58.84** isso a gente tá só
+- **36:02.15** [Música]
+- **36:05.00** começando PM e
+- **36:07.92** summit sacou aterrou no produto cara que
+- **36:12.20** que eu quero mostrar para vocês com isso
+- **36:13.76** aqui um exemplo do que é vender sem
+- **36:17.00** vender deu vontade de comprar ou não deu
+- **36:20.40** fala para mim deu vontade de comprar ou
+- **36:22.64** não
+- **36:24.84** deu gerou desejo podem ser sincero gerou
+- **36:28.60** desejo
+- **36:29.84** tangibilizar alguma crença limitante
+- **36:32.72** inspirou
+- **36:34.68** você
+- **36:36.80** percebe perceba isso perceba esse
+- **36:39.12** sentimento que aparece aí quando você
+- **36:42.20** quando você
+- **36:43.72** Assiste esse
+- **36:46.36** vídeo você percebe que a maior parte do
+- **36:49.36** tempo desse
+- **36:51.36** vídeo eu não passo a maior parte do
+- **36:54.04** tempo dele explicando o que é o evento
+- **36:57.00** como vai ser como vai funcionar quais
+- **37:00.16** vão ser os dias eu gasto a maior parte
+- **37:03.12** do tempo despertando em você o
+- **37:05.88** sentimento que vai te fazer teu desejo
+- **37:08.92** de vir num evento
+- **37:11.64** meu o sentimento que vai te fazer querer
+- **37:15.68** est comigo o sentimento que vai te fazer
+- **37:18.44** querer andar
+- **37:20.56** comigo percebe eu demorei 21 anos para
+- **37:24.64** fazer o meu 21 anos para fazer Meu
+- **37:26.76** Primeiro Milhão
+- **37:28.12** na
+- **37:28.80** internet e acho que do meses para fazer
+- **37:31.88** o segundo milhão na internet e vou
+- **37:34.28** demorar menos de 2 anos para fazer o
+- **37:36.20** 10mo milhão na internet e tudo isso foi
+- **37:38.80** por causa de uma única decisão decisão
+- **37:41.48** essa que o vídeo mostra eu tomando a
+- **37:43.76** decisão de sair da casa dos meus pais de
+- **37:45.72** empreender sozinho de começar do zero de
+- **37:48.00** botar minha cara na internet de falar o
+- **37:49.60** que eu pensava sem medo do julgamento
+- **37:51.68** com coragem de não agradar cheio de medo
+- **37:54.56** cheio de medo não se enganem eu tava
+- **37:57.04** cheio de
+- **37:58.84** medo inclusive poucos meses antes de eu
+- **38:02.92** fazer o Meu Primeiro Milhão Eu quase
+- **38:04.48** quebrei cara eu não sabia
+- **38:08.48** empreender meus primeiros vídeos eu
+- **38:10.44** postei ninguém assistia as minas lives
+- **38:12.32** que eu fiz ninguém via as primeiras
+- **38:14.12** vezes que eu vendi ninguém comprou só
+- **38:16.64** que a minha missão e a convicção que eu
+- **38:19.16** tinha de que o que eu tava fazendo tinha
+- **38:20.92** a ver com o meu coração era muito maior
+- **38:22.88** do que isso inclusive hoje falando nisso
+- **38:26.44** inclusive vai ser massa hoje à noite
+- **38:29.92** como é que vocês estão de agenda hoje às
+- **38:31.64** 8 horas da noite
+- **38:33.64** hein deu vontade de saber como é que eu
+- **38:36.48** fiz Meu Primeiro Milhão não deu vou
+- **38:38.56** contar para vocês então e ensinar Qual
+- **38:40.92** foi o caminho que eu fiz para faturar
+- **38:42.88** Meu Primeiro Milhão hoje às 8 da noite
+- **38:45.12** eu convidei o Adam Pessanha para dar uma
+- **38:47.08** aula gratuita vai ser gratuito tá a
+- **38:49.04** gente até pensou em cobrar 97 197 por
+- **38:52.60** essa aula mas eu falei cara vamos fazer
+- **38:54.08** gratuito adama porque a gente consegue
+- **38:56.20** agregar para essas pessoas são São
+- **38:57.60** pessoas que às vezes só precisam de um
+- **38:59.28** detalhe só precisam de um pouco mais de
+- **39:00.80** método de prática de batidor de passo a
+- **39:02.84** passo para fazerem no Primeiro Milhão na
+- **39:05.52** internet então eu vou fazer você não
+- **39:08.04** precisar demorar 20 anos para fazer teu
+- **39:09.80** Primeiro Milhão pelo contrário vai ser
+- **39:11.72** muito mais rápido se você aprender e
+- **39:14.04** executar o que eu vou te ensinar hoje às
+- **39:16.08** 8 horas da noite vou botar o link aqui
+- **39:18.16** para vocês se inscreverem ó O link tá aí
+- **39:20.24** no chat ver se vocês conseguem
+- **39:23.36** clicar se inscreve aí pô nesse link que
+- **39:26.12** eu mandei E aí vocês vão poder
+- **39:28.08** participar do evento onde eu vou ensinar
+- **39:30.32** hoje às 8 horas da noite grátis no Zoom
+- **39:33.60** fechado Qual foi o exato passo a passo
+- **39:36.52** que eu fiz para faturar sete dígitos em
+- **39:39.20** um ano no mercado digital eu falo que eu
+- **39:41.04** demorei 21 anos para fazer Meu Primeiro
+- **39:42.92** Milhão eh e e eem alguns dias e alguns
+- **39:47.56** meses para fazer o segundo mas na
+- **39:49.08** realidade eu comecei como Expert no ano
+- **39:51.96** e 12 meses depois eu tinha feito mais de
+- **39:55.60** sete dígitos na internet eu demorei
+- **39:58.08** menos de 12 meses para fazer set disto
+- **40:00.40** na internet e você que tá aqui comigo
+- **40:02.48** nessa Live pode gratuitamente se
+- **40:04.52** inscrever para entender o exato passo a
+- **40:06.80** passo bastidor completo de como eu e
+- **40:09.60** também o Adam pessan que tem uma
+- **40:11.40** história parecida com a minha em alguns
+- **40:12.80** níveis como é que nós fizemos os nossos
+- **40:14.80** primeiros sete dígitos em 12 meses para
+- **40:16.88** que você em 2025 possa também em 12
+- **40:20.72** meses fazer os teus sete dígitos na
+- **40:23.04** internet tá então clica aí no link que
+- **40:25.76** eu acabei de mandar no chat se inscreve
+- **40:28.68** aí é de graça pô custa nada tu ir lá só
+- **40:31.08** precisa da tua presença e do teu
+- **40:32.40** comprometimento não vai ficar salva tá
+- **40:34.68** só PR vocês estarem ligado não vai ficar
+- **40:36.96** salvo como não vai ficar salvo tudo que
+- **40:39.04** eu preciso é o seu comprometimento eu
+- **40:41.56** vou abrir tudo vai ser uma reunião
+- **40:43.40** Fechada no Zoom porque é um conteúdo que
+- **40:45.04** a gente não vai compartilhar com
+- **40:46.96** qualquer pessoa abertamente Mas se você
+- **40:49.44** tiver realmente disposto a fazer de 2025
+- **40:53.48** o ano do seu maior crescimento fazer de
+- **40:56.12** 2025 o ano que você vai explodir eu
+- **40:58.64** pessoalmente vou ficar algumas horas no
+- **41:00.52** Zoom com você e com Adam abrindo tudo de
+- **41:03.40** como você vai conseguir fazer seus sete
+- **41:06.64** dígitos no digital em 12 meses tá passo
+- **41:09.64** a passo completo então clica aí no link
+- **41:12.68** que eu mandei na descrição do vídeo e a
+- **41:15.84** gente se vê lá beleza galera vou
+- **41:18.36** terminar a Live hoje um pouquinho mais
+- **41:19.84** cedo que eu tenho uma porrada de reunião
+- **41:21.28** hoje mas às 8 horas da noite a gente se
+- **41:23.60** vê tá se inscreve aí essa Live de hoje
+- **41:26.56** acaba por aqui mas a gente começa de
+- **41:28.36** novo hoje às 8 horas da noite lá no Zoom
+- **41:30.96** então clica aí se inscreve e entra no
+- **41:32.64** grupo do WhatsApp o link vai ser enviado
+- **41:34.84** do zoom só dentro do grupo do WhatsApp
+- **41:37.16** então é importante que você se inscreva
+- **41:38.80** e Esteja dentro do grupo para receber o
+- **41:40.44** link beleza minha gente beijo para vocês
+- **41:43.48** estamos junto e amanhã temos análise ao
+- **41:46.60** vivo aqui tá então esteja comigo
+- **41:48.28** novamente para mais uma live obviamente
+- **41:50.60** ao vivo obviamente de área maravilhosa
+- **41:53.28** que faremos por aqui
+- **41:55.32** fechou beijo para vocês estamos juntos
+- **41:58.04** senhoras e senhores Avante até amanhã
+<!-- TRANSCRIPT-END -->

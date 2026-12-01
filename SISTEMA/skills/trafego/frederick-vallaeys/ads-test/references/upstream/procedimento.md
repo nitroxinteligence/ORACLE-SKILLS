@@ -1,8 +1,7 @@
 ---
-name: oracle-skill-ae27c6a70e12feb43ad7
+name: ads-test
 description: "Design and evaluate paid-ad experiments with hypotheses, randomization units, sample-size and duration assumptions, guardrails, platform experiment tools, analysis, and decision rules. Use for A/B test, split test, experiment design, hypothesis, statistical significance, sample size, test duration, or experiment readout."
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 # Paid Media Experiment
 

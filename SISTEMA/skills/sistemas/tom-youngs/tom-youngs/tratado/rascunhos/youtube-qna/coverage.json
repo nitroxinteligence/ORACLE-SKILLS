@@ -1,0 +1,2950 @@
+{
+  "created_at": "2026-11-06",
+  "source_inventory": "../../youtube/inventory.jsonl",
+  "corpus_total": 184,
+  "transcripts_available": 146,
+  "videos_read": 62,
+  "videos_pending": 0,
+  "qna_total": 109,
+  "videos": [
+    {
+      "video_id": "Rp2tAqjsPWM",
+      "title": "the EXACT path to $20,000/m as a solo-consultant (no sales calls, no funnels)",
+      "published_at": "2025-05-24",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorrida a transcrição completa (783 segmentos). Cobriu modelo lifestyle boutique; funil/flywheel, jornada e confiança, oferta de workshop, canais, access stack, conteúdo para audiência, retargeting, lista de e-mails/ManyChat e venda sem calls. Autorrelatos preservados como alegações.",
+      "qna_derived": 12,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "A_Uy8GtNFfY",
+      "title": "Growing A Business Is Hard Until You Add This ONE System",
+      "published_at": "2026-07-15",
+      "channel": "TomYoungsPodcast",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição completa percorrida (728 segmentos). Framework de quatro sistemas: fascinar, educar, convidar, transformar; definições operacionais de lead/cliente, uso de micro-ofertas, case-study system, crítica ao funil e prioridades de cliente, liberdade e impacto.",
+      "qna_derived": 1,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "740gr7HvFhE",
+      "title": "The NEW Era of Online Coaching Has Officially Begun",
+      "published_at": "2026-10-31",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição completa percorrida (709 segmentos). Cobriu proposta de “super coach” para era da IA, experiência de coaching personalizado com dados/psicografia/plano de 90 dias, colocação por fase, retenção e LTV, métricas de alavancagem e critério de durabilidade para sistemas assinatura.",
+      "qna_derived": 5,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "Zb4h-FMB5gc",
+      "title": "you'll win at business as soon as you do this",
+      "published_at": "2026-10-10",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição completa percorrida (566 segmentos). Conteúdo centra-se em regras pessoais como guardrails para o desenho de negócio, meta mais restrições, experiência de não copiar mentores, exceções, seleção de clientes e caso Annie.",
+      "qna_derived": 4,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "MX2ctHNCPew",
+      "title": "behind-the-scenes building a $5m education brand",
+      "published_at": "2026-10-03",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos os 1.731 segmentos. Q3 review: cadência trimestral; estreitamento de ICP e migração para receita recorrente com pressão no caixa; evento para membros; fases e gates; context room/IA/psicografia; website como ativo de confiança; qualificação de leads, dois projetos de foco e acompanhamento com prazos/definição de pronto.",
+      "qna_derived": 7,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "Xg_2ogx-IoA",
+      "title": "how to keep coaching clients for years in one move",
+      "published_at": "2026-09-26",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição completa percorrida (398 segmentos). Onboarding como alinhamento de comunicação e padrão; três compromissos de comportamento; checklist de 8 meses; Monday Wins, registro de deals, métricas mensais e NPS como mecanismo de alerta/feedback.",
+      "qna_derived": 4,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "OVEjiJofOGQ",
+      "title": "what really happens on a billionaire's private island",
+      "published_at": "2026-11-02",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição integral percorrida em blocos pequenos (917 segmentos). Q&As distintos sobre preparação de assuntos pessoais, comunicação, utilidade e prontidão de compra, diferenciação por dados, pesquisa de clientes, contratação e limites de habilidade, simplificação, horizonte de expertise, timing de venda e enquadramento de risco. Daniel, Alex, George, Dean e John são atribuídos como convidados no relato de Tom. Um item existente sobre vendas sem calls foi enriquecido com a formulação de demanda e oferta limitada. Autorrelatos e alegações de convidados preservados como tais.",
+      "qna_derived": 10,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "pRdNqDNN11I",
+      "title": "it's your time to win now.",
+      "published_at": "2026-10-24",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição completa percorrida em blocos pequenos (590 segmentos). Relato de dificuldade financeira e transição para trabalho próprio. Q&A distinto registra o caminho que Tom diz ter usado para financiar uma mentoria enquanto sem caixa: trabalho parcial de consultoria de crescimento por dez horas semanais durante três meses, participação nos lucros de um cliente para despesas básicas e reinvestimento posterior em educação, networking e mentores. Valores são autorrelatos. Não foram convertidos momentos de crise pessoal em Q&A por falta de procedimento transferível.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "9PjLHIX4T2s",
+      "title": "stop building a personal brand, do this instead",
+      "published_at": "2026-09-19",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição integral percorrida em blocos pequenos (769 segmentos). Conteúdo de marca pessoal com três pilares: valores centrais, storytelling e identidade visual; a emoção buscada, a forma de selecionar histórias de origem, transformação e clientes, cores como escolhas com significado e detalhes de experiência em eventos. Um Q&A sobre conteúdo e confiança foi enriquecido com o framework e fontes deste vídeo. O Q&A sobre evento para membros foi enriquecido com elementos visuais e de boas-vindas. Um Q&A distinto registra as associações de cor que Tom apresenta, sem as tratar como fatos universais.",
+      "qna_derived": 1,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "EFHtqgIXVCE",
+      "title": "you know what to do",
+      "published_at": "2026-09-13",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição completa percorrida em blocos pequenos (243 segmentos). Tom relata o primeiro Summer Perspective como retiro de clientes e formula cinco pilares para ganhar perspectiva: natureza, descanso, reflexão, movimento e pessoas. Descreve limite de duas horas de sala por dia, atividades ao ar livre e conversas; o programa visa clareza sobre rumo e próximo passo. Um Q&A novo registra os cinco pilares e o Q&A sobre o evento foi enriquecido com esta descrição, mantendo a diferença entre a contagem de cerca de 10 e 15 pessoas em relatos de setembro e outubro de 2026.",
+      "qna_derived": 1,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "ICfc8T_y8H4",
+      "title": "How Josh makes $152k in ONE day per week (+ zero sales calls)",
+      "published_at": "2026-09-05",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição integral percorrida em blocos pequenos (2.339 segmentos). Entrevista de caso com Josh, contabilista e convidado: oferta a contabilistas do Reino Unido, meta de receita anual em 12 meses, rotina de mentoria concentrada na quarta-feira, redução e reorganização da entrega, coortes e níveis self-paced, apoio entre membros em eventos, estratégia de conteúdo e aquisição, evidências antes de vendas sem chamadas. Tom e o convidado alternam ao longo da conversa; a legenda não diariza todos os interlocutores. Números e resultados são relatos dos participantes.",
+      "qna_derived": 5,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "WVi1X_hu8TE",
+      "title": "How Ann grew her coaching business to $50k/m without sales calls",
+      "published_at": "2026-08-29",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição integral percorrida em blocos sequenciais (2.005 segmentos). Estudo de caso de Annie: mudança de uma operação de cerca de US$ 200 mil/mês para modelo mais enxuto; atendimento semanal por masterclass, roadmap/checklist, expectativas no onboarding, níveis de grupo e híbrido, comunidade mensal de baixo acesso, conteúdo espontâneo, YouTube e uso de IA para pesquisa, além de vendas por DMs e inbounds. Os relatos da cliente e cifras são apresentados como autorrelato; diferenças de contagem de equipe entre este vídeo e o relato de outubro foram preservadas.",
+      "qna_derived": 3,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "7cJrdyXWbxE",
+      "title": "the EXACT path to $100k/m (without funnels or sales calls)",
+      "published_at": "2026-08-16",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição integral percorrida em três blocos sequenciais (599 segmentos). Tom descreve três efeitos da era da IA no ensino online: valor de transformação de identidade, experiência/conexão social e orientação para implementar habilidades na sequência correta; recomenda IP assinatura e dados próprios para diferenciar conteúdo, relata indicadores internos ligados ao caixa e apresenta um flywheel de transformar, fascinar, educar e conversão. A nomenclatura das quatro etapas difere da versão de julho de 2026; a variação foi preservada. Números e relações estatísticas são autorrelatos sobre dados internos.",
+      "qna_derived": 1,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "XfX8rdIyj3g",
+      "title": "One last message before you move into a rich life.",
+      "published_at": "2026-08-08",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição integral percorrida em três blocos sequenciais (65, 65 e 61 segmentos; 191 no total). Um Q&A registra o relato de Tom sobre passar do medo à fé, reinterpretar desafios como oportunidades e reconhecer recaídas; não se trata de promessa causal ou garantia de resultado.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "j8wdbWIsmlk",
+      "title": "How Ollie grew his coaching business to $73k/m without sales calls",
+      "published_at": "2026-08-01",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição integral percorrida em dez blocos sequenciais (nove blocos de 250 linhas e um de 39; 2.289 segmentos). Dois Q&As novos registram micro oferta de 30 dias com upgrade condicionado a serviço validado e processo de qualificação por DM inspirado em cliente. YT-0007, YT-0011, YT-0052 e YT-0053 foram enriquecidos com o caso de Ollie; cifras e métricas permanecem autorrelatadas.",
+      "qna_derived": 2,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "GltTyJsDJkc",
+      "title": "Breaking down a $36k/m coaching offer, so you can just copy it",
+      "published_at": "2026-07-25",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "bkCnKiV7DDc",
+      "title": "give me 25 mins and you’ll make content that prints cash.",
+      "published_at": "2026-07-17",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 651 segmentos. Aula sobre converter audiência pequena: propriedade intelectual assinatura, antagonismo a modos de operar e identidade aspiracional, com aplicação em três posts fixados. Os temas já existiam no catálogo; três respostas foram enriquecidas, sem criar sinônimos como novas intenções.",
+      "qna_derived": 0,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 350
+        },
+        {
+          "start": 351,
+          "end": 651
+        }
+      ]
+    },
+    {
+      "video_id": "T5wNpJ62u3o",
+      "title": "This specific type of content prints cash",
+      "published_at": "2026-07-11",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 171 segmentos. Reflexão believers are buyers: ressalva ao consumo passivo, conteúdo que muda crenças e convite em vez de convencimento. Duas respostas existentes enriquecidas, nenhum novo procedimento; a aula detalhada é apenas anunciada para um workshop posterior.",
+      "qna_derived": 0,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 100
+        },
+        {
+          "start": 101,
+          "end": 171
+        }
+      ]
+    },
+    {
+      "video_id": "SR_0jVfImGQ",
+      "title": "Relax, you're about to be so rich...here's the gameplan",
+      "published_at": "2026-06-28",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "K6BFZ1vIToo",
+      "title": "What Making $1m Taught Me About Life, Money and Freedom",
+      "published_at": "2026-06-20",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "VyFmDhBOrNo",
+      "title": "How Tiny Channels Can Make $1M+ From YouTube",
+      "published_at": "2026-06-14",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "p8ZYMERY14E",
+      "title": "Breaking down a $97k/month coaching offer, so you can just copy it",
+      "published_at": "2026-06-06",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "oIaI1LcA3zc",
+      "title": "The $1 Million Personal Brand Plan (Works For Online Experts)",
+      "published_at": "2026-05-23",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 620 segmentos. Flywheel editorial mínimo: recursos de clientes originam série pública, minicurso por email e grupo; cadências anual, semestral, mensal, semanal e diária; automações ManyChat, promoção de conteúdo longo, warm retargeting e medição por deep links. Um item novo de calendário editorial e cinco enriquecimentos. Não foi criada uma intenção separada para cada reaproveitamento da mesma cadeia.",
+      "qna_derived": 1,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 350
+        },
+        {
+          "start": 351,
+          "end": 620
+        }
+      ]
+    },
+    {
+      "video_id": "00ZqveioE9w",
+      "title": "claude just gave me my $5m/year scaling plan",
+      "published_at": "2026-05-16",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "23cxF7gD6Cc",
+      "title": "Coaching Is Over, Here's What Will Replace It",
+      "published_at": "2026-05-09",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "1I8sZNBfVhg",
+      "title": "I'm 37. Here's How I Escaped The 9-5 and Made My First $1m",
+      "published_at": "2026-05-02",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "FcTeB3Hz8rU",
+      "title": "your personal brand has ZERO personality (how to fix it)",
+      "published_at": "2026-04-25",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "iRFF6qPcMZU",
+      "title": "build an AI infrastructure in 2 days (with Claude Code)",
+      "published_at": "2026-04-15",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "lXShs59pPsg",
+      "title": "rare example of using Claude Code to make $$$ and ACTUALLY help clients get results",
+      "published_at": "2026-04-10",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "arO5LBkz57k",
+      "title": "Breaking down a $57k/month coaching offer, so you can just copy it",
+      "published_at": "2026-03-28",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição completa percorrida em blocos sequenciais (2.311 segmentos). Entrevista de Mark: equipe combina orientação de negócio com coaching técnico e psicológico; check-ins e semáforo para incentivar execução; dashboard e ferramentas de IA em construção; conteúdo por etapa, Stories e testes de cadência; vendas consultivas que permitem decisão depois da call; DMs priorizadas por prontidão; entrada por sprint e grupo educacional autoguiado ainda em plano. Claims, números e planos atribuídos ao convidado e limitados ao período da entrevista.",
+      "qna_derived": 2,
+      "qna_merged": 8,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 1200
+        },
+        {
+          "start": 1201,
+          "end": 1600
+        },
+        {
+          "start": 1601,
+          "end": 2000
+        },
+        {
+          "start": 2001,
+          "end": 2311
+        }
+      ]
+    },
+    {
+      "video_id": "Se42_Q3QntQ",
+      "title": "The New Rules for Online Experts (AI Changes Everything)",
+      "published_at": "2026-03-21",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 318 segmentos. Dez mudanças previstas na educação com IA: gargalo primeiro, julgamento e clareza, personalização, experiência, utilidade/retencão, conexão humana e construção pública rápida. Uma intenção nova de prototipagem/iteração e cinco consolidações. Previsões são opiniões do apresentador e o lançamento de GPTs é relato de estado passado, distinto de planos em vídeos anteriores.",
+      "qna_derived": 1,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 200
+        },
+        {
+          "start": 201,
+          "end": 318
+        }
+      ]
+    },
+    {
+      "video_id": "hkrs7bg9Y4c",
+      "title": "Breaking down a $60k/month coaching offer, so you can just copy it",
+      "published_at": "2026-03-16",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "0Bfosr1YtBQ",
+      "title": "The 8 Steps To Future Proof Your Creator Business (Do Them ASAP)",
+      "published_at": "2026-03-07",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "G46_FZeXylM",
+      "title": "How To Build A $20k+/m Coaching Or Consulting Offer (Full Course)",
+      "published_at": "2026-02-28",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição completa percorrida em 27 blocos sequenciais (9.389 segmentos). Incluiu pesquisa de público e síntese de dores, método de prova e estudos de caso, modelo de preço/fluxo de caixa, cinco componentes da oferta, canais, onboarding e gates de acesso, playbook de cinco partes, facilitação de sessões em grupo e construção de assistente de IA a partir de IP. A legenda automática não contém diarização; relatos pessoais foram tratados com atribuição incerta. Foram derivados 7 Q&As novos (YT-0059 a YT-0065) e enriquecidos YT-0001, YT-0006 e YT-0030.",
+      "qna_derived": 7,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 1200
+        },
+        {
+          "start": 1201,
+          "end": 1600
+        },
+        {
+          "start": 1601,
+          "end": 2000
+        },
+        {
+          "start": 2001,
+          "end": 2400
+        },
+        {
+          "start": 2401,
+          "end": 2800
+        },
+        {
+          "start": 2801,
+          "end": 3200
+        },
+        {
+          "start": 3201,
+          "end": 3600
+        },
+        {
+          "start": 3601,
+          "end": 4000
+        },
+        {
+          "start": 4001,
+          "end": 4400
+        },
+        {
+          "start": 4401,
+          "end": 4800
+        },
+        {
+          "start": 4801,
+          "end": 5200
+        },
+        {
+          "start": 5201,
+          "end": 5600
+        },
+        {
+          "start": 5601,
+          "end": 6000
+        },
+        {
+          "start": 6001,
+          "end": 6400
+        },
+        {
+          "start": 6401,
+          "end": 6800
+        },
+        {
+          "start": 6801,
+          "end": 7200
+        },
+        {
+          "start": 7201,
+          "end": 7600
+        },
+        {
+          "start": 7601,
+          "end": 8000
+        },
+        {
+          "start": 8001,
+          "end": 8200
+        },
+        {
+          "start": 8201,
+          "end": 8400
+        },
+        {
+          "start": 8401,
+          "end": 8600
+        },
+        {
+          "start": 8601,
+          "end": 8800
+        },
+        {
+          "start": 8801,
+          "end": 9000
+        },
+        {
+          "start": 9001,
+          "end": 9200
+        },
+        {
+          "start": 9201,
+          "end": 9389
+        }
+      ]
+    },
+    {
+      "video_id": "jVGQjgOaQJg",
+      "title": "Breaking down a $92k/month consulting offer, so you can just copy it",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição integral percorrida em sete blocos sequenciais (2.625 segmentos). Auditoria de Frederick: transformação central da digital coffee shop; retirada do modelo anterior de agência e vendas por chamadas; mentoria individual em transição para produto e comunidade; conteúdo orgânico, ads, YouTube, Spotify, workshops e email. Os números, resultados e planos são autorrelatos do convidado; as recomendações de Tom foram separadas. Derivado YT-0067 e enriquecidos YT-0001, YT-0005, YT-0006, YT-0007, YT-0008, YT-0009, YT-0010, YT-0011 e YT-0053.",
+      "qna_derived": 1,
+      "qna_merged": 9,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 1200
+        },
+        {
+          "start": 1201,
+          "end": 1600
+        },
+        {
+          "start": 1601,
+          "end": 2000
+        },
+        {
+          "start": 2001,
+          "end": 2400
+        },
+        {
+          "start": 2401,
+          "end": 2625
+        }
+      ]
+    },
+    {
+      "video_id": "ZWKX3Q7Wn6c",
+      "title": "Breaking down a $105k/month mentorship offer, so you can just copy it",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição integral percorrida em sete blocos sequenciais (2.687 segmentos). Entrevista/auditoria de Richard, cliente de Tom: conteúdo longo com gerente de conteúdo, prazos e co-gravação; escolha de embalagem para YouTube e uso pontual de IA; processo de DM, qualificação e chamadas; efeitos relatados de impulsionamento sobre qualidade de seguidores; sazonalidade percebida e manutenção de inputs. Distinguidas as recomendações de Tom dos autorrelatos do convidado. Derivado YT-0066 e enriquecidos YT-0009, YT-0053, YT-0054 e YT-0058.",
+      "qna_derived": 1,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 1200
+        },
+        {
+          "start": 1201,
+          "end": 1600
+        },
+        {
+          "start": 1601,
+          "end": 2000
+        },
+        {
+          "start": 2001,
+          "end": 2400
+        },
+        {
+          "start": 2401,
+          "end": 2687
+        }
+      ]
+    },
+    {
+      "video_id": "W56O8HzZPAk",
+      "title": "I spent $15k on a mastermind in Dubai, I can't believe what happened",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "nQKe4xNCOlM",
+      "title": "i finally made 7-figures in a year so you can just copy me",
+      "published_at": "2026-02-01",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição de 1.684 segmentos concluída em blocos sequenciais. A revisão de 2025 e o plano para 2026 incluem desafios mensais com microresultados e checklist, reunião semanal temática de gestão, acompanhamento de KPIs e engajamento, metas de atividade e projeções separadas de membros e caixa recorrente. Também prevê mudanças na educação com IA e distingue recursos de implementação curta de masterclasses de refinamento. Números e planos são autorrelatos; a tensão entre não definir meta de receita e projetar caixa recorrente foi preservada.",
+      "qna_derived": 3,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 1200
+        },
+        {
+          "start": 1201,
+          "end": 1320
+        },
+        {
+          "start": 1321,
+          "end": 1440
+        },
+        {
+          "start": 1441,
+          "end": 1560
+        },
+        {
+          "start": 1561,
+          "end": 1684
+        }
+      ]
+    },
+    {
+      "video_id": "yH_5NZBBucE",
+      "title": "What it ACTUALLY takes to run a 7-Fig Education Business (Behind-The-Scenes)",
+      "published_at": "2026-01-10",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 778 segmentos. Bastidores situados pelo apresentador em 7 de janeiro de 2026: reset anual de cinco etapas, calendário educacional por trimestre, metas de inputs, materiais duráveis, rollout de Tom AI individual, formulário de KPIs e retorno após férias. Uma intenção nova sobre calendário do programa e cinco consolidações. Faturamento, vitórias e disponibilidade são autorrelatos.",
+      "qna_derived": 1,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 778
+        }
+      ]
+    },
+    {
+      "video_id": "OeihNa8V17o",
+      "title": "Three Strategy Shifts That Led To My First 7-Figure Year",
+      "published_at": "2025-12-31",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 432 segmentos. Reflexão narrada em 31/12/2025: metas de input, identidade operacional e medo/fé; janeiro como revisão antes de definir metas; journaling e bloqueio de aplicativos. Cinco respostas enriquecidas, nenhum novo item por repetição dos procedimentos.",
+      "qna_derived": 0,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 250
+        },
+        {
+          "start": 251,
+          "end": 432
+        }
+      ]
+    },
+    {
+      "video_id": "kirAlm9IpKM",
+      "title": "I Can’t Believe I Built The Dream Creator Business",
+      "published_at": "2025-12-21",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "wltYK9lPtIs",
+      "title": "Laziest Way To Make 7-Figures With AI (You're Doing It Wrong)",
+      "published_at": "2025-12-14",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 336 segmentos. IA aplicada a clareza de implementação, base de indicadores, confiança por área e contratação de consultor de sistemas. Uma intenção nova de recrutamento com IA e quatro consolidações. Contratos anuais, uso do GPT, dados e taxas são autorrelatos; personalização e atualização trimestral ainda eram plano no trecho.",
+      "qna_derived": 1,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 200
+        },
+        {
+          "start": 201,
+          "end": 336
+        }
+      ]
+    },
+    {
+      "video_id": "XaxSASst-SA",
+      "title": "How I Close $164K/Month Without Sales Calls (You Only Need TWO Metrics)",
+      "published_at": "2025-12-06",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "snu9dzQOMmg",
+      "title": "The ONLY Decision You Need To Make Before 2026",
+      "published_at": "2025-12-03",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "oVYTIlvhAbY",
+      "title": "If I Wanted To Grow To 50k+ Followers FAST in 2026, I’d Do This",
+      "published_at": "2025-11-29",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "Iyr7c96qCYw",
+      "title": "How To Build A $105,387/month Micro-Education Offer In 2026 (Coaches Or Consultants)",
+      "published_at": "2025-11-23",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura completa em três blocos, 904 segmentos. Sete princípios da microeducação: cinco Ps, priorização de dores, autonomia em vez de accountability, coaching híbrido por fases, eventos e rede, dados próprios e IA para implementação. Três novas intenções: níveis de urgência da dor, uso da taxa de fechamento para examinar preço e avaliação mensal de confiança por área. Preservadas divergências com vídeos anteriores.",
+      "qna_derived": 3,
+      "qna_merged": 9,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 904
+        }
+      ]
+    },
+    {
+      "video_id": "cFvQa5EtF3I",
+      "title": "Building A $1,000,000 Education Business In 29 Minutes",
+      "published_at": "2025-11-15",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "PZs_Ud-2M3o",
+      "title": "the EXACT path to $100,000/mo (without funnels or sales calls)",
+      "published_at": "2025-11-09",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 789 segmentos. Plano de flywheel mínimo para 2026: simplificação econômica e operacional, atenção e sucesso do cliente com IA, pools de relacionamento, comunidade como email, preferências de canais, quatro magnets, microtransações e escolha entre calls e chat. Uma nova intenção sobre estrutura de custos e seis enriquecimentos; previsões e margens ficaram explicitamente como alegações ou ilustrações.",
+      "qna_derived": 1,
+      "qna_merged": 6,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 789
+        }
+      ]
+    },
+    {
+      "video_id": "95lGk-qJlm4",
+      "title": "Five Secret Lessons From 8-Figure Educators (Ali Abdaal, Sabri Suby, Maria Wendt, Ryan Deiss)",
+      "published_at": "2025-11-07",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "ygjR-WxkP2o",
+      "title": "The Three Fundamentals Of Magnetic Messaging",
+      "published_at": "2025-11-04",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 272 segmentos. Aula breve de mensagem com três Vs agora definidos como visão, valores e vilões; valores pessoais e restrições de energia orientam o caminho, antítese explicita o porquê. Dois enriquecimentos, sem nova intenção para uma variação nominal do framework.",
+      "qna_derived": 0,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 160
+        },
+        {
+          "start": 161,
+          "end": 272
+        }
+      ]
+    },
+    {
+      "video_id": "dWpmqcMyFHw",
+      "title": "The Simple Way To Avoid Creative Burnout",
+      "published_at": "2025-11-01",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "CthkYmKeNio",
+      "title": "I Completed The 4-Hour Work Week (Drive With Me Ep3)",
+      "published_at": "2025-10-05",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "dAmtgAw5nhE",
+      "title": "chilled recovery weekend in the Austrian Alps",
+      "published_at": "2025-09-28",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "OZi9uaI2Fu0",
+      "title": "Building A Simple $1M/Year Consulting Business (Drive With Me Ep2)",
+      "published_at": "2025-09-22",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "_1dOKX0iYE8",
+      "title": "This could be the only reason you're \"stuck\"",
+      "published_at": "2025-09-20",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 348 segmentos. Reflexão nos Alpes sobre perspectiva, observar diferentes modelos em uma mentoria, limites de energia e calls e negócios construídos em torno de restrições. Três respostas existentes enriquecidas, nenhum Q&A novo. Contexto médico de terceiro não foi usado como evidência de procedimento de negócio.",
+      "qna_derived": 0,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 200
+        },
+        {
+          "start": 201,
+          "end": 348
+        }
+      ]
+    },
+    {
+      "video_id": "h-rlI_nw4tA",
+      "title": "The Collapse Of Courses (& The Future Of Online Education)",
+      "published_at": "2025-09-13",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "fqK1IqX3FBc",
+      "title": "Case Study: How Louis Hit His First $130k Month (Without Sales Calls!)",
+      "published_at": "2025-09-09",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "7q5paVLFaIU",
+      "title": "37yo entrepreneur building a simple $1m per year consulting business in London",
+      "published_at": "2025-09-06",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "3NsHfBR-Lf4",
+      "title": "Case Study: How Taryn Scaled To Her First $100k Month!",
+      "published_at": "2025-09-02",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura completa em três blocos, 1.112 segmentos. Caso de Taryn: três anos até o primeiro mês de US$100 mil de caixa, operação anterior de academia, decisão de fechá-la, oferta de 12 meses e sequência dinheiro/tempo/espaço mental, jornada simples baseada em dados e prioridade em consolidar resultados. O nome aparece como Taran na legenda automática; a identificação Taryn segue o inventário.",
+      "qna_derived": 2,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 1112
+        }
+      ]
+    },
+    {
+      "video_id": "ANpd9PmpbmM",
+      "title": "How To Learn Things So Fast It Feels Illegal",
+      "published_at": "2025-08-30",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "gl7K6YsPNR4",
+      "title": "Case Study: How Hugo Hit His First $30k Month With His Education Business",
+      "published_at": "2025-08-27",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 804 segmentos. Caso de Hugo, fotógrafo finlandês: audiência grande e ativação, escolha de mentor, suporte assíncrono, distinção entre contratos e caixa, crescimento com consolidação, mudança de ambiente e contatos, fé e tranquilidade subjetiva. Nenhuma nova intenção; cinco respostas existentes enriquecidas.",
+      "qna_derived": 0,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 804
+        }
+      ]
+    },
+    {
+      "video_id": "bAYKb4S3r9c",
+      "title": "If you're ambitious, broke and in your 20s or 30s, please watch this",
+      "published_at": "2025-08-23",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "UPyhq7oeZo0",
+      "title": "Case Study: How Patricia Went From $0 to $37k/m in 6 Months With Her Education Business",
+      "published_at": "2025-08-19",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "ziidDrlucxE",
+      "title": "How To Build A Cult Audience In 15 Mins: The $100m Hormozi Playbook",
+      "published_at": "2025-08-16",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 453 segmentos. Nova versão da fórmula de audiência micro cult: mundo, convicção e jornada, com transformação, prova, identidade e léxico. O procedimento equivale ao já registrado em YT-0008 e aos temas de YT-0037 e YT-0060; três enriquecimentos de fontes, nenhum novo Q&A.",
+      "qna_derived": 0,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 250
+        },
+        {
+          "start": 251,
+          "end": 453
+        }
+      ]
+    },
+    {
+      "video_id": "vm4ErDO3Fd8",
+      "title": "Day In The Life: $100K/M Solo-Consultant In London",
+      "published_at": "2025-08-05",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 373 segmentos. Vlog de rotina em Londres com journaling, agenda de calls, início de ciclo trimestral, encontro de membros e relato de mastermind pequeno entre pares. Uma intenção nova sobre grupo mensal e duas consolidações. A observação de um dia não foi generalizada como carga de trabalho habitual.",
+      "qna_derived": 1,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 200
+        },
+        {
+          "start": 201,
+          "end": 373
+        }
+      ]
+    },
+    {
+      "video_id": "1MC5455DuP8",
+      "title": "How To Change Your Life So Fast It Feels Illegal (The Science of Manifestation)",
+      "published_at": "2025-07-28",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 461 segmentos. Aula de manifestação com quatro leis nomeadas pelo apresentador: rejeição, emoção, suposição e gratidão. Práticas recorrentes de foco, visualização, escrita e reinterpretação; relato de contratação de editor. Sem intenção nova: três respostas receberam contexto. Alegações neurológicas e metafísicas permanecem crenças do narrador, sem validação científica.",
+      "qna_derived": 0,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 250
+        },
+        {
+          "start": 251,
+          "end": 461
+        }
+      ]
+    },
+    {
+      "video_id": "7fLYMu9hP9A",
+      "title": "The EXACT System I Use To Close $150k/m With No Sales Calls",
+      "published_at": "2025-07-19",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "cUGyiCsE9VY",
+      "title": "the EXACT Step-By-Step Path From 0 to $100k/Month As A Creator",
+      "published_at": "2025-07-13",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "XHWLAoIfLtk",
+      "title": "How To ACTUALLY Use Ads To Blow Up Your Business (37x ROAS)",
+      "published_at": "2025-07-05",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura completa em dois blocos, 362 segmentos. Estratégia de anúncios com base orgânica, outliers, scale tax, públicos mornos, ManyChat e IP. Uma intenção nova de orçamento e quatro consolidações. ROAS, volume de leads e horas de operação ficaram como autorrelatos, sem atribuição causal auditada.",
+      "qna_derived": 1,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 200
+        },
+        {
+          "start": 201,
+          "end": 362
+        }
+      ]
+    },
+    {
+      "video_id": "HqfUV5n4GnU",
+      "title": "I Used AI To Scale To $150k/m: Here's What I Learned",
+      "published_at": "2025-06-25",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 289 segmentos. Três usos de IA: conselheiro com contexto, regra 10/80/10 com pesquisa/ideação/síntese e reformatação de conteúdo próprio validado. Os procedimentos já estão em catálogo; três enriquecimentos, nenhum novo item. Tempos, ganhos e previsões de mercado são autorrelatos ou opiniões.",
+      "qna_derived": 0,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 160
+        },
+        {
+          "start": 161,
+          "end": 289
+        }
+      ]
+    },
+    {
+      "video_id": "AyJJFrZ1gWc",
+      "title": "i changed my life in 6 months (you can too)",
+      "published_at": "2025-06-18",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 674 segmentos. Toolkit de visão, fé, foco e execução: visão/antivisão, referências, vision board e scripting, linguagem pessoal, proteção de atenção, peak week, auditoria de tempo e sprints com revisão. Quatro Q&As novos e duas consolidações. Rotinas e resultados são apresentados como experiência ou proposta de Tom, sem validação causal.",
+      "qna_derived": 4,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 350
+        },
+        {
+          "start": 351,
+          "end": 674
+        }
+      ]
+    },
+    {
+      "video_id": "nG67fw4UItE",
+      "title": "my 25 year old dream finally came true",
+      "published_at": "2025-06-10",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "WiC3PD4sh90",
+      "title": "How To Grow An Audience So Fast It Feels Like Cheating",
+      "published_at": "2025-05-20",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "yMkryzaI7ME",
+      "title": "Barcelona Scale20™️ Mastermind + Hyrox",
+      "published_at": "2025-05-13",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "5xMcJDMs_7A",
+      "title": "the BRUTAL reality of making $161k in a month (solo-consultant)",
+      "published_at": "2025-05-04",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 325 segmentos. Registro pessoal situado em 1/5/2025: freedom number, repetição de metas, recorde de novo negócio e história de saída da agência. Três enriquecimentos de intents existentes, sem derivar recomendações universais de disputa entre sócios ou conquistas pessoais.",
+      "qna_derived": 0,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 180
+        },
+        {
+          "start": 181,
+          "end": 325
+        }
+      ]
+    },
+    {
+      "video_id": "sEtO0497TaY",
+      "title": "How To Get Ahead Of 99% Of People (Quit Being Average)",
+      "published_at": "2025-04-27",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "Nd7euquA2ZE",
+      "title": "Personal Branding Is Dying (How To Survive The Wealth Crisis)",
+      "published_at": "2025-04-15",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 263 segmentos. Ensaio de mudança profissional e três movimentos de reflexão: passado, valores e futuro. Os passos se sobrepõem às intenções existentes de visão e regras; duas consolidações, nenhum novo item. Estatísticas macroeconômicas e previsões de emprego não foram tratadas como verificadas.",
+      "qna_derived": 0,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 150
+        },
+        {
+          "start": 151,
+          "end": 263
+        }
+      ]
+    },
+    {
+      "video_id": "LJwqwedDFKs",
+      "title": "I never thought this would happen",
+      "published_at": "2025-04-04",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "xOYU1VJd28M",
+      "title": "Case Study: How Ollie Made $81,974 In Just 7 Weeks",
+      "published_at": "2025-03-21",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "vGr1tmnRDYo",
+      "title": "you can get whatever you want",
+      "published_at": "2025-03-19",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 221 segmentos. Relato de trajetória, aprendizado em negócios anteriores e escolha de morar em Londres apesar do custo. Uma resposta de desenho por valores enriquecida; sem nova intenção por repetir visão e mentalidade. Números inconsistentes da legenda não foram corrigidos por inferência.",
+      "qna_derived": 0,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 130
+        },
+        {
+          "start": 131,
+          "end": 221
+        }
+      ]
+    },
+    {
+      "video_id": "onCKU5YFIjQ",
+      "title": "your sign to start building your tribe now",
+      "published_at": "2025-03-16",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 365 segmentos. Relato de viagem com comunidade de outro criador, afinidade por conteúdo, seleção de clientes e horizonte de cinco a dez anos. Nenhum procedimento novo independente; três respostas existentes enriquecidas. Experiências e sensações são autorrelatos, não garantia de afinidade ou retorno.",
+      "qna_derived": 0,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 200
+        },
+        {
+          "start": 201,
+          "end": 365
+        }
+      ]
+    },
+    {
+      "video_id": "oA0rB3ppVs0",
+      "title": "you are the only competition",
+      "published_at": "2025-02-28",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "IigEJ9TJDSM",
+      "title": "reality of making $27,800 in a day as an online consultant",
+      "published_at": "2025-02-07",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "6M469Kn-cYA",
+      "title": "Ep 4 - BTS: Building A $1m Per Year Solo Consulting Biz | Thursday",
+      "published_at": "2025-02-06",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "NZMjCOERqXU",
+      "title": "Ep 3 - BTS: Building A $1m Per Year Solo Consulting Biz | Wednesday",
+      "published_at": "2025-02-05",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "83lNChMk4ZI",
+      "title": "Ep 2 - BTS: Building A $1m Per Year Solo Consulting Biz | Tuesday",
+      "published_at": "2025-02-04",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "pZy6QFdorX8",
+      "title": "Ep 1 - BTS: Building A $1m Per Year Solo Consulting Biz | Monday",
+      "published_at": "2025-02-03",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "O6wlFi3ToRA",
+      "title": "i hope this NEVER happens to you",
+      "published_at": "2025-02-02",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "eADTJiGGyJE",
+      "title": "my vision board came true (moving into my dream apartment)",
+      "published_at": "2025-01-25",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 233 segmentos. Tour autobiográfico de apartamento/estúdio, vision board e relato de crescimento durante baixa publicação. Dois itens existentes enriquecidos; nenhum procedimento distinto novo. Não foram transformados relatos médicos, câmera ou aluguel em recomendações.",
+      "qna_derived": 0,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 130
+        },
+        {
+          "start": 131,
+          "end": 233
+        }
+      ]
+    },
+    {
+      "video_id": "Qv6LjQ_4S9Q",
+      "title": "i missed my $91,053/m goal (2024 review + 2025 goals)",
+      "published_at": "2025-01-13",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em quatro blocos, 1.320 segmentos. Revisão de 2024 e planejamento de 2025: prioridade em resultados de clientes, passagem de biblioteca a educação com fases bloqueadas, accelerator como teste de currículo, contratação, metas pessoais e financeiras, reputação, distribuição e produtos planejados. Nenhuma nova intenção foi criada; sete itens consolidados receberam contexto e fontes.",
+      "qna_derived": 0,
+      "qna_merged": 7,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 1200
+        },
+        {
+          "start": 1201,
+          "end": 1320
+        }
+      ]
+    },
+    {
+      "video_id": "2EYY4SjeTGM",
+      "title": "I Closed $50,000+/m In The DMs (No Sales Calls)",
+      "published_at": "2024-12-18",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 429 segmentos. Aula DM closing: calls e fechamentos prévios para conhecer linguagem; cinco sinais de encaixe; timing de quatro/cinco estrelas; abertura e loop ACA; descoberta, convite e próximo passo; pipeline do mais quente ao frio e fechamento de conversas. Uma intenção nova de priorização/closure; três respostas existentes enriquecidas.",
+      "qna_derived": 1,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 250
+        },
+        {
+          "start": 251,
+          "end": 429
+        }
+      ]
+    },
+    {
+      "video_id": "q-R2IWBiaEw",
+      "title": "More Followers Won’t Make You Rich In 2025, But This Will",
+      "published_at": "2024-12-15",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "ZeloxYXwhjA",
+      "title": "This Got Me 10,371 High Ticket Leads In 55 days (My Secret Automation)",
+      "published_at": "2024-12-11",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "YkgQzlHhvRE",
+      "title": "How To ACTUALLY Get World Class Results for Your Clients (Hybrid Delivery Model)",
+      "published_at": "2024-12-08",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 409 segmentos. Oferta híbrida, access stack, separação entre recurso e comunidade de chat e educação gamificada com prova de implementação. Uma intenção nova sobre a função das plataformas; três consolidações. Mudanças e números de ferramentas são posições narradas na época, sem verificação externa.",
+      "qna_derived": 1,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 250
+        },
+        {
+          "start": 251,
+          "end": 409
+        }
+      ]
+    },
+    {
+      "video_id": "MZI_vqSAwh8",
+      "title": "How To Build A $50,612/month Solo Consulting Or Coaching Offer",
+      "published_at": "2024-12-04",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 401 segmentos. Aula de oferta publicada em dezembro de 2024: equação de valor, diferenciação pelo especialista, pequenos passos de confiança, quatro Ps, fundamentos e leis de oferta, pagamento antecipado, bônus e garantia. Nenhuma intenção nova; seis consolidações preservam mudanças posteriores sobre receita recorrente.",
+      "qna_derived": 0,
+      "qna_merged": 6,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 250
+        },
+        {
+          "start": 251,
+          "end": 401
+        }
+      ]
+    },
+    {
+      "video_id": "tVCxeKRlEqo",
+      "title": "the EXACT path to $20.000/mo (without funnels, cold outreach or sales calls)",
+      "published_at": "2024-11-30",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "kyfu9iK3UOc",
+      "title": "i'm going ALL IN",
+      "published_at": "2024-11-25",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 131 segmentos. Anúncio de workshop de conteúdo longo para 2025 e relato de pausa em YouTube por orientação de mentor para atuar no gargalo real. Nenhuma nova intenção; três consolidações. As técnicas prometidas para o evento não são ensinadas nesta gravação e não foram reconstruídas.",
+      "qna_derived": 0,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 80
+        },
+        {
+          "start": 81,
+          "end": 131
+        }
+      ]
+    },
+    {
+      "video_id": "hP2c2jLlrfs",
+      "title": "Case Study: How Stephen Went From $0 to $30k/m In Just 6 Months (Online Coaching Business)",
+      "published_at": "2024-11-07",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "DpnDQXfl70k",
+      "title": "Case Study: How Austin Went From 9-5 Grind To Full-Time 6-Figure Creator In 6 Months",
+      "published_at": "2024-10-28",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "do_ySFuM11A",
+      "title": "Generate 4,121 Leads From One Instagram Reel Using ManyChat (No Landing Pages)",
+      "published_at": "2024-10-24",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "1tw6V5dPhfg",
+      "title": "heading down now",
+      "published_at": "2024-09-29",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "798XEWmSyIE",
+      "title": "it's over",
+      "published_at": "2024-09-21",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "jlx0HFfMe1s",
+      "title": "the next adventure",
+      "published_at": "2024-09-18",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "xcTbzrFOPOQ",
+      "title": "How Chris Went From Plumber To $3m Online Business Owner In 2 Years",
+      "published_at": "2024-09-13",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "C6Ya5bOQ7J4",
+      "title": "The Single Mindset Shift To Unlock Your Dream Business",
+      "published_at": "2024-09-07",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "8bbkB6VNSRY",
+      "title": "The Fastest Way To $20k/m As A Coach or Consultant (NEW Micro-Education Model)",
+      "published_at": "2024-09-05",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "ZRH5yW78b08",
+      "title": "The Correct Way To Grow An Online Education Business (Step-By-Step Blueprint)",
+      "published_at": "2024-08-27",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "pmBThyIi7vw",
+      "title": "How To Build A Cult Audience In 23 Minutes (The $100m Framework)",
+      "published_at": "2024-08-20",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 527 segmentos. Primeira versão da fórmula cult audience: mundo, convicção, jornada, resultados, transformação e identidade; agrupamento em mundo/histórias/prova; nome, léxico e duas frases retóricas. Não houve nova intenção semântica; três Q&As existentes receberam fontes e detalhes.",
+      "qna_derived": 0,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 300
+        },
+        {
+          "start": 301,
+          "end": 527
+        }
+      ]
+    },
+    {
+      "video_id": "IFqk1RxRu3Y",
+      "title": "How To Get Paid To Get New High-Ticket Clients (With ZERO Extra Work)",
+      "published_at": "2024-08-08",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "-X5mWCsv2Ss",
+      "title": "The Simplest Framework To Make More Money In Online Business ($0-$50k+/month System)",
+      "published_at": "2024-08-04",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "c2BquzIrPYw",
+      "title": "My EXACT $50k/m Instagram Growth Blueprint (+ FREE Templates)",
+      "published_at": "2024-07-27",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição integral de 2.046 segmentos. Plano de Instagram de julho de 2024: plataforma curta escolhida segundo a preferência de formato e ponte a conteúdo longo; orgânico para familiaridade e confiança, anúncio de visita ao perfil para leads compatíveis; calendário inicial de 20 vídeos por mês dividido entre alcance, mecanismo e confiança; Stories, interações, ManyChat e deep links; pesquisa de criadores adjacentes e adaptação de conteúdo validado ao contexto próprio. Planos, métricas e resultados são autorrelatos e previsões da época.",
+      "qna_derived": 2,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 300
+        },
+        {
+          "start": 301,
+          "end": 600
+        },
+        {
+          "start": 601,
+          "end": 900
+        },
+        {
+          "start": 901,
+          "end": 1200
+        },
+        {
+          "start": 1201,
+          "end": 1500
+        },
+        {
+          "start": 1501,
+          "end": 1800
+        },
+        {
+          "start": 1801,
+          "end": 2046
+        }
+      ]
+    },
+    {
+      "video_id": "UV7Ny2I_OCE",
+      "title": "Your Race. Your Rules. Your Success.",
+      "published_at": "2024-07-20",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "StaK788Md4E",
+      "title": "Feeling overwhelmed? Good.",
+      "published_at": "2024-07-13",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "i1YTDUNv2VQ",
+      "title": "How I Started My One-Person Business (9-5 to Full Time Creator)",
+      "published_at": "2024-07-06",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "J87HggD5ccs",
+      "title": "How To Close More High-Ticket Clients This Summer (Full Script)",
+      "published_at": "2024-06-29",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "7fyk1W6gofE",
+      "title": "Skool: NEW High-Ticket Funnel For Coaches & Consultants",
+      "published_at": "2024-06-23",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "wFP8dHNTNco",
+      "title": "The Secret To Infinite Motivation (Never Feel Stuck Again)",
+      "published_at": "2024-06-21",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 212 segmentos. Reflexão a partir de conversa com dono de agência já confortável: serviço como fonte de propósito e número de liberdade como representação de pessoas ajudadas. Uma intenção nova de motivação depois de atingir conforto e duas consolidações. Não houve roteiro técnico novo de prospecção ou passagem para educação.",
+      "qna_derived": 1,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 120
+        },
+        {
+          "start": 121,
+          "end": 212
+        }
+      ]
+    },
+    {
+      "video_id": "Z-k9z-eqaOE",
+      "title": "Top 8 Books To Start Your One-Person Business",
+      "published_at": "2024-06-16",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "whP_4cnkXiA",
+      "title": "How To Escape The 9 to 5 In 90 Mins Per Day",
+      "published_at": "2024-06-08",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "4LlbjYX3fCw",
+      "title": "Case Study: How Dan Broke A Record $21k Month In His Coaching Business In Just 5 Weeks",
+      "published_at": "2024-06-05",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Transcrição integral de 1.259 segmentos em quatro blocos. Entrevista de Dan: passagem de mindset para jogadores de poker a traders por um caso adjacente, decisão de investir e agir, decomposição de habilidades, produção sem perfeccionismo, accountability e ordem de prova/oferta antes de aquisição. Receita de US$21 mil e tempo de cinco ou seis semanas são alegações promocionais e autorrelatos, não avaliação de efeito causal.",
+      "qna_derived": 2,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 1200
+        },
+        {
+          "start": 1201,
+          "end": 1259
+        }
+      ]
+    },
+    {
+      "video_id": "cjBeLrsDMfM",
+      "title": "5 Steps To Add $20k/m In Profit With ONE Simple System (Freedom Creator™️ Model)",
+      "published_at": "2024-06-02",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em três blocos, 844 segmentos. Aula Freedom Creator: renda mensal-alvo para financiar a vida, restrições operacionais, quatro mecanismos do flywheel, access stack, conversão por conteúdo, fórmula narrativa de sete passos e workshops reaproveitados. Dois Q&As novos e seis enriquecimentos. Inconsistências de contagem e números financeiros foram mantidas como limites.",
+      "qna_derived": 2,
+      "qna_merged": 6,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 844
+        }
+      ]
+    },
+    {
+      "video_id": "5MQbYeUjOng",
+      "title": "Case Study: How Felipe Quit His 9-5 With High-Ticket Consulting (Road To $100k Per Month)",
+      "published_at": "2024-05-26",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em quatro blocos, 1.554 segmentos. Entrevista com Felipe sobre competências de mídia e podcasts, validação de demanda antes de sair do emprego, corte de custos com mudança para propriedade familiar no Brasil, primeiros serviços e modelo híbrido de infraestrutura de podcasts. Falas e resultados são relatos dos participantes; a legenda não diariza formalmente os interlocutores.",
+      "qna_derived": 2,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 1200
+        },
+        {
+          "start": 1201,
+          "end": 1554
+        }
+      ]
+    },
+    {
+      "video_id": "GQBs0OWiR_I",
+      "title": "How To Design A Business So You Actually Break Free (Freedom Creator Business Model)",
+      "published_at": "2024-05-19",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 819 segmentos. Aula de business design: código Freedom Creator, lucro versus faturamento, preferência por marketing e convites, equipe enxuta, acesso limitado, sequência de pools, três níveis de acesso e workshop público. Nenhum Q&A novo; cinco consolidações. A diferença US$42 mil/US$85 mil de Jake foi explicada no registro como relato sobre divisão entre sócios, sem validação contábil.",
+      "qna_derived": 0,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 819
+        }
+      ]
+    },
+    {
+      "video_id": "5Xqo28UGyhA",
+      "title": "My $106,329 Per Month Game Plan (NEW Micro-Education Model)",
+      "published_at": "2024-05-13",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "KvXSadF_ZrA",
+      "title": "The $10k+ Per Month High-Ticket Blueprint (Coaches, Consultants & Freelancers)",
+      "published_at": "2024-05-06",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em três blocos, 1.057 segmentos. Versão do flywheel com atração, conversão, entrega e conteúdo de autoridade; diagnóstico de gargalos; anúncios para seguidores qualificados; caso de Jake; nutrição; preparação de calls; fechamento em duas chamadas; onboarding, checklist e prova. A versão com chamadas foi preservada como descrição histórica, distinta da operação sem calls em vídeos posteriores.",
+      "qna_derived": 3,
+      "qna_merged": 6,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 1057
+        }
+      ]
+    },
+    {
+      "video_id": "9eEjJXQ6lqc",
+      "title": "8 Systems You Need To Build To Get Rich With Skool (sponsored by Hormozi)",
+      "published_at": "2024-04-28",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "Wv7rRvhSg3s",
+      "title": "EXCLUSIVE Notes From Alex Hormozi's Private Skool Games One Day Event (1h Offer Masterclass)",
+      "published_at": "2024-04-21",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "6xkyjjjIzR0",
+      "title": "How To Level Up Your Life And Business (Create Your New Identity)",
+      "published_at": "2024-04-14",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "ZUyf68HOvRM",
+      "title": "9 Bottlenecks Of A Coaching Or Consulting Business (How To Fix Them)",
+      "published_at": "2024-04-07",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "njZnDsTq4U0",
+      "title": "Value Creation: How To Make Your First $10k Online (6h+ Masterclass Course)",
+      "published_at": "2024-03-27",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "s66SEtLBsu0",
+      "title": "How To Start A High Ticket Online Coaching Business (Leave Low Ticket Hell)",
+      "published_at": "2024-03-24",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura completa em três blocos, 905 segmentos. Aula usa uma profissional experiente de fitness com nome alterado como exemplo para redesenhar oferta, mensagem e geração de leads. Equação de valor, diferença aritmética entre baixo e alto ticket, transformação delimitada, prova, garantia, anúncio para seguir e nutrição de longo prazo. Dois itens novos e quatro consolidações; alegações de margem e qualidade de clientes ficam limitadas à opinião do apresentador.",
+      "qna_derived": 2,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 905
+        }
+      ]
+    },
+    {
+      "video_id": "WksKKhkVVzs",
+      "title": "5 Steps To Grow Your Coaching or Consulting Business Past $30k Per Month",
+      "published_at": "2024-03-19",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "V-ZWuq3Ht5E",
+      "title": "How To Grow Your Coaching Or Consulting Business With One Simple Ad (OSA Protocol)",
+      "published_at": "2024-02-20",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "UHonjKrnqFw",
+      "title": "How To Grow A $10,000 Per Month Coaching Business On Skool (Step-By-Step Business Plan)",
+      "published_at": "2024-02-11",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "DogSwnCrNZc",
+      "title": "Why Skool Will Make Alex Hormozi Billions (And You Millions)",
+      "published_at": "2024-01-28",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "AOHNGTUOO0o",
+      "title": "Is Alex Hormozi lying about Skool?",
+      "published_at": "2024-01-21",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "tUi4WL0n85M",
+      "title": "Alex Hormozi Invests In Sam Ovens SKOOL Platform (How You Can Profit Too)",
+      "published_at": "2024-01-14",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "FVRXX4GNLbE",
+      "title": "Change Your Life In 6 Months (The Success Equation)",
+      "published_at": "2024-01-06",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "XLhQnAzl3IQ",
+      "title": "How To Become A Value Creator In 2024 (FREE Notion Template)",
+      "published_at": "2023-12-26",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "LcGDQOv8k6Y",
+      "title": "How To Transform Your Life In 2024 (the Opposite Method)",
+      "published_at": "2023-11-28",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "Q7U_2qj9OM0",
+      "title": "Cold Showers Won't Fix Your Bullshit (But These 5 Things Will)",
+      "published_at": "2023-11-20",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 476 segmentos. Mensagem para 2024: clareza, certeza, destemor, subtração e ação. Uma intenção nova sobre criar capacidade retirando hábitos antes de adicionar tarefas; duas consolidações de visão e tratamento de resultados inesperados. Promessas motivacionais não foram tratadas como garantias.",
+      "qna_derived": 1,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 250
+        },
+        {
+          "start": 251,
+          "end": 476
+        }
+      ]
+    },
+    {
+      "video_id": "FR82diLOjik",
+      "title": "How To Build Your Own Creator Business In 2024",
+      "published_at": "2023-11-12",
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "hpEVWxlD8m8",
+      "title": "How To Become A Content Machine - Step-By-Step Masterclass",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em três blocos, 1.018 segmentos. Masterclass sobre marca com visão, voz e valores; matriz de pilares, subtemas e quatro tipos de conteúdo; contexto específico para ChatGPT; biblioteca de ideias testadas; rotina de análise e reutilização; sistemas para reduzir atrito e escolha de plataforma escrita. Dois Q&As novos e três consolidações.",
+      "qna_derived": 2,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 400
+        },
+        {
+          "start": 401,
+          "end": 800
+        },
+        {
+          "start": 801,
+          "end": 1018
+        }
+      ]
+    },
+    {
+      "video_id": "JI0ExoQ8Ymc",
+      "title": "How To Find Your Destiny",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 671 segmentos. Aula de propósito e nicho: exercício de quatro áreas chamado ikigai, tipologia de quatro gênios atribuída a Roger Hamilton, complementaridade de equipe, pesquisa e oito perguntas de trajetória. Uma nova intenção sobre complementaridade e três consolidações. Alegações de inevitabilidade, dinheiro infinito e retorno garantido não foram aceitas como fatos.",
+      "qna_derived": 1,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 350
+        },
+        {
+          "start": 351,
+          "end": 671
+        }
+      ]
+    },
+    {
+      "video_id": "wZ-Ih7r0N-4",
+      "title": "How To Make Success Inevitable In Coaching or Consulting Businesses",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "pending",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "bKog96JOGUQ",
+      "title": "Universities Are Fucked",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "NkFcSlXUm2I",
+      "title": "Can You Do Business?",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Leitura integral em dois blocos, 697 segmentos. Primeiro episódio da série inicial: três Ms de mindset, money e metrics; solopreneurship como ponte; educação e networking; inputs e outputs; cenário de meta de receita convertido em clientes e calls; checklist de capacidades básicas. Uma intenção nova de cálculo reverso e três enriquecimentos. Exemplos de taxas e promessas não foram tratados como benchmarks.",
+      "qna_derived": 1,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "read_blocks": [
+        {
+          "start": 1,
+          "end": 350
+        },
+        {
+          "start": 351,
+          "end": 697
+        }
+      ]
+    },
+    {
+      "video_id": "ZkjphHN88RU",
+      "title": "Building the Gym Launch of the Creator Economy",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "M1Re0Ju7_5E",
+      "title": "Case Study: How Ben Went From $5k to $20k Per Month In 4 Weeks",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "kN3XT_pvXmA",
+      "title": "How To Build A 6-Figure Writing Business with Dakota Robertson",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "cvVbvcwtxUk",
+      "title": "The Key To Making MASSIVE Amounts Of Money Online...",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "S96BgfEZwRU",
+      "title": "\"This is what I would tell my 18yo self...\"",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "rHJxA4y2VXo",
+      "title": "Making $250k Per Month With YouTuber Liam Evans",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "XAmpN-A9pjA",
+      "title": "Breaking Out Of The Matrix And The Game Of Entrepreneurship with Liam Evans",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "88Pj8W235UQ",
+      "title": "Building A Tech Start-Up, Ending Global Youth Unemployment and The VC Game with Piers Collins",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "gXwDbpuOH-s",
+      "title": "Creating Chart Toppers, Perfecting Tech House & Downsides To The DJ Lifestyle with Khonsu The Child",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "WiEuUoqH6YY",
+      "title": "How I Ended Up In Entrepreneurship & Why I Quit Being A Dentist",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "uNXdDQHArxg",
+      "title": "\"I can't even imagine where I'll be in 5 years....\"",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "ULVe_6G0L0A",
+      "title": "\"Andrew Tate is a positive force for the majority of men...\" by Ameer Hussain From Dark Labs",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "c4Up4oVfE-U",
+      "title": "Chasing Excellence, Leaving The Matrix and Future of Dark Labs with Ameer Hussain",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "CDPcZV2fSBs",
+      "title": "Andrew Tate's Former Training Partner On If \"The Matrix\" ACTUALLY Exists",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "qgvfFD7tLl4",
+      "title": "Andrew Tate's Training Partner On The Feeling Moments Before A Cage Fight",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "yBPoeNafa7U",
+      "title": "Andrew Tate's Former Training Partner On His Criminal Allegations",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "7AZgYgv6vZk",
+      "title": "Dale Hardiman on Fighting with Andrew & Tristan Tate, The Matrix, Elite Performance and Combat",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "92ot5fe2YTs",
+      "title": "Greg Norman Jr. On How Nike CRUSHED it in Web3 with RTFKT",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "DaXjkTrxIOA",
+      "title": "Are NFTs Dead?! Is Greg Norman Jr. still in Web3?",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "UX4P_8mMkGw",
+      "title": "Greg Norman Jr. on the Learnings from LIV Golf's Pilot Year",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "MWMy_2nUyBQ",
+      "title": "Greg Norman Jr on The Business Of Competition, Web3 Revolution & LIV Golf Pilot Year Learnings",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "Ne_ItFiTWs4",
+      "title": "This Is The Most IMPORTANT Trait Of Influential Leaders",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "GJmmjc8gCmc",
+      "title": "Turning Disaster Into FORTUNE With A Hustle Mindset",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "RRlaeNW10pw",
+      "title": "Risk DOESN'T Exist In Business?!",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "sfXnEP1fZ68",
+      "title": "The Business Of Endurance with Christian Toetzke | The Summit Club E3",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "Ov0gjUgt0ZI",
+      "title": "The Art of Collecting with Philip Kalinko | The Summit Club E2",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "Cthk3YW7qRA",
+      "title": "The Journey To The Summit with Adventure Photographer Vincent Schnabl | The Summit Club E1",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "AmdnTY7UXBk",
+      "title": "NFT NYC 2022 Full Vlog | Biggest NFT Conference In The World | NFT YouTuber",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "x351JO-2lOE",
+      "title": "WHAT TO TAKE ON A SKI SEASON",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "BYk9sy9qO10",
+      "title": "How to have your MOST PRODUCTIVE WEEK EVER | The Motivation Myth Book",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "XtZ6Fb7mrws",
+      "title": "The MOST IMPORTANT exercise you'll ever do | Jordan Peterson lecture",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "EV96RBFgY-c",
+      "title": "How Tim Ferriss CHANGED MY LIFE | Four Hour Work Week",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "NLGyk8cDG6o",
+      "title": "WHY phones CAUSE anxiety | how to STOP it",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "YjR6ND2My-s",
+      "title": "Want to STICK to your goals? Do this....",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "-5pI4BtTQXA",
+      "title": "SUNRISE SUMMIT HIKE IN ST ANTON",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "buXgbw6nubc",
+      "title": "DON'T DO A SKI SEASON  | VAL D'ISERE",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    },
+    {
+      "video_id": "i1ItLBGt7bk",
+      "title": "END OF THE ROAD FESTIVAL 2017",
+      "published_at": null,
+      "channel": "Tom Youngs",
+      "transcript_status": "not_attempted_after_access_check",
+      "read_status": "no_transcript",
+      "reading_notes": "",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0
+    }
+  ],
+  "gaps": [],
+  "notes": [
+    "Apenas texto efetivamente percorrido conta como lido; metadados não contam.",
+    "Declarações autobiográficas ficam identificadas como autorrelato nos limites.",
+    "Em 2026-11-07, videos_pending representa o pool primary_base atribuído: 62 IDs no total, 21 lidos e 41 pendentes. Os outros 84 originais disponíveis pertencem a produtores distintos; seus registros históricos permanecem preservados.",
+    "Leituras completas registram em `videos[].read_blocks` os intervalos de segmentos efetivamente percorridos; não contar metadados ou resumos como leitura de conteúdo.",
+    "Após concluir arO5LBkz57k, o pool de 62 IDs tem 19 lidos e 43 pendentes. O último vídeo foi percorrido em seis blocos sequenciais até o segmento 2311.",
+    "Fechamento de 2026-11-07: pool primary_base integralmente lido, 62/62, zero pendentes, 109 Q&As locais e 590 referências. As notas com contagens menores são checkpoints históricos. Contagem local é rascunho, não aceitação global de unicidade."
+  ],
+  "assignment_source": "controle/qna-youtube-assignment.json#primary_base",
+  "assigned_total": 62,
+  "active_read": null,
+  "updated_at": "2026-11-07T13:06:05.356214+00:00",
+  "completion_status": "pool_reading_and_local_evidence_audit_complete",
+  "local_semantic_dedup_status": "distinct_intents_with_enrichment; global_consolidation_pending",
+  "reading_checkpoint_note": "62 read_full preservados: 47 têm read_blocks completos e 15 são legado read_full da atribuição inicial, documentados em reading_notes sem intervalos retrospectivos inventados.",
+  "last_completed_video_id": "kyfu9iK3UOc"
+}

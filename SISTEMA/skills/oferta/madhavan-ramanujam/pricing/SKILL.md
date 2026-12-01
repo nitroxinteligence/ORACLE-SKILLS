@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-c8eab047ffe72c6f57d9
+name: pricing-oferta
 description: "Definir arquitetura de preço, packaging e pesquisa de disposição a pagar. Use em Oferta / Produto e preço."
 metadata:
   departamento: oferta
   especialista: madhavan-ramanujam
   skill-id: OFE-PRC-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # pricing
 
 ## Especialista e contexto

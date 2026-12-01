@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-4b495e35997da5626373
+name: case-study-writeup
 description: "Converter resultado comprovado em estudo de caso. Use em Entrega / Sucesso do cliente."
 metadata:
   departamento: entrega
   especialista: lincoln-murphy
   skill-id: ENT-CS-03
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # case-study-writeup
 
 ## Especialista e contexto

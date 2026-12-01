@@ -156,15 +156,10 @@ review_after: null
 | Código | Frontend | [[SISTEMA/skills/codigo/frontend/taste-skill/SKILL|taste-skill]] |
 | Código | Frontend | [[SISTEMA/skills/codigo/frontend/taste-skill-v1/SKILL|taste-skill-v1]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/branch-pr/SKILL|branch-pr]] |
-| Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/branch-pr-distribuicao/SKILL|branch-pr-distribuicao]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/chained-pr/SKILL|chained-pr]] |
-| Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/chained-pr-distribuicao/SKILL|chained-pr-distribuicao]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/cognitive-doc-design/SKILL|cognitive-doc-design]] |
-| Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/cognitive-doc-design-distribuicao/SKILL|cognitive-doc-design-distribuicao]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/comment-writer/SKILL|comment-writer]] |
-| Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/comment-writer-distribuicao/SKILL|comment-writer-distribuicao]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/gentle-ai-bench/SKILL|gentle-ai-bench]] |
-| Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/gentle-ai-bench-distribuicao/SKILL|gentle-ai-bench-distribuicao]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/gentle-ai-collab-perfect/SKILL|gentle-ai-collab-perfect]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/go-testing/SKILL|go-testing]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/hermes-ephemeral-delegation/SKILL|hermes-ephemeral-delegation]] |
@@ -173,7 +168,6 @@ review_after: null
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/judgment-day/SKILL|judgment-day]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/rdd-advisory-transport/SKILL|rdd-advisory-transport]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/rdd-defect-workflow/SKILL|rdd-defect-workflow]] |
-| Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/rdd-defect-workflow-distribuicao/SKILL|rdd-defect-workflow-distribuicao]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/sdd-apply/SKILL|sdd-apply]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/sdd-archive/SKILL|sdd-archive]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/sdd-design/SKILL|sdd-design]] |
@@ -189,9 +183,7 @@ review_after: null
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/skill-improver/SKILL|skill-improver]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/skill-registry/SKILL|skill-registry]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/systemic-issue-triage/SKILL|systemic-issue-triage]] |
-| Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/systemic-issue-triage-distribuicao/SKILL|systemic-issue-triage-distribuicao]] |
 | Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/work-unit-commits/SKILL|work-unit-commits]] |
-| Código | Engenheiro de software | [[SISTEMA/skills/codigo/engenheiro-de-software/work-unit-commits-distribuicao/SKILL|work-unit-commits-distribuicao]] |
 | Código | Frontend | [[SISTEMA/skills/codigo/frontend/richard-design/SKILL|richard-design]] |
 | Código | Matt Pocock | [[SISTEMA/skills/codigo/matt-pocock/01-getting-started/ask-matt/SKILL|ask-matt]] |
 | Código | Matt Pocock | [[SISTEMA/skills/codigo/matt-pocock/01-getting-started/setup-matt-pocock-skills/SKILL|setup-matt-pocock-skills]] |

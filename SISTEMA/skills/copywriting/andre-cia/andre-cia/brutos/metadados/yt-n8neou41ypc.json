@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-n8neOU41yPc",
+  "video_id": "n8neOU41yPc",
+  "url": "https://www.youtube.com/watch?v=n8neOU41yPc",
+  "title": "4 Ações para uma Lista de E mail Responsiva",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 342,
+  "priority": 68,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160408",
+  "caption_files": [
+    "n8neOU41yPc.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:58Z",
+  "platform": "YouTube",
+  "caption_sha256": "444ea0a065fbfca8db15ea5da2165f7d8864adc73cce1ce4d481b2994b606775",
+  "transcript_word_count": 941,
+  "raw_path": "brutos/fontes/yt-n8neou41ypc.md",
+  "treated_path": "tratados/fontes/yt-n8neou41ypc.md",
+  "metadata_path": "brutos/metadados/yt-n8neou41ypc.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

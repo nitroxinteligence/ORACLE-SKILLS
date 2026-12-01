@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-VwzB6LAz2CU",
+  "video_id": "VwzB6LAz2CU",
+  "url": "https://www.youtube.com/watch?v=VwzB6LAz2CU",
+  "title": "Dúvidas dos Snappers  Como Escolher o Nome de Um Ebook",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 74,
+  "priority": 43,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160506",
+  "caption_files": [
+    "VwzB6LAz2CU.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:31Z",
+  "platform": "YouTube",
+  "caption_sha256": "b9926ec73aa97ccd7b730545613bd12e43361021c15ec733d25e392dc261c950",
+  "transcript_word_count": 200,
+  "raw_path": "brutos/fontes/yt-vwzb6laz2cu.md",
+  "treated_path": "tratados/fontes/yt-vwzb6laz2cu.md",
+  "metadata_path": "brutos/metadados/yt-vwzb6laz2cu.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

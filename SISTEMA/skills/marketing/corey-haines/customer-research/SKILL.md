@@ -1,5 +1,5 @@
 ---
-name: oracle-skill-2daf80f42de7304403f0
+name: customer-research
 description: When the user wants to conduct, analyze, or synthesize customer research.
   Use when the user mentions "customer research," "ICP research," "talk to customers,"
   "analyze transcripts," "customer interviews," "survey analysis," "support ticket
@@ -17,12 +17,11 @@ metadata:
   departamento: marketing
   especialista: corey-haines
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 # customer-research
 
 Especialista digital: Corey Haines — Marketing.
 
-Leia e aplique o [procedimento completo](../../../../recursos-skills/marketing/skills/customer-research/SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/marketing/skills/customer-research`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
+Leia e aplique o [procedimento completo](../../../../recursos-skills/marketing/skills/customer-research/UPSTREAM-SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/marketing/skills/customer-research`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
 
 [[SISTEMA/skills/marketing/corey-haines/indice|Especialista]] · [[SISTEMA/skills/marketing/indice|Departamento]]

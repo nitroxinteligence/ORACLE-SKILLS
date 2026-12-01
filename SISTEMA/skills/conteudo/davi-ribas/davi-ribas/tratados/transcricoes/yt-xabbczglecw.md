@@ -1,0 +1,2188 @@
+---
+id: "dr-tratados-transcricoes-yt-xabbczglecw"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/xABBcZGLEcw.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=xABBcZGLEcw"
+source_path: "brutos/davi/youtube_native/xABBcZGLEcw.json"
+captured_at: "2026-10-21T18:59:33-03:00"
+sha256: "c5acf085644caf51d17ec01e8078e2e5004cafd25d1e9502cd5075e770dd8d8b"
+trust_status: "unreviewed"
+source_id: "yt:xABBcZGLEcw"
+source_date: "2024-11-30"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 4548
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# A 4ª Onda do Marketing Digital: Movimento!–Especialista: Davi Ribas
+
+Fonte: [A 4ª Onda do Marketing Digital: Movimento!–Especialista: Davi Ribas](https://www.youtube.com/watch?v=xABBcZGLEcw). Publicação: 2024-11-30. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/xABBcZGLEcw.json`)
+
+Notas de revisão textual: `{"speaker_attribution": "Sem diarização. Respostas longas contextualizadas como exposição de Davi; comentários breves do entrevistador não foram atribuídos individualmente.", "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio", "reading_ranges_seconds": [[530, 1015], [1220, 1350], [2230, 2350]]}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/ofertas-e-monetizacao|Ofertas e monetização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.08** A gente tá entrando agora numa quarta
+- **00:02.16** onda do digital. A gente vive uma
+- **00:04.00** economia Fermento, que não é mais a
+- **00:05.56** economia financeira, né? É a economia
+- **00:07.96** dominada por quem é o dono da audiência.
+- **00:10.44** Eu acho que eu nunca falei isso aqui no
+- **00:11.52** digital, tá? Mas é a parada que vai
+- **00:13.00** colocar mais dinheiro no bolso da
+- **00:14.32** galera. Quer entender o seguinte, Davi
+- **00:16.60** Ribas, o maior especialista sobre
+- **00:18.48** criação de movimentos e comunidades do
+- **00:20.52** Brasil. Como que faz para ganhar
+- **00:22.32** dinheiro no marketing digital? Não
+- **00:24.08** enxergando o marketing digital como um
+- **00:25.76** caminho para ganhar dinheiro. O digital
+- **00:27.20** é um canal de aquisição. Assim como
+- **00:28.64** antigamente as empresas anunciavam na
+- **00:30.44** TV, hoje elas anunciam no digital. Todo
+- **00:32.68** mundo pode ganhar dinheiro com digital.
+- **00:35.60** Todo mundo pode. Nem todo mundo vai
+- **00:37.28** conseguir, nem todo mundo deve. Então
+- **00:38.76** você chega numa quarta onda do digital
+- **00:41.04** que ela volta a gente ao princípio. O
+- **00:42.96** ser humano desde o começo, ele foi
+- **00:44.60** montado em cima de tribos. Crio um
+- **00:46.32** movimento, faço a sua audiência de fato
+- **00:48.08** se sentir parte de uma tribo conectada
+- **00:50.28** emocionalmente comigo e com a promessa
+- **00:51.92** que eu entrego. E aí eu começo a pescar
+- **00:54.16** só dentro do meu aquário. Onde é mais
+- **00:55.72** barato pescar? No mar aberto ou dentro
+- **00:57.08** do meu aquário? Digital como um todo. Tá
+- **00:59.00** olhando agora pra Community Led Grove. E
+- **01:00.92** se eles não olharem na imprensa, eles
+- **01:01.96** vão falir, eles vão morrer, eles vão
+- **01:03.12** ficar para trás. Não tem muito o que
+- **01:04.20** fazer. Conteúdo gratuito não serve para
+- **01:07.24** gerar valor. Conteúdo gratuito serve
+- **01:09.52** para gerar desejo. Como que faz para
+- **01:11.64** construir isso? Primeiro é o líder. O
+- **01:13.68** líder transmite as histórias dele, o
+- **01:15.52** líder entrega conteúdo e ensina algumas
+- **01:17.40** coisas, mas o ideal é que faça tudo. E
+- **01:19.08** depois que a audiência passa por um
+- **01:20.80** processo que a gente chama de
+- **01:21.84** doutrinação, aí eu vendo. Mas na verdade
+- **01:24.36** tem dois passos antes que as pessoas
+- **01:26.16** ignoram achando que não precisa.
+- **01:27.76** Primeiro,
+- **01:33.84** ó, pessoal, rapidinho, antes aqui da
+- **01:35.40** gente começar, eu tava olhando as
+- **01:36.80** métricas do canal outro dia e eu percebi
+- **01:38.76** que
+- **01:39.68** 83,8% das pessoas que assistem os nossos
+- **01:42.24** episódios não são inscritas do canal.
+- **01:44.44** Então gostaria de pedir um favor para
+- **01:45.92** vocês, de conferir se vocês já estão
+- **01:47.80** inscritos, porque quando vocês se
+- **01:49.32** inscrevem vocês ajudam a gente a escalar
+- **01:52.56** os nossos convidados, a gente produzir
+- **01:55.20** melhores episódios e levar cada vez mais
+- **01:57.40** conteúdos para vocês. Então se inscreve
+- **01:59.68** aqui no canal, não custa nada e vai
+- **02:01.24** fazer uma diferença gigantesca pra
+- **02:02.76** gente. Muito obrigado. Davi, como que
+- **02:05.80** faz para ganhar dinheiro no marketing
+- **02:07.40** digital? não enxergando o marketing
+- **02:09.44** digital como um caminho para ganhar
+- **02:10.84** dinheiro. A maior parte das pessoas, é,
+- **02:13.04** eu sei, te dei essa cara, porque que
+- **02:14.56** acontece, cara, a maior parte das
+- **02:15.80** pessoas que são imaturas, olhando pro
+- **02:18.20** mercado digital, elas olham pro digital
+- **02:19.92** como, ah, beleza, é um botão que eu
+- **02:21.20** aperto aqui para ganhar dinheiro. O
+- **02:23.36** digital, ele é um modelo de negócio, ele
+- **02:24.92** é uma fonte de renda. O digital, ele é
+- **02:26.44** um canal de aquisição. Assim como
+- **02:28.12** antigamente as empresas anunciavam na
+- **02:30.00** TV, hoje elas anunciam no digital. Assim
+- **02:32.52** como existia revista, existe Outdoor,
+- **02:34.32** existia o rádio, o digital é a mídia
+- **02:36.36** atual. Então você não ganha dinheiro no
+- **02:38.52** marketing digital, você usa o marketing
+- **02:40.64** digital como um canal para trazer
+- **02:42.44** cliente pro que quer que você venda. Só
+- **02:44.40** que por que que só se fala nisso assim?
+- **02:46.32** Tipo, por que que virou um hype tão
+- **02:48.04** grande? Porque é mais fácil. É mais
+- **02:49.12** fácil. É porque é muito mais barato.
+- **02:50.32** Muito mais barato. Pô, quanto é que
+- **02:52.00** custa tu botar um anúncio na Globo?
+- **02:54.20** Milhões. Muitos milhões. Sei lá. O o o
+- **02:56.88** João Dib Marques falou que ele deve ter
+- **02:58.52** pago uns 5 milhões, se eu não me engano,
+- **03:00.40** para um anúncio no, [ __ ] sei lá, no
+- **03:02.64** domingo na Globo ou tipo pacote master
+- **03:04.84** do BB. Pacote master, pô. Domingo na
+- **03:06.56** Globo, R$ 5 milhõesa. Beleza. Com que
+- **03:09.52** público você fala botando um anúncio na
+- **03:11.76** Globo com R$ 5 milhõesais? Com todos os
+- **03:14.48** brasileiros, né? Com 1 2 milhões de
+- **03:16.80** pessoas sem segmentação nenhuma. Ou
+- **03:19.32** seja, vê vê o anúncio, a tua avó, teu
+- **03:21.36** primo, o porteiro da tua casa, o
+- **03:22.88** empresário, a lavadora e o dono da loja
+- **03:24.96** de carro. Não tem nenhuma segmentação,
+- **03:27.12** nenhuma certeza de quem você vai
+- **03:28.60** atingir, nenhuma, nenhum traqueamento
+- **03:31.28** para esse público. Você não consegue
+- **03:32.56** depois recuperar ele e você vai vender
+- **03:35.52** se vender, não tem controle nenhum. Você
+- **03:38.04** bota dinheiro no marketing digital, né?
+- **03:39.84** você bota dinheiro no digital, você
+- **03:41.20** consegue saber exatamente quem é o seu
+- **03:42.80** público. As mídias sociais dão toda a
+- **03:44.52** informação da pessoa e eu consigo virar
+- **03:46.68** pro próprio dono da mídia social, que é,
+- **03:48.84** por exemplo, a meta, e dizer: "Meu
+- **03:51.12** irmão, me diz exatamente quem é o
+- **03:53.32** público e eu quero que você anuncie para
+- **03:55.28** esse público gastando tanto para falar
+- **03:57.44** com essa pessoa." Ou seja, e tu ainda
+- **03:59.88** sabe quando o cara comprou e você sabe
+- **04:01.56** quando ele comprou, tem acesso aos dados
+- **04:03.32** dele, consegue trackar e recuperar, que
+- **04:05.40** que vale mais a pena. Por isso que o
+- **04:06.76** marketing digital explodiu. Quando as
+- **04:08.52** pessoas entenderam o poder que ele
+- **04:10.00** tinha, elas elas entenderam que era o
+- **04:12.08** melhor canal de aquisição do mundo, era
+- **04:14.04** o canal mais barato, era o canal mais
+- **04:15.52** rápido, com a menor barreira de entrada
+- **04:17.44** e que te torna conhecido e uma
+- **04:19.00** referência no mercado em questão de
+- **04:20.60** poucos meses, enquanto antes só tinha
+- **04:23.36** acesso à rádio, televisão e a
+- **04:25.40** comunicação num geral empregas muito
+- **04:27.60** grandes. Então o marketing digital e o
+- **04:30.16** digital como canal de aquisição, ele
+- **04:32.56** literalmente democratizou a fama, ele
+- **04:35.24** democratizou o reconhecimento público,
+- **04:37.12** ele democratizou a capacidade de você
+- **04:38.92** ser uma referência no seu mercado. Isso
+- **04:41.04** é bom, isso é ruim? Eu acho ótimo. Eu só
+- **04:43.56** tenho dinheiro e eu só existo e a minha
+- **04:45.48** empresa só existe por causa do digital.
+- **04:47.84** senão não existiria. Se eu precisasse
+- **04:49.56** começar com anúncio na rádio, eu não
+- **04:51.52** teria dinheiro. Se eu quisesse ter me
+- **04:53.08** tornado uma referência aparecendo na
+- **04:54.96** televisão e sendo escolhido por um
+- **04:56.96** jornal local para falar sobre mim, eu
+- **04:58.68** não teria sido escolhido. Mas quando
+- **05:00.88** você domina o digital, você tem o teu
+- **05:02.56** próprio jornal local, você tem sua
+- **05:04.24** própria rádio, você tem sua própria
+- **05:05.44** televisão na palma da tua mão. Tu é o
+- **05:06.96** dono do canal de mídia. E todo mundo
+- **05:08.96** tem. Todo mundo tem. Mas tu acredita que
+- **05:12.28** todo mundo pode ganhar dinheiro com um
+- **05:15.28** digital? Todo mundo pode, nem todo mundo
+- **05:17.80** vai conseguir, nem todo mundo deve. Acho
+- **05:19.96** que essa é a coisa. Por que que nem todo
+- **05:21.40** mundo deve? Porque tem gente que não é
+- **05:22.80** para ficar famosa, tem gente que é ruim
+- **05:24.12** mesmo, tem gente que é são maus
+- **05:25.60** profissionais, são pessoas que têm
+- **05:26.72** produtos ruins, são pessoas que têm
+- **05:28.00** conhecimentos ruins, são pessoas que
+- **05:29.40** falam merda, que não se importam com as
+- **05:31.04** pessoas, que não se importam com os
+- **05:32.28** clientes. Esses eu acho que não deveriam
+- **05:34.40** ter nenhum tipo de reconhecimento. O que
+- **05:36.64** acontece, na verdade, no mercado hoje é
+- **05:38.04** o contrário, é que os ruins muitas vezes
+- **05:40.80** têm muito mais reconhecimento que os
+- **05:42.52** bons. São muito mais vistos, muito mais
+- **05:44.24** bem pagos, t muito mais dinheiro, porque
+- **05:45.80** os bons estão com medo de ferir
+- **05:47.00** reputação, os bons estão achando que tem
+- **05:48.84** que virar influencer, os bons estão
+- **05:50.60** achando que o digital é uma moda
+- **05:52.80** passageira ou simplesmente ainda não
+- **05:55.24** dominaram a forma correta de fazer isso.
+- **05:57.52** É porque de certa forma é é muito mais
+- **06:00.08** valorizado quem põe a cara e faz do que
+- **06:02.84** quem é bom ou ruim, independente, né? tu
+- **06:05.92** botar a cara e tu fazer e tu acontecer é
+- **06:07.84** o que determina se se vai ou se não vai.
+- **06:10.48** Por que, por exemplo, que a Nike investe
+- **06:11.92** milhões para ter o Michael Jordan como a
+- **06:13.48** cara? Por que que o João Adibe, que é
+- **06:15.52** bilionário dono da Simed, faz questão de
+- **06:17.64** produzir conteúdo no Instagram? Porque
+- **06:19.32** que o Mark Zuckerberg, que é o dono da
+- **06:21.24** meta, produz conteúdo? Por que que o
+- **06:23.52** Bill Gates produz conteúdo? Cara, ele é
+- **06:25.64** o Bill Gates, ele é o Joe, ele é o
+- **06:27.56** Marcos Gberg. Esses caras precisam
+- **06:29.28** produzir conteúdo? Não. Será? Então, por
+- **06:31.92** que que eles estão fazendo?
+- **06:34.56** É, eu acho que que pela estratégia deles
+- **06:38.96** é melhor do que destinar os recursos a
+- **06:42.16** fazer uma outra cara que não seja deles
+- **06:44.44** famosa. Ah, então pera aí. Então, o dono
+- **06:46.52** da empresa que é bilionário pega a
+- **06:49.92** agenda dele e disponibiliza a agenda
+- **06:52.96** dele para produzir conteúdo para atrair
+- **06:55.44** cliente pra empresa dele. E o Zé dono da
+- **06:59.68** dentista, o Zé médico, o Zé advogado, a
+- **07:02.80** Zezinha biomédica, o Zezinho professor
+- **07:05.96** tem medo de ferir reputação, não quer
+- **07:07.52** produzir conteúdo, tem medo de botar a
+- **07:09.44** cara, tem medo de falar o que pensa, ou
+- **07:11.20** no máximo paga um social mídia para
+- **07:14.08** botar post aqueles modelos de canva, com
+- **07:17.28** modelo genérico achando que tá
+- **07:19.20** arrasando. E não, não preciso colocar a
+- **07:21.28** cara. Eu sou um profissional, eu sou
+- **07:23.24** formado, eu sou muito bom, eu sou um
+- **07:24.56** professor, eu sou um especialista. Como
+- **07:26.68** assim? Eu vou ficar cagando regra,
+- **07:28.36** mostrando crença, estilo de vida e
+- **07:30.40** produzindo conteúdo na internet. Como é
+- **07:32.04** que você vai botar dinheiro no meu
+- **07:33.04** bolso? Não sei. Pergunta pro Bill Gates
+- **07:34.60** que tá lá fazendo ress.
+- **07:37.12** Isso é muita doideira, velho. A gente tá
+- **07:38.64** vivendo um momento muito louco. É porque
+- **07:40.40** é um canal de aquisição, mano. Nego
+- **07:41.76** entendeu que é muito mais barato. A
+- **07:43.60** gente vive uma economia, Fermento, que
+- **07:45.44** não é mais a economia financeira, né?
+- **07:47.52** Quando afundaram o Titanic, o dinheiro
+- **07:50.44** deixou de ser lastreado no dólar. Deixou
+- **07:52.84** de ser lastado no ouro e lastreou no
+- **07:54.48** dólar, né? Hoje o dinheiro em si como
+- **07:57.36** moeda, ele já é uma ideia. Uhum. Porque
+- **07:59.68** o próprio dólar não tem mais lastra,
+- **08:01.28** tudo digital. Então a nova moeda não é
+- **08:03.60** mais o dinheiro, a moeda é a atenção. E
+- **08:05.32** as pessoas entenderam que a gente vive a
+- **08:07.00** attention economy ou creators economy. É
+- **08:10.04** a
+- **08:10.64** economia dominada por quem é o dono da
+- **08:13.52** audiência, não por quem é o dono do
+- **08:15.28** dinheiro, porque quem é o dono da
+- **08:16.80** audiência é dono da atenção das pessoas.
+- **08:18.84** E como principal mecanismo de conversão
+- **08:20.76** virou digital, se eu sou dono da
+- **08:22.64** audiência, eu tenho muito dinheiro na
+- **08:24.24** mão. Eu tenho quanto dinheiro eu quiser
+- **08:25.68** na mão, porque é só eu fazer um pit para
+- **08:27.28** essas pessoas. Como que isso foi
+- **08:28.96** acontecendo? Tipo, desde como que surgiu
+- **08:31.56** essa parada do digital e quando que foi
+- **08:35.32** tomando força, como que era as
+- **08:37.16** estratégias para conseguir a atenção das
+- **08:38.96** pessoas e quando que isso virou maior,
+- **08:41.48** sei lá, do que a televisão e tá se
+- **08:44.60** tornando. E o que que o que que vai
+- **08:46.44** acontecer daqui pra frente? Assim, vamos
+- **08:47.84** tentar fazer um panorama mais, tá?
+- **08:49.84** Traçando uma linha do tempo, a gente tem
+- **08:51.96** quatro ondas no digital brasileiro. Vou
+- **08:55.08** falar do Brasil porque, [ __ ] [ __ ]
+- **08:56.52** Estados Unidos, a Rússia, vamos falar do
+- **08:58.08** Brasil, os outros países é similar, mas
+- **08:59.96** eles, mas eles têm a cultura deles,
+- **09:01.80** sociologicamente falando, cada cultura
+- **09:04.68** particular tem o seu comportamento de
+- **09:06.52** consumo, né? Então, o comportamento de
+- **09:08.48** consumo do brasileiro é um e a gente
+- **09:09.92** precisa entender o comportamento de
+- **09:11.84** consumo do brasileiro. O digital no
+- **09:14.28** Brasil, ele principalmente começa com os
+- **09:16.40** lançamentos, né? Ah, com Érico Rocha e
+- **09:18.92** com o pessoal dos lançamentos, onde eles
+- **09:20.88** mostram pra gente o quê? [ __ ] dá
+- **09:22.68** para ganhar dinheiro de verdade com o
+- **09:24.64** mercado digital. Antes era o quê? Blog,
+- **09:26.56** né? Os caras que escreviam blog e faziam
+- **09:29.40** uma graninha vendendo publin blog. Não
+- **09:31.88** tinha negócios digitais mesmo. O negócio
+- **09:34.44** digital educacional, ele nasce com Erico
+- **09:37.08** Rocha mesmo. Ele nasce com os
+- **09:38.84** lançamentos, onde o lead era muito
+- **09:40.76** barato, era muito barato comprar
+- **09:42.04** público. Eu pagava centavos ou poucos
+- **09:45.12** reais para comprar listas enormes de
+- **09:47.20** pessoas, botava todos eles em uma
+- **09:49.24** jornada de quatro aulas gratuitas e no
+- **09:51.44** final vendia um curso de R$ 1000, R$
+- **09:53.44** 2000 e isso fazia eu faturar muitos
+- **09:56.12** milhões. Foi assim com Mairo Vergara,
+- **09:58.32** foi assim com o próprio Erico Rocha, foi
+- **09:59.92** assim com ladeira Camaç, galera que
+- **10:01.84** começou o digital. Teve um segundo
+- **10:04.40** momento que foi o seguinte, cara, o
+- **10:06.36** preço do lead começou a aumentar, as
+- **10:08.60** conversões começaram a diminuir e aí o
+- **10:10.76** mercado descobriu o perpétuo que é a
+- **10:12.92** segunda grande onda. Na época dos
+- **10:14.44** lançamentos, valia a pena você comprar
+- **10:16.80** uma lista muito grande, muito barato, e
+- **10:18.72** converter 1 2% da lista, que é uma
+- **10:21.16** conversão normal de um lançamento,
+- **10:22.68** porque o lead era ridículo. Porque o
+- **10:23.96** lead era ridiculamente barato, então
+- **10:25.24** podia, pô, lead era R$ 1, cara, mas um
+- **10:27.48** lead a R 1, cara, o lead hoje é R$ 10,
+- **10:29.16** R$ 5, R$ 6, o lead a R$ 1, eu podia
+- **10:31.84** facilmente com lead a R$ 1 pegar,
+- **10:34.48** comprar uma lista de R$ 10.000 leads, eu
+- **10:36.16** colocava R$ 10.000, convertia 2% dessa
+- **10:39.20** lista, né? Então eu convertia lá 100
+- **10:42.16** pessoas, 200 pessoas num ticket de R$
+- **10:44.52** 1.000. [ __ ] eu botei 10, voltou 200,
+- **10:47.28** meu irmão. Que [ __ ] é essa? Entendeu?
+- **10:49.60** Essa, isso era a realidade. Hoje com o
+- **10:51.64** Lídia é R$ 10, o cara bota 10, bota 20,
+- **10:54.08** entendeu? A coisa não funciona. Ou se se
+- **10:56.52** der ainda, se der, ou se ele botar, por
+- **10:58.48** exemplo, pô, R$ 10.000 em tráfego com L
+- **11:00.32** R$ 10, 1000 leads, 1% de 1000 leads é 10
+- **11:03.12** vendas, então sai no prejuízo, né? No
+- **11:06.32** final das contas, eu trabalhei de graça,
+- **11:08.00** deixou de valer a pena. E aí chega a
+- **11:10.52** segunda onda, que é a onda dos
+- **11:12.52** perpétuos. Quando a galera entendeu que,
+- **11:14.48** então, pera aí, não adianta eu viver só
+- **11:16.24** de campanha, não adianta eu só fazer um
+- **11:18.32** lançamento de dois em três meses, eu
+- **11:20.32** preciso agora vender todo dia. E aí as
+- **11:23.44** pessoas começaram a jogar o jogo do
+- **11:24.84** perpétuo, jogar o jogo da venda todo dia
+- **11:27.52** de produtos baratos. Era a tendência
+- **11:29.36** vender todo dia produtos baratos. Só que
+- **11:32.20** começou a ficar caro vender todo dia
+- **11:33.96** produtos baratos. E mesmo a galera que
+- **11:36.24** vendia todo dia começou a empatar,
+- **11:38.00** começou a ter menos margem de lucro,
+- **11:39.76** precisa de muito cliente para vender e
+- **11:41.56** precisou e aumentando o preço e tem uma
+- **11:43.08** hora que um produto mais caro também não
+- **11:44.56** vende direto no perpétuo. E aí veio a
+- **11:46.48** terceira onda, que foi a onda do High
+- **11:47.96** Ticket, que é recente, em 2020 veio a
+- **11:50.84** onda do High Ticket, onde todo mundo
+- **11:52.48** começou a falar o quê? venda caro, cobre
+- **11:54.84** mais caro, tenha produtos high ticket,
+- **11:57.16** ofertas high ticket, cliente, cliente
+- **11:58.76** vende pouquíssimas vendas com ticket
+- **12:01.24** muito alto e tem uma margem muito
+- **12:02.92** grande. Só que uma coisa o pessoal do
+- **12:04.60** High Ticket não percebeu, cara, quê que
+- **12:06.60** ter uma empresa de high ticket é muito
+- **12:08.12** mais difícil. Por quê? Porque você
+- **12:09.68** precisa de uma gestão muito maior, do
+- **12:11.08** empilhamento de funil. Por exemplo, o
+- **12:13.08** lançamento ele é um funil, tá? Perpétuo,
+- **12:16.32** qualquer um que seja, também é um funil.
+- **12:18.56** Uhum. Quando a gente fala de high
+- **12:19.56** ticket, você precisa de pelo menos três
+- **12:21.20** a quatro funis simultâneos. Por quê?
+- **12:23.28** Porque um funil não, o custo do lead de
+- **12:25.68** um único funil é muito alto. Então se eu
+- **12:27.92** tô rodando um único funil para vender um
+- **12:30.04** produto de 18.000, esse meu lead ele vai
+- **12:32.76** custar R$ 2, R$ 3.000. Se a minha
+- **12:34.72** conversão não for muito alta,
+- **12:36.84** dificilmente eu vou conseguir ter uma
+- **12:38.16** margem grande na escala. Escalar high
+- **12:41.12** ticket é muito caro. Vender high ticket
+- **12:42.76** é mole, mas escalar high ticket é muito
+- **12:45.64** 1 2 3 10 100 de 10.000 até de boa. Mas
+- **12:48.60** chegou uma hora que [ __ ] né? Você quer
+- **12:50.36** escalar para [ __ ] 10, 20 milhões por
+- **12:52.04** ano? Às vezes 1 milhão por ano, a gente
+- **12:53.84** não consegue. Por que que não consegue?
+- **12:55.20** Por causa disso. Porque o custo por lead
+- **12:57.92** fica muito alto, o cque no final, né?
+- **12:59.56** Não, não custo por lead isoladamente,
+- **13:01.12** mas o custo de aquisição do cliente do
+- **13:02.68** high ticket é muito maior, por que
+- **13:04.24** óbvio, [ __ ] o preço também é muito
+- **13:05.40** mais alto, né? Quanto a Ferrari gasta
+- **13:07.60** para adquirir um cliente? Quanta a Rolex
+- **13:09.24** gasta para adquirir um cliente? Quanto a
+- **13:10.60** Csio, a Fusca, né, gasta para adquirir
+- **13:12.60** um cliente? Então, [ __ ] pera aí. é
+- **13:14.32** muito mais caro, a empresa é muito mais
+- **13:15.88** complexa, o expert muitas vezes não
+- **13:17.84** consegue entregar sozinho ofertas mais
+- **13:19.96** caras, precisam de uma experiência mais
+- **13:21.84** qualificada, de uma entrega mais forte,
+- **13:24.48** de um acompanhamento diferente, de uma
+- **13:26.44** coisa exclusiva. Então, tanto o custo de
+- **13:28.48** entrega quanto de gestão para vender
+- **13:30.16** coisas caras é mais alto também. E a
+- **13:32.56** galera do High Ticket normalmente também
+- **13:34.20** não vende à vista, né? Uhum. O mentor de
+- **13:36.92** mentoria high ticket que ensina mentores
+- **13:38.76** high ticket a venderem mentoria high
+- **13:40.28** ticket e ensinar mentores high ticket
+- **13:41.96** que vão se tornar mentores high ticket.
+- **13:43.68** É o curso de vender curso, de vender
+- **13:45.00** curso. É, é, é o novo curso de vender
+- **13:46.64** curso, de vender curso, vender curso. Só
+- **13:47.88** que, cara, pirâmide do [ __ ] né?
+- **13:49.84** Inclui mal p essa galera do high ticket
+- **13:51.48** piramideira para [ __ ] Porque essa
+- **13:52.72** [ __ ] eu te ensino a ser um mentor high
+- **13:54.88** ticket e ensinar a vender mentoria de
+- **13:56.68** high ticket para pessoas querem aprender
+- **13:58.28** a ensinar a vender mentor de high
+- **13:59.96** ticket. Esses caras também não vendem à
+- **14:01.92** vista porque [ __ ] a mentoria é 30 pau.
+- **14:03.92** Cara, que brasileiro médio que compra 30
+- **14:05.92** pau à vista são poucos. Então começa
+- **14:08.76** parcelamento inteligente, parcelamento
+- **14:10.48** no Pix. Aí nasce aquelas aberrações, né,
+- **14:12.96** do cara que é especialista em high
+- **14:15.20** ticket e ele, [ __ ] faturei 10 milhões,
+- **14:18.40** só que ele botou 1 milhão de caixa, só
+- **14:20.72** que o custo dele foi um custo de 10
+- **14:22.24** milhões. Então, naturalmente esse cara
+- **14:24.72** quebra, né? E aí a gente vai, ele tá
+- **14:26.72** jogando um jogo muito arriscado, muito
+- **14:28.56** arriscado, muito arriscado, porque o
+- **14:30.32** produto é muito caro, o cliente que paga
+- **14:32.40** caro é muito mais exigente. Então você
+- **14:34.40** chega numa terceira onda onde a galera
+- **14:36.56** começou a vender caro e observou que
+- **14:39.60** vender caro era a chance e era a
+- **14:42.56** salvação. Só que percebeu que [ __ ] ia
+- **14:45.28** dar merda, que em algum momento ia dar
+- **14:47.04** merda e eles iam quebrar. E aí a gente
+- **14:48.96** tá entrando agora numa quarta onda do
+- **14:51.56** digital, que é uma onda interessante,
+- **14:53.72** porque ela volta a gente ao princípio do
+- **14:55.84** que deveria ser o digital desde o
+- **14:57.36** começo. O ser humano desde o começo, ele
+- **15:00.04** foi montado em cima de quê? Ele foi
+- **15:02.20** montado em cima de tribos ser humano,
+- **15:04.44** [ __ ] as tribos indígenas, as nômades
+- **15:06.48** que deixaram de ser nômades e começaram
+- **15:08.08** a formar tribos e com isso nasceu uma
+- **15:10.12** [ __ ] chamada civilização. Ou seja,
+- **15:11.80** [ __ ] isso é um negócio que moveu a
+- **15:13.80** história da humanidade, não simplesmente
+- **15:15.92** tem a ver com o mercado digital.
+- **15:18.32** Esse é o comportamento natural das
+- **15:19.68** pessoas, se juntarem em tribos. E aí os
+- **15:23.04** negócios e os especialistas que
+- **15:24.80** começaram a entender que se eles
+- **15:26.56** criassem comunidades engajadas, que se
+- **15:29.28** eles tivessem tribos fortes, eles tinham
+- **15:31.36** um custo de aquisição de cliente menor,
+- **15:33.60** eles tinham uma taxa de conversão maior,
+- **15:35.36** porque essas pessoas eram mais
+- **15:36.36** conectadas, tinham mais pertencimento,
+- **15:38.60** tinham uma conexão emocional maior com
+- **15:40.92** essas pessoas, né, e com as empresas e
+- **15:42.88** com as marcas que estavam vendendo.
+- **15:44.64** Então, que eles conseguiam ter uma
+- **15:46.32** previsibilidade e um lucro muito maior.
+- **15:48.64** É agora que tá começando essa onda no
+- **15:50.16** digital, onde é quase como se fosse um
+- **15:52.56** ele ele se potencializa num orgânico.
+- **15:55.08** Exatamente. Os donos da audiência que
+- **15:57.12** transformam a audiência em comunidade.
+- **15:59.20** Você não vai usar só orgânico porque
+- **16:00.76** você vai continuar usando tráfego pago.
+- **16:02.28** A diferença é que se eu só vou e busco o
+- **16:04.84** meu cliente fora com tráfego pago, ele
+- **16:07.08** ele tem um cque. Uhum. Cara friozão.
+- **16:09.60** Friozão. Aprenda agora. Oferta direta,
+- **16:12.32** né? dor desejo. Se você quer se tornar
+- **16:15.20** um especialista em leilões, eu vou fazer
+- **16:17.84** uma aula online gratuita. [ __ ] caro
+- **16:19.92** para [ __ ] esse cara hoje em dia, né?
+- **16:22.04** Agora, se eu construo audiência e
+- **16:24.44** transformo essa audiência numa
+- **16:25.80** comunidade engajada, crio um movimento,
+- **16:28.12** faço a sua audiência de fato se sentir
+- **16:29.92** parte de uma tribo conectada
+- **16:32.28** emocionalmente comigo e com a promessa
+- **16:34.00** que eu entrego. Naturalmente, quando
+- **16:35.72** esse cara já tá dentro do meu aquário,
+- **16:37.20** ele é muito mais barato para mim. Uhum.
+- **16:39.40** Então, é como se o mercado como um todo,
+- **16:41.52** imagina que ele fosse um oceano,
+- **16:42.92** perfeito. Eu vou pescar os peixes do
+- **16:45.32** oceano, que é a audiência, né, que é o
+- **16:47.60** mercado como um todo, e construindo a
+- **16:49.52** audiência e transformando essa audiência
+- **16:51.00** numa comunidade, eu vou colocar as
+- **16:52.72** pessoas do oceano dentro do meu aquário,
+- **16:54.80** que é a minha tribo, que é a minha
+- **16:56.32** comunidade. E aí eu começo a pescar só
+- **16:58.92** dentro do meu aquário. Onde é mais
+- **17:00.48** barato pescar? No mar aberto ou dentro
+- **17:01.88** do meu aquário? Onde é mais fácil? Onde
+- **17:03.76** o cliente é mais qualificado, no mar
+- **17:05.68** aberto ou dentro no meu aquário? no meu
+- **17:06.88** aquário. Então, a taxa de conversão, o
+- **17:09.00** lucro é muito maior e o CAC é muito
+- **17:11.28** menor. Aí os negócios digitais agora
+- **17:14.04** eles estão fazendo uma grande
+- **17:15.84** transição. Eles já foram marketing LED
+- **17:18.72** growth, que é LED orientação, né? Então,
+- **17:22.12** marketing LED growth é cara orientado a
+- **17:24.52** marketing, a promessa. E era isso na
+- **17:26.84** época do Erico Rocha lá, era dor,
+- **17:28.84** desejo, oferta e descobre produto
+- **17:30.88** depois.
+- **17:32.20** Depois eles se tornaram
+- **17:34.84** product, tiveram que sofisticar o
+- **17:37.16** produto, melhorar o produto para que as
+- **17:39.56** pessoas continuassem comprando e amando
+- **17:41.28** o produto para TLTV. E agora 2025, 2026,
+- **17:46.28** o mercado tá se tornando community LED.
+- **17:49.16** Então agora ele tá sendo orientado à
+- **17:51.12** construção de comunidades. As pessoas
+- **17:53.28** elas estão cada vez mais valorizando
+- **17:55.32** líderes que constróem audiências
+- **17:57.72** engajadas e tribos fortes e compram
+- **17:59.96** dessas pessoas porque tem uma conexão
+- **18:01.48** emocional maior. Aí a estratégia de
+- **18:03.52** venda que tu usa dentro dessa
+- **18:05.72** comunidade, tu criou pouco importa.
+- **18:07.48** Pouco importa. pode ser lançamento e
+- **18:08.84** perpétuo e high ticket, que eu inclusive
+- **18:11.16** indico que você tenha todo tipo de
+- **18:12.72** estratégia de venda e todo tipo de
+- **18:14.56** construção de oferta possível, porque aí
+- **18:16.56** você não fica mais refém da saturação do
+- **18:18.96** mercado, você não fica mais a refém da
+- **18:21.84** concorrência do oceano e do mar aberto.
+- **18:23.96** O cara, o lead tá comprado por ti, né?
+- **18:26.80** contigo, não com a oferta que você tem,
+- **18:29.56** não com o a dor e o desejo. O pau no cu
+- **18:32.40** do produto, meu amor. Ele tá comprado
+- **18:34.40** com você e com a sua comunidade. Então,
+- **18:36.20** ele é conectado com o líder e com a
+- **18:37.68** tribo que esse líder criou. Esse cara
+- **18:39.16** compra qualquer coisa que você vender, é
+- **18:40.60** muito mais fácil vender para esse cara.
+- **18:42.12** Então isso justifica inclusive o
+- **18:44.64** movimento desses bilionários de de botar
+- **18:48.92** a cara também, porque tem eu já vi gente
+- **18:52.40** comentando isso, inclusive, acho que o
+- **18:54.12** que o Alfredo Soares botou um print, mas
+- **18:56.76** alguma pessoa falando assim: "Eh, eu só
+- **18:59.16** compro o CMED agora porque me porque eu
+- **19:02.08** gosto muito do ADIB, não sei o que."
+- **19:03.60** Cara, a pessoa tá escolhendo marca de
+- **19:05.08** remédio, tipo, cara, vai remédio, [ __ ]
+- **19:07.92** [ __ ] merda. Ninguém quer comprar
+- **19:09.52** remédio. Ninguém quer comprar remédio.
+- **19:11.76** Começa por aí. Comprar remédio já é uma
+- **19:13.92** objeção, porque [ __ ] eu só compro
+- **19:15.68** remédio se eu estou doente. Estou com
+- **19:17.36** algum problema, né? Ninguém, ah, vou
+- **19:18.80** acordar de ah hoje eu vou na farmácia.
+- **19:20.56** Porque assim, né? E outra, não é remédio
+- **19:23.48** Bayer, não é remédio, é remédio
+- **19:26.12** genérico. E o Adibe conseguiu
+- **19:28.64** transformar remédio genérico num
+- **19:31.04** movimento, meu irmão, fly now. E a tribo
+- **19:33.96** dá sim médio genérico para todos. Se
+- **19:35.88** você olhar a comunicação do Adib no
+- **19:37.52** Instagram, se você olhar a
+- **19:38.88** comunicação é uma comunicação de tribo,
+- **19:41.24** é uma comunicação de comunidade, eles
+- **19:42.80** têm uma o que a gente chama de criação
+- **19:44.44** de movimento, né? Então ele não tem ali
+- **19:46.80** simplesmente a construção de uma oferta,
+- **19:48.64** ele não tá dizendo nosso remédio é o
+- **19:50.88** melhor porque ele é feito de fitos
+- **19:53.72** filos. Não, [ __ ] ele tá dizendo fly
+- **19:55.88** now, estamos juntos por um Brasil com
+- **19:58.08** remédio para todos. Então ele tá
+- **19:59.76** trazendo uma causa, as pessoas engajam
+- **20:02.36** em cima dessa causa e compram também a
+- **20:04.24** personalidade do Adibe. Quando elas
+- **20:06.44** compram também a personalidade do Adib,
+- **20:08.44** naturalmente ele é diferenciado no
+- **20:10.80** mercado por uma coisa que é irreplicável
+- **20:12.92** por qualquer concorrente, porque o
+- **20:14.72** castelo dele tá construído em cima da
+- **20:16.76** visão de mundo de um líder e não em cima
+- **20:19.04** do do diferencial competitivo de mercado
+- **20:21.36** de um produto. Diferencial competitivo
+- **20:23.44** de produto, eu consigo copiar, não
+- **20:24.68** consigo. Uhum. Diferencial competitivo
+- **20:27.00** de serviço também. Acho que eu vi tu
+- **20:28.96** falando uma vez, tipo, de celular, por
+- **20:30.56** exemplo, né? Tipo da Samsung, da É, eu
+- **20:32.64** eu usei, eu tenho uma pirâmidezinha na
+- **20:34.32** minha metodologia onde eu explico os
+- **20:35.76** quatro níveis de comunicação, né?
+- **20:37.56** Utilitário, emocional, identitário e
+- **20:40.48** ideológico, né? São os quatro níveis de
+- **20:42.36** comunicação que marcas e pessoas podem
+- **20:44.96** ter. Primeiro nível utilitário é, por
+- **20:47.64** exemplo, a Motorola. Chega para você e
+- **20:50.00** fala: "Temos uma câmera com 13 megap e
+- **20:54.08** uma tela feita de LED XPTO." Ou seja,
+- **20:56.92** ele tá explicando detalhes técnicos do
+- **20:58.88** produto. Tu sai de casa querendo comprar
+- **21:01.20** o Motorola para [ __ ] desejando,
+- **21:03.04** dizendo assim: "Ou, meu sonho vai ser
+- **21:05.32** realizado hoje, eu vou comprar um
+- **21:06.68** Motorola". Não, cara, só se eu não tiver
+- **21:08.68** celular nunca na vida, né? Exatamente.
+- **21:11.00** Ou seja, você não sai de casa querendo
+- **21:12.56** comprar um Motorola. Mesmo assim, o cara
+- **21:14.44** que nunca teve um celular na vida, ele
+- **21:16.00** sai de casa querendo comprar um iPhone e
+- **21:17.52** compra o Motorola porque não tem
+- **21:18.72** dinheiro pro iPhone. É isso. Essa é a
+- **21:21.44** realidade. Aí tem o segundo nível que é
+- **21:23.56** a Samsung, por exemplo, que ela já não é
+- **21:25.80** mais utilitária, ela já é emocional.
+- **21:28.72** Então tem um aspiracional, tem lá o CEO,
+- **21:31.04** tem lá o executivo usando um computador
+- **21:33.96** e um Samsung. A Anita usa Samsung. Ah,
+- **21:36.40** Samsung é da Anita, tem um desejo
+- **21:39.12** aspiracional e emocional, hã,
+- **21:41.76** relacionado ao produto. Xiaomi que já tá
+- **21:44.04** no identitário, já tem uma tribo, já tem
+- **21:46.48** uma comunidade engajada em volta do
+- **21:48.48** Xiaomi. Ah, Xiaomi é melhor que iPhone.
+- **21:51.08** Eles já defendem a marca em algum nível.
+- **21:53.48** Só que quem dominou o mercado de celular
+- **21:55.32** sempre foi a Apple. E a Apple é
+- **21:57.08** interessante porque o comercial que mais
+- **21:59.44** vendeu da Apple não fala de celular. O
+- **22:02.04** comercial que mais vendeu da Apple não
+- **22:03.32** fala de computador. Fala de quê? pensar
+- **22:06.36** diferente. Isso aqui é pros loucos, pros
+- **22:09.48** desajustados, para aqueles loucos o
+- **22:11.48** suficiente para acreditarem que podem
+- **22:13.32** mudar o mundo, porque são esses que
+- **22:15.08** acabam conseguindo. É um discurso que
+- **22:17.60** ele é um discurso ideológico. Ele tá tá
+- **22:21.48** vibrando um movimento dentro dele. Ele
+- **22:24.32** tá contando para aquelas pessoas que
+- **22:26.16** elas podem ser mais e que elas podem
+- **22:27.96** acreditar juntos no que a marca
+- **22:30.32** acredita. E aí as pessoas compram Apple
+- **22:33.20** porque em algum nível inconsciente elas
+- **22:34.96** acreditam no que aquela marca acredita.
+- **22:36.84** E não simplesmente porque a tela é
+- **22:38.44** melhor ou porque a bateria dura mais,
+- **22:40.44** até porque a bateria do iPhone é pior do
+- **22:43.08** que as outras. Tem várias features do
+- **22:45.32** iPhone que são inferiores a outras
+- **22:48.16** marcas em quesitos técnicos. Inclusive,
+- **22:50.88** se você conversar com um especialista em
+- **22:53.60** celular, ele provavelmente usa Android.
+- **22:56.76** principalmente os caras que são mais que
+- **22:58.52** manjam mais de programação e tal, eles
+- **23:00.32** não usam Apple porque é tudo fechado, é
+- **23:02.48** tudo criptografado, eles não têm
+- **23:03.80** liberdade nenhuma. Então pera aí, se
+- **23:05.88** especialistas em tecnologia não usam
+- **23:07.92** Apple, então por que que a Apple é a
+- **23:10.12** marca que é? É porque não é especialista
+- **23:12.68** em tecnologia, é o resto todas das
+- **23:14.36** pessoas que quer pensar diferente, quer
+- **23:15.80** ser criativo,
+- **23:17.12** empreendedor. Isso é o que a Apple cria
+- **23:19.32** quando ela traz uma comunicação
+- **23:20.80** ideológica. E isso é de alguma
+- **23:24.48** forma, sei lá, replicável, tipo, tem
+- **23:28.28** como um um expert hoje no digital, uma
+- **23:31.64** pessoa que tá começando ela fazer isso
+- **23:34.44** ou sei lá. Sim, como 100%. Ó, por
+- **23:37.52** exemplo, tem uma pesquisa da Business
+- **23:39.92** Insider que fizeram com a Universidade
+- **23:41.76** de Oxford em 2011, onde eles colocaram
+- **23:45.84** algumas pessoas para usar um aparelho de
+- **23:47.80** ressonância magnética funcional, aquela
+- **23:50.44** [ __ ] que lê trilhas neurais do cérebro.
+- **23:53.64** Aí os neurocientistas todos lá fizeram
+- **23:55.64** esse esse estudo científico colocando
+- **23:58.32** pessoas para verem imagens relacionadas
+- **24:00.16** à Apple e outras pessoas para verem
+- **24:02.48** imagens relacionadas à religião e ao
+- **24:04.92** cristianismo especificamente. E eles
+- **24:07.04** conseguiram mapear que na comunicação da
+- **24:09.68** Apple tinham alguns elementos iguais ao
+- **24:13.20** da comunicação das religiões. E eram
+- **24:15.36** justamente esses elementos que ativavam
+- **24:17.48** essas trilhas neurais que geravam amor,
+- **24:19.92** pertencimento, desejo, liderança,
+- **24:21.60** idolatria. igual as pessoas têm a uma
+- **24:23.76** igreja, percebe? Isso é um padrão, né? A
+- **24:26.40** gente mapeou esse padrão e é o que a
+- **24:28.00** gente chama de criação de movimento. Tu
+- **24:29.84** acha que a Apple fez isso tudo pensado?
+- **24:32.24** Pensado, pensado. O marketing da Apple
+- **24:34.08** pensou em criar uma comunidade engajada,
+- **24:35.84** assim como o marketing da Simed pensa em
+- **24:38.04** criar uma comunidade engajada, assim
+- **24:39.64** como a Nike que lançou agora a campanha
+- **24:42.24** Winning Isn't for everyone. Tu viu,
+- **24:45.64** cara? Aquilo ali é um movimento
+- **24:47.20** antilacração. Botou o cara alejado, meu
+- **24:49.24** irmão, correndo e falando assim, ó, eu
+- **24:51.48** sou eu, é aquele manifesto é
+- **24:52.88** maravilhoso, é, eu sou uma pessoa ruim,
+- **24:54.92** eu sou ruim por querer ser melhor do que
+- **24:56.72** os outros. Ou seja, eles estão
+- **24:57.92** defendendo claramente a meritocracia e o
+- **25:00.52** e o, né, e a alta performance, o desejo
+- **25:03.52** por ser melhor no mundo onde as pessoas
+- **25:06.16** estão cada vez mais obesas, estagnadas e
+- **25:08.44** e querendo ser todas iguais e o [ __ ]
+- **25:10.32** é qu e eles defendem isso. Aí você fala:
+- **25:12.92** "Pô, mas a Nike não perdeu clientes
+- **25:15.08** nesse dia, perdeu os clientes que ela
+- **25:16.56** não quer, ela perdeu. Agora ela teve 2
+- **25:19.56** milhões de acessos a mais no dia de
+- **25:21.72** lançamento da campanha no site da Nike.
+- **25:24.32** Cara, quanto de receita?
+- **25:26.60** Não, representa eu fiquei com vontade de
+- **25:28.84** comprar, mano, de comprar um bagulho da
+- **25:30.24** Nike. Mas esa aí, eles falam de tênis?
+- **25:33.04** Não, não. Vencer não é para todos, mas
+- **25:35.28** você não é todo mundo. Então você usa
+- **25:37.08** Nike, pertencimento a uma tribo,
+- **25:39.32** movimento. Tem um padrão. Se você olhar,
+- **25:41.72** todas essas marcas, elas têm essa mesma
+- **25:44.24** estrutura da Nike a Apple, a religiões e
+- **25:48.56** a grandes players do digital. Pablo
+- **25:50.48** Marçal se candidatando a a prefeito de
+- **25:53.84** São Paulo. Antes ele vai lá no podcast
+- **25:55.96** do Primo Rico, perguntam para ele:
+- **25:59.12** "Pablo, qual foi a principal coisa que
+- **26:01.80** você aprendeu nos seus lançamentos
+- **26:04.00** digitais que fez com que você tivesse
+- **26:06.44** muito resultado na política?" Ele
+- **26:07.84** movimento, criação de
+- **26:09.76** movimento. Você olha o Wendel Carvalho,
+- **26:12.00** é Paulo Vieira, você olha os caras, né?
+- **26:14.52** próprio Érico Rocha, eles são eles não
+- **26:17.16** são experts, eles não são especialistas,
+- **26:20.84** eles não se posicionam como criadores de
+- **26:23.16** conteúdo, como vendedores de serviço,
+- **26:25.28** como vendedores de mentoria. Eles se
+- **26:27.16** posicionam em algum nível como líderes
+- **26:28.84** de movimento. É por isso que eles têm
+- **26:30.24** uma audiência apaixonada por eles, que
+- **26:33.68** compra o que eles venderem. Independente
+- **26:36.20** do preço, independente da oferta, eles
+- **26:38.56** sempre vão estar à frente do dos
+- **26:40.04** concorrentes, porque o diferencial
+- **26:41.68** competitivo deles não é o produto, a
+- **26:44.00** oferta ou a utilidade do que eles
+- **26:45.48** entregam. O diferencial competitivo
+- **26:47.48** deles é a cosmovisão criada em volta da
+- **26:49.80** comunidade.
+- **26:52.20** Como que faz para construir isso? Então,
+- **26:54.24** a gente tem alguns pilares. Primeiro é o
+- **26:56.36** líder. O cara ele tem que se enxergar
+- **26:58.44** como um líder, não como um professor,
+- **27:00.68** nem como um vendedor. Hoje no digital a
+- **27:02.64** gente tem três tipos de pessoas, três
+- **27:05.24** tipos de posicionamento, né? Tem os
+- **27:07.52** feirantes, os professores e os líderes.
+- **27:10.64** O que que é? O que que são os feirantes,
+- **27:12.60** cara? O feirante é assim: "Compre de
+- **27:14.24** mim, o meu é mais barato, mulher bonita
+- **27:16.16** não paga, mas também não leva". Ei,
+- **27:17.72** gente, eu tô tentando vender para você.
+- **27:19.60** Tudo bem? Olha, é aquela pessoa que você
+- **27:20.92** chega no Instagram, você abre o
+- **27:22.56** Instagram dela e a primeira [ __ ] do
+- **27:25.08** primeiro fixado que tem como funciona a
+- **27:27.08** minha mentoria. [ __ ] mevão. É, é, é
+- **27:29.48** tipo você chegar num num encontro com a
+- **27:32.68** mulher e falar assim para ela: "Tira as
+- **27:34.48** calças que eu tô com pressa, tira a
+- **27:36.08** roupa aí". [ __ ] o Lid mal chegou no
+- **27:38.44** teu Instagram, como funciona a minha
+- **27:40.32** mentoria? [ __ ] para de me vender,
+- **27:42.00** meu irmão, né? me explica alguma coisa,
+- **27:44.68** me mostra alguma coisa, me entrega um
+- **27:46.28** conteúdo, me mostra uma coisa que eu não
+- **27:47.60** vi, depois você me vende. Esse é o
+- **27:49.08** Ferante. Ele é o cara que ele é
+- **27:50.36** completamente genérico e utilitário e a
+- **27:52.60** única função do Instagram do cara é
+- **27:54.24** vender para alguém, né? Isso é um
+- **27:56.84** extremo. Tem outro extremo que é o
+- **27:59.08** professor, que esse cara também se [ __ ]
+- **28:00.76** para [ __ ] porque ele é o cara que
+- **28:02.32** entrega tudo que ele tem de graça. O
+- **28:04.84** cérebro dele inteiro tá de graça na
+- **28:06.48** internet. Ele fica dando aula e
+- **28:09.00** reclamando. Ah, ninguém presta atenção
+- **28:11.76** no meu conteúdo. Ah, eu não tenho view
+- **28:13.72** nenhuma. Mas você vai, o cara ele tá
+- **28:15.16** dando uma aula densa e técnica e chata,
+- **28:17.32** explicando profundamente um assunto que
+- **28:20.00** ele tirou da cabeça dele e que ele acha
+- **28:22.48** que é muito importante pra audiência
+- **28:24.04** dele e é por isso que ele não vende
+- **28:25.76** também. E esse cara normalmente é o que
+- **28:27.36** tem medo de reputação. Ele é um baita de
+- **28:29.20** um especialista. Mano, esses caras sabem
+- **28:31.60** muito, muita coisa. São médicos,
+- **28:33.36** advogados, neurocientistas, psicólogos e
+- **28:36.20** especialistas em desenvolvimento
+- **28:38.04** pessoal. E às vezes o cara, sei lá,
+- **28:39.68** especialista em joelho, às vezes o cara,
+- **28:41.44** [ __ ] sei lá, especialista em risoto.
+- **28:43.56** [ __ ] Ele é, meu irmão,
+- **28:45.40** verticalmente, o cara é um monstro no
+- **28:47.28** assunto dele. Só que você entra no
+- **28:49.92** Instagram do cara e ele tá assim, ó. Oi,
+- **28:52.08** tudo bem? Aqui é chefe Ana. E hoje,
+- **28:55.56** gente, o que que eu vou ensinar para
+- **28:56.84** vocês? Eu vou mostrar para vocês como
+- **28:59.08** fazer um risoto sem
+- **29:01.96** manteiga. [ __ ] ninguém quer assistir
+- **29:04.40** essa [ __ ] porque não é essa a função
+- **29:05.96** da rede social. As pessoas não estão nem
+- **29:07.40** na rede social para isso, né? Uma rede
+- **29:09.20** social, ela tem a função que é o quê?
+- **29:11.24** Social vem sociologia, sociologos,
+- **29:14.44** discurso coletivo. Então o objetivo da
+- **29:16.76** rede social é criar comunidade, mano.
+- **29:19.12** Essa é a função primordial de uma rede
+- **29:20.68** social, não é da aula. Você você abre o
+- **29:22.64** Instagram, né, cagando de manhã. Você
+- **29:24.40** abre no Instagram e
+- **29:25.68** fala: "Boto óculos, vou assistir uma
+- **29:29.76** aula densa". Não, cara, tu entra no
+- **29:32.16** Instagram para ripertencer. É isso que
+- **29:34.48** entra no Instagram. As pessoas entram na
+- **29:35.96** rede social para quatro ou cinco coisas.
+- **29:38.40** A primeira delas é se entreter, a
+- **29:40.80** segunda é concordar, a terceira é
+- **29:43.64** discordar. E a quarta é
+- **29:45.80** pertencer, cara. E às vezes aprender
+- **29:48.20** alguma coisinha. Às vezes aprendeu uma
+- **29:49.92** coisinha, mas assim, eu acho que ela não
+- **29:52.24** entra para aprender uma coisinha. Ela tá
+- **29:54.00** lá e às vezes aprende. Ela tá lá e
+- **29:55.28** aparece um conteúdo e ela aprende, mas
+- **29:56.96** elas entram na rede social para essas
+- **29:59.04** quatro coisas. Ou é para concordar, por
+- **30:01.52** isso que site de fofoca e essas coisas
+- **30:03.52** bombam tanto. Polêmica bomba tanto, que
+- **30:06.16** é concordar e discordar, é opinião, né?
+- **30:09.60** Se
+- **30:10.32** entreter e se sentir pertencente a
+- **30:12.68** grupos, a comunidades. Eu concordo, eu
+- **30:14.48** discordo. Estamos junto. É isso aí. Eu
+- **30:15.92** sou também. Vou ver o que o Davi tá
+- **30:17.44** fazendo. Vou ver o que Davi tá fazendo.
+- **30:18.84** Que o fermento. Ó que legal, ó. O
+- **30:20.52** fermento tá lá no restaurante que eu fui
+- **30:22.12** também. Fui aí também. Mano, você haha
+- **30:24.52** que massa pertencimento, tribo,
+- **30:26.84** comunidade, a gente tá junto, a gente se
+- **30:28.60** parece, identificação, é isso que move a
+- **30:30.80** rede social, não é compra de produto e
+- **30:34.08** aula. Então, esses dois tipos de de
+- **30:37.28** pessoas que se posicionam na internet,
+- **30:39.20** elas tendem a ter uma força muito menor
+- **30:41.20** de venda, t ter uma força muito menor de
+- **30:43.56** conversão, tendem a fazer muito menos
+- **30:45.08** dinheiro, enquanto tem um terceiro grupo
+- **30:46.96** que é o líder, que são os líderes de
+- **30:49.00** movimento ou os líderes de comunidade,
+- **30:51.12** que são pessoas como a própria Virgínia,
+- **30:53.12** por exemplo. Por que que a Virgínia é
+- **30:54.80** monstruosa e faz milhões? É porque por
+- **30:57.04** trás daquela bobagenzinha idiota que ela
+- **30:59.28** faz de dancinha, cara, ela lidera uma
+- **31:01.32** tribo. Que que João Adibe é tão forte?
+- **31:03.48** Ele lider uma tribo. Tem pessoas ali com
+- **31:06.00** uma visão de mundo parecida, que estão
+- **31:08.32** engajadas em volta da visão de mundo e
+- **31:10.76** da personalidade do líder. E o líder
+- **31:12.96** transmite as opiniões dele, o líder
+- **31:15.24** transmite as histórias dele, o líder
+- **31:17.16** entrega conteúdo e ensina algumas
+- **31:18.88** coisas, mesmo que como se maquiar. É um
+- **31:21.20** conteúdo. Eu tô ensinando a pessoa a se
+- **31:22.80** maquiar. Eu vou lá ou entrega
+- **31:23.96** entretenimento ou entretém. Mas o ideal
+- **31:26.48** é que faça tudo, é que faça pertencer,
+- **31:28.28** faça concordar, faça discordar, faça e
+- **31:31.00** se
+- **31:31.72** entreter. E depois que a audiência passa
+- **31:34.44** por um processo que a gente chama de
+- **31:36.84** doutrinação, aí eu vendo e aí eu vendo
+- **31:39.60** muito mais barato para muito mais gente,
+- **31:41.04** com muito mais margem. Então, muita
+- **31:42.96** gente acha que o digital é você gerar
+- **31:44.64** lista e transformar essa lista em
+- **31:46.92** dinheiro, mas na verdade tem dois passos
+- **31:49.48** antes que as pessoas ignoram achando que
+- **31:51.40** não precisa. Eu acho que eu nunca falei
+- **31:53.08** isso aqui no digital, tá? Mas é a parada
+- **31:54.76** que vai colocar mais dinheiro no bolso
+- **31:56.24** da galera, que é entender o seguinte:
+- **31:58.40** digital, eu gero uma lista, né, um uma
+- **32:01.32** lista de leads de pessoas interessadas e
+- **32:03.44** eu vendo para elas. Isso é o processo
+- **32:05.20** normal de vender qualquer coisa. Só que
+- **32:07.32** tem dois passos antes, audiência e
+- **32:09.92** comunidade. Então não é lista e
+- **32:12.36** transforma lista em dinheiro, é constrói
+- **32:15.28** audiência, transforme essa audiência
+- **32:17.52** numa comunidade engajada em volta da sua
+- **32:20.12** personalidade, das tuas opiniões, das
+- **32:21.84** suas histórias e do seu conteúdo. Depois
+- **32:25.20** você transforma essa audiência numa
+- **32:26.72** lista, porque essa lista é naturalmente
+- **32:28.24** mais barata e o teu custo por leado,
+- **32:30.72** mais baixo e depois você transforma essa
+- **32:33.04** lista em dinheiro. Só como essa lista
+- **32:34.92** antes era uma comunidade engajada, a tua
+- **32:36.52** taxa de conversão é maior e teu LTV na
+- **32:38.32** ponta também. Mas corre o risco da
+- **32:41.00** pessoa construir audiência e não
+- **32:43.36** construir comunidade e não conseguir
+- **32:45.88** consequentemente construir uma lista.
+- **32:47.48** Exatamente. Aí ela é uma influencerzinha
+- **32:49.24** besta que é o cara da dancinha, que é o
+- **32:51.20** cara da trend. Ou seja, tipo, porque às
+- **32:52.52** vezes ele tem milhões de seguidores e
+- **32:54.32** nunca vai conseguir vender nada. Exato.
+- **32:55.96** Mas é porque ele não construiu audiência
+- **32:57.48** orientada à doutrinação. Ele construiu
+- **32:59.44** audiência orientada à fama. Ah, eu quero
+- **33:01.20** ter 1 milhão de seguidores. Tá, mas quer
+- **33:02.44** ter 1 milhão de seguidores para quê? Tem
+- **33:04.00** mentorada minha que com 400 seguidores
+- **33:05.92** faturou R$ 100.000 em única campanha.
+- **33:07.96** Caraca, é que ela fez direito. Aquelas
+- **33:10.52** 400 pessoas eram uma audiência
+- **33:12.20** qualificada que foi construída em cima
+- **33:14.44** de uma cosmovisão que ela apontou e de
+- **33:16.76** um conteúdo que ela criou
+- **33:17.84** especificamente para implantar as
+- **33:19.68** crenças certas na mente dessa audiência
+- **33:22.16** para que essa audiência já viesse
+- **33:23.56** preparada para fazer parte de uma tribo.
+- **33:25.60** Ela aqueceu essa tribo, chamou pro
+- **33:27.60** lançamento e vendeu R$ 100.000. Tu acha
+- **33:30.08** que a galera grande que entendeu esse
+- **33:32.96** jogo da community community led growth?
+- **33:36.60** Community lady growth. Meu Deus, quase
+- **33:38.68** um meu bir. Eh, a galera tá fazendo isso
+- **33:43.60** conscientemente já assim, tipo, a galera
+- **33:45.68** tem muita clareza disso. Consciente.
+- **33:47.08** Conscientemente, conscientemente,
+- **33:48.80** conscientemente. Você vê, cara, as
+- **33:50.92** pessoas elas estão cada vez mais nos
+- **33:52.56** seus planos de marketing, nos seus
+- **33:54.72** planejamentos de marketing, olhando
+- **33:57.32** comunidade e movimento como 8020, como
+- **34:00.52** uma coisa que é uma coisa ser investida,
+- **34:02.20** como uma coisa que, pô, eu vou colocar
+- **34:03.36** dinheiro nisso aqui, eu vou investir
+- **34:04.68** nisso, eu vou fazer minha comunidade
+- **34:06.36** ficar mais engajada, eu vou construir
+- **34:07.84** mais audiência, eu vou me posicionar
+- **34:09.64** mais, eu vou colocar mais minhas
+- **34:11.12** crenças, minhas histórias, minha visão
+- **34:12.52** de mundo, porque eu sei que primeiro
+- **34:14.44** quando a minha comunicação, minha
+- **34:16.56** estratégia de comunicação, ela é criada
+- **34:18.76** em cima da minha visão, visão de mundo.
+- **34:20.48** Você concorda comigo que ninguém
+- **34:21.64** consegue copiar minha visão de mundo?
+- **34:23.32** Então, naturalmente, o concorrente pode
+- **34:24.88** vender exatamente o que eu vendo, mas
+- **34:26.60** ele não consegue ver o mundo do meu
+- **34:27.92** jeito. Uhum. Então, ninguém consegue
+- **34:29.92** copiar, tu fica único. E dois, quando eu
+- **34:32.52** crio uma comunidade engajada, aquela
+- **34:34.12** comunidade não tá ali para comprar o meu
+- **34:36.44** produto, porque eu sou um bom
+- **34:37.72** especialista, ou porque é mais barato,
+- **34:39.40** ou porque é mais barato, ou porque é
+- **34:40.48** mais caro, ou porque é melhor, [ __ ]
+- **34:42.36** Ela tá ali porque ela se conecta com
+- **34:43.84** aquelas pessoas e com aquela visão.
+- **34:45.48** Então essa pessoa tem um nível de
+- **34:47.00** idolatria e de pertencimento muito
+- **34:48.80** maior, que faz o meu
+- **34:50.64** negócio, não tô falando de viagem,
+- **34:52.64** falando de negócio, cara. faz o meu
+- **34:54.20** negócio ser muito mais sólido e
+- **34:55.72** previsível no final do dia. Eu tenho
+- **34:57.52** muito mais margem, eu tenho muito mais
+- **34:58.96** recorrência, eu tenho muito mais escala,
+- **35:00.88** eu tenho clientes muito mais
+- **35:02.12** qualificados, clientes que eu sou muito
+- **35:03.84** mais feliz em atender. Então, tipo, se
+- **35:06.56** as empresas, não é que as empresas estão
+- **35:08.28** olhando para isso, que os experts estão
+- **35:10.16** olhando para isso, que o digital como um
+- **35:11.72** todo tá olhando agora pra community led
+- **35:14.00** growth e pra movement LED growth, que
+- **35:15.96** para mim, na minha visão é o próximo
+- **35:17.12** passo, é que se eles não olharem para
+- **35:18.72** isso, eles vão falir, eles vão morrer,
+- **35:20.00** eles vão ficar para trás, não tem muito
+- **35:21.24** o que fazer. Então, uma pessoa hoje
+- **35:24.16** que, tipo assim, pensa em entrar no
+- **35:27.76** digital, né? Porque às vezes tem pessoa
+- **35:29.48** que tá entrando aqui que, pô, não
+- **35:30.76** entrou, não tá relacionado. Em algum
+- **35:32.80** momento, na minha visão, acho que todo
+- **35:34.16** mundo vai ter que entrar, ou a menos que
+- **35:35.88** o cara seja dono de uma indústria de
+- **35:37.52** aço, sei lá. Mesmo assim, se a indústria
+- **35:39.48** de quiser vender mais, possivelmente ela
+- **35:42.00** vai ter que usar o digital como canal de
+- **35:44.04** verdade, é uma coisa boa de plugar, mas
+- **35:47.52** o lance já é ela entrar de cabeça nisso,
+- **35:50.00** nisso. Tipo, o cara entrar hoje, o cara
+- **35:51.92** pegar hoje, primeiro passo audiência,
+- **35:53.88** mas o cara pensar hoje, ah, vou fazer um
+- **35:55.64** curso de fórmula de lançamento e tal,
+- **35:57.60** não sei o que. Isso é quase que museu da
+- **35:59.40** história do digital, cara. Funciona, mas
+- **36:02.16** só funciona para quem tem audiência.
+- **36:04.52** Entendi. É, funciona. Fórmula de
+- **36:06.36** lançamento é maneiro para [ __ ] É bom
+- **36:07.84** demais. Funciona para [ __ ] O lance é,
+- **36:10.24** se tu agora sem ter uma audiência
+- **36:12.56** nenhuma comunidade engajada, sobe um
+- **36:14.76** anúncio dizendo: "Se inscreva para uma
+- **36:17.28** jornada de 4 dias, o teu lead vai ser
+- **36:19.84** caro para cacete." E talvez, como você
+- **36:22.24** tá validando o produto, a tua taxa de
+- **36:24.76** conversão não seja tão alta. Então, de
+- **36:27.24** nada adianta tu fazer fórmula de
+- **36:28.76** lançamento perpétuo high ticket, a [ __ ]
+- **36:30.80** que o pariu, se você não consegue
+- **36:32.56** construir uma audiência qualificada e
+- **36:34.56** transformar essa audiência qualificada
+- **36:36.32** numa comunidade engajada, porque só
+- **36:38.40** assim seu lead vai ser barato o
+- **36:39.92** suficiente e vai ter uma taxa de
+- **36:41.64** comparecimento e conversão
+- **36:43.04** autossuficiente para você poder ter
+- **36:44.88** margem alta no final de fácil de
+- **36:46.36** escalar.
+- **36:48.28** Que que são os primeiros passos, cara?
+- **36:50.40** Produzir conteúdo. Produzir conteúdo.
+- **36:53.04** Que conteúdo? Produzir conteúdo aí vai
+- **36:54.76** um gold. Isso aqui eu acho que é uma
+- **36:56.40** segunda coisa que eu nunca falei
+- **36:58.28** abertamente assim num podcast fora de
+- **37:00.12** aula
+- **37:01.00** minha. A maior parte das pessoas no
+- **37:03.28** digital inteiro produz conteúdo errado.
+- **37:05.92** Porque tem algum filha da [ __ ] que
+- **37:09.04** ensinou um negócio pras pessoas chamada
+- **37:10.76** conteúdo de valor. Já ouviu falar sobre
+- **37:12.80** conteúdo de valor? que é assim, você tem
+- **37:14.88** que dar dicas paraas pessoas para que
+- **37:17.64** com essas
+- **37:18.96** dicas elas tenham reciprocidade com
+- **37:21.84** você, te agradeçam por ter entregado
+- **37:24.32** dicas gratuitas e por isso queiram
+- **37:26.12** comprar, correto? É assim que se produz
+- **37:28.40** conteúdo. Acho que acho que até eu vejo
+- **37:30.12** o mundo assim. Isso é a maior balela que
+- **37:31.88** existe no
+- **37:33.32** universo. Conteúdo gratuito não serve
+- **37:36.64** para gerar valor. Conteúdo gratuito
+- **37:38.92** serve para gerar desejo. Então você tem
+- **37:41.88** que trocar conteúdo de valor por
+- **37:43.92** conteúdo de doutrinação, tá? O que que é
+- **37:46.60** doutrinação?
+- **37:48.32** Implantar crenças certas e tirar crenças
+- **37:51.32** erradas. Isso é conteúdo de doutrinação.
+- **37:53.96** Então, qual é a função do conteúdo
+- **37:55.36** gratuito? A função do conteúdo gratuito
+- **37:57.60** é mostrar pra pessoa que ela tá [ __ ]
+- **38:00.04** primeiro passo, e explicar porque ela tá
+- **38:02.76** [ __ ] Chama consciência do
+- **38:04.96** problema. Segundo passo, quebra de
+- **38:08.92** paradigma. Ela acha que não consegue o
+- **38:11.56** resultado que ela deseja por um motivo
+- **38:13.76** errado. E aí você vai lá e você quebra
+- **38:16.08** uma crença errada que ela tem sobre
+- **38:17.60** aquilo e coloca uma crença certa. Vou
+- **38:19.64** dar um exemplo, tá? Fermento? Você não
+- **38:22.00** consegue crescer no digital? Não porque
+- **38:23.88** você não produz muito conteúdo, mas
+- **38:25.76** porque você produz conteúdo da forma
+- **38:27.24** errada. Você tá produzindo conteúdo de
+- **38:28.72** valor ao invés de conteúdo de
+- **38:29.76** doutrinação. Aí você, ah, caramba, pode
+- **38:31.88** crer, como assim? Então, acontece o
+- **38:34.32** seguinte, você acha que você precisa
+- **38:35.68** entregar gratuitamente todo o conteúdo
+- **38:37.36** que você tem, você precisa dar dica pras
+- **38:39.36** pessoas, gerar reciprocidade e entregar
+- **38:41.28** todo esse conteúdo que você estudou há
+- **38:42.76** anos para ter gratuitamente para que as
+- **38:44.84** pessoas tenham reciprocidade. Então,
+- **38:46.32** pera aí. Você entrega o teu cérebro
+- **38:47.96** inteiro em troca de um sentimento de
+- **38:49.48** reciprocidade? Você tem que entender, na
+- **38:51.52** verdade, o que a única coisa que você
+- **38:52.88** precisa é estipular uma única crença
+- **38:54.60** central. Então, na verdade, as pessoas
+- **38:56.72** não têm que produzir conteúdo sobre
+- **38:58.00** várias coisas, elas têm que produzir
+- **38:59.56** conteúdo sobre uma única coisa. Se você
+- **39:01.44** tiver um único conteúdo, esse único
+- **39:03.12** conteúdo pode gerar R$ 10 milhões deais
+- **39:04.92** para você se você souber puxar vários
+- **39:07.52** assuntos e vários ganchos diferentes
+- **39:10.00** para chegar numa mesma conclusão. E se
+- **39:11.96** você quiser saber como criar essa
+- **39:13.12** conclusão, arrasta para cima. Isso é
+- **39:14.40** conteúdo gratuito. Então, ele só gera
+- **39:17.04** desejo. Uhum. E ele embute na cabeça das
+- **39:19.96** pessoas uma crença central. Então, por
+- **39:21.92** exemplo, se eu sou um especialista em
+- **39:23.40** emagrecimento, só que eu tenho um método
+- **39:25.28** diferente de emagrecimento, a única
+- **39:27.28** coisa que eu quero colocar nas pessoas e
+- **39:28.92** na cabeça delas é a crença central de
+- **39:31.36** que ela não precisa comer pouco para
+- **39:33.40** emagrecer. Pelo contrário, quanto mais
+- **39:35.60** ela comer bem, mais ela emagrece. Uhum.
+- **39:38.96** Isso é uma crença central. Ou qualquer
+- **39:41.16** outra coisa relacionament ou qualquer
+- **39:42.52** outra coisa. Eu posso dizer, por
+- **39:44.20** exemplo, se eu sou uma uma um
+- **39:47.20** neurocientista que criei uma técnica de
+- **39:49.16** terapia diferente, eu posso dizer que
+- **39:51.04** ficar conversando com um psicólogo em
+- **39:52.68** consultório o dia inteiro não vai curar
+- **39:54.72** tuas feridas emocionais. Tem uma outra
+- **39:56.36** coisa que vai, é uma quebra de
+- **39:57.72** paradigma. É sempre uma quebra de
+- **39:59.52** paradigma. E eu tô embutindo uma crença
+- **40:01.92** central. O que vai fazer você conseguir
+- **40:04.04** o céu é ler a
+- **40:06.00** Bíblia. O céu é o quê? A promessa. A
+- **40:08.68** Bíblia é o quê? O mecanismo, o método, o
+- **40:10.36** produto. Então, qual é que é a ideia? A
+- **40:12.52** ideia é você definir uma única crença
+- **40:15.36** central. Qual é o teu discurso? Qual o
+- **40:18.60** discurso da sua marca? Qual o discurso
+- **40:20.60** do teu negócio? Em cima dessa ideia
+- **40:23.12** central, você ter vários ganchos
+- **40:25.64** diferentes, várias formas diferentes de
+- **40:28.12** chamar atenção a partir de assuntos
+- **40:30.24** diferentes para sempre chegar na mesma
+- **40:32.40** conclusão, que é como se fosse a moral
+- **40:34.16** da história. Então eu defino uma
+- **40:35.80** intenção e traço vários caminhos
+- **40:37.88** diferentes para chegar nessa mesma
+- **40:39.80** intenção, porque se a pessoa entender
+- **40:41.32** isso, ela compra. Essa é a forma correta
+- **40:43.04** de produzir conteúdo. E com isso tu
+- **40:44.36** definiu linha editorial, tudo. Tudo.
+- **40:46.96** Linha editorial, lançamento, oferta,
+- **40:48.44** tudo. Então, na verdade é muito mais
+- **40:49.72** fácil, bicho. É. É, parece bem mais
+- **40:52.68** Davi, eu preciso de saber produzir
+- **40:54.64** conteúdo sobre 10 temas diferentes, 100
+- **40:56.92** temas diferentes, como saber o que
+- **40:58.60** falar, como assim como saber o que
+- **40:59.80** falar? Qual que é teu discurso?
+- **41:02.08** Tal. Tal. Beleza. Essa então essa é a
+- **41:04.64** crença central que você tem que enfiar
+- **41:06.00** na cabeça da sua audiência. Se a sua
+- **41:07.72** audiência entender isso, ela compra.
+- **41:09.36** Compra. Então, o que que você tem que
+- **41:10.76** fazer? gerar audiência qualificada,
+- **41:13.52** engajar ela e fazer ela se tornar parte
+- **41:15.72** de uma tribo para ela ficar ali. Então
+- **41:17.44** é, chama atenção, gera audiência, retém
+- **41:20.32** a atenção. A forma mais fácil de reter
+- **41:22.52** atenção é criando comunidade, porque as
+- **41:24.48** pessoas vão ficando ali e quando essa
+- **41:27.36** comunidade tá ali te assistindo, o que
+- **41:28.96** que você faz? Implanta a crença certa.
+- **41:31.12** Só, só que aí tem dois problemas, vamos
+- **41:33.00** dizer assim. Um, a pessoa não pode ter
+- **41:35.32** mais do que uma crença central. Tipo,
+- **41:37.24** ela não pode querer meio que vender duas
+- **41:39.76** coisas, ter dois movimentos assim de
+- **41:42.32** certa forma. Po, o ideal é que ela tenha
+- **41:43.72** uma única crença ela é o líder de uma
+- **41:45.92** mensagem só. Só e a segunda coisa é como
+- **41:49.60** essa mensagem pode ser única. Tipo, como
+- **41:52.32** um psicólogo, um advogado e tal, ele
+- **41:55.36** pode encontrar a mensagem dele. Boa. Tem
+- **41:58.68** um exercício para isso. Você conhece o
+- **42:00.80** ikai? Conheço. Então é tipo o ikai. Tá.
+- **42:04.28** Expliquea o que que é ikigai. e que
+- **42:05.80** ganha aquela [ __ ] com aquele monte de
+- **42:07.04** bolinha japonesa que o meio, vamos lá, é
+- **42:09.08** o jeito mais idiota de explicar, a
+- **42:10.88** verdade mora na interseção entre as
+- **42:12.52** coisas sempre. Então, como é que eu sei
+- **42:14.48** a verdade? Imagina que o Gabriel que tá
+- **42:16.32** ali no na house desceu ali e matou o
+- **42:18.60** vizinho, tá? Perfeito.
+- **42:21.56** Tu vai contar uma história, o Gabriel
+- **42:23.76** vai contar outra. E a mulher do vizinho
+- **42:25.72** que viu o assassinato pela janela vai
+- **42:27.28** contar uma terceira história. Qual é a
+- **42:28.60** verdade? A interseção entre as três
+- **42:30.68** histórias. Então, o que que é uma
+- **42:32.12** interseção? É o meio entre duas ideias.
+- **42:36.04** Ikai é uma ferramenta japonesa de
+- **42:38.68** encontrar o propósito a partir de
+- **42:40.40** interseções. Então você encontra a
+- **42:42.48** interseção entre a sua paixão, sua
+- **42:44.56** vocação, seu trabalho que te dá dinheiro
+- **42:47.20** e aquilo que dá no meio ao seu
+- **42:49.76** propósito. A estratégia para encontrar o
+- **42:52.64** seu discurso é parecida com Ikigai, só
+- **42:55.56** que em vez de oito, eu acho que são os
+- **42:57.24** círculos do ikigai, eu não lembro
+- **42:58.60** quantos são, você tem três só. Uhum. Tá.
+- **43:01.80** Tá. O círculo da causa, o círculo da
+- **43:04.88** luta e o círculo do legado.
+- **43:07.76** Causa é o porquê, tá? Luta é o problema,
+- **43:11.68** legado é o propósito. Mas quando eu falo
+- **43:13.72** propósito, não é essa coisa filosófica,
+- **43:15.36** ai qual o meu propósito de vida, não. É
+- **43:17.44** bem bem bem tangível. Qual é a sua
+- **43:19.68** finalidade? Qual a finalidade do seu
+- **43:21.92** negócio? Qual a finalidade? Vamos trazer
+- **43:24.40** um exemplo. Tipo psicólogo, se vári
+- **43:26.48** psicólogo, sei lá. Esse psicólogo, ele
+- **43:28.52** tem alguma especialidade específica?
+- **43:30.44** Vamos botar que é, sei lá, de eh
+- **43:34.40** controle emocional, uma coisa
+- **43:36.60** inteligência emocional. Isso ele
+- **43:38.40** primeiro vai ter que mapear uma causa.
+- **43:40.48** Que que é causa? É o motivo de
+- **43:42.12** existência. Então, qual é o a raiz de
+- **43:44.52** existência desse negócio? Ele vai dizer:
+- **43:46.92** "Ah, diminuir o sofrimento raiz de
+- **43:48.52** existência, diminuir o sofrimento das
+- **43:50.72** pessoas". Então, eu existo para diminuir
+- **43:53.40** o sofrimento das pessoas. Luta contra o
+- **43:56.16** que? que a gente luta contra a cultura
+- **43:58.48** da ansiedade e eu vi isso em redes
+- **44:00.52** sociais, sei lá, e legado que é o
+- **44:03.92** propósito, onde nós chegaremos juntos.
+- **44:06.84** Ah, nós vamos diminuir a estatística de
+- **44:08.96** ansiedade e depressão do Brasil, [ __ ]
+- **44:11.44** do [ __ ] A interseção entre as três
+- **44:14.00** coisas é o discurso. Então, eu junto as
+- **44:15.52** três coisas e vira. Cara, eu eu tô aqui
+- **44:18.00** para acabar com o sofrimento, combater a
+- **44:20.12** cultura da ansiedade e das redes sociais
+- **44:22.60** e diminuir concretamente a estatística
+- **44:27.00** de depressão e ansiedade no Brasil.
+- **44:28.84** Pronto, ninguém consegue copiar esse
+- **44:30.72** cara. Então, a única coisa que ele tem
+- **44:32.24** que enfiar na cabeça das pessoas é a
+- **44:35.20** mensagem dele. Não é normal ser
+- **44:37.08** ansioso. É uma única crença. E aí ele
+- **44:40.92** não precisa produzir conteúdo de sobre
+- **44:42.96** várias coisas. Ele só precisa convencer
+- **44:45.20** as pessoas dessa ideia. Ah, Davi, mas
+- **44:47.36** como é que eu vou produzir uma linha
+- **44:48.28** editorial com, [ __ ] 10.000, 20
+- **44:50.32** conteúdos? São vários ganchos e assuntos
+- **44:52.52** diferentes e chamadas diferentes que no
+- **44:55.00** final chegam na mesma conclusão. Não é
+- **44:57.76** normal ser ansioso. Se o cara entende,
+- **45:00.08** não é normal ser ansioso, [ __ ] pode
+- **45:01.72** crer. E quantas situações de ansiedade
+- **45:04.36** tem? Eu vivo um monte de situação de
+- **45:07.28** ansiedade na minha vida, mas elas não
+- **45:09.48** são normais. Eu poderia não ter elas.
+- **45:11.88** Como é que eu faço? Arrasta para cima,
+- **45:13.68** acabou, tu vende. Esse é o conteúdo
+- **45:16.12** orientado à venda. é o conteúdo
+- **45:17.64** orientado à conversão, chama conteúdo de
+- **45:21.52** doutrinação, percebe? E normalmente esse
+- **45:24.20** essa mensagem, esse discurso tem que
+- **45:26.48** sair do próprio líder e por isso que ele
+- **45:28.64** se torna líder de um movimento, porque
+- **45:30.68** agora essa história de ansiedade tem
+- **45:33.68** cura e nós vamos diminuir a estatística
+- **45:36.32** de ansiedade no Brasil vira uma causa e
+- **45:39.16** essa tribo que é essa comunidade
+- **45:40.76** engajada começa a abraçar essa causa e
+- **45:44.12** viver por isso também. Então, a
+- **45:45.88** identidade doente individual é sublimada
+- **45:48.16** em uma identidade coletiva e as pessoas
+- **45:49.84** sentem que fazem parte daquilo, que
+- **45:51.84** aquilo é o motivo da vida delas em algum
+- **45:54.16** nível. E por elas sentirem que aquilo é
+- **45:55.96** o motivo da vida delas em algum nível,
+- **45:57.68** elas compram não só uma vez, elas
+- **45:59.48** compram várias vezes todos os produtos
+- **46:01.28** desse especialista. tudo que ele vender
+- **46:03.16** sempre pelo preço que for, porque agora
+- **46:05.72** a mensagem é dele, ele concorda com essa
+- **46:09.64** mensagem, tem a ver com ele, tem a ver
+- **46:11.40** com a história dele, não é só uma
+- **46:12.80** mentoria de inteligência emocional.
+- **46:16.28** E aí isso tudo faz parte dessa da
+- **46:19.52** criação de movimento. Exato. Um dos
+- **46:21.36** aspectos da criação de movimento é a
+- **46:23.04** doutrinação. Você tem nove aspectos
+- **46:25.52** principais, né? Então, o primeiro é a
+- **46:27.32** personalidade do líder, que tem que ser
+- **46:28.84** mapeada. Depois da personalidade do
+- **46:30.76** líder, a gente mapeia o discurso,
+- **46:32.64** entende qual o discurso desse líder.
+- **46:34.64** Mapeando o discurso, a gente definiu
+- **46:36.12** essa crença central. E aí nós vamos
+- **46:38.04** desdobrar em outros pilares do
+- **46:39.88** movimento. O grande ideal, que é o
+- **46:41.60** slogan do movimento, nós vamos definir o
+- **46:43.60** inimigo em comum, né, no qual nós vamos
+- **46:45.80** botar a culpa, né, das dores da
+- **46:47.88** comunidade. Então você tá ansioso não
+- **46:49.60** porque você nasceu assim, mas porque
+- **46:51.52** existe uma indústria das redes sociais
+- **46:54.36** que quer que você fique viciado no seu
+- **46:56.20** celular. Um exemplo, beleza? Isso é um
+- **46:58.32** inimigo incomum. E existe mesmo. E
+- **46:59.92** existe mesmo. Isso é verdade, né?
+- **47:01.92** Inclusive, tanto a rede social quanto o
+- **47:04.96** craque são os únicos mercados que chamam
+- **47:07.20** seus clientes de usuários,
+- **47:09.00** né? Aí você escolhe se é traficante ou
+- **47:11.40** se é usuário. Eu prefiro ser traficante.
+- **47:13.28** É melhor ser usuário, né? Com certeza
+- **47:15.80** absoluta. Inclusive os maiores
+- **47:17.60** traficantes são os que menos usam droga,
+- **47:19.48** né? Fica a dica. E aí a grande coisa é,
+- **47:22.16** beleza? Aí, então, eu defini grande
+- **47:23.44** ideal, personalidade do líder, discurso
+- **47:25.84** inimigo. E aí eu vou definir agora os
+- **47:27.96** aspectos da tribo. A tribo tem três
+- **47:30.12** aspectos que tem que dominar
+- **47:31.80** obrigatoriamente os três espaços do ser
+- **47:34.60** humano. Porque se eu sou capaz de domar
+- **47:37.04** sobre os três territórios humanos, eu
+- **47:39.84** tenho a vida dessas pessoas, o cartão de
+- **47:42.16** crédito delas e tudo que eu quiser desse
+- **47:43.92** cliente para eu de fato poder servir ele
+- **47:45.64** melhor, ajudar ele melhor e botar muito
+- **47:47.96** mais dinheiro no bolso. Quais são esses
+- **47:49.80** três aspectos? Território mental,
+- **47:52.52** território comportamental e o território
+- **47:54.40** moral. Que que é o território mental? É
+- **47:56.44** o que eu penso. Que que é o território
+- **47:58.32** comportamental? É como eu ajo. E que
+- **48:00.44** território moral é a minha noção de
+- **48:02.12** certo e errado do que eu concordo e do
+- **48:04.20** que eu discordo. Tu tem que estar
+- **48:05.48** presente nessas instâncias, nesses
+- **48:07.20** nessas nesses três territórios. Você tem
+- **48:08.76** que dominar sobre esses três territórios
+- **48:10.44** da sua audiência. Sua audiência tem que
+- **48:12.16** pensar como você pensa, agir como você
+- **48:14.20** age. Você faz isso através do lifestyle
+- **48:17.92** e acreditar no que você acredita. E aí
+- **48:21.08** você faz isso através das opiniões. As
+- **48:23.00** opiniões para uma pessoa de
+- **48:24.28** personalidade, né, para uma para uma
+- **48:25.72** para um expert, são tão valiosas quanto
+- **48:29.28** a capa é para um livro ou tão valiosas
+- **48:31.72** quanto slogans são para uma marca,
+- **48:33.40** quanto a identidade visual é para uma
+- **48:35.16** marca. as opiniões do fundador da marca,
+- **48:37.60** as opiniões da cara do negócio são tão
+- **48:40.16** importantes quanto, cara. E para quem
+- **48:42.88** quer, sei lá, começar a entender tudo
+- **48:45.52** isso eh de alguma forma ou sei lá, se
+- **48:48.72** conectar com esse mundo e tá buscando
+- **48:51.56** isso agora, já entende um pouco de
+- **48:53.20** digital, assim, tem algum eh lugar para
+- **48:57.20** beber dessa fonte? Cara, quem quem for
+- **49:00.08** do sul vai ter o evento, né? Quem for do
+- **49:03.72** tu vai palestrar? Como é que é? Eu tô
+- **49:05.40** tímido. Eu tô tímido, cara. Tímido,
+- **49:07.32** cara. Cara, vai ser a primeira vez que
+- **49:09.84** eu vou palestrar para 1000 pessoas,
+- **49:11.84** velho. 1000 pessoas. Vai ser demais,
+- **49:14.88** cara. Tem ingresso ainda. A gente tá
+- **49:16.92** quase dando soldout. Estamos nos no
+- **49:18.88** último lote, talvez. Pô, tu podia fazer
+- **49:20.64** um um uma condiçãozinha especial pr pra
+- **49:23.48** galera do Sangroselliia, pô. Condição
+- **49:25.88** especial pra galera do Sangrosellia.
+- **49:27.60** Cara, é interessante. Eu tô trabalhando
+- **49:28.96** a minha escassez, né, de não pedir muito
+- **49:30.76** desconto, mas, [ __ ] eu acho que a
+- **49:32.08** galera que que acompanha aqui, cara,
+- **49:34.08** pode fazer sentido. Eu eu teria que ver
+- **49:35.88** com o meu pessoal, cara, na real, ó,
+- **49:38.32** como é que vai ser o evento, tá? Vai vai
+- **49:39.80** ser basicamente o seguinte, vão ser dois
+- **49:41.00** dias de imersão, onde nesses dois dias
+- **49:43.12** de imersão a gente vai te ensinar a
+- **49:45.84** atrair a audiência qualificada,
+- **49:47.56** transformar essa audiência numa
+- **49:49.00** comunidade engajada, doutrinar essa
+- **49:51.04** comunidade engajada e converter ela para
+- **49:52.72** transformar em dinheiro. Simples assim.
+- **49:54.76** Minha promessa é simples e direta. Você
+- **49:56.64** vai triplicar o seu faturamento nos
+- **49:58.68** próximos 90 dias, construindo audiência,
+- **50:02.28** transformando em uma comunidade engajada
+- **50:04.52** e convertendo seguidores em clientes.
+- **50:07.64** Tanto se você tá começando agora no
+- **50:09.36** digital, quanto você já tá no mercado e
+- **50:11.76** quer dominar ferramentas de criação de
+- **50:13.60** movimento, comunidade e audiência para
+- **50:15.92** potencializar o teu negócio. Cara,
+- **50:18.92** condição especial. Vamos lá. Que que eu
+- **50:21.76** posso fazer que meu financeiro não vai
+- **50:23.24** encher meu saco? É, é que assim, ó, já
+- **50:25.80** tá quase dando soldout o evento. A gente
+- **50:27.92** tá com, [ __ ] sei lá, 80% do evento
+- **50:31.08** lotado. Já tá no lote 6 já. O ingresso
+- **50:34.04** no lote 6 agora tá R$
+- **50:37.60** 647. Beleza? R$ 647. Eu vou fazer o
+- **50:40.64** seguinte, tá? Nós vamos criar um cupom.
+- **50:43.80** Fechou? Aí pode colocar aí na tela
+- **50:45.68** depois, Gabriel. Quando eu falar aqui,
+- **50:47.04** pode colocar aqui na tela e eu vou
+- **50:49.00** colocar aí. Você bota na descrição lá
+- **50:50.64** depois. Cupom fermento. Cupom fermento.
+- **50:52.76** Pode ser cupom fermento. Esse ingresso
+- **50:54.92** que seria R$
+- **50:57.72** 647 vai ser só R$ 297. Pô, tá justo, meu
+- **51:01.52** Deus. Tá bom demais. Tá maluco. Tá bom.
+- **51:03.40** R$ 297. Não, se eu não tá maluco pelo
+- **51:06.24** ingresso para você tá comigo no palco te
+- **51:09.36** ensinando tudo isso que eu falei
+- **51:10.52** detalhadamente, esse podcast, pô, né? Um
+- **51:12.68** podcast não dá para eu ensinar o que eu
+- **51:14.20** ensinaria em dois dias de imersão. E
+- **51:16.16** olha, não é um um evento fermento que
+- **51:18.52** ele é um evento teórico. A maior parte
+- **51:20.84** dos eventos presenciais tem um problema
+- **51:22.40** que é o quê? Chega lá, aí eu boto um
+- **51:24.16** monte de palestrante que conta a
+- **51:25.28** história triste dele que ele passava
+- **51:26.60** fome e ficou milionário. Aí um monte
+- **51:28.40** fala de assunto, cada um fala de um
+- **51:29.88** assunto nada a ver diferente, um monte
+- **51:32.32** de discurso motivacional, o cara sai de
+- **51:34.56** lá cheio de insite solto e não aplica
+- **51:36.20** [ __ ] nenhuma. O grande diferencial
+- **51:37.80** desse evento é que é prática, mano. Todo
+- **51:39.72** o conteúdo foi milimetricamente
+- **51:41.44** desenhado pro cara ter resultado e
+- **51:43.12** triplicar o faturamento em 90 dias. Eu
+- **51:45.24** vou estar no palco com você. Fermento
+- **51:47.56** vai estar no palco. Você vai falar do
+- **51:48.60** que lá, meu irmão? Cara, eu vou trazer
+- **51:50.12** uma perspectiva sobre comportamento
+- **51:52.52** humano e como que o conhecimento e o
+- **51:55.24** ambiente influenciam no compo no
+- **51:58.32** comportamento e na construção do que é a
+- **52:00.40** tua própria vida. Então vai estar
+- **52:01.88** completamente conectado. Completamente
+- **52:03.60** conectado. Todos vão estar completamente
+- **52:05.20** conectados. E além do fermento, nós
+- **52:07.16** teremos André de Aman, do Sexy Canvas,
+- **52:09.64** que já veio aqui no podcast, já tá Hann
+- **52:11.96** Franklin, tá ali, ó, na clavícul, tá
+- **52:13.56** aqui, ó, sexy canvas. Então, teremos
+- **52:16.00** André de Aman do Sexy Canvas no palco,
+- **52:18.64** teremos Hannah Franklin no palco que vai
+- **52:20.76** vir aqui no podcast, inclusive, mano, eu
+- **52:22.36** tô empolgado para conhecê-la, cara,
+- **52:23.72** porque eu acho ela acho ela [ __ ] velho.
+- **52:26.36** Gente boníssima. Hana, teremos também no
+- **52:29.12** palco, cara, Adam Pessan que também viu
+- **52:31.68** aqui, [ __ ] vai juntar os Power Rangers
+- **52:33.60** do Sangroselli os Vingadores. Alan
+- **52:35.56** Nicolas que também já veio aqui. Isso.
+- **52:38.24** Gim Dornelas, que talvez provavelmente
+- **52:39.84** também virá aqui em algum momento.
+- **52:41.52** Teremos Gabriel Breyer. [ __ ] meu
+- **52:44.64** irmão. Anderson Luiz. Então assim,
+- **52:46.24** bicho. E aqui sabe uma que tu tem que
+- **52:48.20** entrevistar aqui? Hã? Já tá marcado, tá?
+- **52:51.04** Eu vou marcar para tu. [ __ ] [ __ ]
+- **52:53.28** É. Milena Xavier, não conheço. Ela vai
+- **52:55.72** palestrar no evento, tu vai conhecer. É
+- **52:57.96** a G Forbs under Tury, a gênia
+- **53:01.12** motherfucker. Mano, ela é doente, velho.
+- **53:04.00** Ela tem, tipo assim, 16 anos de idade.
+- **53:05.72** Então pode marcar. Já anota aí o Gabriel
+- **53:07.24** pra gente marcar. 16 anos de idade ela
+- **53:09.12** foi indicada ao Nobel
+- **53:11.80** estudantil Forbes Underty porque criou
+- **53:14.28** uma olimpíada multolou um que de
+- **53:18.32** diagnóstico de autismo, mano. Meu Deus.
+- **53:20.56** Com 16 anos. Com 16 anos. Ela criou umak
+- **53:22.88** faz diagnóstico de de autismo. Pô, tá
+- **53:25.32** maluco, muito doido. Tá, ela vai tá lá,
+- **53:27.88** vai tá lá no palco, [ __ ] velho,
+- **53:29.40** falando sobre inovação e a Creators
+- **53:31.72** Economy. Lá no dia já vai dar para
+- **53:33.56** trocar uma ideia, pô. E inclusive,
+- **53:36.40** inclusive tu nem lembrava mais, eu acho.
+- **53:38.64** Mas nós estaremos lá. É, o Sem Groselli
+- **53:41.28** podcast a gente vai cobrir, vai se vai
+- **53:43.28** fazer a cobertura
+- **53:45.00** jornalística oficial do Ether Summit.
+- **53:47.36** Vai tá rolando o podcast transmitido
+- **53:48.80** para todo mundo que não for no evento,
+- **53:50.72** vai estar transmitindo sem grosell com
+- **53:52.28** os palestrantes. Mas eu te indico, se
+- **53:54.72** você é de Floripa, é da região sul, vai
+- **53:57.28** serem, eu nem falei essa [ __ ] né? Vai
+- **53:58.88** ser em Florianópolis nos dias 7 e 8 de
+- **54:02.64** dezembro, beleza? Dia 7 e 8 de dezembro
+- **54:05.64** em Florianópolis vai rolar essa imersão
+- **54:07.16** de dois dias. E se eu fosse você, eu
+- **54:09.12** clicava no link aqui, eu li o Qode, tá?
+- **54:11.92** que vai te jogar direto na página e
+- **54:13.68** usava lá no checkout o cupom fermento
+- **54:16.24** para comprar o ingresso de R$
+- **54:18.36** 697 por apenas R$ 297. Então você tem aí
+- **54:23.00** R$ 400 de desconto para est aqui na Ilha
+- **54:25.44** da Magia junto com a gente nessa cidade
+- **54:28.48** maravilhosa. Vai ser um evento que vai
+- **54:30.40** transformar completamente o 2025, cara,
+- **54:32.92** de todo mundo que for. Muito networking,
+- **54:35.56** muito conteúdo, muita experiência. Ah,
+- **54:37.64** Davi, não sou de Floripa, não sou do sul
+- **54:39.80** do Brasil. pega um avião, pega um
+- **54:41.68** ônibus, pega uma carroça, pega o que
+- **54:43.64** você quiser e vem. Mano, eu vou dizer,
+- **54:45.28** vale demais a pena, porque nesses
+- **54:48.00** eventos tu não só tem acesso a um
+- **54:51.12** conteúdo absurdo que muitas vezes, tipo,
+- **54:54.16** transforma a tua vida, tu pega um
+- **54:55.52** insight, mas tu conhece pessoas, cara,
+- **54:59.20** porque todo mundo que vai estar nesse
+- **55:00.88** evento tá com a mesma mentalidade.
+- **55:03.52** Então, às vezes, esse, até teve gente já
+- **55:05.96** que eu dei mentoria que era uma pessoa
+- **55:07.52** que tava com dificuldade de se
+- **55:08.56** posicionar no digital e tal e eu falava:
+- **55:10.96** "Cara, compra ingresso para ir num
+- **55:12.64** evento". E um evento assim, a pessoa
+- **55:15.60** consegue encontrar um sócio, consegue
+- **55:17.52** encontrar um parceiro, consegue se Mano,
+- **55:18.92** eu já casei gente. Tu já casou
+- **55:21.80** gente? Porque bate Cris que já veio
+- **55:24.28** aqui, ele conheceu essa saca. Ele tá até
+- **55:26.48** hoje no meu evento. No teu evento.
+- **55:28.68** Então, no meu evento eu já casei gente,
+- **55:30.96** eu já fiz sociedade de gente, eu já fiz
+- **55:33.20** sociedade com gente de evento. Eu fui um
+- **55:35.48** insite paga, tá? Um insite paga. Você
+- **55:37.64** tem uma ideia, você tem um conteúdo e
+- **55:39.40** assim eu combinei com todos os
+- **55:40.92** palestrantes de todos eles pessoalmente
+- **55:43.24** entregarem a prática, tá? Então combino
+- **55:45.68** contigo aqui oficialmente e todos os
+- **55:47.76** outros. Ninguém lá vai ter discursinho
+- **55:49.96** motivacional, minha história triste, eu
+- **55:51.68** passava fome e fiquei milionário e
+- **55:52.96** arrastar para cima para saber como
+- **55:54.24** ninguém quer saber tua história. Ninguém
+- **55:55.44** quer saber tua história. Todo mundo lá
+- **55:56.96** vai te entregar conteúdo prático e eu
+- **55:58.80** vou pessoalmente te ensinar na prática
+- **56:00.40** gerar audiência, transformar audiência
+- **56:02.04** em comunidade, transformar comunidade em
+- **56:03.96** lista e lista em dinheiro para te
+- **56:06.04** aplicar o seu faturamento nos próximos
+- **56:08.40** 90 dias, tá? Então [ __ ] vocês ganharam
+- **56:11.68** um cupom, usa o cupom fermento aí, sejam
+- **56:14.20** felizes. 297 cai para dentro. Tá de
+- **56:16.48** graça, meu Deus. Tá de grátis. Irmão,
+- **56:18.64** eh, tem gente que tem eh medo assim, eh,
+- **56:22.80** eu vejo as pessoas, eu já tive isso, eu
+- **56:25.12** acho que até talvez eu ainda tenha um
+- **56:27.16** pouco, que é medo de verdadeiramente
+- **56:29.60** falar o que pensa, cara, tá? de de botar
+- **56:32.96** para fora, porque sempre tem aquela
+- **56:35.44** parada de, cara, quando eu falo o que eu
+- **56:37.88** penso aqui, eu posso estar perdendo
+- **56:41.08** gente de um outro lado, eu posso gerar
+- **56:44.04** rate, sim. Coisas inóspitas podem
+- **56:46.96** acontecer. Sim, eu preciso falar o que
+- **56:49.92** eu penso para construir um movimento.
+- **56:51.60** Sim.
+- **56:52.68** Inclusive, falar o que você pensa é a
+- **56:54.16** coisa que mais vai colocar dinheiro no
+- **56:55.76** seu bolso no mundo. Você tem que se
+- **56:58.40** fazer uma pergunta, Fermento. Você quer
+- **57:01.00** ser amado ou você quer ser útil?
+- **57:06.36** Eu acho que eu quero ser. Eu não sei o
+- **57:09.16** que eu quero ser. Eu tenho que me fazer
+- **57:10.68** essa pergunta. É uma boa pergunta. É uma
+- **57:12.56** boa pergunta. Imagina o seguinte: eu sou
+- **57:14.92** o especialista em sushi, tá? E eu sou o
+- **57:19.00** melhor sushi da minha cidade. Perfeito,
+- **57:22.24** cara. Eu tenho um sushi muito bom. Eu
+- **57:23.88** fui pro Japão, eu estudei no Japão, eu
+- **57:26.24** morei no Japão, eu casei com a japonesa
+- **57:28.48** e eu sei. Eu sou o cara mais brabo de
+- **57:30.68** sushi de Floripa. Até que um dia chega
+- **57:33.72** um cara e eu falo: "Eu sou o maior
+- **57:35.16** especialista em sushi, sushi
+- **57:37.04** tradicional. Aí no meu sushi não tem
+- **57:39.52** cream cheese, não tem morango, não tem
+- **57:42.36** chocolate, não tem hot. É sushi
+- **57:44.56** tradicional. Eu sou um defensor do sushi
+- **57:46.84** tradicional.
+- **57:48.28** Chega alguém na porta e fala: "Não vou
+- **57:49.92** entrar no seu restaurante". Por quê?
+- **57:52.24** Porque não tem hot. Na semana seguinte
+- **57:54.80** eu começo a
+- **57:56.12** servir aí. Beleza, essa pessoa entrou no
+- **57:58.60** restaurante. Na segunda semana entra no
+- **58:00.64** terceiro e fala: "Não vou no teu
+- **58:02.16** restaurante". Por quê? Porque não tem
+- **58:03.16** cream cheese e eu começo a servir cream
+- **58:05.40** cheese. Na terceira semana o cara fala:
+- **58:07.76** "Não vou." Por quê? Porque eu não gosto
+- **58:09.00** de sushi. Eu queria churrasco. E eu
+- **58:12.52** começo a servir churrasco. Chega um
+- **58:14.80** quarto e fala: "Eu não gosto de
+- **58:16.52** churrasco, eu quero pizza". E eu começo
+- **58:18.28** a servir
+- **58:19.20** pizza. Em dois meses, ninguém lembra de
+- **58:22.28** mim. Eu sou um restaurante completamente
+- **58:23.84** genérico em skin. Eu poderia ter sido o
+- **58:25.76** melhor sushi do mundo, porque eu abri
+- **58:28.52** mão do que eu acredito para agradar.
+- **58:31.40** Caraca, velho. Percebe? Então você tem
+- **58:33.76** que entender quem você quer
+- **58:35.52** agradar. Você quer ser amado pelos seus
+- **58:38.32** ou legalzinho pra maioria? Você quer ser
+- **58:40.68** verdadeiramente útil para as pessoas ou
+- **58:43.12** você quer ser uma pessoa aceitinha,
+- **58:44.56** reconhecidinha e amadinha, mas que tem
+- **58:46.48** que pisar em ovos para falar pra
+- **58:48.16** audiência. Então assim, mano, se alguém
+- **58:51.20** não se conecta verdadeiramente com o que
+- **58:53.00** você fala, fique em paz do teu coração,
+- **58:55.12** mano, porque não era teu cliente ideal.
+- **58:57.64** Teu cliente ideal, ele é compatível
+- **58:59.48** ideologicamente com você. Então, os teus
+- **59:01.76** melhores clientes que vão te dar menos
+- **59:03.32** dor de cabeça são aqueles que concordam
+- **59:06.76** com você e que vem o mundo como você vê.
+- **59:09.12** Esse cara tem uma visão compatível,
+- **59:10.56** então, pô, é fácil. Eu eu já fiz post
+- **59:13.68** que eu perdi, tipo, muitos seguidores e
+- **59:15.92** não era teu cliente ideal. Quem ficou
+- **59:17.80** ficou porque conecta feliz até é, tu tá
+- **59:20.96** limpando a tua audiência, mano. Você tá
+- **59:22.96** limpando a tua audiência. Imagina agora
+- **59:25.20** você é o escravo da audiência, escravo
+- **59:27.12** do cliente, não pode dar mais a sua
+- **59:29.24** opinião, meu irmão, a audiência tá ali
+- **59:31.00** para te assistir. A audiência tá ali
+- **59:32.80** para ver você. A audiência que precisa
+- **59:34.60** de você. Não é tu que precisa da
+- **59:35.84** audiência, [ __ ] Tu já tem o que tu
+- **59:37.96** promete, tu já tem o que tu vende.
+- **59:41.00** Então, se as pessoas querem comprar, é
+- **59:43.08** porque elas precisam. Se elas precisam,
+- **59:45.20** a bola tá com quem? Contigo, [ __ ] Se o
+- **59:47.88** cara não gostar, sai daqui, vai tomar no
+- **59:49.36** seu cu e fica sem. Percebe? Então, eu
+- **59:52.40** desenvolvi uma coisa na minha cabeça que
+- **59:53.72** eu chamo de arrogância positiva. Que que
+- **59:55.88** é arrogância positiva? é ter um drive na
+- **59:58.48** cabeça que é bicho, eu sou o prêmio da
+- **01:00:00.92** situação, eu sou o prêmio. Se o cara me
+- **01:00:03.72** segue no Instagram, eu sou o prêmio. Se
+- **01:00:05.76** o cara compra meu produto, eu sou o
+- **01:00:07.56** prêmio. Ele tá comprando para me ver,
+- **01:00:10.36** ele tá comprando para comprar de mim,
+- **01:00:11.96** porque eu tenho alguma coisa que ele
+- **01:00:14.04** precisa. Então, na minha cabeça, por
+- **01:00:16.16** exemplo, sabia que eu não considero
+- **01:00:17.68** cliente cliente? Tu considera o quê?
+- **01:00:21.32** aluno. Isso foi uma que eu aprendi
+- **01:00:23.20** presencialmente com Marcilo. Eu não tô
+- **01:00:25.76** prestando serviço, eu tô ensinando. E se
+- **01:00:27.96** eu tenho uma função de educar, [ __ ] a
+- **01:00:29.48** sua opinião. Eu sei, e você não sabe.
+- **01:00:31.52** Então, cala a boca sem aprende, [ __ ]
+- **01:00:34.08** Percebe isso? Pô, eu tava lá na
+- **01:00:36.00** faculdade do Itítalo Marcil e ele falou
+- **01:00:37.56** assim: "Porra, falou: "Cara, a gente
+- **01:00:39.16** aqui não tem cliente, a gente tem
+- **01:00:41.36** aluno. Por isso que eu faço questão de
+- **01:00:43.64** deixar o meu negócio principal como
+- **01:00:46.08** educacional, porque eu estou te
+- **01:00:48.00** ensinando uma parada. E mesmo que eu
+- **01:00:50.04** preste um serviço, eu sou, sei lá, um
+- **01:00:51.48** dentista, cara, entende o teu
+- **01:00:55.36** paciente, ele é alguém que não sabe
+- **01:00:57.92** resolver a [ __ ] do dente dele, senão
+- **01:01:00.24** ele não precisaria de você. Então, a
+- **01:01:02.52** autoridade presente ali é você. Uhum. E
+- **01:01:05.24** tem que se posicionar como tal, como
+- **01:01:07.16** tal. dizer o que você pensa, dizer:
+- **01:01:08.96** "Cara, tu é uma [ __ ] escovando dente.
+- **01:01:11.04** Tu escova o dente errado". Não, mas eu
+- **01:01:12.60** escovo certo não, [ __ ] Eu tô vendo
+- **01:01:14.08** que teu dente tá todo amarelo, quebrado,
+- **01:01:16.32** tá com bafo do [ __ ] porque você não
+- **01:01:17.88** escova o dente direito. Não, mas é que
+- **01:01:19.84** eu uso Colgat. Colgat é uma merda. Você
+- **01:01:21.68** deveria usar pasta tal. A minha,
+- **01:01:25.00** a minha é
+- **01:01:26.36** melhor. Ah, não, mas aparece na TV. Não,
+- **01:01:28.64** mas eu discordo que seja bom. Por quê?
+- **01:01:30.84** Porque eu estudei, [ __ ] Então, assim,
+- **01:01:32.28** eu eu tenho uma um framework na minha
+- **01:01:34.04** cabeça que é o seguinte.
+- **01:01:35.84** Isso aqui é para todo mundo que é
+- **01:01:36.96** especialista em algum assunto, tá? Se a
+- **01:01:39.76** pessoa do outro lado não tem
+- **01:01:41.44** conhecimento técnico suficiente, ela não
+- **01:01:43.92** tem direito à
+- **01:01:45.52** opinião.
+- **01:01:47.44** Ponto. Então, quem não sabe não tem
+- **01:01:50.12** direito a opinar, mano. O cara só tem
+- **01:01:51.68** direito a opinar se ele sabe. Imagina,
+- **01:01:54.12** eu perigosamente concordo. Eu eu
+- **01:01:56.36** concordo para [ __ ] Inclusive eu eu
+- **01:01:58.36** acho isso até para outros âmbitos da
+- **01:02:00.32** sociedade, até pô, eleição, tá ligado?
+- **01:02:03.16** Tipo assim, [ __ ] eu eu não eu não
+- **01:02:04.64** acho que tem direito à opinião. Quem não
+- **01:02:06.36** sabe. Então, imagina, você tá aqui na
+- **01:02:08.28** tua casa, pô, você chama a gente, uns
+- **01:02:09.68** amigos, faz um churrasco, aí chama um
+- **01:02:12.28** churrasqueiro brabo, meu irmão. O cara
+- **01:02:14.36** do sul matou o boi na mão, trouxe para
+- **01:02:17.04** cá, tá fazendo uma carne maravilhosa
+- **01:02:18.88** para nós aqui. Eu chego lá e falo: "O
+- **01:02:20.68** ponto tá errado, mas eu não sei fazer
+- **01:02:23.12** carne, eu não sei [ __ ] nenhuma de nada
+- **01:02:25.08** de churrasco. Eu não tenho direito a
+- **01:02:26.60** essa opinião. Então, por que que o cara
+- **01:02:28.32** vai se importar com o que eu acho?" A
+- **01:02:29.68** gente pode ter um exemplo mais extremo,
+- **01:02:31.60** cara. Vamos imaginar que estamos todos
+- **01:02:33.44** nós reunidos e há entre nós um médico e
+- **01:02:37.92** alguém começa a enfartar. É,
+- **01:02:41.40** a gente vai ficar opinando. Eu vou
+- **01:02:43.40** falar: "Não, eu acho que eu ten que
+- **01:02:45.04** achar [ __ ] nenhuma, meu irmão. O cara
+- **01:02:46.92** tá infartando, filha da [ __ ] Faz o que
+- **01:02:48.76** tem que ser feito. Aí o médico é o que
+- **01:02:50.52** sabe. Ele é quem sabe o que que faz com,
+- **01:02:52.72** eu não sei o que fazer com filha da [ __ ]
+- **01:02:54.08** infartando. Faz a menor ideia. O médico
+- **01:02:55.84** sabe. Então ele pode opinar e ele vai
+- **01:02:58.24** dizer: "Não, não, deixa o cara ali". Ou
+- **01:02:59.60** não, não, tem que chamar a ambulância.
+- **01:03:01.08** Mas, mas esse que é o problema, né? As
+- **01:03:02.56** pessoas que têm muito conhecimento, elas
+- **01:03:05.20** não tão se posicionando. Exato. E aí já
+- **01:03:07.64** dizia Martin Luther King, o que me
+- **01:03:09.36** incomoda não é o barulho dos maus, é o
+- **01:03:11.28** silêncio dos bons. Porque que tem tanto
+- **01:03:13.12** concorrente pior que essa galera fazendo
+- **01:03:14.92** tanto dinheiro? Sabe por quê? É um
+- **01:03:16.88** paradoxo, mano. Eh, eu chamo de paradoxo
+- **01:03:19.88** da especialidade. É assim, os melhores
+- **01:03:23.28** tão com medo de ferir a reputação e medo
+- **01:03:25.64** de dar opinião, porque eles acham que
+- **01:03:27.84** eles têm muito a perder. Então, como
+- **01:03:29.52** eles acham que eles têm muito a perder,
+- **01:03:30.92** eles têm medo de expor o que eles sabem,
+- **01:03:32.56** eles têm medo de contar a história, eles
+- **01:03:33.96** têm medo de falar o que eles pensam e,
+- **01:03:35.28** principalmente, tem medo de prometer,
+- **01:03:38.24** enquanto os piores não tem nada a
+- **01:03:40.16** perder. Eles são os filhos, não se
+- **01:03:41.92** importam com o cliente, não estão nem
+- **01:03:43.08** aí. Então eles prometem para [ __ ]
+- **01:03:44.84** fazem opinião para [ __ ] entregam
+- **01:03:46.40** para [ __ ] para [ __ ] aparecem
+- **01:03:48.08** para [ __ ] e ganham mais dinheiro. E
+- **01:03:49.84** [ __ ] E [ __ ] Como é que inverte
+- **01:03:52.36** isso? Os bons precisam assassinar sua
+- **01:03:55.36** reputação. Entender que reputação é uma
+- **01:03:58.32** coisa seletiva. Você nunca vai conseguir
+- **01:04:00.36** agradar todo mundo, senão você vira o
+- **01:04:01.96** sushi que virou churrascaria, pizzaria e
+- **01:04:04.00** farmácia porque tentou agradar todo
+- **01:04:06.08** mundo. Tu não é sushi, [ __ ] Sou. E tu
+- **01:04:08.40** não é sushi tradicional? Sou. Então tu é
+- **01:04:10.16** sushi tradicional, meu irmão. Tu
+- **01:04:13.04** acredita no que você acredita? Você
+- **01:04:14.28** nunca vai abrir mão dos seus valores,
+- **01:04:15.60** das suas opiniões, da sua visão de mundo
+- **01:04:17.24** por ninguém. Se o cliente discorda, ele
+- **01:04:19.48** não é o teu cliente ideal. Não tô
+- **01:04:20.84** falando para você. Não é para você que
+- **01:04:23.16** eu tô falando. Não é com você que eu tô
+- **01:04:24.44** falando. Você não é meu público. Eu
+- **01:04:26.44** prefiro ser amado e aclamado por poucos
+- **01:04:29.48** do que ser maneirinho pra maioria.
+- **01:04:32.16** Porque o maneirinho, mano, é pior do que
+- **01:04:34.16** o ruim. Porque o ruim, pelo menos, tem
+- **01:04:36.28** coragem, porque ele não tem nada a
+- **01:04:37.80** perder. Só que essa galera não é que
+- **01:04:39.72** eles são ruins, eles ficam na fase do
+- **01:04:41.88** maneirinho, ou seja, eles são mais um
+- **01:04:45.20** mais um no mercado. Mas por que que ele
+- **01:04:47.00** é mais um? porque ele não usou o
+- **01:04:48.60** principal ativo que ele tem, que é a
+- **01:04:50.76** história dele, a visão de mundo dele. E
+- **01:04:53.40** essa visão ser compartilhada com a
+- **01:04:55.60** comunidade para formar um movimento. As
+- **01:04:57.60** pessoas compram essa mensagem e essa
+- **01:04:59.48** visão. E por essa visão ser do
+- **01:05:02.28** líder, ela é intransferível, irrefutável
+- **01:05:06.04** e irreplicável. Ninguém consegue ter.
+- **01:05:08.44** Então esse cara vai pro topo da
+- **01:05:09.64** pirâmide, onde a comunicação dele se
+- **01:05:11.36** torna ideológica e agora ninguém mais
+- **01:05:13.84** consegue copiar. ele se diferencia de
+- **01:05:15.44** todos os concorrentes. Mas isso então
+- **01:05:18.32** dele se diferenciar buscando poder de
+- **01:05:20.48** certa forma na própria
+- **01:05:23.76** história vai fazer ele não ter medo da
+- **01:05:26.60** concorrência. Mas mas é algo comum, né?
+- **01:05:28.80** É porque assim, cara, eh, é muito
+- **01:05:31.12** difícil tu encontrar exatamente o teu
+- **01:05:33.28** ponto de quem tu é e tu começar a falar
+- **01:05:37.36** sobre isso. E exatamente são algumas
+- **01:05:38.92** barreiras que a pessoa vai vencendo, né?
+- **01:05:41.76** E às vezes nesse processo ainda acontece
+- **01:05:45.24** uma coisa que que eu acho que tu que tu
+- **01:05:47.04** deva se deparar, que é a pessoa que tá
+- **01:05:50.04** ali no começo, cara, eu tenho um perfil,
+- **01:05:51.80** tá? Eu vou falar sobre isso, eu entendi
+- **01:05:53.32** que eu preciso me posicionar e tal, mas
+- **01:05:55.04** tu olha pro mercado e tu vê pessoas
+- **01:05:56.64** gigantescas, cara. Tu vê pessoa tipo,
+- **01:05:59.72** [ __ ] sei lá, tem o Pablo Marçal, tem o
+- **01:06:02.12** Wesley, não sei o que, 1 milhão de
+- **01:06:03.92** seguidores, cara, como é que eu vou
+- **01:06:05.00** disputar uma fatia do mercado com ele?
+- **01:06:06.48** Como é que eu vou vender para quem já
+- **01:06:07.96** comprou dele? Você não vai.
+- **01:06:10.12** As pessoas pensam assim: "Caramba, tem
+- **01:06:11.80** vários concorrentes no meu nicho, mas
+- **01:06:14.48** você quer uma parada que vai libertar
+- **01:06:16.16** todo mundo que tá aqui ao vivo? A gente
+- **01:06:18.52** vai cometer três assassinatos aqui e com
+- **01:06:21.00** esses três assassinatos, nós vamos
+- **01:06:22.48** libertar todo mundo que tá aqui ao vivo.
+- **01:06:24.88** A gente vai assassinar três pessoas: o
+- **01:06:26.52** nicho, a persona e o posicionamento. São
+- **01:06:29.16** três conceitos esquizofrênicos, idiotas
+- **01:06:31.60** e perda de tempo que vocês podem
+- **01:06:32.88** esquecer, porque só deixam gente muito
+- **01:06:35.52** boa perdendo tempo. Como assim, cara?
+- **01:06:37.92** Vamos lá. Que que é persona? Persona é
+- **01:06:41.12** assim, ó. Eu vou imaginar quem
+- **01:06:44.68** potencialmente é o meu cliente ideal.
+- **01:06:47.12** Uhum. Eu vou dizer: "Não, o meu cliente
+- **01:06:48.48** ideal é Maria e Maria tem 27 anos, tem
+- **01:06:52.24** um cachorro, passeia todo dia no
+- **01:06:54.48** Itacurubi e é mãe de quatro filhos. Da
+- **01:06:58.40** onde eu tirei essa [ __ ] dessa
+- **01:06:59.88** informação? Eu agora inventei uma Maria
+- **01:07:02.04** que não existe e eu vou produzir
+- **01:07:03.72** conteúdo tentando falar com a Maria, mas
+- **01:07:05.64** não era a Maria que eu ia trair. Se eu
+- **01:07:07.88** falasse exatamente o que eu tenho a
+- **01:07:09.96** dizer, se eu entregasse exatamente o meu
+- **01:07:12.04** conteúdo, não era a Maria que eu ia
+- **01:07:13.80** trair. Então a primeira coisa, a persona
+- **01:07:15.44** é você. Porque senão tu tá direcionando,
+- **01:07:20.48** tu tá sendo escravo da tua audiência.
+- **01:07:22.40** Nem isso. Eu tô até sendo
+- **01:07:23.60** esquizofrênico, porque você tá tentando
+- **01:07:25.16** falar para uma pessoa que tu criou na
+- **01:07:27.00** tua cabeça. Sim. tá sendo escravo de
+- **01:07:29.68** algo que nem existe, de uma [ __ ] de uma
+- **01:07:31.08** pessoa que nem existe. Quem é Maria,
+- **01:07:32.24** [ __ ] Onde é que Maria está? Me me
+- **01:07:34.56** conversa com a Maria. Teu cliente não é
+- **01:07:36.76** Maria. Você não sabe se é. Ah, Davi,
+- **01:07:39.28** como é que eu descubro meu cliente? Fala
+- **01:07:40.88** o que tu tem a dizer. Quem tu atrai é
+- **01:07:42.16** teu cliente, acabou. Se tu é autêntico,
+- **01:07:45.00** se você fala exatamente o que você tem a
+- **01:07:46.44** dizer, se você expõe pro mundo
+- **01:07:47.80** exatamente o que você acredita, cara,
+- **01:07:49.96** você vai atrair exatamente as pessoas
+- **01:07:52.20** certas, porque mensagens claras são um
+- **01:07:54.80** íã de pessoas certas. Então, se eu
+- **01:07:57.36** direciono a mensagem certa, eu atraio a
+- **01:07:59.64** pessoa certa. E se eu estou sendo
+- **01:08:01.20** totalmente autêntico com essa mensagem,
+- **01:08:03.08** sem tentar agradar ninguém,
+- **01:08:04.92** automaticamente a eu sei que aquele cara
+- **01:08:06.92** é o meu cliente ideal e eu não fico
+- **01:08:08.76** escravo dele. Então, eu assassino a
+- **01:08:10.36** ideia de persona, entendo que a única
+- **01:08:12.52** persona que existe sou eu. Eu sou minha
+- **01:08:14.72** persona. Então, eu vou produzir meu
+- **01:08:16.76** melhor conteúdo. Eu vou vou fazer o
+- **01:08:18.64** vídeo que eu gostaria de assistir. Eu
+- **01:08:20.24** vou fazer o evento que eu gostaria de
+- **01:08:21.44** ir. Eu vou fazer o produto que eu
+- **01:08:22.68** gostaria de comprar. Isso é parada.
+- **01:08:26.32** Tá ligado? Faz o evento que tu gostaria
+- **01:08:28.68** de ir, mano. Faz o podcast que tu
+- **01:08:30.84** ouviria todo dia. Faz o o res que tu
+- **01:08:33.20** assistiria e falaria que [ __ ] e se tu
+- **01:08:35.48** não tá assistindo e falando que [ __ ] é
+- **01:08:36.92** porque tá ruim. Tu tem que ser o melhor
+- **01:08:38.44** aluno do teu método, mano. Então, tipo
+- **01:08:40.44** assim, tu és a persona, isso é a
+- **01:08:43.56** primeira coisa. Eu sou a persona, eu vou
+- **01:08:45.52** falar o que eu tô aim de falar e eu vou
+- **01:08:47.04** atrair quem eu atraí. Quem eu atrai o
+- **01:08:48.48** meu público, acabou. Segunda coisa que
+- **01:08:50.64** eu gosto de assassinar, nicho. Nicho é
+- **01:08:53.08** outra retardadícia que existe. Você,
+- **01:08:56.16** fermento, Víctor Hartman. Hum. Então, um
+- **01:08:58.76** sujeito com diversas histórias, com
+- **01:09:01.88** diversos conhecimentos, com uma bagagem,
+- **01:09:04.72** com uma cosmovisão, com opiniões e com
+- **01:09:07.64** toda uma complexidade, toda uma beleza
+- **01:09:09.68** que existe dentro do teu ser. Uhum. Tu
+- **01:09:12.08** consegue encachotar essa beleza d nicho?
+- **01:09:15.12** Não, não dá, [ __ ] Porque tu é um ser
+- **01:09:17.00** humano. Não dá para enfiar a a a beleza
+- **01:09:20.04** e a magnitude de um ser existente na
+- **01:09:22.36** Terra dentro de uma caixa. Mas todo
+- **01:09:24.36** mundo fala que precisa. E é por isso que
+- **01:09:26.36** tá todo mundo patinando, [ __ ] Todo
+- **01:09:28.80** mundo fala que precisa. É por isso que
+- **01:09:30.20** ninguém tem resultado de quando alunos
+- **01:09:33.12** desses nicho, quantos desses caras
+- **01:09:35.24** explodiram? Não explode porque fica
+- **01:09:37.00** dentro da caixa. Não dá para encachotar.
+- **01:09:39.28** Então tua persona é você também. Teu
+- **01:09:41.12** nicho é você, meu irmão. Seu nicho é
+- **01:09:43.48** você. Não tem nicho. Sua visão de mundo
+- **01:09:46.08** é seu nicho. Seu discurso é seu nicho.
+- **01:09:48.20** Qualquer assunto, qualquer produto e
+- **01:09:50.04** qualquer ideia que esteja dentro da tua
+- **01:09:51.92** cosmovisão faz parte do seu nicho.
+- **01:09:55.24** Porque tu é o teu nicho. Se faz parte de
+- **01:09:57.00** você, tá no teu nicho. Ah, tem outros
+- **01:09:59.76** concorrentes no meu nicho. Não, porque
+- **01:10:00.88** ninguém consegue ser você. Acabou. Você
+- **01:10:02.80** não tem mais
+- **01:10:03.76** concorrência. Não existe concorrência
+- **01:10:05.72** para quem é o próprio nicho. E a
+- **01:10:07.72** terceira coisa é posicionamento. Não,
+- **01:10:09.60** Davi, agora você foi longe demais. Como
+- **01:10:11.44** assim assassinar o posicionamento?
+- **01:10:14.76** É porque as pessoas compreendem errado o
+- **01:10:16.20** que é posicionamento. Que que é
+- **01:10:17.76** posicionamento? Congruência dos quatro
+- **01:10:20.12** canais. Só quais são os quatro canais?
+- **01:10:22.76** Verbal, não verbal, paraverbal,
+- **01:10:25.32** simbólico. Eu tenho que falar, mostrar o
+- **01:10:28.00** que eu
+- **01:10:29.12** falo, ser o que eu estou falando e
+- **01:10:33.00** simbolicamente representar o que eu tô
+- **01:10:34.64** falando. É só isso. Eu só preciso ser,
+- **01:10:36.48** mano. Só preciso ser. Mas tu não precisa
+- **01:10:38.92** escolher esse posicionamento, não. Tu
+- **01:10:40.80** tem que ser tu,
+- **01:10:42.64** [ __ ] Ser você mesmo intencionalmente
+- **01:10:46.80** e escolher ser você mesmo
+- **01:10:48.52** intencionalmente e escolher que partes
+- **01:10:50.44** de você tu quer mostrar mais ou tu quer
+- **01:10:52.08** mostrar menos. Isso sim. Mas você não,
+- **01:10:54.16** ah, eu tenho que ser então mago, eu
+- **01:10:56.40** tenho que ser então herói. Cara, seria o
+- **01:10:58.80** equivalente a tirar minhas camisas e me
+- **01:11:01.24** botar de terno e falar: "Não, agora eu
+- **01:11:03.12** sou mentor high ticket". É, Fermento,
+- **01:11:04.80** olha, eu acho que para você passar mais
+- **01:11:06.44** autoridade no podcast, eu acho que você
+- **01:11:08.92** deveria fazer os podcasts agora de terno
+- **01:11:12.00** completo, entendeu? Porque eu acho que
+- **01:11:13.32** você vai atrair convidados mais high
+- **01:11:17.04** ticket. De duas uma, tu vai falar: "Tá
+- **01:11:19.12** bom, tá bom, se eu vou atrair com
+- **01:11:20.44** convidado mais ticket, eu vou fazer".
+- **01:11:22.04** Cara, tu tá abrindo mão da tua
+- **01:11:23.32** personalidade para atrair um cliente que
+- **01:11:24.84** nem é o cliente que você quer, porque aí
+- **01:11:27.24** vai o teu cliente ideal conecta contigo
+- **01:11:30.20** do jeito que você é, meu irmão. Tu não
+- **01:11:31.60** precisa fazer força. Então,
+- **01:11:33.16** provavelmente a audiência que viria
+- **01:11:35.04** assistir seria uma merda. Tu acharia um
+- **01:11:37.00** porre. Tu acharia chatos para [ __ ]
+- **01:11:39.12** Tu ainda queria convidar com ninguém
+- **01:11:40.40** porque tu não é um cara que usa terno,
+- **01:11:41.88** entendeu? Então assim, qual meu nicho?
+- **01:11:44.60** Tu. Qual minha persona? Você. E meu
+- **01:11:47.16** posicionamento?
+- **01:11:49.28** Você acabou? Entendeu?
+- **01:11:52.28** Muito simples. Como definir meu nicho?
+- **01:11:53.72** Tu é teu nicho, seja você mesmo. Como
+- **01:11:56.28** definir minha persona? Tu é tua persona,
+- **01:11:58.40** seja você mesmo. Como definir meu
+- **01:12:00.20** posicionamento? Tu é teu posicionamento.
+- **01:12:01.80** Seja você mesmo. Acabou. Aí é impossível
+- **01:12:04.48** você não atrair o cliente ideal, porque
+- **01:12:05.76** não tem ruído de comunicação. Só tem
+- **01:12:07.80** ruído quando você tá tentando ser uma
+- **01:12:09.52** coisa que você não é. Aí fica estranho e
+- **01:12:11.68** aí tem incongruência. Eu tô falando uma
+- **01:12:13.64** coisa, mas o que eu falo, mas o que eu
+- **01:12:14.72** mostro é outra coisa. Meu tom de voz e
+- **01:12:16.76** meu olhar, que é o paraverbal diz outra
+- **01:12:18.60** coisa. E os símbolos que me permeiam
+- **01:12:21.04** dizem outra coisa. Quando meu, eu sou
+- **01:12:23.00** uma pessoa bem posicionada, eu sou bem
+- **01:12:25.20** posicionada quando há uma congruência
+- **01:12:27.92** entre os quatro canais. Ou seja, a mesma
+- **01:12:30.68** coisa que eu falo é o que eu comunico
+- **01:12:32.88** não verbalmente, é o que eu comunico
+- **01:12:34.92** paraverbalmente no tom de voz, no olhar,
+- **01:12:37.28** na postura. E é o que eu comunico
+- **01:12:39.08** simbolicamente nos elementos que me
+- **01:12:41.72** acompanham. Isso é uma pessoa bem
+- **01:12:43.44** posicionada. Uma mal posicionada é
+- **01:12:45.92** quando tem incongruência, ruído entre
+- **01:12:47.84** canais, que é uma pessoa ou hipócrita ou
+- **01:12:49.96** esquizofrênica, né? Porque uma pessoa
+- **01:12:51.80** para falar uma coisa e ser outra, ou ela
+- **01:12:53.84** é babaca ou ela é doente. Nas duas
+- **01:12:56.52** hipóteses, ela não deveria ter
+- **01:12:57.76** audiência. Faz sentido. Vai desconectar.
+- **01:13:00.80** É, cara, doideira isso aí, velho. Acho
+- **01:13:02.84** que eu acho que eu nunca ouvi isso em
+- **01:13:05.48** lugar nenhum. Nunca viu isso, G. Tipo
+- **01:13:07.28** alguém falando isso para assassinar
+- **01:13:09.96** posicionamento nicho. Por que
+- **01:13:11.12** posicionamento, nicho e persona são só
+- **01:13:13.64** as três bases mais sólidas de todo
+- **01:13:16.04** mundo. E eu tô dizendo, esquece as bases
+- **01:13:17.96** mais sólidas de todo mundo. Tudo que
+- **01:13:19.88** você ouviu a sua vida inteira sobre
+- **01:13:21.24** marketing está errado e eu vou te provar
+- **01:13:23.20** nesse podcast.
+- **01:13:25.44** Irmão, eh, muito obrigado por ter vindo
+- **01:13:27.64** aqui. Estamos junto demais. Eh, reforçar
+- **01:13:30.72** o convite aí pra galera, então, para
+- **01:13:32.52** quem quiser. Tá rolando aí. Tá rolando,
+- **01:13:35.16** Gabriel. para quem, pô, para quem tem o
+- **01:13:37.88** desejo de me ver lá palestrando e também
+- **01:13:40.20** de estar entre todos os gigantes aí e ir
+- **01:13:44.20** no evento encontrar com pessoas que
+- **01:13:45.72** estão querendo caminhar nessa mesma
+- **01:13:47.48** direção, isso eu acho que é algo
+- **01:13:49.16** fantástico e adquirir um conhecimento
+- **01:13:51.84** que vai te botar nesse movimento aí,
+- **01:13:53.56** cara, vai mudar o jogo, velho. Vai ser o
+- **01:13:55.00** maior encontro de líderes de movimento
+- **01:13:56.88** do Brasil. Vai ser doideira, meu.
+- **01:13:59.24** Caraca, eu eu vou fazer uma seletiva lá
+- **01:14:01.44** para trazer gente aqui, velho. [ __ ]
+- **01:14:02.96** isso vai ser legal, cara. Porque eu vou
+- **01:14:04.56** conseguir pegar um monte de gente que
+- **01:14:05.84** vai est no evento, que às vezes tem uma
+- **01:14:07.44** visão [ __ ] E poderia vir no Sangrosell.
+- **01:14:09.92** Então, ó, você que tá assistindo aqui,
+- **01:14:11.64** já fica ligado, vai rolar lá no Etter
+- **01:14:14.28** Summit, mas aí eu só vou te deixar fazer
+- **01:14:16.20** com o pessoal do presencial. É, não,
+- **01:14:17.84** isso vai rolar no Etter Summit, vai tá
+- **01:14:20.16** rolando um
+- **01:14:21.36** caçaentos, né, para ver quem tem
+- **01:14:23.64** conteúdo massa, quem tem, né, algo
+- **01:14:25.96** interessante para entregar pro fermento
+- **01:14:27.76** trazer aí, [ __ ] É porque eu vou falar,
+- **01:14:29.44** às vezes a gente passa desejo aqui de de
+- **01:14:33.48** convidado, né? Às vezes a galera
+- **01:14:35.68** reclama: "Ah, vocês repetem muito, não
+- **01:14:37.24** sei o que, cara. São os caras que eu
+- **01:14:38.32** gosto." É porque são três ou quatro cara
+- **01:14:40.40** [ __ ] que eu sei que tem assunto, né?
+- **01:14:41.72** [ __ ] velho. Porque tem uns outros [ __ ]
+- **01:14:43.96** que estão perdido aí pelo Brasil, a
+- **01:14:45.88** gente tem contato e tal, mas tem muita
+- **01:14:47.76** gente ruim, velho. E assim, eu vou falar
+- **01:14:49.20** pr vocês, tá? Eu sou um dos cara [ __ ]
+- **01:14:51.00** que o Sangros explodiu,
+- **01:14:53.44** lembra?
+- **01:14:54.48** É verdade. Eu, Delanogari e alguns
+- **01:14:58.04** outros que vieram aqui no comecinho, que
+- **01:15:00.88** eram os cara [ __ ] que compraram
+- **01:15:02.76** sangrosia quando era tudo mato, né?
+- **01:15:06.48** Quando o manequinho nem tinha roupa,
+- **01:15:08.20** quando o manquinho quando o Mariquinho
+- **01:15:09.80** não tinha roupa, era quatro cabeça numa
+- **01:15:12.44** numa mesa de podcast bebendo para
+- **01:15:15.16** [ __ ] né? A gente foi no
+- **01:15:18.04** Sangroselli no Nascimento e, cara, gerou
+- **01:15:21.20** audiência para [ __ ] Podcast é um
+- **01:15:22.72** caminho muito massa para gerar
+- **01:15:23.96** audiência, ser convidado para podcasts,
+- **01:15:26.20** eventos, podcast, todo ambiente que você
+- **01:15:28.92** encontra com pessoas muda teu jogo.
+- **01:15:30.40** Então, uma promessa eu te faço. Se você
+- **01:15:32.76** pegar aí, usar o cupom fermento e tiver
+- **01:15:36.20** no Ether Summit junto com a gente, essa
+- **01:15:38.20** vai ser a melhor decisão que tu já tomou
+- **01:15:40.40** na tua vida. Fechou? Estamos junto. É
+- **01:15:42.48** nós. Fechou, irmão. Obrigado. Estamos
+- **01:15:44.16** juntos. Muito obrigado. É nós,
+- **01:15:45.68** Fermentão. Valeu.
+<!-- TRANSCRIPT-END -->

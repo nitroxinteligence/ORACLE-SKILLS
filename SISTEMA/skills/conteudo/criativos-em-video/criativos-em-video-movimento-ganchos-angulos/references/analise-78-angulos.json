@@ -1,0 +1,704 @@
+[
+  {
+    "id": "A01",
+    "angle": "Dor / Agitação (PAS)",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "3",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Descrever situação real sem diagnosticar todos os empresários nem agitar consequências imaginárias.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A02",
+    "angle": "Medo / Consequência futura",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "4",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Cenário futuro como possibilidade delimitada; nunca perda certa ou número inventado.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A03",
+    "angle": "Inimigo comum",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "5",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Usar somente a oposição aprovada à dependência constante do dono; não criar vilão humano ou intenção maliciosa.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A04",
+    "angle": "Nós contra eles",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "6",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Pertencimento à visão é aberto; não tratar outros empresários ou colaboradores como grupo inferior.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A05",
+    "angle": "Erro invisível",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "7",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Mostrar erro específico observável e sua correção; não presumir a rotina do espectador.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A06",
+    "angle": "Sintoma → causa raiz",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "8",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Explicar mecanismo e limites; não reduzir todo problema empresarial a uma causa universal.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A07",
+    "angle": "Mito / Crença falsa",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "9",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Questionar crença já definida e sustentar alternativa sem garantir autonomia completa.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A08",
+    "angle": "Dilema",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "10",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Reconhecer alternativas reais e seus limites; evitar falso dilema.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A09",
+    "angle": "Paradoxo",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "11",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Só formular paradoxo quando a relação puder ser sustentada no caso concreto.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A10",
+    "angle": "Contra-intuitivo",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "12",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Contrariar uma expectativa com argumento e condição explícitos, sem contradição falsa.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A11",
+    "angle": "Contraste",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "13",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Comparar cenários equivalentes e distinguir simulação de antes/depois real.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A12",
+    "angle": "Custo oculto",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "14",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Quantificação exige medição autorizada; não usar economia de 60% ou custos inventados.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A13",
+    "angle": "Diagnóstico / Autoidentificação/Principais erros",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "15",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Sinais cotidianos reconhecíveis, sem alegar diagnóstico comprovado do público.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A14",
+    "angle": "Frustração acumulada",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "16",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Tentativas frustradas precisam de relato real; não inventar frustração de Mateus ou clientes.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A15",
+    "angle": "FOMO do problema",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "17",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Sem prova de adoção no grupo, não alegar que todos já usam ou que a pessoa está ficando para trás.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A16",
+    "angle": "Urgência do contexto (news hijack)",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "18",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Depende de notícia verificada e atual; não foi definida nesta preparação.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A17",
+    "angle": "Confissão / Vulnerabilidade",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "19",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "A experiência em primeira pessoa precisa ser declarada e autorizada; origem atual é análise de mercado.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A18",
+    "angle": "Comparação social negativa",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "20",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Exige caso real ou ilustração explícita; não depreciar pessoas por qualificação.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A19",
+    "angle": "Zeitgeist / Crença dominante em colapso",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "21",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Uma tese sobre mercado precisa de evidência; não anunciar colapso inevitável ou pioneirismo presumido.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A20",
+    "angle": "Injustiça",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Problema.html",
+    "source_row": "22",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Não atribuir conspiração ou injustiça a um sistema sem evidência; oposição atual é outra.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A21",
+    "angle": "Novidade",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "3",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Não chamar tecnologia conhecida de descoberta inédita nem reivindicar novidade exclusiva.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A22",
+    "angle": "Mecanismo único",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "4",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Explicar solução real sem inventar mecanismo proprietário, marca ou C.E.O.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A23",
+    "angle": "Contraste (antes / depois)",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "5",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Antes/depois exige execução observada e condições equivalentes ou identificação como exemplo.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A24",
+    "angle": "Comparação de métodos",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "6",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Comparar práticas com critérios úteis e limites; sem concorrente fictício ou superioridade absoluta.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A25",
+    "angle": "Atalho / Economia de tempo",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "7",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Economia de tempo exige evidência e escopo; nenhuma duração de resultado universal foi aprovada.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A26",
+    "angle": "Simplicidade",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "8",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Demonstrar uma ação simples com condições reais; simplicidade não elimina revisão ou custos.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A27",
+    "angle": "Contra-mainstream / Segredo",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "9",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Não inventar segredo ocultado pela indústria ou incentivo de terceiros.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A28",
+    "angle": "Prova científica / Dado",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "10",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Estudo ou dado precisa de fonte primária e pertinência; não transferir alegações do curso para IA.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A29",
+    "angle": "Descoberta acidental",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "11",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Não foi declarada descoberta acidental na origem; depende de história verdadeira adicional.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A30",
+    "angle": "História de transformação (jornada do herói)",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "12",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Jornada real autorizada; nunca fabricar crise fundadora, cliente ou resultado.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A31",
+    "angle": "Empréstimo de autoridade",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "13",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Referência metodológica não é endosso ao produto; evitar autoridade emprestada por associação.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A32",
+    "angle": "Origem improvável",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "14",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Origem precisa ser verdadeira e relevante; não inventar biografia, país ou cultura do método.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A33",
+    "angle": "Sem o sacrifício esperado",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "15",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Nenhum sacrifício é dispensado por promessa genérica; demonstrar exatamente o que muda e o que permanece necessário.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A34",
+    "angle": "Demonstração",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "16",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Depende de tela/processo real escolhido e publicável; uma demonstração prova apenas seu escopo.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A35",
+    "angle": "Futuro projetado (visualização)",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "17",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Visão de futuro identificada como horizonte do movimento, não resultado garantido da Academy.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A36",
+    "angle": "Pequeno ajuste (regra dos 1%)",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "18",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Pequeno ajuste e seu efeito precisam ser observados; não prometer impacto desproporcional por suposição.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A37",
+    "angle": "Permissão",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "19",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Dispensar obrigação específica somente com alternativa e responsabilidade delimitadas; não remover direção humana.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A38",
+    "angle": "Velocidade do resultado",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Solução.html",
+    "source_row": "20",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Tempo de primeira vitória ainda não definido; não prometer velocidade sem demonstração.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A39",
+    "angle": "Prova social",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "3",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Sem depoimentos e números autorizados para o lote, não há prova social utilizável.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A40",
+    "angle": "Autoridade do criador",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "4",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Usar credencial ou experiência realmente confirmada, sem inflar a trajetória.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A41",
+    "angle": "Feature → Benefício",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "5",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Benefícios precisam corresponder a entrega real; módulos planejados não são produto disponível.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A42",
+    "angle": "Bastidores / Como é feito",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "6",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Bastidor deve mostrar prática real e preservar privacidade; cena concreta ainda por escolher.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A43",
+    "angle": "Especificidade",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "7",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Precisão vem de fatos, não números decorativos, prazos inventados ou currículo ainda em preparação.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A44",
+    "angle": "Estudo de caso",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "8",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Caso depende de evidência e autorização; não pedir de novo números de clientes já recusados.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A45",
+    "angle": "Superioridade declarada",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "9",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Não há prova de ser único, primeiro ou melhor; alegação indisponível para este lote.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A46",
+    "angle": "Elevar o produto a algo superior (Transubstanciação)",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "10",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Não renomear curso ou movimento nem criar categoria como decisão aprovada.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A47",
+    "angle": "Tour / O que tem dentro",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "11",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Academy ainda sem aulas gravadas segundo Mateus; não apresentar tour como entrega pronta.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A48",
+    "angle": "Endosso de terceiros",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "12",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Endosso precisa existir e ser autorizado; autores estudados não endossam AI COWORK.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A49",
+    "angle": "Objeção respondida",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "13",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Responder objeção realmente identificada na voz do público; não derrubar objeção inventada.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A50",
+    "angle": "Anti-venda / Desqualificação",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "14",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Filtro deve refletir requisitos reais e linguagem respeitosa; escopo comercial final não fechado.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A51",
+    "angle": "Identidade / Status",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "15",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Pertencimento à causa independe da compra; não vender status ou superioridade pessoal como fato.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A52",
+    "angle": "Efeito manada qualificado",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "16",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Sem grupo e números confirmados, não alegar migração coletiva qualificada.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A53",
+    "angle": "Origem / História do produto",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Produto.html",
+    "source_row": "17",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Origem declarada: análise de mercado; não transformar repertório da agência em cena fundadora.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A54",
+    "angle": "Exclusividade",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "3",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Sem restrição de acesso aprovada, não inventar exclusividade.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A55",
+    "angle": "Escassez",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "4",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Sem limite real verificado, não alegar escassez de curso digital.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A56",
+    "angle": "Urgência / Deadline",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "5",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Sem prazo real aprovado, não criar deadline.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A57",
+    "angle": "Ancoragem",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "6",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Preço histórico não é oferta final; comparar valores somente com bases equivalentes e legítimas.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A58",
+    "angle": "Empilhamento de valor",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "7",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Sem entregas e valores individuais aprovados, não empilhar valor presumido.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A59",
+    "angle": "Bônus como protagonista",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "8",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Bônus não confirmado não pode protagonizar convite.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A60",
+    "angle": "Garantia / Risco invertido",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "9",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Garantia e condições não verificadas; não criar promessa de devolução.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A61",
+    "angle": "Gratuidade / Amostra",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "10",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Amostra precisa existir e estar autorizada; vídeo educativo pode entregar valor sem criar evento.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A62",
+    "angle": "Custo por dia",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "11",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Não calcular custo diário sem preço, período e condições finais confirmados.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A63",
+    "angle": "Comparação de custo",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "12",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Não contrastar preço ainda não confirmado com custo hipotético apresentado como certo.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A64",
+    "angle": "Facilidade de pagamento",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "13",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Parcelamento e formas de pagamento ainda não verificados para uso público.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A65",
+    "angle": "Última chance / Nunca mais",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "14",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Não há encerramento definitivo ou última oportunidade aprovados.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A66",
+    "angle": "Justificativa da oferta (reason why)",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "15",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Motivo de condição especial precisa ser real; não criar desconto de lançamento.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A67",
+    "angle": "Condição / Qualificação",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "16",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Critério de qualificação comercial precisa estar definido; pertencimento à visão permanece aberto.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A68",
+    "angle": "Aumento de preço iminente",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "17",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Nenhum aumento de preço ou data foi aprovado.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A69",
+    "angle": "ROI declarado",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Oferta.html",
+    "source_row": "18",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Retorno requer premissas verificadas, custos completos e rótulo de projeção; não prometido neste lote.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A70",
+    "angle": "Curiosidade / Loop aberto",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Genéricos.html",
+    "source_row": "3",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Curiosidade ligada à tese e à entrega; não ocultar informação essencial nem usar destino inexistente.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A71",
+    "angle": "Pattern interrupt",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Genéricos.html",
+    "source_row": "4",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Ação visual deve ter relação com a mensagem e ser viável, sem absurdo gratuito ou dados falsos.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A72",
+    "angle": "Pergunta direta",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Genéricos.html",
+    "source_row": "5",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Pergunta deve partir de situação reconhecível, sem assumir resposta ou diagnóstico.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A73",
+    "angle": "Dog whistle / Chamada ao avatar / \"Piada interna\"",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Genéricos.html",
+    "source_row": "6",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Usar linguagem reconhecível de empresários iniciantes; vocabulário formal do movimento ainda aberto.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A74",
+    "angle": "UGC / Nativo",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Genéricos.html",
+    "source_row": "7",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Formato nativo não autoriza fingir depoimento espontâneo ou disfarçar uma pessoa paga como cliente real.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A75",
+    "angle": "Polêmica / Opinião impopular",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Genéricos.html",
+    "source_row": "8",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Opinião precisa ser de Mateus e defensável; sem importar o tom ou controvérsias dos autores.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A76",
+    "angle": "Desafio",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Genéricos.html",
+    "source_row": "9",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Teste de baixo esforço precisa de critério e condições; não garantir mudança em prazo inventado.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A77",
+    "angle": "Analogia",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Genéricos.html",
+    "source_row": "10",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Explicar correspondência e limite da comparação; analogia não é prova empírica de resultado.",
+    "approved_for_video": false
+  },
+  {
+    "id": "A78",
+    "angle": "Psicologia Reversa",
+    "source_path": "~/Downloads/Biblioteca de Ângulos de Copy para Anúncios - @renanmsap/Genéricos.html",
+    "source_row": "11",
+    "semantic_scope": "explicação, exemplo e prompt integralmente lidos",
+    "application_original": "Não simular desprezo ou duvidar da capacidade para pressionar compra; requisitos reais e decisão livre.",
+    "approved_for_video": false
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "task": "Três ângulos e anúncio de 30 segundos para curso fictício",
+  "local_retrieval_worked": true,
+  "read_qa_count": 5,
+  "read_treated_and_raw_pairs": 4,
+  "vault_search_status": "parcial-por-tempo-limite",
+  "creative_created": true,
+  "audio_video_reviewed": false,
+  "publication_performed": false,
+  "ui_tested": false,
+  "limitations": [
+    "Uma tarefa local, sem medição de desempenho comercial",
+    "Ranking amplo exigiu expansão pelos índices temáticos",
+    "Excertos curtos não confirmavam todas as atribuições em fontes extensas"
+  ],
+  "changes_after_evaluation": [
+    "Instrução da skill passou a exigir consulta ao intervalo original quando o excerto não sustenta uma atribuição",
+    "Busca global passou a limitar arquivos a 2 MB, coerente com seu processamento anterior",
+    "Consulta normal cobre integralmente o acervo canônico; varredura das demais notas do vault é expansão explícita, com status de cobertura."
+  ],
+  "followup_verification": "Passagem do anúncio em Jbp5wm_SkA4, 8637 a 8705 segundos, recuperada na origem e coerente com o critério de anúncio demonstrativo. Nova busca local retornou Q&A e fichas; busca ampliada permaneceu parcial."
+}

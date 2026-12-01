@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-Jbp5wm_SkA4",
+  "video_id": "Jbp5wm_SkA4",
+  "url": "https://www.youtube.com/watch?v=Jbp5wm_SkA4",
+  "title": "Criando Copies Milionárias Com IA | André CIA - Segredos da Escala #060",
+  "channel": "VTurb",
+  "channel_id": "UCe83vpSONtz8Ex9viQH6nNg",
+  "duration_seconds": 11094,
+  "priority": 1,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20240917",
+  "caption_files": [
+    "Jbp5wm_SkA4.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:34:48Z",
+  "platform": "YouTube",
+  "caption_sha256": "1b0dc9b756cf398174a56c63db642a2ed89ae5a6cf5c3bd96464d728ce8a61dd",
+  "transcript_word_count": 35883,
+  "raw_path": "brutos/fontes/yt-jbp5wm-ska4.md",
+  "treated_path": "tratados/fontes/yt-jbp5wm-ska4.md",
+  "metadata_path": "brutos/metadados/yt-jbp5wm-ska4.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

@@ -1,0 +1,2286 @@
+{
+  "source_category": "https://swipefile.com/category/sales-pages",
+  "selection": "First 100 unique item cards in visible listing order, including the six featured Most Popular cards on page 1.",
+  "captured_at": "2026-09-24T00:50:34.414807+00:00",
+  "count": 100,
+  "items": [
+    {
+      "position": 1,
+      "title": "Anatomy Of A High-Converting Homepage",
+      "url": "https://swipefile.com/anatomy-of-a-high-converting-homepage",
+      "source_links": [],
+      "editorial_text_sha256": "26e168f4f1f52ece559ca64a14860a7efd5537b31bc567879499288ae6595b1e",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2024/12/Anatomy-of-homepage.jpg",
+          "sha256": "e426c45b39cf093105be0ca294b6a06d61dd3e1eddaac9067e3dcbbce2e64343",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 2,
+      "title": "Website Layout That Sells",
+      "url": "https://swipefile.com/website-layout-that-sells",
+      "source_links": [
+        "https://blueprint.now/web?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "9149ff5ca8978411578a99e1a264feeb37e5e7f00889f0bcc835585997a74ba1",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/website-layout-that-sells.webp",
+          "sha256": "2cb225d7719caac0c1ae700292bdaa4fd423032e30a64c57bbba2c8424ac5cff",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 3,
+      "title": "High converting product page",
+      "url": "https://swipefile.com/high-converting-product-page",
+      "source_links": [
+        "https://conversionwise.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "282dbef00af61857693d89b15c0af3daf114d652e7849a834411c40bc3235d49",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/conversion-wise-high-converting-landing-page.jpg",
+          "sha256": "e03017701ca0dcf057029deec8499b8a7c7e6896bf0daed8f09a5a46b1130c1d",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 4,
+      "title": "Landing Page Conversion Tips",
+      "url": "https://swipefile.com/landing-page-conversion-tips",
+      "source_links": [
+        "https://x.com/namyakhann?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "abd3bdd25d6f5cd4ab58c711319cff90d561b3473011405ab0de86fe86e0b117",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/landing-page-conversion-tips.png",
+          "sha256": "61b96d8751f18fbec70b13b109565264e7d1d840d6a8e96fa5b3060f343cc416",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 5,
+      "title": "Sales Page Outline for Courses",
+      "url": "https://swipefile.com/sales-page-outline-for-courses",
+      "source_links": [
+        "https://videofruit.com/blog/online-course-sales-page-template/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "20de853833f6f80507e9dd971364b11976b763e4c634cbc8a5cf2e9daf6bed49",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/online-course-sales-page-tempate.png",
+          "sha256": "9d222615535ef66823064ff719ca3199f89a75d2df0691e015a8c68540bf4edb",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 6,
+      "title": "Sales Page Outline with PAS formula",
+      "url": "https://swipefile.com/sales-page-outline-with-pas-formula",
+      "source_links": [
+        "https://www.group.app/blog/sales-page-template/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "be36771b3e9e4008a76edd26431324382299261ed89ead486ff185ff429a4738",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/sales-page-pas-formula.png",
+          "sha256": "7627e37bec500879bf90329c001511d22e967f19693a2481e35e6e91b1d892b8",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 7,
+      "title": "Five Copy Rules That Boost Conversions",
+      "url": "https://swipefile.com/five-copy-rules-that-boost-conversions",
+      "source_links": [],
+      "editorial_text_sha256": "a25aba8242c0e51515a15c3d4c7a9978258331d446a2bc400b7fd84e368912c4",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/09/five-copy-rules-that-boost-conversions-Q8NVrCSk-0.jpg",
+          "sha256": "49049f0098957da0586a291e1529efd3a52eb1bedea61a83c2b851d887617f28",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/09/five-copy-rules-that-boost-conversions-Q8NVrCSk-1.jpg",
+          "sha256": "f64be85e577c6c7b752cf3a7147ae89b134e4d33aea779ce8227cf2cd4a144ca",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/09/five-copy-rules-that-boost-conversions-Q8NVrCSk-2.jpg",
+          "sha256": "750c0a5fcef5c78e9435ac3668120a97ac15165c73974fc6ed6e5b0de52ec4a5",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/09/five-copy-rules-that-boost-conversions-Q8NVrCSk-3.jpg",
+          "sha256": "d1d1ee3ba6915012f386ed9cdff14f7054320c10555560cff751d94975c51120",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/09/five-copy-rules-that-boost-conversions-Q8NVrCSk-4.jpg",
+          "sha256": "bf849b4b4b1fa3ffc01824284a0bd204e8643b3e5fa48826e74ce65222a333b8",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/09/five-copy-rules-that-boost-conversions-Q8NVrCSk-5.jpg",
+          "sha256": "d30ca23472996395de15c3c76f2d2c1f2956d7cbcda5f68074203f8b8a2eb630",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 8,
+      "title": "OliPop Product Comparisons",
+      "url": "https://swipefile.com/make-fiber-the-star-in-product-comparisons",
+      "source_links": [
+        "https://drinkolipop.com/pages/ditch-the-zero?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "50bc89712e8654aa7dbfd6e7f4b3313a94d14c18702a38776eecf87b2fca1924",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/09/make-fiber-the-star-in-product-comparisons-1789435967728.png",
+          "sha256": "0c15c613cf8eb410049bb99c910fbacbac1d62ae31267d7624dcd32ed8760ddc",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 9,
+      "title": "Ahrefs Evolve Conference Sales Page",
+      "url": "https://swipefile.com/ahrefs-evolve-conference-sales-page",
+      "source_links": [
+        "https://ahrefsevolve.com/?utm_source=swipefile&utm_content=header-evolve-banner"
+      ],
+      "editorial_text_sha256": "5c5e91db52a9794f01c645b7097ba27a3dd31b4177158c15d570adc4e24c7738",
+      "classe_exemplo": "pagina_integral",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/09/ahrefs-evolve-conference-sales-page-1788755171534.png",
+          "sha256": "abbcc1a987f5c3d3c94eb6d0d6a24bd280793946202bf2383334997ce0835890",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 10,
+      "title": "Lenny’s Newsletter “Three Founder Archetypes” Infographic",
+      "url": "https://swipefile.com/lennys-newsletter-three-founder-archetypes-infographic",
+      "source_links": [
+        "https://www.lennysnewsletter.com/p/how-to-make-people-care-about-your?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "4b051a63783968922f5052f4af962e7a2d6ada2956ffe2187c290bff81b08c08",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/08/lennys-newsletter-three-founder-archetypes-infographic-9c5282a0.png",
+          "sha256": "da63cb6c9cdc77ba434794d4d33e4776884d2d2553eba2b079a68b6fcab4640c",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 11,
+      "title": "Codie Sanchez Quote on What Being Rich Really Means",
+      "url": "https://swipefile.com/codie-sanchez-quote-on-what-being-rich-really-means",
+      "source_links": [
+        "https://x.com/Codie_Sanchez/status/2085131512484151606?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "ba890bfadfd129b6dbeb496a64b69f55d98259c4a3840ae271268c77000b22e6",
+      "classe_exemplo": "outro",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/08/codie-sanchez-quote-on-what-being-rich-really-means-4b79eed5.png",
+          "sha256": "f3fbe4f4047034580795d700beaff6df2129df22741694ec33eee92027136d6b",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 12,
+      "title": "Treat Earning Money Like Piano Practice",
+      "url": "https://swipefile.com/treat-earning-money-like-piano-practice",
+      "source_links": [
+        "https://www.instagram.com/p/DbGXL44Fc9o?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "dad324788e0bf1feae4a0113003eac362ed50b22ab29a56a97c1255b09b0fae8",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/07/treat-earning-money-like-piano-practice-8d9eba4b.png",
+          "sha256": "fcbaadf439ccd78cb29757bc8eaef410a38914b1dbf551fd566f03450134cf3c",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 13,
+      "title": "Stop Selling, Start Helping: Close More Deals",
+      "url": "https://swipefile.com/stop-selling-start-helping-close-more-deals",
+      "source_links": [
+        "https://x.com/matt_gray_/status/2070268099534729241?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "a967742598e630b443676e5863fb66ad04c5a82b3f42bf1306f9df38b34184e0",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/07/stop-selling-start-helping-close-more-deals-1783602839834.jpg",
+          "sha256": "ba1fd4b859bd8a304b83cee434c7c6b77859050285b3ef9b3f622f29c357f5ea",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 14,
+      "title": "Swipe These 10 Little-Known Sales Pages",
+      "url": "https://swipefile.com/swipe-these-10-little-known-sales-pages",
+      "source_links": [],
+      "editorial_text_sha256": "da19b80f883faceea7a40c7117351c4fe78fb9cd505f874c2ed46c58f4e11854",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/06/swipe-these-10-little-known-sales-pages-7b3835db.png",
+          "sha256": "cbf6bda4b5181fb69490ab9062280f072fa86080f7d275851b61a8b404364b99",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 15,
+      "title": "Relentless Sales Tactics From Larry Jolton",
+      "url": "https://swipefile.com/relentless-sales-tactics-from-larry-jolton",
+      "source_links": [],
+      "editorial_text_sha256": "5cbc3239f5ac247ef7fa7517c04226c19c1e44fb688efe08b58204ab2f8cd94b",
+      "classe_exemplo": "video",
+      "status_visual": "video_nao_assistido",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/06/relentless-sales-tactics-from-larry-jolton-c4e7c8e3-m0-poster.jpg",
+          "sha256": "ae34d0566a7ccc3d9cd8e2b8ae6c6ea09d2ba441c4b392526ad2911bdf4be20a",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        }
+      ],
+      "media_links": [
+        "https://cdn.swipefile.com/2026/06/relentless-sales-tactics-from-larry-jolton-V5BgGFn--0.mp4"
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Sell More With Real Human Stories",
+      "url": "https://swipefile.com/sell-more-with-real-human-stories",
+      "source_links": [],
+      "editorial_text_sha256": "de37559b31f856a40514a0193c2c4e88e4b26d897e4c311ef0cee8494e4753ae",
+      "classe_exemplo": "video",
+      "status_visual": "video_nao_assistido",
+      "images": [],
+      "media_links": [
+        "https://www.youtube.com/embed/46wjUrWdVWM"
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Charge For Brand Systems, Not Logos",
+      "url": "https://swipefile.com/charge-for-brand-systems-not-logos",
+      "source_links": [],
+      "editorial_text_sha256": "2796cb3b4ea99b07cc51e8c72a9be9d77e65eb7737b057b35b32e608658c805f",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "sem_imagem",
+      "images": [],
+      "media_links": []
+    },
+    {
+      "position": 18,
+      "title": "Sam Parr: Sell Before You Validate Your Idea",
+      "url": "https://swipefile.com/sam-parr-sell-before-you-validate-your-idea",
+      "source_links": [],
+      "editorial_text_sha256": "8937de97b821e7e0e4cf8453dc30958035d8b17e5a4156963ef5674efa2f5e5a",
+      "classe_exemplo": "video",
+      "status_visual": "video_nao_assistido",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/04/sell-before-you-validate-your-idea-02c10b72-m0-poster.jpg",
+          "sha256": "1fa50eadc6c06f78bc99720513917f84683999d5d6570bf0cb2da6e7fc3e2720",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        }
+      ],
+      "media_links": [
+        "https://cdn.swipefile.com/2026/04/sell-before-you-validate-your-idea-I9if9aWr-0.mp4"
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Ditch Mini-Me Hires and Build a Specialist Sales Machine",
+      "url": "https://swipefile.com/ditch-mini-me-hires-and-build-a-specialist-sales-machine",
+      "source_links": [],
+      "editorial_text_sha256": "fbe01170148b570e50af01aa3a585fda875f4f4f226b119a10cbe1c57f459187",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/03/ditch-mini-me-hires-and-build-a-specialist-sales-machine-cdwKifjb-0.jpg",
+          "sha256": "78ea6d9d650b56f4a169b5be4a01d3990d147415a331df3d052692ff4df6d8fb",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 20,
+      "title": "Sell Books Without Constant Promotion",
+      "url": "https://swipefile.com/sell-books-without-constant-promotion",
+      "source_links": [],
+      "editorial_text_sha256": "1f75e6f20c1ebde54e434dc6256fc279adabc260c12d1692135d6c6ce0ae5543",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/03/g6svwjuxiaaixvr-1773249698741.jpg",
+          "sha256": "4dc2fc6ce4b0787032f9e83eb6b124d66ad41310f16522d1d221175a49cceaaa",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 21,
+      "title": "Email Funnels That Grow Creators On Autopilot",
+      "url": "https://swipefile.com/email-funnels-that-grow-creators-on-autopilot",
+      "source_links": [
+        "https://swipefile.com/kit?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "f1fd2f3e4e48c577eded72e3778dc507db92b208c5631ce63564b356be1544c5",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/02/kit-automation-page-1771302465768.png",
+          "sha256": "d2f53099124fc196d103b42b9972dcd23833bcd7d941c594b4accc28d2e5fa5e",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/02/gen-1771302495364-0.png",
+          "sha256": "42bc0df2202a44879aec83d4ba6e5dead64517aa15b965e0b5314ab39675e01e",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/02/gen-1771302507644-1.png",
+          "sha256": "8ad2b4164bfaa3dfe6aa884978beefddfaba16664664e86ae1268b177d903468",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/02/gen-1771302519975-2.png",
+          "sha256": "8d91d643e01ee108e26e9cd82a956d194e31b76dcd0f9aceddc3aed39c111c9b",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/02/gen-1771302536584-4.png",
+          "sha256": "541ef2440fd8bc20acab2ea3bf730834162267c03866399b182a8725c98747dd",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/02/gen-1771302546461-5.png",
+          "sha256": "7d91535dde0cdec9858099ea6717f1306514042f32010b5c9d932a0afbecff81",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 22,
+      "title": "Copy the 3-Tier Pricing Skeleton",
+      "url": "https://swipefile.com/copy-the-3-tier-pricing-skeleton",
+      "source_links": [
+        "https://swipefile.com/ahrefs?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "b121a4fd8065462555fadd1985fa9f91aa186ba73a5a8110aa760d8909ef832b",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/02/unnamed-1770148614179.png",
+          "sha256": "711cd453c077874db4b20b8fbff840839beea1bc4ba9176ded1a530f9e28fcfa",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/02/gen-1770148626014-0.png",
+          "sha256": "129fb8f85bbf2907ee802c8b901ada91fb631506f0c6063438dea9b554e76536",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/02/gen-1770148640812-1.png",
+          "sha256": "11697665c1f490c7a41cbcdb7d6afe60f089377f6a0f87197934866db71f328d",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/02/gen-1770148650810-2.png",
+          "sha256": "0f7acaf6455cdf7944901fd2b4200851fc02e0a699ed86a40b8c24e5288b33cc",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/02/gen-1770148663954-3.png",
+          "sha256": "94fd235337e0422d6e22e01157197aaa3d0ae8b7257fc1ab21731d1339eafbe6",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/02/gen-1770148672805-4.png",
+          "sha256": "2a4d8ae290d3b1bf88e232ac32372c1bdfe1189a1aa5684e4e5fdc305c881476",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/02/gen-1770148683857-5.png",
+          "sha256": "8be0ed870ec90b2b1cb2d14e5a0f68329392dc7d8c8c030690496ddc37899b5f",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 23,
+      "title": "Use Slider Pricing to Boost Conversions",
+      "url": "https://swipefile.com/use-slider-pricing-to-boost-conversions",
+      "source_links": [],
+      "editorial_text_sha256": "391b66fd8e452ac4163b2fa2e005c7ae30615cd3238c741b5e8d9a53bce794ec",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/01/pricing-kit-1768504215042.png",
+          "sha256": "1dee2c58238098d42fe341e39757078d4bf110c2819a3cd6a206e5b492abacc9",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/01/gen-1768504249436-0.png",
+          "sha256": "3b5f71765f3e85918e54daadebba5864f2eecd8cbe5959e1f58340ba472a32fe",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/01/gen-1768504269050-1.png",
+          "sha256": "f7bd6a9319997c442f950dcdadd5637cff88f65d8ede629ad2c3dc8ae8754f4d",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/01/gen-1768504283104-2.png",
+          "sha256": "b05f688c4900da1905ba6ae0b841d678a8321dc55c88f9fac2468d6045a5506c",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/01/gen-1768504294494-3.png",
+          "sha256": "9ff93a61483a269010788779486577adf6c4f4b0f2f446d0cea93ae4ddd23023",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/01/gen-1768504304325-4.png",
+          "sha256": "ad39975ecb4ead1852a2436d352533e575f9369884e995bc66514c6f091d0526",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/01/gen-1768504313500-5.png",
+          "sha256": "52a29df874e25f2f903e403a2c26658ced521a1f27e76ab686a4f2f4d98a6d81",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 24,
+      "title": "The AIDA Model in Marketing (Why It's Important + What It's Used For)",
+      "url": "https://swipefile.com/the-aida-formula",
+      "source_links": [],
+      "editorial_text_sha256": "1cde6a9ea71c85e93ddf854d73e3db42d11ce080481d25b974965ec16c2b55b2",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2026/01/5-aida-attention-animated.gif",
+          "sha256": "520c1883ef4a24e5794c8b84c717179dc8dabf5f338084066a9b2835a0e77241",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/01/5-aida-interest-animated.gif",
+          "sha256": "0829847f2a5a8aac9e14cf9b217bb697e40434ce636c0edf3253a19bb5b41a1b",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/01/5-aida-desire-animated.gif",
+          "sha256": "52efe4de7f630561ac86b762cef56c10ab9c8b06812e8e98909027ddb8c7ddac",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/01/5-aida-action-animated.gif",
+          "sha256": "96bce54cdfe5f02dbeb59c59661c240ad9de8a104906195af1bedceab071eac2",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/01/5-aida-formula-list.gif",
+          "sha256": "bcef2733b1b5ba69b13ffa03cc6789725571b97387c981eaabf984cf6b822a48",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/01/5-helicopter-drawing-stick-figure-animated.gif",
+          "sha256": "fe74b2b8f76f9ba8ed23c2bb7d15e21cf12d5f4deedfcddf2ea8d5a211517c67",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2026/01/the-aida-formula-bf1c53e1.png",
+          "sha256": "f062f52541b0fa9cafeb6a93ecbfad55a61ec94d4cc04736b0cc94c032755824",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": [
+        "https://www.youtube.com/embed/bvoxOtRq844",
+        "https://www.youtube.com/embed/flgSOV9bW4k"
+      ]
+    },
+    {
+      "position": 25,
+      "title": "eCommerceFuel pricing page",
+      "url": "https://swipefile.com/ecommercefuel-pricing-page",
+      "source_links": [
+        "https://www.ecommercefuel.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "b81e1c92b1f2e9f9f17fdc384c066c65a4dab080878a516cc1345be3c62ae2b2",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/12/unnamed-1764868537744.png",
+          "sha256": "3d96ba54c60b7bf0b4049eaec52d05f4d62cc836b8e72787fe268caebfd92d57",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/12/gen-1764868555257-0.png",
+          "sha256": "cdb6d2db14050441aa8f8edec6286543f78b54e807e962fcd78c3a22b7a94109",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/12/gen-1764868567140-1.png",
+          "sha256": "2edeb8245e9277c0d49f9d2f0a0d4e0c4cd356d7d6f44d3ed2ebd122ccc31da1",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/12/gen-1764868587817-2.png",
+          "sha256": "46fb380e4266e6db026303ba4f20be7b6ac33aec8e993c16dd7e843475976f10",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/12/gen-1764868599357-3.png",
+          "sha256": "173a7850a4b882ca87cb08b1039ab2d2a2f9dd778137d3c4772bdebedd2e371e",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/12/gen-1764868611157-4.png",
+          "sha256": "eb1092d7e3d7e320500f091503b91bb1a507fa584a17a8e723fdd258ccd9eec7",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/12/gen-1764868620915-5.png",
+          "sha256": "f654265b4f469bfc3089adc849fc0e361efae0b7486852d348a6ca7c431fae1e",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "site_variation"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 26,
+      "title": "Ally Bank’s super honest fee copy",
+      "url": "https://swipefile.com/ally-banks-no-bs-fee-page",
+      "source_links": [],
+      "editorial_text_sha256": "b5511afea1a7ecf6e8b0e7a9b6269487b8a92583c61898ec61f26d9aa79f1fe1",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/10/ally-banks-no-bs-fee-page-2369b974.png",
+          "sha256": "c73886ec6cb8348166623273d1c26148e877f42d7f8411ffbca1e62e1e7ef6fa",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 27,
+      "title": "Clearscope’s Home Run: Positioning for the Future of Search",
+      "url": "https://swipefile.com/clearscopes-home-run-positioning-for-the-future-of-search",
+      "source_links": [],
+      "editorial_text_sha256": "e7f75e49a15200f5849402687e453c627f868a2cb6d5dc2e946b3a81d705dafb",
+      "classe_exemplo": "pagina_integral",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/10/clearscope-the-discoverability-platform-for-what-s-next-in-search-10-20-2025-09-26-am.png",
+          "sha256": "8814afa50e99c580ecb3e765d359cbb506e94057279bd9b76cd19f8efdb5c56a",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 28,
+      "title": "Gumroad’s “Small Bets” Makes Starting Simple",
+      "url": "https://swipefile.com/gumroads-small-bets-makes-starting-simple",
+      "source_links": [
+        "https://gumroad.com/small-bets?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "6aeb4959d90b1ad7f5529d9f601809cf8e05302cb2d666fcc73ada43ecf4644f",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/10/gumroad.png",
+          "sha256": "13872180f6f6632aae28efaf1abc03857b9e0a76c9f53fdc9d24407e4d101810",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 29,
+      "title": "Crafting a Compelling Offer with a Professional Touch",
+      "url": "https://swipefile.com/crafting-a-compelling-offer-with-a-professional-touch",
+      "source_links": [
+        "https://www.unchained.com/pricing?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "89794e7f5cf1bdedcbf45f730e056ad1bc22ff253803cc18a5d94a26c8cae0c2",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/10/unnamed-24.png",
+          "sha256": "5dc2f2d807f80e63996d4f0d4d25e037f1c780a4f70ad99abb56c439134928da",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 30,
+      "title": "GoHighLevel vs Keap Comparison Chart",
+      "url": "https://swipefile.com/gohighlevel-vs-keap-comparison-chart",
+      "source_links": [
+        "https://www.gohighlevel.com/highlevel-vs-keap?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "701f1fa48680e2c60aec122f7638faa16a734b4b44bc885d82fe913c06490f2e",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/10/gohighlevel-vs-keap-chart.png",
+          "sha256": "8bdbbc1bf4428e807f9e59a3a2814a0f026d7d82b028094b5cebe9d84b617034",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/10/gohighlevel-vs-keap-comparison-chart-aff43abb.png",
+          "sha256": "7aa40c32320fc8a95ec74abef4ffc3e14432eb1b862e06fb0d4f8f1e7335683e",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 31,
+      "title": "Crafting Impactful Visuals: Lessons from a Minimalist Design",
+      "url": "https://swipefile.com/crafting-impactful-visuals-lessons-from-a-minimalist-design",
+      "source_links": [
+        "https://x.com/nickgraynews/status/1968283715966275953?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "f1b78dff7744cbfa4fd5b05b4d40fe83eb4295602ab6254024ccc1e32100dedc",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/10/crafting-impactful-visuals-lessons-from-a-minimalist-de-ddbde96c.png",
+          "sha256": "067fb9717caddd932a9d26be656ebdb5430a2be01512c3d635cfafd00a6fe21d",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 32,
+      "title": "Unlocking the Power of Clean Design and Direct Messaging in Marketing",
+      "url": "https://swipefile.com/unlocking-the-power-of-clean-design-and-direct-messaging-in-marketing",
+      "source_links": [
+        "https://www.stan.store/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "d7ea95dbccaba4377f4ecb5a843751371b0991a851e5405340c3002fe276dfdf",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/10/meet-all-in-once.png",
+          "sha256": "7b64c9ff13db52a3b065deb9f57950a2d86c1990a1c85546b445dccf9c5a3440",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 33,
+      "title": "Tesla's Tax Credit Offer: A Strategic Marketing Push",
+      "url": "https://swipefile.com/teslas-tax-credit-offer-a-strategic-marketing-push",
+      "source_links": [],
+      "editorial_text_sha256": "170d3b44a369c3b923421c9b5cbc9123b16b23d09c1d7de5ddc87f155a8ebdf5",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "sem_imagem",
+      "images": [],
+      "media_links": []
+    },
+    {
+      "position": 34,
+      "title": "Harnessing Nostalgia and Humor in Marketing: A Memelord Case Study",
+      "url": "https://swipefile.com/harnessing-nostalgia-and-humor-in-marketing-a-memelord-case-study",
+      "source_links": [
+        "https://www.memelord.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "da91c2c9771df5651d5ea202ec4fd64deaf3a3d9415b1cc4cbb26b20155f3ee2",
+      "classe_exemplo": "pagina_integral",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/10/memelord-com-09.png",
+          "sha256": "42bc1e7cbad4730010e13cb9b954f2a6cbb15ede64931899f8d27136b7770ccf",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 35,
+      "title": "Pricing Strategy Success: When Raising Prices Reduces Churn",
+      "url": "https://swipefile.com/pricing-strategy-success-when-raising-prices-reduces-churn",
+      "source_links": [
+        "https://x.com/tibo_maker/status/1963535095718982063?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "97339d5ff444edae5e7ba1e573bddff0993ba812c91744e9abd68b866e600840",
+      "classe_exemplo": "outro",
+      "status_visual": "no_image",
+      "images": [],
+      "media_links": []
+    },
+    {
+      "position": 36,
+      "title": "Harnessing the Power of Simplicity and Trust in Influencer Marketing",
+      "url": "https://swipefile.com/harnessing-the-power-of-simplicity-and-trust-in-influencer-marketing",
+      "source_links": [
+        "https://lessie.ai/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "ded46e2ac15665580f1d720275591ff63e82214a9445d0d6886321f416529c1b",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/09/lassi-ai.png",
+          "sha256": "f43f22abdc1bc03659ca2bec51bff1f1ec450e7775c4bde49b53c49b6af5b96a",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 37,
+      "title": "Eye-Catching Popups: Harnessing the Power of Bold Visuals",
+      "url": "https://swipefile.com/eye-catching-popups-harnessing-the-power-of-bold-visuals",
+      "source_links": [
+        "https://www.alialearn.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "693eb7b86ceca4c92f8e8b6ee328edb0d188d8dcebe470bcffa38ec97c8a0a59",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/09/ailla.png",
+          "sha256": "69a95cad55649bc6d736b5500ea064c20a026190c37275cc9148067276ed3883",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 38,
+      "title": "Swipe This: Effective Pricing Page Design",
+      "url": "https://swipefile.com/swipe-this-effective-pricing-page-design",
+      "source_links": [],
+      "editorial_text_sha256": "addbbf7a9741397f19e9fb85984d216c344ce22d87783aee7d77b495b4ec96c5",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/09/pricing-template.png",
+          "sha256": "c347b9080aff881eb37d71ad2f0b87e99710d272718260171c4dcb70c2d03a42",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 39,
+      "title": "Avoiding the Trap of Overly Pretty Websites",
+      "url": "https://swipefile.com/avoiding-the-trap-of-overly-pretty-websites",
+      "source_links": [],
+      "editorial_text_sha256": "a84d97806f79a30ee9d47ee206483c7a3f37c5cfec34f356cabaf822217d5f58",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "no_image",
+      "images": [],
+      "media_links": []
+    },
+    {
+      "position": 40,
+      "title": "Unlocking the Power of \"Exploding Topics\" for Marketers",
+      "url": "https://swipefile.com/unlocking-the-power-of-exploding-topics-for-marketers",
+      "source_links": [],
+      "editorial_text_sha256": "66e200f7a7f753e06d69a16843030f654d979128624f84177e1bce191b5c2f7f",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/09/blurred-out-members.png",
+          "sha256": "d57107e5f546592389ab11b4569f253d3ec5260141f66754711f06af1637675b",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 41,
+      "title": "Pricing Strategy: How Incremental Increases Boost Revenue",
+      "url": "https://swipefile.com/pricing-strategy-how-incremental-increases-boost-revenue",
+      "source_links": [],
+      "editorial_text_sha256": "a909b069ceb0c3ddb37e06f6c0187ca664a1c1e2bfe1a6da937a34e4ea950324",
+      "classe_exemplo": "outro",
+      "status_visual": "no_image",
+      "images": [],
+      "media_links": []
+    },
+    {
+      "position": 42,
+      "title": "Hampton multi-city landing page cop",
+      "url": "https://swipefile.com/hampton-multi-city-landing-page-cop",
+      "source_links": [],
+      "editorial_text_sha256": "64836577844d1adbd07583f10c6b6908ee788bcba5cf05f411c93598ff0aeac3",
+      "classe_exemplo": "pagina_integral",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/09/hampton-the-private-network-for-high-growth-founders.png",
+          "sha256": "402e3359fdde7f770317d5e951ff0f36658b3963186b9ef097fae0d7b2bcf5cc",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 43,
+      "title": "Great headline for weight loss app",
+      "url": "https://swipefile.com/great-headline-for-weight-loss-app",
+      "source_links": [
+        "https://www.loseit.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "7ad3c30979d08724a8ee4e2b67e3838c6bf9a5376d5dbe90f08798a7cc1fb964",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/09/great-headline-for-weight-loss-app.png",
+          "sha256": "74ffa0116ac4047dc6e7610da30bf7b310d9bd5218742c8a0d87a3fda59cf62d",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 44,
+      "title": "Event Sales Page With Speakers Template",
+      "url": "https://swipefile.com/event-sales-page-with-speakers-template",
+      "source_links": [
+        "https://copywritingcourse.com/join?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "944b64d8a820a1561e641ed838c440f87c3f83fc602e5192421d249d2d038276",
+      "classe_exemplo": "outro",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/08/event-sales-page-with-speakers-template.jpg",
+          "sha256": "276d4a1d09a6face511f361b4a6967b137b64ffb6ffc94573f3621531138a4d5",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/08/ad-4nxcpaamrvx6vjv1etecepn1k61yvzm7d7mtuqayegmudxidyrrdmredxv2p-jk2hmmw4iiimnymhvfre-r-1754598040654.png",
+          "sha256": "fefc738d24773cdb65a777937f53bb5d8b41bc8e4d3fc823aed3d9b8b30524f7",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 45,
+      "title": "The sales hack big brands don’t want you using…",
+      "url": "https://swipefile.com/the-sales-hack-big-brands-dont-want-you-using",
+      "source_links": [],
+      "editorial_text_sha256": "1aea28474f31a220478bf925652551a0891585a5f0d43ea9cd861a60ac211db6",
+      "classe_exemplo": "video",
+      "status_visual": "no_image_video",
+      "images": [],
+      "media_links": [
+        "https://www.youtube.com/embed/5uUsxwz4DTs"
+      ]
+    },
+    {
+      "position": 46,
+      "title": "IdeaBrowser Free, Starter and Pro pricing page",
+      "url": "https://swipefile.com/ideabrowser-free-starter-and-pro-pricing-page",
+      "source_links": [
+        "https://www.ideabrowser.com/pricing?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "3721a06eefc425b6d78b73d11d4f48d32dcf7132c909660217ffbd0bc62492b3",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/08/ideabrowser-free-starter-and-pro-pricing-page.png",
+          "sha256": "abdb9ed70d41c76187b8ac680f8e81008db79163fca60dc5a4baf54f75ae8b7b",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 47,
+      "title": "Landing Page -versus- Website",
+      "url": "https://swipefile.com/landing-page-versus-website",
+      "source_links": [
+        "https://x.com/namyakhann?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "7ddbac6dcf635c99261bb20a324f887412cadd40e1f7203172a2a10234fca117",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/08/landing-page-versus-website.jpg",
+          "sha256": "26a7806d9cca7eb424b5cdb8bf6f050e6f7300f35fd17525549dab16460781d4",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 48,
+      "title": "Icon \"What they're saying\" section",
+      "url": "https://swipefile.com/icon-what-theyre-saying-section",
+      "source_links": [
+        "https://icon.com/what-they-say?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "8e6e3b067ddc410014f9dd388813213c1616190bba3bb1a4b2bf3512d793c7fa",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/08/icon-what-theyre-saying-section.png",
+          "sha256": "071d31480f6cdcbb95a35c23205e8107ffcfdcf3b77d663c97518bb0a0121022",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 49,
+      "title": "Icon Three Tiered Pricing Plan",
+      "url": "https://swipefile.com/icon-three-tiered-pricing-plan",
+      "source_links": [
+        "https://icon.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "e9dfeb6e38eb4cd76a55b71b8b95e4f0a6940eba6bb855390ea37a6bac3f5759",
+      "classe_exemplo": "pagina_integral",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/08/icon-three-tiered-pricing-plan.png",
+          "sha256": "0416c304e3d9596b1ea0d2c5a01d55d0ebce5bf4d7bb28ddd91775dcdefdc9b4",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 50,
+      "title": "Icon's \"How AdGPT works\" section",
+      "url": "https://swipefile.com/how-adgpt-works",
+      "source_links": [
+        "https://icon.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "9643324bc4c4f432dbd81c5d23a58c29498e9987bae870df6b4a95c61509fdbe",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/08/how-adgpt-works.png",
+          "sha256": "0d007659830191beec0c9956d78f6d477c0719938fc19101a616f2040a7719c1",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 51,
+      "title": "10 Most Recommended Books on My First Million",
+      "url": "https://swipefile.com/10-most-recommended-books-on-my-first-million",
+      "source_links": [
+        "https://x.com/AlexAndBooks_/status/1949821331102446013?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "c7dad2c3fd5f314fe8a34e7cd87a78b3562e554722ad9bd5c002dfafeb6f22db",
+      "classe_exemplo": "outro",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/08/10-most-recommended-books-on-my-first-million.jpg",
+          "sha256": "6759e2402f1c0e00b729a6852d9e40a96e20ee11b80c4045c77d108bf5d97ee6",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 52,
+      "title": "AppSumo AI Bundle 69% sold out in 3 hours",
+      "url": "https://swipefile.com/appsumo-ai-bundle-69-sold-out-in-3-hours",
+      "source_links": [
+        "https://x.com/noahkagan/status/1952417839136260280?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "2915168fc5c33a59c17a2b88d34216e878f43c350a7771d3006f15dcda1ec2f1",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/08/appsumo-ai-bundle-69-sold-out-in-3-hours.jpg",
+          "sha256": "0b8cecfbc36a80d3e1aa7eb62b4f13001b51d8d6a6ff60e061c3772de1d56397",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 53,
+      "title": "Wallet Opening Words Landing Page",
+      "url": "https://swipefile.com/wallet-opening-words-landing-page",
+      "source_links": [
+        "https://www.walletopeningwords.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "77aa072c95eb5d5691e6f8330d765ad59c1d3359a25add9ede9a4029e4777ba9",
+      "classe_exemplo": "pagina_integral",
+      "status_visual": "ocr_empty_inspecao_visual",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/08/wallet-opening-words-2.png",
+          "sha256": "8b75690c40a9c099d40249691f4cc1896fd66fcc4b48987bdcccb0efdeafb341",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 54,
+      "title": "$30,000 minimum pricing page",
+      "url": "https://swipefile.com/30000-minimum-pricing-page",
+      "source_links": [
+        "https://www.author.inc/?utm_source=swipefile#investment"
+      ],
+      "editorial_text_sha256": "ed9404400bbef174891fd1f6e5d2619b56b2fcb4691e450da49abb1039124122",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/07/30000-minimum-pricing-page.png",
+          "sha256": "839359b7cd6fe98f4ef9dfb84d74762530fdc45e16f37d6c92e9972a8208dc73",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 55,
+      "title": "Jebbee One Pager",
+      "url": "https://swipefile.com/jebbee-one-pager",
+      "source_links": [],
+      "editorial_text_sha256": "09ab8bdfefa89028304efa7ef1fe0a251888ae13ef28e53331f48df55557084b",
+      "classe_exemplo": "pagina_integral",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/07/jebbee-one-pager.png",
+          "sha256": "f4b39aa616f25e33e94e4c59b62dfe8519603c6eb0586265720fdce90e837231",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 56,
+      "title": "Use the A.I.D.A. Formula for selling",
+      "url": "https://swipefile.com/use-the-aida-formula-for-selling",
+      "source_links": [
+        "https://copywritingcourse.com/join/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "d8952fdfff6be41911d55633a41cf8e00b66bf1fafcff369a1136e0fe4aa8c83",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/07/use-the-aida-formula-for-selling.jpg",
+          "sha256": "2f4bd418fd7e62bd30f4bb5c8fcf7850f08d8bf6246d7541033ff1a94d9d3d2c",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/07/aida-formula.png",
+          "sha256": "626ce5e787d829ec6a88657caf5d8efe6d8e50fe88fa239be6cf352d3939eb77",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/07/aida-filled-out.png",
+          "sha256": "fb1047ba497aec97ac09ff84efa3b8af32baa130589e8168f35828daedb4177e",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/07/ad-4nxc9ghro9mnypffxdwvqg2po7bcxx0icmtavnqdhnpeic9i7f0orrkm4oevtzbr98dfslhy1tgm8t2r-oc-1751920086849.png",
+          "sha256": "d1f18839c8b0ef23cfaf5084aa59c1f23a89b4efd455cde5a24c8aa8af8009d5",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 57,
+      "title": "The Website Complexity Trap",
+      "url": "https://swipefile.com/the-website-complexity-trap",
+      "source_links": [
+        "https://x.com/namyakhann?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "4f5eb23a70befedce6f6be60bb18986f2f8a5ddcf50d79dcb1c0d70bd6621f71",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/07/the-website-complexity-trap.jpeg",
+          "sha256": "125be46390266aa367a8b32395cee62b27ce3e00155a7b0abcc5a13a5df577b9",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/07/the-website-complexity-trap-12b25647.png",
+          "sha256": "3a8fcd020612ec63de382b452273329c4fe4ef41588fdb4dcc4a2a72df480e57",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 58,
+      "title": "March Randolph Advice on Building a Product",
+      "url": "https://swipefile.com/march-randolph-advice-on-building-a-product",
+      "source_links": [],
+      "editorial_text_sha256": "fc8c922ff50dba59f68a33e75536a0fdae2a48ec610df1588abf8a8056a902e2",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "no_image",
+      "images": [],
+      "media_links": []
+    },
+    {
+      "position": 59,
+      "title": "Cool headline: Finding trends before they take off",
+      "url": "https://swipefile.com/cool-headline-finding-trends-before-they-take-off",
+      "source_links": [
+        "https://swipefile.com/explodingtopics.com "
+      ],
+      "editorial_text_sha256": "9cdcbff6c451414435105d4822c7bddfff6365a3b98ddf3d682be037cc3dd230",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/05/cool-headline-finding-trends-before-they-take-off.png",
+          "sha256": "36e6de6a4b8df45d67543d3278e1c6cedf2df1114d59cd35f8fd4c237c8dc5bc",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 60,
+      "title": "High converting landing page template (for apps)",
+      "url": "https://swipefile.com/high-converting-landing-page-template-for-apps",
+      "source_links": [],
+      "editorial_text_sha256": "bcd7e3f77c1c476438ed12b063a72aab48c377542d2e8e94a16e1622510cb0f8",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/05/high-converting-landing-page-template-for-apps.png",
+          "sha256": "457987ba1fd94fdbbf4146dc5e8419641b97716f32c8eeb6ec57ca3273970bd5",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 61,
+      "title": "You can get people to pay for your product before building a bunch of marketing.",
+      "url": "https://swipefile.com/you-can-get-people-to-pay-for-your-product-before-building-a-bunch-of-marketing",
+      "source_links": [],
+      "editorial_text_sha256": "c36c5724996268b9fb56a8294593f8b23a03e80c2cd3837e5d5d95a46eda6da2",
+      "classe_exemplo": "outro",
+      "status_visual": "no_image",
+      "images": [],
+      "media_links": []
+    },
+    {
+      "position": 62,
+      "title": "AI Social media creation tool ads on Instagram.",
+      "url": "https://swipefile.com/ai-social-media-creation-tool-ads-on-instagram",
+      "source_links": [
+        "https://www.instagram.com/tryholo.ai/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "29b53e222cbed5862d7353e6e1b89c0db7db4d3c4ad57366ec6a446ae004f97d",
+      "classe_exemplo": "outro",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/05/ai-social-media-creation-tool-ads-on-instagram.png",
+          "sha256": "44356f9069e948c2d789fe8f8306de4e2494c4e516d4f364b5beb0d320f8cb07",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/05/ai-social-media-ad-2.png",
+          "sha256": "b979575f9a25739758cb691810fd1ef68fec10b95443662333939836cbe14e02",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/05/ai-social-media-ad-1.png",
+          "sha256": "ce6ef140c95a5061f26ee3d84fea7a7299fd08122acd6531c1bab69c6521a516",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/05/ai-social-media-ad-3.png",
+          "sha256": "e31c131b81a85ff3db318a9ae66d985c39307fa0a50644159b31e8a6fb9bc343",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/05/ai-social-media-ad-5.png",
+          "sha256": "e793ecdff80637be10df7811f3c83895d1c2e06d90eb4ebfc75eb6ae5f65772e",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 63,
+      "title": "Peterson Academy Yearly Pricing",
+      "url": "https://swipefile.com/peterson-academy-yearly-pricing",
+      "source_links": [
+        "https://petersonacademy.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "d0954a1bef949893ac9927452ec11bf0b49fbf7ef961b7c48416439a00ac29dc",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/04/peterson-academy-one-time-pricing.png",
+          "sha256": "c5a833a4b0fa83eff5446dd6bd52f0c6838bb758680d03ecf3c8467532b58465",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/05/email-1746143336928.webp",
+          "sha256": "11415662a605babb9bb5c629bf91472c0dac90f60d72993bd63f94d55981aa84",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 64,
+      "title": "WTF Divorce Shop Merch Page",
+      "url": "https://swipefile.com/wtf-divorce-shop-merch-page",
+      "source_links": [
+        "https://shop.wtfdivorce.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "3312419f890d77fb6802fea3c0ef889b9a61a6037a28f040f1bf4ae226412996",
+      "classe_exemplo": "pagina_integral",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/04/wtfdivorce-shop-page.png",
+          "sha256": "8682722458bc1a08564f61aa587403f8c4d4da8e2c0a7d7722ce85b9ffeb1185",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 65,
+      "title": "Small Bets Pricing",
+      "url": "https://swipefile.com/small-bets-pricing",
+      "source_links": [
+        "https://smallbets.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "c595adeca11d53de803ef41f0036b89b8547b0e7a3d1660eebec4725935c7cce",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/04/small-bets-pricing.png",
+          "sha256": "6f2d0311d332e16b85561ac64efe836c83e6442f517fe60fb750e730d03949fb",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 66,
+      "title": "StoryArb Pricing",
+      "url": "https://swipefile.com/storyarb-pricing",
+      "source_links": [
+        "https://www.storyarb.com/pricing?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "4f23fd8ce7dc650819b5a30cbce016447f70541cbee22c87eb71b03024421d83",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/04/storyarb-pricing.png",
+          "sha256": "7f504a94e927e752a7dcf61fd9c30319aec934b6e996430a73939c4480f249ae",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 67,
+      "title": "HEADLINE: “97% of my clients refer me, here’s why”",
+      "url": "https://swipefile.com/headline-97-of-my-clients-refer-me-heres-why",
+      "source_links": [
+        "https://swipefile.com/webdesignpartner.pro"
+      ],
+      "editorial_text_sha256": "fe31264ec6c0c1dcfe9641cdd8f10c27cf9ddacdfec8aa7d4a0b0c928e7dd09c",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/04/webdesignpartnerspro.png",
+          "sha256": "66992032707045a5d109e013a5a6f6db748ed68e25677ab942b698b087d1f09e",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 68,
+      "title": "Your product is 100x more important than “good web design”",
+      "url": "https://swipefile.com/your-product-is-100x-more-important-than-good-web-design",
+      "source_links": [],
+      "editorial_text_sha256": "fe0d753f2af4d9d2e06003006f56c58cc649eaa8981f0b719b0638ced79850ec",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "sem_imagem",
+      "images": [],
+      "media_links": []
+    },
+    {
+      "position": 69,
+      "title": "Swiss Cheese Aviation Accident Framework",
+      "url": "https://swipefile.com/swiss-cheese-aviation-accident-framework",
+      "source_links": [
+        "https://www.aviationfile.com/swiss-cheese-model/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "78d74ab716e0a67bb91ab338921a3bd199e142c54472940560b233761a3f1f05",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/03/swiss-cheese-aviation-accident-framework.jpg",
+          "sha256": "0c75cd2892834604d7c30eac0e60d69b53b65991300eba781ec7df50acd10576",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/03/swiss-cheese-example.jpg",
+          "sha256": "42a8201076c7c621f0d1dea961e9c13899a791e9cc9762d0f0768961d2e49e0d",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 70,
+      "title": "Copywriting Course image-based sale email",
+      "url": "https://swipefile.com/copywriting-course-image-based-sale-email",
+      "source_links": [
+        "https://copywritingcourse.com/join?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "dd65831eefb6153e7ab8d6d3e2e17aa23f2ca2b98f247d117ea1e931d886cccf",
+      "classe_exemplo": "outro",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/03/q2-copywriting-course-sales-email.png",
+          "sha256": "9b204a2a2ecadd710b91fd556199874e38197cca230e2afdc6ccebf9e5988f61",
+          "ocr_status": "ok",
+          "ocr_method": "local_temp_retry",
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/03/testing-a-nike-strength-studio-in-austin-f3a86af5.png",
+          "sha256": "a7ab71d652f4cbe62094ce2e9d1cdef50ec64e84bbbe5d548fedc5bfd9232fb4",
+          "ocr_status": "ok",
+          "ocr_method": "local_temp_retry",
+          "asset_role": "outro"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 71,
+      "title": "Homepage for professional charity gala auctioneer",
+      "url": "https://swipefile.com/homepage-for-professional-charity-gala-auctioneer",
+      "source_links": [
+        "https://www.gabrielbutu.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "497b67f2f3f33116b00eeb44f46356d16319745559c0ffbaebd7df157ab2b2bb",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/03/gabriel-butu-charity-auctioneer-florida-consultant-in-03-13-2025_01_23_pm.png",
+          "sha256": "672a35c3d52d5ff0b50169310540a2f48f5280cbc235d661498cd7614c60ac7c",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 72,
+      "title": "Landing Page wireframe with callouts.",
+      "url": "https://swipefile.com/landing-page-wireframe-with-callouts",
+      "source_links": [
+        "https://balsamiq.com/learn/courses/intro-to-ui-design/ui-design-templates/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "b3830848921b438d9dd859893fb1f3c381dc67fdec7508c0c387541a48866d24",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/03/landing-page-wireframe.png",
+          "sha256": "ce2524b4cfe2efca11576ecc728b58e83ecf665c7e0930c3426c8dc6d882ddd2",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 73,
+      "title": "Ramp calendar after buying",
+      "url": "https://swipefile.com/ramp-calendar-after-buying",
+      "source_links": [],
+      "editorial_text_sha256": "d6ccabd47fdfe9b939c5793c114580f8554286639fae414fd25e0f108865e5a1",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/03/ramp-calendar-after-buying.JPG",
+          "sha256": "8979c75c458cb31ae2793fd0a335e4038db559f387372f4a03b3edae87474fb1",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 74,
+      "title": "Marketing Ideas one idea a week email signup",
+      "url": "https://swipefile.com/marketing-ideas-one-idea-a-week-email-signup",
+      "source_links": [
+        "https://www.marketingideas.com/p/how-i-grew-this-newsletter-from-0?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "1f1e15f9b9e9a97d826da604ab15afdee78fb53eca99603dca91164d6f5cf8d2",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/marketing-ideas-signup.png",
+          "sha256": "efbd3c507af82db33b8e65c6b547ceace249b04ea9a712d122ce379f89efb86a",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 75,
+      "title": "Copywriting Course Sales Page",
+      "url": "https://swipefile.com/copywriting-course-sales-page",
+      "source_links": [
+        "https://copywritingcourse.com/join/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "32055a05851849bd16008f7c7d9b45a4790ec04b8d8bcd03e88252a9add1ff43",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/03/cc-salespage-3.gif",
+          "sha256": "aa470f7e3bd4c45b70c4b7eb7c609313099c0e223a756a22b42276526fe66d18",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2025/03/Buy-Copywriting-Course-salespage.png",
+          "sha256": "bb0cb336e273338a982371ede559365cfc17027c869c40a9bdfbaf5ceaaa5bfb",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 76,
+      "title": "Copywriting Course Email Signup",
+      "url": "https://swipefile.com/copywriting-course-email-signup",
+      "source_links": [
+        "https://copywritingcourse.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "332fbf960299f51c1a32a755f1e3cad73edafb6c40614bc6f3f40639e9bb1864",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/copywriting-course-landing-page.png",
+          "sha256": "aad59f896b97f3e11f6045156840d48cafcc3643f36894f4f063604d9c1f7c10",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 77,
+      "title": "Backlinko Signup form",
+      "url": "https://swipefile.com/backlinko-signup-form",
+      "source_links": [
+        "https://backlinko.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "6f23db9a6cfb8ddc47aa87a6fd4ac044293725924d2faac48628dbc4d2bd933b",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/blacklinko-signup.png",
+          "sha256": "62a91d389d216853ec317df1a47741625c8933968cc5acd294ac3c70cf62f46f",
+          "ocr_status": "ok",
+          "ocr_method": "local_temp_retry",
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 78,
+      "title": "Sales Page Outline with Eight Steps",
+      "url": "https://swipefile.com/sales-page-outline-with-eight-steps",
+      "source_links": [
+        "https://www.thehoth.com/blog/sales-page/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "6fc463d6e04b2c316bd19b33fd0cd9ccbc7950711982b583523858660dc70a48",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/sales-page_thehoth-infographic2.webp",
+          "sha256": "a202d5ff1e7df92374b8c111306b796032b91d4dc884562ea7820221e66b7d0b",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 79,
+      "title": "Sales Page Outline For a Book",
+      "url": "https://swipefile.com/sales-page-outline-for-a-book",
+      "source_links": [
+        "https://tommorkes.com/perfect-book-sales-page/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "dd487598aeedd59dd5d1ab2130750423ebbeab865c32dff6c632472b10d30a95",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/template-the-perfect-book-sales-page.png",
+          "sha256": "80af90c7f4de03ef7abf85c4935d19e501bff06a8c6e213308535146c4893e37",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 80,
+      "title": "Hand drawn website wireframming",
+      "url": "https://swipefile.com/hand-drawn-website-wireframming",
+      "source_links": [
+        "https://x.com/fazurrehman/status/1891484039896277277?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "dfc2d619e9bb4970c9d5bff928defacba23433fd65e743df840715fb29b35815",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/hand-drawn-website-wireframe1.jpg",
+          "sha256": "0e3b9a725ab568623ca3ac1e62872120a2f3af5607f5a547d6d8123918b85b53",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 81,
+      "title": "Sales Page Outline with Callouts",
+      "url": "https://swipefile.com/sales-page-outline-with-callouts",
+      "source_links": [
+        "https://www.samcart.com/blog/how-to-create-a-winning-sales-page?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "c1600dc3d87f74d0860082b58d0ac571767eb53109e486511aea87f035cfe961",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/sales-page-sam-cart.png",
+          "sha256": "a3214ebb1459872a11a8a9d1a6ef87f1131aa47c1a78cd400440b7951d1bf2b4",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 82,
+      "title": "Sales Page Outline with headline guide",
+      "url": "https://swipefile.com/sales-page-outline-with-headline-guide",
+      "source_links": [
+        "https://unbounce.com/landing-page-design/landing-page-wireframe/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "09badb0c7a60d975d4bab5c17e4723c751ea284ea2c2a43ba8f44d9cad1e06a1",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/template-general-wf-unibounce.jpg",
+          "sha256": "c10e48b782e17d821960bbe685e134e84afe5c7643f2ad2b399627e787b0fc91",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 83,
+      "title": "Editable homepage template",
+      "url": "https://swipefile.com/editable-homepage-template",
+      "source_links": [],
+      "editorial_text_sha256": "19c27e92b16ede55e24ccdea10ed0aadb9755c7c7d3c2b91715e58c8f6a58236",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/homepage-outline-template.gif",
+          "sha256": "8a6f5c557a54fe8f49c31154ac72964ecbf197343c5dc6ebd4670f08f07ec15f",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 84,
+      "title": "Anatomy of an AI SaaS Landing page",
+      "url": "https://swipefile.com/anatomy-of-an-ai-saas-landing-page",
+      "source_links": [],
+      "editorial_text_sha256": "5d08d040fd3bbdc90faff3f8e0a401c44b9568ab0a81766d2522ba8ffaab7e9b",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/01/anatomy-of-an-ai-saas-landing-page-6e71b101.jpg",
+          "sha256": "eb7b6c65beacb240014322334fa4015d22afac38a23ba49b8015f0a789868818",
+          "ocr_status": "ok",
+          "ocr_method": "local_temp_retry",
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 85,
+      "title": "The intersection of copywriting, design, and development",
+      "url": "https://swipefile.com/the-intersection-of-copywriting-design-and-development",
+      "source_links": [
+        "https://x.com/namyakhann/status/1890375412330684800?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "781e3856af7f1e1bc26d2dc2ace1a6202db421eb9cf4228ae4a3e80027a73d41",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/intersection-graph-copywriting-design-development.png",
+          "sha256": "1609c135b9375e7fc08c792f14ff57391dcc37175d09b3764cebda71bf126a93",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 86,
+      "title": "Tiered Pricing Mockup 3 Column",
+      "url": "https://swipefile.com/tiered-pricing-mockup-3-column",
+      "source_links": [],
+      "editorial_text_sha256": "574de1f98f8ef4bfc88ab2155a17daf0a5ca6040d832b217feaef757a630ca2a",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/3-tiered-pricing-3.webp",
+          "sha256": "e918e7ffc71f72423918786e532453fedc6fb29d352809e860ed67ac6ba6551d",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 87,
+      "title": "3 Tiered Pricing Mockup with Seat Selector",
+      "url": "https://swipefile.com/3-tiered-pricing-mockup-with-seat-selector",
+      "source_links": [],
+      "editorial_text_sha256": "de3316d797b800022972a94768b98656a2877fe94bf4a8a7dc01dd21532332ef",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/3-tiered-pricing.png",
+          "sha256": "d92823b6719f59db1771e46f9b81203ad7c8f9fd41e310e0b9a436be40b51a6d",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 88,
+      "title": "Landing Page Formulas",
+      "url": "https://swipefile.com/landing-page-formulas",
+      "source_links": [],
+      "editorial_text_sha256": "3dfbc4eb7ccb348d1a5ae7248d18f15a9f88582c9a1ffc74870a6bf2578dff9f",
+      "classe_exemplo": "diagrama_conselho",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/01/landing-page-formulas-eccee94d.jpg",
+          "sha256": "11be09ccf95b6355d7264508ad65553573f86d1cc37368ba95999d11beaf8198",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 89,
+      "title": "Cora Waiting List Signup interactive Animation",
+      "url": "https://swipefile.com/cora-waiting-list-signup-interactive-animation",
+      "source_links": [
+        "https://cora.computer/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "7724f1ab2380ea1322fe76835fb0197a64ca6369dc8a7ba96cb096f341fec706",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/02/cora-new-8.gif",
+          "sha256": "b5cf786f58d01de71d7a58a6252f88042864831d698aadb87853a1f57234aa7d",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 90,
+      "title": "Go nomad live anywhere community",
+      "url": "https://swipefile.com/go-nomad-live-anywhere-community",
+      "source_links": [],
+      "editorial_text_sha256": "dd9829b73243de3490d3d05c9b548f0f10738177aa274d685d4d00eb8d64f9bb",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2024/12/nomade-homepage.jpg",
+          "sha256": "3b60187b44761f087680bb4264e5ea6c5c92c432c33aeb2dc352ab77265591fa",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        },
+        {
+          "url": "https://cdn.swipefile.com/2024/12/nomade-signup-form.jpg",
+          "sha256": "f6bb94ea761fcda031925520dc0b2039cd96973d240428d774da805b1969a8bb",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "outro"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 91,
+      "title": "Rosedale letter website by Sam Parr",
+      "url": "https://swipefile.com/rosedale-letter-website-by-sam-parr",
+      "source_links": [
+        "https://tryrosedale.com/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "7703316690e9db4ef15b4e9314813773affa6fb2d47e447d9faf7977cc191eb4",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/01/sam-parr-rosedale-letter.png",
+          "sha256": "c35925fb9ef95de7c6b1f4807b0faddd2f2858856104134f77699a7c9bc4e3e8",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 92,
+      "title": "Magic Mind \"Caffeine Free Energy\" Email",
+      "url": "https://swipefile.com/magic-mind-caffeine-free-energy-email",
+      "source_links": [],
+      "editorial_text_sha256": "38a3145aad61f3e0ebe568670c615f2153dfb57d0040c70baea4417d989c759a",
+      "classe_exemplo": "outro",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2025/01/magic-mind-email.png",
+          "sha256": "5a3a55b9110e35a0e756cb0024b93839a087c9b3119161c7aa71809fd830b8ed",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 93,
+      "title": "Starter Story Academy Pricing Plan",
+      "url": "https://swipefile.com/starter-story-academy-pricing-plan",
+      "source_links": [],
+      "editorial_text_sha256": "578e9783139d1f63f6d26bed347ab2707694b66cd72938b65d7224fb5d4d3fa0",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2024/12/starter-story-acadamy-pricing-plan.png",
+          "sha256": "c941571d1f7e704a781add1cb3940e590e61c00eb86efc0bcd9ebba4670432f9",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 94,
+      "title": "Noah Kagan Copywriting Course Testimonial",
+      "url": "https://swipefile.com/noah-kagan-copywriting-course-testimonial",
+      "source_links": [
+        "https://copywritingcourse.com/join/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "cf091dd70030a00746293e083e03f8730fa49cb20280497f580797135c5dd7fe",
+      "classe_exemplo": "video",
+      "status_visual": "video_nao_assistido",
+      "images": [],
+      "media_links": [
+        "https://iframe.mediadelivery.net/embed/480956/d4626a64-5544-4241-bf07-9442b44d6b8b?autoplay=true&loop=false&muted=false&preload=true&responsive=true"
+      ]
+    },
+    {
+      "position": 95,
+      "title": "Starter Story Academy checkout page",
+      "url": "https://swipefile.com/starter-story-academy-checkout-page",
+      "source_links": [],
+      "editorial_text_sha256": "f1f4bb4fab85fb701c63b388cc129dc0b101d97cb11b5a6d4d9df0169c6a530e",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2024/12/get-starter-story-acadamy-checkout-page.png",
+          "sha256": "a0220a3289be133ad0f5eb7cd9290e1fe8d7108676d9191519b116c044f85688",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 96,
+      "title": "Removing homepage and simplifying boosted sales",
+      "url": "https://swipefile.com/removing-homepage-and-simplifying-boosted-sales",
+      "source_links": [],
+      "editorial_text_sha256": "0aec2ff1e917f68ee3f8852fe0efa7284040159ae95a5bc23990e7952549012c",
+      "classe_exemplo": "video",
+      "status_visual": "video_nao_assistido",
+      "images": [],
+      "media_links": [
+        "https://www.youtube.com/embed/EDQ9-aFyLuc"
+      ]
+    },
+    {
+      "position": 97,
+      "title": "Olgam Life First Time Doners Webpage",
+      "url": "https://swipefile.com/olgam-life-first-time-doners-webpage",
+      "source_links": [
+        "https://olgam.com/first-time-donors/?utm_source=swipefile"
+      ],
+      "editorial_text_sha256": "ccf8b04f357f84918b207285928b65f5d11024b553fbd0f62d04ba7eba094d61",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2024/12/First-Time-Donors-12-09-2024_11_24_AM.png",
+          "sha256": "10a9beae45ba126b5c24587ef0080e19652ae6f4b80f25f02ed29abf3da1f12e",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 98,
+      "title": "The Bitcoin Act of 2024 Senate Bill Image",
+      "url": "https://swipefile.com/the-bitcoin-act-of-2024-senate-bill-image",
+      "source_links": [],
+      "editorial_text_sha256": "a29bd60f5116bc3f2f854aed5516a8569e7e89e2dc693dbb688e7da7ce1ebec8",
+      "classe_exemplo": "outro",
+      "status_visual": "ocr_ok",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2024/12/the-bitcoin-act-of-2024-rules.jpg",
+          "sha256": "42c65ff8efffa27d30869da01d8b583e57c2f914f2acdc18c8c6bb068b9bc9be",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 99,
+      "title": "Tucker Carlson Membership PopUp",
+      "url": "https://swipefile.com/tucker-carlson-membership-popup",
+      "source_links": [],
+      "editorial_text_sha256": "d0b31ed3d21edec93d6314cc09bb998f51a702aa1ea99ece476651001f1cd804",
+      "classe_exemplo": "captura_parcial",
+      "status_visual": "ocr_partial",
+      "images": [
+        {
+          "url": "https://cdn.swipefile.com/2024/12/team-tucker-membership-site.png",
+          "sha256": "8caea126791e02ce0ea684fe66f7ac902f79dc3cb38fd3a1c77614084915840b",
+          "ocr_status": "ok",
+          "ocr_method": null,
+          "asset_role": "original"
+        }
+      ],
+      "media_links": []
+    },
+    {
+      "position": 100,
+      "title": "What Is Copywriting Course!?!",
+      "url": "https://swipefile.com/what-is-copywriting-course",
+      "source_links": [],
+      "editorial_text_sha256": "fc4e900c5ec3cea3b10ccf60463e0a2a17a56b334951d528271b8fac7f8a79d6",
+      "classe_exemplo": "video",
+      "status_visual": "video_nao_assistido",
+      "images": [],
+      "media_links": [
+        "https://www.youtube.com/embed/9THLk07cKgs"
+      ]
+    }
+  ]
+}

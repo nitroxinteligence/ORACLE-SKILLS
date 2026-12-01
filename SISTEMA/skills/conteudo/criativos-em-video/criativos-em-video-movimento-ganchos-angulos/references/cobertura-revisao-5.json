@@ -1,0 +1,37 @@
+{
+  "status": "incorporado_obsidian; ai_memory_pendente",
+  "sources": 12,
+  "google_docs": 5,
+  "pdfs": 4,
+  "spreadsheets": 2,
+  "tabs": 12,
+  "cells": 502,
+  "video": {
+    "seconds": 6065.033,
+    "bytes": 700288924,
+    "transcript_cues": 1723
+  },
+  "research_records": 90,
+  "briefing_blocks": 11,
+  "briefing_questions": 48,
+  "date": "2026-10-28",
+  "semantics": {
+    "docs": "5 integrais",
+    "pdfs": "4 resumos integrais",
+    "sheets": "12 abas integrais",
+    "lecture": "1.723 cues integrais em seis blocos"
+  },
+  "not_claimed": [
+    "revisão auditiva integral",
+    "revisão visual integral",
+    "eficácia das estratégias",
+    "nova pesquisa dos 90 conteúdos",
+    "releitura de todo Gary/Davi ou do vault"
+  ],
+  "ai_memory_write": false,
+  "obsidian_incorporated": true,
+  "skill_installed_revision": 5,
+  "prepared_skill_revision": 5,
+  "skill_install_verified": true,
+  "integrated_at": "2026-10-28T10:45:09-03:00"
+}

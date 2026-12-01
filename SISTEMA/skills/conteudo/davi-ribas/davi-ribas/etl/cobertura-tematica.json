@@ -1,0 +1,4398 @@
+[
+  {
+    "source_id": "ig:CvS1qLpouTz",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "evolucao-e-contradicoes-do-metodo"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:CxyzQkfrJI5",
+    "search_status": "quarantined",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DC7iV30PI1z",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DC9S2XKufcT",
+    "search_status": "no_text",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DCuwXPCPgP2",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "mito-rito-doutrina",
+      "conteudo-de-captacao-e-conversao",
+      "retencao-e-ltv",
+      "doutrina-e-crencas",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DCxpYO6Nqre",
+    "search_status": "quarantined",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DDFORV2uvUq",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "atencao-e-viralizacao",
+      "ofertas-e-monetizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DDSl4aXSDzo",
+    "search_status": "indexed_with_caveats",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DDUgApkRgM6",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "lideranca",
+      "estudos-de-caso",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DDVaqkDR7hs",
+    "search_status": "quarantined",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DDXIIJiuPFm",
+    "search_status": "indexed_with_caveats",
+    "topics_automatic": [
+      "inimigo-em-comum",
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DDXm2APvvl_",
+    "search_status": "indexed_with_caveats",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "marketing-ideologico",
+      "comunicacao-e-retorica",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DDZ_8Hev7Jr",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DDadYswvpna",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "marketing-ideologico",
+      "identidade-e-pertencimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DDc4Z1GPHbP",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marketing-ideologico",
+      "clientes-e-publico",
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DDh9tehPkVf",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "identidade-e-pertencimento",
+      "ecossistema-de-produtos",
+      "estudos-de-caso"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DDkwFaSPniH",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "estudos-de-caso",
+      "vendas-e-confianca",
+      "ofertas-e-monetizacao",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DDrN9NaOPLp",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "grande-ideal",
+      "criacao-de-movimento",
+      "marketing-ideologico",
+      "lideranca",
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DE-eoZxvB6H",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "lideranca",
+      "marca-e-diferenciacao",
+      "cultura-brasileira-e-identidade",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DE-zIt-v25P",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "ofertas-e-monetizacao",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DE5mKR0v5n7",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "identidade-e-pertencimento",
+      "cultura-brasileira-e-identidade",
+      "comunidade-engajada",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DE7y6LGRSXu",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "bolhas-e-algoritmos",
+      "marketing-ideologico",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DE8EHlBvs8A",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "marketing-ideologico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DEBNWcoP0CA",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DEGYNtaP6wD",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "marketing-ideologico",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DEinw23vlms",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "atencao-e-viralizacao",
+      "lideranca",
+      "criacao-de-movimento",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DEqamI0h8g0",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "lideranca"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DEutQsCB1CZ",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DFBDV_xxIty",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "repertorio-e-criatividade",
+      "marketing-ideologico",
+      "lideranca",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DFDU3qSR3tF",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "planejamento-editorial",
+      "criacao-de-movimento",
+      "lideranca",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DFF2pKCxHJP",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marketing-ideologico",
+      "criacao-de-movimento",
+      "narrativa-e-storytelling",
+      "grande-ideal",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DFNoANROs3h",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DFQQ7NROXjn",
+    "search_status": "quarantined",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DGERN4CP1-U",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "narrativa-e-storytelling",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DGUA-Rss4TD",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DJILpPzxD-6",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marca-e-diferenciacao",
+      "vendas-e-confianca",
+      "inimigo-em-comum",
+      "ia-e-soberania-cognitiva",
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DJowDN9twXu",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DTfqAlkFLS6",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marca-e-diferenciacao",
+      "marketing-ideologico",
+      "clientes-e-publico",
+      "comunidade-engajada",
+      "ecossistema-de-produtos",
+      "identidade-e-pertencimento",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DTv_SaMj2JZ",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "autoralidade-e-autenticidade",
+      "evolucao-e-contradicoes-do-metodo",
+      "clientes-e-publico",
+      "cultura-brasileira-e-identidade",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DTyXdjykS1z",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DUHJCPEkYUo",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "estudos-de-caso",
+      "ecossistema-de-produtos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DVCn5hCEWBt",
+    "search_status": "indexed_with_caveats",
+    "topics_automatic": [
+      "jornada-do-heroi"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DVgbfpBjvo2",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "marca-e-diferenciacao",
+      "estudos-de-caso",
+      "identidade-e-pertencimento",
+      "criacao-de-movimento",
+      "memoria-rag-e-avaliacao",
+      "conteudo-de-captacao-e-conversao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DW9z5EPjgeg",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "ia-e-soberania-cognitiva",
+      "autoralidade-e-autenticidade",
+      "vendas-e-confianca",
+      "repertorio-e-criatividade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DWC1uQzjmnT",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "marca-e-diferenciacao",
+      "clientes-e-publico",
+      "vendas-e-confianca",
+      "grande-ideal",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DWCHLBJjh47",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "repertorio-e-criatividade",
+      "doutrina-e-crencas",
+      "comunidade-engajada",
+      "clientes-e-publico",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DWFVBTxjt0g",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "marca-e-diferenciacao",
+      "memoria-rag-e-avaliacao",
+      "cultura-brasileira-e-identidade",
+      "posicionamento",
+      "comunidade-engajada",
+      "simbolos-e-linguagem",
+      "doutrina-e-crencas",
+      "vendas-e-confianca",
+      "marketing-ideologico",
+      "comunicacao-e-retorica",
+      "planejamento-editorial",
+      "identidade-e-pertencimento",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DWHm67qDuJK",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marca-e-diferenciacao",
+      "clientes-e-publico",
+      "posicionamento",
+      "comunidade-engajada",
+      "atencao-e-viralizacao",
+      "repertorio-e-criatividade",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DWKP9RNjhn7",
+    "search_status": "indexed_with_caveats",
+    "topics_automatic": [
+      "atencao-e-viralizacao",
+      "clientes-e-publico",
+      "cultura-brasileira-e-identidade",
+      "bolhas-e-algoritmos",
+      "doutrina-e-crencas"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DWYwELQjgXi",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "ia-e-soberania-cognitiva",
+      "criacao-de-movimento",
+      "historia-de-origem",
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DWd5y7NjnjP",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "lideranca",
+      "repertorio-e-criatividade",
+      "criacao-de-movimento",
+      "grande-ideal",
+      "narrativa-e-storytelling",
+      "identidade-e-pertencimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DWjQWKnDuaC",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DWkSlXwDjud",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "marca-e-diferenciacao",
+      "criacao-de-movimento",
+      "vendas-e-confianca",
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "comunidade-engajada",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DWqztfojhCt",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DWuik5SDhp0",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "repertorio-e-criatividade",
+      "marca-e-diferenciacao",
+      "posicionamento",
+      "identidade-e-pertencimento",
+      "ia-e-soberania-cognitiva",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DXNP66eDo3v",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "posicionamento",
+      "marca-e-diferenciacao",
+      "identidade-e-pertencimento",
+      "ia-e-soberania-cognitiva",
+      "estudos-de-caso"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DY-VOISOyxc",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "identidade-e-pertencimento",
+      "mito-rito-doutrina",
+      "grande-ideal",
+      "evolucao-e-contradicoes-do-metodo",
+      "repertorio-e-criatividade",
+      "ia-e-soberania-cognitiva",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DYsYb2wui1A",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "repertorio-e-criatividade",
+      "autoralidade-e-autenticidade",
+      "ofertas-e-monetizacao",
+      "marca-e-diferenciacao",
+      "cultura-brasileira-e-identidade",
+      "comunicacao-e-retorica",
+      "clientes-e-publico",
+      "marketing-ideologico",
+      "ia-e-soberania-cognitiva",
+      "evolucao-e-contradicoes-do-metodo"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DYvEgqnOR7J",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "jornada-do-heroi",
+      "autoralidade-e-autenticidade",
+      "clientes-e-publico",
+      "repertorio-e-criatividade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZ-1UZCuf9y",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marca-e-diferenciacao",
+      "evolucao-e-contradicoes-do-metodo",
+      "comunidade-engajada",
+      "comunicacao-e-retorica",
+      "bolhas-e-algoritmos",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZ-DAYJuXph",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "arquetipos-e-personagem",
+      "posicionamento",
+      "jornada-do-heroi",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZ2uVaBugB5",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "repertorio-e-criatividade",
+      "ia-e-soberania-cognitiva",
+      "simbolos-e-linguagem",
+      "marca-e-diferenciacao",
+      "atencao-e-viralizacao",
+      "ofertas-e-monetizacao",
+      "estudos-de-caso",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZ3K87XueDl",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "autoralidade-e-autenticidade",
+      "marca-e-diferenciacao",
+      "evolucao-e-contradicoes-do-metodo",
+      "estudos-de-caso",
+      "clientes-e-publico",
+      "repertorio-e-criatividade",
+      "identidade-e-pertencimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZ5n7mHO3IX",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "bolhas-e-algoritmos",
+      "simbolos-e-linguagem",
+      "marca-e-diferenciacao",
+      "cultura-brasileira-e-identidade",
+      "ia-e-soberania-cognitiva",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZ71sZhu6LU",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "repertorio-e-criatividade",
+      "bolhas-e-algoritmos",
+      "arquetipos-e-personagem",
+      "posicionamento",
+      "planejamento-editorial",
+      "marca-e-diferenciacao",
+      "grande-ideal",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZ7XfLsOLCj",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "marca-e-diferenciacao",
+      "estudos-de-caso",
+      "bolhas-e-algoritmos",
+      "autoralidade-e-autenticidade",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZ8UYiQuRQP",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "bolhas-e-algoritmos",
+      "comunidade-engajada",
+      "atencao-e-viralizacao",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZV5UMQu4v8",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZnxCG7OqXc",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "identidade-e-pertencimento",
+      "posicionamento",
+      "marca-e-diferenciacao",
+      "criacao-de-movimento",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZqGB37OaVb",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "autoralidade-e-autenticidade",
+      "ia-e-soberania-cognitiva",
+      "repertorio-e-criatividade",
+      "ofertas-e-monetizacao",
+      "marca-e-diferenciacao",
+      "estudos-de-caso",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZsWT_QuMFQ",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "simbolos-e-linguagem",
+      "cultura-brasileira-e-identidade",
+      "repertorio-e-criatividade",
+      "posicionamento",
+      "marca-e-diferenciacao",
+      "jornada-do-heroi",
+      "ia-e-soberania-cognitiva",
+      "estudos-de-caso",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZvdWfbOQpp",
+    "search_status": "indexed_with_caveats",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "criacao-de-movimento",
+      "marca-e-diferenciacao",
+      "comunidade-engajada",
+      "bolhas-e-algoritmos",
+      "repertorio-e-criatividade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DZyJaSmOD4W",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "marca-e-diferenciacao",
+      "lideranca",
+      "grande-ideal",
+      "atencao-e-viralizacao",
+      "simbolos-e-linguagem",
+      "repertorio-e-criatividade",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Da0F1gVOVZv",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "inimigo-em-comum",
+      "criacao-de-movimento",
+      "clientes-e-publico",
+      "grande-ideal",
+      "comunidade-engajada",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "lideranca"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Da0_j3luT27",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "posicionamento",
+      "clientes-e-publico",
+      "vendas-e-confianca",
+      "marca-e-diferenciacao",
+      "simbolos-e-linguagem",
+      "marketing-ideologico",
+      "lideranca",
+      "grande-ideal",
+      "evolucao-e-contradicoes-do-metodo",
+      "cultura-brasileira-e-identidade",
+      "criacao-de-movimento",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Da0h62uuqjw",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "bolhas-e-algoritmos",
+      "narrativa-e-storytelling",
+      "identidade-e-pertencimento",
+      "criacao-de-movimento",
+      "atencao-e-viralizacao",
+      "vendas-e-confianca",
+      "cultura-brasileira-e-identidade",
+      "comunidade-engajada",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Da3IsD6OVzY",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "lideranca",
+      "criacao-de-movimento",
+      "marca-e-diferenciacao",
+      "cultura-brasileira-e-identidade",
+      "comunidade-engajada",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Da5e5WsRGNK",
+    "search_status": "quarantined",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DaApbqXOJ9t",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marca-e-diferenciacao",
+      "vendas-e-confianca",
+      "evolucao-e-contradicoes-do-metodo",
+      "comunicacao-e-retorica",
+      "posicionamento",
+      "cultura-brasileira-e-identidade",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DaBdrQMOBh-",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marca-e-diferenciacao",
+      "posicionamento",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DaDTqdOO12T",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marca-e-diferenciacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DaGmcjBuf7n",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "simbolos-e-linguagem",
+      "ia-e-soberania-cognitiva",
+      "repertorio-e-criatividade",
+      "grande-ideal",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DaN4frKuLOs",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "simbolos-e-linguagem",
+      "ia-e-soberania-cognitiva",
+      "estudos-de-caso",
+      "cultura-brasileira-e-identidade",
+      "clientes-e-publico",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DaNeC3WOBeV",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "repertorio-e-criatividade",
+      "simbolos-e-linguagem",
+      "ia-e-soberania-cognitiva",
+      "cultura-brasileira-e-identidade",
+      "comunicacao-e-retorica",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DaQyPp3OimV",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "simbolos-e-linguagem",
+      "ia-e-soberania-cognitiva",
+      "repertorio-e-criatividade",
+      "marca-e-diferenciacao",
+      "grande-ideal",
+      "estudos-de-caso"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DaSx-A4O1tq",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "simbolos-e-linguagem",
+      "ia-e-soberania-cognitiva",
+      "vendas-e-confianca",
+      "bolhas-e-algoritmos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Dad8iZiOmWY",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "vendas-e-confianca",
+      "clientes-e-publico",
+      "inimigo-em-comum",
+      "grande-ideal",
+      "estudos-de-caso"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DadBv4iupl2",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "jornada-do-heroi",
+      "identidade-e-pertencimento",
+      "simbolos-e-linguagem",
+      "historia-de-origem",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DadcSv8uQYT",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "vendas-e-confianca",
+      "grande-ideal",
+      "historia-de-origem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Dafs0rTOY_x",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "vendas-e-confianca",
+      "clientes-e-publico",
+      "grande-ideal",
+      "historia-de-origem",
+      "comunicacao-e-retorica",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DagTloUuLN2",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "vendas-e-confianca"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Dai6F6SOGeZ",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "vendas-e-confianca",
+      "grande-ideal",
+      "doutrina-e-crencas"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DaiCfg8OgWN",
+    "search_status": "indexed_with_caveats",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "vendas-e-confianca",
+      "historia-de-origem",
+      "grande-ideal",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DaibPziODnF",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "clientes-e-publico",
+      "evolucao-e-contradicoes-do-metodo",
+      "comunicacao-e-retorica",
+      "vendas-e-confianca"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DajTAJcucT0",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "vendas-e-confianca",
+      "clientes-e-publico",
+      "posicionamento",
+      "conteudo-de-captacao-e-conversao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Daki-6tuKtK",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "vendas-e-confianca",
+      "clientes-e-publico",
+      "estudos-de-caso"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Dau-iQGuPEu",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "jornada-do-heroi",
+      "clientes-e-publico",
+      "narrativa-e-storytelling",
+      "inimigo-em-comum",
+      "grande-ideal",
+      "comunidade-engajada",
+      "marca-e-diferenciacao",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DavXmhQu2Rj",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "bolhas-e-algoritmos",
+      "clientes-e-publico",
+      "narrativa-e-storytelling",
+      "atencao-e-viralizacao",
+      "marca-e-diferenciacao",
+      "jornada-do-heroi",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Dax6x6wOJht",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "posicionamento",
+      "grande-ideal",
+      "simbolos-e-linguagem",
+      "marca-e-diferenciacao",
+      "lideranca",
+      "criacao-de-movimento",
+      "inimigo-em-comum",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DaxfgVyup-7",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "mito-rito-doutrina",
+      "comunidade-engajada",
+      "identidade-e-pertencimento",
+      "bolhas-e-algoritmos",
+      "doutrina-e-crencas",
+      "retencao-e-ltv",
+      "criacao-de-movimento",
+      "atencao-e-viralizacao",
+      "narrativa-e-storytelling",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "evolucao-e-contradicoes-do-metodo",
+      "ecossistema-de-produtos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Db-vNyHOkFN",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "ia-e-soberania-cognitiva",
+      "repertorio-e-criatividade",
+      "bolhas-e-algoritmos",
+      "ofertas-e-monetizacao",
+      "identidade-e-pertencimento",
+      "grande-ideal",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Db4EwrEuZi_",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "autoralidade-e-autenticidade",
+      "marca-e-diferenciacao",
+      "repertorio-e-criatividade",
+      "posicionamento",
+      "ofertas-e-monetizacao",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Db5p9b7ug7v",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "autoralidade-e-autenticidade",
+      "marca-e-diferenciacao",
+      "bolhas-e-algoritmos",
+      "clientes-e-publico",
+      "posicionamento",
+      "ia-e-soberania-cognitiva",
+      "ofertas-e-monetizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Db6dO-4uzgO",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "repertorio-e-criatividade",
+      "autoralidade-e-autenticidade",
+      "posicionamento",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "ia-e-soberania-cognitiva"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Db9ZkkNu0Bz",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "autoralidade-e-autenticidade",
+      "repertorio-e-criatividade",
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbBM2MIukK7",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "arquetipos-e-personagem",
+      "marca-e-diferenciacao",
+      "evolucao-e-contradicoes-do-metodo",
+      "estudos-de-caso",
+      "autoralidade-e-autenticidade",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbB_dRRuPBC",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "arquetipos-e-personagem",
+      "simbolos-e-linguagem",
+      "posicionamento",
+      "inimigo-em-comum"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbBnf4busr7",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "arquetipos-e-personagem",
+      "posicionamento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbECtbaOsQk",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "arquetipos-e-personagem",
+      "marca-e-diferenciacao",
+      "posicionamento",
+      "bolhas-e-algoritmos",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbEchcmutO1",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "arquetipos-e-personagem",
+      "narrativa-e-storytelling",
+      "doutrina-e-crencas",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbEu0ohOkks",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "arquetipos-e-personagem",
+      "narrativa-e-storytelling",
+      "jornada-do-heroi",
+      "simbolos-e-linguagem",
+      "marca-e-diferenciacao",
+      "inimigo-em-comum",
+      "historia-de-origem",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbGZRwBujtB",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "arquetipos-e-personagem",
+      "repertorio-e-criatividade",
+      "inimigo-em-comum",
+      "estudos-de-caso",
+      "comunicacao-e-retorica",
+      "bolhas-e-algoritmos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbGvB6BOWod",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "arquetipos-e-personagem",
+      "cultura-brasileira-e-identidade",
+      "vendas-e-confianca",
+      "ofertas-e-monetizacao",
+      "marca-e-diferenciacao",
+      "grande-ideal"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbUExxNO0bR",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marca-e-diferenciacao",
+      "autoralidade-e-autenticidade",
+      "simbolos-e-linguagem",
+      "repertorio-e-criatividade",
+      "comunicacao-e-retorica",
+      "ofertas-e-monetizacao",
+      "marketing-ideologico",
+      "estudos-de-caso",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbV0kl9OUO4",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "autoralidade-e-autenticidade",
+      "repertorio-e-criatividade",
+      "marca-e-diferenciacao",
+      "grande-ideal",
+      "clientes-e-publico",
+      "vendas-e-confianca",
+      "ofertas-e-monetizacao",
+      "evolucao-e-contradicoes-do-metodo"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbWefU1upoC",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "identidade-e-pertencimento",
+      "estudos-de-caso",
+      "posicionamento",
+      "repertorio-e-criatividade",
+      "ofertas-e-monetizacao",
+      "marca-e-diferenciacao",
+      "comunicacao-e-retorica",
+      "autoralidade-e-autenticidade",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbY5YIGOyEQ",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "repertorio-e-criatividade",
+      "autoralidade-e-autenticidade",
+      "marca-e-diferenciacao",
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "marketing-ideologico",
+      "identidade-e-pertencimento",
+      "clientes-e-publico",
+      "ofertas-e-monetizacao",
+      "jornada-do-heroi",
+      "inimigo-em-comum"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbYKQJBuNiq",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "simbolos-e-linguagem",
+      "clientes-e-publico",
+      "autoralidade-e-autenticidade",
+      "atencao-e-viralizacao",
+      "posicionamento",
+      "ofertas-e-monetizacao",
+      "marca-e-diferenciacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbZFtBaOfod",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "posicionamento",
+      "autoralidade-e-autenticidade",
+      "simbolos-e-linguagem",
+      "marketing-ideologico",
+      "bolhas-e-algoritmos",
+      "ofertas-e-monetizacao",
+      "marca-e-diferenciacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbZbHiqOMc4",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "autoralidade-e-autenticidade",
+      "posicionamento",
+      "ofertas-e-monetizacao",
+      "simbolos-e-linguagem",
+      "repertorio-e-criatividade",
+      "marketing-ideologico",
+      "identidade-e-pertencimento",
+      "ia-e-soberania-cognitiva",
+      "comunicacao-e-retorica",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbazrsKOnut",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "repertorio-e-criatividade",
+      "posicionamento",
+      "autoralidade-e-autenticidade",
+      "simbolos-e-linguagem",
+      "marca-e-diferenciacao",
+      "comunicacao-e-retorica",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DblW0D7Of7T",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "repertorio-e-criatividade",
+      "marca-e-diferenciacao",
+      "autoralidade-e-autenticidade",
+      "narrativa-e-storytelling"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Dbltx00uq_j",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "repertorio-e-criatividade",
+      "clientes-e-publico",
+      "bolhas-e-algoritmos",
+      "atencao-e-viralizacao",
+      "posicionamento",
+      "ofertas-e-monetizacao",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:DbnsgJ0uuHN",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "autoralidade-e-autenticidade",
+      "comunicacao-e-retorica",
+      "repertorio-e-criatividade",
+      "simbolos-e-linguagem",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "identidade-e-pertencimento",
+      "clientes-e-publico",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Dbog5Kque32",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "posicionamento",
+      "clientes-e-publico",
+      "evolucao-e-contradicoes-do-metodo",
+      "comunicacao-e-retorica",
+      "ofertas-e-monetizacao",
+      "marca-e-diferenciacao",
+      "lideranca",
+      "comunidade-engajada",
+      "autoralidade-e-autenticidade",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "ig:Dbq9SglO8tb",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunicacao-e-retorica",
+      "ia-e-soberania-cognitiva",
+      "autoralidade-e-autenticidade",
+      "repertorio-e-criatividade",
+      "posicionamento",
+      "marca-e-diferenciacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:-P1qiGInN5o",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "identidade-e-pertencimento",
+      "comunidade-engajada",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:0yIw87fC_8s",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "bolhas-e-algoritmos",
+      "comunicacao-e-retorica",
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "lideranca",
+      "atencao-e-viralizacao",
+      "funis-de-doutrinacao",
+      "narrativa-e-storytelling",
+      "planejamento-editorial",
+      "mito-rito-doutrina",
+      "cultura-brasileira-e-identidade",
+      "doutrina-e-crencas",
+      "grande-ideal",
+      "marca-e-diferenciacao",
+      "inimigo-em-comum",
+      "conteudo-de-captacao-e-conversao",
+      "vendas-e-confianca",
+      "clientes-e-publico",
+      "posicionamento",
+      "marketing-ideologico",
+      "evolucao-e-contradicoes-do-metodo",
+      "estudos-de-caso",
+      "retencao-e-ltv",
+      "identidade-e-pertencimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:10xqsQgAQx0",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:1E7533Y8h6c",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "bolhas-e-algoritmos",
+      "atencao-e-viralizacao",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:1c-M-Iuc_cs",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "grande-ideal"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:1c8maLmeo_8",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "ofertas-e-monetizacao",
+      "clientes-e-publico",
+      "criacao-de-movimento",
+      "planejamento-editorial",
+      "comunidade-engajada",
+      "mito-rito-doutrina",
+      "vendas-e-confianca",
+      "conteudo-de-captacao-e-conversao",
+      "atencao-e-viralizacao",
+      "funis-de-doutrinacao",
+      "lideranca",
+      "ecossistema-de-produtos",
+      "narrativa-e-storytelling",
+      "marca-e-diferenciacao",
+      "cultura-brasileira-e-identidade",
+      "identidade-e-pertencimento",
+      "estudos-de-caso",
+      "comunicacao-e-retorica",
+      "inimigo-em-comum",
+      "ia-e-soberania-cognitiva",
+      "grande-ideal",
+      "posicionamento",
+      "marketing-ideologico",
+      "jornada-do-heroi"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:1x3V513riFY",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "mito-rito-doutrina",
+      "comunidade-engajada",
+      "comunicacao-e-retorica",
+      "doutrina-e-crencas",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:2FUP2WKaaz8",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "identidade-e-pertencimento",
+      "comunidade-engajada",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:2bVkKvmvSwk",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marketing-ideologico",
+      "conteudo-de-captacao-e-conversao",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:2orqwZg6s0E",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunidade-engajada",
+      "doutrina-e-crencas",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "cultura-brasileira-e-identidade",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:3RUROpzuaMM",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:4FGE3UNmxCY",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "lideranca",
+      "criacao-de-movimento",
+      "marca-e-diferenciacao",
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:4WQJC6j13UE",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:4enmJpzDezI",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "comunidade-engajada",
+      "inimigo-em-comum",
+      "doutrina-e-crencas",
+      "lideranca",
+      "criacao-de-movimento",
+      "grande-ideal",
+      "identidade-e-pertencimento",
+      "mito-rito-doutrina",
+      "simbolos-e-linguagem",
+      "historia-de-origem",
+      "funis-de-doutrinacao",
+      "comunicacao-e-retorica",
+      "retencao-e-ltv",
+      "estudos-de-caso",
+      "bolhas-e-algoritmos",
+      "posicionamento",
+      "marca-e-diferenciacao",
+      "vendas-e-confianca",
+      "marketing-ideologico",
+      "jornada-do-heroi",
+      "evolucao-e-contradicoes-do-metodo",
+      "ecossistema-de-produtos",
+      "cultura-brasileira-e-identidade",
+      "ofertas-e-monetizacao",
+      "atencao-e-viralizacao",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:4ofpb7IoleI",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "posicionamento",
+      "criacao-de-movimento",
+      "clientes-e-publico",
+      "marketing-ideologico",
+      "lideranca",
+      "doutrina-e-crencas"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:51r4PaZn7Vg",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "grande-ideal",
+      "estudos-de-caso",
+      "criacao-de-movimento",
+      "lideranca",
+      "inimigo-em-comum",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:54FBcNv36-Q",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunidade-engajada",
+      "lideranca",
+      "simbolos-e-linguagem",
+      "posicionamento",
+      "grande-ideal",
+      "evolucao-e-contradicoes-do-metodo"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:5979Og1EEqg",
+    "search_status": "indexed_with_caveats",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "clientes-e-publico",
+      "doutrina-e-crencas",
+      "cultura-brasileira-e-identidade",
+      "marketing-ideologico",
+      "identidade-e-pertencimento",
+      "narrativa-e-storytelling",
+      "funis-de-doutrinacao",
+      "comunicacao-e-retorica",
+      "planejamento-editorial",
+      "inimigo-em-comum",
+      "grande-ideal",
+      "mito-rito-doutrina",
+      "marca-e-diferenciacao",
+      "atencao-e-viralizacao",
+      "ofertas-e-monetizacao",
+      "lideranca",
+      "memoria-rag-e-avaliacao",
+      "estudos-de-caso",
+      "ecossistema-de-produtos",
+      "conteudo-de-captacao-e-conversao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:5StqFVD-GMM",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "lideranca",
+      "grande-ideal",
+      "comunidade-engajada",
+      "identidade-e-pertencimento",
+      "inimigo-em-comum",
+      "comunicacao-e-retorica",
+      "mito-rito-doutrina",
+      "marca-e-diferenciacao",
+      "posicionamento",
+      "estudos-de-caso",
+      "ecossistema-de-produtos",
+      "doutrina-e-crencas",
+      "cultura-brasileira-e-identidade",
+      "jornada-do-heroi",
+      "clientes-e-publico",
+      "marketing-ideologico",
+      "vendas-e-confianca",
+      "retencao-e-ltv",
+      "funis-de-doutrinacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:5qRyNBXPWFU",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "planejamento-editorial",
+      "funis-de-doutrinacao",
+      "conteudo-de-captacao-e-conversao",
+      "vendas-e-confianca",
+      "narrativa-e-storytelling",
+      "mito-rito-doutrina",
+      "doutrina-e-crencas"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:5y3WGAi7h08",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "lideranca",
+      "estudos-de-caso",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "grande-ideal",
+      "ecossistema-de-produtos",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:6mQAoCQcsB8",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "vendas-e-confianca"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:6pPGR5FvH84",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "vendas-e-confianca",
+      "grande-ideal"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:6uV0GUQgulo",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "ofertas-e-monetizacao",
+      "grande-ideal",
+      "criacao-de-movimento",
+      "vendas-e-confianca",
+      "lideranca",
+      "identidade-e-pertencimento",
+      "cultura-brasileira-e-identidade",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:6um5AvfroS0",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunidade-engajada",
+      "narrativa-e-storytelling",
+      "doutrina-e-crencas"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:8YG8WSaQaeo",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "mito-rito-doutrina",
+      "comunidade-engajada",
+      "doutrina-e-crencas",
+      "simbolos-e-linguagem",
+      "narrativa-e-storytelling",
+      "lideranca",
+      "jornada-do-heroi",
+      "historia-de-origem",
+      "evolucao-e-contradicoes-do-metodo"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:9_uLUbv8qsM",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "inimigo-em-comum",
+      "doutrina-e-crencas",
+      "mito-rito-doutrina",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:9brzktirkZo",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "bolhas-e-algoritmos",
+      "marca-e-diferenciacao",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:9gx2u3ZoMQw",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "simbolos-e-linguagem",
+      "lideranca",
+      "identidade-e-pertencimento",
+      "grande-ideal",
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:A-gzKfnHTCw",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "posicionamento",
+      "ecossistema-de-produtos",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:AV8xr-sDyQs",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "atencao-e-viralizacao",
+      "clientes-e-publico",
+      "ofertas-e-monetizacao",
+      "doutrina-e-crencas"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:BiSuXk5Js1g",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "simbolos-e-linguagem",
+      "criacao-de-movimento",
+      "marketing-ideologico",
+      "comunidade-engajada",
+      "comunicacao-e-retorica",
+      "lideranca",
+      "grande-ideal",
+      "clientes-e-publico",
+      "jornada-do-heroi",
+      "identidade-e-pertencimento",
+      "cultura-brasileira-e-identidade",
+      "doutrina-e-crencas",
+      "marca-e-diferenciacao",
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "inimigo-em-comum",
+      "conteudo-de-captacao-e-conversao",
+      "planejamento-editorial",
+      "estudos-de-caso",
+      "mito-rito-doutrina",
+      "historia-de-origem",
+      "funis-de-doutrinacao",
+      "autoralidade-e-autenticidade",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:BnGTR-5nNMc",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "arquetipos-e-personagem",
+      "posicionamento",
+      "clientes-e-publico",
+      "jornada-do-heroi"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:BzoABRceMuE",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunidade-engajada",
+      "ecossistema-de-produtos",
+      "clientes-e-publico",
+      "posicionamento",
+      "lideranca",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ClDGXQ4BTz8",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "narrativa-e-storytelling",
+      "funis-de-doutrinacao",
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "ecossistema-de-produtos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Cq9XwCvBAj4",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunicacao-e-retorica",
+      "lideranca",
+      "criacao-de-movimento",
+      "posicionamento",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "conteudo-de-captacao-e-conversao",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Cs4_uajl5vw",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:D-bLyufBKss",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunidade-engajada",
+      "comunicacao-e-retorica",
+      "criacao-de-movimento",
+      "marca-e-diferenciacao",
+      "lideranca",
+      "clientes-e-publico",
+      "identidade-e-pertencimento",
+      "cultura-brasileira-e-identidade",
+      "atencao-e-viralizacao",
+      "ofertas-e-monetizacao",
+      "estudos-de-caso",
+      "bolhas-e-algoritmos",
+      "simbolos-e-linguagem",
+      "evolucao-e-contradicoes-do-metodo",
+      "autoralidade-e-autenticidade",
+      "vendas-e-confianca",
+      "marketing-ideologico",
+      "retencao-e-ltv",
+      "posicionamento",
+      "planejamento-editorial",
+      "historia-de-origem",
+      "funis-de-doutrinacao",
+      "doutrina-e-crencas",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:DhioPQA8EQ8",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "inimigo-em-comum",
+      "grande-ideal",
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Dhoigkc6Wn8",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "repertorio-e-criatividade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Drd3sHpSRFg",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "vendas-e-confianca",
+      "ofertas-e-monetizacao",
+      "clientes-e-publico",
+      "doutrina-e-crencas",
+      "marca-e-diferenciacao",
+      "lideranca",
+      "grande-ideal",
+      "cultura-brasileira-e-identidade",
+      "criacao-de-movimento",
+      "simbolos-e-linguagem",
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "inimigo-em-comum",
+      "estudos-de-caso",
+      "comunicacao-e-retorica",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:EPkIG3ZdD_Y",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "grande-ideal",
+      "lideranca",
+      "marketing-ideologico",
+      "clientes-e-publico",
+      "doutrina-e-crencas",
+      "marca-e-diferenciacao",
+      "narrativa-e-storytelling",
+      "posicionamento",
+      "atencao-e-viralizacao",
+      "inimigo-em-comum",
+      "estudos-de-caso",
+      "mito-rito-doutrina",
+      "comunicacao-e-retorica",
+      "vendas-e-confianca",
+      "identidade-e-pertencimento",
+      "cultura-brasileira-e-identidade",
+      "ofertas-e-monetizacao",
+      "jornada-do-heroi",
+      "planejamento-editorial",
+      "evolucao-e-contradicoes-do-metodo",
+      "arquetipos-e-personagem",
+      "simbolos-e-linguagem",
+      "retencao-e-ltv",
+      "ecossistema-de-produtos",
+      "bolhas-e-algoritmos",
+      "ia-e-soberania-cognitiva",
+      "funis-de-doutrinacao",
+      "funil-cnp",
+      "conteudo-de-captacao-e-conversao",
+      "historia-de-origem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ERhLhEHJM-w",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "cultura-brasileira-e-identidade",
+      "bolhas-e-algoritmos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:EkIaPFPPOis",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:FDPI96AVqRU",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunidade-engajada",
+      "lideranca",
+      "identidade-e-pertencimento",
+      "narrativa-e-storytelling",
+      "grande-ideal",
+      "ecossistema-de-produtos",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:GojXcvhtwkQ",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "lideranca",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:H08odrIw82M",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "atencao-e-viralizacao",
+      "ecossistema-de-produtos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:H1b-kz7yEZY",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:HM9z-CLSP5E",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "vendas-e-confianca",
+      "lideranca",
+      "funis-de-doutrinacao",
+      "doutrina-e-crencas",
+      "criacao-de-movimento",
+      "mito-rito-doutrina",
+      "ofertas-e-monetizacao",
+      "estudos-de-caso",
+      "posicionamento",
+      "comunidade-engajada",
+      "atencao-e-viralizacao",
+      "evolucao-e-contradicoes-do-metodo",
+      "marketing-ideologico",
+      "comunicacao-e-retorica",
+      "simbolos-e-linguagem",
+      "marca-e-diferenciacao",
+      "jornada-do-heroi",
+      "identidade-e-pertencimento",
+      "ecossistema-de-produtos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:HWfQa9s5R9k",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "lideranca",
+      "grande-ideal",
+      "identidade-e-pertencimento",
+      "ia-e-soberania-cognitiva",
+      "jornada-do-heroi",
+      "marca-e-diferenciacao",
+      "atencao-e-viralizacao",
+      "estudos-de-caso",
+      "comunicacao-e-retorica",
+      "clientes-e-publico",
+      "arquetipos-e-personagem",
+      "vendas-e-confianca",
+      "ecossistema-de-produtos",
+      "cultura-brasileira-e-identidade",
+      "simbolos-e-linguagem",
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "mito-rito-doutrina",
+      "inimigo-em-comum",
+      "evolucao-e-contradicoes-do-metodo",
+      "conteudo-de-captacao-e-conversao",
+      "bolhas-e-algoritmos",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:HXkYTJLgkOA",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "ia-e-soberania-cognitiva",
+      "atencao-e-viralizacao",
+      "marca-e-diferenciacao",
+      "vendas-e-confianca",
+      "clientes-e-publico",
+      "memoria-rag-e-avaliacao",
+      "inimigo-em-comum",
+      "jornada-do-heroi",
+      "grande-ideal",
+      "narrativa-e-storytelling",
+      "posicionamento",
+      "funil-cnp",
+      "estudos-de-caso",
+      "ecossistema-de-produtos",
+      "criacao-de-movimento",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:H_B125Syxb8",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "arquetipos-e-personagem",
+      "clientes-e-publico",
+      "ofertas-e-monetizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:HrufScd9ltk",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "identidade-e-pertencimento",
+      "comunidade-engajada",
+      "vendas-e-confianca",
+      "ofertas-e-monetizacao",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "funis-de-doutrinacao",
+      "criacao-de-movimento",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Hy2xDT-OzlU",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "mito-rito-doutrina",
+      "criacao-de-movimento",
+      "grande-ideal",
+      "lideranca",
+      "comunidade-engajada",
+      "jornada-do-heroi",
+      "identidade-e-pertencimento",
+      "marca-e-diferenciacao",
+      "simbolos-e-linguagem",
+      "funis-de-doutrinacao",
+      "estudos-de-caso",
+      "comunicacao-e-retorica",
+      "vendas-e-confianca",
+      "posicionamento",
+      "ofertas-e-monetizacao",
+      "ia-e-soberania-cognitiva",
+      "cultura-brasileira-e-identidade",
+      "clientes-e-publico",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ITFR0vsxlzk",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "marca-e-diferenciacao",
+      "ia-e-soberania-cognitiva",
+      "estudos-de-caso",
+      "ecossistema-de-produtos",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:InzVfVkYYHM",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "arquetipos-e-personagem",
+      "doutrina-e-crencas",
+      "clientes-e-publico",
+      "evolucao-e-contradicoes-do-metodo",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:K3Sf4UeDmq0",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "atencao-e-viralizacao",
+      "doutrina-e-crencas",
+      "bolhas-e-algoritmos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:K9olZtYx1Ig",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:KxuKH-3BnmY",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:KxxuVivR2dI",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "vendas-e-confianca",
+      "lideranca",
+      "clientes-e-publico",
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "ofertas-e-monetizacao",
+      "grande-ideal",
+      "funis-de-doutrinacao",
+      "doutrina-e-crencas",
+      "posicionamento",
+      "comunicacao-e-retorica",
+      "atencao-e-viralizacao",
+      "narrativa-e-storytelling",
+      "conteudo-de-captacao-e-conversao",
+      "mito-rito-doutrina",
+      "repertorio-e-criatividade",
+      "ecossistema-de-produtos",
+      "retencao-e-ltv",
+      "planejamento-editorial",
+      "evolucao-e-contradicoes-do-metodo",
+      "estudos-de-caso"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:MOoEao4ghQo",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "identidade-e-pertencimento",
+      "cultura-brasileira-e-identidade",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Mo7Lt83cQpg",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "atencao-e-viralizacao",
+      "lideranca",
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "marca-e-diferenciacao",
+      "retencao-e-ltv",
+      "comunicacao-e-retorica",
+      "mito-rito-doutrina",
+      "posicionamento",
+      "marketing-ideologico",
+      "vendas-e-confianca",
+      "ofertas-e-monetizacao",
+      "estudos-de-caso",
+      "autoralidade-e-autenticidade",
+      "inimigo-em-comum",
+      "ecossistema-de-produtos",
+      "doutrina-e-crencas",
+      "cultura-brasileira-e-identidade",
+      "conteudo-de-captacao-e-conversao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Mq99yV-oU6k",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "lideranca",
+      "grande-ideal",
+      "doutrina-e-crencas",
+      "criacao-de-movimento",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:OLjtnHHt6nY",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "atencao-e-viralizacao",
+      "doutrina-e-crencas",
+      "funis-de-doutrinacao",
+      "mito-rito-doutrina",
+      "planejamento-editorial",
+      "lideranca",
+      "comunidade-engajada",
+      "clientes-e-publico",
+      "marca-e-diferenciacao",
+      "criacao-de-movimento",
+      "bolhas-e-algoritmos",
+      "vendas-e-confianca",
+      "conteudo-de-captacao-e-conversao",
+      "comunicacao-e-retorica",
+      "marketing-ideologico",
+      "grande-ideal",
+      "retencao-e-ltv",
+      "autoralidade-e-autenticidade",
+      "ofertas-e-monetizacao",
+      "posicionamento",
+      "estudos-de-caso",
+      "simbolos-e-linguagem",
+      "evolucao-e-contradicoes-do-metodo",
+      "cultura-brasileira-e-identidade",
+      "narrativa-e-storytelling",
+      "jornada-do-heroi"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:O_HHbJjNogw",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "lideranca",
+      "marketing-ideologico",
+      "grande-ideal",
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Pp35XRpV-p4",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:PyH2BuBdGbI",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Q-MZFvB78yk",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "comunicacao-e-retorica",
+      "marketing-ideologico",
+      "conteudo-de-captacao-e-conversao",
+      "clientes-e-publico",
+      "comunidade-engajada",
+      "vendas-e-confianca",
+      "simbolos-e-linguagem",
+      "estudos-de-caso",
+      "marca-e-diferenciacao",
+      "narrativa-e-storytelling",
+      "jornada-do-heroi",
+      "planejamento-editorial",
+      "identidade-e-pertencimento",
+      "retencao-e-ltv",
+      "posicionamento",
+      "ofertas-e-monetizacao",
+      "funis-de-doutrinacao",
+      "cultura-brasileira-e-identidade",
+      "arquetipos-e-personagem",
+      "evolucao-e-contradicoes-do-metodo",
+      "ecossistema-de-produtos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Q9XVYB1CCbw",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "clientes-e-publico",
+      "comunidade-engajada",
+      "marca-e-diferenciacao",
+      "lideranca",
+      "comunicacao-e-retorica",
+      "identidade-e-pertencimento",
+      "grande-ideal",
+      "planejamento-editorial",
+      "doutrina-e-crencas",
+      "vendas-e-confianca",
+      "marketing-ideologico",
+      "inimigo-em-comum",
+      "cultura-brasileira-e-identidade",
+      "atencao-e-viralizacao",
+      "jornada-do-heroi",
+      "ecossistema-de-produtos",
+      "simbolos-e-linguagem",
+      "posicionamento",
+      "ofertas-e-monetizacao",
+      "historia-de-origem",
+      "estudos-de-caso",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:QIreF9tGbxM",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "lideranca",
+      "comunidade-engajada",
+      "comunicacao-e-retorica",
+      "marketing-ideologico",
+      "clientes-e-publico",
+      "simbolos-e-linguagem",
+      "grande-ideal",
+      "doutrina-e-crencas",
+      "repertorio-e-criatividade",
+      "evolucao-e-contradicoes-do-metodo",
+      "cultura-brasileira-e-identidade",
+      "vendas-e-confianca",
+      "posicionamento",
+      "estudos-de-caso",
+      "atencao-e-viralizacao",
+      "narrativa-e-storytelling",
+      "memoria-rag-e-avaliacao",
+      "marca-e-diferenciacao",
+      "ecossistema-de-produtos",
+      "conteudo-de-captacao-e-conversao",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:R5JJeWzcjPE",
+    "search_status": "indexed_with_caveats",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "criacao-de-movimento",
+      "repertorio-e-criatividade",
+      "ia-e-soberania-cognitiva",
+      "marca-e-diferenciacao",
+      "grande-ideal",
+      "comunicacao-e-retorica",
+      "identidade-e-pertencimento",
+      "estudos-de-caso",
+      "comunidade-engajada",
+      "mito-rito-doutrina",
+      "lideranca",
+      "bolhas-e-algoritmos",
+      "atencao-e-viralizacao",
+      "vendas-e-confianca",
+      "simbolos-e-linguagem",
+      "narrativa-e-storytelling",
+      "historia-de-origem",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:RFxXgX3iPAY",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "clientes-e-publico",
+      "ofertas-e-monetizacao",
+      "criacao-de-movimento",
+      "comunicacao-e-retorica",
+      "autoralidade-e-autenticidade",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:RovDoH5n1gY",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "criacao-de-movimento",
+      "posicionamento",
+      "marketing-ideologico",
+      "comunidade-engajada",
+      "lideranca",
+      "comunicacao-e-retorica",
+      "marca-e-diferenciacao",
+      "ecossistema-de-produtos",
+      "atencao-e-viralizacao",
+      "ofertas-e-monetizacao",
+      "funis-de-doutrinacao",
+      "grande-ideal",
+      "evolucao-e-contradicoes-do-metodo",
+      "vendas-e-confianca",
+      "repertorio-e-criatividade",
+      "identidade-e-pertencimento",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:SY1vOmR7RHo",
+    "search_status": "indexed_with_caveats",
+    "topics_automatic": [
+      "comunidade-engajada",
+      "criacao-de-movimento",
+      "clientes-e-publico",
+      "atencao-e-viralizacao",
+      "doutrina-e-crencas",
+      "lideranca",
+      "grande-ideal",
+      "posicionamento",
+      "mito-rito-doutrina",
+      "marketing-ideologico",
+      "identidade-e-pertencimento",
+      "vendas-e-confianca",
+      "marca-e-diferenciacao",
+      "conteudo-de-captacao-e-conversao",
+      "estudos-de-caso",
+      "funis-de-doutrinacao",
+      "ofertas-e-monetizacao",
+      "cultura-brasileira-e-identidade",
+      "arquetipos-e-personagem",
+      "comunicacao-e-retorica",
+      "ecossistema-de-produtos",
+      "planejamento-editorial",
+      "inimigo-em-comum",
+      "evolucao-e-contradicoes-do-metodo",
+      "narrativa-e-storytelling",
+      "ia-e-soberania-cognitiva",
+      "autoralidade-e-autenticidade",
+      "simbolos-e-linguagem",
+      "retencao-e-ltv",
+      "jornada-do-heroi",
+      "historia-de-origem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:SokdIzRRETY",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "clientes-e-publico",
+      "comunidade-engajada",
+      "doutrina-e-crencas",
+      "comunicacao-e-retorica",
+      "narrativa-e-storytelling",
+      "mito-rito-doutrina",
+      "ofertas-e-monetizacao",
+      "evolucao-e-contradicoes-do-metodo",
+      "cultura-brasileira-e-identidade",
+      "vendas-e-confianca",
+      "marketing-ideologico",
+      "jornada-do-heroi",
+      "ia-e-soberania-cognitiva",
+      "grande-ideal",
+      "atencao-e-viralizacao",
+      "marca-e-diferenciacao",
+      "lideranca",
+      "funis-de-doutrinacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:TdznIiSEq1w",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marketing-ideologico",
+      "posicionamento",
+      "marca-e-diferenciacao",
+      "comunidade-engajada",
+      "estudos-de-caso",
+      "clientes-e-publico",
+      "ecossistema-de-produtos",
+      "doutrina-e-crencas",
+      "criacao-de-movimento",
+      "mito-rito-doutrina",
+      "atencao-e-viralizacao",
+      "inimigo-em-comum",
+      "lideranca",
+      "funis-de-doutrinacao",
+      "narrativa-e-storytelling",
+      "evolucao-e-contradicoes-do-metodo",
+      "cultura-brasileira-e-identidade",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:UIhu9IZyYdk",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "lideranca",
+      "criacao-de-movimento",
+      "clientes-e-publico",
+      "marketing-ideologico",
+      "identidade-e-pertencimento",
+      "posicionamento",
+      "grande-ideal",
+      "narrativa-e-storytelling",
+      "mito-rito-doutrina",
+      "ecossistema-de-produtos",
+      "conteudo-de-captacao-e-conversao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:UnYl0cAi4zk",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "comunidade-engajada",
+      "ecossistema-de-produtos",
+      "retencao-e-ltv",
+      "doutrina-e-crencas"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Uv34oLQfA_g",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:V-7KvMZFwUM",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "marca-e-diferenciacao",
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "comunicacao-e-retorica",
+      "lideranca",
+      "autoralidade-e-autenticidade",
+      "marketing-ideologico",
+      "posicionamento",
+      "mito-rito-doutrina",
+      "simbolos-e-linguagem",
+      "narrativa-e-storytelling",
+      "ecossistema-de-produtos",
+      "cultura-brasileira-e-identidade",
+      "repertorio-e-criatividade",
+      "jornada-do-heroi",
+      "identidade-e-pertencimento",
+      "doutrina-e-crencas",
+      "atencao-e-viralizacao",
+      "vendas-e-confianca",
+      "funis-de-doutrinacao",
+      "estudos-de-caso",
+      "arquetipos-e-personagem",
+      "planejamento-editorial",
+      "ofertas-e-monetizacao",
+      "ia-e-soberania-cognitiva",
+      "grande-ideal",
+      "evolucao-e-contradicoes-do-metodo",
+      "bolhas-e-algoritmos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Wb1Tfewn7kI",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "ofertas-e-monetizacao",
+      "doutrina-e-crencas",
+      "posicionamento",
+      "comunicacao-e-retorica",
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "clientes-e-publico",
+      "planejamento-editorial",
+      "lideranca",
+      "conteudo-de-captacao-e-conversao",
+      "marketing-ideologico",
+      "identidade-e-pertencimento",
+      "grande-ideal",
+      "ecossistema-de-produtos",
+      "simbolos-e-linguagem",
+      "retencao-e-ltv",
+      "funis-de-doutrinacao",
+      "atencao-e-viralizacao",
+      "vendas-e-confianca",
+      "mito-rito-doutrina",
+      "marca-e-diferenciacao",
+      "jornada-do-heroi",
+      "ia-e-soberania-cognitiva",
+      "estudos-de-caso"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Wqxd7vk3eHc",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "atencao-e-viralizacao",
+      "doutrina-e-crencas",
+      "evolucao-e-contradicoes-do-metodo",
+      "clientes-e-publico",
+      "conteudo-de-captacao-e-conversao",
+      "cultura-brasileira-e-identidade",
+      "bolhas-e-algoritmos",
+      "retencao-e-ltv",
+      "criacao-de-movimento",
+      "lideranca",
+      "estudos-de-caso",
+      "vendas-e-confianca",
+      "marketing-ideologico",
+      "jornada-do-heroi",
+      "grande-ideal",
+      "ecossistema-de-produtos",
+      "comunidade-engajada",
+      "posicionamento",
+      "ofertas-e-monetizacao",
+      "narrativa-e-storytelling",
+      "inimigo-em-comum",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:XAGe8XcW3AE",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "jornada-do-heroi",
+      "grande-ideal",
+      "lideranca",
+      "criacao-de-movimento",
+      "mito-rito-doutrina",
+      "cultura-brasileira-e-identidade",
+      "marca-e-diferenciacao",
+      "identidade-e-pertencimento",
+      "comunidade-engajada",
+      "comunicacao-e-retorica",
+      "vendas-e-confianca",
+      "inimigo-em-comum",
+      "simbolos-e-linguagem",
+      "clientes-e-publico",
+      "arquetipos-e-personagem",
+      "posicionamento",
+      "marketing-ideologico",
+      "narrativa-e-storytelling",
+      "historia-de-origem",
+      "funis-de-doutrinacao",
+      "doutrina-e-crencas"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:XdL2frrO4TI",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "simbolos-e-linguagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Xp7EkQZqPfo",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "marketing-ideologico",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Y2BQSvMeJ80",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "lideranca",
+      "grande-ideal",
+      "clientes-e-publico",
+      "marca-e-diferenciacao",
+      "jornada-do-heroi",
+      "cultura-brasileira-e-identidade",
+      "comunidade-engajada",
+      "narrativa-e-storytelling",
+      "arquetipos-e-personagem",
+      "inimigo-em-comum",
+      "estudos-de-caso",
+      "mito-rito-doutrina",
+      "atencao-e-viralizacao",
+      "identidade-e-pertencimento",
+      "comunicacao-e-retorica",
+      "posicionamento",
+      "doutrina-e-crencas",
+      "autoralidade-e-autenticidade",
+      "vendas-e-confianca",
+      "retencao-e-ltv",
+      "funis-de-doutrinacao",
+      "bolhas-e-algoritmos",
+      "marketing-ideologico",
+      "simbolos-e-linguagem",
+      "evolucao-e-contradicoes-do-metodo",
+      "ecossistema-de-produtos",
+      "ofertas-e-monetizacao",
+      "memoria-rag-e-avaliacao",
+      "ia-e-soberania-cognitiva"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Y6LNFwfF84g",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "atencao-e-viralizacao",
+      "lideranca",
+      "criacao-de-movimento",
+      "clientes-e-publico",
+      "comunidade-engajada",
+      "vendas-e-confianca",
+      "doutrina-e-crencas",
+      "mito-rito-doutrina",
+      "narrativa-e-storytelling",
+      "comunicacao-e-retorica",
+      "marketing-ideologico",
+      "funis-de-doutrinacao",
+      "grande-ideal",
+      "evolucao-e-contradicoes-do-metodo",
+      "autoralidade-e-autenticidade",
+      "planejamento-editorial",
+      "inimigo-em-comum",
+      "ofertas-e-monetizacao",
+      "jornada-do-heroi",
+      "simbolos-e-linguagem",
+      "retencao-e-ltv",
+      "repertorio-e-criatividade",
+      "conteudo-de-captacao-e-conversao",
+      "posicionamento",
+      "marca-e-diferenciacao",
+      "estudos-de-caso",
+      "ecossistema-de-produtos",
+      "cultura-brasileira-e-identidade",
+      "bolhas-e-algoritmos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ZL4HgFebP0Y",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "clientes-e-publico",
+      "lideranca",
+      "comunidade-engajada",
+      "marca-e-diferenciacao",
+      "cultura-brasileira-e-identidade",
+      "autoralidade-e-autenticidade",
+      "marketing-ideologico",
+      "atencao-e-viralizacao",
+      "vendas-e-confianca",
+      "doutrina-e-crencas",
+      "ecossistema-de-produtos",
+      "estudos-de-caso",
+      "comunicacao-e-retorica",
+      "posicionamento",
+      "mito-rito-doutrina",
+      "grande-ideal",
+      "evolucao-e-contradicoes-do-metodo",
+      "funis-de-doutrinacao",
+      "narrativa-e-storytelling",
+      "ofertas-e-monetizacao",
+      "jornada-do-heroi",
+      "inimigo-em-comum",
+      "identidade-e-pertencimento",
+      "arquetipos-e-personagem",
+      "simbolos-e-linguagem",
+      "planejamento-editorial",
+      "conteudo-de-captacao-e-conversao",
+      "repertorio-e-criatividade",
+      "retencao-e-ltv",
+      "historia-de-origem",
+      "ia-e-soberania-cognitiva",
+      "funil-cnp",
+      "memoria-rag-e-avaliacao",
+      "bolhas-e-algoritmos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Zbs4OK6lNXc",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunidade-engajada",
+      "marca-e-diferenciacao",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Zj5MOX5-MC4",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "ia-e-soberania-cognitiva",
+      "grande-ideal",
+      "estudos-de-caso",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:Zk5u0t2BcNs",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "narrativa-e-storytelling",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ZmD5_zggT04",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "evolucao-e-contradicoes-do-metodo",
+      "criacao-de-movimento",
+      "retencao-e-ltv",
+      "marca-e-diferenciacao",
+      "doutrina-e-crencas",
+      "conteudo-de-captacao-e-conversao",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ZvZ0ZypzGRw",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "identidade-e-pertencimento",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ZxkcivZPQZk",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "estudos-de-caso",
+      "marca-e-diferenciacao",
+      "comunidade-engajada",
+      "lideranca",
+      "grande-ideal",
+      "criacao-de-movimento",
+      "clientes-e-publico",
+      "mito-rito-doutrina",
+      "comunicacao-e-retorica",
+      "doutrina-e-crencas",
+      "inimigo-em-comum",
+      "marketing-ideologico",
+      "identidade-e-pertencimento",
+      "simbolos-e-linguagem",
+      "repertorio-e-criatividade",
+      "jornada-do-heroi",
+      "historia-de-origem",
+      "ecossistema-de-produtos",
+      "planejamento-editorial",
+      "narrativa-e-storytelling",
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:_ClAoeh8LGo",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "planejamento-editorial",
+      "funis-de-doutrinacao",
+      "criacao-de-movimento",
+      "lideranca",
+      "comunidade-engajada",
+      "jornada-do-heroi",
+      "inimigo-em-comum",
+      "clientes-e-publico",
+      "vendas-e-confianca",
+      "comunicacao-e-retorica",
+      "narrativa-e-storytelling",
+      "atencao-e-viralizacao",
+      "conteudo-de-captacao-e-conversao",
+      "grande-ideal",
+      "ofertas-e-monetizacao",
+      "evolucao-e-contradicoes-do-metodo",
+      "identidade-e-pertencimento",
+      "ia-e-soberania-cognitiva",
+      "posicionamento",
+      "estudos-de-caso",
+      "mito-rito-doutrina",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "ecossistema-de-produtos",
+      "doutrina-e-crencas",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:_KyChV9dSbM",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:_iQ-TR-vhNE",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "memoria-rag-e-avaliacao",
+      "ecossistema-de-produtos",
+      "estudos-de-caso",
+      "clientes-e-publico",
+      "marketing-ideologico",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:aE-EZRiSDuM",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "mito-rito-doutrina",
+      "doutrina-e-crencas",
+      "comunidade-engajada",
+      "simbolos-e-linguagem",
+      "inimigo-em-comum",
+      "evolucao-e-contradicoes-do-metodo",
+      "conteudo-de-captacao-e-conversao",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:aHdMiB3wiwo",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "comunidade-engajada",
+      "clientes-e-publico",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ayZck963Vg4",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "identidade-e-pertencimento",
+      "jornada-do-heroi",
+      "grande-ideal",
+      "narrativa-e-storytelling",
+      "autoralidade-e-autenticidade",
+      "estudos-de-caso",
+      "comunidade-engajada",
+      "repertorio-e-criatividade",
+      "evolucao-e-contradicoes-do-metodo",
+      "vendas-e-confianca",
+      "simbolos-e-linguagem",
+      "planejamento-editorial",
+      "marca-e-diferenciacao",
+      "historia-de-origem",
+      "criacao-de-movimento",
+      "clientes-e-publico",
+      "atencao-e-viralizacao",
+      "posicionamento",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:b05XygmRUbw",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marketing-ideologico",
+      "clientes-e-publico",
+      "lideranca",
+      "criacao-de-movimento",
+      "comunicacao-e-retorica",
+      "doutrina-e-crencas",
+      "comunidade-engajada",
+      "identidade-e-pertencimento",
+      "narrativa-e-storytelling",
+      "cultura-brasileira-e-identidade",
+      "planejamento-editorial",
+      "mito-rito-doutrina",
+      "funis-de-doutrinacao",
+      "atencao-e-viralizacao",
+      "grande-ideal",
+      "estudos-de-caso",
+      "simbolos-e-linguagem",
+      "marca-e-diferenciacao",
+      "retencao-e-ltv",
+      "conteudo-de-captacao-e-conversao",
+      "arquetipos-e-personagem",
+      "vendas-e-confianca",
+      "evolucao-e-contradicoes-do-metodo",
+      "autoralidade-e-autenticidade",
+      "posicionamento",
+      "ofertas-e-monetizacao",
+      "memoria-rag-e-avaliacao",
+      "jornada-do-heroi",
+      "ia-e-soberania-cognitiva"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:bOUunXV4mjs",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "vendas-e-confianca",
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "evolucao-e-contradicoes-do-metodo"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:bRBHbN8cLl0",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "autoralidade-e-autenticidade",
+      "arquetipos-e-personagem",
+      "evolucao-e-contradicoes-do-metodo",
+      "clientes-e-publico",
+      "marca-e-diferenciacao",
+      "lideranca",
+      "memoria-rag-e-avaliacao",
+      "simbolos-e-linguagem",
+      "comunicacao-e-retorica",
+      "marketing-ideologico",
+      "identidade-e-pertencimento",
+      "narrativa-e-storytelling",
+      "jornada-do-heroi",
+      "grande-ideal",
+      "criacao-de-movimento",
+      "posicionamento",
+      "comunidade-engajada",
+      "doutrina-e-crencas",
+      "ofertas-e-monetizacao",
+      "historia-de-origem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:caP6JrIxPTY",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:cgd91g1b8U4",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunidade-engajada",
+      "marca-e-diferenciacao",
+      "grande-ideal",
+      "criacao-de-movimento",
+      "estudos-de-caso"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:cq8UwjzdL1o",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:dPdZBBFWnKo",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "arquetipos-e-personagem",
+      "criacao-de-movimento",
+      "posicionamento",
+      "marca-e-diferenciacao",
+      "lideranca",
+      "comunidade-engajada",
+      "simbolos-e-linguagem",
+      "narrativa-e-storytelling",
+      "comunicacao-e-retorica",
+      "jornada-do-heroi",
+      "ofertas-e-monetizacao",
+      "marketing-ideologico",
+      "inimigo-em-comum",
+      "identidade-e-pertencimento",
+      "ecossistema-de-produtos",
+      "doutrina-e-crencas",
+      "grande-ideal",
+      "repertorio-e-criatividade",
+      "mito-rito-doutrina",
+      "funis-de-doutrinacao",
+      "evolucao-e-contradicoes-do-metodo"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:dxn9lBuuzPU",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "grande-ideal",
+      "lideranca",
+      "inimigo-em-comum",
+      "comunidade-engajada",
+      "cultura-brasileira-e-identidade",
+      "mito-rito-doutrina",
+      "marca-e-diferenciacao",
+      "doutrina-e-crencas",
+      "marketing-ideologico",
+      "simbolos-e-linguagem",
+      "narrativa-e-storytelling",
+      "clientes-e-publico",
+      "planejamento-editorial",
+      "ecossistema-de-produtos",
+      "comunicacao-e-retorica",
+      "identidade-e-pertencimento",
+      "funis-de-doutrinacao",
+      "estudos-de-caso",
+      "vendas-e-confianca",
+      "jornada-do-heroi",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:eL31DOEOQRw",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "vendas-e-confianca"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ebJ8b_wyAvg",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "lideranca",
+      "criacao-de-movimento",
+      "grande-ideal",
+      "jornada-do-heroi",
+      "posicionamento",
+      "clientes-e-publico",
+      "simbolos-e-linguagem",
+      "mito-rito-doutrina",
+      "marca-e-diferenciacao",
+      "comunicacao-e-retorica",
+      "narrativa-e-storytelling",
+      "comunidade-engajada",
+      "planejamento-editorial",
+      "marketing-ideologico",
+      "inimigo-em-comum",
+      "estudos-de-caso",
+      "doutrina-e-crencas",
+      "bolhas-e-algoritmos",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:fJSfB31TAgg",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "identidade-e-pertencimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:fltvaSReQEI",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "lideranca",
+      "vendas-e-confianca",
+      "comunidade-engajada",
+      "atencao-e-viralizacao",
+      "cultura-brasileira-e-identidade",
+      "criacao-de-movimento",
+      "funis-de-doutrinacao",
+      "doutrina-e-crencas",
+      "mito-rito-doutrina",
+      "inimigo-em-comum",
+      "comunicacao-e-retorica",
+      "retencao-e-ltv",
+      "ofertas-e-monetizacao",
+      "identidade-e-pertencimento",
+      "simbolos-e-linguagem",
+      "historia-de-origem",
+      "grande-ideal",
+      "arquetipos-e-personagem",
+      "planejamento-editorial",
+      "marca-e-diferenciacao",
+      "jornada-do-heroi",
+      "conteudo-de-captacao-e-conversao",
+      "marketing-ideologico",
+      "estudos-de-caso",
+      "ecossistema-de-produtos",
+      "bolhas-e-algoritmos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:gOE5-jqrLtA",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "atencao-e-viralizacao",
+      "evolucao-e-contradicoes-do-metodo",
+      "doutrina-e-crencas"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:gmey20iUsoQ",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:grLqIbcXC9o",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "comunidade-engajada",
+      "comunicacao-e-retorica",
+      "mito-rito-doutrina",
+      "funis-de-doutrinacao",
+      "simbolos-e-linguagem",
+      "retencao-e-ltv",
+      "posicionamento",
+      "criacao-de-movimento",
+      "clientes-e-publico",
+      "planejamento-editorial",
+      "identidade-e-pertencimento",
+      "conteudo-de-captacao-e-conversao",
+      "marca-e-diferenciacao",
+      "vendas-e-confianca",
+      "atencao-e-viralizacao",
+      "narrativa-e-storytelling",
+      "marketing-ideologico",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:gs-AuzbZzZE",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "lideranca",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:hK6GPnLGTSU",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "identidade-e-pertencimento",
+      "estudos-de-caso",
+      "comunidade-engajada",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:iJ2eop4cnSE",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "bolhas-e-algoritmos",
+      "cultura-brasileira-e-identidade",
+      "clientes-e-publico",
+      "simbolos-e-linguagem",
+      "atencao-e-viralizacao",
+      "marca-e-diferenciacao",
+      "identidade-e-pertencimento",
+      "criacao-de-movimento",
+      "ia-e-soberania-cognitiva",
+      "estudos-de-caso",
+      "autoralidade-e-autenticidade",
+      "narrativa-e-storytelling",
+      "arquetipos-e-personagem",
+      "ofertas-e-monetizacao",
+      "comunicacao-e-retorica",
+      "retencao-e-ltv",
+      "comunidade-engajada",
+      "repertorio-e-criatividade",
+      "lideranca",
+      "vendas-e-confianca",
+      "planejamento-editorial",
+      "grande-ideal",
+      "conteudo-de-captacao-e-conversao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:iVQkAA5HG90",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "comunicacao-e-retorica",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:kDC3QGrmVy8",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "posicionamento",
+      "comunidade-engajada",
+      "doutrina-e-crencas"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:kcidm3mzZWg",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "posicionamento",
+      "cultura-brasileira-e-identidade",
+      "criacao-de-movimento",
+      "bolhas-e-algoritmos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:kkHiSoHty98",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "bolhas-e-algoritmos",
+      "cultura-brasileira-e-identidade",
+      "autoralidade-e-autenticidade",
+      "atencao-e-viralizacao",
+      "simbolos-e-linguagem",
+      "marca-e-diferenciacao",
+      "repertorio-e-criatividade",
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "grande-ideal",
+      "comunicacao-e-retorica",
+      "narrativa-e-storytelling",
+      "posicionamento",
+      "historia-de-origem",
+      "retencao-e-ltv",
+      "ofertas-e-monetizacao",
+      "lideranca",
+      "jornada-do-heroi",
+      "ia-e-soberania-cognitiva",
+      "evolucao-e-contradicoes-do-metodo",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:kr6aYGee5qE",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "identidade-e-pertencimento",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "criacao-de-movimento",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ksWWxtmAaQk",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "atencao-e-viralizacao",
+      "doutrina-e-crencas",
+      "bolhas-e-algoritmos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:kxhZmRHCfmo",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:lL086pJMXEQ",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "estudos-de-caso",
+      "cultura-brasileira-e-identidade",
+      "comunidade-engajada",
+      "vendas-e-confianca",
+      "planejamento-editorial",
+      "atencao-e-viralizacao",
+      "ofertas-e-monetizacao",
+      "mito-rito-doutrina",
+      "lideranca",
+      "evolucao-e-contradicoes-do-metodo",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:lqShchiK9us",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "inimigo-em-comum",
+      "comunidade-engajada",
+      "grande-ideal",
+      "marca-e-diferenciacao",
+      "lideranca",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:m92wOHOcIpw",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "mito-rito-doutrina",
+      "jornada-do-heroi",
+      "historia-de-origem",
+      "marca-e-diferenciacao",
+      "lideranca",
+      "criacao-de-movimento",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:mb_x5SHC0WA",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "identidade-e-pertencimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:mlcVAR2SwqQ",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "criacao-de-movimento",
+      "posicionamento",
+      "narrativa-e-storytelling",
+      "lideranca",
+      "comunidade-engajada",
+      "clientes-e-publico",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:mwVbNDa-FhI",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "clientes-e-publico",
+      "comunidade-engajada",
+      "doutrina-e-crencas",
+      "marca-e-diferenciacao",
+      "narrativa-e-storytelling",
+      "ecossistema-de-produtos",
+      "lideranca",
+      "funis-de-doutrinacao",
+      "grande-ideal",
+      "marketing-ideologico",
+      "estudos-de-caso",
+      "mito-rito-doutrina",
+      "atencao-e-viralizacao",
+      "posicionamento",
+      "vendas-e-confianca",
+      "inimigo-em-comum",
+      "identidade-e-pertencimento",
+      "evolucao-e-contradicoes-do-metodo",
+      "cultura-brasileira-e-identidade",
+      "funil-cnp",
+      "ofertas-e-monetizacao",
+      "planejamento-editorial",
+      "comunicacao-e-retorica",
+      "bolhas-e-algoritmos",
+      "conteudo-de-captacao-e-conversao",
+      "arquetipos-e-personagem",
+      "jornada-do-heroi",
+      "simbolos-e-linguagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ocNdzovSh6Y",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "grande-ideal",
+      "marketing-ideologico",
+      "marca-e-diferenciacao",
+      "lideranca"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:okVIjOD7uKc",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "mito-rito-doutrina",
+      "grande-ideal",
+      "comunidade-engajada",
+      "lideranca",
+      "doutrina-e-crencas",
+      "inimigo-em-comum",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:p0UPsQTtszY",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "ecossistema-de-produtos",
+      "criacao-de-movimento",
+      "ofertas-e-monetizacao",
+      "grande-ideal"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:pGX8-7p60XI",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "criacao-de-movimento",
+      "repertorio-e-criatividade",
+      "marca-e-diferenciacao",
+      "ia-e-soberania-cognitiva",
+      "estudos-de-caso",
+      "clientes-e-publico",
+      "simbolos-e-linguagem",
+      "grande-ideal",
+      "comunidade-engajada",
+      "marketing-ideologico",
+      "comunicacao-e-retorica",
+      "ofertas-e-monetizacao",
+      "historia-de-origem",
+      "identidade-e-pertencimento",
+      "atencao-e-viralizacao",
+      "inimigo-em-comum",
+      "autoralidade-e-autenticidade",
+      "posicionamento",
+      "planejamento-editorial",
+      "narrativa-e-storytelling",
+      "memoria-rag-e-avaliacao",
+      "lideranca",
+      "evolucao-e-contradicoes-do-metodo"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:pgg6WUG_ZC0",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "marca-e-diferenciacao",
+      "marketing-ideologico",
+      "estudos-de-caso",
+      "clientes-e-publico",
+      "posicionamento",
+      "doutrina-e-crencas"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:phjbXiL_deA",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:q98PbiQEhDg",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "ecossistema-de-produtos",
+      "clientes-e-publico",
+      "ofertas-e-monetizacao",
+      "narrativa-e-storytelling",
+      "lideranca",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:qd0RDcD1OWo",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunicacao-e-retorica",
+      "lideranca",
+      "criacao-de-movimento",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:qn4QGbpV7Fo",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "grande-ideal",
+      "doutrina-e-crencas",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:rergs2cb03E",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "narrativa-e-storytelling",
+      "marca-e-diferenciacao",
+      "funil-cnp",
+      "evolucao-e-contradicoes-do-metodo",
+      "estudos-de-caso",
+      "atencao-e-viralizacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:rgLyJjhxSdc",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "funis-de-doutrinacao",
+      "mito-rito-doutrina",
+      "doutrina-e-crencas",
+      "vendas-e-confianca",
+      "conteudo-de-captacao-e-conversao",
+      "criacao-de-movimento",
+      "narrativa-e-storytelling",
+      "marca-e-diferenciacao",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:s0lVG3kKybE",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "mito-rito-doutrina",
+      "funis-de-doutrinacao",
+      "planejamento-editorial",
+      "marketing-ideologico",
+      "lideranca",
+      "criacao-de-movimento"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:sA0ocayfVRw",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "posicionamento",
+      "comunicacao-e-retorica"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:snDdP5xav1s",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "funis-de-doutrinacao",
+      "vendas-e-confianca",
+      "clientes-e-publico",
+      "marketing-ideologico",
+      "mito-rito-doutrina",
+      "identidade-e-pertencimento",
+      "evolucao-e-contradicoes-do-metodo",
+      "doutrina-e-crencas",
+      "conteudo-de-captacao-e-conversao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:uIhoonGdXEU",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "vendas-e-confianca",
+      "ofertas-e-monetizacao",
+      "cultura-brasileira-e-identidade",
+      "comunicacao-e-retorica",
+      "marketing-ideologico",
+      "inimigo-em-comum",
+      "identidade-e-pertencimento",
+      "evolucao-e-contradicoes-do-metodo",
+      "atencao-e-viralizacao",
+      "narrativa-e-storytelling",
+      "estudos-de-caso",
+      "doutrina-e-crencas",
+      "conteudo-de-captacao-e-conversao",
+      "posicionamento",
+      "mito-rito-doutrina",
+      "ia-e-soberania-cognitiva",
+      "grande-ideal",
+      "funis-de-doutrinacao",
+      "ecossistema-de-produtos",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:uchpAzTvaFI",
+    "search_status": "indexed",
+    "topics_automatic": [],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:uhkCy07yDMc",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "jornada-do-heroi",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:v6LlxPNRK5M",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "criacao-de-movimento",
+      "vendas-e-confianca",
+      "funis-de-doutrinacao",
+      "marketing-ideologico",
+      "comunicacao-e-retorica",
+      "clientes-e-publico",
+      "lideranca",
+      "jornada-do-heroi",
+      "comunidade-engajada",
+      "planejamento-editorial",
+      "ofertas-e-monetizacao",
+      "marca-e-diferenciacao",
+      "estudos-de-caso",
+      "cultura-brasileira-e-identidade",
+      "conteudo-de-captacao-e-conversao",
+      "inimigo-em-comum",
+      "atencao-e-viralizacao",
+      "mito-rito-doutrina",
+      "ecossistema-de-produtos",
+      "simbolos-e-linguagem",
+      "identidade-e-pertencimento",
+      "evolucao-e-contradicoes-do-metodo",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:vN1qlEv8yBQ",
+    "search_status": "indexed_with_caveats",
+    "topics_automatic": [
+      "jornada-do-heroi",
+      "comunidade-engajada",
+      "estudos-de-caso",
+      "narrativa-e-storytelling",
+      "cultura-brasileira-e-identidade",
+      "planejamento-editorial",
+      "marca-e-diferenciacao",
+      "criacao-de-movimento",
+      "atencao-e-viralizacao",
+      "clientes-e-publico",
+      "inimigo-em-comum",
+      "marketing-ideologico",
+      "identidade-e-pertencimento",
+      "comunicacao-e-retorica",
+      "simbolos-e-linguagem",
+      "posicionamento",
+      "grande-ideal",
+      "ecossistema-de-produtos"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:vnheobXXvwA",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "identidade-e-pertencimento",
+      "evolucao-e-contradicoes-do-metodo",
+      "doutrina-e-crencas",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:vybEx4_sZ2s",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "lideranca",
+      "criacao-de-movimento",
+      "cultura-brasileira-e-identidade",
+      "marketing-ideologico",
+      "clientes-e-publico",
+      "inimigo-em-comum",
+      "grande-ideal",
+      "comunidade-engajada",
+      "repertorio-e-criatividade",
+      "narrativa-e-storytelling",
+      "arquetipos-e-personagem",
+      "ofertas-e-monetizacao",
+      "mito-rito-doutrina",
+      "vendas-e-confianca",
+      "doutrina-e-crencas",
+      "planejamento-editorial",
+      "atencao-e-viralizacao",
+      "marca-e-diferenciacao",
+      "estudos-de-caso",
+      "identidade-e-pertencimento",
+      "comunicacao-e-retorica",
+      "evolucao-e-contradicoes-do-metodo",
+      "posicionamento",
+      "ecossistema-de-produtos",
+      "simbolos-e-linguagem",
+      "jornada-do-heroi",
+      "historia-de-origem",
+      "conteudo-de-captacao-e-conversao",
+      "bolhas-e-algoritmos",
+      "funis-de-doutrinacao"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:w6rXI2nLtVk",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "autoralidade-e-autenticidade",
+      "repertorio-e-criatividade",
+      "marca-e-diferenciacao",
+      "marketing-ideologico",
+      "evolucao-e-contradicoes-do-metodo",
+      "identidade-e-pertencimento",
+      "comunicacao-e-retorica",
+      "posicionamento",
+      "cultura-brasileira-e-identidade",
+      "clientes-e-publico",
+      "narrativa-e-storytelling",
+      "estudos-de-caso",
+      "atencao-e-viralizacao",
+      "simbolos-e-linguagem",
+      "grande-ideal",
+      "historia-de-origem",
+      "ecossistema-de-produtos",
+      "ofertas-e-monetizacao",
+      "lideranca",
+      "ia-e-soberania-cognitiva",
+      "vendas-e-confianca",
+      "planejamento-editorial",
+      "memoria-rag-e-avaliacao",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:w9ZcuLWTVSM",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "comunidade-engajada",
+      "cultura-brasileira-e-identidade",
+      "grande-ideal",
+      "mito-rito-doutrina",
+      "marca-e-diferenciacao",
+      "clientes-e-publico",
+      "lideranca",
+      "doutrina-e-crencas",
+      "comunicacao-e-retorica",
+      "narrativa-e-storytelling",
+      "funis-de-doutrinacao",
+      "marketing-ideologico",
+      "jornada-do-heroi",
+      "estudos-de-caso",
+      "conteudo-de-captacao-e-conversao",
+      "simbolos-e-linguagem",
+      "identidade-e-pertencimento",
+      "ecossistema-de-produtos",
+      "vendas-e-confianca",
+      "inimigo-em-comum",
+      "planejamento-editorial",
+      "evolucao-e-contradicoes-do-metodo",
+      "posicionamento",
+      "ofertas-e-monetizacao",
+      "retencao-e-ltv",
+      "ia-e-soberania-cognitiva",
+      "bolhas-e-algoritmos",
+      "historia-de-origem",
+      "atencao-e-viralizacao",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:wNEkEbolumc",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "narrativa-e-storytelling",
+      "lideranca",
+      "grande-ideal",
+      "criacao-de-movimento",
+      "comunidade-engajada"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:we8SIgbI2fA",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "comunicacao-e-retorica",
+      "marca-e-diferenciacao",
+      "criacao-de-movimento",
+      "marketing-ideologico",
+      "identidade-e-pertencimento",
+      "estudos-de-caso",
+      "comunidade-engajada",
+      "grande-ideal",
+      "planejamento-editorial",
+      "lideranca",
+      "clientes-e-publico",
+      "vendas-e-confianca",
+      "funis-de-doutrinacao",
+      "conteudo-de-captacao-e-conversao",
+      "doutrina-e-crencas",
+      "memoria-rag-e-avaliacao",
+      "posicionamento",
+      "jornada-do-heroi",
+      "retencao-e-ltv",
+      "ofertas-e-monetizacao",
+      "evolucao-e-contradicoes-do-metodo",
+      "atencao-e-viralizacao",
+      "simbolos-e-linguagem",
+      "narrativa-e-storytelling",
+      "mito-rito-doutrina",
+      "inimigo-em-comum",
+      "historia-de-origem",
+      "arquetipos-e-personagem"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ws2kFRBwW_c",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "criacao-de-movimento",
+      "ecossistema-de-produtos",
+      "doutrina-e-crencas",
+      "comunidade-engajada",
+      "clientes-e-publico"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:wxF8gdly5OI",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "atencao-e-viralizacao",
+      "posicionamento",
+      "marca-e-diferenciacao",
+      "lideranca",
+      "comunicacao-e-retorica",
+      "simbolos-e-linguagem",
+      "criacao-de-movimento",
+      "retencao-e-ltv",
+      "clientes-e-publico",
+      "vendas-e-confianca",
+      "inimigo-em-comum",
+      "arquetipos-e-personagem",
+      "mito-rito-doutrina",
+      "cultura-brasileira-e-identidade",
+      "planejamento-editorial",
+      "ofertas-e-monetizacao",
+      "narrativa-e-storytelling",
+      "identidade-e-pertencimento",
+      "grande-ideal",
+      "estudos-de-caso"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:xABBcZGLEcw",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "clientes-e-publico",
+      "comunidade-engajada",
+      "ofertas-e-monetizacao",
+      "lideranca",
+      "doutrina-e-crencas",
+      "marca-e-diferenciacao",
+      "criacao-de-movimento",
+      "cultura-brasileira-e-identidade",
+      "estudos-de-caso",
+      "posicionamento",
+      "funis-de-doutrinacao",
+      "marketing-ideologico",
+      "comunicacao-e-retorica",
+      "grande-ideal",
+      "mito-rito-doutrina",
+      "conteudo-de-captacao-e-conversao",
+      "vendas-e-confianca",
+      "atencao-e-viralizacao",
+      "planejamento-editorial",
+      "identidade-e-pertencimento",
+      "ecossistema-de-produtos",
+      "jornada-do-heroi",
+      "inimigo-em-comum",
+      "autoralidade-e-autenticidade",
+      "simbolos-e-linguagem",
+      "retencao-e-ltv"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:xRiu20scMZ4",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "evolucao-e-contradicoes-do-metodo"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:yYWfjmMFu8w",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "doutrina-e-crencas",
+      "bolhas-e-algoritmos",
+      "atencao-e-viralizacao",
+      "criacao-de-movimento",
+      "vendas-e-confianca",
+      "marca-e-diferenciacao",
+      "cultura-brasileira-e-identidade",
+      "comunicacao-e-retorica",
+      "comunidade-engajada",
+      "clientes-e-publico",
+      "inimigo-em-comum",
+      "mito-rito-doutrina",
+      "marketing-ideologico",
+      "funis-de-doutrinacao",
+      "evolucao-e-contradicoes-do-metodo",
+      "estudos-de-caso",
+      "simbolos-e-linguagem",
+      "retencao-e-ltv",
+      "ofertas-e-monetizacao",
+      "memoria-rag-e-avaliacao",
+      "lideranca",
+      "identidade-e-pertencimento",
+      "conteudo-de-captacao-e-conversao",
+      "autoralidade-e-autenticidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:ytzt8hsh9OM",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "inimigo-em-comum",
+      "grande-ideal",
+      "cultura-brasileira-e-identidade"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:zhRaetDEasw",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "grande-ideal",
+      "vendas-e-confianca"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  },
+  {
+    "source_id": "yt:znnM_sJwsqk",
+    "search_status": "indexed",
+    "topics_automatic": [
+      "cultura-brasileira-e-identidade",
+      "lideranca",
+      "grande-ideal",
+      "criacao-de-movimento",
+      "narrativa-e-storytelling",
+      "jornada-do-heroi"
+    ],
+    "qa_manual_coverage": "verify_in_qa_citations"
+  }
+]

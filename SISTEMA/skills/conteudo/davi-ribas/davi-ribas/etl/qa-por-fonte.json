@@ -1,0 +1,3053 @@
+{
+  "schema_version": 1,
+  "method": "editorial_card_to_source_qa_no_new_transcript_reading",
+  "new_transcript_reading": false,
+  "human_audiovisual_review": false,
+  "input_sha256": {
+    "tratados/fichas/reels.json": "bdf586c14cc514f86cd5316084b5afd5a0793885c9fdc5f6424aca4d2ae50552",
+    "tratados/fichas/youtube.json": "d56aba1e9a3b528fb2835465fa8e904c63d0e417f67f73c08e66751c5e39f3d9",
+    "referencias/catalogo-fontes.json": "93175cf7fae205beb7399acc76c247343695c07d8093656f8f23abeda0e853e0"
+  },
+  "input_card_count": 150,
+  "covered_count": 144,
+  "excluded_count": 6,
+  "question_count": 389,
+  "word_count": 48283,
+  "word_count_scope": "whitespace_tokens_in_complete_notes_including_frontmatter",
+  "transformed_field_counts": {
+    "summary": 144,
+    "concepts": 143,
+    "distinctions": 92,
+    "transcription_caveats": 120,
+    "claims": 27,
+    "caveats": 6
+  },
+  "reading_mode_counts": {
+    "texto_ASR_disponivel_lido_integralmente": 39,
+    "nao_documentado_na_ficha_nem_no_catalogo": 81,
+    "thematic_segments": 2,
+    "entire_available_captions": 4,
+    "temática de legendas nativas, sem leitura integral ou revisão do áudio": 7,
+    "integral apenas do texto da legenda; sem revisão do áudio ou do contexto original do corte": 1,
+    "integral apenas do texto da legenda; sem revisão audiovisual": 3,
+    "integral apenas do texto da legenda; lacunas audiovisuais importantes": 1,
+    "thematic_native_caption_reading": 2,
+    "thematic_native_captions": 2,
+    "leitura temática de legendas nativas; sem leitura integral ou revisão do áudio": 2
+  },
+  "covered_ids": [
+    "ig:CvS1qLpouTz",
+    "ig:Db-vNyHOkFN",
+    "ig:Db9ZkkNu0Bz",
+    "ig:Db6dO-4uzgO",
+    "ig:Db5p9b7ug7v",
+    "ig:Db4EwrEuZi_",
+    "ig:Dbq9SglO8tb",
+    "ig:Dbog5Kque32",
+    "ig:DbnsgJ0uuHN",
+    "ig:Dbltx00uq_j",
+    "ig:DblW0D7Of7T",
+    "ig:DbazrsKOnut",
+    "ig:DbZbHiqOMc4",
+    "ig:DbZFtBaOfod",
+    "ig:DbY5YIGOyEQ",
+    "ig:DbYKQJBuNiq",
+    "ig:DbWefU1upoC",
+    "ig:DbV0kl9OUO4",
+    "ig:DbUExxNO0bR",
+    "ig:DbGvB6BOWod",
+    "ig:DbGZRwBujtB",
+    "ig:DbEu0ohOkks",
+    "ig:DbEchcmutO1",
+    "ig:DbECtbaOsQk",
+    "ig:DbB_dRRuPBC",
+    "ig:DbBnf4busr7",
+    "ig:DbBM2MIukK7",
+    "ig:Da3IsD6OVzY",
+    "ig:Da0_j3luT27",
+    "ig:Da0h62uuqjw",
+    "ig:Da0F1gVOVZv",
+    "ig:Dax6x6wOJht",
+    "ig:DaxfgVyup-7",
+    "ig:DavXmhQu2Rj",
+    "ig:Dau-iQGuPEu",
+    "ig:Daki-6tuKtK",
+    "ig:DajTAJcucT0",
+    "ig:Dai6F6SOGeZ",
+    "ig:DaibPziODnF",
+    "ig:DaiCfg8OgWN",
+    "ig:DagTloUuLN2",
+    "ig:Dafs0rTOY_x",
+    "ig:Dad8iZiOmWY",
+    "ig:DadcSv8uQYT",
+    "ig:DadBv4iupl2",
+    "ig:DaSx-A4O1tq",
+    "ig:DaQyPp3OimV",
+    "ig:DaN4frKuLOs",
+    "ig:DaNeC3WOBeV",
+    "ig:DaGmcjBuf7n",
+    "ig:DaDTqdOO12T",
+    "ig:DaBdrQMOBh-",
+    "ig:DaApbqXOJ9t",
+    "ig:DZ-1UZCuf9y",
+    "ig:DZ-DAYJuXph",
+    "ig:DZ8UYiQuRQP",
+    "ig:DZ71sZhu6LU",
+    "ig:DZ7XfLsOLCj",
+    "ig:DZ5n7mHO3IX",
+    "ig:DZ3K87XueDl",
+    "ig:DZ2uVaBugB5",
+    "ig:DZyJaSmOD4W",
+    "ig:DZvdWfbOQpp",
+    "ig:DZsWT_QuMFQ",
+    "ig:DZqGB37OaVb",
+    "ig:DZnxCG7OqXc",
+    "ig:DZV5UMQu4v8",
+    "ig:DY-VOISOyxc",
+    "ig:DYvEgqnOR7J",
+    "ig:DYsYb2wui1A",
+    "ig:DXNP66eDo3v",
+    "ig:DW9z5EPjgeg",
+    "ig:DWuik5SDhp0",
+    "ig:DWqztfojhCt",
+    "ig:DWkSlXwDjud",
+    "ig:DWjQWKnDuaC",
+    "ig:DWd5y7NjnjP",
+    "ig:DWYwELQjgXi",
+    "ig:DWKP9RNjhn7",
+    "ig:DWHm67qDuJK",
+    "ig:DWFVBTxjt0g",
+    "ig:DWC1uQzjmnT",
+    "ig:DWCHLBJjh47",
+    "ig:DVgbfpBjvo2",
+    "ig:DVCn5hCEWBt",
+    "ig:DUHJCPEkYUo",
+    "ig:DTyXdjykS1z",
+    "ig:DTv_SaMj2JZ",
+    "ig:DTfqAlkFLS6",
+    "ig:DJowDN9twXu",
+    "ig:DJILpPzxD-6",
+    "ig:DGUA-Rss4TD",
+    "ig:DGERN4CP1-U",
+    "ig:DFNoANROs3h",
+    "ig:DFF2pKCxHJP",
+    "ig:DFDU3qSR3tF",
+    "ig:DFBDV_xxIty",
+    "ig:DE-zIt-v25P",
+    "ig:DE-eoZxvB6H",
+    "ig:DE8EHlBvs8A",
+    "ig:DE7y6LGRSXu",
+    "ig:DE5mKR0v5n7",
+    "ig:DEutQsCB1CZ",
+    "ig:DEqamI0h8g0",
+    "ig:DEinw23vlms",
+    "ig:DEGYNtaP6wD",
+    "ig:DEBNWcoP0CA",
+    "ig:DDrN9NaOPLp",
+    "ig:DDkwFaSPniH",
+    "ig:DDh9tehPkVf",
+    "ig:DDc4Z1GPHbP",
+    "ig:DDadYswvpna",
+    "ig:DDZ_8Hev7Jr",
+    "ig:DDXm2APvvl_",
+    "ig:DDXIIJiuPFm",
+    "ig:DDUgApkRgM6",
+    "ig:DDSl4aXSDzo",
+    "ig:DDFORV2uvUq",
+    "ig:DC7iV30PI1z",
+    "ig:DCuwXPCPgP2",
+    "yt:4enmJpzDezI",
+    "yt:mwVbNDa-FhI",
+    "yt:dPdZBBFWnKo",
+    "yt:ZxkcivZPQZk",
+    "yt:Wqxd7vk3eHc",
+    "yt:TdznIiSEq1w",
+    "yt:fltvaSReQEI",
+    "yt:EPkIG3ZdD_Y",
+    "yt:w9ZcuLWTVSM",
+    "yt:xABBcZGLEcw",
+    "yt:vybEx4_sZ2s",
+    "yt:dxn9lBuuzPU",
+    "yt:UIhu9IZyYdk",
+    "yt:MOoEao4ghQo",
+    "yt:4FGE3UNmxCY",
+    "yt:EkIaPFPPOis",
+    "yt:znnM_sJwsqk",
+    "yt:6uV0GUQgulo",
+    "yt:w6rXI2nLtVk",
+    "yt:ayZck963Vg4",
+    "yt:kkHiSoHty98",
+    "yt:iJ2eop4cnSE",
+    "yt:R5JJeWzcjPE",
+    "yt:pGX8-7p60XI"
+  ],
+  "excluded_ids": [
+    "ig:CxyzQkfrJI5",
+    "ig:Da5e5WsRGNK",
+    "ig:DFQQ7NROXjn",
+    "ig:DDVaqkDR7hs",
+    "ig:DC9S2XKufcT",
+    "ig:DCxpYO6Nqre"
+  ],
+  "covered": [
+    {
+      "source_id": "ig:CvS1qLpouTz",
+      "path": "Q&A/por-fonte/ig-cvs1qlpoutz.md",
+      "sha256": "0eb47e0f556ee1ee8b9c254ecd3e7605b73c9c6fc4b013efd8d37e24c0106f4b",
+      "question_count": 3,
+      "word_count": 309,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "d6ea201c24443434af4a00413c823546793e4d78699619d56fb7ec69dee8b771",
+      "transcript_path": "tratados/transcricoes/ig-cvs1qlpoutz.md",
+      "transcript_sha256": "a4f20be3562d4e66d5cfa49caf69569a163361baf6c31db0ab4ea360ec8cf28c"
+    },
+    {
+      "source_id": "ig:Db-vNyHOkFN",
+      "path": "Q&A/por-fonte/ig-db-vnyhokfn.md",
+      "sha256": "d70d5153dfadcee0ea673e10234e48f6189bebbba0e897eb6f11a77ba31063af",
+      "question_count": 3,
+      "word_count": 311,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "a0775ffab9f7234b8d3723550692d75ee0b95685096f68feda1045b009a810e3",
+      "transcript_path": "tratados/transcricoes/ig-db-vnyhokfn.md",
+      "transcript_sha256": "85bb7b0965825c2a34441f3dc49dc9dacd17503646a01a6153a45eaa30f67e26"
+    },
+    {
+      "source_id": "ig:Db9ZkkNu0Bz",
+      "path": "Q&A/por-fonte/ig-db9zkknu0bz.md",
+      "sha256": "8556720e6d149a86f7e8a711620501879aec27b3f0611a9b65d8da04a99bb385",
+      "question_count": 3,
+      "word_count": 355,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "ddf737b207dc3916016bde9f787aaad0116f08bfdf7173a3488610bdacd8fb84",
+      "transcript_path": "tratados/transcricoes/ig-db9zkknu0bz.md",
+      "transcript_sha256": "8872864dbd259da21e329a351b170b34bfe8aaaf7960caa14b8748f0c19403f2"
+    },
+    {
+      "source_id": "ig:Db6dO-4uzgO",
+      "path": "Q&A/por-fonte/ig-db6do-4uzgo.md",
+      "sha256": "b75b7315e229a53bcf0aa261a8a2d4f3639e7c278ac68f5dad1450eb8d8f99f0",
+      "question_count": 3,
+      "word_count": 318,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "48b09f4e9ad4c0545485eca439c3503be08f64ef068d7b9dd26b7f44ac102ed1",
+      "transcript_path": "tratados/transcricoes/ig-db6do-4uzgo.md",
+      "transcript_sha256": "49ccf6dad90194dabcaa4285cb39b8562c3424427c22ad706ba042c12b41dd65"
+    },
+    {
+      "source_id": "ig:Db5p9b7ug7v",
+      "path": "Q&A/por-fonte/ig-db5p9b7ug7v.md",
+      "sha256": "6e3f6f85c81de795059579134b922f40e6fae32ebde532964b230959b2beed61",
+      "question_count": 3,
+      "word_count": 314,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "21d32fb7271c8f9ab469dd2fb781a1ba3c9660d834d660152c1423c7da8a7755",
+      "transcript_path": "tratados/transcricoes/ig-db5p9b7ug7v.md",
+      "transcript_sha256": "bf82aeeea77f993eeacd61dfb9f3b9df8c189d1cda7813dd354ad19ed63413b9"
+    },
+    {
+      "source_id": "ig:Db4EwrEuZi_",
+      "path": "Q&A/por-fonte/ig-db4ewreuzi-.md",
+      "sha256": "10ed8cab26e84708db868a8ad9770417092aa587ea75c6fbeeaac361c0e143eb",
+      "question_count": 3,
+      "word_count": 346,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "4e8822a1ae9b48825f34304c58f5e6d7eef29c0d4e551350a7bea536af00d848",
+      "transcript_path": "tratados/transcricoes/ig-db4ewreuzi-.md",
+      "transcript_sha256": "9b5287c7dc9315d67bbde5959ec0435566743851a33f71fb5da800d3ed4eaa88"
+    },
+    {
+      "source_id": "ig:Dbq9SglO8tb",
+      "path": "Q&A/por-fonte/ig-dbq9sglo8tb.md",
+      "sha256": "c996ae80a75981d53249d5ccfe92ce8ec2773a1ce73d3c3cca8d5ee2725b5045",
+      "question_count": 3,
+      "word_count": 317,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "a2c0adaa2b5ba2cef9a127b5eaee4c99ff9b0b91bdd6cab3bd948d9a06cf3a1d",
+      "transcript_path": "tratados/transcricoes/ig-dbq9sglo8tb.md",
+      "transcript_sha256": "e81a209f0bd701e87e875eef549036daa2d6b9580a62b974330047b72d5003d8"
+    },
+    {
+      "source_id": "ig:Dbog5Kque32",
+      "path": "Q&A/por-fonte/ig-dbog5kque32.md",
+      "sha256": "b82605778a4534517808cf360672cd7dcc311e50bde106deffdaeb72a0773092",
+      "question_count": 3,
+      "word_count": 299,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "361dcf88dd63bca1920c36bc1fcf286b7e63ab4ccc68e6d359ba85c8012734cd",
+      "transcript_path": "tratados/transcricoes/ig-dbog5kque32.md",
+      "transcript_sha256": "8e0ee977657d55ae710a9d4d655d03b70fb9fee60a74fd62c280363c616dff5c"
+    },
+    {
+      "source_id": "ig:DbnsgJ0uuHN",
+      "path": "Q&A/por-fonte/ig-dbnsgj0uuhn.md",
+      "sha256": "c78eb8c309f8186ebf776fb90b0c7158b1dfe753a713c04d16be0acfe0e7c6b3",
+      "question_count": 3,
+      "word_count": 344,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "c8e03c51ada7d884d2beefa266cdeb3a2a4451a15532f572420c22da8cc51042",
+      "transcript_path": "tratados/transcricoes/ig-dbnsgj0uuhn.md",
+      "transcript_sha256": "1269fe74a5cf28b1a6cae30994320e0058b76e5b02394e07dcbcfd4bdb471192"
+    },
+    {
+      "source_id": "ig:Dbltx00uq_j",
+      "path": "Q&A/por-fonte/ig-dbltx00uq-j.md",
+      "sha256": "a3e73f200cd9e0bb26fbe73961efde047274958d3d2c6467566fd4d324a79c77",
+      "question_count": 3,
+      "word_count": 312,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "6e87e9074041ed9d2c8e0d6d179d30c1d0eb51a254429b57341c6f4599bd5237",
+      "transcript_path": "tratados/transcricoes/ig-dbltx00uq-j.md",
+      "transcript_sha256": "5f443a6c8b064b25055ba97e024435e2798d7394ba5215ce44f2ca27ed023b34"
+    },
+    {
+      "source_id": "ig:DblW0D7Of7T",
+      "path": "Q&A/por-fonte/ig-dblw0d7of7t.md",
+      "sha256": "5fa8c6de8beefa2928d4647439986f61719b2d8db4b52d0193bcc43026caecc5",
+      "question_count": 3,
+      "word_count": 304,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "e9e94dba2c986c3c80b5d58bec114fd47ec3f28a76c672207c504199e3665a6e",
+      "transcript_path": "tratados/transcricoes/ig-dblw0d7of7t.md",
+      "transcript_sha256": "0558b2767fc51f0d27fda46efd41fc412f4e7a9579af154e7e3ba5296172f634"
+    },
+    {
+      "source_id": "ig:DbazrsKOnut",
+      "path": "Q&A/por-fonte/ig-dbazrskonut.md",
+      "sha256": "13b67507752934f0fcfdf56cce1ff69948d7ab28057e0898f11794eda4cff14a",
+      "question_count": 3,
+      "word_count": 351,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "6d022090a971e66bd2b86baff2e94f64baab4bd1a4fabb7496fa0d0bcef2ac7a",
+      "transcript_path": "tratados/transcricoes/ig-dbazrskonut.md",
+      "transcript_sha256": "72a3efdbdc24b587737aae80d896ad3cbc862c2b13205311d17b1dc4cd28408b"
+    },
+    {
+      "source_id": "ig:DbZbHiqOMc4",
+      "path": "Q&A/por-fonte/ig-dbzbhiqomc4.md",
+      "sha256": "166ce96a20e85c7fc19fff201542a05c277924a71b6f9fa1b30598516adfee1a",
+      "question_count": 3,
+      "word_count": 312,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "99e897199f40ddaacbe18ca5cbcbd9a2a4d68efca3505bc19ed0fb8eeb02714e",
+      "transcript_path": "tratados/transcricoes/ig-dbzbhiqomc4.md",
+      "transcript_sha256": "3e54b1880c57a966a401c38af151ace6ee3ba5e97f07773b59a805afbdb98940"
+    },
+    {
+      "source_id": "ig:DbZFtBaOfod",
+      "path": "Q&A/por-fonte/ig-dbzftbaofod.md",
+      "sha256": "ac908d2aec534d387632033f433cee20bc4f566b8977f9b887bacf263f21143f",
+      "question_count": 3,
+      "word_count": 308,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "9a06fb4cb1426be4fd12efed09b1409026d88508f75602d408906cc0c0c68113",
+      "transcript_path": "tratados/transcricoes/ig-dbzftbaofod.md",
+      "transcript_sha256": "0fcb17f0c7c19415a1ccfa71e90bea3900b124e7f80e5253260c87eb528aab99"
+    },
+    {
+      "source_id": "ig:DbY5YIGOyEQ",
+      "path": "Q&A/por-fonte/ig-dby5yigoyeq.md",
+      "sha256": "9335ed3e00de5d28f1fd68b780b76194d2d07e9d4f30a73a4103790a57d45747",
+      "question_count": 3,
+      "word_count": 350,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "d7d95cefdcc8eb443e66d817b63ee30d3c4a9078220025feca6dc2a771e6cd69",
+      "transcript_path": "tratados/transcricoes/ig-dby5yigoyeq.md",
+      "transcript_sha256": "97a82f0ab948085483534579b2ceba7b79e4b47b80dcfa74435f45ed97bb5e11"
+    },
+    {
+      "source_id": "ig:DbYKQJBuNiq",
+      "path": "Q&A/por-fonte/ig-dbykqjbuniq.md",
+      "sha256": "4f6423ddb4565e6797148b95648ddedef3d3b2d336ba9749c04a981dcc98fe67",
+      "question_count": 3,
+      "word_count": 316,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "6a65332b50a8d8a80b57776deba9621ad1fef1aff79d00f811664c22b25d7ab4",
+      "transcript_path": "tratados/transcricoes/ig-dbykqjbuniq.md",
+      "transcript_sha256": "179a5057f0119df8c38500fe700226686802f286f2c09d988815d43f5e8e5fb8"
+    },
+    {
+      "source_id": "ig:DbWefU1upoC",
+      "path": "Q&A/por-fonte/ig-dbwefu1upoc.md",
+      "sha256": "0c5ade291208953212f38cee89de76e4324feb1e6ce361ee1a224bae94ea13c8",
+      "question_count": 3,
+      "word_count": 319,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "34e8d3a219cd72efa35d6cd8f7a7fab39363f447f7eb78f73e65d727c767bd81",
+      "transcript_path": "tratados/transcricoes/ig-dbwefu1upoc.md",
+      "transcript_sha256": "d7e54ce75c36ad733aa3aea79969c4625157e40c6340ffaca49f5591972e0662"
+    },
+    {
+      "source_id": "ig:DbV0kl9OUO4",
+      "path": "Q&A/por-fonte/ig-dbv0kl9ouo4.md",
+      "sha256": "d073442a52957461c51b7a3d26fd0e5f061898812790bc2be28230c1e61e3f81",
+      "question_count": 3,
+      "word_count": 363,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "c11e0944359686dec9741a3a1055c059b70a5c313e147c6ff0a56cebb42f5b86",
+      "transcript_path": "tratados/transcricoes/ig-dbv0kl9ouo4.md",
+      "transcript_sha256": "49da1aedeb24a665ce5c6d83226ed3a363a45c305d2bef17e696556440613864"
+    },
+    {
+      "source_id": "ig:DbUExxNO0bR",
+      "path": "Q&A/por-fonte/ig-dbuexxno0br.md",
+      "sha256": "b9cc3524a9a46d07cf1e7e89460f29ec945e9ee0218bc89b1d6d881ead7c1331",
+      "question_count": 3,
+      "word_count": 307,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "35f678b315b18d1a6a5d5ba53fe0ef9a9da617b655b417b91a32f76443d0de98",
+      "transcript_path": "tratados/transcricoes/ig-dbuexxno0br.md",
+      "transcript_sha256": "6fd4e53f08337262d473788570c8f29455e241c5ce84f371156ff6cb8df1522d"
+    },
+    {
+      "source_id": "ig:DbGvB6BOWod",
+      "path": "Q&A/por-fonte/ig-dbgvb6bowod.md",
+      "sha256": "223536d75047ae9a078b6de6c47899aae4c9dec5d6ec788e44c3b87e7954418d",
+      "question_count": 3,
+      "word_count": 306,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "3b9c5f2a704d85f43660287a3b7bf4f23ca2bc20fa870844c0fddbf7ad991aee",
+      "transcript_path": "tratados/transcricoes/ig-dbgvb6bowod.md",
+      "transcript_sha256": "352a67dac042ee66190b1835b8d8b71054f506fc0ffe0029d5f310ad182e0f38"
+    },
+    {
+      "source_id": "ig:DbGZRwBujtB",
+      "path": "Q&A/por-fonte/ig-dbgzrwbujtb.md",
+      "sha256": "fd2ee9dfcf7f7b8d6d3882430013a6232ab1906dd54c42b707af9c95613597f2",
+      "question_count": 3,
+      "word_count": 352,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "89416b566e767b97a5c62248074c2d0d383033aae6e21abd25554f409b297256",
+      "transcript_path": "tratados/transcricoes/ig-dbgzrwbujtb.md",
+      "transcript_sha256": "bc697d69b6503f68992eeaecedaa62c69570819515726d8b1ae90a7d7927e57a"
+    },
+    {
+      "source_id": "ig:DbEu0ohOkks",
+      "path": "Q&A/por-fonte/ig-dbeu0ohokks.md",
+      "sha256": "42b7a79262a297738f4c305ac7cb5ae0b5b04b4351c5809760a9efed8597c038",
+      "question_count": 3,
+      "word_count": 329,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "4f99ff3e21375ef727f293c857ffa173c269eb590748cc155a27938fbdafd275",
+      "transcript_path": "tratados/transcricoes/ig-dbeu0ohokks.md",
+      "transcript_sha256": "a5cc267c7419d73e882c5d4f9a882d2c9ef6e39821a8abe002736e4032c4467c"
+    },
+    {
+      "source_id": "ig:DbEchcmutO1",
+      "path": "Q&A/por-fonte/ig-dbechcmuto1.md",
+      "sha256": "f7de8b365b29ea9e27a054b87bc358f3045d2ae52db805efe85670b66726be8a",
+      "question_count": 3,
+      "word_count": 316,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "5deeb7786548d44f949d278baa0b7c4716e973e4a261e7e649c5fdb0fe29b18c",
+      "transcript_path": "tratados/transcricoes/ig-dbechcmuto1.md",
+      "transcript_sha256": "ec3cf8146aeab3ca8e018866454a31b41c288f5438f8bb8056376d9360d895f8"
+    },
+    {
+      "source_id": "ig:DbECtbaOsQk",
+      "path": "Q&A/por-fonte/ig-dbectbaosqk.md",
+      "sha256": "6ec4a7db65f42fb1f14c03654e26bf3898d2ebc929caff4781e451f3cc48acfe",
+      "question_count": 3,
+      "word_count": 358,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "30ce118f915f6696207dc2b9f7fb041c3fbb89229cc020871d80841245024a87",
+      "transcript_path": "tratados/transcricoes/ig-dbectbaosqk.md",
+      "transcript_sha256": "0656fae00dc6bc40be4fa9817e71f78bb79953ecc42820912d467ed314b16e1e"
+    },
+    {
+      "source_id": "ig:DbB_dRRuPBC",
+      "path": "Q&A/por-fonte/ig-dbb-drrupbc.md",
+      "sha256": "0bd5a5c35cbb4fc75e3931986622a9f123d98f9c9ffe7ab1da257210f246817d",
+      "question_count": 3,
+      "word_count": 326,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "915ef99622a35cecd9356144c7486576d7940231619c8f71c0fa108ec77f4b80",
+      "transcript_path": "tratados/transcricoes/ig-dbb-drrupbc.md",
+      "transcript_sha256": "26d3efb079134d395dd39f1d768b4fedd3663a10c028299fb924787311be6521"
+    },
+    {
+      "source_id": "ig:DbBnf4busr7",
+      "path": "Q&A/por-fonte/ig-dbbnf4busr7.md",
+      "sha256": "2a247944125a62ec4cd741d8ea2b31e788ab32149489ba1390f951ddc19191a9",
+      "question_count": 3,
+      "word_count": 311,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "1d9a7afd289b9541a3d7e8d489cdda92f02cf3059954d715116b0c834fed380a",
+      "transcript_path": "tratados/transcricoes/ig-dbbnf4busr7.md",
+      "transcript_sha256": "145178895e7605aa5d5bb8e1eac5cd73aa34bd5484c6269cff20f04efde9cbb2"
+    },
+    {
+      "source_id": "ig:DbBM2MIukK7",
+      "path": "Q&A/por-fonte/ig-dbbm2miukk7.md",
+      "sha256": "34974866bbe4a6a493046b27a8ccb0b2e08a7d410138a3b2c0fbe9a32bca93a9",
+      "question_count": 3,
+      "word_count": 361,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "0ce4e9937aca754f8e81efc80eb9b9790d71c23e3513028a603e3b7b21bb8121",
+      "transcript_path": "tratados/transcricoes/ig-dbbm2miukk7.md",
+      "transcript_sha256": "1d0d02645c4744c84ec12f651214a03db6619b0ab428f1f543ec8e5f9552ad87"
+    },
+    {
+      "source_id": "ig:Da3IsD6OVzY",
+      "path": "Q&A/por-fonte/ig-da3isd6ovzy.md",
+      "sha256": "eb1e1b1fc4ae141bd7f72c10e1168e013fd1bc611a2a500cc549d79791e799ad",
+      "question_count": 3,
+      "word_count": 300,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "ce24b13a45ec91906a95e15d5a0e83f37b4a66711b5e3405e9d3634d9b90373e",
+      "transcript_path": "tratados/transcricoes/ig-da3isd6ovzy.md",
+      "transcript_sha256": "997d050154e576933ae6065dccc86f4fdb42eb91ebb29e9261246d58b9d6e67b"
+    },
+    {
+      "source_id": "ig:Da0_j3luT27",
+      "path": "Q&A/por-fonte/ig-da0-j3lut27.md",
+      "sha256": "8d38e379ae15fa34ecce3cb23c5209769a7e9fe0c2a999001df77e5e8135bcec",
+      "question_count": 3,
+      "word_count": 361,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "df04a410e622d56e626f559c97a19d72e5ec6633a976c3e9e7b7b10d1852d5ee",
+      "transcript_path": "tratados/transcricoes/ig-da0-j3lut27.md",
+      "transcript_sha256": "675b85641b258036b36ee8f9347287104263ced910fdf37f58f3eba84d8fd2f9"
+    },
+    {
+      "source_id": "ig:Da0h62uuqjw",
+      "path": "Q&A/por-fonte/ig-da0h62uuqjw.md",
+      "sha256": "7665f500443b6ab241a9b9b829a38355df681d78930fa90af43f501f4bf7c577",
+      "question_count": 3,
+      "word_count": 317,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "c14598b8abce39f9434cbc3dcde84a59f6ddaadfbcc85868c17d4e4b598deb8b",
+      "transcript_path": "tratados/transcricoes/ig-da0h62uuqjw.md",
+      "transcript_sha256": "96dfba2a1e48b00b86b74600d8fe23fc736901adad68e964e7c062b40b334a08"
+    },
+    {
+      "source_id": "ig:Da0F1gVOVZv",
+      "path": "Q&A/por-fonte/ig-da0f1gvovzv.md",
+      "sha256": "08e454a9310892d210b7c7209bd84a491241dab7bb5b02d8ba332577c7413e23",
+      "question_count": 3,
+      "word_count": 307,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "8149915367f21c1dd6984f46a7a6f6118f324a17701f32d49ea63ebf37165896",
+      "transcript_path": "tratados/transcricoes/ig-da0f1gvovzv.md",
+      "transcript_sha256": "c4a57ce2df41b5599c701223d08ef56def3a24f290f59c9dee7e3481aff709d8"
+    },
+    {
+      "source_id": "ig:Dax6x6wOJht",
+      "path": "Q&A/por-fonte/ig-dax6x6wojht.md",
+      "sha256": "45fe80bcd3b32f915b9a07ac6d166d07bdd4414cd523ee9ae20f4c816df1bcd8",
+      "question_count": 3,
+      "word_count": 348,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "c39811052cc68a9357214ece0f651f40251263349cfec780699b3e76136ec4ef",
+      "transcript_path": "tratados/transcricoes/ig-dax6x6wojht.md",
+      "transcript_sha256": "8351efe3b89f9796560486693c1905043624689487038844071890de0060fe32"
+    },
+    {
+      "source_id": "ig:DaxfgVyup-7",
+      "path": "Q&A/por-fonte/ig-daxfgvyup-7.md",
+      "sha256": "885aaa307799ef9cef7d6927943e36df9988b92dae60cd71e914f306c23f1557",
+      "question_count": 3,
+      "word_count": 318,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "706f3dcb73416737df2fd8416756fd7fc53a2cd9590f9240dc963864e53a8f2a",
+      "transcript_path": "tratados/transcricoes/ig-daxfgvyup-7.md",
+      "transcript_sha256": "45dc5bb9767a9a1a0b42741bb698226983573428178ef96817eca906e7d0541d"
+    },
+    {
+      "source_id": "ig:DavXmhQu2Rj",
+      "path": "Q&A/por-fonte/ig-davxmhqu2rj.md",
+      "sha256": "1ff248028db937a508b8f11f8bf603d363c13be0221b76bf9a8fec6007c16624",
+      "question_count": 3,
+      "word_count": 323,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "cf497bb72164edb5fb340207c1bb338903e85f505ffe262a13f91438c9f4b3c3",
+      "transcript_path": "tratados/transcricoes/ig-davxmhqu2rj.md",
+      "transcript_sha256": "b952c8918e3496d251c9195c268f6c528bdcb41c67ba903a7088ea4f4523e8a4"
+    },
+    {
+      "source_id": "ig:Dau-iQGuPEu",
+      "path": "Q&A/por-fonte/ig-dau-iqgupeu.md",
+      "sha256": "7f55f7978bff1bacf1aa42f18dfc29a5827cd45a81026a55e4ffc6345624e4e4",
+      "question_count": 3,
+      "word_count": 359,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "ac0a58c4c1cf43a6a59c9db0b0613a935f39a77a7fdbab0e96a690556466509b",
+      "transcript_path": "tratados/transcricoes/ig-dau-iqgupeu.md",
+      "transcript_sha256": "6f00e50f219f7ee320d34893d8cb4eb0b0450a2395e09fda44253b942b156970"
+    },
+    {
+      "source_id": "ig:Daki-6tuKtK",
+      "path": "Q&A/por-fonte/ig-daki-6tuktk.md",
+      "sha256": "eb8d677871222712fc8dac4e737ebb07859d1ced991655a38f0d038c1eba8221",
+      "question_count": 3,
+      "word_count": 325,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "9c60a067b587eef81f47f2d39c1781a4fa5ff9aed3f5ff864c168161951da044",
+      "transcript_path": "tratados/transcricoes/ig-daki-6tuktk.md",
+      "transcript_sha256": "ca25713b047551f16fb863e4653a6ebd28f363f492dd84449201050b21866e4f"
+    },
+    {
+      "source_id": "ig:DajTAJcucT0",
+      "path": "Q&A/por-fonte/ig-dajtajcuct0.md",
+      "sha256": "6262a0eaaa488f48f0925e3b071b877ad9c4863f1d65de9066cbb1808085fec9",
+      "question_count": 3,
+      "word_count": 316,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "dfd865eb1381c452b4031eedcfcaa323e5d20600e5e4d6b5e79d09e339194840",
+      "transcript_path": "tratados/transcricoes/ig-dajtajcuct0.md",
+      "transcript_sha256": "1acb4d764faefa41198739bb63d1cde6184c08c57d25863f19dac8ef3c331a47"
+    },
+    {
+      "source_id": "ig:Dai6F6SOGeZ",
+      "path": "Q&A/por-fonte/ig-dai6f6sogez.md",
+      "sha256": "c3f388cc52a92dfa18dd2724f8c8bc566b6ae27cb6b39a0154e035a68302f074",
+      "question_count": 3,
+      "word_count": 355,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "4461341ae6a588b2d07df4e2983353ba55821ceb3f2f4e1c8b25236e0eb4cb6d",
+      "transcript_path": "tratados/transcricoes/ig-dai6f6sogez.md",
+      "transcript_sha256": "a07915b478ea14aeb0c70aa594baa398f2370c94471c4da321cecd0b6bf731e5"
+    },
+    {
+      "source_id": "ig:DaibPziODnF",
+      "path": "Q&A/por-fonte/ig-daibpziodnf.md",
+      "sha256": "ff2727873ddb4da5ad9e487b79a9fd34be4bbc7e7f5dfe2dee415698ca196398",
+      "question_count": 3,
+      "word_count": 324,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "7eeb3513cdb8355256b4f7293f7faa5dc3ae07f79db9d987f3d34530e3e97126",
+      "transcript_path": "tratados/transcricoes/ig-daibpziodnf.md",
+      "transcript_sha256": "fc9e18a25af0c0a1f403cdf7c65d8095fc8b6781d7c0bdf5a4ecb2641d54a612"
+    },
+    {
+      "source_id": "ig:DaiCfg8OgWN",
+      "path": "Q&A/por-fonte/ig-daicfg8ogwn.md",
+      "sha256": "207d13a5e3c28aed5dfa09f9e135570be7af2b549396c9b3afebd91c3f855798",
+      "question_count": 3,
+      "word_count": 320,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "95d9752a998aaa0ece9eb891c3431bce78d09654d9f3b66a73c5cdcb2ecab47e",
+      "transcript_path": "tratados/transcricoes/ig-daicfg8ogwn.md",
+      "transcript_sha256": "af7ddaf7555df78aa06c46646f27312796c3cdf7f26bc22c33d93272e77bb52e"
+    },
+    {
+      "source_id": "ig:DagTloUuLN2",
+      "path": "Q&A/por-fonte/ig-dagtlouuln2.md",
+      "sha256": "4dbe2bc980df994f0598c51012555d6e15f54604d5f5a70d0731e5d7bf22ac9e",
+      "question_count": 3,
+      "word_count": 359,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "58932bc55b472827295424430388735d222411a9fa8857419cf11f33b0d2e60c",
+      "transcript_path": "tratados/transcricoes/ig-dagtlouuln2.md",
+      "transcript_sha256": "e94a800362295323c49cf21aa10021b84e39c4221859d15c7347f88280e0542d"
+    },
+    {
+      "source_id": "ig:Dafs0rTOY_x",
+      "path": "Q&A/por-fonte/ig-dafs0rtoy-x.md",
+      "sha256": "9ed134d1e084308abd1c44e0d8f949f994a9129452743cfb4e5a894bd28d87de",
+      "question_count": 3,
+      "word_count": 317,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "f34da331dda58e63c4ed1b4b3609b7c051dd82c5e4d3acfc4f2dec9191e1ca66",
+      "transcript_path": "tratados/transcricoes/ig-dafs0rtoy-x.md",
+      "transcript_sha256": "584f16080190f8331453e98bfa12050f95695b1b16b0f63d2693b7ca13dfbd6f"
+    },
+    {
+      "source_id": "ig:Dad8iZiOmWY",
+      "path": "Q&A/por-fonte/ig-dad8iziomwy.md",
+      "sha256": "7cff3cab0423cf2bd56bcae37e4dd6f537451185c406ef16a50d36741cb2889b",
+      "question_count": 3,
+      "word_count": 316,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "52ee0cec526d91049965aac450b8b8812c43a3bb36a448d0fc705b6cfb415fad",
+      "transcript_path": "tratados/transcricoes/ig-dad8iziomwy.md",
+      "transcript_sha256": "439ad7fcf3b31132789d96579c5a6d18ea64eeef368f6908b891f828468906f8"
+    },
+    {
+      "source_id": "ig:DadcSv8uQYT",
+      "path": "Q&A/por-fonte/ig-dadcsv8uqyt.md",
+      "sha256": "29192ca5746e28ec85d4bd2de2a2c3180415967ab14afcd979764cd727f96810",
+      "question_count": 3,
+      "word_count": 360,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "bad8ef1f8269099884be894d42b98d073fe938829154831b44afe1c8b02593a0",
+      "transcript_path": "tratados/transcricoes/ig-dadcsv8uqyt.md",
+      "transcript_sha256": "3face93f591328033ed3393bcc1b8d386661fd7583e4961662e7cacba7281912"
+    },
+    {
+      "source_id": "ig:DadBv4iupl2",
+      "path": "Q&A/por-fonte/ig-dadbv4iupl2.md",
+      "sha256": "188b12518968c69e472ada2c3b66ef2d061fb839089c0a7eff0d0ab4573f7c9b",
+      "question_count": 3,
+      "word_count": 325,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "1545e771a12c2472b16100dda6a13e80eacc059555f5c98ab97ef05c26f892da",
+      "transcript_path": "tratados/transcricoes/ig-dadbv4iupl2.md",
+      "transcript_sha256": "2f640f11e1103f419a12393cc1ef88558a4ff3615d6bbea3d625ec28dcee611f"
+    },
+    {
+      "source_id": "ig:DaSx-A4O1tq",
+      "path": "Q&A/por-fonte/ig-dasx-a4o1tq.md",
+      "sha256": "0c8630c975bb23ef82ff5102369147fb16a8edcc92bf6af5b1e6b0e0cb6db1ed",
+      "question_count": 3,
+      "word_count": 314,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "638db636ae1b4ebe4e14cfa00152575e8969a1c77f160add0d3a8786ab977173",
+      "transcript_path": "tratados/transcricoes/ig-dasx-a4o1tq.md",
+      "transcript_sha256": "aa1efb762947e0fbb2b285b97b6f3d56e1fb15dfa4a43fd9791927e5d21787b5"
+    },
+    {
+      "source_id": "ig:DaQyPp3OimV",
+      "path": "Q&A/por-fonte/ig-daqypp3oimv.md",
+      "sha256": "30990672a74df5be10b0a6828c6d7abca2389513e672a7836e765798d3d5104a",
+      "question_count": 3,
+      "word_count": 359,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "eca3e1258d0ff7dfdcfe6da7ea42a95fde21eb171d721249c75bd88d421a94b6",
+      "transcript_path": "tratados/transcricoes/ig-daqypp3oimv.md",
+      "transcript_sha256": "6d9639076b159790565aaf4a9136917b2d0cd85370f50b9b85238080c63ad20f"
+    },
+    {
+      "source_id": "ig:DaN4frKuLOs",
+      "path": "Q&A/por-fonte/ig-dan4frkulos.md",
+      "sha256": "d67714dd2150dd77f30feca8856e3e12b4be902d2a513b944b4b189f1b27a150",
+      "question_count": 3,
+      "word_count": 320,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "ab49457fe843be9379e17013eba1aaccb86d9a99d66d3eec3228a49de9abd280",
+      "transcript_path": "tratados/transcricoes/ig-dan4frkulos.md",
+      "transcript_sha256": "3074daf7c8613960a6b073b1f4b702e313e2dd34c78b8923193916f2007a5143"
+    },
+    {
+      "source_id": "ig:DaNeC3WOBeV",
+      "path": "Q&A/por-fonte/ig-danec3wobev.md",
+      "sha256": "af0dccd639819307d44a7246c60b4eca35328c002141ec8dae3ff5e171e6ab21",
+      "question_count": 3,
+      "word_count": 315,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "3c2e18dd09a43cd338c96ecba6f4a67052f6066ce1fbad3d08b853445c0203cb",
+      "transcript_path": "tratados/transcricoes/ig-danec3wobev.md",
+      "transcript_sha256": "803a0bee0b136547b08aeb4191adc76cac4ade9858ad4ec93a6ab5b895226de8"
+    },
+    {
+      "source_id": "ig:DaGmcjBuf7n",
+      "path": "Q&A/por-fonte/ig-dagmcjbuf7n.md",
+      "sha256": "ee0a575a42f2038f74cb434ffbc3174c2d9f1a6420e24d96ad369cf0ac37e516",
+      "question_count": 3,
+      "word_count": 359,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "de701c77e9a59020fe96bf50bee5927fe275283a232e3109e0c6c4c5ffe6849a",
+      "transcript_path": "tratados/transcricoes/ig-dagmcjbuf7n.md",
+      "transcript_sha256": "66d0931b400fee6d9e5febc12926a0fa5e81e0c964d24127322b2f8ff4f5807e"
+    },
+    {
+      "source_id": "ig:DaDTqdOO12T",
+      "path": "Q&A/por-fonte/ig-dadtqdoo12t.md",
+      "sha256": "5f56fc367a6c826acbf66748a978a93cacf14b9538943178c87627c56c129b36",
+      "question_count": 3,
+      "word_count": 321,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "e997efcfd98726b13ae3190727a95f3fb7d999b981cc444c7ce6cf0202ed4846",
+      "transcript_path": "tratados/transcricoes/ig-dadtqdoo12t.md",
+      "transcript_sha256": "b4afd520bcf88294eda926f1740ca6308ad84b96bd871091cd466e8ee52fbbdb"
+    },
+    {
+      "source_id": "ig:DaBdrQMOBh-",
+      "path": "Q&A/por-fonte/ig-dabdrqmobh-.md",
+      "sha256": "5d02cd0c3a24ed15d39a903d8cc9c87af4f08a04859ba769ca07603f4ff409f1",
+      "question_count": 3,
+      "word_count": 312,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "05899030268d5096b914a7b0c8d309a2c28a9e3553e8956bba0037564216fdbe",
+      "transcript_path": "tratados/transcricoes/ig-dabdrqmobh-.md",
+      "transcript_sha256": "6762c2b2b1abfc91da6d74c8ddcf587acdf4f83e557744a230be1dde722d020f"
+    },
+    {
+      "source_id": "ig:DaApbqXOJ9t",
+      "path": "Q&A/por-fonte/ig-daapbqxoj9t.md",
+      "sha256": "e1438194902771a2322ae6f83f677cdf11ba7d581a62fdd2bb547f40dab09dcb",
+      "question_count": 3,
+      "word_count": 359,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "65c010aff932510ea9b5e1ea7d794a582bd7f9b0dc894e946b9c66d36f701809",
+      "transcript_path": "tratados/transcricoes/ig-daapbqxoj9t.md",
+      "transcript_sha256": "1d6a017447451159c4708ae3c28b716e3bbccc836068220cc340c0f1faf6acf1"
+    },
+    {
+      "source_id": "ig:DZ-1UZCuf9y",
+      "path": "Q&A/por-fonte/ig-dz-1uzcuf9y.md",
+      "sha256": "edff57e93c38727159bab165ca09fa5533d5b72165cc6fb727af8e6bf371b4ac",
+      "question_count": 3,
+      "word_count": 321,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "f13a4ee67bd55cd23668fe5160b29336a98602d1378275dc0a357f005580d8d3",
+      "transcript_path": "tratados/transcricoes/ig-dz-1uzcuf9y.md",
+      "transcript_sha256": "88c3bb77c3d1d91b5a4e4478fa07b2d44518e4e563fe637d0c82758830cdd4cb"
+    },
+    {
+      "source_id": "ig:DZ-DAYJuXph",
+      "path": "Q&A/por-fonte/ig-dz-dayjuxph.md",
+      "sha256": "90fe87a9218d428367d5178017ecee51353ee240448e7f901ea6af1495bb5008",
+      "question_count": 3,
+      "word_count": 327,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "f70fe7204537ea6b725a92b86fa4941515592739a9a572ced362124a69d4f312",
+      "transcript_path": "tratados/transcricoes/ig-dz-dayjuxph.md",
+      "transcript_sha256": "de7efab79dab614aee832b9702773ae1715760f5ad9013cc6413d4ce0161434b"
+    },
+    {
+      "source_id": "ig:DZ8UYiQuRQP",
+      "path": "Q&A/por-fonte/ig-dz8uyiqurqp.md",
+      "sha256": "0611cbb67c7cd3115187e80c84949298784963f48c4f82c458308ff1c4e170bf",
+      "question_count": 3,
+      "word_count": 363,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "143adf69d1f70108d30cf0566f857054f344efa23e9cf8062030c07bebb7f8c1",
+      "transcript_path": "tratados/transcricoes/ig-dz8uyiqurqp.md",
+      "transcript_sha256": "e562a7265661fad1c83c827cb783e9aa9975447fe1354192881343b22f4f79bb"
+    },
+    {
+      "source_id": "ig:DZ71sZhu6LU",
+      "path": "Q&A/por-fonte/ig-dz71szhu6lu.md",
+      "sha256": "f0a13c150f1185052e80e3e4eac1c948eb98712ea449488d6e0eed1d9e207f12",
+      "question_count": 3,
+      "word_count": 322,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "7617e9378ad70823d06698fe7fde8db2ab2386725871722a690b5973e009f153",
+      "transcript_path": "tratados/transcricoes/ig-dz71szhu6lu.md",
+      "transcript_sha256": "3f796d3d90a29606398969e65fc773f6a9a60c60c7d9c4697145a001d087b893"
+    },
+    {
+      "source_id": "ig:DZ7XfLsOLCj",
+      "path": "Q&A/por-fonte/ig-dz7xflsolcj.md",
+      "sha256": "15d07dc3e1b808cd812e5f37ba06125fb554a5e5ecafffe2203165f27215d7b2",
+      "question_count": 3,
+      "word_count": 324,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "ed665880059158af34bc7a020cf38ca25a50c39a7f5c7c58e0c23a88510a0869",
+      "transcript_path": "tratados/transcricoes/ig-dz7xflsolcj.md",
+      "transcript_sha256": "34bd9834ab42ca908369b8bacd45a7e635422253b0a2a36f14565425933a4c14"
+    },
+    {
+      "source_id": "ig:DZ5n7mHO3IX",
+      "path": "Q&A/por-fonte/ig-dz5n7mho3ix.md",
+      "sha256": "e6e659329b83993cb2b7dd87ed43647a665edd386bd19371c132faad58329c2f",
+      "question_count": 3,
+      "word_count": 356,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "c2ca562c64c2c5fcfe8f3fbc5a303512fadf6678f40f97859a617e66df6e9e25",
+      "transcript_path": "tratados/transcricoes/ig-dz5n7mho3ix.md",
+      "transcript_sha256": "a014cb22d4ca0c83bf957886b6bee4e230fcc2d65355353ea306ee855bf128cc"
+    },
+    {
+      "source_id": "ig:DZ3K87XueDl",
+      "path": "Q&A/por-fonte/ig-dz3k87xuedl.md",
+      "sha256": "de719a2c6e67be9cbd2ac639221dec3488e38ab05efd0fcd331ae9629b2017dc",
+      "question_count": 3,
+      "word_count": 320,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "f6e7aa8444c0a54d82aa98dcc853d373ebd468bc674a6a5df9fdbb07557ac13a",
+      "transcript_path": "tratados/transcricoes/ig-dz3k87xuedl.md",
+      "transcript_sha256": "13c97faaae1a7577aa1a26ba40a868047b7a83f84887014c532812023036878d"
+    },
+    {
+      "source_id": "ig:DZ2uVaBugB5",
+      "path": "Q&A/por-fonte/ig-dz2uvabugb5.md",
+      "sha256": "e91823efcf7c1010262d47d68392090387dc320057bac4469db6d929981425e9",
+      "question_count": 3,
+      "word_count": 313,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "1750492d7c1d9a03e9f263ae98eb2425ccd21f2e87b62da2465b6e33d554ab8e",
+      "transcript_path": "tratados/transcricoes/ig-dz2uvabugb5.md",
+      "transcript_sha256": "41d2d03abcfd4735e4535f0217491ca7acae1aafaf75363842437b6cd30d8d41"
+    },
+    {
+      "source_id": "ig:DZyJaSmOD4W",
+      "path": "Q&A/por-fonte/ig-dzyjasmod4w.md",
+      "sha256": "715774f14319185ed95a56e1cfb9258e4c6f8584939c630a76e884251e41446b",
+      "question_count": 3,
+      "word_count": 350,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "f7cc71bdab63b03084ced63796558b044b9f21f2d93113b46bf2cd0dfe892f71",
+      "transcript_path": "tratados/transcricoes/ig-dzyjasmod4w.md",
+      "transcript_sha256": "c147771a9187dabdd2bc97c9bfb16dc2dc2c43da0758cc58f5bf8804062fd44b"
+    },
+    {
+      "source_id": "ig:DZvdWfbOQpp",
+      "path": "Q&A/por-fonte/ig-dzvdwfboqpp.md",
+      "sha256": "23b6e336224a9f1bb9c77d07b2bfa4f6319efebb9d244896b8fc13ddafd23ee4",
+      "question_count": 3,
+      "word_count": 337,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "ad70b3ea27262c25ddebcfe6c44e1a44cf7b4e6164f3f3a7e088719f2d9ccb25",
+      "transcript_path": "tratados/transcricoes/ig-dzvdwfboqpp.md",
+      "transcript_sha256": "ba5684fb275eba2be0c03d2076db9867d155970a5ee76ff775eff9590b7242c2"
+    },
+    {
+      "source_id": "ig:DZsWT_QuMFQ",
+      "path": "Q&A/por-fonte/ig-dzswt-qumfq.md",
+      "sha256": "3c3891b6641ac5fbd9f9b192fefbadf8ba4afc78ee000dfa5315bc1a16524c3a",
+      "question_count": 3,
+      "word_count": 324,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "a5630580725ef4f65229917bafdba2e73e382d407965df9ed556e6bbb36afda0",
+      "transcript_path": "tratados/transcricoes/ig-dzswt-qumfq.md",
+      "transcript_sha256": "7005ad97f69028365f7552f05dc755bda8e63b19479f1222b5f93859a3cfbd0a"
+    },
+    {
+      "source_id": "ig:DZqGB37OaVb",
+      "path": "Q&A/por-fonte/ig-dzqgb37oavb.md",
+      "sha256": "3e46ba2e286de7b13ac8ef41f5e3f68f666a96bb2536eb7704fdb7ed937fe0f2",
+      "question_count": 3,
+      "word_count": 357,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "b1308a79d468fb86f1ab3c437391efca85905c18b30ea31ecd7ae1cee6e3660d",
+      "transcript_path": "tratados/transcricoes/ig-dzqgb37oavb.md",
+      "transcript_sha256": "37048644dadb59139a61f2d7b68ac28268b3f39ecb627afdec4072a2454daf9f"
+    },
+    {
+      "source_id": "ig:DZnxCG7OqXc",
+      "path": "Q&A/por-fonte/ig-dznxcg7oqxc.md",
+      "sha256": "c50e93565f93920e827d061a008a88d47390c4da7d812969a1b0c0a17e0f13f3",
+      "question_count": 3,
+      "word_count": 323,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "b314acc742d9d066c94125a6533bd9d5547b4714e96569e4f8e63d3078fd86a0",
+      "transcript_path": "tratados/transcricoes/ig-dznxcg7oqxc.md",
+      "transcript_sha256": "d89881d28a40dbe8bdf6fa4f3c031f689cca2b66d44a16e73b4aa3b6360a02cd"
+    },
+    {
+      "source_id": "ig:DZV5UMQu4v8",
+      "path": "Q&A/por-fonte/ig-dzv5umqu4v8.md",
+      "sha256": "5e5c07994106e44d45097efbd80b11023b681bb87421ea4eb867f7d0f6070f7b",
+      "question_count": 3,
+      "word_count": 318,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "9615dfef374118cee95020cda8d6ff9d1d8d7ed48c3f84f74f91825449c046de",
+      "transcript_path": "tratados/transcricoes/ig-dzv5umqu4v8.md",
+      "transcript_sha256": "103d521e6c82c92696a48c551b8b90ee35735955b307cb137d2ad82c519b789b"
+    },
+    {
+      "source_id": "ig:DY-VOISOyxc",
+      "path": "Q&A/por-fonte/ig-dy-voisoyxc.md",
+      "sha256": "e5706a5c1c0f201e9eb7ea24f3cc2b6404745357f5640d71caddc20e2a3635c7",
+      "question_count": 3,
+      "word_count": 367,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "a6fecf618a242944299f21602e748b618d46927466f3f3ca6eeae3785fffd39e",
+      "transcript_path": "tratados/transcricoes/ig-dy-voisoyxc.md",
+      "transcript_sha256": "2f5203480ebf8a1c5c762029b8dc89c707b32dc52a4fd7f0f44a2dc6791f3018"
+    },
+    {
+      "source_id": "ig:DYvEgqnOR7J",
+      "path": "Q&A/por-fonte/ig-dyvegqnor7j.md",
+      "sha256": "9ea6af9abb2e5e6d262fb87ff910a6f411bb09a81e620094c235e42d866a0f94",
+      "question_count": 3,
+      "word_count": 315,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "8d6d52b7a9216734868406e1c0030d35b03e2542efe8c48299421188b726d4f1",
+      "transcript_path": "tratados/transcricoes/ig-dyvegqnor7j.md",
+      "transcript_sha256": "2885eb8385ac43e5bb707e9bf9abd383284e6e1e87fa8ffc513145568c9e6c58"
+    },
+    {
+      "source_id": "ig:DYsYb2wui1A",
+      "path": "Q&A/por-fonte/ig-dysyb2wui1a.md",
+      "sha256": "e75138601791e44cb155ecaecfbd8818d9695f58c574f1a621a22e60d2df20c6",
+      "question_count": 3,
+      "word_count": 318,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "11fed1b34acb449b2de5c60597f49a52e75698f84ac75db7feb4d91098364fa9",
+      "transcript_path": "tratados/transcricoes/ig-dysyb2wui1a.md",
+      "transcript_sha256": "1c671df76ecbf9aa5ece5b44af57f47e64f84888e6754e0078a7850b681858e4"
+    },
+    {
+      "source_id": "ig:DXNP66eDo3v",
+      "path": "Q&A/por-fonte/ig-dxnp66edo3v.md",
+      "sha256": "20c2f1151cc2ed2d811901ccd5eea2c9e505706bc884ca87b8caf4fc58b23c77",
+      "question_count": 3,
+      "word_count": 353,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "7547d1a293a526ffd3c4a1088f0eaa4a3f8d094afe736adadde8fc07793ae06e",
+      "transcript_path": "tratados/transcricoes/ig-dxnp66edo3v.md",
+      "transcript_sha256": "4b8d203bd545461bcbe74916830da6686d20b9f714e212608510d4c3d467c91c"
+    },
+    {
+      "source_id": "ig:DW9z5EPjgeg",
+      "path": "Q&A/por-fonte/ig-dw9z5epjgeg.md",
+      "sha256": "6561b42e96f9a67d22184d09d57630fb711e4da3fefb7d9964e9c061e120b20e",
+      "question_count": 3,
+      "word_count": 324,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "25aaea20636bd089f79fc2315cc93af1be45c94738cebc13e75bdece2595e7ce",
+      "transcript_path": "tratados/transcricoes/ig-dw9z5epjgeg.md",
+      "transcript_sha256": "8667659d788f1357194e90987ce0be49be973f7dbe0a0a669dae78a0c0669285"
+    },
+    {
+      "source_id": "ig:DWuik5SDhp0",
+      "path": "Q&A/por-fonte/ig-dwuik5sdhp0.md",
+      "sha256": "927b4c77627439c6469fbb1b52583694bcaa0982817ed53f2ebec8d475ce74d2",
+      "question_count": 3,
+      "word_count": 306,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "fa7f01e9d9a05c70b9c70598c91a5a295177a174b6c05b55ca6d60bd5745f340",
+      "transcript_path": "tratados/transcricoes/ig-dwuik5sdhp0.md",
+      "transcript_sha256": "3ec0591f0f0044e421aa564eb35abf4c674a3348962da61d204839f6af604cb3"
+    },
+    {
+      "source_id": "ig:DWqztfojhCt",
+      "path": "Q&A/por-fonte/ig-dwqztfojhct.md",
+      "sha256": "80c7b91c21f8a069e1222ac8554652351b496d97df7e50123d5c7e6c4c2c4f2b",
+      "question_count": 3,
+      "word_count": 348,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "267d086e11d9bb035494f89e1722587f517591197adb86ae0f006270c425f8d5",
+      "transcript_path": "tratados/transcricoes/ig-dwqztfojhct.md",
+      "transcript_sha256": "b9ac5a05e306e858f5ae99d87a9d0e387c9edf7920bdc70b971d7075bfff0470"
+    },
+    {
+      "source_id": "ig:DWkSlXwDjud",
+      "path": "Q&A/por-fonte/ig-dwkslxwdjud.md",
+      "sha256": "f1efa02030323c7e9fbc56be6a9a39389488567d0777a933d787c871dbb3ffb3",
+      "question_count": 3,
+      "word_count": 327,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "b95f74f371782857e6f5d4139dcde17bd1cf91a321d5a7ac09124436252cf3ca",
+      "transcript_path": "tratados/transcricoes/ig-dwkslxwdjud.md",
+      "transcript_sha256": "232459c466130adc1434d7525e28cc5726d917acc25d76d6e2a356b3475c499e"
+    },
+    {
+      "source_id": "ig:DWjQWKnDuaC",
+      "path": "Q&A/por-fonte/ig-dwjqwknduac.md",
+      "sha256": "860c04f16a3bddca22f4b230a1f8a94dc56e0f938f189cac814903f68e23a692",
+      "question_count": 3,
+      "word_count": 307,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "19cda97c5bb9b153eef4c92a4c039e01fb8e62b3d2d47549289afd4ba213c6ea",
+      "transcript_path": "tratados/transcricoes/ig-dwjqwknduac.md",
+      "transcript_sha256": "c24a496853aad79b675d6c292ff50ed50eec0256888b7b934b65032b282e32bc"
+    },
+    {
+      "source_id": "ig:DWd5y7NjnjP",
+      "path": "Q&A/por-fonte/ig-dwd5y7njnjp.md",
+      "sha256": "6704085192d77fa2ecb7eb0f4baa9063da931ef190a8a3467b3fda5fd66b3ad4",
+      "question_count": 3,
+      "word_count": 366,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "7159a69e5a28c115f3b3c04ffd387c526b619a827201e6ff18b77f44308f38ee",
+      "transcript_path": "tratados/transcricoes/ig-dwd5y7njnjp.md",
+      "transcript_sha256": "67ea28d6d15cf5c32c5d4a4bb38d413c8281cb1daff359e603850835488fc200"
+    },
+    {
+      "source_id": "ig:DWYwELQjgXi",
+      "path": "Q&A/por-fonte/ig-dwywelqjgxi.md",
+      "sha256": "00d5aa56efba10b3d2ea5fe9e2f9d3cdd642fa82574a8bf998989a19639e5834",
+      "question_count": 3,
+      "word_count": 322,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "3f96fb94ec37c7c276b727181665aecf8e17bf84cba979136cd2859db5796ccb",
+      "transcript_path": "tratados/transcricoes/ig-dwywelqjgxi.md",
+      "transcript_sha256": "f69fd0778c7d8f115268debfc7286b2686a9669d8e152f5a3666b581480b39ea"
+    },
+    {
+      "source_id": "ig:DWKP9RNjhn7",
+      "path": "Q&A/por-fonte/ig-dwkp9rnjhn7.md",
+      "sha256": "b980541dbc9ec2a7f504095aed649bcfc5c236a6e79f9144144b078f5636a296",
+      "question_count": 3,
+      "word_count": 326,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "3015cac2488ef64bf5a7f2d8af8b459103a6f1c296fb73c34c709da5cb32461c",
+      "transcript_path": "tratados/transcricoes/ig-dwkp9rnjhn7.md",
+      "transcript_sha256": "397a348efb87e2b7dbc6930931b487fab9cfd8ee9aedc1d2e1f7b468cf094c7e"
+    },
+    {
+      "source_id": "ig:DWHm67qDuJK",
+      "path": "Q&A/por-fonte/ig-dwhm67qdujk.md",
+      "sha256": "e658ef7bfb54583a56f0fc7066518cfd1d7f453c2be2b7a3d6f4a3f68f50bf2b",
+      "question_count": 3,
+      "word_count": 380,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "a8847796cb0599c5011020bc32c6f96a8ae16dfc51c783a90da6f8cc4919fab2",
+      "transcript_path": "tratados/transcricoes/ig-dwhm67qdujk.md",
+      "transcript_sha256": "ed164c3eb43df99235f27a43c8d581e8816f7c716c3779151db5044551ef8ee9"
+    },
+    {
+      "source_id": "ig:DWFVBTxjt0g",
+      "path": "Q&A/por-fonte/ig-dwfvbtxjt0g.md",
+      "sha256": "4910c1ce49f6e390ae23c24751baf98fbb856977732bc0f25a705bd5b52266d4",
+      "question_count": 3,
+      "word_count": 323,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "2c9b4ab4399998752b5c3bde16d516a3e356b86aa2df32febbedb989a6b8994b",
+      "transcript_path": "tratados/transcricoes/ig-dwfvbtxjt0g.md",
+      "transcript_sha256": "d971d17fe299e0d4e59b1692c8df6429a56551dbac9e58e52f9aaa3405f9fd9f"
+    },
+    {
+      "source_id": "ig:DWC1uQzjmnT",
+      "path": "Q&A/por-fonte/ig-dwc1uqzjmnt.md",
+      "sha256": "e0f0acc0c341a369c0883841fb89a810f4affc2ad422430ee124af790614906d",
+      "question_count": 3,
+      "word_count": 323,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "b260ad6fb3d6dc75363e8fdb912ed6374f59fddb3aa5163cb09986ed14339823",
+      "transcript_path": "tratados/transcricoes/ig-dwc1uqzjmnt.md",
+      "transcript_sha256": "eec85837f64be779a30fa050d64acdb7dc45041b4e1566cdba63dcbe2cec6874"
+    },
+    {
+      "source_id": "ig:DWCHLBJjh47",
+      "path": "Q&A/por-fonte/ig-dwchlbjjh47.md",
+      "sha256": "17171457214bd934265444683f4d97325716853b09b6885025e697284a6da1e6",
+      "question_count": 3,
+      "word_count": 361,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "47f9c95de27e51d8fc963b5b2c5d380aa0345ce6a672dc853c5505f5582452c9",
+      "transcript_path": "tratados/transcricoes/ig-dwchlbjjh47.md",
+      "transcript_sha256": "209236312dff7089e6b14ac80f644c7ffc59f5f56e832e0966af90fb09a20649"
+    },
+    {
+      "source_id": "ig:DVgbfpBjvo2",
+      "path": "Q&A/por-fonte/ig-dvgbfpbjvo2.md",
+      "sha256": "deaf6aae7c61643e40cdc808abec4f19976695dbb3f455bbe751d14d644c0760",
+      "question_count": 3,
+      "word_count": 332,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "0e261b32c4ae09bfa359d0d4c8f8e0c70b36ee64c2c66eba62d8cef7d1248b22",
+      "transcript_path": "tratados/transcricoes/ig-dvgbfpbjvo2.md",
+      "transcript_sha256": "33e22079338965110a62e5d6e59bdb607bdce38c0976361ee4a05c95d69d7b24"
+    },
+    {
+      "source_id": "ig:DVCn5hCEWBt",
+      "path": "Q&A/por-fonte/ig-dvcn5hcewbt.md",
+      "sha256": "bfd2ab33f3db87955bd166eb7bba8b09d0e4642ad81d2fcb20f63d75cd819465",
+      "question_count": 3,
+      "word_count": 312,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "74d6b770dc8921a33721be90f1c9211bbbdccf0ea43e65533f0fef4929bc48c4",
+      "transcript_path": "tratados/transcricoes/ig-dvcn5hcewbt.md",
+      "transcript_sha256": "c73f0b43e8117bd361bf752f6e44f055c8c6551e78fb3ba81958d245e378c573"
+    },
+    {
+      "source_id": "ig:DUHJCPEkYUo",
+      "path": "Q&A/por-fonte/ig-duhjcpekyuo.md",
+      "sha256": "e8ab42fd242ecae9ac80fd8e2f2ad5916227d5db36f48d801390f83886b5619f",
+      "question_count": 3,
+      "word_count": 364,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "a55ccffe8844f04affb5342794cba9854098ca2be527310b0e64ddbe68c1348a",
+      "transcript_path": "tratados/transcricoes/ig-duhjcpekyuo.md",
+      "transcript_sha256": "16aa2008082bf39aae46cd07408b607e52a737145848e0a020c29b7158b05a24"
+    },
+    {
+      "source_id": "ig:DTyXdjykS1z",
+      "path": "Q&A/por-fonte/ig-dtyxdjyks1z.md",
+      "sha256": "c4b0dbc9fe050f932b0d7fad78e33670da56b677df210372f8f490dde780b8e8",
+      "question_count": 3,
+      "word_count": 314,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "b3a8b8fa289767a184eedf1450dbadbeba75de0155ecd60af3755155aedb936f",
+      "transcript_path": "tratados/transcricoes/ig-dtyxdjyks1z.md",
+      "transcript_sha256": "bc6f7ace1efef103123863fe4e36fb555abc4132a1705e389701160171a268da"
+    },
+    {
+      "source_id": "ig:DTv_SaMj2JZ",
+      "path": "Q&A/por-fonte/ig-dtv-samj2jz.md",
+      "sha256": "c315ba8bea7b6a6e949ff46b448f39def3c6a82739db5857c702ec2250324565",
+      "question_count": 3,
+      "word_count": 314,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "e65cbc408b79e13af77b746582dd97da6d827e0b398cf9e972621601b0f7c568",
+      "transcript_path": "tratados/transcricoes/ig-dtv-samj2jz.md",
+      "transcript_sha256": "75ffae451d2a5a773b8f4b88ca03e68a2769464a9abd374173bef6998466dce9"
+    },
+    {
+      "source_id": "ig:DTfqAlkFLS6",
+      "path": "Q&A/por-fonte/ig-dtfqalkfls6.md",
+      "sha256": "16f560641713b58cbba32df08c585e21b6758c62f2e9a842a85774fa5225331b",
+      "question_count": 3,
+      "word_count": 368,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "e6d2f3bc6054428a516cd88f39267badb2dfd5699fcc7df2138ac33b73acb2b3",
+      "transcript_path": "tratados/transcricoes/ig-dtfqalkfls6.md",
+      "transcript_sha256": "64b30a7b312412c73ee3df42efa2268ca0cdabf3799e094a73abc1d2a492e278"
+    },
+    {
+      "source_id": "ig:DJowDN9twXu",
+      "path": "Q&A/por-fonte/ig-djowdn9twxu.md",
+      "sha256": "2e9b49303bda21c2942c40d05f760f9bd5229c839b87761005916dc4b382c1e2",
+      "question_count": 3,
+      "word_count": 318,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "d6393c4fbae386be6c4cf133f9f64846d9dea75a99fbba88e64565dd9c3fd40b",
+      "transcript_path": "tratados/transcricoes/ig-djowdn9twxu.md",
+      "transcript_sha256": "df85f99b7b80ecbc0b9ef4e61f67e7f17ce3094963bf66913f0571117be4e680"
+    },
+    {
+      "source_id": "ig:DJILpPzxD-6",
+      "path": "Q&A/por-fonte/ig-djilppzxd-6.md",
+      "sha256": "eb58cc121a6d1f4313f21ce216a8ce1125d31ea21e1851e2f7c2a3eb8f82f805",
+      "question_count": 3,
+      "word_count": 320,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "a6db13f57c004636d04f296bcd03a11083b28215317e63162e82419d3b68fe44",
+      "transcript_path": "tratados/transcricoes/ig-djilppzxd-6.md",
+      "transcript_sha256": "f67646bccdc531963629260e21d8d185350b0ad30c0500c49ee0796dbe6227a7"
+    },
+    {
+      "source_id": "ig:DGUA-Rss4TD",
+      "path": "Q&A/por-fonte/ig-dgua-rss4td.md",
+      "sha256": "592fdef9fdc0c4a9ff2e9a9b50c2734d843c9d673348f3fc5e80c269ce0de3fd",
+      "question_count": 3,
+      "word_count": 351,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "ff39ea67c25219fef2bcb6e80d1602d2bbddc9371c4a66aa77006abce6b3ed9d",
+      "transcript_path": "tratados/transcricoes/ig-dgua-rss4td.md",
+      "transcript_sha256": "4a8353752abd20c16073ba335cf0a0b276bb5d3109d09166d8c66b36986fefc1"
+    },
+    {
+      "source_id": "ig:DGERN4CP1-U",
+      "path": "Q&A/por-fonte/ig-dgern4cp1-u.md",
+      "sha256": "d4794859798021073094e1463a58af7e57dc5e71b7118304903f984d7d209e2b",
+      "question_count": 3,
+      "word_count": 326,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "9d00826016df80750a8fa4f4282e9e262a7e16d8d825efd6a0bb9e3ab0320054",
+      "transcript_path": "tratados/transcricoes/ig-dgern4cp1-u.md",
+      "transcript_sha256": "220afd8feb981487bce8fb5f275680973a075246baee1769f9104369502b0681"
+    },
+    {
+      "source_id": "ig:DFNoANROs3h",
+      "path": "Q&A/por-fonte/ig-dfnoanros3h.md",
+      "sha256": "f3e11b6a576d0f3f47a8bd5a6220255a59d82bda37cbbfd76b1bc063131e4e84",
+      "question_count": 2,
+      "word_count": 315,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "d5b405512d306d245193756f26a63f27e44c3c05115bcbfc0596825df82370e0",
+      "transcript_path": "tratados/transcricoes/ig-dfnoanros3h.md",
+      "transcript_sha256": "002b21331fa5418adddb190fd565a8360f1759dd7610703641f0f645b8635ceb"
+    },
+    {
+      "source_id": "ig:DFF2pKCxHJP",
+      "path": "Q&A/por-fonte/ig-dff2pkcxhjp.md",
+      "sha256": "ef4b371a8db07767be9ab409c55fca1c7ba5e42b8bbc07258830780c0a4c01c9",
+      "question_count": 3,
+      "word_count": 325,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "90b150270f93d870c4d567b07dcb8631b4195ea3f102d992d98c82f637685a97",
+      "transcript_path": "tratados/transcricoes/ig-dff2pkcxhjp.md",
+      "transcript_sha256": "3975a40de44e6916dcf260f7b2a53b6c37101b676d5aaa6c6ee410894f5b5b57"
+    },
+    {
+      "source_id": "ig:DFDU3qSR3tF",
+      "path": "Q&A/por-fonte/ig-dfdu3qsr3tf.md",
+      "sha256": "b02229c69655ca0d9689f4a21596dcab0e63ea8e1f56b656ec4cdd9cd4f161cf",
+      "question_count": 3,
+      "word_count": 315,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "8e6e29067d4b490ac6d2b2ca83f3f97d099796dcafc3d44e83c037613a9467d0",
+      "transcript_path": "tratados/transcricoes/ig-dfdu3qsr3tf.md",
+      "transcript_sha256": "fafbdf4563d67b6fd326a2c44e42d1ff4628ce5ba2199fba842b863a60a2d011"
+    },
+    {
+      "source_id": "ig:DFBDV_xxIty",
+      "path": "Q&A/por-fonte/ig-dfbdv-xxity.md",
+      "sha256": "6153a48741ce5df1a2874d5f2b53cf976bf9344ddf1d2d62778426da78d85c2a",
+      "question_count": 3,
+      "word_count": 357,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "b664257cf42dc7bf6076c2e164b47a5bed95836c54c0ef5018f7f2bf8f97c64b",
+      "transcript_path": "tratados/transcricoes/ig-dfbdv-xxity.md",
+      "transcript_sha256": "7927247c0b5ad81cb21d1a7fce2212a99f5847d162d8903a7cf460049aa2d5fc"
+    },
+    {
+      "source_id": "ig:DE-zIt-v25P",
+      "path": "Q&A/por-fonte/ig-de-zit-v25p.md",
+      "sha256": "f517348aced87a20a3f742dca1c7acaafc9414179425ebdedec5080f643dc8fd",
+      "question_count": 3,
+      "word_count": 326,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "1c6ee3a4c3d1903bc1710a8bcdf11522518eff1331152f3685b2a0f43c70fe58",
+      "transcript_path": "tratados/transcricoes/ig-de-zit-v25p.md",
+      "transcript_sha256": "3d5c2407c4682652b9d662a6025186546b6662f6c23f96172387297f54dcfdec"
+    },
+    {
+      "source_id": "ig:DE-eoZxvB6H",
+      "path": "Q&A/por-fonte/ig-de-eozxvb6h.md",
+      "sha256": "1e0dbe85b3c9939b91a1dfd06d772dd2f21dce0e6cf3216d6611a292bfa46df1",
+      "question_count": 3,
+      "word_count": 323,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "a3c26bc0208a14a4ea4667d3d246da4c90823d03701b2d3521aa4d8ebb743588",
+      "transcript_path": "tratados/transcricoes/ig-de-eozxvb6h.md",
+      "transcript_sha256": "4791773ae15759bb2ba35c360003b06c01e4f664d92649f9c2f96a4881184ed6"
+    },
+    {
+      "source_id": "ig:DE8EHlBvs8A",
+      "path": "Q&A/por-fonte/ig-de8ehlbvs8a.md",
+      "sha256": "32cb0933b61f8b3edb4bec6514ab3ba2369a135653d9ee416343c1f684ecd4bb",
+      "question_count": 3,
+      "word_count": 348,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "db4b825e8e461abd2654a6e1bc2d6875e5aa42eede3f36087e5458f6638453df",
+      "transcript_path": "tratados/transcricoes/ig-de8ehlbvs8a.md",
+      "transcript_sha256": "bd1678dbc329cf1c803b7dd4f6ffd9eba5d3fac71911c480706ecf83041b4d35"
+    },
+    {
+      "source_id": "ig:DE7y6LGRSXu",
+      "path": "Q&A/por-fonte/ig-de7y6lgrsxu.md",
+      "sha256": "8b82b3f209387ca2b23dc1278e6723c2cec7537d3d39b685f15af57345c63a52",
+      "question_count": 3,
+      "word_count": 316,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "6dd7da9404d32c884f323a389891c4382f14480fb6e63d98e308f17809503408",
+      "transcript_path": "tratados/transcricoes/ig-de7y6lgrsxu.md",
+      "transcript_sha256": "d525f4c6b2ee22f01bb5427c23ccd38b48c99b601dfe181b1aba611aab98571a"
+    },
+    {
+      "source_id": "ig:DE5mKR0v5n7",
+      "path": "Q&A/por-fonte/ig-de5mkr0v5n7.md",
+      "sha256": "ec96c8011e9ae13bf40a137abcdf54e7a00a22c8112d7593c9914998a5024f6b",
+      "question_count": 3,
+      "word_count": 311,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "ef3f243ca8bffe20a35e04a214b339745b706deb7072b8fef7b9a503f9d9092d",
+      "transcript_path": "tratados/transcricoes/ig-de5mkr0v5n7.md",
+      "transcript_sha256": "6e85eafa5c2577637ef65ba1e9a6ecce7531ffe28e7de77bad509a41e221e6d7"
+    },
+    {
+      "source_id": "ig:DEutQsCB1CZ",
+      "path": "Q&A/por-fonte/ig-deutqscb1cz.md",
+      "sha256": "8226052c4fb60045db6dc303ac34a5ea116d4c77fdad905bb6a368d8b3f034af",
+      "question_count": 3,
+      "word_count": 357,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "f60b756a888c064c8178913fed5cf2c0ac70398a63a3440dd5b2631b51bd384b",
+      "transcript_path": "tratados/transcricoes/ig-deutqscb1cz.md",
+      "transcript_sha256": "d93fca99d6857e854bcf9b5e549b2ead0cae1bcccdd0ad2c425e70fdfeb0ad51"
+    },
+    {
+      "source_id": "ig:DEqamI0h8g0",
+      "path": "Q&A/por-fonte/ig-deqami0h8g0.md",
+      "sha256": "6084cff6b21b555d9e3c34100bdcd40b2f4c2f29e83ad59753641ce0c85a24d5",
+      "question_count": 3,
+      "word_count": 316,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "86fd77d2ad5807d2d44d2f01884c1527f8517400ebb144c21038668f707d8605",
+      "transcript_path": "tratados/transcricoes/ig-deqami0h8g0.md",
+      "transcript_sha256": "dd451c9930fcfc6b43520674a5f802d82e6e68a48114f6244a62d56939d467a5"
+    },
+    {
+      "source_id": "ig:DEinw23vlms",
+      "path": "Q&A/por-fonte/ig-deinw23vlms.md",
+      "sha256": "4563d611c76090e48b2c36a10741a6e30bc1d9f348bdef177ddc63bd087d2ab0",
+      "question_count": 3,
+      "word_count": 312,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "7480cf2efafbd9522763000e64f4ed49aa624ffd1fb84779ad04917605375305",
+      "transcript_path": "tratados/transcricoes/ig-deinw23vlms.md",
+      "transcript_sha256": "e9ae6fd694adbd166059369b0b52be88367f7403d5474a43a4a4dde6c7ca5c9e"
+    },
+    {
+      "source_id": "ig:DEGYNtaP6wD",
+      "path": "Q&A/por-fonte/ig-degyntap6wd.md",
+      "sha256": "81998764040eb96f7a98df859366bcdc9b4bb93c0055c74a20bdae175f3a80e3",
+      "question_count": 3,
+      "word_count": 362,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "a50b617a149f8e0855caa129a26203964855ae028569481b2c73ef0bdab6a2c8",
+      "transcript_path": "tratados/transcricoes/ig-degyntap6wd.md",
+      "transcript_sha256": "713fd57b599cde09a8fcbbd1a4740613bd94c24e6c0e50d437084ca95a63b458"
+    },
+    {
+      "source_id": "ig:DEBNWcoP0CA",
+      "path": "Q&A/por-fonte/ig-debnwcop0ca.md",
+      "sha256": "dc2f30598fbcdef94d0e488b19e87a8d6fd0b24dbdc5b17fcf63ff4186df42d5",
+      "question_count": 3,
+      "word_count": 320,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "04a7820fad4ebd30ba42f77a4f679893f074eb5912ed800ecdb124a446c1f312",
+      "transcript_path": "tratados/transcricoes/ig-debnwcop0ca.md",
+      "transcript_sha256": "45666ba1f0855613496fecc8a3dfd736f8c6a2dbee1a84bf855036694f1572ff"
+    },
+    {
+      "source_id": "ig:DDrN9NaOPLp",
+      "path": "Q&A/por-fonte/ig-ddrn9naoplp.md",
+      "sha256": "4d6e9e98e970f84ec4ae1aa943da0f93c065054be972989a914e8eb5301ac64e",
+      "question_count": 3,
+      "word_count": 312,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "77a581a7f5d9206d3c5d047fce7fc5ec1e286742d7a00311600e8ac1e08947d0",
+      "transcript_path": "tratados/transcricoes/ig-ddrn9naoplp.md",
+      "transcript_sha256": "d7abc1d29e8493202f3094a11a0fea644e6d9fa2400230331e647307a5e1580e"
+    },
+    {
+      "source_id": "ig:DDkwFaSPniH",
+      "path": "Q&A/por-fonte/ig-ddkwfaspnih.md",
+      "sha256": "ed462b3ad06af3a10a44d6a46d1c63b470f51396cc626a4b70255505761fddc7",
+      "question_count": 3,
+      "word_count": 356,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "a9b65526f80443a9372752f91c9951b0ea42dd5666ead1423b3ac50795ab1654",
+      "transcript_path": "tratados/transcricoes/ig-ddkwfaspnih.md",
+      "transcript_sha256": "6b2eab68edfc9feb605fc4ab6e26403a4486414718ccf8f51f685cc2550ee6ee"
+    },
+    {
+      "source_id": "ig:DDh9tehPkVf",
+      "path": "Q&A/por-fonte/ig-ddh9tehpkvf.md",
+      "sha256": "6fbfcac8a55cbfc607f2913400a14c4b10efbb36a36aec1f70a97302f89a926b",
+      "question_count": 3,
+      "word_count": 328,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "8914b865b40cd3b97eec07818f2d0c771badfbce2017cddb34ffe93db18804b0",
+      "transcript_path": "tratados/transcricoes/ig-ddh9tehpkvf.md",
+      "transcript_sha256": "c2a9c085ebb321b4f6c71f8bc9913575318370695182bb4543136a2ce8ca345d"
+    },
+    {
+      "source_id": "ig:DDc4Z1GPHbP",
+      "path": "Q&A/por-fonte/ig-ddc4z1gphbp.md",
+      "sha256": "a5b714c902dedd705b1e54afef4ee2fbe7b59b6640145b2a8dabd0d996f1d86c",
+      "question_count": 3,
+      "word_count": 318,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "4fc0e25f311f660e7b11f0e7592fbde0f8310a20ceb4134dab2112397b7862d4",
+      "transcript_path": "tratados/transcricoes/ig-ddc4z1gphbp.md",
+      "transcript_sha256": "f770cf319ba2c9dbc812f7453f0a7ed964ef5bd59298c3a1aee07d3fff35b72f"
+    },
+    {
+      "source_id": "ig:DDadYswvpna",
+      "path": "Q&A/por-fonte/ig-ddadyswvpna.md",
+      "sha256": "23201dedf5e7c9dbb316f4a0a56bce34843a151a123e50da9b90aacca34dd8fb",
+      "question_count": 3,
+      "word_count": 367,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "503b07e1e22a8ae3812cc3608f7cfc68ceb7a4c2a7352ccfd3be45780507b700",
+      "transcript_path": "tratados/transcricoes/ig-ddadyswvpna.md",
+      "transcript_sha256": "c01359a7735b76037ee5712af94815983537199030e78657747e970c63032fde"
+    },
+    {
+      "source_id": "ig:DDZ_8Hev7Jr",
+      "path": "Q&A/por-fonte/ig-ddz-8hev7jr.md",
+      "sha256": "5debccfae69ef0235bc28065aa6c84ab5e134ca3e9b7ada91e2f05b055c13628",
+      "question_count": 3,
+      "word_count": 324,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "bac95ffdc187a88be67d1acf98bd500873c25e4711304c1e94a2e540af615a92",
+      "transcript_path": "tratados/transcricoes/ig-ddz-8hev7jr.md",
+      "transcript_sha256": "b145d91daa94e4f1222005c6fe9340bcf0e83dd28cd92c0fc3c70eeeb46ce92d"
+    },
+    {
+      "source_id": "ig:DDXm2APvvl_",
+      "path": "Q&A/por-fonte/ig-ddxm2apvvl-.md",
+      "sha256": "874cd3a1a86b6f6a0d234341d52604c7c13f7cd0be2cdd6138cf66321ecdeb9e",
+      "question_count": 3,
+      "word_count": 322,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "0cd11fd0fafd226f9fe84d2beb25f3ad267fc1025a3c1abc8433e2443ca21486",
+      "transcript_path": "tratados/transcricoes/ig-ddxm2apvvl-.md",
+      "transcript_sha256": "26cbf25d756fac6c4f0d9899610fa8b7c958910cb22dd8386c1fa295d9b050ec"
+    },
+    {
+      "source_id": "ig:DDXIIJiuPFm",
+      "path": "Q&A/por-fonte/ig-ddxiijiupfm.md",
+      "sha256": "874d9bd23b7dc0f80515ef4fc3f56de6d7b941b6a928dc8863c1db15e90c70c8",
+      "question_count": 3,
+      "word_count": 365,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "555ad51f6287d5203e50c7c61b0fedfd87c10c6ffca60f65648f99b74ac3ea76",
+      "transcript_path": "tratados/transcricoes/ig-ddxiijiupfm.md",
+      "transcript_sha256": "aae6946c50502e1c2414974c28ce687be7047fd3ae8caf123304f3406c6bd3ba"
+    },
+    {
+      "source_id": "ig:DDUgApkRgM6",
+      "path": "Q&A/por-fonte/ig-ddugapkrgm6.md",
+      "sha256": "df076ca314b57e24c63751de86240d1b722712456ae94c80af1b4788121cd8c1",
+      "question_count": 3,
+      "word_count": 309,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "b2e3d5f9eb14e2b679aa9eec57d02f7b5113e92befd94280deea791ba60b86cb",
+      "transcript_path": "tratados/transcricoes/ig-ddugapkrgm6.md",
+      "transcript_sha256": "cf3579534725e0a2d29bbcd83e1f0343157917b1d957986410d002a7f0c82bf8"
+    },
+    {
+      "source_id": "ig:DDSl4aXSDzo",
+      "path": "Q&A/por-fonte/ig-ddsl4axsdzo.md",
+      "sha256": "643101e8ceda0dfff8564a22ce8118676ce891b14f62948261a07c13120b6a38",
+      "question_count": 3,
+      "word_count": 356,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "claims",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "ba8bfcdb4f2e998657209c7cde3682bab58dfc46a495d84461488612efb2f16e",
+      "transcript_path": "tratados/transcricoes/ig-ddsl4axsdzo.md",
+      "transcript_sha256": "6f03f58617d756850c264b8b08307bfb129b33464ea8a4c6c431a7c20e021bd9"
+    },
+    {
+      "source_id": "ig:DDFORV2uvUq",
+      "path": "Q&A/por-fonte/ig-ddforv2uvuq.md",
+      "sha256": "1cd8188db4a2c18beb425349d80f6247475afca1a5cae66b07d75d6c7133468a",
+      "question_count": 3,
+      "word_count": 320,
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "0acfd7f414e548b11cd894b3325429387974c5eac14529276d46c9308c2e3e12",
+      "transcript_path": "tratados/transcricoes/ig-ddforv2uvuq.md",
+      "transcript_sha256": "84c052a83cb717516a3557e8ac053e619be87398c9a9a13be383a3b5f685d907"
+    },
+    {
+      "source_id": "ig:DC7iV30PI1z",
+      "path": "Q&A/por-fonte/ig-dc7iv30pi1z.md",
+      "sha256": "6a4dff8a4def58327cd941f473105bbf86beb29cd625aa6d415e79d9d24b225b",
+      "question_count": 3,
+      "word_count": 351,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "09571b3c903a3730d8857f43345d9d4e886c4d8e4251fff87e3e33ff1b3b8374",
+      "transcript_path": "tratados/transcricoes/ig-dc7iv30pi1z.md",
+      "transcript_sha256": "9c66e0748189bf6b99dda4915d41e65d94d2138a8ba84b3db96dc5e65d7dd612"
+    },
+    {
+      "source_id": "ig:DCuwXPCPgP2",
+      "path": "Q&A/por-fonte/ig-dcuwxpcpgp2.md",
+      "sha256": "997b48a6889ba6c94dcd1d969eba241963b08bdcd7b2426a5ce2cdec7ea9712f",
+      "question_count": 3,
+      "word_count": 311,
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo",
+      "reading_mode_origin": "not_documented",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "distinctions",
+        "transcription_caveats"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "bbb68db195a0e4f1a716da873458f7cf43e57f12425d06d5e5a6e37a6bc5fdf6",
+      "transcript_path": "tratados/transcricoes/ig-dcuwxpcpgp2.md",
+      "transcript_sha256": "9cdcc04e9c7f9421d75455c156152836c7878fae107af2dbff6d7348f889b2f3"
+    },
+    {
+      "source_id": "yt:4enmJpzDezI",
+      "path": "Q&A/por-fonte/yt-4enmjpzdezi.md",
+      "sha256": "4d5525d23b430b555c0ddd96f0c5d8f55c3e49de0f20b67e1981969ebea44384",
+      "question_count": 1,
+      "word_count": 344,
+      "reading_mode": {
+        "type": "thematic_segments",
+        "selection_rule": "segment.start in [start,end)",
+        "windows_seconds": [
+          [
+            300,
+            540
+          ],
+          [
+            610,
+            930
+          ],
+          [
+            995,
+            1460
+          ],
+          [
+            2300,
+            2430
+          ],
+          [
+            2610,
+            2760
+          ],
+          [
+            2880,
+            3140
+          ]
+        ],
+        "segments_read": 653,
+        "available_segments": 1485
+      },
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "d8bf6b90e86983be94de2b20746a7690c01568b22f3928f40a2c64919ec91f5c",
+      "transcript_path": "tratados/transcricoes/yt-4enmjpzdezi.md",
+      "transcript_sha256": "dc4483a427556af6d7f5e2655f2c6864457ae61fa7ee84f2bec48daf34d71fa7"
+    },
+    {
+      "source_id": "yt:mwVbNDa-FhI",
+      "path": "Q&A/por-fonte/yt-mwvbnda-fhi.md",
+      "sha256": "3a656d71969721f50d31104d1ce2b8a027472d8cf0ee90ebbef86abdb08f6fb9",
+      "question_count": 1,
+      "word_count": 335,
+      "reading_mode": {
+        "type": "thematic_segments",
+        "selection_rule": "segment.start in [start,end)",
+        "windows_seconds": [
+          [
+            530,
+            830
+          ],
+          [
+            1400,
+            2160
+          ],
+          [
+            2500,
+            2690
+          ],
+          [
+            2770,
+            2910
+          ]
+        ],
+        "segments_read": 580,
+        "available_segments": 2038
+      },
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "e3d4a6568193ceb67b5fb4ea7b03167bb3aeb9a62e906b926b69ca21f06ab79c",
+      "transcript_path": "tratados/transcricoes/yt-mwvbnda-fhi.md",
+      "transcript_sha256": "9ce5e0ebd55d48e1ad6d55c3ba87298564377b55811a8690f3b63f0f189488ae"
+    },
+    {
+      "source_id": "yt:dPdZBBFWnKo",
+      "path": "Q&A/por-fonte/yt-dpdzbbfwnko.md",
+      "sha256": "81839122279b08390154a32ce44cd348219731d5b11ae52792c57acc831d80b5",
+      "question_count": 1,
+      "word_count": 306,
+      "reading_mode": {
+        "type": "entire_available_captions",
+        "selection_rule": "segment.start in [start,end)",
+        "windows_seconds": [
+          [
+            0,
+            1407.001
+          ]
+        ],
+        "segments_read": 603,
+        "available_segments": 603
+      },
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "eed313db16dbcefb6db1cc9d90174ed92cc45bee4da3b35eee34603a5f507e90",
+      "transcript_path": "tratados/transcricoes/yt-dpdzbbfwnko.md",
+      "transcript_sha256": "89d0817934ffd3aa2b9698510f55f85af55328d577224ad75088e61bee50596c"
+    },
+    {
+      "source_id": "yt:ZxkcivZPQZk",
+      "path": "Q&A/por-fonte/yt-zxkcivzpqzk.md",
+      "sha256": "29f161d853e571a5262049c9f2d3a581d178eb4e8fbbec5d8364b1f0b004b210",
+      "question_count": 1,
+      "word_count": 343,
+      "reading_mode": {
+        "type": "entire_available_captions",
+        "selection_rule": "segment.start in [start,end)",
+        "windows_seconds": [
+          [
+            0,
+            865.001
+          ]
+        ],
+        "segments_read": 426,
+        "available_segments": 426
+      },
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "7d825d67fdfd17a240aaf79a1621450bff2c20a6b7f576cdc24a47465a837e8b",
+      "transcript_path": "tratados/transcricoes/yt-zxkcivzpqzk.md",
+      "transcript_sha256": "96b818d669559d590349492b7d893ef1a928f4c2ed68e9fedfe717e403472a5e"
+    },
+    {
+      "source_id": "yt:Wqxd7vk3eHc",
+      "path": "Q&A/por-fonte/yt-wqxd7vk3ehc.md",
+      "sha256": "968a112f2aa6c8d65529392dc27819759616c6e8519d84ec94825bc5b9da85d5",
+      "question_count": 1,
+      "word_count": 308,
+      "reading_mode": {
+        "type": "entire_available_captions",
+        "selection_rule": "segment.start in [start,end)",
+        "windows_seconds": [
+          [
+            0,
+            1358.001
+          ]
+        ],
+        "segments_read": 615,
+        "available_segments": 615
+      },
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "85d964f7b3935fb06b246d1bf3f8db0c53c85861559b56e60a33255bdf594d30",
+      "transcript_path": "tratados/transcricoes/yt-wqxd7vk3ehc.md",
+      "transcript_sha256": "021db160d652a9fd1146c39b4c56a5d13d31192b7a3851896483a3cac1dc8b87"
+    },
+    {
+      "source_id": "yt:TdznIiSEq1w",
+      "path": "Q&A/por-fonte/yt-tdzniiseq1w.md",
+      "sha256": "a888c0070513b9ee868215895352f5b1b23ba61b05772f7e7cff516a3db9a76c",
+      "question_count": 1,
+      "word_count": 302,
+      "reading_mode": {
+        "type": "entire_available_captions",
+        "selection_rule": "segment.start in [start,end)",
+        "windows_seconds": [
+          [
+            0,
+            792.001
+          ]
+        ],
+        "segments_read": 345,
+        "available_segments": 345
+      },
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "77b99ffacc5c17f0ff05de92762a77d4a9a8ae9eb1d705d4def3838197e2bfd0",
+      "transcript_path": "tratados/transcricoes/yt-tdzniiseq1w.md",
+      "transcript_sha256": "c5ba0cb040f733469b2d81603af70420e958d519ed423322108a1778818aa23a"
+    },
+    {
+      "source_id": "yt:fltvaSReQEI",
+      "path": "Q&A/por-fonte/yt-fltvasreqei.md",
+      "sha256": "7566f38caf57329a77531688ffe48d296b50941815ab2a916cff36213123a2d5",
+      "question_count": 1,
+      "word_count": 313,
+      "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "dda52f526f245bf3006076ca66ec8948564638835f0df9b6620e2d4f72ecb8fb",
+      "transcript_path": "tratados/transcricoes/yt-fltvasreqei.md",
+      "transcript_sha256": "8740b20c47c0eaf75a90d0345b2351cad224ce592bf80803e82c1662114e5024"
+    },
+    {
+      "source_id": "yt:EPkIG3ZdD_Y",
+      "path": "Q&A/por-fonte/yt-epkig3zdd-y.md",
+      "sha256": "a289e747b0e240f70c2f9878e8071ca9bc8cf36327456039a8da1f576efe21db",
+      "question_count": 1,
+      "word_count": 339,
+      "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "3505436210fb1fa50e82f9fad205cf301927fb94d498f672623bc690906226cc",
+      "transcript_path": "tratados/transcricoes/yt-epkig3zdd-y.md",
+      "transcript_sha256": "e7ace76e9315c9db6c104df55548af76bdf18172eafad757175e96828e0690a5"
+    },
+    {
+      "source_id": "yt:w9ZcuLWTVSM",
+      "path": "Q&A/por-fonte/yt-w9zculwtvsm.md",
+      "sha256": "7aacb9f7101097346b6e202654b08b20af7598cb708574c2ee9d2f85ff0622e9",
+      "question_count": 1,
+      "word_count": 305,
+      "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "decbcf9ba98235b4e0bccb377453dd963354e95d7add0cc4e3a2213f7a84a7cd",
+      "transcript_path": "tratados/transcricoes/yt-w9zculwtvsm.md",
+      "transcript_sha256": "280ce7dce08eb20d70a332f4adc5117f228ae3f36b125afea9a24b3578fd671d"
+    },
+    {
+      "source_id": "yt:xABBcZGLEcw",
+      "path": "Q&A/por-fonte/yt-xabbczglecw.md",
+      "sha256": "8ab8bc4453c0e6154be3b490e2794ae65fb18722df519565a473315521c5a1df",
+      "question_count": 1,
+      "word_count": 321,
+      "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "80684ba3f425238c4ac12f2e29a97bcf2d54f788baf0c6c7c86c25cc94544d5c",
+      "transcript_path": "tratados/transcricoes/yt-xabbczglecw.md",
+      "transcript_sha256": "65f1dbf82c3283956a3d537f63b3db35ed9c7a4eb7e5d7826646d5de8f6da1dd"
+    },
+    {
+      "source_id": "yt:vybEx4_sZ2s",
+      "path": "Q&A/por-fonte/yt-vybex4-sz2s.md",
+      "sha256": "8a29bd4695a3854e9c64378b5807ec697fcd389317ebab7aaa08a66076eaf0a2",
+      "question_count": 1,
+      "word_count": 334,
+      "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "e3ac1b40985810dc921182607d4220be8dfcc413157bc081d13b82641f4b6498",
+      "transcript_path": "tratados/transcricoes/yt-vybex4-sz2s.md",
+      "transcript_sha256": "70cd2251b2befb9922e7e4d751ca6428bed8efbb650ab723708cd42478ae79c4"
+    },
+    {
+      "source_id": "yt:dxn9lBuuzPU",
+      "path": "Q&A/por-fonte/yt-dxn9lbuuzpu.md",
+      "sha256": "8e5a26da925d4d1c2e7ed9167c5ffce1972a107590c1f142a0412aa9fbd83482",
+      "question_count": 1,
+      "word_count": 317,
+      "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "3f4b01b9f9d09f84ad2bd28ed4ec8b1b40a5272563994d916ccbf4da8b72c10a",
+      "transcript_path": "tratados/transcricoes/yt-dxn9lbuuzpu.md",
+      "transcript_sha256": "341faf963029c7bb0d94be20699dea6914103215bf35bb65dd4ca8fce4879773"
+    },
+    {
+      "source_id": "yt:UIhu9IZyYdk",
+      "path": "Q&A/por-fonte/yt-uihu9izyydk.md",
+      "sha256": "df0cb6c4c2caef4466fc06b0434888ae4bfaa94f5f3c8565f2317659f7815381",
+      "question_count": 1,
+      "word_count": 338,
+      "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "43b3c943b6927276a2aa380a1061ed6ef8f5e909786d8826ebd936a0fc824bb7",
+      "transcript_path": "tratados/transcricoes/yt-uihu9izyydk.md",
+      "transcript_sha256": "ca03d3e52ca59bcd05c42de56330646346eb2f5c3e62fc01c580c64bff8231a1"
+    },
+    {
+      "source_id": "yt:MOoEao4ghQo",
+      "path": "Q&A/por-fonte/yt-mooeao4ghqo.md",
+      "sha256": "f99e9654d3387414f12233f7eb5bab8e42dc374b8eb76ede8af088366052574c",
+      "question_count": 1,
+      "word_count": 308,
+      "reading_mode": "integral apenas do texto da legenda; sem revisão do áudio ou do contexto original do corte",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "4a1ec89c8f78925c3affe346e29f559ec85a18ddf3b49dcb5ada2eafccbdb2e3",
+      "transcript_path": "tratados/transcricoes/yt-mooeao4ghqo.md",
+      "transcript_sha256": "2b434803388438af1f48b6a3a9ce2278c699c9136e77ea7a87cfe08af8a9f64b"
+    },
+    {
+      "source_id": "yt:4FGE3UNmxCY",
+      "path": "Q&A/por-fonte/yt-4fge3unmxcy.md",
+      "sha256": "fafa42a22b56115f82575aa5b2289955bb3574a6ea889efce58ff1497eaed20b",
+      "question_count": 1,
+      "word_count": 270,
+      "reading_mode": "integral apenas do texto da legenda; sem revisão audiovisual",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "c401b24472fa55d70c0751b36242b6b0c2b14dfc8d9423b45e7548fe305fce8b",
+      "transcript_path": "tratados/transcricoes/yt-4fge3unmxcy.md",
+      "transcript_sha256": "3d8d595aab0bc7e95ba060493e18555bfa96376bb71380800ce1cc9df71c2ee2"
+    },
+    {
+      "source_id": "yt:EkIaPFPPOis",
+      "path": "Q&A/por-fonte/yt-ekiapfppois.md",
+      "sha256": "5a05e5742d53cae2c34fe2d91ffc65e51f3c1480bf39bac40754db5be67ba974",
+      "question_count": 1,
+      "word_count": 299,
+      "reading_mode": "integral apenas do texto da legenda; lacunas audiovisuais importantes",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "e7fad251f8fb037b2bc2ef03287e27a927bd7caf1a03bab214b406e82d7bb12e",
+      "transcript_path": "tratados/transcricoes/yt-ekiapfppois.md",
+      "transcript_sha256": "5ad45a1379d8f7a3e31d0f6b23da17110b7436fa985ae8bcd03a3e9ecec375a5"
+    },
+    {
+      "source_id": "yt:znnM_sJwsqk",
+      "path": "Q&A/por-fonte/yt-znnm-sjwsqk.md",
+      "sha256": "a00cb9e7cd013d819bbab311facd65e76708a784120a6c84090182611ce9a71c",
+      "question_count": 1,
+      "word_count": 300,
+      "reading_mode": "integral apenas do texto da legenda; sem revisão audiovisual",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "0d0cb00a22e70c013c93fc6ff8fff2bb58e1685c8f9465e152e920e156172ebd",
+      "transcript_path": "tratados/transcricoes/yt-znnm-sjwsqk.md",
+      "transcript_sha256": "81f3e18f87df40ee8c5632f766002936784931fe6fb48462bd5a101f69ef9a75"
+    },
+    {
+      "source_id": "yt:6uV0GUQgulo",
+      "path": "Q&A/por-fonte/yt-6uv0guqgulo.md",
+      "sha256": "0fe66faf98c6b029217c06deba4add4a54105310fe89c584b5f9ccc616486856",
+      "question_count": 1,
+      "word_count": 306,
+      "reading_mode": "integral apenas do texto da legenda; sem revisão audiovisual",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "a7b0331cf19bf4db93d184458e3fce41b3fc2f6f94677d7a96889187a1dc68b4",
+      "transcript_path": "tratados/transcricoes/yt-6uv0guqgulo.md",
+      "transcript_sha256": "f9fd3c25e26dc69e55454a31be1bf82d39ada1a6244bade39a3bdcb5e8cb6802"
+    },
+    {
+      "source_id": "yt:w6rXI2nLtVk",
+      "path": "Q&A/por-fonte/yt-w6rxi2nltvk.md",
+      "sha256": "d2e3a122c5f7ece1b110aa76ec94d8cec374c411c5103f2a7e532400f833b164",
+      "question_count": 2,
+      "word_count": 720,
+      "reading_mode": "thematic_native_caption_reading",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "caveats"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "0ec43acb2da2b046fe6079c262ff16d90b5692c218da5391c825e594a3eaeff3",
+      "transcript_path": "tratados/transcricoes/yt-w6rxi2nltvk.md",
+      "transcript_sha256": "83249d2c538864b540942b56a23f2e3605b02df7d8dd0e54ce4a6f35ddc27131"
+    },
+    {
+      "source_id": "yt:ayZck963Vg4",
+      "path": "Q&A/por-fonte/yt-ayzck963vg4.md",
+      "sha256": "f5d019c402a9019e84a84deb96c50fd77caec3ef067ad317e4113109834ab998",
+      "question_count": 2,
+      "word_count": 711,
+      "reading_mode": "thematic_native_caption_reading",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "caveats"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "a3001e6018cb205562611bfe2d2b39df1beaf0c21e4575a21a2a168dd08e80c0",
+      "transcript_path": "tratados/transcricoes/yt-ayzck963vg4.md",
+      "transcript_sha256": "15a375fbbab2c4fb5661d8e3a4ef1f5183c223edef8f797a8aa5e930e4dfcbb8"
+    },
+    {
+      "source_id": "yt:kkHiSoHty98",
+      "path": "Q&A/por-fonte/yt-kkhisohty98.md",
+      "sha256": "be8cd457031ba36e323b02e343b0d053fce8dfdac6a32eaa046ab436f7a3bcf1",
+      "question_count": 2,
+      "word_count": 353,
+      "reading_mode": "thematic_native_captions",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "caveats"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "9723227bc6fdcea6e2d207be0f3522c1b03b235a8a4930ae6905af23540f0ff0",
+      "transcript_path": "tratados/transcricoes/yt-kkhisohty98.md",
+      "transcript_sha256": "26691b141d4833f300f97501d8cc728aba68b7241d2cf725c806891366673a89"
+    },
+    {
+      "source_id": "yt:iJ2eop4cnSE",
+      "path": "Q&A/por-fonte/yt-ij2eop4cnse.md",
+      "sha256": "743ca0fb6a846ae61b3b33f4c8a870b381d778474663635a594b23c25e731fdc",
+      "question_count": 2,
+      "word_count": 353,
+      "reading_mode": "thematic_native_captions",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "caveats"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "5f661fef1cd57dbf679cbdae361bd0af2fc87b164dbeb5e3e24d879350ef0305",
+      "transcript_path": "tratados/transcricoes/yt-ij2eop4cnse.md",
+      "transcript_sha256": "1f2f170dbce9e1c1ac0676b4a93ba36b92c8f66c3db930e5c578c5ea36df0e1c"
+    },
+    {
+      "source_id": "yt:R5JJeWzcjPE",
+      "path": "Q&A/por-fonte/yt-r5jjewzcjpe.md",
+      "sha256": "a59e55f19bae2be383336cdc52d6c25a633e08494744337015e50157fb0490a8",
+      "question_count": 2,
+      "word_count": 369,
+      "reading_mode": "leitura temática de legendas nativas; sem leitura integral ou revisão do áudio",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "caveats"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "3a73376d33623cf8da29951e02d2e30327769fa7254994266bce55a6cd271181",
+      "transcript_path": "tratados/transcricoes/yt-r5jjewzcjpe.md",
+      "transcript_sha256": "d7eb97f2dd3e5d91e7ce9ee257f464e9ba008faa1e74b42ce21670e6510d14e2"
+    },
+    {
+      "source_id": "yt:pGX8-7p60XI",
+      "path": "Q&A/por-fonte/yt-pgx8-7p60xi.md",
+      "sha256": "366e34fd3d885685b0d449b6c791500176ad2fd6ca53762e87406585da64b6c4",
+      "question_count": 2,
+      "word_count": 384,
+      "reading_mode": "leitura temática de legendas nativas; sem leitura integral ou revisão do áudio",
+      "reading_mode_origin": "ficha",
+      "transformed_fields": [
+        "summary",
+        "concepts",
+        "caveats"
+      ],
+      "ficha_path": "tratados/fichas/youtube.json",
+      "ficha_record_sha256": "802f8463e3419e6eb3f1ec3cfbed254c1c06307d321cb40e58e3d25d48a832c3",
+      "transcript_path": "tratados/transcricoes/yt-pgx8-7p60xi.md",
+      "transcript_sha256": "6e27260a8620727c2ea31b1d48b798f0f2a1e65f988bcd6bb125b9c85821d9fd"
+    }
+  ],
+  "excluded": [
+    {
+      "source_id": "ig:CxyzQkfrJI5",
+      "reason": "quarantined",
+      "quality_flags": [
+        "montage_music_and_third_party_testimonials_not_davi_teaching"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "b5c95804c4a113569d9479beef7ccd3cc9d2db0e2e59f8b23fd52301c3c227c0",
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo"
+    },
+    {
+      "source_id": "ig:Da5e5WsRGNK",
+      "reason": "quarantined",
+      "quality_flags": [
+        "unreliable_asr_dominant_token"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "069ccf571f0b558daea000ae7b85490dfd3c40b3ed0ed4857e892d3a485e4aa5",
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente"
+    },
+    {
+      "source_id": "ig:DFQQ7NROXjn",
+      "reason": "quarantined",
+      "quality_flags": [
+        "low_confidence_segment",
+        "repeated_segments",
+        "unreliable_asr_no_semantic_speech_recovered"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "03edb29aaccc3654ced131b668bbc365b5d93b7a4d166b65653daf10012d94dc",
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo"
+    },
+    {
+      "source_id": "ig:DDVaqkDR7hs",
+      "reason": "quarantined",
+      "quality_flags": [
+        "low_confidence_segment",
+        "music_marker_only_no_usable_speech"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "6946eafede4d8c103a77863f515f00bd9bbe5d9c4996f82f54e08c3aeb5f41b7",
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente"
+    },
+    {
+      "source_id": "ig:DC9S2XKufcT",
+      "reason": "no_text",
+      "quality_flags": [
+        "empty_text"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "71d0259a06e9827b5d0594fae6942faec9c23841f979fb1ab04c44beb724698c",
+      "reading_mode": "nao_documentado_na_ficha_nem_no_catalogo"
+    },
+    {
+      "source_id": "ig:DCxpYO6Nqre",
+      "reason": "quarantined",
+      "quality_flags": [
+        "song_fragment_without_verified_author_or_methodological_content"
+      ],
+      "ficha_path": "tratados/fichas/reels.json",
+      "ficha_record_sha256": "35c985326b6b9414e22de95e3a7de3952f5f7ee96cbdc02cfe6d6ddd0e12ee40",
+      "reading_mode": "texto_ASR_disponivel_lido_integralmente"
+    }
+  ],
+  "index": {
+    "path": "Q&A/por-fonte/indice.md",
+    "sha256": "c1026287b8610f47a4ff349e6862cebf26edd80448e125b0b9b3e022bd9e92a2"
+  }
+}

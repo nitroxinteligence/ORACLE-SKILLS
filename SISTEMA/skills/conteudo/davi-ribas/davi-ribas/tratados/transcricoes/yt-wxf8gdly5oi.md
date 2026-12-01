@@ -1,0 +1,1098 @@
+---
+id: "dr-tratados-transcricoes-yt-wxf8gdly5oi"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/wxF8gdly5OI.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=wxF8gdly5OI"
+source_path: "brutos/davi/youtube_native/wxF8gdly5OI.json"
+captured_at: "2026-10-21T18:59:33-03:00"
+sha256: "e29e468fa32f01a4eccf7bb107adf4b7b66e5326b7c0f6d9a991f873ee220898"
+trust_status: "unreviewed"
+source_id: "yt:wxF8gdly5OI"
+source_date: "2023-03-10"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3080
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Como construir um posicionamento magnético
+
+Fonte: [Como construir um posicionamento magnético](https://www.youtube.com/watch?v=wxF8gdly5OI). Publicação: 2023-03-10. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/wxF8gdly5OI.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao|Atenção e viralização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/posicionamento|Posicionamento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:06.56** acordei com uma tremenda
+- **00:08.78** deu uma dor de garganta hoje
+- **00:13.68** mais ar condicionado
+- **00:16.74** mas não tem jeito não a gente continua
+- **00:18.42** fazendo Live aqui não tem história
+- **00:21.32** a Live é Live Style Live style não deixe
+- **00:26.58** fazer por nada nesse mundo a não ser que
+- **00:29.28** realmente eu não queira fazer Tem dia
+- **00:30.72** que eu não tô afim e que não tem
+- **00:33.24** necessidade aí galera reclama no
+- **00:36.18** Instagram comigo Davi você não fez
+- **00:40.62** Você disse que ia fazer não fez
+- **00:42.20** exatamente isso você cuida da sua vida
+- **00:44.88** que eu cuido da minha impressionante
+- **00:47.04** como as pessoas muitas vezes se acham
+- **00:50.52** importantes demais elas sentem que as
+- **00:55.08** outras pessoas do outro lado tem a
+- **00:57.00** necessidade de servir ao umbigo frouxo
+- **01:00.18** delas Não é bem assim bom hoje
+- **01:02.96** eu quero trazer uma coisa bastante
+- **01:05.40** prática a gente aqui Quero falar de uma
+- **01:08.94** visão totalmente diferente do que várias
+- **01:11.82** pessoas vendo no mercado Quero falar de
+- **01:13.92** uma visão totalmente diferente do que
+- **01:16.76** normalmente é ensinado sobre como a
+- **01:20.34** gente constrói um posicionamento
+- **01:22.14** magnético para você ou para sua marca
+- **01:24.84** aqui na internet entendendo que hoje a
+- **01:29.46** atenção das pessoas é o principal ativo
+- **01:32.24** entendendo que ganha o jogo Quem tem a
+- **01:35.34** atenção das pessoas você tem que começar
+- **01:37.44** a entender de posicionamento entender de
+- **01:39.66** posicionamento é de como é que você
+- **01:41.22** chama atenção das pessoas e melhor
+- **01:43.28** entender de como é que você defende a
+- **01:46.38** tua tese da maneira certa fala
+- **01:48.98** com as pessoas certas da forma certa eu
+- **01:52.98** costumo dizer que posicionamento né
+- **01:55.50** sobre para quem você fala posicionamento
+- **01:58.32** é exclusão já anota isso é um
+- **02:01.02** posicionamento é exclusão Como assim
+- **02:03.06** exclusão posicionamento é para quem não
+- **02:05.28** é o meu conteúdo
+- **02:06.90** para quem não é o meu conteúdo para quem
+- **02:09.54** não é isso aqui que a gente está fazendo
+- **02:11.28** todo dia para quem não é para quem não
+- **02:14.52** faz sentido quem não vai ser beneficiado
+- **02:17.04** por isso quem eu não quero dialogar
+- **02:20.82** percebe percebe que a uma clareza
+- **02:26.28** em fato de posicionamento quando eu não
+- **02:28.92** começo pensando em quem eu quero falar
+- **02:30.80** mas sim para quem eu não quero falar
+- **02:35.10** posicionamento é levantar muros
+- **02:38.22** posicionamento levantar muros é a arte
+- **02:41.10** de levantar Muros E dizer é para você
+- **02:45.00** não é para você faz sentido aqui não faz
+- **02:48.60** sentido aqui
+- **02:52.50** e quando a gente começa
+- **02:55.52** aprofundar um pouco mais nesse conceito
+- **02:57.78** e sair daquilo que o mercado fala
+- **02:59.90** daquilo que os marketers vão falar
+- **03:05.94** só assim a gente vai conseguir ter a
+- **03:07.74** visão transcendental da coisa e o que eu
+- **03:10.32** quero trazer para vocês todos os dias
+- **03:11.64** aqui é justamente uma visão
+- **03:14.00** transcendental
+- **03:17.48** sabe pragmática mas uma visão
+- **03:23.28** Qual a visão transcendental daquilo que
+- **03:25.56** é posicionamento é para você entender
+- **03:28.98** que o teu posicionamento principalmente
+- **03:31.02** no digital na internet
+- **03:34.44** é como se fosse uma projeção da sua alma
+- **03:37.80** para fora Ele é uma projeção da sua vida
+- **03:41.22** para fora Ele é uma capacidade que
+- **03:44.16** nenhum dos grandes líderes da humanidade
+- **03:46.38** tinham E que você tenha capacidade de
+- **03:49.02** ter
+- **03:51.72** que é de se projetar no que eu chamo de
+- **03:55.20** inter netosfera que é esse lugar na
+- **03:58.56** internet esse lugar onde a gente
+- **04:00.54** consegue existir sem existir
+- **04:03.72** onde a gente consegue estar sem estar
+- **04:06.62** percebeu que loucura como é que a gente
+- **04:09.24** tem a capacidade de estar sem estar na
+- **04:12.78** internet
+- **04:15.08** ou espera né você pensa as esferas do
+- **04:17.58** mundo você sente o ar você se sente a
+- **04:20.94** atmosfera
+- **04:22.32** se pisa no chão você tem litosfera
+- **04:26.28** você olha para vegetação a sua volta
+- **04:29.76** você tem a
+- **04:32.12** biosfera você vê o mar uma cachoeira um
+- **04:35.76** rio você vê a hidrosfera
+- **04:39.00** mas existe uma esfera que é uma esfera
+- **04:42.20** simbólica que é uma esfera que não
+- **04:45.18** necessariamente existe no campo prático
+- **04:48.48** e tangível da coisa
+- **04:52.20** entende
+- **04:54.54** mas sim
+- **04:56.34** uma esfera simbólica
+- **04:59.40** onde somos capazes de existir sem
+- **05:02.40** existir estar sem estar
+- **05:06.84** é a primeira esfera que tá acima do
+- **05:11.28** tempo lembra Lembra que as aulas aqui
+- **05:14.04** elas são continuações
+- **05:17.42** a gente começou as lives aqui diárias e
+- **05:20.76** cada aula Ela vai ser de certa forma
+- **05:22.44** continuação da outra então presta
+- **05:24.90** atenção
+- **05:27.24** lembra do que eu falei do que está acima
+- **05:28.86** do tempo
+- **05:30.18** está acima de Cronos a dimensão
+- **05:33.12** simbólica está acima de Cronos está
+- **05:36.96** acima do tempo
+- **05:40.62** entende então a gente tem a capacidade
+- **05:42.72** de projetar a gente mais longe
+- **05:51.30** por exemplo
+- **05:55.44** aonde a minha voz alcança
+- **06:00.24** se eu vou ali na varanda e começo a
+- **06:03.36** gritar
+- **06:04.34** falado que eu acredito da minha aula na
+- **06:07.56** varanda aonde a minha voz alcança ela
+- **06:10.14** vai alcançar a certa distância que a
+- **06:12.90** minha voz é capaz de percorrer correto
+- **06:16.80** agora
+- **06:18.66** se tenho a capacidade
+- **06:21.78** de me projetar da forma certa na
+- **06:24.00** internet
+- **06:28.34** mais longe e eu consigo entender que
+- **06:31.62** digital internet é jogo de escala
+- **06:35.64** é um meio para escala não é um fim tem
+- **06:38.58** muita gente aí te vendendo marketing
+- **06:40.32** digital todo dia parece um cara
+- **06:42.48** diferente vendendo para você empresário
+- **06:44.04** para você empreendedor o marketing
+- **06:46.02** digital aprenda marketing digital faça
+- **06:49.14** marketing digital mas não entenderam
+- **06:52.20** ainda que o marketing digital por si só
+- **06:54.36** o que é o marketing digital ele é um
+- **06:56.76** meio
+- **06:58.20** de propagação ele é um canal
+- **07:02.06** sem limitações físicas e sem limitações
+- **07:06.36** temporais
+- **07:08.06** de distribuição de mensagem
+- **07:14.64** isso é o digital isso é a internet a
+- **07:18.48** internet ele é um canal sem limitação
+- **07:21.24** física e temporal de distribuição de
+- **07:24.18** mensagem
+- **07:26.10** e nesse canal
+- **07:28.80** sem limitações físicas ou temporais a
+- **07:31.86** comunicação
+- **07:34.20** ela é muito mais
+- **07:36.42** não Verbal e para verbal do que verbal
+- **07:40.74** certo na verdade em toda a comunicação
+- **07:43.74** pode entrar só o segundo Babi
+- **07:57.86** pode entrar
+- **08:02.64** pode vir não tranquilo tem Live aqui
+- **08:05.84** então qual a visão tá
+- **08:08.96** a gente tem um canal de distribuição
+- **08:14.34** a temporal a gente tem um canal de
+- **08:16.14** distribuição sem a barreira temporal sem
+- **08:20.22** ela era física
+- **08:23.10** E ali a nossa comunicação para verbal e
+- **08:26.16** não-verbal assim como o mundo real ela
+- **08:28.32** vai ser muito mais muito mais muito mais
+- **08:31.14** muito mais
+- **08:32.76** poderosa
+- **08:34.56** e impactante
+- **08:37.08** certo
+- **09:00.66** é bom que gera retenção o pessoal
+- **09:02.28** continuar assistindo eles acham
+- **09:03.60** interessante
+- **09:11.04** Olha só então o que acontece tá o que
+- **09:14.82** acontece vamos lá vamos voltar aqui
+- **09:17.28** quando a gente fala de comunicação não
+- **09:19.02** Verbal e para verbal certo
+- **09:22.74** a gente fala principalmente de imagem
+- **09:26.16** tonos e energia O que é comunicação não
+- **09:30.24** Verbal e para verbal comunicação não
+- **09:32.88** Verbal e para verbal é imagem tônus e
+- **09:36.18** energia
+- **09:42.66** E se eu quero que a minha marca seja
+- **09:46.32** mais vista seja mais propagada cheguei
+- **09:50.70** mais gente venda mais escale a minha
+- **09:53.22** mensagem enquanto o movimento
+- **09:56.40** eu preciso entender de imagem
+- **09:58.70** tons e energia
+- **10:01.80** porque na internet
+- **10:06.48** ela é mais valiosa
+- **10:09.36** do que o entendimento Guarda essa frase
+- **10:14.22** Guarda essa frase só que é o profundo
+- **10:17.16** na internet
+- **10:18.56** a percepção ela é mais valiosa do que o
+- **10:22.86** entendimento
+- **10:24.36** então eu bato o olho em você vejo a
+- **10:28.56** imagem que você me passa
+- **10:32.22** Veja uma imagem que você passa vejo o
+- **10:34.74** tônus que é tonos todos é minha postura
+- **10:39.60** é meu tom de voz
+- **10:42.48** é a forma com que eu me comunico
+- **10:45.66** é a confiança como que eu faço cada um
+- **10:48.42** dos meus gestos é a convicção que eu
+- **10:51.78** tenho ao falar o que eu falo
+- **10:54.00** a dizer o que eu digo ao defender Minha
+- **10:56.82** tese e energia
+- **10:59.12** é minha senoide minha variação de
+- **11:03.00** tonalidade vocal a postura interna
+- **11:07.62** com a qual eu me coloco
+- **11:11.28** percebe
+- **11:13.62** a postura interna
+- **11:17.82** então é olha só vamos lá
+- **11:20.76** imagem
+- **11:28.50** postura interna
+- **11:31.68** energia a projeção dessa postura interna
+- **11:35.10** para fora então é como se fosse uma
+- **11:37.14** coisa que faz assim ó
+- **11:39.96** e nasce
+- **11:42.78** um fluxo energético aqui que mantém a
+- **11:45.60** retenção que chama a atenção que faz com
+- **11:48.54** que eu me torne interessante
+- **11:52.20** E aí eu vou trazer elementos de
+- **11:54.54** interesse para essa atmosfera
+- **11:57.36** Quais são esses elementos de interesse
+- **11:58.80** Então vamos lá qual é o passo a passo
+- **12:01.10** passo a passo
+- **12:04.26** primeiro passo
+- **12:06.12** eu preciso entender de imagem eu preciso
+- **12:09.06** entender que toda imagem é um símbolo
+- **12:13.14** toda imagem é simbólica
+- **12:16.50** certo
+- **12:18.06** e todo símbolo ele é como se fosse uma
+- **12:21.48** letra ele é como se fosse um ícone ele é
+- **12:24.30** como se fosse um imã quando eu bato o
+- **12:27.12** olho em algo simbólico
+- **12:30.36** isso me traz percepções para o meu
+- **12:33.24** inconsciente que final é como se fosse
+- **12:36.24** assim você existe na sua mente a sua né
+- **12:39.78** racionalidade seu neocortex
+- **12:43.92** que como se fosse o sistema operacional
+- **12:45.96** de um computador mas atrás desse não
+- **12:49.92** corta isso atrás desse não córtex a o
+- **12:53.52** que a gente chama de inconsciente
+- **12:56.94** ou né ou pronto de comando igual no
+- **13:00.54** computador você tem aquelas
+- **13:01.74** configurações né programáticas
+- **13:06.06** por trás do sistema operacional
+- **13:10.02** na sua mente você também tem essas
+- **13:12.36** configurações programáticas que chama-se
+- **13:14.58** inconsciente
+- **13:16.52** e psicanaliticamente falando
+- **13:18.60** psicologicamente falando qual é a
+- **13:21.72** linguagem Nativa do inconsciente Qual a
+- **13:25.68** linguagem Nativa do inconsciente a
+- **13:27.36** linguagem Nativa do inconsciente é
+- **13:29.22** simbólica
+- **13:31.28** a linguagem Nativa do inconsciente é
+- **13:34.26** simbólica poderia dizer que a linguagem
+- **13:36.18** Nativa de Deus é simbólica a gente pode
+- **13:39.78** chegar lá em algum momento da sala
+- **13:42.06** então se a linguagem Nativa do
+- **13:44.04** inconsciente é simbólica a partir do
+- **13:46.44** momento em que eu me coloco aqui e você
+- **13:48.42** vê a minha imagem
+- **13:51.42** cada uma das coisas que estão presentes
+- **13:53.70** nessa atmosfera simbólica
+- **13:56.64** que a gente chama de imagem
+- **13:58.82** te passa uma percepção te passa uma
+- **14:02.16** mensagem a cor da minha camisa a
+- **14:05.16** pulseira do meu relógio a planta que tem
+- **14:07.56** ali atrás na estante
+- **14:09.38** alguns livros que tem ali
+- **14:12.54** se eu virasse para lá mostrasse
+- **14:16.56** enorme sala que tem aqui
+- **14:20.28** que aconteceria é uma coisa simbólica
+- **14:25.94** Esse é o processo então
+- **14:29.52** toda a imagem passa uma simbólica e a
+- **14:32.46** minha imagem passa uma simbólica
+- **14:36.42** primeiro processo que eu tenho que
+- **14:37.92** entender é assim
+- **14:41.58** é olhar para você você bate por mim
+- **14:46.34** camisa rosa
+- **14:50.70** tá fazendo a Live em pé não sentado
+- **14:52.68** percepção tudo isso traz uma percepção
+- **14:55.50** para você e aí dependendo da roupa que o
+- **14:58.02** visto dependendo do jeito que eu falo
+- **14:59.82** dependendo de como é o corte de cabelo
+- **15:01.86** de que acessórios eu uso de como eu uso
+- **15:03.96** meu fundo eu já criei em você
+- **15:08.28** uma atmosfera de percepção que já te dá
+- **15:11.40** uma conclusão sobre mim
+- **15:17.22** entende onde eu quero chegar
+- **15:19.98** então
+- **15:22.20** você vai ter que projetar essa conclusão
+- **15:24.68** dominar o digital é saber projetar essa
+- **15:27.60** conclusão
+- **15:28.58** intencionalmente então eu domínio lugar
+- **15:31.20** de projetar intencionalmente a conclusão
+- **15:33.00** que eu quero que você chegue
+- **15:37.68** eu Dome no lugar de projetar
+- **15:39.84** intencionalmente a conclusão que eu
+- **15:41.88** quero que você chegue
+- **15:45.24** até Então dependendo da conclusão que eu
+- **15:47.16** quero que você chegue sobre mim eu vou
+- **15:49.26** usar um tipo de roupa diferente eu vou
+- **15:51.42** usar um tipo de
+- **15:53.40** comunicação diferente
+- **15:57.12** justamente como a Amanda que comentou
+- **15:59.10** para deixar a minha imagem coerente como
+- **16:01.76** a gente com a minha tese se eu tenho uma
+- **16:04.38** defesa de uma tese se o meu negócio tem
+- **16:06.84** uma defesa de uma mensagem
+- **16:09.54** eu preciso que a percepção Inicial e
+- **16:13.92** magética dessa mensagem seja coerente
+- **16:16.86** com essa defesa porque a internetosfera
+- **16:18.84** é um lugar de percepção e não de
+- **16:21.18** entendimento entende eu quero tirar
+- **16:30.72** é o lugar de percepção e não de
+- **16:32.76** entendimento então eu não vou me abrir
+- **16:34.44** ao entendimento eu vou só me preocupar
+- **16:36.84** com a percepção
+- **16:38.52** se a percepção é percepção então eu olho
+- **16:40.68** para percepção e a percepção já me dá o
+- **16:42.48** entendimento
+- **16:43.80** é a própria percepção que diz eu vou
+- **16:45.96** olhar você ou não se eu vou seguir você
+- **16:47.40** ou não se eu vou comprar de você ou não
+- **16:50.58** então a gente como Expert então a gente
+- **16:52.98** como líder de movimento então a gente
+- **16:54.24** enquanto marca ou pessoal ou marca
+- **16:56.78** corporativa tem que dominar o lugar da
+- **16:59.58** percepção a maior parte das pessoas não
+- **17:01.02** domina o lugar da percepção tem uma
+- **17:03.12** percepção que não é intencional e quando
+- **17:05.58** você não controla a percepção que as
+- **17:07.38** pessoas têm sobre você você também não
+- **17:09.42** concola controla a conclusão que ele
+- **17:11.64** chega
+- **17:13.98** fala assim ó quem não controla a
+- **17:16.20** percepção não controla a conclusão você
+- **17:18.84** quer saber se eu posicionamento Então
+- **17:20.28** tem que você tem que dominar o lugar da
+- **17:23.04** percepção
+- **17:24.68** antecipar a percepção do outro sobre
+- **17:26.64** você saber que imagem você está passando
+- **17:32.52** isso é imagem certo essa imagem
+- **17:36.66** mas de um segundo momento após a imagem
+- **17:38.58** a gente tem o que essa imagem
+- **17:43.38** todos é a minha postura e aqui que é
+- **17:46.92** brincadeira começa que
+- **17:49.58** 93% da comunicação é não verbal
+- **17:54.36** e desses 93 a maior parte dessa
+- **17:58.26** comunicação não se dá só pela energética
+- **18:01.20** pela vestimenta
+- **18:02.76** se dá principalmente pela postura é uma
+- **18:06.18** parte das pessoas não vendem não
+- **18:08.28** prosperam não crescem porque andam na
+- **18:11.34** vida com postura de plebeu plebeu não
+- **18:13.86** usa armadura
+- **18:15.62** plebeu tem o ombro para dentro
+- **18:18.84** qualquer postura de rei o que seria a
+- **18:22.20** postura do rei se a gente olhar para o
+- **18:25.80** estudo simbólico se eu pego uma lâmina
+- **18:27.42** do Tarô e eu boto por exemplo mago mago
+- **18:30.24** tá assim você olha a Imperatriz
+- **18:32.40** Imperatriz está assim
+- **18:40.38** porque porque quando a gente olha para
+- **18:43.44** esse lugar da autoridade do autoritas
+- **18:46.80** Artes a autoridade ela projeta no corpo
+- **18:49.08** ela projeta de dentro
+- **18:51.38** Então eu preciso chegar para você em um
+- **18:54.66** segundo você bateu o olho em mim e pela
+- **18:56.46** minha postura você expressa e você
+- **18:59.88** percebe o nível de autoridade que eu
+- **19:01.56** tenho
+- **19:02.58** tá fazendo sentido
+- **19:08.76** você tem que aprender a comunicar
+- **19:12.78** plebeu comunica muito
+- **19:15.84** pela fala
+- **19:19.32** você tem que aprender a comunicar pela
+- **19:21.06** postura
+- **19:24.36** Quando Eu comunico pela postura quando
+- **19:27.36** você bate o olho em mim você vê
+- **19:28.62** convicção você vê confiança você vê
+- **19:31.02** governo server autoridade ser
+- **19:33.84** automaticamente não questiona porque o
+- **19:35.82** seu cérebro ele é treinado
+- **19:39.84** para ver autoridade e reagir
+- **19:43.14** com serviço olha o que eu tô te dizendo
+- **19:45.62** seu cérebro ele é treinado para ver a
+- **19:49.08** autoridade e reagir com o serviço
+- **19:52.80** então no fundo é uma briga de quem se
+- **19:55.02** posiciona como autoridade primeiro
+- **19:56.84** Afinal o cérebro humano é treinado a ver
+- **19:59.94** a autoridade reagir com serviço a partir
+- **20:02.34** do momento a hora que eu chego aqui com
+- **20:04.14** a postura dominante
+- **20:07.56** a partir do momento que eu chego com a
+- **20:09.36** postura de quem manda no rolê
+- **20:12.00** sem medo de não agradar com coragem de
+- **20:16.68** não agradar e digo melhor desejo nenhum
+- **20:18.66** agradável quando eu me posiciono a
+- **20:20.88** partir desse desejo de não agradar
+- **20:24.18** eu impacto O emocional
+- **20:28.68** sacou outro dia a gente tava indo a um
+- **20:32.34** restaurante
+- **20:35.34** em que tava uma filazinha né uma
+- **20:38.34** filazinha ela não sabendo muito bem se
+- **20:40.32** entravam não uma certa lista de espera
+- **20:43.52** e o cara dizendo que não ia ter mesa
+- **20:46.02** para todo mundo e tinha que esperar tava
+- **20:48.18** disputado
+- **20:49.86** aí eu fui lá
+- **20:51.20** em cima
+- **20:54.08** estou feio pouco peito levantei um pouco
+- **20:56.94** um queixo eu entendo demais corporal
+- **20:58.56** então sem manipular isso também eu sei
+- **21:00.36** se é intencional nisso levantei um pouco
+- **21:02.88** queixo entrei e falei mesa para dor por
+- **21:04.56** favor aí ele falou ah meu amigo é que a
+- **21:07.92** gente
+- **21:08.78** tá meio fechado esta aqui muito muita
+- **21:12.48** gente tem uma fila de espera ali vai se
+- **21:15.12** formar aí eu olhei para ele mas você
+- **21:17.10** consegue uma mesa para dois né posso
+- **21:18.60** contar com você ele conseguiu
+- **21:28.92** ele conseguiu uma besteirinha do dia a
+- **21:31.80** dia
+- **21:33.60** mas isso nos revela o quê que meu amigo
+- **21:36.92** domina sobre a terra quem tem a melhor
+- **21:39.54** comunicação não verbal
+- **21:46.14** Porque a partir do momento que eu me
+- **21:47.94** posiciono com autoridade autoritas Artes
+- **21:51.30** que vem do latim então que a autoridades
+- **21:54.24** é o autor de um ato é aquele que faz é
+- **21:56.88** aquele que dá o exemplo é o líder
+- **22:00.12** eu líder tem uma postura de
+- **22:01.92** enfrentamento o líder enfrentativo
+- **22:09.48** como a maior parte da sociedade tanto a
+- **22:11.82** postura passiva eu postei enfrenta ativa
+- **22:14.00** a política tá do jeito que tá
+- **22:17.04** a crise da cultura tá do jeito que tá
+- **22:21.96** justamente porque
+- **22:26.70** existe
+- **22:28.22** uma passividade das pessoas
+- **22:32.22** esse tá andando na vida com postura
+- **22:34.44** passiva
+- **22:36.06** se você ainda na vida com postura
+- **22:38.22** passiva as pessoas vão reagir a você com
+- **22:42.00** a autoridade Porque sempre tem que haver
+- **22:44.28** se equilíbrio entre a autoridade e a
+- **22:46.74** passividade
+- **22:48.48** sempre tem que haver esse equilíbrio
+- **22:52.74** entre a autoridade e o serviço então se
+- **22:56.82** eu me posiciono com autoridade autor
+- **22:59.76** aquele que atua
+- **23:01.88** e não é imposição
+- **23:06.42** entende não é imposição é autoridade é o
+- **23:11.58** lugar de dar o exemplo é liderar pelo
+- **23:13.56** exemplo vai fazer primeiro vai ser
+- **23:15.66** referência falei sobre isso ontem
+- **23:20.96** se eu me posiciono assim vão reagir a
+- **23:24.72** mim com serviço vão reagir a mim com
+- **23:26.82** entrega vão reagir a mim comedência
+- **23:31.98** só que o grande rolê do Thomas que é o
+- **23:35.16** segundo passo do posicionamento então é
+- **23:36.54** imagem tônus energia
+- **23:38.90** essa é a primeira fase são três fases
+- **23:41.48** fase uma imagem todos energia
+- **23:44.88** fase 2 crença atmosfera conteúdo
+- **23:49.44** certo Fala dessas duas hoje a terceira
+- **23:51.78** eu vou falar só no telegram quem não tá
+- **23:53.76** no canal do telegram entre
+- **23:58.44** é só mandar canal no meu Instagram você
+- **24:01.68** vai lá no meu Instagram Ribas e manda
+- **24:04.08** canal no Direct aí você vai entrar no
+- **24:09.12** telegram o terceiro Então a gente tem um
+- **24:11.66** né que eu chamo de espada
+- **24:15.78** dois que eu chamo de Torre E3 que é o
+- **24:20.34** chão de escudo que que você precisa
+- **24:22.38** espada
+- **24:25.20** para construir um posicionamento
+- **24:26.46** magnético você precisa de espada torre e
+- **24:29.82** escudo
+- **24:32.88** então eu tenho uma espada na mão eu
+- **24:35.88** estou acima da Torre
+- **24:39.42** certo
+- **24:40.98** e eu tenho o escudo
+- **24:44.28** mas o escudo eu vou falar só dentro da
+- **24:46.32** do telegram aqui eu vou falar da espada
+- **24:49.14** e da Torre
+- **24:54.06** então assim o que que é espada espada é
+- **24:56.70** imagem para eu passo você tem que passar
+- **24:59.58** uma imagem que já antecipa a percepção
+- **25:02.04** que você quer que a pessoa tenha sobre
+- **25:03.84** você
+- **25:05.16** então se eu quero que você me veja como
+- **25:07.14** seriedade passa uma imagem séria se eu
+- **25:10.20** quero que você me veja com sofisticação
+- **25:11.64** passa uma imagem sofisticada se eu quero
+- **25:14.22** que você me veja com leveza passa uma
+- **25:16.32** imagem leve
+- **25:18.30** se eu quero que você me veja como
+- **25:20.04** determinação passa uma imagem de
+- **25:21.90** determinada principalmente na internet
+- **25:23.42** onde a percepção ela é
+- **25:27.90** mais importante do que o entendimento
+- **25:29.58** então a percepção que o cliente final
+- **25:31.62** tem sobre a sua marca pessoal ou
+- **25:33.66** corporativa é
+- **25:36.24** o entendimento que ele vai ter
+- **25:43.46** Então isso é imagem aí depois a gente
+- **25:45.90** tem tonos é a tua postura interna é como
+- **25:49.68** eu me coloco é como eu coloco confiante
+- **25:52.44** para abrir o peito
+- **25:54.36** é como eu coloco confiante para me
+- **25:56.94** colocar no ambiente para mostrar
+- **25:59.40** convicção
+- **26:01.56** para afirmar aquilo que eu digo
+- **26:04.14** para não ficar urgente eu acho que né
+- **26:07.62** que a gente tinha né que pensar né
+- **26:10.16** nessas coisas Sabe se vocês quiserem aí
+- **26:13.20** eu faço a Live sabe porque eu acho que
+- **26:16.32** vai ser legal né [ __ ] eu perco
+- **26:18.36** completamente magnetismo
+- **26:21.60** então eu domino sobre tons eu entro aqui
+- **26:23.58** na Live com postura de rei postura de
+- **26:26.16** herdeiro Como assim herdeiro herdeiro da
+- **26:28.68** minha ancestralidade e dentro daquilo
+- **26:30.72** que eu sou mesmo
+- **26:32.88** herdeiro da minha identidade só que
+- **26:35.64** herdeiro de rei tem que usar a coroa e
+- **26:38.10** não se usa coroa assim que se usar coroa
+- **26:40.80** assim a coroa cai então postura é
+- **26:44.22** sustentação de coroa
+- **26:47.04** então Davi como é que eu faço para ter
+- **26:48.96** uma postura dominante diante da vida
+- **26:50.76** [ __ ] se coloque herdeiro de Deus no
+- **26:53.34** mínimo
+- **26:55.98** tu é no mínimo herdeiro de Deus
+- **26:59.22** no mínimo
+- **27:01.26** E se eu sou herdeiro de Deus então no
+- **27:03.18** mínimo eu tenho que andar assim [ __ ]
+- **27:04.62** a coroa ficar em pé e o céu e a terra
+- **27:08.88** que é o raio que está acima do tempo que
+- **27:11.16** a gente falou da mitologia grega de Zeus
+- **27:13.92** que está sendo de Cronos
+- **27:17.28** então no mínimo eu ando assim
+- **27:19.98** entendeu no mínimo Eu Abro o peito no
+- **27:23.82** mínimo eu olho no olho no mínimo eu
+- **27:25.92** arreto meu queixo
+- **27:28.80** mínimo
+- **27:31.80** massa isso é tônus isso é o que define a
+- **27:35.94** reação das pessoas a você
+- **27:38.70** ser posicionou com autoridade vão reagir
+- **27:42.42** com serviço você posicionou com
+- **27:44.88** passividade vão reagir com autoridade
+- **27:52.68** então vence a melhor postura
+- **27:56.94** vem ser a melhor postura
+- **27:59.10** e uma luta de box por exemplo do UFC
+- **28:01.64** vence a melhor postura
+- **28:08.46** entende
+- **28:10.62** vem ser melhor postura
+- **28:12.90** não é guerra vence a melhor postura
+- **28:15.74** dizia é sobre vencer o inimigo antes
+- **28:18.90** mesmo de lutar
+- **28:20.58** O que é vencer o inimigo onde veio
+- **28:22.44** juntar a esse processo da postura então
+- **28:25.08** bato o olho em você você olha para minha
+- **28:27.54** frente você fala não Vou enfrentar esse
+- **28:28.68** cara de jeito nenhum
+- **28:31.76** ele parece ser muito mais poderoso do
+- **28:34.50** que eu
+- **28:37.20** ele parece ser muito mais
+- **28:41.10** dominante do que eu
+- **28:44.70** entendi
+- **28:46.64** então eu já tenho medo do enfrentamento
+- **28:50.22** vence a melhor postura Então como é que
+- **28:53.22** eu chamo mais atenção que o meu
+- **28:54.90** concorrente no digital é pela postura da
+- **28:57.72** minha marca
+- **29:01.14** se ela se posiciona com uma postura de
+- **29:03.12** autoridade se ela se posiciona como a
+- **29:05.46** melhor se ela posiciona como absoluta
+- **29:07.62** como Aquela que tem as respostas todas
+- **29:09.68** para todos os anseios e mazelas da
+- **29:12.78** audiência do cliente dela
+- **29:15.06** pronto
+- **29:17.76** aí eu me diferencio pela minha postura
+- **29:21.60** me tornam mais convicto pela minha
+- **29:23.88** postura
+- **29:27.00** isso é todos
+- **29:29.40** depois a gente vem para a energia
+- **29:32.82** que energia
+- **29:34.70** é o processo de
+- **29:37.46** propagação dessa postura para fora
+- **29:42.36** então é o meu arquétipo
+- **29:45.06** na voz
+- **29:51.00** percebe
+- **29:53.52** é meu tom de voz em minha senoide
+- **29:55.92** emocional
+- **29:57.48** eu bato faço rir faço chorar faço pausar
+- **30:01.68** faço pensar
+- **30:03.44** eu silo o meu tom de voz de uma forma
+- **30:06.30** completamente intencional onde agora eu
+- **30:09.36** tô me comunicando de uma maneira um
+- **30:10.62** pouco mais íntima com você eu digo eu
+- **30:14.28** entendo que você não sabe como se
+- **30:16.20** posicionar na internet tá tudo bem a
+- **30:17.64** maior parte das pessoas não sabe faz não
+- **30:19.56** entendem posicionamento pessoal e o
+- **30:22.62** posicionamento pessoal ou seja aquilo
+- **30:24.12** que você é no fundo é a resposta
+- **30:28.08** porque esses gurus eles vão querer te
+- **30:29.70** vender um curso atrás do outro já mudei
+- **30:32.52** o botão de voz e agora eu me torno um
+- **30:34.14** pouco mais incisivo eu vou levantando a
+- **30:36.24** minha voz aumentando a minha incisão
+- **30:37.80** aumentando a minha convicção e falando
+- **30:40.02** que eles não querem que você e aí você
+- **30:42.48** começa a ter uma indignação contra o
+- **30:44.34** inimigo
+- **30:45.86** E no meio desse indignação forte eu paro
+- **30:49.62** e te faço imaginar eu te digo imagina
+- **30:53.52** Imagina
+- **30:54.98** você imagina não você imagina eu faço
+- **30:57.72** uma piada fala de maneira mais leve
+- **30:59.34** volta a ensinar passo um passo Dois
+- **31:01.62** Passo três eu vou lançar um treinamento
+- **31:04.26** só sobre isso em breve vai chamar a arte
+- **31:06.72** de fascinar Multidões são as minhas
+- **31:09.18** estratégias de comunicação relatória
+- **31:10.64** para a liderança de movimento
+- **31:15.54** então passo um
+- **31:17.88** passo uma espada
+- **31:22.08** passa uma espada
+- **31:25.02** espada é imagem
+- **31:29.04** Thomas energia
+- **31:33.30** imagem tônus e energia
+- **31:36.90** passo 2 Torre
+- **31:40.20** onde é que a gente entra torre torre são
+- **31:43.14** três coisas tá torre é o que vai atrair
+- **31:45.96** as pessoas que imagina a seguinte tá eu
+- **31:48.72** tenho uma espada na mão e a espada na
+- **31:50.82** mão me torna ali desse movimento
+- **31:56.04** entende
+- **31:58.40** espada na mão a espada na mão me torna o
+- **32:01.44** líder de movimento ou seja a minha
+- **32:03.24** imagem minha postura em minha energia
+- **32:05.76** minha imagem no tom de energia me torna
+- **32:08.34** um líder só como é que você chega a mim
+- **32:11.04** para ser um liderado Você tem que ver
+- **32:12.72** minha torre de longe
+- **32:15.72** você vê minha torre de longe
+- **32:18.84** percebe alguma coisa nessa torre que te
+- **32:21.30** chama atenção
+- **32:24.00** e você viaja
+- **32:27.36** até essa torre para mim encontrar com o
+- **32:30.42** líder
+- **32:31.80** você
+- **32:35.58** você viaja até essa Torre
+- **32:38.28** essa torre precisa de três coisas para
+- **32:41.16** ser atraente então o que que eu viajar
+- **32:42.90** até essa torre viajar até essa Tonha
+- **32:44.76** assim você tá lá preso na internet solto
+- **32:47.04** por aí
+- **32:48.02** rolando Tik Tok rolando feed rolando
+- **32:51.24** Stories naquele looping automático de
+- **32:53.52** atenção como tá todo mundo
+- **32:58.32** como tá todo mundo
+- **33:01.02** e aqui que me diferencia e me faz você
+- **33:03.60** ir lá e me seguir e faz você ir lá e
+- **33:06.00** querer comprar de mim faz eu sei lá e
+- **33:07.56** perguntar para mim o fato da minha torre
+- **33:10.14** te atrair mais do que as outras
+- **33:13.34** é a torre que me colocar assim me
+- **33:15.84** destaca no meio da multidão
+- **33:17.88** então chama a atenção
+- **33:20.70** certo como é que eu chamo a atenção eu
+- **33:22.98** preciso de três coisas e é nessa ordem
+- **33:25.62** tá a maior parte das pessoas investem
+- **33:27.56** invertem a galera fala assim ó você tem
+- **33:30.12** que criar conteúdo sua marca tem que
+- **33:32.46** criar conteúdo espera aí não é bem assim
+- **33:33.48** vamos lá você precisa de três coisas
+- **33:35.40** crença atmosfera simbólica e conteúdo
+- **33:43.52** que é crença
+- **33:45.98** são as suas crenças o seu sistema de
+- **33:50.04** crenças
+- **33:57.66** Tá gravado não Anderson eu só não ligo
+- **33:59.82** para vocês estão falando no comentário
+- **34:01.58** crença é o teu sistema de crenças
+- **34:07.26** entendeu ou seja Que coisas eu acredito
+- **34:09.86** em que coisas eu acredito que coisas eu
+- **34:13.44** acredito sobre o mundo que coisas eu
+- **34:15.00** acredito sobre o meu mercado que coisa
+- **34:17.34** eu aprendi eu acredito sobre tudo
+- **34:20.34** Isso é o que define se você me segue ou
+- **34:22.86** não isso é o que define você compra de
+- **34:24.96** mim ou não mais do que a qualidade do
+- **34:26.76** meu conteúdo
+- **34:29.30** muito mais que a qualidade do conteúdo a
+- **34:32.70** qualidade da cultura
+- **34:34.16** uma merda porque o conteúdo em livro
+- **34:36.50** quanto eu tenho Google commod qualquer
+- **34:39.96** coisa não importa a qualidade do seu
+- **34:43.02** conteúdo
+- **34:44.94** não importa a qualidade do seu produto o
+- **34:48.36** que importa é
+- **34:49.64** isso inicialmente
+- **34:53.34** é a crença é o sistema de crenças você
+- **34:57.54** compra iPhone e não Samsung por conta de
+- **35:00.42** um sistema de crenças
+- **35:02.94** você compra Nike não Adidas por conta de
+- **35:06.06** um sistema de crenças você vota no Lula
+- **35:09.24** ou no bolsonaro por conta de um sistema
+- **35:11.64** de crenças
+- **35:13.40** você me segue segue o Ícaro ou segue Sei
+- **35:17.70** lá o Paulo assalto
+- **35:20.88** por conta de um sistema ele cresce
+- **35:30.48** Então você separa
+- **35:32.90** Quais são as minhas crenças sobre o
+- **35:35.52** mundo Quais são as minhas crenças sobre
+- **35:37.14** o mercado em que eu atuo por exemplo
+- **35:39.92** crenças minhas sobre o mundo
+- **35:42.32** música é arquétipo é uma criança minha
+- **35:45.18** sobre o mundo a música que você escuta
+- **35:47.10** define mais quem você é do que muita
+- **35:49.32** coisa aí
+- **35:51.48** tá
+- **35:53.04** a música que você escuta definir quem
+- **35:54.90** você é então eu tenho essa crença crença
+- **35:56.82** é isso é o que eu acredito
+- **36:01.68** música é arquétipo então eu falo
+- **36:03.48** sertanejo é música de corno se tá
+- **36:06.06** ouvindo sertanejo você tá virando corno
+- **36:07.86** inconscientemente aí o cara fala ah é
+- **36:10.68** porque nunca leu Freud lakanha
+- **36:13.94** ele sabe que eu tô falando é verdade
+- **36:17.28** entende
+- **36:19.14** isso é crença
+- **36:21.60** outra crença outra crença prr é
+- **36:25.20** pirataria outra crença de nada adianta
+- **36:28.02** ser rico sem deixar legado no mundo
+- **36:30.84** se você pensa em crescer seu negócio mas
+- **36:33.90** não pensa em dar lucro para a humanidade
+- **36:35.46** é porque você ainda pobre a hora que
+- **36:37.98** você ficar rico e você entender que
+- **36:39.66** dinheiro não é tudo
+- **36:41.58** aí você vai querer dar lucro para a
+- **36:43.38** história isso É outra criança
+- **36:46.74** entende
+- **36:48.54** outra criança o que muda a política não
+- **36:50.70** é o político é o empreendedor
+- **36:56.66** outra criança só existe o que é eterno
+- **36:59.22** Então eu tenho várias crenças e esse
+- **37:01.56** sistema de crenças você entende que
+- **37:04.26** sistema de crianças ele é o que chama a
+- **37:07.08** tua atenção na verdade
+- **37:09.96** Esse sistema de crenças ele é o que te
+- **37:12.30** faz me seguir que tu me segue não pela
+- **37:14.64** qualidade do meu conteúdo Mas pelo meu
+- **37:16.32** sistema de crenças quando eu vou lá no
+- **37:18.18** meu Instagram e eu falo que ostentação
+- **37:19.80** de verdade é família que esse negócio de
+- **37:22.38** comprar carro de luxo e ficar mostrando
+- **37:25.02** só para mostrar que tem é coisa de gente
+- **37:27.90** que não tem valor na vida ostentação de
+- **37:30.30** verdade é sabedoria
+- **37:37.14** percebe isso é crença Então isso é
+- **37:40.50** posicionamento porque o segmento quem
+- **37:42.18** pode me seguir ou não quem gosta de
+- **37:44.16** seguir cara que posta Ferrari no feed
+- **37:47.12** não vai conseguir me seguir velho porque
+- **37:50.22** eu falo Contra isso e nada de errado
+- **37:52.92** você tem uma Ferrari
+- **37:55.14** eu mesmo final de semana vou comprar
+- **37:56.58** aporte [ __ ] o amigos meus tem Ferrari
+- **38:00.60** tem posta tem Lamborghini não tem nada
+- **38:02.16** de errado
+- **38:03.42** entendeu nada errado mas não é sobre
+- **38:06.18** isso
+- **38:09.84** Você tem noção do quanto eu nem ligo
+- **38:11.70** para isso cara eu não tenho nem carteira
+- **38:13.02** de motorista entendeu
+- **38:16.44** aí me fala Davi mas pô Davi você só vai
+- **38:18.66** chamar atenção de verdade quando você
+- **38:19.80** tiver problema não compra aposta na hora
+- **38:21.12** que eu quiser mas eu não tenho nem
+- **38:22.74** carteira de motorista eu vou fazer o quê
+- **38:23.94** com a Porsche
+- **38:27.54** fazer o quê com a
+- **38:31.50** entende
+- **38:33.30** eu ando de motorista particular cara eu
+- **38:36.78** trabalho no banco de trás do carro
+- **38:39.32** fico vendendo Direct então assim pera aí
+- **38:42.12** meu amigo
+- **38:43.56** vamos olhar para a vida de uma maneira
+- **38:45.36** um pouco mais
+- **38:46.70** transcendental isso é crença eu acabei
+- **38:49.32** de doutrinar com meu sistema de crença
+- **38:51.36** tá aqui Você tá vendo que que eu
+- **38:53.16** acredito sobre o mundo e você vai me
+- **38:54.96** seguir ou não baseado
+- **38:57.02** na tua identificação com esse sistema de
+- **38:59.94** crenças ou não
+- **39:02.88** entendi
+- **39:04.98** você vai me seguir baseado nesta
+- **39:10.32** identificação com esse sistema de
+- **39:12.54** crenças ou não
+- **39:14.82** entende
+- **39:18.12** existe tempo de crises da galera que diz
+- **39:20.46** você precisa comprar uma Porsche para
+- **39:23.34** poder passar autoridade eu digo [ __ ]
+- **39:25.80** a porta eu posso comprar aposta na hora
+- **39:27.36** que eu quiser mas eu não quero porque eu
+- **39:28.86** não preciso
+- **39:30.84** e o que atrai de verdade não é a porta o
+- **39:33.30** sistema de crenças Então são crenças e a
+- **39:36.36** crença é o muro que separa quem pode e
+- **39:39.24** quem não pode seguir
+- **39:42.42** entende
+- **39:43.94** a crença é o que separa quem pode e quem
+- **39:46.86** não pode te seguir Quem deve Quem não
+- **39:49.68** deve te seguir quem entende quem não
+- **39:51.90** entende o que você fala
+- **39:57.60** então crença
+- **40:00.36** é a primeira da Torre
+- **40:03.18** conhece a segunda na torre é atmosfera
+- **40:06.18** simbólica
+- **40:10.38** o que é atmosfera simbólica
+- **40:14.10** a atmosfera simbólica são as coisas da
+- **40:16.80** minha vida que eu Transformo em imãs de
+- **40:19.74** atenção tá
+- **40:24.24** e até o exercício legal porque qualquer
+- **40:26.82** coisa da minha vida
+- **40:29.40** qualquer coisa na minha vida
+- **40:31.98** qualquer coisa da minha vida
+- **40:34.32** que eu transforme em uma de atenção
+- **40:37.04** exemplos exemplos
+- **40:40.02** charuto
+- **40:41.90** eu gosto de fumar charuto
+- **40:44.94** E é só o charuto Mas pode não ser só um
+- **40:48.12** charuto dependendo do significado que eu
+- **40:49.68** dou ele certo então ele se torna um imã
+- **40:53.58** de atenção
+- **40:55.92** ele se torna um imã de atenção água com
+- **40:58.80** gás Eu gosto de beber água com gás
+- **41:03.42** eu bebo muita água com gás eu trabalho
+- **41:05.46** bebendo água com gás água com gás para
+- **41:08.46** qualquer pessoa é só o mal com gás Mas
+- **41:10.56** como eu dou um significado específico a
+- **41:12.54** ela quando a pessoa bate no meu olho me
+- **41:14.58** vê fumando charuto que eu bebi bola com
+- **41:16.08** gás ela chama atenção são itens que
+- **41:18.96** puxam o chazinho durante a Live
+- **41:22.56** que eu faço questão de mostrar que achar
+- **41:24.62** porque aí tem gente que já tá me
+- **41:27.06** copiando e faz vídeo com chazinho
+- **41:33.42** entende
+- **41:40.50** Então é isso
+- **41:43.14** é isso
+- **41:47.96** e certo
+- **41:49.82** é o tipo de roupa que eu uso é o tipo de
+- **41:52.26** livro que eu leio tipo de lugar que eu
+- **41:54.00** frequento é o tipo de coisa que eu gosto
+- **41:56.16** e que eu uso intencionalmente para ser
+- **42:00.00** um imã de atenção uma isca de atenção
+- **42:04.08** que me diferencia de alguma forma da
+- **42:06.06** manada
+- **42:08.16** porque enquanto tá todo mundo seguindo a
+- **42:10.02** tendência eu de certa forma tenho coisas
+- **42:11.76** peculiares minhas e que eu consigo
+- **42:14.28** transformar em
+- **42:16.08** itens narrativos se eu for intencional
+- **42:20.64** entende
+- **42:21.98** a questão é que você tem uma mania de
+- **42:24.42** não se Honrar de Honrar aquilo que você
+- **42:26.58** é então você pega várias coisas que você
+- **42:28.56** gosta várias coisas que você tem no seu
+- **42:31.02** dia várias coisas que fazem sentido
+- **42:35.46** com você e você não mostra isso
+- **42:38.16** intencionalmente e você fica procurando
+- **42:40.20** Davi o que que eu faço para chamar mais
+- **42:41.94** atenção o cara às vezes
+- **42:45.00** uma simples coisas que você faz de
+- **42:47.34** diferente Ou simples óculos com a lente
+- **42:50.88** cor de laranja
+- **42:53.40** já funciona como esse imã de atenção
+- **42:57.18** e se a atmosfera simbólica e aí vai
+- **43:01.68** o tipo de símbolo que representa cada um
+- **43:04.62** dos seus imãs de atenção também
+- **43:05.88** representa de certa forma o público que
+- **43:07.92** você vai atrair o tipo de pessoa que vai
+- **43:10.32** te seguir ou que não vai te seguir por
+- **43:12.78** causa do tipo de simbólica que você tá
+- **43:14.34** trazendo dependendo do tipo simboli que
+- **43:16.08** você traz dependendo do tipo de coisa
+- **43:18.18** que você mostra você vai atrair tipo de
+- **43:19.80** pessoas específico
+- **43:22.62** isso é atmosfera
+- **43:26.22** E aí entra conteúdo aí entra o conteúdo
+- **43:29.28** que a terceira parte do rolê é a sexta
+- **43:31.64** da metodologia
+- **43:35.04** Então você tem a espada se tem a torre
+- **43:39.72** e a última parte da Torre é a qualidade
+- **43:41.82** do conteúdo então eu te capto percebe eu
+- **43:45.12** tô ensinando posicionamento para você
+- **43:49.14** eu te cato por tudo isso antes do
+- **43:52.08** conteúdo
+- **43:54.06** eu te capto por tudo isso antes do
+- **43:57.60** conteúdo
+- **43:59.88** eu te capto um pela imagem
+- **44:02.60** 2 pela postura três pela energia quatro
+- **44:07.62** pelo sistema de crenças imagens postura
+- **44:10.20** e energia na hora é um segundo Tá não
+- **44:12.36** demora é um segundo você bateu o olho no
+- **44:15.18** meu Instagram abrir um Story abrir uma
+- **44:17.16** live bom imagem postura energia Já
+- **44:19.86** passei a mensagem não milésimo de
+- **44:22.44** segundo teu cérebro já é treinado para
+- **44:23.94** pegar isso
+- **44:26.16** seu cérebro já é treinado para pegar
+- **44:28.02** essa parada
+- **44:29.76** Então você bate o olho em mim imagem
+- **44:32.76** bônus energia entrou download
+- **44:37.70** aí vem segundo passo 3 segundos sistema
+- **44:41.52** de crenças
+- **44:42.74** você decide ficar ou não pelo sistema de
+- **44:45.30** crenças
+- **44:47.10** se é chamada a atenção se é chamado
+- **44:50.40** atenção por imagem todos energia
+- **44:54.72** mas o que retém atenção é minha
+- **44:56.76** narrativa no sistema de crenças aí pelo
+- **44:59.82** sistema de crianças você fica e pela
+- **45:02.76** atmosfera simbólica você
+- **45:05.12** cativa você acha interessante
+- **45:08.66** ser uma massa cara tomava com gás que
+- **45:12.36** legal E aí pronto já ficou mais três
+- **45:14.22** segundos e como o Instagram recompensa
+- **45:16.68** por exemplo todas as redes sociais né
+- **45:18.26** recompensam retenção quanto mais
+- **45:20.70** besteirinhas dessa eu tiver que mantém a
+- **45:22.86** sua atenção melhor por exemplo no
+- **45:24.96** momento em que chegou a faxineira aqui e
+- **45:26.82** ela tinha que pegar algumas coisas na
+- **45:28.26** sala de carpa para descer pegar as
+- **45:30.36** coisas estão ali e tal resolver as
+- **45:31.38** coisas dela pô beleza
+- **45:33.66** por que que eu vou ficar nervoso no
+- **45:35.34** momento que a faxineira chega em casa
+- **45:40.14** porque eu ficar nervoso
+- **45:44.22** não precisa ficar nervoso
+- **45:48.54** eu vou agir normalmente
+- **45:51.96** fazer o que eu tenho que fazer e como
+- **45:54.50** essa especularidades elas prendem a
+- **45:57.30** atenção porque a novidade para o cérebro
+- **45:58.80** e a dopamina é muito bom vida novidade
+- **46:01.32** [ __ ]
+- **46:04.68** certa forma né
+- **46:08.28** dá retenção
+- **46:13.56** porque é Live Style
+- **46:17.64** então a atmosfera te cativa e o conteúdo
+- **46:22.16** de fideliza
+- **46:24.92** percebeu o conteúdo é a última coisa a
+- **46:28.14** qualidade do produto a qualidade do
+- **46:30.00** conteúdo a qualidade da solução que a
+- **46:32.28** sua empresa entrega é a última parte
+- **46:34.70** primeiro vem tudo isso
+- **46:37.56** imagem tô nos energia
+- **46:42.48** atmosfera crença atmosfera conteúdo
+- **46:45.98** aí depois vem oferta que é o primeiro
+- **46:48.78** passo da primeira parte do escudo
+- **46:52.64** mas o escudo eu vou falar só no telegram
+- **46:58.02** fez sentido para vocês a aula de hoje
+- **46:59.70** perguntas
+- **47:15.20** [Música]
+- **47:28.10** no final de todas as lives que são aqui
+- **47:30.60** pelo YouTube
+- **47:32.52** eu quero
+- **47:35.40** abrir um momentinho sempre no final para
+- **47:39.24** responder umas perguntas de vocês
+- **47:45.02** percebam minha gente
+- **47:47.18** essa Live aqui deu clareza né Então olha
+- **47:49.86** só toalhinha editorial tem que ser
+- **47:51.48** montada assim
+- **47:55.40** o primeiro passo
+- **47:58.32** Qual imagem eu tô passando com a imagem
+- **48:00.36** e minha marca passa segundo passo como
+- **48:03.00** eu tô nos a nossa postura diante do
+- **48:04.74** mundo terceiro passo a comunicação a
+- **48:07.56** energia passada quarto passo
+- **48:12.12** sistema de crenças
+- **48:14.06** monta e comunique Esse sistema de
+- **48:16.38** crianças
+- **48:17.18** quinto passo a atmosfera simbólica crie
+- **48:20.88** esses pequenos Gadgets
+- **48:27.42** ícones de identificação
+- **48:29.42** frases de efeito dialetos
+- **48:33.00** e terceiro passo conteúdo
+- **48:40.38** começar pela marca da minha empresa ou
+- **48:42.96** pela minha imagem pessoal depende do
+- **48:45.06** Objetivo depende o objetivo Qual é seu
+- **48:48.48** objetivo
+- **48:49.86** é se vender enquanto a imagem pessoal
+- **48:51.78** primeiro ou é gerar valor para marca
+- **48:54.12** primeiro
+- **48:56.90** depende o seu objetivo depende do prazo
+- **48:59.82** desse objetivo por exemplo se eu quero
+- **49:02.52** ir para uma rodada de investimento na
+- **49:04.20** semana que vem eu preciso [ __ ] na
+- **49:06.24** semana que vem não [ __ ] foi exagerado
+- **49:08.10** mas lá daqui 6 meses se eu quero uma
+- **49:11.28** rodada de investimento é seis meses eu
+- **49:12.78** tenho que fortalecer o branding
+- **49:16.44** mas eu quero começar
+- **49:19.56** talvez faça sentido começar pela marca
+- **49:21.30** pessoal porque a pessoa se identificam
+- **49:23.10** mais rápido e com pessoas do que com
+- **49:24.84** Marcos
+- **49:35.10** Davi todos esses três passos teriam como
+- **49:37.22** personalizar que tipicamente sim e não
+- **49:40.26** mas isso é papo nossa
+- **49:43.22** é outro papo que está que vocês querem
+- **49:46.74** sofisticar demais o arroz com feijão
+- **49:48.42** entendeu eu tô ensinando aqui a se fazer
+- **49:50.64** o arroz com feijão
+- **49:52.04** macarrão com molho de tomate já quer
+- **49:54.36** fazer o Fagner flambado com azeite
+- **49:56.46** trufado e
+- **49:58.10** relaxa
+- **50:00.08** aprende a fritar o ovo depois você faz
+- **50:02.76** omelete depois o ovo pochê depois você
+- **50:05.70** mete o ovo molecular com
+- **50:09.38** gelo seco aquela cozinha louca entendeu
+- **50:12.00** primeiro você faz a base
+- **50:16.14** entende
+- **50:22.38** primeiro você faz a base
+- **50:27.78** fechou minha gente olha só amanhã
+- **50:33.42** mesmo Que horário mesmo estaremos ao
+- **50:35.70** vivo aqui novamente o movimento constrói
+- **50:39.12** o lucro de lucro para a história todos
+- **50:41.76** os dias às 8 horas da manhã estou ao
+- **50:43.50** vivo aqui
+- **50:44.94** no YouTube e também agora no Tik Tok
+- **50:47.40** onde
+- **50:48.62** tem muita gente muito [ __ ] mas que
+- **50:51.96** bom
+- **50:53.48** de vez em quando um cara bom outra
+- **50:55.86** parece e se eu tiver que aturar esse
+- **50:58.02** monte de doente mental para uma pessoa
+- **50:59.70** inteligente ou ouviu o que eu estou
+- **51:01.50** dizendo em fazer sentido para mim já
+- **51:03.06** vale a pena
+- **51:05.34** para mim já vale a pena
+- **51:08.22** se eu saio todo dia com uma alma tocada
+- **51:11.04** da Live eu já tô feliz da vida
+- **51:13.86** fechou tamo junto até amanhã
+<!-- TRANSCRIPT-END -->

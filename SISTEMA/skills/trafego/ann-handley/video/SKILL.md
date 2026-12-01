@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-f2410628e810bef867dc
+name: video-trafego
 description: "Criar briefing, roteiro, plano de captação e edição de vídeo. Use em Tráfego / Conteúdo."
 metadata:
   departamento: trafego
   especialista: ann-handley
   skill-id: TRF-CON-03
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # video
 
 ## Especialista e contexto

@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-2491bfca568265ee58b7
+name: lead-magnets-leads
 description: "Planejar isca digital ligada a um problema e próximo passo. Use em Leads / Captação."
 metadata:
   departamento: leads
   especialista: aaron-ross
   skill-id: LEA-CAP-03
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # lead-magnets
 
 ## Especialista e contexto

@@ -1,0 +1,182 @@
+---
+id: "dr-referencias-youtube"
+type: "index"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: []
+confidence: "medium"
+review_after: null
+---
+# Youtube: fontes audiovisuais
+
+164 publicações. Os estados de busca distinguem texto utilizável, quarentena e captura vazia.
+
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt--p1qiginn5o|Como usar pertencimento para vender]] | yt:-P1qiGInN5o | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-0yiw87fc-8s|Hora Idealista #1: A verdade sobre a campanha do Pablo Marçal (análise técnica)]] | yt:0yIw87fC_8s | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-10xqsqgaqx0|EU GANHEI NA LOTERIA E APÓS FIZ ISSO]] | yt:10xqsQgAQx0 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-1e7533y8h6c|COMO VIRALIZAR EM 2024]] | yt:1E7533Y8h6c | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-1c-m-iuc-cs|FAÇA SUA AUDIÊNCIA ANDAR CONTIGO]] | yt:1c-M-Iuc_cs | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-1c8malmeo-8|Hora Idealista #39: Como ter conteúdo infinito]] | yt:1c8maLmeo_8 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-1x3v513rify|COMO ENCONTRAR SUA PERSONA]] | yt:1x3V513riFY | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-2fup2wkaaz8|Só assim você se torna autêntico]] | yt:2FUP2WKaaz8 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-2bvkkvmvswk|TER CLIENTE É O MAIOR ERRO DE UMA EMPRESA]] | yt:2bVkKvmvSwk | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-2orqwzg6s0e|COMO DITADOS POPULARES AUMENTAM A TAXA DE CONVERSÃO]] | yt:2orqwZg6s0E | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-3ruropzuamm|COMO ATRAIR PESSOAS PARECIDAS COM VOCÊ]] | yt:3RUROpzuaMM | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-4fge3unmxcy|Nosso manifesto.]] | yt:4FGE3UNmxCY | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-4wqjc6j13ue|VENDENDO MENOS DO QUE DESEJADO? ASSISTA ISSO.]] | yt:4WQJC6j13UE | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-4enmjpzdezi|COMO CRIAR UM MOVIMENTO E DOUTRINAR UMA TRIBO]] | yt:4enmJpzDezI | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-4ofpb7iolei|COMO ATRAIO SEGUIDORES COMPRADORES]] | yt:4ofpb7IoleI | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-51r4pazn7vg|POR ISSO QUE MOVIMENTOS DÃO CERTO]] | yt:51r4PaZn7Vg | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-54fbcnv36-q|UM MILHÃO COM A ESTRATÉGIA DO CACHIMBO]] | yt:54FBcNv36-Q | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-5979og1eeqg|Análise de Negócio | Hora Idealista #45]] | yt:5979Og1EEqg | indexed_with_caveats
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-5stqfvd-gmm|Como criar um MOVIMENTO]] | yt:5StqFVD-GMM | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-5qrynbxpwfu|É NESTA ETAPA QUE OS LANÇAMENTOS DÃO ERRADO]] | yt:5qRyNBXPWFU | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-5y3wgai7h08|O SEGREDO DOS PRODUTOS QUE VENDEM TODO DIA]] | yt:5y3WGAi7h08 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-6mqaocqcsb8|VOCÊ NÃO TRABALHA POR AMOR POR COM DESSA MENTIRA]] | yt:6mQAoCQcsB8 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-6ppgr5fvh84|TRETA AO VIVO COM DAVI RIBAS 😱🔥]] | yt:6pPGR5FvH84 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-6uv0guqgulo|O DEBATE - EP 03 | Websérie - A Onda Invisível]] | yt:6uV0GUQgulo | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-6um5avfros0|A ÁGUA MOLE QUE VOCÊ DEVERIA BEBER PRA VENDER MAIS]] | yt:6um5AvfroS0 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-8yg8wsaqaeo|Como criar um movimento]] | yt:8YG8WSaQaeo | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-9-ulubv8qsm|É ISSO QUE UNE AS MASSAS CONTRA ALGUÉM]] | yt:9_uLUbv8qsM | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-9brzktirkzo|COMO MEUS HATERS VENDEM PRA MIM]] | yt:9brzktirkZo | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-9gx2u3zomqw|ELE DESCOBRIU A ESTRATÉGIA DOS MOVIMENTOS 😱]] | yt:9gx2u3ZoMQw | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-a-gzkfnhtcw|A CRISE DOS LANÇAMENTOS COMEÇOU NESTE ERRO 😭🤡]] | yt:A-gzKfnHTCw | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-av8xr-sdyqs|Como viralizar hoje em dia]] | yt:AV8xr-sDyQs | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-bisuxk5js1g|Hora Idealista #3: Como construir um discurso para atrair os clientes certos]] | yt:BiSuXk5Js1g | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-bngtr-5nnmc|TE ENGANARAM! A VERDADE SOBRE ARQUÉTIPOS]] | yt:BnGTR-5nNMc | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-bzoabrcemue|COMO EU PROSPECTO NO ORGÂNICO]] | yt:BzoABRceMuE | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-cldgxq4btz8|A NOVA ERA PRODUTOS DE 7 DÍGITOS]] | yt:ClDGXQ4BTz8 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-cq9xwcvbaj4|A verdade por trás do posicionamentos do grandes players]] | yt:Cq9XwCvBAj4 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-cs4-uajl5vw|RODAR TRÁFEGO PARA CASAS DE APOSTAS E CASSINOS? - UMA ANÁLISE SOCIOLÓGICA]] | yt:Cs4_uajl5vw | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-d-blyufbkss|Como criar e liderar seu Movimento para escalar no Digital | Hora Idealista #41]] | yt:D-bLyufBKss | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-dhiopqa8eq8|O INIMIGO DE TODAS AS EMPRESAS BRASILEIRAS 😈😱]] | yt:DhioPQA8EQ8 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-dhoigkc6wn8|POR ISSO VOCÊ ESTÁ FATURANDO POUCO]] | yt:Dhoigkc6Wn8 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-drd3shpsrfg|Hora Idealista #32: Como vender mais]] | yt:Drd3sHpSRFg | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-epkig3zdd-y|Ele Gerou Mais De R$50 Milhões Com O Marketing Ideológico | Davi Ribas - Kiwicast #200]] | yt:EPkIG3ZdD_Y | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-erhlhehjm-w|A ESTRATÉGIA DA IGREJA CATÓLICA]] | yt:ERhLhEHJM-w | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ekiapfppois|A ENCOMENDA - EP 01 | Websérie - A Onda Invisível]] | yt:EkIaPFPPOis | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-fdpi96avqru|VOCÊ FARIA ISSO 👼❌]] | yt:FDPI96AVqRU | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-gojxcvhtwkq|ELES SÃO ODIADOS, MAS GANHAM MAIS DINHEIRO QUE VOCÊ]] | yt:GojXcvhtwkQ | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-h08odriw82m|O maior erro de quem viraliza sem vender]] | yt:H08odrIw82M | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-h1b-kz7yezy|ELES TE ENGANARAM COM PLR]] | yt:H1b-kz7yEZY | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-hm9z-clsp5e|Live Autoridade Imediata [24/07]]] | yt:HM9z-CLSP5E | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-hwfqa9s5r9k|As tendências do marketing para os próximos 10 anos]] | yt:HWfQa9s5R9k | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-hxkytjlgkoa|Reagindo a Golpista dos Joguinhos | Hora Idealista #49]] | yt:HXkYTJLgkOA | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-h-b125syxb8|É ISSO QUE ESTÃO ENSINANDO NAS ESCOLAS??]] | yt:H_B125Syxb8 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-hrufscd9ltk|Como eu vendo todo dia]] | yt:HrufScd9ltk | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-hy2xdt-ozlu|Qual o real sentido da vida e dos negócios?]] | yt:Hy2xDT-OzlU | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-itfr0vsxlzk|ESTRATÉGIA QUE FAZ VOCÊ FRACASSAR]] | yt:ITFR0vsxlzk | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-inzvfvkyyhm|COMO SER MAGNÉTICO]] | yt:InzVfVkYYHM | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-k3sf4uedmq0|ANITTA ME CANCELOU NO TWITTER]] | yt:K3Sf4UeDmq0 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-k9olztyx1ig|O maior erro que CNPJs cometem na hora de escalar]] | yt:K9olZtYx1Ig | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-kxukh-3bnmy|Qual o nível da sua empresa agora?]] | yt:KxuKH-3BnmY | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-kxxuvivr2di|Hora Idealista #10: O passo a passo para vender mais]] | yt:KxxuVivR2dI | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-mooeao4ghqo|Os 12 mais importantes leads de Jesus]] | yt:MOoEao4ghQo | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-mo7lt83cqpg|Hora Idealista #36 Consultoria ao vivo]] | yt:Mo7Lt83cQpg | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-mq99yv-ou6k|O FUTURO DAS VENDAS NO BRASIL]] | yt:Mq99yV-oU6k | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-oljtnhht6ny|Hora Idealista #11: A forma mais simples (e poderosa) de produzir conteúdo]] | yt:OLjtnHHt6nY | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-o-hhbjjnogw|A Ferramenta Mais Poderosa do Marketing Ideológico]] | yt:O_HHbJjNogw | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-pp35xrpv-p4|COMO SE CONECTAR COM SEU PÚBLICO]] | yt:Pp35XRpV-p4 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-pyh2bubdgbi|ESTAMOS  VIVENDO EM UMA SIMULAÇÃO]] | yt:PyH2BuBdGbI | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-q-mzfvb78yk|Como criar uma Grande Revolução | Hora Idealista #46]] | yt:Q-MZFvB78yk | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-q9xvyb1ccbw|Hora Idealista #34: Como criar um Movimento em qualquer nicho]] | yt:Q9XVYB1CCbw | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-qiref9tgbxm|Hora Idealista #12: PROPÓSITO | Como compreender o propósito do seu negócio.]] | yt:QIreF9tGbxM | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-r5jjewzcjpe|ETER Ao Vivo | 001- A Década do Brasil, Tecnofeudalismo e Criatividade]] | yt:R5JJeWzcjPE | indexed_with_caveats
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-rfxxgx3ipay|EXPOSED: os marketeiros estão mentindo pra você]] | yt:RFxXgX3iPAY | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-rovdoh5n1gy|Hora Idealista #37 O segredo para criar um Movimento]] | yt:RovDoH5n1gY | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-sy1vomr7rho|Replay: O Fim do Conteúdo]] | yt:SY1vOmR7RHo | indexed_with_caveats
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-sokdizrrety|Hora Idealista #30: O principal erro que te impede de vender mais]] | yt:SokdIzRRETY | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-tdzniiseq1w|Cancelamento Estratégico: como transformar seus haters em vendas]] | yt:TdznIiSEq1w | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-uihu9izyydk|A verdade INDIGESTA sobre os CASSINOS ONLINE | Casas de Aposta]] | yt:UIhu9IZyYdk | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-unyl0cai4zk|TRÁFEGO PAGO VAI TE DEIXAR POBRE]] | yt:UnYl0cAi4zk | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-uv34olqfa-g|De qual lado você está?]] | yt:Uv34oLQfA_g | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-v-7kvmzfwum|Como se diferenciar e sair da bolha do seu nicho | Hora Idealista #50]] | yt:V-7KvMZFwUM | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-wb1tfewn7ki|Hora Idealista #38 Como se posicionar como líder]] | yt:Wb1Tfewn7kI | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-wqxd7vk3ehc|COMO VIRALIZAR EM 2024 (revelei meus bastidores!)]] | yt:Wqxd7vk3eHc | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-xage8xcw3ae|Líder de Movimento - O Herói do Cotidiano]] | yt:XAGe8XcW3AE | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-xdl2frro4ti|CUIDADO COM O QUE ESTÃO TE FAZENDO PENSAR 😳]] | yt:XdL2frrO4TI | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-xp7ekqzqpfo|INFLUÊNCIA E PERSUASÃO SOCIOLÓGICA]] | yt:Xp7EkQZqPfo | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-y2bqsvmej80|DAVI RIBAS: O segredo dos movimentos que constroem milhões em lucro - Papito Talks #061]] | yt:Y2BQSvMeJ80 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-y6lnfwff84g|Hora Idealista #9: Como postar Stories que criam comunidade e vendem]] | yt:Y6LNFwfF84g | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-zl4hgfebp0y|ETER SUMMIT – Dia 01 – Edição #001]] | yt:ZL4HgFebP0Y | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-zbs4ok6lnxc|RITUAIS PRA VENDER MAIS ❌😈]] | yt:Zbs4OK6lNXc | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-zj5mox5-mc4|DEUS NOS DEU A INTERNET 🙏🙏]] | yt:Zj5MOX5-MC4 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-zk5u0t2bcns|SEU CLIENTE NÃO TÁ NEM AÍ PRA VOCÊ PORQUE…]] | yt:Zk5u0t2BcNs | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-zmd5-zggt04|COMO VENDER PARA PESSOAS RICAS]] | yt:ZmD5_zggT04 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-zvz0zypzgrw|COMO CRIAR UM POSICIONAMENTO ÚNICO E AUTÊNTICO]] | yt:ZvZ0ZypzGRw | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-zxkcivzpqzk|É ASSIM QUE A APPLE E A IGREJA CATÓLICA FAZEM SEUS FIÉIS PASSAREM O CARTÃO: O MÉTODO DAS RELIGIÕES]] | yt:ZxkcivZPQZk | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt--claoeh8lgo|Hora Idealista #13: Como atingir os R$ 100mil de faturamento mensal com Criação de Movimento]] | yt:_ClAoeh8LGo | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt--kychv9dsbm|AQUEÇA O SEU LEAD DESSE JEITO PARA VENDER SEM ESFORÇO!]] | yt:_KyChV9dSbM | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt--iq-tr-vhne|APPLE DEIXOU DE VENDER CELULAR]] | yt:_iQ-TR-vhNE | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ae-ezrisdum|Atração de Clientes com Alta Recorrência]] | yt:aE-EZRiSDuM | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ahdmib3wiwo|Você fez pesquisa de público a vida inteira da forma errada…]] | yt:aHdMiB3wiwo | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ayzck963vg4|ETER Ao Vivo | 006]] | yt:ayZck963Vg4 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-b05xygmrubw|Hora Idealista #4: Como atrair os clientes certos? (Análise de Perfil)]] | yt:b05XygmRUbw | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-bouunxv4mjs|Não existe concorrência.]] | yt:bOUunXV4mjs | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-brbhbn8cll0|Hora Idealista #5: Como construir uma MARCA PESSOAL autêntica? E o que Diabos é AUTENTICIDADE?]] | yt:bRBHbN8cLl0 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-cap6jrixpty|FAMOSOS GOSTAM DOS HATERS POR ISSO]] | yt:caP6JrIxPTY | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-cgd91g1b8u4|A ESTRATÉGIA QUE DEU ERRADO]] | yt:cgd91g1b8U4 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-cq8uwjzdl1o|O ÚNICO VÍDEO QUE VOCÊ PRECISA VER HOJE]] | yt:cq8UwjzdL1o | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-dpdzbbfwnko|ARQUÉTIPOS PELA ÓTICA DO MARKETING IDEOLÓGICO | Aula Avançada]] | yt:dPdZBBFWnKo | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-dxn9lbuuzpu|COMO GANHAR UMA ELEIÇÃO]] | yt:dxn9lBuuzPU | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-el31doeoqrw|O MOTIVO DA SUA AUTOESTIMA BAIXA]] | yt:eL31DOEOQRw | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ebj8b-wyavg|A Crise na Cultura e a Personalidade dos Líderes]] | yt:ebJ8b_wyAvg | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-fjsfb31tagg|COMO GOVERNOS MANIPULAM O POVO]] | yt:fJSfB31TAgg | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-fltvasreqei|Será o fim do marketing digital? (Davi Ribas)]] | yt:fltvaSReQEI | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-goe5-jqrlta|Como iniciar um vídeo viral #empreendedorismo #marketingdigital #marketing]] | yt:gOE5-jqrLtA | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-gmey20iusoq|POR ISSO QUE VOCÊ NÃO VENDE]] | yt:gmey20iUsoQ | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-grlqibcxc9o|O ERRO que impede você de virar Referência | Hora Idealista #48]] | yt:grLqIbcXC9o | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-gs-auzbzzze|SERÁ MESMO QUE VOCÊ AMA O QUE FAZ?]] | yt:gs-AuzbZzZE | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-hk6gpnlgtsu|O SEGREDO DE TODO PERFIL DE SUCESSO]] | yt:hK6GPnLGTSU | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ij2eop4cnse|O Tecnofeudalismo e a Semiótica dos Algoritmos  - ETER Ao Vivo | 003]] | yt:iJ2eop4cnSE | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ivqkaa5hg90|VOCÊ É UM BIFE SEM TEMPERO (e eis aqui a solução)]] | yt:iVQkAA5HG90 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-kdc3qgrmvy8|Por isso que você não sabe criar conteúdo]] | yt:kDC3QGrmVy8 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-kcidm3mzzwg|TIKTOK ESTÁ MANIPULANDO NOSSO PAÍS 😳]] | yt:kcidm3mzZWg | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-kkhisohty98|A Teoria das Bolhas e uma introdução à Autoralidade - ETER Ao Vivo | 004]] | yt:kkHiSoHty98 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-kr6aygee5qe|COMO TER CLIENTES VITALÍCIOS]] | yt:kr6aYGee5qE | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-kswwxtmaaqk|O CONTEÚDO QUE NÃO TE ENTREGAM NO MASTERMIND DE 100K/ANO]] | yt:ksWWxtmAaQk | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-kxhzmrhcfmo|Você não quer ficar rico]] | yt:kxhZmRHCfmo | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ll086pjmxeq|Hora Idealista #35 Coragem de não agradar]] | yt:lL086pJMXEQ | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-lqshchik9us|ISSO TEM FEITO AS PESSOAS ENGORDAREM MAIS]] | yt:lqShchiK9us | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-m92wohocipw|MICRONARRATIVA É O QUE VAI TE FAZER SER O 1º NA CABEÇA DO SEU CLIENTE]] | yt:m92wOHOcIpw | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-mb-x5shc0wa|COMO ENCONTRAR SEU PROPÓSITO]] | yt:mb_x5SHC0WA | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-mlcvar2swqq|Qual crença é a mais marcante do seu movimento?]] | yt:mlcVAR2SwqQ | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-mwvbnda-fhi|O SEGREDO PARA ESCALAR SEU NEGÓCIO DIGITAL (Masterclass Secreta)]] | yt:mwVbNDa-FhI | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ocndzovsh6y|COMO NÃO TER CONCORRÊNCIA]] | yt:ocNdzovSh6Y | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-okvijod7ukc|OS PILARES DA DOUTRINAÇÃO DAS COMUNIDADES RELIGIOSAS - É ASSIM QUE TE FAZEM PAGAR O DÍZIMO TODO MÊS!]] | yt:okVIjOD7uKc | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-p0upsqttszy|VENDER PRODUTOS ESTÁ FALINDO EMPRESAS]] | yt:p0UPsQTtszY | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-pgx8-7p60xi|ETER Ao Vivo | 002 - As Vantagens Injustas do Brasil entre 2027 a 2034]] | yt:pGX8-7p60XI | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-pgg6wug-zc0|Atrair o público certo é uma tortura para o Idealista]] | yt:pgg6WUG_ZC0 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-phjbxil-dea|DE QUE LADO VOCÊ ESTÁ? 👀]] | yt:phjbXiL_deA | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-q98pbiqehdg|ROI não deve ser o foco principal em um lançamento…]] | yt:q98PbiQEhDg | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-qd0rdcd1owo|PERSUASÃO NÃO É SOBRE ORATÓRIA, É SOBRE RETÓRICA]] | yt:qd0RDcD1OWo | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-qn4qgbpv7fo|A ESTRATÉGIA DA NIKE E APPLE FOI REVELADA]] | yt:qn4QGbpV7Fo | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-rergs2cb03e|COMO ATRAIR SEGUIDORES QUE COMPRAM]] | yt:rergs2cb03E | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-rglyjjhxsdc|É por isso que você vende menos do que poderia 👀🔥]] | yt:rgLyJjhxSdc | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-s0lvg3kkybe|QUAL É O SISTEMA DE CRENÇAS DA SUA AUDIÊNCIA?]] | yt:s0lVG3kKybE | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-sa0ocayfvrw|Quer se posicionar melhor? Então este vídeo é pra você]] | yt:sA0ocayfVRw | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-snddp5xav1s|O SEGREDO DOS MEUS FUNIS]] | yt:snDdP5xav1s | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-uihoongdxeu|Hora Idealista #6: Pitch de vendas de alta conversão em 3 passos (O pitch de R$10M)]] | yt:uIhoonGdXEU | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-uchpaztvafi|Verdades que nenhum vendedor de curso quer te dizer porque tem medo de te perder.]] | yt:uchpAzTvaFI | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-uhkcy07ydmc|Vídeo proibido sobre magia e vendas ❌⚠️]] | yt:uhkCy07yDMc | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-v6llxpnrk5m|Hora Idealista #31: Análise de Comunicação - Último Lançamento do Thiago Finch]] | yt:v6LlxPNRK5M | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-vn1qlev8ybq|A verdade sombria da morte do Duolingo | Hora Idealista #51]] | yt:vN1qlEv8yBQ | indexed_with_caveats
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-vnheobxxvwa|ELE VENDEU SUA VIDA E PERDEU TUDO]] | yt:vnheobXXvwA | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-vybex4-sz2s|A Arte de Engajar Multidões - Davi Ribas]] | yt:vybEx4_sZ2s | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-w6rxi2nltvk|Como construir e monetizar sua Marca Autoral - ETER Ao Vivo | 005]] | yt:w6rXI2nLtVk | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-w9zculwtvsm|Ads Cast #24 - Davi Ribas (Criação de movimentos)]] | yt:w9ZcuLWTVSM | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-wnekebolumc|Qual caminho você escolheria?]] | yt:wNEkEbolumc | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-we8sigbi2fa|Hora Idealista #2: Os 4 níveis de Comunicação]] | yt:we8SIgbI2fA | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ws2kfrbww-c|MOVIMENTO PRA VENDER BAIXO TICKET]] | yt:ws2kFRBwW_c | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-wxf8gdly5oi|Como construir um posicionamento magnético]] | yt:wxF8gdly5OI | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-xabbczglecw|A 4ª Onda do Marketing Digital: Movimento!–Especialista: Davi Ribas]] | yt:xABBcZGLEcw | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-xriu20scmz4|MERCENÁRIOS NO BRASIL 😱⚠️]] | yt:xRiu20scMZ4 | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-yywfjmmfu8w|A verdade sobre a Dieta da Selva | Hora Idealista #47]] | yt:yYWfjmMFu8w | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ytzt8hsh9om|É ASSIM QUE O BOLSONARO VAI SER ELEITO DE NOVO!]] | yt:ytzt8hsh9OM | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-zhraetdeasw|QUEM ESTÁ BANCANDO SEU SONHO?]] | yt:zhRaetDEasw | indexed
+- [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-znnm-sjwsqk|A CAPITAL - EP 02 | Websérie - A Onda Invisível]] | yt:znnM_sJwsqk | indexed
+
+[[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/indice]] · [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/indice]]

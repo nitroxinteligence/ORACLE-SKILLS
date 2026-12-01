@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-ENUTy24arvc",
+  "video_id": "ENUTy24arvc",
+  "url": "https://www.youtube.com/watch?v=ENUTy24arvc",
+  "title": "Dúvidas dos Snappers: Como Usar Templates de E mails em um Lançamento",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 80,
+  "priority": 37,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160506",
+  "caption_files": [
+    "ENUTy24arvc.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:26Z",
+  "platform": "YouTube",
+  "caption_sha256": "533719136bbaff4330d0f0c9d646d5dc5f9d8b6f39acc2fd8d7b3ad5f3fd8763",
+  "transcript_word_count": 232,
+  "raw_path": "brutos/fontes/yt-enuty24arvc.md",
+  "treated_path": "tratados/fontes/yt-enuty24arvc.md",
+  "metadata_path": "brutos/metadados/yt-enuty24arvc.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

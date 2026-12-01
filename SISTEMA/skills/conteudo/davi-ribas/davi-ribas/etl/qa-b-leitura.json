@@ -1,0 +1,1623 @@
+{
+  "data": "2026-10-21",
+  "lote": "qa-b",
+  "notas": [
+    {
+      "arquivo": "posicionamento.md",
+      "qas": 10,
+      "palavras_respostas": 1046,
+      "palavras_arquivo": 1290,
+      "fontes": [
+        "yt:EPkIG3ZdD_Y",
+        "yt:V-7KvMZFwUM",
+        "yt:dPdZBBFWnKo",
+        "yt:grLqIbcXC9o",
+        "yt:mwVbNDa-FhI",
+        "yt:w6rXI2nLtVk"
+      ],
+      "citações": [
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 477
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 779
+        },
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 535
+        },
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 1363
+        },
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 1478
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1498
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 3037
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 832
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start_seconds": 2243
+        },
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 826
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1979
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 888
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 619
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 1001
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1424
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1558
+        },
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 1363
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1914
+        }
+      ]
+    },
+    {
+      "arquivo": "autoralidade-e-autenticidade.md",
+      "qas": 10,
+      "palavras_respostas": 1014,
+      "palavras_arquivo": 1260,
+      "fontes": [
+        "yt:dPdZBBFWnKo",
+        "yt:w6rXI2nLtVk"
+      ],
+      "citações": [
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 904
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1051
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1122
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 3129
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1498
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1773
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1249
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1305
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1185
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1710
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 649
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 981
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 829
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2058
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 832
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 3229
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2798
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 3037
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1429
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 3037
+        }
+      ]
+    },
+    {
+      "arquivo": "repertorio-e-criatividade.md",
+      "qas": 10,
+      "palavras_respostas": 1023,
+      "palavras_arquivo": 1282,
+      "fontes": [
+        "ig:DblW0D7Of7T",
+        "yt:1c8maLmeo_8",
+        "yt:V-7KvMZFwUM",
+        "yt:w6rXI2nLtVk"
+      ],
+      "citações": [
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1581
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1773
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1905
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2058
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2207
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2342
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2416
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2557
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2713
+        },
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 826
+        },
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 956
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1979
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2133
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 1162
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1773
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2278
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 3037
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2058
+        },
+        {
+          "source_id": "ig:DblW0D7Of7T",
+          "start_seconds": 0
+        }
+      ]
+    },
+    {
+      "arquivo": "arquetipos-e-personagem.md",
+      "qas": 10,
+      "palavras_respostas": 1013,
+      "palavras_arquivo": 1256,
+      "fontes": [
+        "yt:EPkIG3ZdD_Y",
+        "yt:dPdZBBFWnKo"
+      ],
+      "citações": [
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 105
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 308
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 373
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 434
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 509
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 619
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 680
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 734
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 779
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 832
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start_seconds": 2137
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start_seconds": 2243
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 1001
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 1061
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 1181
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 1244
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 888
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 1061
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start_seconds": 2188
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 888
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 937
+        }
+      ]
+    },
+    {
+      "arquivo": "narrativa-e-storytelling.md",
+      "qas": 10,
+      "palavras_respostas": 1045,
+      "palavras_arquivo": 1325,
+      "fontes": [
+        "ig:Dau-iQGuPEu",
+        "yt:1c8maLmeo_8",
+        "yt:EPkIG3ZdD_Y",
+        "yt:OLjtnHHt6nY",
+        "yt:V-7KvMZFwUM",
+        "yt:dPdZBBFWnKo",
+        "yt:grLqIbcXC9o",
+        "yt:m92wOHOcIpw",
+        "yt:vN1qlEv8yBQ"
+      ],
+      "citações": [
+        {
+          "source_id": "ig:Dau-iQGuPEu",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "ig:Dau-iQGuPEu",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start_seconds": 2243
+        },
+        {
+          "source_id": "ig:Dau-iQGuPEu",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 925
+        },
+        {
+          "source_id": "yt:m92wOHOcIpw",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 1506
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 1568
+        },
+        {
+          "source_id": "yt:vN1qlEv8yBQ",
+          "start_seconds": 228
+        },
+        {
+          "source_id": "yt:vN1qlEv8yBQ",
+          "start_seconds": 464
+        },
+        {
+          "source_id": "ig:Dau-iQGuPEu",
+          "start_seconds": 51
+        },
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 1478
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 414
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 511
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 308
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 2941
+        },
+        {
+          "source_id": "ig:Dau-iQGuPEu",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "ig:Dau-iQGuPEu",
+          "start_seconds": 51
+        }
+      ]
+    },
+    {
+      "arquivo": "atencao-e-viralizacao.md",
+      "qas": 10,
+      "palavras_respostas": 1025,
+      "palavras_arquivo": 1295,
+      "fontes": [
+        "ig:DWKP9RNjhn7",
+        "ig:DaApbqXOJ9t",
+        "yt:EPkIG3ZdD_Y",
+        "yt:Wqxd7vk3eHc",
+        "yt:mwVbNDa-FhI"
+      ],
+      "citações": [
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 2872
+        },
+        {
+          "source_id": "yt:Wqxd7vk3eHc",
+          "start_seconds": 1007
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start_seconds": 2074
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 2815
+        },
+        {
+          "source_id": "ig:DWKP9RNjhn7",
+          "start_seconds": 66
+        },
+        {
+          "source_id": "ig:DWKP9RNjhn7",
+          "start_seconds": 123
+        },
+        {
+          "source_id": "yt:Wqxd7vk3eHc",
+          "start_seconds": 753
+        },
+        {
+          "source_id": "yt:Wqxd7vk3eHc",
+          "start_seconds": 905
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1781
+        },
+        {
+          "source_id": "yt:Wqxd7vk3eHc",
+          "start_seconds": 1062
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start_seconds": 2188
+        },
+        {
+          "source_id": "yt:Wqxd7vk3eHc",
+          "start_seconds": 753
+        },
+        {
+          "source_id": "ig:DWKP9RNjhn7",
+          "start_seconds": 177
+        },
+        {
+          "source_id": "yt:Wqxd7vk3eHc",
+          "start_seconds": 1185
+        },
+        {
+          "source_id": "yt:Wqxd7vk3eHc",
+          "start_seconds": 1007
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 2872
+        },
+        {
+          "source_id": "ig:DWKP9RNjhn7",
+          "start_seconds": 177
+        },
+        {
+          "source_id": "ig:DaApbqXOJ9t",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "ig:DaApbqXOJ9t",
+          "start_seconds": 60
+        },
+        {
+          "source_id": "yt:Wqxd7vk3eHc",
+          "start_seconds": 1007
+        },
+        {
+          "source_id": "ig:DWKP9RNjhn7",
+          "start_seconds": 233
+        }
+      ]
+    },
+    {
+      "arquivo": "conteudo-de-captacao-e-conversao.md",
+      "qas": 10,
+      "palavras_respostas": 1018,
+      "palavras_arquivo": 1273,
+      "fontes": [
+        "yt:OLjtnHHt6nY",
+        "yt:Wqxd7vk3eHc",
+        "yt:grLqIbcXC9o",
+        "yt:mwVbNDa-FhI"
+      ],
+      "citações": [
+        {
+          "source_id": "yt:Wqxd7vk3eHc",
+          "start_seconds": 1062
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 2661
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 2876
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 2941
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 3030
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 1907
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 2008
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 1907
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 2128
+        },
+        {
+          "source_id": "yt:Wqxd7vk3eHc",
+          "start_seconds": 1062
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1047
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1116
+        },
+        {
+          "source_id": "yt:Wqxd7vk3eHc",
+          "start_seconds": 1128
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1349
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1677
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 3030
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 2824
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 2876
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1116
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1914
+        }
+      ]
+    },
+    {
+      "arquivo": "funil-cnp.md",
+      "qas": 10,
+      "palavras_respostas": 1031,
+      "palavras_arquivo": 1285,
+      "fontes": [
+        "ig:DbYKQJBuNiq",
+        "yt:EPkIG3ZdD_Y",
+        "yt:mwVbNDa-FhI"
+      ],
+      "citações": [
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1781
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1914
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1781
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start_seconds": 2074
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1845
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start_seconds": 2137
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1845
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1914
+        },
+        {
+          "source_id": "yt:EPkIG3ZdD_Y",
+          "start_seconds": 2137
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1781
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1845
+        },
+        {
+          "source_id": "ig:DbYKQJBuNiq",
+          "start_seconds": 105
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1845
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1914
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1914
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1975
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1845
+        },
+        {
+          "source_id": "ig:DbYKQJBuNiq",
+          "start_seconds": 105
+        }
+      ]
+    },
+    {
+      "arquivo": "funis-de-doutrinacao.md",
+      "qas": 10,
+      "palavras_respostas": 1036,
+      "palavras_arquivo": 1283,
+      "fontes": [
+        "yt:1c8maLmeo_8",
+        "yt:5qRyNBXPWFU",
+        "yt:OLjtnHHt6nY",
+        "yt:TdznIiSEq1w",
+        "yt:dPdZBBFWnKo",
+        "yt:grLqIbcXC9o",
+        "yt:mwVbNDa-FhI"
+      ],
+      "citações": [
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 1368
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 756
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 756
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 2070
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 1181
+        },
+        {
+          "source_id": "yt:TdznIiSEq1w",
+          "start_seconds": 519
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1781
+        },
+        {
+          "source_id": "yt:5qRyNBXPWFU",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:5qRyNBXPWFU",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 1368
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 1437
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1591
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1656
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1714
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1424
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1677
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start_seconds": 1914
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 1907
+        }
+      ]
+    },
+    {
+      "arquivo": "planejamento-editorial.md",
+      "qas": 10,
+      "palavras_respostas": 1018,
+      "palavras_arquivo": 1294,
+      "fontes": [
+        "ig:Dbltx00uq_j",
+        "yt:1c8maLmeo_8",
+        "yt:OLjtnHHt6nY",
+        "yt:Wqxd7vk3eHc",
+        "yt:grLqIbcXC9o",
+        "yt:w6rXI2nLtVk"
+      ],
+      "citações": [
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 1368
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 1437
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 797
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 860
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 925
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 1506
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 1568
+        },
+        {
+          "source_id": "ig:Dbltx00uq_j",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "ig:Dbltx00uq_j",
+          "start_seconds": 52
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 2661
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 2824
+        },
+        {
+          "source_id": "yt:Wqxd7vk3eHc",
+          "start_seconds": 1128
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 1162
+        },
+        {
+          "source_id": "ig:Dbltx00uq_j",
+          "start_seconds": 52
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1349
+        },
+        {
+          "source_id": "yt:OLjtnHHt6nY",
+          "start_seconds": 3109
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 134
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2278
+        },
+        {
+          "source_id": "yt:1c8maLmeo_8",
+          "start_seconds": 1437
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2278
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2342
+        }
+      ]
+    },
+    {
+      "arquivo": "comunicacao-e-retorica.md",
+      "qas": 10,
+      "palavras_respostas": 1013,
+      "palavras_arquivo": 1278,
+      "fontes": [
+        "ig:DaApbqXOJ9t",
+        "ig:DbYKQJBuNiq",
+        "yt:dPdZBBFWnKo",
+        "yt:grLqIbcXC9o",
+        "yt:qd0RDcD1OWo",
+        "yt:w6rXI2nLtVk"
+      ],
+      "citações": [
+        {
+          "source_id": "yt:qd0RDcD1OWo",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:qd0RDcD1OWo",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1558
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 336
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 414
+        },
+        {
+          "source_id": "ig:DbYKQJBuNiq",
+          "start_seconds": 52
+        },
+        {
+          "source_id": "ig:DbYKQJBuNiq",
+          "start_seconds": 105
+        },
+        {
+          "source_id": "ig:DbYKQJBuNiq",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:qd0RDcD1OWo",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start_seconds": 1001
+        },
+        {
+          "source_id": "ig:DaApbqXOJ9t",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "ig:DaApbqXOJ9t",
+          "start_seconds": 60
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1424
+        },
+        {
+          "source_id": "yt:grLqIbcXC9o",
+          "start_seconds": 1499
+        },
+        {
+          "source_id": "yt:qd0RDcD1OWo",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1249
+        }
+      ]
+    },
+    {
+      "arquivo": "marca-e-diferenciacao.md",
+      "qas": 10,
+      "palavras_respostas": 1029,
+      "palavras_arquivo": 1292,
+      "fontes": [
+        "ig:DaApbqXOJ9t",
+        "ig:DbYKQJBuNiq",
+        "yt:V-7KvMZFwUM",
+        "yt:kr6aYGee5qE",
+        "yt:ocNdzovSh6Y",
+        "yt:w6rXI2nLtVk"
+      ],
+      "citações": [
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 763
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 586
+        },
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 1010
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 466
+        },
+        {
+          "source_id": "yt:ocNdzovSh6Y",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 888
+        },
+        {
+          "source_id": "ig:DaApbqXOJ9t",
+          "start_seconds": 60
+        },
+        {
+          "source_id": "yt:kr6aYGee5qE",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1710
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 1773
+        },
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 591
+        },
+        {
+          "source_id": "yt:V-7KvMZFwUM",
+          "start_seconds": 651
+        },
+        {
+          "source_id": "ig:DaApbqXOJ9t",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "ig:DaApbqXOJ9t",
+          "start_seconds": 60
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 466
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 2557
+        },
+        {
+          "source_id": "ig:DbYKQJBuNiq",
+          "start_seconds": 0
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start_seconds": 586
+        },
+        {
+          "source_id": "ig:DaApbqXOJ9t",
+          "start_seconds": 60
+        }
+      ]
+    }
+  ],
+  "fontes_consultadas": {
+    "yt:dPdZBBFWnKo": {
+      "titulo": "ARQUÉTIPOS PELA ÓTICA DO MARKETING IDEOLÓGICO | Aula Avançada",
+      "url": "https://www.youtube.com/watch?v=dPdZBBFWnKo",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          1407
+        ]
+      ],
+      "limites": {
+        "reading_mode": {
+          "type": "entire_available_captions",
+          "selection_rule": "segment.start in [start,end)",
+          "windows_seconds": [
+            [
+              0,
+              1407.001
+            ]
+          ],
+          "segments_read": 603,
+          "available_segments": 603
+        }
+      },
+      "citada": true
+    },
+    "yt:w6rXI2nLtVk": {
+      "titulo": "Como construir e monetizar sua Marca Autoral - ETER Ao Vivo | 005",
+      "url": "https://www.youtube.com/watch?v=w6rXI2nLtVk",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          4,
+          1000
+        ],
+        [
+          904,
+          1921
+        ],
+        [
+          1905,
+          3396
+        ]
+      ],
+      "limites": {
+        "speaker_attribution": {
+          "principal": "Davi Ribas, atribuição pelo contexto da publicação e pela apresentação; não houve diarização nem conferência audiovisual.",
+          "other_voices": "Perguntas de participantes são enunciados da audiência. Referências a músicos, pensadores e profissionais são exemplos ou comentários apresentados por Davi.",
+          "examples": "Exemplos profissionais e clínicos servem à explicação do método; não são comprovação de resultados nem orientação clínica."
+        },
+        "caveats": [
+          "Fonte: work/davi/youtube_native/w6rXI2nLtVk.json, normalizada de legendas nativas do YouTube em JSON3. Revisão humana do áudio e do vídeo não realizada.",
+          "Leitura temática: 1.920 segundos de intervalos analíticos em vídeo de 3.396 segundos. Amostras curtas de navegação fora desses intervalos não são contadas como leitura analítica integral.",
+          "Os limites são janelas aproximadas; foram lidos os segmentos de legenda iniciados dentro delas. Trechos não listados não sustentam a síntese.",
+          "Legendas apresentam ruídos e nomes ou etimologias incertos. A síntese não valida etimologias, juízos estéticos ou alegações de ausência de concorrência.",
+          "Davi corrige a própria formulação sobre cópia por volta de 1343 segundos: a posição final admite semelhança e menor originalidade, sem definir uma cópia como autoral.",
+          "A autenticidade reaparece ao final como qualidade da identidade de expressão; a crítica anterior não equivale a rejeitá-la.",
+          "Relações entre coerência, diferenciação, memória e vendas são proposições do autor. Não foram medidas ou verificadas nesta leitura.",
+          "A quantidade de áreas do repertório é uma orientação situada desta aula, não um limite universal harmonizado com todas as outras fontes."
+        ],
+        "reading_mode": "thematic_native_caption_reading",
+        "reading_ranges_seconds": [
+          [
+            420,
+            885
+          ],
+          [
+            1040,
+            1385
+          ],
+          [
+            1460,
+            1870
+          ],
+          [
+            1930,
+            2150
+          ],
+          [
+            2350,
+            2460
+          ],
+          [
+            2810,
+            3180
+          ]
+        ]
+      },
+      "citada": true
+    },
+    "yt:mwVbNDa-FhI": {
+      "titulo": "O SEGREDO PARA ESCALAR SEU NEGÓCIO DIGITAL (Masterclass Secreta)",
+      "url": "https://www.youtube.com/watch?v=mwVbNDa-FhI",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          671,
+          831
+        ],
+        [
+          1450,
+          2065
+        ],
+        [
+          2815,
+          2962
+        ]
+      ],
+      "limites": {
+        "reading_mode": {
+          "type": "thematic_segments",
+          "selection_rule": "segment.start in [start,end)",
+          "windows_seconds": [
+            [
+              530,
+              830
+            ],
+            [
+              1400,
+              2160
+            ],
+            [
+              2500,
+              2690
+            ],
+            [
+              2770,
+              2910
+            ]
+          ],
+          "segments_read": 580,
+          "available_segments": 2038
+        }
+      },
+      "citada": true
+    },
+    "yt:EPkIG3ZdD_Y": {
+      "titulo": "Ele Gerou Mais De R$50 Milhões Com O Marketing Ideológico | Davi Ribas - Kiwicast #200",
+      "url": "https://www.youtube.com/watch?v=EPkIG3ZdD_Y",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          2074,
+          2476
+        ]
+      ],
+      "limites": {
+        "speaker_attribution": "Sem diarização. Perguntas dirigidas a Davi e respostas subsequentes permitem atribuição contextual; elogios e reformulações dos hosts não foram incorporados como fala dele.",
+        "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio",
+        "reading_ranges_seconds": [
+          [
+            445,
+            1020
+          ],
+          [
+            2055,
+            2210
+          ]
+        ]
+      },
+      "citada": true
+    },
+    "yt:V-7KvMZFwUM": {
+      "titulo": "Como se diferenciar e sair da bolha do seu nicho | Hora Idealista #50",
+      "url": "https://www.youtube.com/watch?v=V-7KvMZFwUM",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          2,
+          1026
+        ],
+        [
+          1010,
+          1140
+        ],
+        [
+          1302,
+          2278
+        ]
+      ],
+      "limites": {},
+      "citada": true
+    },
+    "yt:grLqIbcXC9o": {
+      "titulo": "O ERRO que impede você de virar Referência | Hora Idealista #48",
+      "url": "https://www.youtube.com/watch?v=grLqIbcXC9o",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          271,
+          1700
+        ],
+        [
+          1677,
+          1766
+        ]
+      ],
+      "limites": {},
+      "citada": true
+    },
+    "yt:1c8maLmeo_8": {
+      "titulo": "Hora Idealista #39: Como ter conteúdo infinito",
+      "url": "https://www.youtube.com/watch?v=1c8maLmeo_8",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          400,
+          1726
+        ]
+      ],
+      "limites": {},
+      "citada": true
+    },
+    "yt:OLjtnHHt6nY": {
+      "titulo": "Hora Idealista #11: A forma mais simples (e poderosa) de produzir conteúdo",
+      "url": "https://www.youtube.com/watch?v=OLjtnHHt6nY",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          1907,
+          2226
+        ],
+        [
+          2661,
+          3202
+        ]
+      ],
+      "limites": {},
+      "citada": true
+    },
+    "yt:Wqxd7vk3eHc": {
+      "titulo": "COMO VIRALIZAR EM 2024 (revelei meus bastidores!)",
+      "url": "https://www.youtube.com/watch?v=Wqxd7vk3eHc",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          753,
+          1358
+        ]
+      ],
+      "limites": {
+        "reading_mode": {
+          "type": "entire_available_captions",
+          "selection_rule": "segment.start in [start,end)",
+          "windows_seconds": [
+            [
+              0,
+              1358.001
+            ]
+          ],
+          "segments_read": 615,
+          "available_segments": 615
+        }
+      },
+      "citada": true
+    },
+    "yt:vN1qlEv8yBQ": {
+      "titulo": "A verdade sombria da morte do Duolingo | Hora Idealista #51",
+      "url": "https://www.youtube.com/watch?v=vN1qlEv8yBQ",
+      "metodo": "local_mlx_whisper_small",
+      "search_status": "indexed_with_caveats",
+      "intervalos_textuais_segundos": [
+        [
+          228,
+          722
+        ]
+      ],
+      "limites": {},
+      "citada": true
+    },
+    "yt:m92wOHOcIpw": {
+      "titulo": "MICRONARRATIVA É O QUE VAI TE FAZER SER O 1º NA CABEÇA DO SEU CLIENTE",
+      "url": "https://www.youtube.com/watch?v=m92wOHOcIpw",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          48
+        ]
+      ],
+      "limites": {},
+      "citada": true
+    },
+    "yt:qd0RDcD1OWo": {
+      "titulo": "PERSUASÃO NÃO É SOBRE ORATÓRIA, É SOBRE RETÓRICA",
+      "url": "https://www.youtube.com/watch?v=qd0RDcD1OWo",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          58
+        ]
+      ],
+      "limites": {},
+      "citada": true
+    },
+    "yt:5qRyNBXPWFU": {
+      "titulo": "É NESTA ETAPA QUE OS LANÇAMENTOS DÃO ERRADO",
+      "url": "https://www.youtube.com/watch?v=5qRyNBXPWFU",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          60
+        ]
+      ],
+      "limites": {},
+      "citada": true
+    },
+    "yt:ocNdzovSh6Y": {
+      "titulo": "COMO NÃO TER CONCORRÊNCIA",
+      "url": "https://www.youtube.com/watch?v=ocNdzovSh6Y",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          55
+        ]
+      ],
+      "limites": {},
+      "citada": true
+    },
+    "yt:kr6aYGee5qE": {
+      "titulo": "COMO TER CLIENTES VITALÍCIOS",
+      "url": "https://www.youtube.com/watch?v=kr6aYGee5qE",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          55
+        ]
+      ],
+      "limites": {},
+      "citada": true
+    },
+    "yt:TdznIiSEq1w": {
+      "titulo": "Cancelamento Estratégico: como transformar seus haters em vendas",
+      "url": "https://www.youtube.com/watch?v=TdznIiSEq1w",
+      "metodo": "native_youtube_captions_json3",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          263
+        ],
+        [
+          460,
+          650
+        ]
+      ],
+      "limites": {
+        "reading_mode": {
+          "type": "entire_available_captions",
+          "selection_rule": "segment.start in [start,end)",
+          "windows_seconds": [
+            [
+              0,
+              792.001
+            ]
+          ],
+          "segments_read": 345,
+          "available_segments": 345
+        }
+      },
+      "citada": true
+    },
+    "ig:Dau-iQGuPEu": {
+      "titulo": "O segredo para construir uma narrativa que vende, é sair do lugar de protagonista.",
+      "url": "https://www.instagram.com/soudaviribas/reel/Dau-iQGuPEu/",
+      "metodo": "local_mlx_whisper_small",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          119.4
+        ]
+      ],
+      "limites": {
+        "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; filme e herói são analogias.",
+        "transcription_caveats": [
+          "Universalidade da estrutura e promessa de crescimento não foram verificadas."
+        ],
+        "status": "usable_with_caveats"
+      },
+      "citada": true
+    },
+    "ig:DaApbqXOJ9t": {
+      "titulo": "Conflito, contraste e contradição. Quer participar de um encontro foda de empreendedores criativos o",
+      "url": "https://www.instagram.com/soudaviribas/reel/DaApbqXOJ9t/",
+      "metodo": "local_mlx_whisper_small",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          137.4
+        ]
+      ],
+      "limites": {
+        "speaker_attribution": "Voz principal atribuída provisoriamente a Davi; consultoria é exemplo hipotético.",
+        "transcription_caveats": [
+          "Fórmula de fazer o contrário é proposição do autor, sem teste apresentado."
+        ],
+        "status": "usable_with_caveats"
+      },
+      "citada": true
+    },
+    "ig:DbYKQJBuNiq": {
+      "titulo": "Quanto mais autoral seu vocabulário, menos comparado você será.",
+      "url": "https://www.instagram.com/soudaviribas/reel/DbYKQJBuNiq/",
+      "metodo": "local_mlx_whisper_small",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          163.4
+        ]
+      ],
+      "limites": {
+        "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+        "transcription_caveats": [
+          "ASR local sem revisão humana.",
+          "Nomes de linguistas estão imprecisos no ASR."
+        ],
+        "reading_mode": "texto_ASR_disponivel_lido_integralmente"
+      },
+      "citada": true
+    },
+    "ig:DWKP9RNjhn7": {
+      "titulo": "Seu conteúdo não fura a bolha, porque não gera dissonância cognitiva, e por isso, não importa o quan",
+      "url": "https://www.instagram.com/soudaviribas/reel/DWKP9RNjhn7/",
+      "metodo": "local_mlx_whisper_small",
+      "search_status": "indexed_with_caveats",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          245
+        ]
+      ],
+      "limites": {
+        "speaker_attribution": "Fala principal provavelmente de Davi; exemplos encenados não são recomendações factuais sobre os setores.",
+        "transcription_caveats": "ASR deforma termo e autor citado; sufixo repetitivo de 'o que é' após CTA foi desconsiderado."
+      },
+      "citada": true
+    },
+    "ig:DblW0D7Of7T": {
+      "titulo": "Use essa ferramenta para ter ideias melhores de conteúdo. Quer participar de uma reunião fechada sob",
+      "url": "https://www.instagram.com/soudaviribas/reel/DblW0D7Of7T/",
+      "metodo": "local_mlx_whisper_small",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          174.68
+        ]
+      ],
+      "limites": {
+        "speaker_attribution": "Fala principal provavelmente de Davi pelo contexto; sem diarização ou autenticação audiovisual.",
+        "transcription_caveats": "ASR deforma palavras e nomes; o desenho visual do framework não foi inspecionado."
+      },
+      "citada": true
+    },
+    "ig:Dbltx00uq_j": {
+      "titulo": "Qualquer coisa pode ser um conteúdo que atrai as pessoas certas, basta usar a estrutura certa. Quer ",
+      "url": "https://www.instagram.com/soudaviribas/reel/Dbltx00uq_j/",
+      "metodo": "local_mlx_whisper_small",
+      "search_status": "indexed",
+      "intervalos_textuais_segundos": [
+        [
+          0,
+          169.9
+        ]
+      ],
+      "limites": {
+        "speaker_attribution": "Perfil de Davi Ribas; voz não verificada, sem diarização.",
+        "transcription_caveats": [
+          "ASR local sem revisão humana.",
+          "Nomes de ferramentas aparecem foneticamente deformados."
+        ],
+        "reading_mode": "texto_ASR_disponivel_lido_integralmente"
+      },
+      "citada": true
+    }
+  },
+  "limites_gerais": [
+    "Leitura textual de chunks recuperáveis do SQLite somente leitura e metadados das fontes, sem revisão de áudio ou vídeo.",
+    "Nenhuma fonte search_status quarantined/no_text foi citada.",
+    "Fontes não diarizadas: podcasts e análises podem conter interlocutores, citações ou material reproduzido. Atribuição é contextual, não identificação vocal.",
+    "Intervalos abaixo são janelas de texto consultadas; não significam leitura audiovisual nem integral de todos os vídeos. Há sobreposição entre chunks.",
+    "Não foram acessados materiais pagos mencionados nas aulas, páginas externas ou estudos acadêmicos citados oralmente. Casos e resultados permanecem relatos do expositor.",
+    "O tempo de cada citação foi conferido dentro da duração da fonte e próximo ao chunk textual correspondente. Links YouTube mantêm case do ID; nomes locais obedecem normalização pedida.",
+    "Ensino identifica formulações da fonte; síntese organiza implicações; aplicação indica uso proposto, sem atribuí-lo como exercício oficial quando não documentado."
+  ],
+  "validacao": {
+    "notas": 12,
+    "qas_total": 120,
+    "qas_por_nota": 10,
+    "palavras_respostas_total": 12311,
+    "palavras_respostas_minimo": 1013,
+    "palavras_respostas_maximo": 1046,
+    "fontes_citadas": 22,
+    "links_tematicos": "Caminhos completos SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A; basenames conferidos contra os 12 arquivos.",
+    "citacoes": "Todas as respostas têm referência local e link externo. Tempos conferidos dentro da duração e contra chunk próximo (tolerância de início 2s para arredondamento).",
+    "atribuicao": "Casos, percentuais e resultados distinguidos de hipóteses; fontes não diarizadas sinalizadas; analogias não tratadas como comprovação.",
+    "caractere_u2014": 0,
+    "erros_detectados": []
+  }
+}

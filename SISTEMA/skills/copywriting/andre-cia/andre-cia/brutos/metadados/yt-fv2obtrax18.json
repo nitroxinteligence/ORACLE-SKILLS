@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-FV2oBTrAX18",
+  "video_id": "FV2oBTrAX18",
+  "url": "https://www.youtube.com/watch?v=FV2oBTrAX18",
+  "title": "Copywriting Sem Segredos",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 310,
+  "priority": 55,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160422",
+  "caption_files": [
+    "FV2oBTrAX18.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:43Z",
+  "platform": "YouTube",
+  "caption_sha256": "a2c2d0a4e4fba5b87cb41b1af336d6f8b9b4cef0e4a254fd9ea50bd5974c5014",
+  "transcript_word_count": 836,
+  "raw_path": "brutos/fontes/yt-fv2obtrax18.md",
+  "treated_path": "tratados/fontes/yt-fv2obtrax18.md",
+  "metadata_path": "brutos/metadados/yt-fv2obtrax18.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

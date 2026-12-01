@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-a0f52b02f1177cc46577
+name: proposal-pricing
 description: "Produzir proposta/SOW com opções, escopo e próximos passos. Use em Vendas / Fechamento."
 metadata:
   departamento: vendas
   especialista: neil-rackham
   skill-id: VEN-FEC-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # proposal-pricing
 
 ## Especialista e contexto

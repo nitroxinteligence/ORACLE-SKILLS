@@ -1,0 +1,19 @@
+{
+  "source_id": "yt-JoF8tzAitfA",
+  "video_id": "JoF8tzAitfA",
+  "url": "https://www.youtube.com/watch?v=JoF8tzAitfA",
+  "title": "Como transformar leads em compradores com André Cia | Jornada Hotmart MASTERS",
+  "channel": "Hotmart",
+  "channel_id": "UCtHpJ-e56w6ATVUeoEBJWDg",
+  "duration_seconds": 840,
+  "priority": 12,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20200930",
+  "caption_files": [
+    "JoF8tzAitfA.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:00Z"
+}

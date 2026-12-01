@@ -1,0 +1,12 @@
+{
+  "skill_id": "local-skill-aa4ce205-6fa3-42b4-a0c8-e24678d1ca0c",
+  "revision": 4,
+  "state": "installed",
+  "enabled": true,
+  "semantic_study_complete": true,
+  "scripts_created": 0,
+  "videos_created": 0,
+  "canonical_path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos",
+  "pack_path": "~/OpenBot/Agents/agent-d533e99f-aa4f-4b1a-a8c8-34207345bb80/skill-packages/revisao-4-estudo-concluido",
+  "evidence": "openbot.revise_skill retornou version4; openbot.install_local_skill retornou installedVersion4,availableVersion4,stateinstalled,enabledtrue"
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-02/complementos/1cdw14M3WMztKtNnPOme1bBK942WrsM2goufalvJ-zD0.pdf",
+    "extracted": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-02/complementos/1cdw14M3WMztKtNnPOme1bBK942WrsM2goufalvJ-zD0-pdf-extraido.txt",
+    "semantic_reading": "pendente"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/10EMiAWiblCtzf989OcF8OnJOPwy0UFRAj7Kx5AqWR24.pdf",
+    "extracted": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/10EMiAWiblCtzf989OcF8OnJOPwy0UFRAj7Kx5AqWR24-pdf-extraido.txt",
+    "semantic_reading": "pendente"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1nOYA8CKfoYOZO26kbim8DU48BvB2gmd2Le-mfVmGqPU.pdf",
+    "extracted": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1nOYA8CKfoYOZO26kbim8DU48BvB2gmd2Le-mfVmGqPU-pdf-extraido.txt",
+    "semantic_reading": "pendente"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/complementos/1L3Ls3pFB06oiN8PWURQBtnjiLrAR0XQcJdGM6WzdcZw.pdf",
+    "extracted": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/complementos/1L3Ls3pFB06oiN8PWURQBtnjiLrAR0XQcJdGM6WzdcZw-pdf-extraido.txt",
+    "semantic_reading": "pendente"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/complementos/1lWpTwtcSbC2_ItHOokxqF72RUQQSq55ml-0IdaCEAuo.pdf",
+    "extracted": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/complementos/1lWpTwtcSbC2_ItHOokxqF72RUQQSq55ml-0IdaCEAuo-pdf-extraido.txt",
+    "semantic_reading": "pendente"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-01/complementos/1gZAp1nDWxS_2Cs6jueYL4OemXi9fz-lu_uNoQC57QXw.xlsx",
+    "extracted": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-01/complementos/1gZAp1nDWxS_2Cs6jueYL4OemXi9fz-lu_uNoQC57QXw-extraido.json",
+    "sheets": 6,
+    "rows": 5978,
+    "semantic_reading": "pendente"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1IwHyiZYzyaLaO85kB8NyoE2KSxc1w5UIIwC5syjVtPQ.xlsx",
+    "extracted": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1IwHyiZYzyaLaO85kB8NyoE2KSxc1w5UIIwC5syjVtPQ-extraido.json",
+    "sheets": 6,
+    "rows": 5943,
+    "semantic_reading": "pendente"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1cyKbcl49_FiemPBqHbVCXSq7tGO5pZ7Eyg0TTxRKimU.xlsx",
+    "extracted": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1cyKbcl49_FiemPBqHbVCXSq7tGO5pZ7Eyg0TTxRKimU-extraido.json",
+    "sheets": 6,
+    "rows": 5933,
+    "semantic_reading": "pendente"
+  }
+]

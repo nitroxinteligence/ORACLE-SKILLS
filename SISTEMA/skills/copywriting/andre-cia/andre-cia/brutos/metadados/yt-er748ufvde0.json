@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-Er748UFvdE0",
+  "video_id": "Er748UFvdE0",
+  "url": "https://www.youtube.com/watch?v=Er748UFvdE0",
+  "title": "Derrapadas de Copywriting-3   Vídeos Estilo \"Ajuda Eu\"",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 175,
+  "priority": 53,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160425",
+  "caption_files": [
+    "Er748UFvdE0.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:41Z",
+  "platform": "YouTube",
+  "caption_sha256": "ae831bb0a71c1f5a22e7faef777ec59de28927597ae5d1173fe7ca0b294dc560",
+  "transcript_word_count": 493,
+  "raw_path": "brutos/fontes/yt-er748ufvde0.md",
+  "treated_path": "tratados/fontes/yt-er748ufvde0.md",
+  "metadata_path": "brutos/metadados/yt-er748ufvde0.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

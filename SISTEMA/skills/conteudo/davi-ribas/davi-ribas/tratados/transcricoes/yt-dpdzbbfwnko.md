@@ -1,0 +1,646 @@
+---
+id: "dr-tratados-transcricoes-yt-dpdzbbfwnko"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/dPdZBBFWnKo.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=dPdZBBFWnKo"
+source_path: "brutos/davi/youtube_native/dPdZBBFWnKo.json"
+captured_at: "2026-10-21T18:59:32-03:00"
+sha256: "28ecd8405fe15f953178dd1d460e4b3724cbade9044567a24aa8be5f990d07ba"
+trust_status: "unreviewed"
+source_id: "yt:dPdZBBFWnKo"
+source_date: "2024-01-31"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 1407
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# ARQUÉTIPOS PELA ÓTICA DO MARKETING IDEOLÓGICO | Aula Avançada
+
+Fonte: [ARQUÉTIPOS PELA ÓTICA DO MARKETING IDEOLÓGICO | Aula Avançada](https://www.youtube.com/watch?v=dPdZBBFWnKo). Publicação: 2024-01-31. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/dPdZBBFWnKo.json`)
+
+Notas de revisão textual: `{"reading_mode": {"type": "entire_available_captions", "selection_rule": "segment.start in [start,end)", "windows_seconds": [[0, 1407.001]], "segments_read": 603, "available_segments": 603}}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/arquetipos-e-personagem|Arquétipos e personagem]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/posicionamento|Posicionamento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.20** arquétipo você já deve ter ouvido falar
+- **00:02.36** desse tema tá famosinho na internet tem
+- **00:04.76** um monte de gente
+- **00:05.96** falando sobre esse negócio de verdade
+- **00:08.28** mesmo eu achei que quando a internet
+- **00:10.56** quando o digital começasse a falar de
+- **00:12.40** arquétipos ele ia de fato trazer
+- **00:14.12** consciência pras pessoas e mostrar o
+- **00:16.36** poder dessa ferramenta Mas o que
+- **00:18.04** aconteceu é que na verdade é um monte de
+- **00:19.68** gente fingindo foto de personagem
+- **00:22.44** fetichista achando que não para vender R
+- **00:25.24** ticket e vender caro eu tenho que ser
+- **00:27.88** mago é governante eu não sei o que e meu
+- **00:30.88** irmão não entendem de fato O que que
+- **00:32.40** significa esse raio desse assunto então
+- **00:34.32** vamos lá nesse vídeo aqui nessa aula se
+- **00:37.44** eu tô com iPad Zinho você sabe que é
+- **00:39.20** porque vai ser uma aula de fato e vão
+- **00:41.20** aparecer coisas na tela aqui para te
+- **00:43.24** desenhar de maneira mais clara Que raio
+- **00:46.12** de negócio de arquétipo é isso E como é
+- **00:47.68** que você pode usar isso de fato para
+- **00:49.68** melhorar o seu posicionamento para
+- **00:51.36** construir uma marca mais forte para
+- **00:52.84** construir de fato um movimento uma
+- **00:54.76** comunidade engajada de fiéis e
+- **00:57.28** evangelizadores da sua marca que te
+- **00:59.44** fazem aumentar teu faturamento escalar
+- **01:02.24** seu negócio atrair os clientes certos e
+- **01:05.08** dominar o seu mercado que é de fato o
+- **01:07.56** que você quer então sem mais delongas
+- **01:10.08** que eu não tô aqui para te enrolar né Já
+- **01:12.36** eu sou Davi Ribas Então você sabe quem
+- **01:13.84** eu sou você não sabe quem eu sou vai lá
+- **01:15.08** no meu Instagram que você descobre vamos
+- **01:16.60** lá vamos vamos prático aqui que eu tô de
+- **01:18.68** verdade um pouco puto com o que estão
+- **01:20.68** fazendo com esse assunto aqui na
+- **01:22.24** internet e decid trazer um pouco de
+- **01:24.88** conteúdo profundo e prático sobre isso
+- **01:27.36** aqui então para entender esse conceito
+- **01:29.24** de arqué tipo vamos entender um negócio
+- **01:31.16** simples aqui imagina que a mente do seu
+- **01:33.56** cliente e que a sua mente também a mente
+- **01:35.64** de todo mundo ela é como se fosse um
+- **01:38.20** computador beleza el é como se fosse um
+- **01:40.52** computador né Vamos desenhar aqui um
+- **01:43.16** notebook Zinho bem feio porque eu sou
+- **01:45.20** marketer eu não sou desenhista mas para
+- **01:46.92** você entender tá isso aqui é um
+- **01:48.68** computador um computador que que ele tem
+- **01:51.00** um computador ele tem uma coisinha
+- **01:53.08** chamada hardware que que é o hardware o
+- **01:56.12** hardware ele é a parte de fora ele é a
+- **01:59.84** casca ele é o órgão ele é a pele ele é o
+- **02:04.08** corpo ele é os olhos ele é a testa é o
+- **02:06.60** que a pessoa vê de fora e o que é
+- **02:08.40** material Beleza então hardware É a coisa
+- **02:11.92** material É a coisa material a gente vai
+- **02:14.36** chamar ela de hardware Beleza ela é o
+- **02:16.84** hardware do computador você tem aqui o
+- **02:18.28** iPad isso aqui é o hardware dele né Ou
+- **02:20.88** seja a casca de Fora a tela o ferro isso
+- **02:24.68** é você é o teu corpo teu corpo físico só
+- **02:28.12** que dentro do teu corpo físico ou seja o
+- **02:30.48** teu corpo físico ele armazena um negócio
+- **02:32.48** chamado mente né o cérebro a mente né e
+- **02:35.76** a Mente Consciente a consciência Então
+- **02:38.56** imagina que a consciência ela é como se
+- **02:40.60** fosse né essa letra de médico
+- **02:42.40** maravilhosa aqui mas que a consciência
+- **02:44.44** ela é como se fosse o software né o
+- **02:47.32** software então o que que é a consciência
+- **02:49.96** é o sistema operacional É como esse
+- **02:53.20** sujeito que é você que tá dentro desse
+- **02:55.72** hardware age no mundo percebe as coisas
+- **02:59.12** vê elas acontecendo tudo que você
+- **03:01.64** percebe acontece conforme essa
+- **03:04.68** consciência conforme isso que move você
+- **03:07.80** né o seu neocórtex o que te diferencia
+- **03:11.08** dos animais só que eu vou te perguntar
+- **03:13.08** um negócio que vai te intrigar um pouco
+- **03:14.80** o que que move essa consciência que que
+- **03:16.64** faz a tua consciência de fato agir que
+- **03:19.12** que te faz a tua consciência de fato
+- **03:21.08** Existir existe uma coisa por trás da
+- **03:23.16** consciência sabe aquelas letrinhas
+- **03:25.44** verdes que existem por trás do
+- **03:27.20** computador Ou seja a programação por
+- **03:29.88** trás do sistema operacional se o sistema
+- **03:32.88** operacional né Ele é a programação
+- **03:36.12** consciente da coisa É como funciona o
+- **03:38.32** computador Cadê os códigos por trás de
+- **03:41.24** como funciona o computador então os
+- **03:43.20** códigos internos do computador eles são
+- **03:46.16** chamados então de inconsciente e existe
+- **03:48.56** uma camada do inconsciente uma camada do
+- **03:51.52** inconsciente que é uma camada que é
+- **03:54.44** compartilhada Entre todos os
+- **03:56.76** computadores Então imagina que existe
+- **03:58.84** uma camada com compartilhada Entre todos
+- **04:00.84** os computadores do mundo que a gente
+- **04:02.52** chama aqui de inconsciente coletivo o
+- **04:06.00** inconsciente coletivo então ele é um
+- **04:08.80** padrão de código
+- **04:11.16** comportamental que é comum a todos os
+- **04:13.96** sistemas operacionais de todos os
+- **04:15.80** computadores que são as pessoas deu para
+- **04:18.24** sacar deu né ficou bem didático beleza
+- **04:20.76** Davi que que eu tenho que entender então
+- **04:22.88** sobre esse Rai desse inconsciente
+- **04:24.76** coletivo basicamente o seguinte dentro
+- **04:27.40** do inconsciente coletivo né o como cente
+- **04:29.96** colletivo ele é dividido ele é dividido
+- **04:32.92** em quatro visões principais na minha
+- **04:36.16** visão mais holística da coisa o
+- **04:38.28** inconsciente coletivo ele tem quatro
+- **04:39.88** coisas dentro ele tem arquétipos
+- **04:43.08** símbolos signos e ciclos Davi Como assim
+- **04:47.48** arquétipo símbolo signo ciclo é touro é
+- **04:49.64** leão é áries não o que são arquétipos
+- **04:52.84** arquétipos são os modelos primordiais de
+- **04:56.40** personalidade de personalidade enquanto
+- **04:59.00** os signos são os modelos primordiais de
+- **05:02.20** linguagem enquanto os símbolos são os
+- **05:05.08** modelos primordiais de significado e os
+- **05:08.24** ciclos são os modelos primordiais
+- **05:10.48** naturais né então tipo fases da luva
+- **05:13.44** estações da natureza por aí vai coisas
+- **05:16.48** que mexem com você e você não percebe
+- **05:18.88** essas coisas estão dentro do
+- **05:20.56** inconsciente coletivo então basicamente
+- **05:22.52** o inconsciente coletivo essa mente né
+- **05:26.68** compartilhada entre todas as pessoas é
+- **05:29.56** essa programação que é do humano e que é
+- **05:32.04** hereditária do humano então mesmo ao
+- **05:34.48** longo do tempo a civilização tendo
+- **05:36.28** evoluído e nós nos tornando pessoas
+- **05:39.52** diferentes ao longo do tempo com
+- **05:41.72** personalidades diferentes com buscas com
+- **05:43.76** sonhos diferentes lá no fundo do que a
+- **05:46.40** gente chama de inconsciente coletivo
+- **05:48.32** existe né Essa primordial então se eu te
+- **05:52.52** falo por exemplo amor você entende o
+- **05:54.44** conceito de amor sem eu precisar te
+- **05:56.00** explicar se eu falo por exemplo perdão
+- **05:58.16** você entende o conceito perdão se eu
+- **06:00.00** falar mãe se eu falar sábio se eu falar
+- **06:02.52** herói Hum isso conta uma história na sua
+- **06:05.32** cabeça sem eu precisar necessariamente
+- **06:07.44** né dá uma coisa muito detalhada sobre
+- **06:10.24** isso então a gente entende que isso a
+- **06:12.60** gente chama de arquétipo né Isso é o que
+- **06:14.36** é o arquétipo para ser prático com você
+- **06:16.04** então o arquétipo o arquétipo ele é um
+- **06:19.40** modelo
+- **06:20.68** primordial de personalidade são
+- **06:23.80** personagen que dentro do teu
+- **06:26.68** inconsciente existem não é são
+- **06:30.44** personagen que já tão presentes aí e eu
+- **06:34.48** gosto de dividir esses personagen em
+- **06:37.48** quatro grupos né quatro grupos o grupo
+- **06:41.08** da
+- **06:41.88** água vamos lá o grupo da água o grupo da
+- **06:44.96** terra o grupo do ar e o grupo do fogo e
+- **06:48.24** junto com isso o grupo do ar a gente vai
+- **06:50.12** chamar de liberdade o grupo da terra a
+- **06:52.44** gente vai chamar de ordem o grupo da
+- **06:54.48** água a gente vai chamar de social e o
+- **06:57.80** grupo do fogo a gente vai chamar de ego
+- **07:00.16** que que são isso Davi são as buscas
+- **07:02.00** inconscientes que que eu tô te falando
+- **07:03.76** tudo isso para te explicar Que [ __ ] é
+- **07:05.20** arquétipo antes de te ensinar como usar
+- **07:06.72** isso para marketing né você entender que
+- **07:08.96** de fato é um negócio de nada adianta eu
+- **07:11.16** vir aqui e querer te dizer usa isso para
+- **07:13.56** Marketing não vai funcionar Então
+- **07:15.72** imagina que são os quatro elementos da
+- **07:17.68** natureza como né coisas meio
+- **07:19.84** temperamentais e que cada um deles tem
+- **07:22.64** uma busca inconsciente então existem
+- **07:24.20** três
+- **07:25.68** personagen que dentro do teu
+- **07:27.60** inconsciente buscam pela Liberdade três
+- **07:30.68** que buscam pela socialização três que
+- **07:32.60** buscam pela ordem três que buscam pelo
+- **07:34.20** ego você di assim como assim
+- **07:40.57** [Música]
+- **07:58.32** personagenszueira essa aqui né você tem
+- **08:01.04** dentro do grupo da da da Liberdade né
+- **08:03.12** dentro do grupo da Liberdade que é o
+- **08:04.52** grupo que busca por libertar a si aos
+- **08:06.32** outros você tem um fragmento Zinho que a
+- **08:08.40** gente chama de Rebelde você tem um outro
+- **08:10.04** fragmento que a gente chama de bobo e
+- **08:11.84** você tem um outro fragmento que a gente
+- **08:13.32** chama de
+- **08:14.28** explorador dentro do grupo do fogo que é
+- **08:16.80** o grupo da satisfação do Ego né a gente
+- **08:19.76** tem outros três fragmento inhos dessa
+- **08:22.08** Persona tem um fragmento Zinho que a
+- **08:23.64** gente chama de herói tem o fragmento
+- **08:24.96** Zinho que a gente chama de mago e tem o
+- **08:26.92** fragmento Zinho que a gente chama de né
+- **08:28.52** de cri
+- **08:29.80** ou criador ou artista de na água tem o
+- **08:33.04** fragmento Zinho que a gente chama de
+- **08:34.20** amante tem o fragmento Zinho que a gente
+- **08:35.76** chama de prestativo e tem o fragmento
+- **08:38.48** Zinho que a gente chama de Homem Comum
+- **08:40.64** Você tem todos tá você é todos eles mas
+- **08:42.88** a gente vai chegar na dominância E aí
+- **08:44.40** vai lincar isso com posicionamento de
+- **08:46.08** marca e posicionamento de Instagram e
+- **08:48.08** comunicação você vai ficar louco com
+- **08:49.44** esse conteúdo aqui isso aqui é conteúdo
+- **08:50.92** que eu só entrego em comunidade mentoria
+- **08:52.52** Tô entregando no YouTube que eu tô
+- **08:54.16** chateado já com gente dando informação
+- **08:56.20** no meio do caminho né voltando aqui
+- **08:58.20** então a gente tem tem o grupo da ordem
+- **09:00.68** também que a gente tem a galera da terra
+- **09:02.52** a galera que é a terra que busca ordem
+- **09:04.08** né a gente tem um fragmento Zinho
+- **09:05.60** chamado governante a gente tem um
+- **09:07.84** fragmento Zinho chamado sábio a gente
+- **09:09.84** tem um fragmento Zinho chamado inocente
+- **09:11.56** então consegue perceber que faz sentido
+- **09:13.64** essa brincadeira sem precisar explicar
+- **09:15.40** né tem a galera do ar o Rebelde é do ar
+- **09:17.52** quer libertar assim aos outros o bobo é
+- **09:19.60** do ar ele quer né ser irreverente se
+- **09:21.92** divertir o torador é do ar ele quer
+- **09:24.28** buscar o mundo ele quer conhecer novas
+- **09:26.12** coisas o herói é do fogo ele é corajoso
+- **09:28.20** destemido o mágoa é do fogo ele
+- **09:30.08** transforma ele traz os segredos à
+- **09:32.32** profundidade né a transmutação alquímica
+- **09:35.40** o criador é do fogo ele tem a
+- **09:37.04** criatividade ele tem o Insight ele tem a
+- **09:39.76** ideia inovadora o governante da terra
+- **09:42.04** ele traz ordem certeza organização
+- **09:44.72** autoridade o sábio ele é da terra ele
+- **09:47.28** traz razão organização literal ele traz
+- **09:51.28** Logos né traz lógica pras coisas o
+- **09:53.88** inocente é na terra também ele traz
+- **09:56.28** perfeição Paraíso organização arrumação
+- **09:59.92** ele tá na terra também o amante tá na
+- **10:02.04** água pô ele é sedutor ele é né
+- **10:04.16** Envolvente O prestativo tá na água ele
+- **10:06.52** serve ele cura o Homem Comum tá na água
+- **10:08.76** ele pertence né a água permeia então se
+- **10:11.40** a água permeia ela ela pertence ela ela
+- **10:14.44** se molda né água são aqueles que se
+- **10:16.48** moldam percebe como essa brincadeira faz
+- **10:19.00** sentido dentro da máscara social que é a
+- **10:21.36** Persona existem essas variações e você
+- **10:24.84** como personalidade você como sujeito
+- **10:27.72** você tem dominantemente três desses né
+- **10:31.04** três desses Então você tem três
+- **10:33.28** dominantes um que é o seu dominante
+- **10:35.52** principal que a gente vai chamar de
+- **10:38.12** personalidade e aí esse aqui não é fixo
+- **10:40.36** tá esse aqui não é fixo ele se molda ao
+- **10:43.04** longo da vida então por exemplo se eu
+- **10:44.76** estou numa fase eu posso estar numa fase
+- **10:46.60** Rebelde depois numa fase herói depois
+- **10:48.24** numa fase amante eu com a minha namorada
+- **10:50.20** sou amante mas com meus clientes de mais
+- **10:52.72** alto ticket eu sou mago mas com nas
+- **10:55.04** minhas lives diárias sou uma Rebelde
+- **10:57.00** depende né é uma Ceno e depende da fase
+- **11:00.20** da personalidade também isso aqui é
+- **11:02.12** mutável Tá então personalidade é mutável
+- **11:05.00** e ele é ajustado de acordo com a fase da
+- **11:08.44** vida a fase da vida Então dependendo da
+- **11:11.20** fase da vida que eu estou eu vou estar
+- **11:13.16** numa estação arquetípica diferente
+- **11:15.52** Beleza uma hora a gente aprofunda nisso
+- **11:18.08** o segundo eu chamo de propósito que que
+- **11:20.08** é o propósito propósito é aquilo que vim
+- **11:22.08** fazendo a terra minha causa meu
+- **11:24.84** movimento então meu movimento ele tem um
+- **11:27.32** arquétipo predominante né se o teu
+- **11:29.64** movimento é para libertar as pessoas ele
+- **11:31.44** é um movimento ar Então ele pode estar
+- **11:34.24** no Rebelde ele pode estar no explorador
+- **11:35.68** você dizer Davi eu quero libertar as
+- **11:37.80** pessoas para elas terem consciência
+- **11:39.48** poderem viajar mais poderem ter mais
+- **11:41.28** Liberdade curtir a vida em qualquer
+- **11:42.80** lugar do mundo esse é o meu movimento ou
+- **11:45.00** não Davi meu movimento é porque as
+- **11:47.44** pessoas sejam mais sérias tenham mais
+- **11:49.08** educação tenham mais informação se o meu
+- **11:51.44** movimento é pela informação por exemplo
+- **11:53.68** né o meu movimento ele vai ser um
+- **11:55.72** movimento com a identidade simbólica e
+- **11:57.48** arquetipica do sábio Beleza então ele
+- **11:59.84** tem o propósito do sábio né e e o
+- **12:03.00** propósito é aonde você vai chegar no fim
+- **12:04.88** da sua jornada de consciência então
+- **12:07.40** personalidade é a fase em que eu estou
+- **12:10.16** propósito é a onde vou chegar e onde o
+- **12:12.48** que que o meu movimento prega né a
+- **12:14.48** atmosfera simbólica desse movimento e o
+- **12:16.96** terceiro é a energia então o propósito
+- **12:19.44** ele é fixo e a energia e a personalidade
+- **12:21.20** são mutáveis a energia mutável também
+- **12:23.32** porque a energia eu vou usar de acordo
+- **12:25.08** com o contexto porque a energia eu uso
+- **12:27.52** de acordo com o contexto aí a coisa
+- **12:29.48** começa a fazer sentido né porque eu uso
+- **12:31.12** a energia então para seduzir eu uso a
+- **12:33.68** energia do amante para pertencer eu uso
+- **12:35.32** a energia do Homem Comum para
+- **12:36.68** transformar eu uso a energia do Mago
+- **12:38.28** para ter coragem eu uso a energia do
+- **12:39.60** Herói se você treina na academia na hora
+- **12:41.32** que você tá treinando Você tá usando a
+- **12:42.44** energia do herói quando você cria uma
+- **12:44.00** grande transformação ou estudo uma coisa
+- **12:45.80** muito profunda ou se conecta de maneira
+- **12:48.28** espiritual você tá usando a energia do
+- **12:50.36** Mago né quando eu vou lá e desafio
+- **12:52.88** estatus qu bato de frente contra algo
+- **12:54.52** que existe eu tô usando a energia do
+- **12:55.76** Rebelde então o que que eu tenho que
+- **12:56.96** definir no meu posicionamento todavia
+- **12:59.16** agora que eu já entendi o que que é
+- **13:00.24** arquétipo eu ten que definir uma coisa
+- **13:02.12** muito simples né muito simples Qual o
+- **13:05.00** meu posicionamento arquetípico como eu
+- **13:07.36** defino isso com a união de duas coisas
+- **13:09.32** quem sou eu quem sou eu e quem quero
+- **13:12.28** atrair a se fala Davi simples assim
+- **13:14.20** simples assim quem sou eu personalidade
+- **13:17.16** quem que quero atrair energia e o
+- **13:19.16** propósito Davi o propósito se torna uma
+- **13:21.00** narrativa que un os dois então a minha
+- **13:22.96** narrativa por exemplo no meu Instagram é
+- **13:24.84** uma narrativa do arquétipo do Mago mas
+- **13:27.48** eu eu estou numa estação do criativo
+- **13:30.60** então naturalmente vocês vão me ver de
+- **13:32.16** um jeito mais criador agora mas talvez
+- **13:34.36** daqui a pouco vocês me vejam de um jeito
+- **13:35.72** mais rebelde depende da estação que eu
+- **13:37.44** tô percebe Então não é algo exato e não
+- **13:40.80** é algo fixo não adianta você acreditar
+- **13:43.80** no que no digital eu tô chamando de
+- **13:46.32** posicionamento que é o cara ter preguiça
+- **13:48.52** de te explicar essa [ __ ] toda e você
+- **13:50.40** ter preguiça de pensar ele virar para
+- **13:52.32** você e dizer assim ó você tem um
+- **13:53.56** arquétipo você é o governante o
+- **13:55.12** governante é que vende High ticket finge
+- **13:57.12** que você é o governante aí bota um terno
+- **13:58.88** Tira uma foto assim acabou não é assim
+- **14:01.52** então na sua imagem né vamos vamos vamos
+- **14:04.28** ter clareza da coisa na sua imagem na
+- **14:07.08** sua linguagem e no seu branding no geral
+- **14:10.44** né no seu posicionamento ou seja na Sua
+- **14:13.16** percepção que que eu vou comunicar eu
+- **14:15.12** vou comunicar aquilo que é dominante em
+- **14:16.56** mim e aquilo que está dominante na minha
+- **14:18.60** estação Então na verdade o jogo do
+- **14:20.88** arquétipo é muito mais comunicar o que
+- **14:23.76** sou comunicar o que sou de forma
+- **14:26.68** intencional do que fingir que não sou
+- **14:29.08** para atrair um cliente que eu não quero
+- **14:31.04** saca percebe como é muito mais fácil eu
+- **14:33.16** preciso só comunicar o que eu sou de
+- **14:35.40** maneira intencional mostrar o que de
+- **14:37.36** fato Sou eu Davi mas aí que cliente eu
+- **14:39.76** vou atrair aquele que se conecta com
+- **14:41.72** isso eu preciso ser quem sou e baseado
+- **14:44.36** no ser quem sou eu atraio o cliente que
+- **14:47.68** se conecta com isso por exemplo é
+- **14:50.08** natural que quando você olha uma marca
+- **14:51.96** como Harley Davidson você vê que ela
+- **14:54.20** claramente está Rebelde o propósito da
+- **14:57.24** marca é claramente Rebelde quem que ela
+- **14:59.08** vai atrair gente que é parecida gente
+- **15:00.52** que se conecta com aquilo em algum nível
+- **15:02.64** e tá tudo bem E ela vai repelir quem não
+- **15:05.76** se conecta com aquilo Então na verdade o
+- **15:08.60** que você tem que fazer é pazes com isso
+- **15:10.48** é você pensar assim ó Beleza deixa eu
+- **15:12.44** entender quem eu sou como é que eu
+- **15:13.96** começo entendendo quem eu sou eu começo
+- **15:15.56** entendendo em que grupo eu estou lembra
+- **15:17.44** dos quatro grupos então eu entendo o que
+- **15:19.60** que eu busco na vida eu sou um sujeito
+- **15:22.40** que busco mais liberdade eu sou um
+- **15:24.40** sujeito que busca mais socialização eu
+- **15:26.04** sou um sujeito que busca mais ordem eu
+- **15:27.72** sou um jeito que busca mais ego ah Davi
+- **15:30.20** eu sou um sujeito que busca mais
+- **15:31.56** Liberdade Beleza você é um sujeito que
+- **15:33.44** busca mais liberdade a sua liberdade é
+- **15:35.64** para quê é uma liberdade revolucionária
+- **15:37.48** é uma liberdade de divertimento ou de
+- **15:40.08** busca pelo novo ah busca pelo novo eu
+- **15:42.80** sou um cara que busca o novo Opá Entendi
+- **15:44.88** então dominantemente você tem o
+- **15:47.08** explorador e o que que eu vou fazer
+- **15:49.32** tendo o explorador como dominante vou me
+- **15:51.40** importar assim Vou Assumir quem sou
+- **15:53.48** tornar-me quem sou né a gente tem muito
+- **15:55.52** fortes dentro da nossa metodologia que é
+- **15:57.40** o torna-te quem quem tu és torna-te quem
+- **16:01.60** tu és torna-te quem tu és velho então
+- **16:04.72** você só vai entender quem você é
+- **16:07.32** intencional isso na sua mensagem e
+- **16:10.04** atrair as pessoas que você quer atrair
+- **16:11.88** essa atração ela acontece através do seu
+- **16:14.20** movimento então o que que eu faço para
+- **16:17.16** me preocupar menos com qual arquétipo eu
+- **16:20.00** tô fingindo ser eu preciso me comunicar
+- **16:23.60** e me posicionar como líder de movimento
+- **16:27.44** Quem que é o líder de movimento líder de
+- **16:30.08** movimento Ele é aquele que traz uma
+- **16:32.16** mensagem pro mundo ele traz uma
+- **16:34.36** ideologia de marca e essa ideologia de
+- **16:36.84** marca quando estruturada da forma
+- **16:38.40** correta ele manda um sinal e esse sinal
+- **16:41.28** Ele atrai naturalmente as pessoas que se
+- **16:44.76** conectam com ela e aí é óbvio que você
+- **16:46.92** vai comunicar isso na imagem na
+- **16:48.68** identidade verbal na identidade
+- **16:50.56** simbólica sempre tendo a personalidade
+- **16:53.44** como primária então meu arquétipo de
+- **16:55.20** personalidade ele vai ser primário em
+- **16:56.84** mim ele vai ser visto primeiro em mim e
+- **16:59.80** eu vou oscilar entre as energias de
+- **17:02.40** forma intencional e o propósito fica
+- **17:04.32** sendo a narrativa fixa faz sentido então
+- **17:07.12** o processo arquetípico ele é dividido
+- **17:10.56** nesses três pontos um é como eu sou
+- **17:13.04** percebido outro é qual é a minha
+- **17:15.48** narrativa fixa a narrativa fixa da minha
+- **17:17.52** marca como eu sou percebido muda e é a
+- **17:19.80** senoide que me torna interessante é a
+- **17:21.92** mudança que me torna interessante
+- **17:23.68** personalidades fixas são monótonas então
+- **17:26.36** é como uma música de um tom só né se a
+- **17:29.08** minha personalidade se a minha
+- **17:30.48** comunicação ela é uma comunicação assim
+- **17:32.08** ó que acontece é chato Agora se a minha
+- **17:34.52** comunicação é assim ó que acontece é
+- **17:36.44** interessante é dopaminérgico eu desperto
+- **17:39.16** emoção quando eu oscilo a energia
+- **17:41.48** arquetípica a energia arquetípica mas eu
+- **17:43.92** Gero uma primeira percepção de atração
+- **17:46.36** quando a minha imagem linguagem e a
+- **17:49.08** minha percepção vou dizer o que é
+- **17:51.08** narrativa né vou dizer assim linguagem
+- **17:53.76** imagem narrativa então quando a minha
+- **17:55.68** linguagem a minha imagem e a minha
+- **17:57.76** narrativa estão conectadas com a minha
+- **18:00.36** personalidade eu atraio as pessoas
+- **18:02.60** corretas quando eu sou bom em oscilar a
+- **18:05.20** energia arquetípica da minha comunicação
+- **18:07.16** então eu naturalmente faço com que essas
+- **18:09.28** pessoas corretas fiquem e vejam os
+- **18:12.64** movimentos dessa minha alma desse meu
+- **18:15.40** personagem Tanto que por exemplo nos
+- **18:17.00** filmes você vai entender o que eu tô
+- **18:18.64** falando você gosta de ver a evolução do
+- **18:20.72** personagem você gosta de ver as
+- **18:23.00** multifacetas do personagem se o
+- **18:25.28** personagem é fixo ele é monótono que
+- **18:27.08** acontece com a música mon monona ela é
+- **18:29.08** chata você não pode ser chato né hoje
+- **18:31.64** Possivelmente você é um ótimo
+- **18:33.12** profissional você é um ótimo empresário
+- **18:35.56** você tem um bom produto Só que você é um
+- **18:38.32** bife sem tempero Como assim um bife sem
+- **18:40.40** tempero da você é uma comida muito
+- **18:42.48** nutritiva n Ou seja você faz muito bem
+- **18:44.44** pra saúde você ajuda muito a tua
+- **18:46.56** comunidade você é algo que resolve o
+- **18:48.44** problema do seu cliente só que ela é sem
+- **18:50.92** tempero que é tempero gente
+- **18:52.60** personalidade e energia e energia a
+- **18:55.00** personalidade junto com a energia moldam
+- **18:58.72** a comunicação modo comunicação ou seja
+- **19:01.40** quanto mais forte alinhada e intencional
+- **19:03.72** é minha personalidade quanto mais eu sou
+- **19:05.68** bom e eu se lá nas energias mas eu tenho
+- **19:09.64** uma comunicação que é magnética assim
+- **19:12.20** ela tem tempero a comida se torna
+- **19:15.08** gostosa de comer né porque se a comida é
+- **19:18.04** boa pra saúde ou seja resolve o problema
+- **19:20.36** mas não é gostosa de comer ela é tipo um
+- **19:22.40** bife sem sal ela não é boa e você vai
+- **19:24.56** escolher os chitos do mercado que é
+- **19:26.24** aquele teu concorrente que é muito pior
+- **19:28.84** do que você no que faz mas que tem mais
+- **19:32.12** tempero então acaba sendo mais atraente
+- **19:33.88** Pra audiência Davi e se eu quiser saber
+- **19:36.48** mais sobre isso não só sobre arquétipos
+- **19:38.40** mas como usar isso na prática e como me
+- **19:40.52** posicionar como líder de movimento
+- **19:43.60** porque Vamos lá gente eu vou explicar
+- **19:45.08** uma coisa para vocês tá Por que que eu
+- **19:47.00** não gosto de falar de arquétipos de
+- **19:48.60** maneira isolada Porque arquétipos eles
+- **19:51.16** estão eles são uma partezinha dentro de
+- **19:53.08** um todo que a gente desenvolveu então
+- **19:54.88** por exemplo a gente aqui é especialista
+- **19:57.24** em uma coisa chamada da marketing
+- **19:58.88** ideológico é a nossa metodologia de
+- **20:01.52** criar ideologias de marca né marcas que
+- **20:04.20** de fato constróem comunidades engajadas
+- **20:06.68** e essa metodologia ela tem três
+- **20:09.12** princípios o primeiro deles é criação de
+- **20:11.64** movimento que é o principal e o mais
+- **20:14.68** Central é a cola vertebral da coisa a
+- **20:17.36** gente tem ecossistema de produtos
+- **20:19.92** baseado em comunidade ecossistema de
+- **20:22.04** comunidade que é papo com outro vídeo e
+- **20:24.48** a gente tem funin de doutrinação dentro
+- **20:27.08** de criação de
+- **20:28.92** ou seja dentro de criação de movimento
+- **20:30.52** tem quatro pilares um grande ideal um
+- **20:33.08** inimigo um líder e uma comunidade ideal
+- **20:35.88** Líder inimigo comunidade ideal Líder
+- **20:37.60** inimigo comunidade isso é como criar um
+- **20:39.52** movimento né tem outras três coisas mas
+- **20:41.52** é papo produto fechado e aí onos
+- **20:44.16** arquétipos aqui os arquétipos entram
+- **20:46.16** dentro do posicionamento do líder então
+- **20:48.20** o posicionamento
+- **20:49.60** arquetípico ele é um dos três pilares
+- **20:52.32** paraa construção de uma comunidade
+- **20:54.68** engajada a partir de uma personalidade
+- **20:57.12** magnética então quando eu tenho a
+- **20:59.60** criação de movimento Eu tenho quatro
+- **21:01.88** pilares né ideal Líder inimigo e a
+- **21:05.56** comunidade dentro do líder né eu tenho a
+- **21:08.68** personalidade de que forma Davi uma
+- **21:10.84** personalidade magnética não uma
+- **21:12.76** personalidade magnética que que forme
+- **21:14.36** isso aqui simples três coisas um né um
+- **21:18.80** posicionamento arquetípico quer ter
+- **21:20.36** clareza disso na imagem né na linguagem
+- **21:23.68** sistema de crenças são as coisas que
+- **21:25.56** você acredita isso que é até muito mais
+- **21:27.48** importante que o arquétipo para atrair o
+- **21:29.12** cliente certo tá o que você acredita é
+- **21:31.32** mais importante de qualquer coisa e
+- **21:33.20** também a atmosfera simbólica n atmosfera
+- **21:36.64** simbólica que ela é meio que formada
+- **21:39.72** pelas duas coisas né o sistema de
+- **21:42.88** crenças e o e o posicionamento
+- **21:44.84** arquetípico fazem a sua marca fazem você
+- **21:47.92** contar uma história essa história que é
+- **21:50.28** contada ela se torna atmosfera simbólica
+- **21:53.28** Ou seja a pessoa bate o olho e aquilo
+- **21:55.80** evoca nela algumas percepções conta
+- **21:58.00** algumas histórias isso é a percepção que
+- **21:59.68** ela vai ter de você bom sem mais
+- **22:01.80** delongas hoje foi uma introdução a esse
+- **22:04.32** tema eu poderia falar sobre ele horas e
+- **22:06.28** horas e horas mas foi para desmistificar
+- **22:08.44** esse conceito e você entender de fato
+- **22:10.44** como usá-lo na prática no seu negócio se
+- **22:13.24** você quiser saber mais sobre criação de
+- **22:15.76** movimento e sobre como se posicionar
+- **22:17.72** como líder de movimento clica aqui no
+- **22:19.76** primeiro link da descrição que tem uma
+- **22:21.52** oferta muito especial te esperando Além
+- **22:23.64** disso se inscreve no canal ativa a
+- **22:25.88** notificação deixa o like aí faz faz
+- **22:28.24** essas coisas de youtuber para você de
+- **22:30.68** fato me agradecer por esse vídeo e aqui
+- **22:32.96** embaixo no comentário você vai dizer a
+- **22:34.96** parte que mais fez sentido para você
+- **22:36.84** além disso eu tô fazendo lives diárias
+- **22:38.80** no meu Instagram entregando muito mais
+- **22:40.56** conteúdo profundo Então vai ser o
+- **22:42.40** segundo link aqui da descrição o
+- **22:43.76** primeiro link tem uma oferta indecente
+- **22:45.84** no segundo link tem meu Instagram para
+- **22:48.36** você ir lá e né vir para as lives
+- **22:52.00** diárias onde eu entrego muito mais
+- **22:53.56** conteúdo muito mais aprofundado e com
+- **22:55.80** muito mais detalhes do que nesse vídeo
+- **22:57.68** aqui E aí manda pro teu amigo Sabe
+- **23:00.36** aquele teu amigo guru de arquétipo que
+- **23:02.60** fica tirando foto com cara de mal para
+- **23:04.08** achar que é R ticket Então manda esse
+- **23:06.12** vídeo aqui para ele para ele entender um
+- **23:07.84** pouco mais da profundidade de como
+- **23:09.92** funciona as coisas tudo bem servir para
+- **23:12.04** ser visto fazer para ser lembrado É
+- **23:13.56** nisso que a gente acredita tamo junto
+- **23:15.48** até o próximo
+- **23:16.54** [Música]
+- **23:25.52** vídeo
+<!-- TRANSCRIPT-END -->

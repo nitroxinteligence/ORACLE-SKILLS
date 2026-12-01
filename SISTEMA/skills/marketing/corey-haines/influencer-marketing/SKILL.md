@@ -1,5 +1,5 @@
 ---
-name: oracle-skill-30027b94e652e49e7a8d
+name: influencer-marketing-corey-haines
 description: When the user wants to run influencer, creator, or ambassador partnerships
   to promote their product — finding and vetting partners, structuring deals, briefing
   creators, disclosure compliance, and measuring ROI. Also use when the user mentions
@@ -15,12 +15,11 @@ metadata:
   departamento: marketing
   especialista: corey-haines
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 # influencer-marketing
 
 Especialista digital: Corey Haines — Marketing.
 
-Leia e aplique o [procedimento completo](../../../../recursos-skills/marketing/skills/influencer-marketing/SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/marketing/skills/influencer-marketing`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
+Leia e aplique o [procedimento completo](../../../../recursos-skills/marketing/skills/influencer-marketing/UPSTREAM-SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/marketing/skills/influencer-marketing`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
 
 [[SISTEMA/skills/marketing/corey-haines/indice|Especialista]] · [[SISTEMA/skills/marketing/indice|Departamento]]

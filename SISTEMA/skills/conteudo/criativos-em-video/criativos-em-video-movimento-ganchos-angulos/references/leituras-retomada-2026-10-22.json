@@ -1,0 +1,85 @@
+[
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/transcricao-cues.json",
+    "scope": "integral-textual",
+    "cues_read": 2044,
+    "first": "00:00:00.000",
+    "last": "01:49:50.396",
+    "audio_review": false,
+    "note": "Todos os cues lidos em lotes nesta retomada; trechos anteriormente lidos mantidos. Síntese crítica em estudo-retomada-2026-10-22.md."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/transcricao-cues.json",
+    "scope": "integral-textual",
+    "cues_read": 2121,
+    "first": "00:00:03.150",
+    "last": "02:02:39.082",
+    "audio_review": false,
+    "note": "Todos os cues lidos em lotes nesta retomada; trechos anteriormente lidos mantidos. Síntese crítica em estudo-retomada-2026-10-22.md."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-07/transcricao-cues.json",
+    "scope": "integral-textual",
+    "cues_read": 1723,
+    "first": "00:00:03.450",
+    "last": "01:41:04.956",
+    "audio_review": false,
+    "note": "Todos os cues lidos em lotes nesta retomada; trechos anteriormente lidos mantidos. Síntese crítica em estudo-retomada-2026-10-22.md."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-02/complementos/1cdw14M3WMztKtNnPOme1bBK942WrsM2goufalvJ-zD0-pdf-extraido.txt",
+    "scope": "integral-textual",
+    "note": "Texto extraído lido; sem inspeção visual do PDF original."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/10EMiAWiblCtzf989OcF8OnJOPwy0UFRAj7Kx5AqWR24-pdf-extraido.txt",
+    "scope": "integral-textual",
+    "note": "Texto extraído lido; sem inspeção visual do PDF original."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1nOYA8CKfoYOZO26kbim8DU48BvB2gmd2Le-mfVmGqPU-pdf-extraido.txt",
+    "scope": "integral-textual",
+    "note": "Texto extraído lido; sem inspeção visual do PDF original."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/complementos/1L3Ls3pFB06oiN8PWURQBtnjiLrAR0XQcJdGM6WzdcZw-pdf-extraido.txt",
+    "scope": "integral-textual",
+    "note": "Texto extraído lido; sem inspeção visual do PDF original."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/complementos/1lWpTwtcSbC2_ItHOokxqF72RUQQSq55ml-0IdaCEAuo-pdf-extraido.txt",
+    "scope": "integral-textual",
+    "note": "Texto extraído lido; sem inspeção visual do PDF original."
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-01/complementos/1gZAp1nDWxS_2Cs6jueYL4OemXi9fz-lu_uNoQC57QXw-extraido.json",
+    "scope": "equivalencia-com-modelos-ja-lidos",
+    "note": "78 IDs x 4 campos conferidos contra extração HTML já estudada: zero diferenças após normalização documentada. Índice e cabeçalhos lidos nesta retomada.",
+    "sheets": 6,
+    "nonempty_rows": 99
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1IwHyiZYzyaLaO85kB8NyoE2KSxc1w5UIIwC5syjVtPQ-extraido.json",
+    "scope": "integral-celulas-nao-vazias",
+    "note": "Todas as células não vazias e fórmulas lidas; linhas vazias não contadas como conteúdo.",
+    "sheets": 6,
+    "nonempty_rows": 63
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1cyKbcl49_FiemPBqHbVCXSq7tGO5pZ7Eyg0TTxRKimU-extraido.json",
+    "scope": "integral-celulas-nao-vazias",
+    "note": "Todas as células não vazias e fórmulas lidas; linhas vazias não contadas como conteúdo.",
+    "sheets": 6,
+    "nonempty_rows": 53
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/10-checklist-de-etapas.md",
+    "scope": "integral-textual",
+    "note": "Lido integralmente nesta retomada; checklist histórico preservado, sem alterar arquivo de outra frente."
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/25-brief-gary-skill-e-primeiros-cinco-videos.md",
+    "scope": "integral-textual",
+    "note": "Lido integralmente nesta retomada; checklist histórico preservado, sem alterar arquivo de outra frente."
+  }
+]

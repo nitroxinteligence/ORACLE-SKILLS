@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-921f66aacc8622b7e435
+name: hiring
 description: "Definir resultado do papel, scorecard e entrevista estruturada. Use em Sistemas / Pessoas."
 metadata:
   departamento: sistemas
   especialista: laszlo-bock
   skill-id: SIS-PES-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # hiring
 
 ## Especialista e contexto

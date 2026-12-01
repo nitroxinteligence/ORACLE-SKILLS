@@ -1,0 +1,963 @@
+---
+id: "dr-tratados-transcricoes-yt-q9xvyb1ccbw"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Q9XVYB1CCbw.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=Q9XVYB1CCbw"
+source_path: "brutos/davi/youtube_native/Q9XVYB1CCbw.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "17bade266c2e5c297d68dd2cfa2e68bf239ab03ed53d141b956bcac27721413d"
+trust_status: "unreviewed"
+source_id: "yt:Q9XVYB1CCbw"
+source_date: "2024-11-12"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2585
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #34: Como criar um Movimento em qualquer nicho
+
+Fonte: [Hora Idealista #34: Como criar um Movimento em qualquer nicho](https://www.youtube.com/watch?v=Q9XVYB1CCbw). Publicação: 2024-11-12. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Q9XVYB1CCbw.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:01.08** Olá senhoras e senhores como é que vocês
+- **00:03.88** estão tudo bem com vocês tudo acima do
+- **00:07.00** excelente Nossa esse
+- **00:09.32** enquadramento da Live tá diferente
+- **00:11.64** alguém mexeu na câmera aqui aí o
+- **00:13.96** enquadramento tá todo diferente tá mais
+- **00:16.16** claro também mas de todo modo a gente tá
+- **00:19.00** aqui ao vivo para mais uma live
+- **00:21.28** obviamente ao vivo e obviamente diária
+- **00:24.28** vamos falar hoje sobre como criar um
+- **00:26.92** movimento em qualquer nicho independente
+- **00:30.36** do nicho que você esteja independente do
+- **00:32.84** que você venda no seu mercado existe um
+- **00:34.96** método Existe uma forma de você pensar
+- **00:37.96** um movimento no seu nicho é isso que eu
+- **00:40.08** vou te mostrar hoje como é que vocês
+- **00:43.04** estão gente beleza segunda-feira
+- **00:45.12** abençoada semana passada não fiz Live né
+- **00:49.00** semana passada não fiz Live fiz uns dois
+- **00:52.32** dias de de Live Só não deu para fazer
+- **00:54.92** Live todos os dias teve evento
+- **00:57.32** presencial Nossa imersão presencial
+- **01:00.16** fechada Para mentorados quase todo mês a
+- **01:02.80** gente faz uma imersão presencial fechada
+- **01:05.28** traz os mentorados aqui paraa Floripa eu
+- **01:07.16** fico dois dias com eles focado 100% só
+- **01:10.24** em criar os movimentos deles e é muito
+- **01:13.20** interessante porque a gente tem uma
+- **01:15.08** porrada de nichos diferentes aparecendo
+- **01:17.16** a cada turma né furou com a gente não
+- **01:20.40** furei com vocês vocês estão me pagando
+- **01:22.32** aqui com a atenção de vocês né essa
+- **01:25.40** galera por outro lado investiu e confiou
+- **01:28.80** no nosso trabalho e veio presencialmente
+- **01:30.84** com a gente então o mínimo que eu faço é
+- **01:33.52** realmente fechar a minha agenda para dar
+- **01:35.84** Total atenção aos nossos clientes aqui
+- **01:39.04** tá mas olha só presta atenção aí Andreia
+- **01:41.60** num coisa interessante toda imersão que
+- **01:44.24** eu faço a gente tem diversos nichos
+- **01:48.12** diversos nichos assim ó devem ter
+- **01:50.92** passado já Pelas nossas imersões
+- **01:53.52** presenciais devem ter passado já pelos
+- **01:56.36** meus programas de mentoria de bobeira de
+- **02:00.56** bobeira uns 300 nichos diferentes tá de
+- **02:07.28** bobeira já devem ter passado uns 300
+- **02:11.04** nichos diferentes nos Nossos programas
+- **02:14.40** se a gente somar todos os alunos todos
+- **02:16.36** os mentorados todo mundo que já confiou
+- **02:18.64** no nosso trabalho de alguma forma a
+- **02:20.08** gente já teve gente que ensina Olha que
+- **02:21.96** doira a gente já teve marca de colchão
+- **02:24.84** né inclusive um beijo para Cadu e para
+- **02:27.32** Felipe Pedroso da companhia do sono é a
+- **02:30.24** marca de colchão má líder de movimento
+- **02:32.96** do Brasil eles são disparado os melhores
+- **02:35.44** em sono no Brasil e a gente ajudou essa
+- **02:39.60** marca né então marca que vende
+- **02:41.40** colchão e travesseiro já teve gente que
+- **02:44.56** ensina mulheres
+- **02:47.08** a comprarem terrenos e viverem da
+- **02:50.88** agrofloresta ganhando mais de 10.000 por
+- **02:53.36** mês longe da
+- **02:55.32** cidade já teve gente que dá mentoria
+- **02:58.12** para padre mentoria para Padre já teve
+- **03:02.16** gente que dá mentoria de energia com
+- **03:06.32** cristais já teve gente que ensina
+- **03:10.40** emagrecimento já teve gente que ensina
+- **03:12.56** inglês já teve gente que ensina venda já
+- **03:15.20** teve gente que ensina conteúdo já teve
+- **03:17.80** gente que vende Como plantar cogumelo em
+- **03:20.56** casa cara assim ó é muito nicho
+- **03:23.28** diferente eu teve médico advogado
+- **03:26.16** dentista dentista que ensina
+- **03:28.76** dentista médico que ensina médico
+- **03:31.88** advogado que ensina
+- **03:34.04** advogado marca de
+- **03:36.76** roupa
+- **03:38.40** né
+- **03:41.44** farmácia muito doido cara a gente já
+- **03:43.64** teve muitos e muitos nichos diferentes e
+- **03:46.20** a verdade é que existe um padrão para se
+- **03:48.16** criar movimento em qualquer nicho que
+- **03:49.76** seja inclusive Talvez uma das perguntas
+- **03:52.76** mais sem sentido que alguém pode fazer é
+- **03:56.68** assim ó Davi como criar um movimento no
+- **03:59.36** meu nicho mas como criar um movimento no
+- **04:02.56** meu nicho eu recebo muito essa pergunta
+- **04:04.48** como criar um movimento no meu nicho Só
+- **04:06.60** que essa lógica de como criar um
+- **04:08.28** movimento no meu nicho ela não faz muito
+- **04:11.40** sentido porque assim quer dizer é é um
+- **04:13.80** cara que vamos imaginar que o cara é um
+- **04:15.44** médico el pergunta Davi como criar um
+- **04:18.20** movimento na medicina você vai criar um
+- **04:19.80** movimento na medicina da mesma forma que
+- **04:21.48** você cria um movimento em qualquer outro
+- **04:23.32** nicho essa individualidade que muitas
+- **04:27.04** vezes vocês trazem pra pergunta ela na
+- **04:30.00** verdade revela falta de compre do
+- **04:32.28** fundamento tá essa busca da
+- **04:35.36** individualidade como como criar um
+- **04:37.44** movimento no meu nicho iG todo moviment
+- **04:41.64** qu out nicho porque deção de moviment
+- **04:45.44** qualo que seja ele é o mesmo a est é mes
+- **04:49.64** não ex forma diente dear um movim nicho
+- **04:53.88** a estrutura tática é a mesma para se
+- **04:57.08** criar um movimento em qualquer nicho
+- **05:00.32** em qualquer nicho Eu só preciso
+- **05:02.88** compreender os fundamentos e adaptar
+- **05:05.08** esses fundamentos pro meu nicho e aí eu
+- **05:07.36** preciso fazer uma coisa que muita gente
+- **05:09.56** no digital muita gente no mercado e
+- **05:12.24** muita gente que tá por aí aprendendo não
+- **05:14.64** aprendeu ainda a fazer que é pensar né
+- **05:18.00** eu vou precisar pensar eu vou precisar
+- **05:20.60** aprender a adaptar o fundamento para
+- **05:22.56** minha realidade eu vou ensinar para
+- **05:25.56** vocês os fundamentos aqui nessa Live mas
+- **05:27.24** a primeira coisa que quero dizer é isso
+- **05:28.56** cara vocês aprender a adaptar os
+- **05:31.60** fundamentos pra realidade de
+- **05:34.36** vocês Essa é a habilidade mais
+- **05:36.80** importante do Estudante ess habilidade
+- **05:38.96** mais importante de quem quer aprender
+- **05:41.12** toda vez que eu quero aprender com
+- **05:43.44** alguém dificilmente eu vou ficar pedindo
+- **05:47.04** que essa pessoa faça um esforço da parte
+- **05:50.04** dela para tentar me explicar os
+- **05:54.24** fundamentos e já desdobrar esses
+- **05:57.44** fundamentos para minha realidade pelo
+- **05:59.32** contrário eu quero que o professor eu
+- **06:01.00** quero que o docente eu quero que o
+- **06:02.68** mentor do outro lado me entregue o
+- **06:05.12** fundamento na
+- **06:06.64** Essência com o máximo de essência que
+- **06:09.48** ele puder ou seja eu quero que esse cara
+- **06:11.64** me entregue o fundamento mais
+- **06:14.04** fundamental de todos eu quero entender a
+- **06:16.64** essência do que ele tá me ensinando e eu
+- **06:19.80** como aquele que tô aprendendo tenho que
+- **06:22.64** ter a capacidade de adaptação desse
+- **06:25.32** fundamento pra minha realidade
+- **06:30.44** me fazendo a pergunta cara como é que eu
+- **06:33.16** posso aplicar isso para mim então já vou
+- **06:36.08** dar um exercício para vocês que é
+- **06:37.44** interessante ó não é simples criar
+- **06:39.16** movimento Cláudia é muito simples criar
+- **06:41.00** movimento é muito simples criar
+- **06:42.60** movimento só não é simples criar
+- **06:44.92** movimento para quem é apegado à
+- **06:47.84** técnica só não é simples criar movimento
+- **06:50.80** para quem é apegado à técnica para quem
+- **06:53.08** tem compreensão de fundamento é muito
+- **06:55.00** simples de criar movimento Mas vamos lá
+- **06:56.88** vamos fazer um exercício Eu imagino que
+- **06:58.64** todos vocês aí estão assistindo tenham
+- **07:00.96** um caderno ou um iPad aí do lado de
+- **07:04.40** vocês e se vocês têm um caderno ou um
+- **07:06.52** iPad façam o seguinte peguem esse
+- **07:09.08** caderno e dividam deixa eu ver se eu
+- **07:11.96** consigo jogar o meu iPad aqui para vocês
+- **07:16.88** verem
+- **07:20.04** Cadê aqui
+- **07:22.56** boa Olha
+- **07:25.16** só peguem esse tão vendo bem né iPad boa
+- **07:30.32** beleza ó peguem esse caderno e dividam
+- **07:34.00** esse caderno em
+- **07:36.80** dois perfeito dividam sempre vocês esem
+- **07:40.76** estudando comigo dividam o caderno ou
+- **07:43.72** iPad ou onde vocês esem anotando o
+- **07:46.16** conteúdo em dois com um risco no meio de
+- **07:49.72** um lado você vai escrever assim ó
+- **07:53.16** Insight
+- **07:55.52** insite do outro lado você vai escrever
+- **07:57.92** assim ó ação
+- **08:00.44** eu faço isso em todo mastermind que eu
+- **08:02.44** vou em toda mentoria que eu compro em
+- **08:06.04** todo mundo que eu troco ideia sempre que
+- **08:07.76** eu tô sentado eu sento Beleza eu vou
+- **08:10.96** aprender
+- **08:13.16** Beleza eu vou
+- **08:15.28** aprender eu faço isso E aí por exemplo
+- **08:18.88** eu tô lá sentado e a pessoa que é o meu
+- **08:20.96** mentor a pessoa que tá ensinando para
+- **08:22.40** mim ela vai lá e traz o Insight né Ela
+- **08:25.40** traz um Insight um Insight vamos lá
+- **08:28.60** complexo site profundo tô lá numa aula
+- **08:31.84** de de Psicologia tô lá numa aula de de
+- **08:35.04** de mente humana e o cara fala assim
+- **08:38.96** ó existe um processo de sublimação do
+- **08:42.76** ente individual o ente individual quando
+- **08:46.44** há o processo de identificação tem a sua
+- **08:49.08** identidade sublimada e passa a fazer
+- **08:51.64** parte de um ente coletivo o eu se torna
+- **08:55.16** o nós o um se torna o vários beleza
+- **09:00.08** Isso é Um
+- **09:01.60** fundamento aí eu preciso pegar esse
+- **09:04.68** fundamento ah insite ah o ente
+- **09:11.28** individual
+- **09:12.80** vira ente coletivo quando há o processo
+- **09:17.12** de identificação Ah beleza Isso é Um
+- **09:19.48** fundamento agora deixa eu pensar do
+- **09:22.16** outro lado eu vou pensar como eu posso
+- **09:24.80** aplicar isso aqui na minha realidade
+- **09:28.04** Como eu posso aplicar isso aqui no meu
+- **09:29.76** dia a dia aí eu penso Ah se eu criar uma
+- **09:34.68** hashtag e fizer essas pessoas
+- **09:39.04** compartilharem e fizer essas pessoas
+- **09:42.04** compartilharem essa
+- **09:44.56** hashtag essas pessoas que estão
+- **09:46.96** compartilhando a hashtag vão ter um
+- **09:49.56** sentimento de que fazem parte portanto
+- **09:52.32** elas vão escrever assim na hash ó eu sou
+- **09:56.80** líder se elas escreverem eu sou líder na
+- **10:00.52** hashtag que que isso vai fazer vai fazer
+- **10:03.24** com que na cabeça delas haja o processo
+- **10:06.40** de identificação e portanto esse ente
+- **10:09.08** essa pessoa individual que é né o meu
+- **10:13.00** seguidor vai passar a fazer parte desse
+- **10:16.40** ente coletivo que é um grupo que é uma
+- **10:19.16** comunidade ele vai estar associando a
+- **10:21.36** identidade dele dizendo eu sou então é
+- **10:24.84** esse processo de sublimação do ente
+- **10:26.72** individual Ah beleza eu tenho
+- **10:28.88** uma ação
+- **10:30.00** prtica criar uma hash e essa ação
+- **10:32.80** prática ela vem o de Um
+- **10:37.44** fundamento O problema é que que vocês
+- **10:40.64** querem quando vem na minha Live aqui
+- **10:42.52** vocês querem que eu vire para vocês e
+- **10:44.04** fala assim ó cria hashtag só que
+- **10:47.44** se eu te falar cria uma hashtag sem te
+- **10:51.12** explicar Qual é o fundamento por trás da
+- **10:54.48** criação de uma hash Você concorda comigo
+- **10:57.76** que vai ser uma informação
+- **11:00.00** E aí essa hashtag ela pode não funcionar
+- **11:02.56** E aí se essa hashtag não funcionar que
+- **11:04.44** que vai acontecer você vai virar para
+- **11:05.84** mim vai dizer Davi a hashtag não
+- **11:07.44** funcionou é óbvio que a hashtag não
+- **11:09.16** funcionou você não compreendia por trás
+- **11:11.48** o fundamento
+- **11:13.68** existente para que essa hashtag
+- **11:16.04** funcionasse ou não você não tinha na sua
+- **11:18.56** cabeça por essa hashtag deveria
+- **11:20.44** funcionar você não tinha visão do para
+- **11:23.36** que que você tava fazendo essa
+- **11:25.36** hashtag naturalmente se ela funciona ou
+- **11:27.96** não não muda nada na sua vida e você nem
+- **11:30.12** consegue aplicar da forma
+- **11:34.48** correta percebe ou não faz sentido isso
+- **11:37.80** para vocês então assim a primeira coisa
+- **11:39.60** eu preciso ter essa cabeça de aprender a
+- **11:42.52** aprender cara é aprender a aprender que
+- **11:45.64** que é aprender aprender é conseguir ter
+- **11:48.00** a capacidade de pegar conceitos
+- **11:50.20** abstratos e adaptá-los para a minha vida
+- **11:52.92** sem uma
+- **11:54.20** rodinha Tem alguém fazendo isso para mim
+- **11:59.88** isso acelera o meu
+- **12:03.56** processo percebe porque a coisa que mais
+- **12:05.92** atrasa o teu processo de crescimento e o
+- **12:07.80** crescimento do teu negócio é você ir
+- **12:09.80** atrás de respostas prontas é você pagar
+- **12:13.08** por respostas prontas é você ficar indo
+- **12:15.44** atrás de alguém te entregar a resposta
+- **12:17.44** pronta mas as respostas mais poderosas
+- **12:20.24** do mundo as respostas mais valiosas
+- **12:22.64** aquelas que vão colocar mais dinheiro no
+- **12:24.84** seu bolso mais receita na tua empresa
+- **12:27.64** asch que vão mais acelerar o teu
+- **12:29.92** crescimento de fato elas não tão
+- **12:33.64** prontas elas não são respostas prontas
+- **12:37.76** pelo contrário elas
+- **12:40.40** necessitam de pensamento sendo
+- **12:44.16** assim quando você faz a pergunta como
+- **12:46.76** criar movimento no meu nicho Observe o
+- **12:50.40** processo para criar um movimento é
+- **12:52.24** sempre o
+- **12:53.96** mesmo independente do
+- **12:56.64** nicho você pode vender de curso de como
+- **13:00.96** vender curso a curso de como escalar o
+- **13:04.08** Everest colchão gilete o
+- **13:08.84** processo de criação de movimento é
+- **13:11.20** sempre o mesmo porque ele corresponde a
+- **13:14.28** um fundamento do comportamento
+- **13:17.16** humano ele corresponde a uma forma que o
+- **13:20.72** ser humano tem de se
+- **13:23.84** comportar e que portanto é natural do
+- **13:26.68** ser humano e por ser natural do ser ser
+- **13:29.32** humano essa forma de se comportar toda
+- **13:31.88** ferramenta que eu fizer todo toda ação
+- **13:35.12** que eu tiver que ativar isso no ser
+- **13:37.56** humano vai criar
+- **13:40.84** movimento criação de movimento é a
+- **13:43.36** ativação de alguns elementos específicos
+- **13:46.28** toda vez que eu ativo esses elementos
+- **13:48.24** específicos um movimento tá sendo criado
+- **13:50.12** Então vamos lá como criar um movimento
+- **13:52.32** no meu nicho Independente de qual seja o
+- **13:54.64** seu nicho a primeira coisa que você tem
+- **13:56.96** que entender é que o seu nicho
+- **14:00.00** o movimento ele não é criado dentro do
+- **14:02.12** seu
+- **14:04.16** nicho nem pensado a partir do nicho o
+- **14:08.56** nicho não conduz o movimento o nicho ele
+- **14:11.92** serve para conduzir o produto Então você
+- **14:15.08** tem que pensar naquele círculo com três
+- **14:18.00** com três camadas
+- **14:20.52** né Pensa naquele círculo com três
+- **14:23.28** camadas eu tenho aqui a primeira camada
+- **14:25.60** que é a camada de Fora
+- **14:29.16** tem a camada do meio e a camada de
+- **14:31.24** dentro tá o nome disso aqui é Golden
+- **14:35.36** Circle e o Golden Circle ele é o
+- **14:38.40** princípio lá do Simon CIC do começo pelo
+- **14:42.20** porquê então basicamente eu tenho aqui
+- **14:44.44** três três camadas Ok tem a primeira
+- **14:49.20** camada que é a camada do Porquê
+- **14:52.12** o
+- **14:54.88** por que é a camada ideológica
+- **15:04.00** eu tenho uma segunda
+- **15:06.08** camada que é a camada do o
+- **15:14.00** que né O
+- **15:16.44** que que é
+- **15:20.24** camada
+- **15:22.88** lógica e emocional
+- **15:30.44** e eu tenho a camada do
+- **15:34.32** como que é a camada do
+- **15:37.24** produto ou camada
+- **15:40.12** utilitária perfeito Então eu tenho essas
+- **15:42.56** três camadas a camada do porqu a camada
+- **15:46.72** do o que e a camada do como
+- **15:50.04** beleza
+- **15:51.96** nicho o que que é nicho nicho por si só
+- **15:55.52** é uma visão errada OK nicho é um
+- **15:58.12** conceito que não gosto de utilizar pensa
+- **16:00.24** assim aqui existe
+- **16:03.76** Porquê aqui existe o quê E aqui existe
+- **16:08.96** como porque é a
+- **16:14.44** ideologia ou é o movimento é a camada de
+- **16:17.72** Fora que é a camada do
+- **16:24.84** movimento O que é a camada de dentro que
+- **16:28.48** é a camada da Promessa é a do meio e a
+- **16:32.40** lá de dentro é a camada do produto
+- **16:36.32** perfeito o que é o nicho o nicho é isso
+- **16:40.24** aqui cara o nicho é a
+- **16:43.08** bolinha onde o produto se
+- **16:47.84** encontra só que me prender a um nicho é
+- **16:50.96** uma coisa que não faz
+- **16:53.56** sentido então começar a sua lógica de
+- **16:57.00** comunicação começar sua lógica de
+- **16:59.64** posicionamento começar né pô beleza vou
+- **17:02.08** vender alguma coisa em qual nicho isso
+- **17:03.92** tá eu não gosto dessa lógica tá eu não
+- **17:06.00** gosto de começar por nicho tem dois
+- **17:07.88** conceitos que eu quebro aqui na nossa
+- **17:10.48** comunicação que são conceitos de nicho e
+- **17:12.56** conceit de Persona eu acho que Persona é
+- **17:15.32** uma coisa idiota porque lá no fundo qual
+- **17:17.48** vai ser o processo certo de construção
+- **17:19.96** de uma comunicação que gera audiência
+- **17:21.80** para você que faz você crescer que faz
+- **17:23.88** você monetizar no digital crescer o teu
+- **17:26.28** conhecimento Caral A4 liderar o teu
+- **17:27.92** mercado no normalmente você é a
+- **17:30.84** Persona e a única Persona que eu
+- **17:33.24** realmente conheço sou eu então prefiro
+- **17:35.56** me conhecer entender exatamente a
+- **17:37.48** mensagem que eu tenho a emitir e atrair
+- **17:40.52** as pessoas certas depois eu estudo elas
+- **17:42.80** para melhorar o meu produto mas eu não
+- **17:44.96** monto a minha comunicação com base numa
+- **17:46.88** Persona eu monto a minha comunicação com
+- **17:49.16** base em quem sou eu e não quem é o outro
+- **17:53.44** a minha comunicação ela é montada com
+- **17:55.04** base em quem é a minha marca quem sou eu
+- **17:57.84** o que eu tenho dizer o que a minha marca
+- **17:59.60** ten a dizer o que ela representa para o
+- **18:01.68** mundo é isso que
+- **18:04.52** determina o eixo central da minha
+- **18:07.08** comunicação depois cara o outro
+- **18:10.32** Ele Vem Com base no que eu emito né se
+- **18:13.08** eu chego no meio de uma praça fala assim
+- **18:14.84** ó galera eu amo vocês quem ama vai vir
+- **18:17.68** se eu falo galera eu odeio vocês alguém
+- **18:20.28** vai vir tudo que eu emito atrai alguém
+- **18:23.88** tudo que eu emito atrai alguém então eu
+- **18:26.12** gasto muito mais energia pensando na
+- **18:28.80** qualidade da minha emissão E no quanto
+- **18:31.20** eu tenho clareza do que eu tenho para
+- **18:32.76** emitir do que do
+- **18:36.12** que no quem é o outro e como eu vou
+- **18:39.64** fazer para falar com o outro eu não
+- **18:41.60** quero falar com você eu quero falar o
+- **18:43.56** que eu tenho a dizer e se você for a
+- **18:45.52** pessoa certa você vai parar para me
+- **18:46.96** escutar percebe Então essa é a lógica e
+- **18:49.60** aí nicho segue a mesma coisa nicho é um
+- **18:53.76** enquadramento desnecessário porque
+- **18:56.48** vamos lá se você tem uma marca seja ela
+- **18:59.04** uma empresa uma marca pessoal você quer
+- **19:01.80** criar um movimento para ser mais
+- **19:04.12** reconhecido para ter uma comunidade mais
+- **19:05.80** engajada para se destacar e se
+- **19:07.68** diferenciar mais no seu
+- **19:09.60** mercado esse movimento ele não tem que
+- **19:12.80** ser criado com base no seu nicho o seu
+- **19:16.12** nicho se torna o movimento porque no
+- **19:18.92** fundo o seu nicho é você e é isso que te
+- **19:22.88** torna único e
+- **19:25.76** diferenciado não o seu nicho pô Davi mas
+- **19:28.84** pera aí eu sou um professor de de eu
+- **19:32.28** ensino na internet as pessoas A sei lá
+- **19:34.44** venderem mentoria beleza você ensina as
+- **19:37.04** pessoas a venderem mentoria Mas você
+- **19:39.48** sabe falar de vários outros assuntos e
+- **19:42.04** você tem no seu campo mental e simbólico
+- **19:45.32** vários outros assuntos que nada tem a
+- **19:47.08** ver com a venda de mentoria vender
+- **19:49.28** mentorias é a promessa ó vender
+- **19:52.20** mentorias é a
+- **19:56.40** promessa e o produto é sei lá uma
+- **19:59.56** consultoria de como vender mentoria
+- **20:03.96** beleza é uma consultoria para
+- **20:09.00** mentores beleza ótimo o lance é eu vou
+- **20:13.96** eu quero o quê vender mentoria Vou
+- **20:16.08** ensinar você aqui vender mentoria essa é
+- **20:17.84** a minha promessa então meu nicho é
+- **20:19.56** mentoria mas pera aí se eu for olhar pro
+- **20:21.88** movimento o movimento ele tá na parte de
+- **20:25.72** fora ele não tá nesse Campo que é o
+- **20:28.76** Campo da promessa que é determinado
+- **20:30.84** querendo ou não por um nicho ele tá no
+- **20:33.08** campo de fora no campo do porquê Ou seja
+- **20:37.00** muitas vezes eu não tô ensinando as
+- **20:38.44** pessoas a venderem mentoria para que que
+- **20:41.44** elas vão querer vender mentoria aí a
+- **20:43.12** pergunta é por que vender mentoria Então
+- **20:46.12** se faça a pergunta por que meu nicho Por
+- **20:49.12** que vender mentoria Ah porque a pessoa
+- **20:50.84** vai ter mais Liberdade vai ser mais bem
+- **20:53.68** paga Ah então o movimento não é sobre
+- **20:57.68** vender mentoria i o movimento é sobre
+- **21:03.40** liberdade dinheiro no
+- **21:09.00** bolso e paz de espírito
+- **21:13.56** Ah então eu posso criar uma uma uma um
+- **21:18.72** movimento que é o movimento pais e
+- **21:21.72** PX pais e piques o que eu quero é pais e
+- **21:24.64** piques pô beleza então o movimento ele é
+- **21:27.00** sobre pais e piques é sobre liberdade e
+- **21:30.04** dinheiro no bolso é sobre não ter tanta
+- **21:32.36** dor de cabeça é sobre não trabalhar
+- **21:34.28** demais é sobre não precisar perder a sua
+- **21:37.36** vida construindo um negócio enorme
+- **21:39.88** vendendo um monte de produto pelo
+- **21:41.72** contrário eu só preciso ter uma mentoria
+- **21:43.48** com poucos alunos que eu cobro mais caro
+- **21:45.60** e a minha vida é mais livre e mais
+- **21:48.40** leve então não tem nada a ver com o
+- **21:51.12** nicho em si é uma coisa que
+- **21:54.72** é é uma coisa que ela é intang
+- **21:59.40** uma coisa que ela é emocional ela é uma
+- **22:01.40** coisa que transcende a
+- **22:04.20** lógica transcende a racionalidade todo
+- **22:07.44** movimento ele transcende a racionalidade
+- **22:10.00** o motivo pelo qual eu quero fazer parte
+- **22:11.76** de um movimento é o motivo Olha eu quero
+- **22:13.48** ter pais e PX eu quero ter mais
+- **22:15.68** liberdade é uma coisa simbólica uma
+- **22:18.48** coisa
+- **22:19.36** existencial então o movimento ele sempre
+- **22:21.88** trabalha no motivo existencial PR as
+- **22:24.96** pessoas fazerem parte daquela comunidade
+- **22:27.36** não no motivo lógico e racional mas sim
+- **22:30.12** no motivo existencial que é cara eu
+- **22:32.72** quero liberdade eu quero paz e pics eu
+- **22:35.08** quero dinheiro no bolso liberdade
+- **22:37.28** sem dor de cabeça boa então o movimento
+- **22:39.60** ele é sobre liberdade e dinheiro no
+- **22:41.64** bolso sem dor de cabeça e aí quando eu
+- **22:45.12** venho pro campo de dentro que é o campo
+- **22:49.28** da Promessa aí sim eu desdobro isso em
+- **22:53.84** Ah você vai aprender a vender mentorias
+- **22:57.08** na internet só que vender mentorias na
+- **22:59.80** internet é o ok desse porquê Ou seja é
+- **23:03.12** só o caminho pro cara poder viver esse
+- **23:06.96** movimento então pro cara fazer parte
+- **23:09.72** desse movimento ele precisa vender
+- **23:11.28** mentorias através da internet mas não eu
+- **23:13.72** não vou passar a maior parte do meu
+- **23:15.36** tempo falando sobre vender mentorias na
+- **23:18.32** internet eu vou passar a maior parte do
+- **23:20.20** meu tempo falando sobre liberdade sobre
+- **23:22.60** ter pouca dor de cabeça sobre não atrair
+- **23:25.16** cliente ruim sobre pais e pics sobre uma
+- **23:28.00** vida mais mais
+- **23:29.44** leve Vocês estão entendendo não é
+- **23:32.52** difícil entender isso aqui então o
+- **23:34.52** movimento ele não é criado com base no
+- **23:36.88** nicho o movimento é criado com base na
+- **23:39.96** causa que é o
+- **23:42.60** motivo
+- **23:46.48** filosófico ele é criado com base no
+- **23:49.12** porquê que é o motivo filosófico que é o
+- **23:52.12** discurso que aí para criar o meu
+- **23:54.20** discurso eu preciso fazer aquele
+- **23:55.48** exercício da causa luta e legado né me
+- **23:59.32** perguntar o seguinte eu vou me perguntar
+- **24:03.96** por né eu vou me perguntar para onde e
+- **24:08.84** contra quê então é basicamente por
+- **24:12.28** estamos
+- **24:13.72** aqui contra que lutamos e para onde
+- **24:16.76** estamos indo Essa é a lógica para criar
+- **24:20.12** um
+- **24:22.28** movimento percebe E aí quando eu crio
+- **24:25.92** meu discurso aí S quando o meu discurso
+- **24:30.08** é criado né como é que é criado um
+- **24:31.68** discurso um discurso de movimento ele é
+- **24:34.16** criado com base nessa interseção aqui eu
+- **24:37.20** tenho por estamos aqui que é o
+- **24:42.60** porqu eu tenho o problema que é contra o
+- **24:46.12** que a gente luta e eu tenho o propósito
+- **24:50.44** que é para onde estamos indo então todo
+- **24:53.52** movimento ele tem um porquê de
+- **24:55.36** existência atual ele tem um problema a
+- **24:57.56** ser resolvido tem um propósito a ser
+- **24:59.36** alcançado a interseção entre essas três
+- **25:02.32** coisas forma uma coisa chamada discurso
+- **25:05.32** E aí quando eu vou lá para o Próximo
+- **25:08.48** exercício que é o do Círculo Dourado
+- **25:10.92** aqui o discurso ele tá nesse ponto de
+- **25:13.84** fora ou seja ele é
+- **25:17.32** existencial eu tô falando sobre isso
+- **25:19.72** aqui ó sobre por estamos aqui contra o
+- **25:23.64** que estamos lutando e qual propósito a
+- **25:26.52** gente vai alcançar para onde a gente
+- **25:28.56** está indo de fato para depois eu
+- **25:32.04** desdobrar isso aqui no ok que aí sim é o
+- **25:35.68** meu nicho e aí sim é a minha promessa
+- **25:38.04** então as três perguntas que eu tenho que
+- **25:41.84** me fazer não são ah qual meu nicho vou
+- **25:45.20** criar um movimento qual meu nicho não
+- **25:47.12** para criar um movimento as três
+- **25:48.80** primeiras perguntas que você precisa se
+- **25:50.68** fazer respectivamente é por
+- **25:58.80** esse
+- **26:02.48** movimento
+- **26:06.12** existe
+- **26:07.96** segundo contra
+- **26:11.72** que ele
+- **26:16.16** luta
+- **26:19.28** terceiro
+- **26:21.76** Qual o propósito
+- **26:25.80** dele ou seja para onde né a
+- **26:32.40** finalidade e eu preciso saber responder
+- **26:35.68** essas perguntas porque elas são
+- **26:37.36** perguntas sobre mim sobre a minha marca
+- **26:39.88** sobre aquilo que eu quero deixar no
+- **26:41.32** mercado sobre aquilo que eu quero
+- **26:42.88** comunicar aí sabendo responder essas
+- **26:46.36** três perguntas a união delas três forma
+- **26:50.20** uma coisa chamada
+- **26:54.96** discurso e através desse discur
+- **26:58.92** curso aí sim eu tenho aqui uma
+- **27:03.92** cosmovisão ou seja uma visão de mundo
+- **27:06.92** algo a comunicar pro mercado e aí a
+- **27:10.56** maior parte do meu conteúdo a maior
+- **27:12.76** parte do que eu vou produzir a maior
+- **27:15.12** parte das minhas campanhas tudo sempre
+- **27:18.00** vai apontar direta ou indiretamente para
+- **27:21.08** essa cosmovisão aqui
+- **27:24.48** cara tudo vai apontar direta ou
+- **27:27.24** indiretamente para essa cosmovisão
+- **27:32.60** aqui que é o meu discurso não é pro meu
+- **27:36.20** nicho e aí o meu nicho meu
+- **27:39.04** discurso é o meu nicho eu posso falar e
+- **27:42.28** posso articular e posso criar produtos e
+- **27:44.52** campanhas e conteúdos sobre todos os
+- **27:46.96** assuntos que se conectam com o meu
+- **27:49.32** discurso porque na verdade que que é
+- **27:52.24** criação de
+- **27:54.56** movimento que que é criação de movimento
+- **27:59.00** criação de
+- **28:00.28** Movimento Nada Mais É e basicamente é o
+- **28:03.16** seguinte eu defino um
+- **28:06.56** discurso e eu tenho uma tribo uma
+- **28:11.24** comunidade que segue um
+- **28:14.28** líder em direção a um
+- **28:20.44** propósito só que para chegar nesse
+- **28:22.92** propósito ela tem que derrotar um
+- **28:24.80** inimigo
+- **28:31.04** percebe esse Líder ele articula esse
+- **28:34.52** discurso então através da personalidade
+- **28:38.04** desse Líder né através de quem ele
+- **28:40.92** é e através do discurso que ele articula
+- **28:45.48** ele engaja uma comunidade essa audiência
+- **28:49.28** passa a se sentir parte de uma tribo e
+- **28:52.08** portanto deseja seguir esse líder e
+- **28:55.24** comprar desse Líder para atingir esse
+- **28:57.56** pró propósito essa promessa esse outro
+- **29:01.12** lugar esse lado de lá esse
+- **29:03.84** céu
+- **29:05.60** que o líder propõe e promete só que para
+- **29:09.68** isso ela precisa lutar contra um inimigo
+- **29:12.56** que é o vilão dessa história isso é um
+- **29:16.56** movimento Então como criar um movimento
+- **29:19.00** no meu nicho a primeira coisa cara eu
+- **29:20.68** preciso definir o
+- **29:23.00** discurso eu preciso definir o discurso
+- **29:26.44** ao invés de ficar apegado ao nicho Como
+- **29:28.96** criar o movimento no meu nicho muda a
+- **29:30.72** pergunta qual o meu
+- **29:32.76** discurso então ao invés de se perguntar
+- **29:36.16** como criar um movimento no seu nicho se
+- **29:38.64** pergunte qual o meu discurso o que eu
+- **29:42.12** tenho a dizer porque o movimento ele vai
+- **29:44.76** ser criado em cima dessa arquitetura de
+- **29:47.08** discurso em cima daquilo que você tem a
+- **29:49.52** dizer para essa tribo que a mensagem que
+- **29:52.32** essa tribo vai engajar as pessoas vão
+- **29:55.32** ter contato com essa mensagem vão itar
+- **29:58.64** nisso e portanto vão querer te seguir
+- **30:00.96** comprar de você ir atrás de você engajar
+- **30:03.92** na tua comunidade fazer
+- **30:06.72** parte e consequentemente se tornarem
+- **30:10.32** defensores fãs fiéis clientes aidos
+- **30:14.04** compradores felizes daquilo que você
+- **30:16.12** vende porque aquilo que você vende é o
+- **30:19.00** meio do caminho para isso
+- **30:22.60** acontecer tá
+- **30:24.60** claro claro ou não tá claro
+- **30:29.68** então a pergunta que vocês têm que se
+- **30:31.48** fazer é essa Qual é o meu
+- **30:35.08** discurso eu já expliquei para você como
+- **30:38.68** definir o teu discurso que é se pergunta
+- **30:42.32** por esse movimento existe contra que ele
+- **30:45.92** luta né E qual o propósito desse
+- **30:50.12** movimento aí você fala Davi mas eu não
+- **30:52.48** sei porque o meu movimento existe então
+- **30:54.64** pera aí agora a gente entender um outro
+- **30:56.84** problema que é a falta de
+- **30:59.40** autoconhecimento dos empresários do
+- **31:01.96** Brasil no geral as pessoas não sabem
+- **31:04.88** porque elas estão fazendo o que elas
+- **31:06.56** estão
+- **31:08.92** fazendo você não entende você não
+- **31:11.20** consegue compreender filosoficamente o
+- **31:14.20** motivo de existência da do teu
+- **31:16.28** negócio cara então fica muito difícil
+- **31:18.36** você criar uma comunicação autoral fica
+- **31:20.76** muito difícil você se diferenciar porque
+- **31:23.28** na sua cabeça não é claro o motivo de
+- **31:25.28** existência ex uma pergunta simples
+- **31:27.60** porque Por que você existe você não sabe
+- **31:30.64** responder você vem por motivo lógico né
+- **31:34.28** que é o normal eu pergunto para você
+- **31:36.08** pros mentorados Ah cara por que você
+- **31:37.76** existe por o seu negócio existe e o
+- **31:40.28** normal é que você fuja por motivo Lógico
+- **31:44.16** eu existo para ensinar pessoas a eu
+- **31:48.64** existo para vender roda de caminhão para
+- **31:52.52** caminhões que precisam de roda de
+- **31:54.56** caminhão n
+- **31:58.28** então por exemplo se eu perguntar pra
+- **31:59.92** companhia do Sono Beleza se eu perguntar
+- **32:03.20** pra companhia do sono que é cliente
+- **32:06.32** nossa e grande amiga também Cia do Sono
+- **32:09.20** a Cia do sono o que objetivamente ela
+- **32:12.72** vende tá o que objetivamente ela vende
+- **32:16.00** ela vende
+- **32:19.28** colchão
+- **32:23.00** travesseiro e conhecimento sobre sono
+- **32:28.36** tá conhecimento sobre sono é isso que
+- **32:31.08** objetivamente a Cia do Sono
+- **32:33.56** vende perfeito Qual a promessa deles a
+- **32:38.00** promessa deles é
+- **32:40.20** dormir
+- **32:42.00** melhor
+- **32:44.92** beleza só que se eu perguntar PR C do
+- **32:48.04** sono por ela faz o que ela faz eles não
+- **32:50.88** vão me responder para vender
+- **32:52.52** travesseiros e as pessoas dormirem
+- **32:54.92** melhor eles vão me responder o seguinte
+- **33:01.52** nós
+- **33:03.08** vamos
+- **33:04.84** mudar o sono do
+- **33:09.80** mundo pois o
+- **33:13.12** sono não
+- **33:15.08** é um
+- **33:17.72** pilar da
+- **33:21.88** Saúde ele é a base
+- **33:28.52** ouse acordar então o grande ideal da Cia
+- **33:32.16** do sono é ouse
+- **33:37.20** acordar e por ouse acordar se eles
+- **33:41.64** vendem sono justamente porque a ideia
+- **33:45.20** deles é acordar as pessoas pra ideia de
+- **33:47.84** que o sono é na verdade a base da saúde
+- **33:50.40** e da performance humana é o Pilar mais
+- **33:53.44** importante da sua
+- **33:55.96** saúde e eles vão mudar o sono do mundo
+- **33:59.36** diminuindo a estatística de ansiedade de
+- **34:01.60** barn de de várias
+- **34:04.36** coisas uma revolução na saúde públ a
+- **34:07.56** partir do Sono isso é o movimento da Cia
+- **34:10.48** do sono e aí isso dá a possibilidade
+- **34:12.84** deles de venderem melatonina de venderem
+- **34:15.36** café de
+- **34:16.92** venderem conhecimento sobre Sona
+- **34:19.56** academia de alta performance fazer o que
+- **34:21.36** eles quiserem cara porque toda a marca
+- **34:24.24** tá articulada em cima da ideia de ousar
+- **34:26.60** acordar
+- **34:28.28** não em cima da ideia de vender
+- **34:31.96** colchão
+- **34:33.84** compreendem só que o Cadu e o
+- **34:36.96** Felipe que são pai e filho que comandam
+- **34:39.60** a a c do sono hoje se eu pergunto para
+- **34:42.68** eles isso eles sabem me responder ao pé
+- **34:44.88** da letra na ponta da
+- **34:47.64** língua então vocês T que saber o motivo
+- **34:51.48** existencial por trás do negócio de vocês
+- **34:54.64** o significado existencial por trás do
+- **34:58.12** negócio de vocês se eu não sou capaz de
+- **35:00.12** compreender isso eu nunca vou conseguir
+- **35:02.04** me diferenciar eu nunca vou conseguir me
+- **35:04.72** destacar Porque na minha cabeça eu sou
+- **35:07.28** só mais
+- **35:08.44** um na minha cabeça eu sou só mais um
+- **35:11.36** então se torna até de certa forma
+- **35:13.36** hipócrita Porque você diz Davi eu não
+- **35:15.36** quero ser mais um pera mas na tua cabeça
+- **35:16.96** tu é mais um na tua cabeça tu não tem
+- **35:20.08** nenhum elemento que te deu um
+- **35:22.48** significado um pouco mais transcendente
+- **35:25.20** existencial e e e e s
+- **35:29.80** pra motivação de existência da sua marca
+- **35:32.20** portanto ela é mais uma ela vende o que
+- **35:34.08** ela vende público que ela vende Então
+- **35:36.96** essa é uma meditação que todo empresário
+- **35:39.84** tem que ter todo especialista tem que
+- **35:42.16** ter todo criador de conteúdo tem que ter
+- **35:44.92** uma meditação em cima desse eixo de qual
+- **35:48.16** é que é o motivo central de existência
+- **35:51.68** do meu negócio Qual é que
+- **35:54.52** é o eixo central que vira para mim di ó
+- **35:58.40** cara eu existo por isso essa é a causa
+- **36:01.92** Esse é o discurso é isso que o meu
+- **36:04.32** negócio defende portanto se é isso que
+- **36:06.72** Ele defende todo o conteúdo que vai ser
+- **36:08.92** criado em volta tudo que vai ser
+- **36:10.36** articulado em volta todas as campanhas
+- **36:12.56** que eu vou criar a partir daí os
+- **36:13.84** anúncios que eu vou criar a partir daí
+- **36:15.56** né os conteúdos que eu vou criar a
+- **36:17.56** partir daí os produtos que eu vou criar
+- **36:19.32** a partir daí todos eles começam ou
+- **36:21.92** terminam nesse
+- **36:24.96** discurso Aí sim aí Você tá jogando o
+- **36:28.60** jogo certo aí Você tá jogando o jogo de
+- **36:30.40** gente
+- **36:31.40** grande do contrário não você não vai
+- **36:33.72** conseguir criar movimento porque você
+- **36:35.08** não consegue respondera simples que é
+- **36:36.88** porque que você existe aí como é que
+- **36:38.48** você quer criar movimento né como é que
+- **36:41.04** você quer ter a capacidade cara eu quero
+- **36:42.76** criar movimento tá beleza você quer
+- **36:44.40** criar movimento mas como é que
+- **36:46.72** você quer criar
+- **36:48.20** movimento sem saber responder uma
+- **36:50.64** pergunta simples que é porque esse
+- **36:52.44** movimento
+- **36:55.52** existe aí a partir do momento que eu
+- **36:58.32** tenho clareza desse discurso eu vou
+- **37:00.04** desdobrar esse discurso em elementos de
+- **37:02.24** criação de movimento que são o grande
+- **37:04.52** ideal o inimigo a personalidade do líder
+- **37:07.96** e a tribo E aí dentro da comunidade eu
+- **37:10.80** tenho os elementos de engajamento de uma
+- **37:12.72** comunidade que são eles os rituais são
+- **37:15.96** eles as histórias são eles os símbolos
+- **37:19.00** são eles as crenças eu tenho diversos
+- **37:21.36** elementos de construção de uma
+- **37:23.44** comunidade só que esses elementos de
+- **37:25.04** construção de uma comunidade eles não
+- **37:26.56** são início
+- **37:29.92** eles não são a chama que faz a coisa
+- **37:33.04** existir eles são desdobramentos táticos
+- **37:35.28** são elementos que você tem que dar check
+- **37:36.84** Tem que criar cada um beleza dar Check e
+- **37:39.00** comunicar eles na sua linha editorial E
+- **37:42.48** aí você vai tá criando movimento porque
+- **37:44.24** naturalmente quando você quando você usa
+- **37:46.60** esses elementos você vai est fazendo a
+- **37:48.60** comunidade se engajar com ele são
+- **37:50.52** elementos que servem para engajar a
+- **37:52.00** comunidade movimento eles servem para
+- **37:53.88** isso eles servem para isso osil
+- **37:58.28** de movo servem criar movimento Então
+- **38:00.84** como é que eu faço criar movimento é só
+- **38:03.08** aplicar os pilares é só pegar os pilares
+- **38:05.52** e colocar cada um no seu no seu objetivo
+- **38:08.68** então objetivamente que ten que entender
+- **38:11.08** Quais são os
+- **38:12.72** pilares e o objetivo de cada um
+- **38:15.48** deles se eu compreendo Quais são os
+- **38:19.40** pilares eu sou capaz de arular comprend
+- **38:22.28** os objetivos de um doses
+- **38:27.56** estratégia de criação de
+- **38:31.60** movimento ué qual é a dificuldade Então
+- **38:35.92** por que que vocês já não fizeram isso ah
+- **38:39.28** porque eu não conheço os pilares eu não
+- **38:41.68** conheço como aplicar cada um deles Ah
+- **38:43.48** então você tem que ser aluno de um dos
+- **38:44.92** meus
+- **38:46.60** programas e eu te recomendo vir ao ether
+- **38:49.60** summit nos dias 7 e 8 de dezembro aqui
+- **38:51.84** em Floripa que vão ser dois dias para te
+- **38:54.16** entregar o como onde eu vou te explicar
+- **38:56.56** esses Pilares e vou te mostrar como
+- **38:59.16** executar cada um deles então tem que vir
+- **39:02.56** a summit 7 e 8 de dezembro em Floripa só
+- **39:07.52** ir lá no meu Direct em Qualquer postagem
+- **39:09.72** minha e digitar a palavra ingresso vai
+- **39:13.68** poder estar no summit e
+- **39:17.76** automaticamente aprender esses Pilares
+- **39:20.04** arular esses pilares e
+- **39:22.52** poder atir
+- **39:28.52** pergunta alguma
+- **39:31.20** pergunta então é simples como criar
+- **39:33.64** movimento no meu nicho eu compreendo os
+- **39:35.52** pilares da criação de um movimento eu
+- **39:38.28** medito e entendo meu discurso e eu
+- **39:40.76** aplico esse discurso nesses Pilares eu
+- **39:43.36** pego esses Pilares eu uso na minha
+- **39:44.92** comunicação são Pilares pré-definidos é
+- **39:47.28** um método eu pego esse método uso esse
+- **39:49.44** método na minha comunicação cada coisa
+- **39:51.80** no seu lugar e com a sua devida função
+- **39:53.80** Eu tenho um princípio né que é sei lá
+- **39:56.20** história de criação
+- **39:57.88** Esse princípio jornada do líder
+- **40:00.20** princípio contar a própria história em
+- **40:02.72** certa
+- **40:04.48** estrutura e aí portanto eu tenho uma
+- **40:07.92** estrutura dessa história que é a jornada
+- **40:10.40** do líder se essa história for contada
+- **40:12.64** nessa
+- **40:13.72** estrutura ela vai ter o objetivo que ela
+- **40:16.48** tem que é gerar a autoridade do líder na
+- **40:19.36** cabeça das pessoas então eu conto essa
+- **40:21.00** história nessa estrutura coloco lá num
+- **40:23.36** destaque numa sequência de histórias num
+- **40:25.04** post eu posso fazer o que eu quiser com
+- **40:26.32** essa história se eu tem a história nessa
+- **40:28.08** estrutura ela cumpre a sua função beleza
+- **40:29.92** próximo crença como é que eu uso crença
+- **40:32.60** uso crença para isso isso isso Beleza
+- **40:34.40** então assim ó
+- **40:36.40** todo Pilar do movimento todo toda
+- **40:39.88** ferramenta para criar um movimento ela
+- **40:41.72** tem a sua devida função então pego a
+- **40:44.04** ferramenta uso pra função eu quero
+- **40:46.28** martelar uma parede do que que eu
+- **40:48.44** preciso para martelar uma parede de um
+- **40:50.36** martelo de um prego eu pego o martelo e
+- **40:52.52** boto ali bato no
+- **40:55.20** prego e aí o martelo vai ter martelado
+- **40:58.00** com os pilares de movimento é
+- **40:59.56** igual cara pega o martelo e bate na na
+- **41:02.08** parede com prego é simples é só você ter
+- **41:05.60** o martelo e ter o
+- **41:07.40** prego a menor dificuldade n tem a menor
+- **41:14.32** dificuldade o que precisa ser
+- **41:16.40** compreendido por vocês é porque que
+- **41:17.72** vocês ainda não fizeram essa você
+- **41:19.12** é tão simples assim ah aí vamos ter
+- **41:20.64** vários outros motivos e a sua inação e a
+- **41:23.72** falta de clareza sobre o que você quer
+- **41:25.48** comunicar e a falta de entendimento de
+- **41:27.72** cada um dos pilares cada um vai ter o
+- **41:29.92** seu motivo mas o o objetivo para criar
+- **41:32.48** né e na prática Como eu crio um
+- **41:34.96** movimento em qualquer nicho é
+- **41:37.48** assim eu
+- **41:39.44** pego os pilares de movimento e adapto
+- **41:43.28** pro meu nicho para quem sou eu para
+- **41:45.96** minha comunicação e pro meu
+- **41:48.88** discurso é difícil aplicar para mim né
+- **41:51.76** porque você não sabe quem é você então a
+- **41:53.80** gente tem um segundo problema que é
+- **41:56.24** realmente aí na na minha visão o a maior
+- **41:58.88** doença que existe no
+- **42:01.20** digital que é a falta das pessoas de
+- **42:03.92** identidade própri elas não reconhecem o
+- **42:07.28** os próprios motivos existenciais elas
+- **42:11.00** não reconhecem a própria identidade como
+- **42:14.32** elas não reconhecem a própria identidade
+- **42:16.52** toda pergunta que eu fizer que for uma
+- **42:18.32** resposta que vem de dentro você não
+- **42:19.96** consegue responder e é por isso que
+- **42:21.68** criar movimento é tão difícil porque o
+- **42:23.80** movimento ele não é uma estrutura criada
+- **42:28.00** de fora para dentro ela é uma estrutura
+- **42:29.88** criada de dentro para fora eu preciso
+- **42:31.52** saber quem eu sou o líder precisa saber
+- **42:33.96** quem é e ter muita convicção do
+- **42:35.76** movimento que el tá criando e é isso que
+- **42:38.08** dific o
+- **42:39.52** processo belha gente junto então beijo
+- **42:43.56** para vocês até amanhã meia nesse mesmo
+- **42:46.84** horário nesse mesmo canal amanhã a gente
+- **42:49.04** vai falar sobre Vamos fazer uma análise
+- **42:51.60** vamos analisar um lançamento junto aqui
+- **42:54.24** e observar os pilares de criação de
+- **42:56.20** movimento
+- **42:58.52** presentes beleza beijo para vocês
+- **43:00.76** estamos junto amanhã meio-dia mesmo
+- **43:02.56** horário mesmo canal estamos aqui
+- **43:04.12** novamente
+<!-- TRANSCRIPT-END -->

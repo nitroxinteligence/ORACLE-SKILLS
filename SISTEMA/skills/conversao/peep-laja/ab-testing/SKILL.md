@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-582c1a5114094d593f6c
+name: ab-testing-conversao
 description: "Desenhar teste A/B, métrica, amostra e decisão. Use em Conversão / Funis."
 metadata:
   departamento: conversao
   especialista: peep-laja
   skill-id: CNV-FUN-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # ab-testing
 
 ## Especialista e contexto

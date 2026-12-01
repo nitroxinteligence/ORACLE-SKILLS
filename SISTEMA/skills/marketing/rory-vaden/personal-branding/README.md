@@ -23,7 +23,7 @@ Skills instaladas:
 
 Especialista de consulta obrigatória: SISTEMA/recursos-skills/perfis/rory-vaden/README (recurso externo: SISTEMA/recursos-skills/perfis/rory-vaden/README; não incluído nesta distribuição). A skill especializada recupera o modelo pertinente e pelo menos uma fonte do acervo, preservando atribuição e limites.
 
-- [[arquitetura]]
+- [[SISTEMA/skills/marketing/rory-vaden/personal-branding/arquitetura]]
 - [[pesquisa-de-skills]]
 - [[escolha-do-especialista]]
 - [[etl-e-manutencao]]

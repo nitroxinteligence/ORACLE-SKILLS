@@ -1,0 +1,1558 @@
+---
+id: "dr-tratados-transcricoes-yt-0yiw87fc-8s"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/0yIw87fC_8s.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=0yIw87fC_8s"
+source_path: "brutos/davi/youtube_native/0yIw87fC_8s.json"
+captured_at: "2026-10-21T18:59:29-03:00"
+sha256: "a282bd8b6c56a780a671b9830059e6058d8335a202b9e34e869bf142b4b7b972"
+trust_status: "unreviewed"
+source_id: "yt:0yIw87fC_8s"
+source_date: "2024-09-06"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 4040
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #1: A verdade sobre a campanha do Pablo Marçal (análise técnica)
+
+Fonte: [Hora Idealista #1: A verdade sobre a campanha do Pablo Marçal (análise técnica)](https://www.youtube.com/watch?v=0yIw87fC_8s). Publicação: 2024-09-06. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/0yIw87fC_8s.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/bolhas-e-algoritmos|Bolhas e algoritmos]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao|Atenção e viralização]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:02.24** tá vivo Bora tá ao vivo tá eu tô ouvindo
+- **00:04.96** no YouTube também tá
+- **00:07.00** ouvindo E aí como é que vocês estão
+- **00:11.52** beleza finalmente voltamos à nossas
+- **00:14.40** lives diárias verifica aí fica um
+- **00:16.44** pouquinho aí para ver se vai tá tudo
+- **00:17.68** certo vamos vamos verificar os ajes
+- **00:19.56** técnicos primeiro ajustes técnicos é a
+- **00:21.92** primeira vez que fazemos a Live assim né
+- **00:23.60** minha gente e aí como é que vocês
+- **00:26.24** estão deixa eu abrir aqui no Instagram
+- **00:28.92** também avisando que estou ao vivo no
+- **00:33.64** YouTube tá tudo certo
+- **00:35.88** aí encerra os outros aplicativos aqui
+- **00:39.48** do do computador para não correr risco
+- **00:42.00** do OBS do nada
+- **00:46.60** decidir Ih eu encerrei o Chrome Será que
+- **00:49.32** isso cai no YouTube
+- **00:53.88** não e aí
+- **01:01.64** bom vamos começar
+- **01:03.00** então vou falar pro pessoal digitar
+- **01:05.64** YouTube Isso vai lá no Stories faz um
+- **01:08.72** storyzin tem minha conta aí não tem não
+- **01:11.64** mas
+- **01:12.56** euat YouTube isso isso C no link E aí
+- **01:16.48** galera como é que vocês estão tudo bem
+- **01:19.80** vem pro
+- **01:22.20** YouTube estamos começando as nossas
+- **01:24.48** lives diárias agora oficialmente no
+- **01:27.56** YouTube com essa esse UD esse áudio
+- **01:31.48** bonito esse áudio maravilhoso esse áudio
+- **01:34.32** diferente
+- **01:35.76** né temos esse áudio bonito esse áudio
+- **01:38.56** maravilhoso esse áudio diferente deixa
+- **01:40.20** eu falar baixinho aqui porque se eu
+- **01:41.28** ficar muito perto eu sei que incomoda
+- **01:43.00** mas é só de sacanagem mesmo estamos
+- **01:45.40** começando aqui a nossa Live ao vivo no
+- **01:47.76** YouTube se você tá aqui vai lá no canal
+- **01:50.16** Davi Ribas joga Davi Ribas no YouTube e
+- **01:52.16** entra ao vivo tá a Live ela vai ser
+- **01:54.80** focada aqui no YouTube onde eu vou jogar
+- **01:56.80** o iPad na tela vou trazer análises
+- **01:59.12** práticas a a gente agora inicia uma nova
+- **02:01.92** fase de fato das nossas lives diárias
+- **02:03.92** onde a gente vai est fazendo elas com
+- **02:05.28** muito mais qualidade e eu vou poder
+- **02:07.12** trazer para vocês também um conteúdo
+- **02:09.72** muito mais prático muito mais técnico
+- **02:13.24** muito mais aprofundado porque afinal
+- **02:15.92** temos ferramentas para isso né pessoal
+- **02:18.52** do Instagram eu abri aqui no Instagram
+- **02:20.20** só para avisar vocês que eu tô ao vivo
+- **02:22.76** no YouTube beleza só abrir aqui para
+- **02:24.80** avisar vocês que eu tô ao vivo no
+- **02:26.56** YouTube Então sai da Live do Instagram e
+- **02:28.36** vem pro YouTube bom minha gente vocês me
+- **02:31.68** pediram E vocês estão me pedindo há
+- **02:33.88** algumas semanas para falar da campanha
+- **02:36.00** do Pablo né Davi fala da campanha do
+- **02:38.12** Pablo Marsal explica com a tua visão com
+- **02:41.76** a sua análise técnica com a sua visão de
+- **02:43.84** especialista o que que tá acontecendo
+- **02:45.96** que eu não tô entendendo nada e o pouco
+- **02:47.96** que eu tô entendendo Tá me deixando
+- **02:49.24** confuso né a maior parte dos
+- **02:51.16** empreendedores dos empresários que me
+- **02:52.68** seguem aqui estão com essa mesma questão
+- **02:54.68** me explica na visão de movimento não é
+- **02:57.20** na visão de movimento na visão de
+- **02:59.04** comunicação
+- **03:00.36** como estrategista de comunicação como
+- **03:02.92** especialista em movimento de fato me
+- **03:04.80** explica o que que tá acontecendo naquela
+- **03:06.48** campanha do Pablo Marsal beleza e eu vou
+- **03:09.60** explicar para vocês é simples e eu vou
+- **03:11.80** mostrar para vocês a verdade por trás eu
+- **03:14.04** vou mostrar para vocês que tem método
+- **03:15.96** por trás que tem coisa acontecendo por
+- **03:18.20** trás que tem um porquê tudo que tá
+- **03:20.72** acontecendo e para que vocês não só
+- **03:23.32** possam usar algumas das estratégias que
+- **03:28.00** ele tá utilizando mas também entender
+- **03:31.04** como entender a política como entender a
+- **03:34.04** democracia na nova fase na fase digital
+- **03:37.80** no mercado da atenção na economia da
+- **03:39.84** atenção como que nós como cidadãos
+- **03:41.96** ficamos ali como que nós como experts
+- **03:44.68** como pessoas que vivem do mercado
+- **03:47.00** digital ficamos nessa era da informação
+- **03:50.44** onde pela primeira vez um né membro do
+- **03:53.88** nosso setor tá se tornando prefeito de
+- **03:56.28** São Paulo Provavelmente vou ser sincero
+- **03:58.32** com vocês ele vai ser prefeito de São
+- **04:00.60** Paulo e eu vou explicar PR vocês o
+- **04:03.68** porquê Vamos jogar aqui no iPad Olha que
+- **04:06.48** coisa bonita Vamos jogar aqui no iPad vê
+- **04:08.76** se vocês conseguem ver o iPad aí através
+- **04:11.68** do YouTube tá para entender o que que tá
+- **04:14.68** acontecendo a primeira coisa que vocês
+- **04:16.52** tem que entender é o seguinte minha
+- **04:17.80** gente gente joga Davi Ribas no YouTube
+- **04:19.92** joga Davi Ribas no YouTube ô meu Deus ó
+- **04:23.80** joga pesquisa Davi
+- **04:27.48** Ribas no YouTube
+- **04:31.64** tô ao vivo no YouTube só ir pro YouTube
+- **04:34.84** tá ó que coisa bonita Nossa tá bonito
+- **04:38.12** demais isso aqui minha gente olha só
+- **04:40.12** vamos lá vamos lá vamos lá vamos
+- **04:42.08** entender uma coisa aqui vamos entender
+- **04:43.80** uma coisa extremamente importante aqui
+- **04:51.56** correto Ô Luiz Ô Luiz Chega aí
+- **04:57.12** rapidão eu preciso que esse outro cabo
+- **05:00.00** aqui carregue o meu carregue o meu
+- **05:01.80** notebook é possível Bota ele aí digita
+- **05:05.44** YouTube digita YouTube aqui que vocês
+- **05:07.48** vão pro YouTube também tá você vai
+- **05:09.56** recebendo Direct o link você vai recebo
+- **05:11.12** Direct o link nessa primeira Live a
+- **05:12.72** gente tá com a alguns fixa tá fixado
+- **05:16.76** YouTube ó
+- **05:20.48** digita YouTube nessa primeira Live a
+- **05:23.64** gente tá com Unos ajustes técnicos aqui
+- **05:25.48** né mas faz parte primeira vez que a
+- **05:27.68** gente faz aqui estamos aprendendo
+- **05:33.44** né estamos aprendendo mas vou fazer o
+- **05:37.12** seguinte vou mutar a Live do Instagram
+- **05:39.44** beijo para vocês vem pro YouTube ó bom
+- **05:42.40** beleza agora vocês que estão aqui no
+- **05:43.68** YouTube comigo vamos analisar essa
+- **05:46.00** campanha do Pablo e vamos entender o que
+- **05:47.76** que tá acontecendo tá a primeira coisa
+- **05:49.88** que você tem que entender é a linha do
+- **05:52.32** tempo da comunicologia né a linha do
+- **05:55.28** tempo da comunicação Então eu quero que
+- **05:57.20** vocês Imaginem que existe de fato uma
+- **05:59.04** linha do tempo
+- **06:00.36** existe de fato uma linha do tempo e que
+- **06:02.52** nessa linha do tempo o modo com que as
+- **06:05.60** pessoas se comunicam o modo com que
+- **06:07.68** essas pessoas entram em contato com a
+- **06:09.80** verdade e o modo com que as pessoas
+- **06:11.84** compram ele mudou ao longo do tempo
+- **06:14.28** Então desenha comigo aqui essa linha do
+- **06:16.20** tempo e dentro dessa linha do tempo nós
+- **06:19.04** temos o seguinte nós temos três grandes
+- **06:21.52** eras da comunicação três grandes
+- **06:24.88** mercados da comunicação a gente teve a
+- **06:27.44** comunicação unidimensional
+- **06:32.48** a gente teve a
+- **06:33.88** comunicação
+- **06:38.44** bidimensional e a gente agora entrou na
+- **06:41.28** era né a nossa era atual é a era da
+- **06:46.60** comunicação
+- **06:50.36** multidimensional então a gente teve a
+- **06:52.48** era unidimensional a gente teve a era
+- **06:55.44** bidimensional e a gente tá na era da
+- **06:57.40** comunicação multidimensional que que
+- **07:00.00** isso traz pra gente que que isso
+- **07:01.80** significa de fato significa que
+- **07:05.16** antigamente lá no começo quando a
+- **07:08.16** televisão era um monopólio né quando o
+- **07:10.52** monopólio eraa um monopólio televisivo P
+- **07:13.60** tua avó lembra disso teus pais talvez
+- **07:15.72** lembrem disso a minha eu tinha uma bisa
+- **07:18.20** né dona Creusa que faleceu há um tempo
+- **07:21.60** atrás que Deus a tenha a dona creus ela
+- **07:24.12** dava Boa noite pro William Bonner né
+- **07:25.76** então não sei se vocês vocês tem uma voz
+- **07:27.80** assim qualquer Com certeza alguém que tá
+- **07:29.56** tá aqui ao vivo tem uma voz assim né que
+- **07:32.32** sentava no para assistir o jornal aí
+- **07:35.56** William Bonner dizia Boa noite e a dona
+- **07:38.28** Creusa Boa noite ela respondi William
+- **07:40.84** boner por quê Porque a comunicação ali
+- **07:43.28** ela era uma comunicação unidimensional
+- **07:45.64** que que isso significa que só existia
+- **07:47.80** uma dimensão existia a TV a pessoa
+- **07:52.16** assistia a TV e a TV era a verdade o que
+- **07:57.68** era famoso na TV era Famoso No Mundo
+- **08:00.04** o que era verdade na TV era verdade
+- **08:01.92** mundo só existia um canal de comunicação
+- **08:04.96** a TV e o rádio inicialmente né tanto
+- **08:07.88** rádio quanto a TV eles eram comunicação
+- **08:11.48** unidimensional então a pessoa ouvia
+- **08:14.76** ouvia no rádio ouv ouv na TV e ela vi
+- **08:18.40** aquilo como uma verdade e a informação
+- **08:20.64** que vinha era informação que a TV trazia
+- **08:22.80** pra gente sim ou não er informação que a
+- **08:25.36** TV trazia PR
+- **08:26.72** gente depois um
+- **08:30.04** a gente teve um segundo nível que foi o
+- **08:32.60** nível
+- **08:34.16** bidimensional Quando nasceu a internet
+- **08:37.40** 1.0 que que era internet 1.0 era era a
+- **08:41.84** era dos blogs era do Facebook então a
+- **08:44.80** gente teve os blogs a gente teve o
+- **08:48.44** Facebook
+- **08:50.76** nut aquelas primeiras redes sociais onde
+- **08:54.64** a comunicação era bidimensional
+- **08:57.80** então os canais publicavam haviam
+- **09:00.88** publicações as pessoas publicavam
+- **09:03.40** conteúdo e as outras pessoas interagiam
+- **09:06.48** diretamente era uma interação direta
+- **09:08.88** você publicava eu ia lá e comentava na
+- **09:11.40** sua publicação o texto era escrito não é
+- **09:15.28** e a era ela era voltada à informação as
+- **09:17.64** pessoas de fato paravam para ler o que
+- **09:19.84** as outras escreviam as pessoas Liam umas
+- **09:23.56** AAS outras na rede social nas redes
+- **09:26.40** sociais tradicionais as suas postavam as
+- **09:30.08** outras iam lá e comentavam conversavam
+- **09:32.60** sabe chat do or chat da Wall aquilo ali
+- **09:36.08** era comunicação bidimensional existiam
+- **09:38.20** duas
+- **09:40.12** dimensões a dimensão do eu publicar e a
+- **09:44.24** dimensão do você interagir então existia
+- **09:47.40** uma dimensão que era a t falava a gente
+- **09:50.56** assistia a t falava a gente ouvia E aí
+- **09:53.40** passou a nascer uma segunda dimensão
+- **09:56.24** onde as pessoas postavam
+- **09:59.56** Mastin uma segunda dimensão onde a gente
+- **10:03.08** interagia só que agora a gente chegou na
+- **10:05.48** Terceira Dimensão da internet onde a
+- **10:09.84** comunicação ela se tornou
+- **10:12.64** multidimensional Então você posta várias
+- **10:16.04** pessoas interagem e o processo de
+- **10:18.64** distribuição não é um processo orgânico
+- **10:21.16** linear de distribuição O que que
+- **10:22.76** significa no Facebook no Orkut a entrega
+- **10:27.76** era muito grande a entrega era quase
+- **10:29.52** 100% porque o foco era todas as pessoas
+- **10:32.36** conversarem entre si agora na era das
+- **10:35.40** redes sociais o que que acabou
+- **10:36.64** acontecendo existe uma coisa chamada
+- **10:39.64** algoritmo e os algoritmos das redes
+- **10:42.68** sociais eles são ritmos eles têm uma
+- **10:46.40** comunicação rítmica eles ditam o ritmo o
+- **10:49.72** ritmo do qu da atenção das pessoas
+- **10:51.96** porque a nova economia não é a economia
+- **10:54.32** da informação como um dia foi
+- **10:59.92** tá sem som no YouTube
+- **11:03.76** galera tá sem som no
+- **11:08.08** YouTube Princípio não tá sem som no
+- **11:10.28** YouTube
+- **11:11.64** não ô Luiz chega aí ô
+- **11:18.12** Luiz disseram que tá sem som no YouTube
+- **11:20.72** verifica Aí disseram que tá sem som no
+- **11:26.08** YouTube galera aqui vai ficar sem som
+- **11:28.52** mesmo
+- **11:30.04** no YouTube vai ter som aqui tá com som
+- **11:33.04** no YouTube
+- **11:35.08** normal o som é no YouTube
+- **11:37.96** galera tá o som é no YouTube Beleza tamo
+- **11:50.32** junto Fechou daqui a pouco ele daqui a
+- **11:52.88** pouco ele ajusta aí mas o som está
+- **11:54.76** saindo beleza não me
+- **11:57.00** enlouqueçam não me enque
+- **12:00.32** tá o som é no YouTube Bom vamos lá vamos
+- **12:03.84** voltar tava dizendo o seguinte a nova
+- **12:06.76** economia ela é economia da
+- **12:09.32** atenção a nova economia é a economia da
+- **12:12.16** atenção sendo a economia da atenção e
+- **12:14.84** sendo um mercado
+- **12:16.24** multidimensional ou seja várias
+- **12:18.56** dimensões de interações acontecendo ao
+- **12:20.72** mesmo tempo como é que o algoritmo das
+- **12:23.36** redes sociais funciona vamos lá vamos
+- **12:25.24** entender isso aqui isso aqui é uma aula
+- **12:26.64** poderosa como é que o algoritmo das
+- **12:29.28** redes sociais funciona o algoritmo das
+- **12:31.44** redes sociais funciona de maneira
+- **12:34.88** identitária e além de de maneira
+- **12:37.36** identitária ele funciona de maneira
+- **12:40.72** multidimensional que que é identitário e
+- **12:43.64** multidimensional significa que ele vai
+- **12:46.64** ter várias dimensões de interação ao
+- **12:48.76** mesmo tempo e que ele vai pulverizar o
+- **12:50.68** seu conteúdo para várias dimensões de
+- **12:53.36** comunicação ao mesmo tempo ao mesmo
+- **12:56.72** tempo que ao mesmo tempo que
+- **13:00.36** ele tem também uma comunicação
+- **13:03.36** identitária e isso aqui é
+- **13:05.36** importantíssimo pra gente entender o que
+- **13:07.00** que tá acontecendo na campanha do Pablo
+- **13:08.56** Marçal porque se eu entendo o que
+- **13:11.00** significa comunicação identitária eu
+- **13:13.92** entendo o que que tá acontecendo de fato
+- **13:15.68** na campanha do Pablo e só assim eu posso
+- **13:18.60** entender de fato O que que significa
+- **13:20.84** comunicação identitária significa que o
+- **13:23.24** algoritmo das redes sociais ele só vai
+- **13:25.44** me entregar as verdades os discursos e a
+- **13:29.12** a comunicação das Tribos que eu
+- **13:31.64** pertenço então o algoritmo das redes
+- **13:34.04** sociais ele é seletivo na entrega ele só
+- **13:36.56** te entrega as coisas que você interage E
+- **13:38.92** você só interage com as coisas que você
+- **13:41.52** pertence então ele só entrega as coisas
+- **13:44.12** que você interage E você só interage com
+- **13:46.40** as coisas que você pertence sendo assim
+- **13:50.24** toda toda a comunicação da nova era do
+- **13:53.32** digital ela é pautada no
+- **13:56.08** pertencimento ela é pautada no ato de
+- **13:58.44** pertencer se eu pertenço se eu me
+- **14:00.52** conecto se eu interajo com aquilo é
+- **14:02.64** natural que o algoritmo das redes
+- **14:04.24** sociais vá me entregar mais daquilo
+- **14:07.48** então é como se a comunicação não fosse
+- **14:10.40** mais uma grande camada de ozônio aberta
+- **14:13.36** que pega todo mundo agora a comunicação
+- **14:16.72** multidimensional e identitária ela
+- **14:19.16** funciona em pequenas
+- **14:21.40** bolhas guarda isso aqui Guarda essa
+- **14:24.64** palavra
+- **14:26.28** bolha porque essa é a estratégia
+- **14:28.48** principal do Pablo Maral a criação de
+- **14:31.12** bolhas uma tribo que que é uma tribo que
+- **14:34.36** que é uma comunidade uma tribo ou uma
+- **14:36.72** comunidade ela nada mais é do que uma
+- **14:40.96** bolha um
+- **14:42.88** lugar onde há um conjunto de
+- **14:46.96** histórias onde há um conjunto de
+- **14:52.84** comportamentos e um conjunto de regras
+- **14:56.00** Morais
+- **14:59.16** Beleza então existem histórias existem
+- **15:01.12** comportamentos existem regras Morais que
+- **15:03.40** são comuns a essa bolha e como o
+- **15:06.16** algoritmo das redes sociais só vai
+- **15:08.28** entregar para essa bolha o que ela já
+- **15:10.24** interage as pessoas de dentro da bolha
+- **15:12.52** nunca recebem nada de fora da bolha
+- **15:14.48** Então vamos lá Vocês entenderam até aqui
+- **15:17.40** isso aqui fez sentido até aqui por que
+- **15:19.72** que eu tô perguntando se fez sentido até
+- **15:21.36** aqui tá Por que que eu tô perguntando se
+- **15:23.36** fez sentido até aqui porque se houver
+- **15:25.84** feito sentido até aqui é aí que vocês
+- **15:27.40** vão entender o próximo passo
+- **15:30.24** é aí que vocês vão entender do que de
+- **15:31.64** fato eu tô falando tá é aí que vocês vão
+- **15:34.24** entender de fato do que eu tô falando se
+- **15:35.60** vocês entenderem isso aqui por quê Por
+- **15:38.48** quê Porque se o algoritmo das redes
+- **15:42.24** sociais ele só me entrega as coisas das
+- **15:45.68** Tribos à quais eu
+- **15:48.00** pertenço se o algoritmo das redes
+- **15:50.32** sociais só me entrega as coisas que eu
+- **15:52.32** me conecto e as coisas que eu
+- **15:57.28** pertenço a
+- **15:59.92** ligada a Live tá ligada tá ligada no meu
+- **16:03.52** YouTube eu não tô conseguindo acessar eu
+- **16:05.64** queria ver o chat por
+- **16:07.12** aqui o chat por aqui vê se você consegue
+- **16:09.76** botar no meu celular para eu conversar
+- **16:12.00** com eles eu desliguei no
+- **16:13.76** Instagram eu quero ver o chat aqui
+- **16:15.76** beleza tá dizendo que há 15 minutos a
+- **16:17.48** Live não tá dizendo que tá ao vivo aqui
+- **16:19.16** mas enfim se o algoritmo das redes
+- **16:22.20** sociais ele só me entrega as bolhas que
+- **16:24.52** eu pertenço dentro da bolha eu tenho o
+- **16:27.92** controle da Verdade
+- **16:29.68** porque eu tenho controle dos três
+- **16:31.36** territórios então se eu tenho controle
+- **16:33.52** dos três
+- **16:36.68** territórios que são o território
+- **16:40.48** mental o território
+- **16:44.24** comportamental que
+- **16:47.28** foi e o território
+- **16:51.28** moral Lu é meu sócio galera ele que
+- **16:55.68** manja dos paran operacional aqui eu sei
+- **16:58.04** falar essas para vocês ele que sabe
+- **17:00.52** montar tem um monte de fio aqui na mesa
+- **17:02.20** tá maravilhoso isso aqui ou seja dentro
+- **17:04.80** da bolha eu tenho o controle desses três
+- **17:07.16** territórios que são os três territórios
+- **17:09.48** que eu preciso tomar da minha audiência
+- **17:10.84** se eu quiser vender e se eu quiser que
+- **17:12.88** eles Sigam o meu CTA se eu quiser que
+- **17:15.76** eles Sigam o meu comando porque o
+- **17:18.00** processo de
+- **17:19.12** eleição Ele também é um processo de
+- **17:21.44** venda a única diferença que no final ao
+- **17:23.48** invés de eu dizer gente compra meu
+- **17:26.12** produto eu vou dizer gente vota 28 eu
+- **17:28.20** vou dizer gente faz o m só que no final
+- **17:30.36** das contas o processo de eleição Ele é
+- **17:32.52** igual ao processo de venda Ele é igual a
+- **17:35.80** um processo natural de elevação de nível
+- **17:38.00** de
+- **17:38.96** consciência você consegue perceber ou
+- **17:41.52** não talvez a Live esteja como não
+- **17:43.88** listada né ou não Ou tá como pública
+- **17:46.48** públ tá pública então bota aí para mim
+- **17:48.36** para eu ver o chat dessa
+- **17:50.92** galera agora eu posso conversar com
+- **17:53.20** vocês agora sim vai ter um delayzinho
+- **17:55.24** Mas eu posso ver vocês e aí tá tudo bem
+- **17:57.64** minha gente Tão com curtio maneira esse
+- **17:59.76** formato né tão curtindo o conteúdo
+- **18:01.96** escreve aí no chat que agora eu consigo
+- **18:03.96** ver vocês aí através do chat Beleza
+- **18:06.92** então vamos lá que acontece voltando
+- **18:08.96** aqui esses são os três territórios que
+- **18:12.64** eu preciso tomar minha audiência o
+- **18:15.28** território mental o território
+- **18:18.52** comportamental e o territo moral ou seja
+- **18:22.00** eu preciso tomar a mente das pessoas o
+- **18:25.00** Imaginário das pessoas a maneira com que
+- **18:26.88** as pessoas vem as coisas
+- **18:29.64** beleza eu preciso tomar o comportamento
+- **18:32.68** das pessoas a maneira com que elas agem
+- **18:34.44** e o que que elas veem como certo e
+- **18:36.96** errado que é o território
+- **18:39.64** moral então eu tomo a mente eu tomo o
+- **18:42.64** comportamento e eu tomo né eu tomo o
+- **18:46.36** moral eu tomo a noção de certo e errado
+- **18:50.20** quando eu crio uma bolha comunicacional
+- **18:53.00** ou seja em outras palavras eu crio uma
+- **18:54.68** tribo toda vez que eu crio uma tribo
+- **18:56.44** Essa é a importância de criar uma
+- **18:57.64** comunidade Vocês estão entendendo Essa é
+- **18:59.24** a importância de se posicionar como
+- **19:00.40** líder de movimento é porque quando eu me
+- **19:02.40** posiciono como líder de movimento e eu
+- **19:04.60** crio uma comunidade e eu crio uma tribo
+- **19:06.92** o que que acaba acontecendo na prática o
+- **19:09.84** que acaba acontecendo na prática é que é
+- **19:13.84** que tá eu crio uma bolha eu crio uma
+- **19:17.96** bolha onde eu Controlo a narrativa onde
+- **19:20.32** eu controlo o comportamento e eu
+- **19:22.28** Controlo a moral a noção de certo e
+- **19:24.32** errado das pessoas isso na prática
+- **19:26.76** significa o quê isso na prática signica
+- **19:28.72** significa que a partir do momento que a
+- **19:29.88** pessoa veio PR minha bolha interagiu
+- **19:32.00** dentro da minha bolha ela vai ficar ali
+- **19:34.56** para sempre e ela vai continuar
+- **19:36.56** recebendo pulverização uma propagação
+- **19:40.00** das minhas verdades universais ela vai
+- **19:43.52** recebendo a minha mensag ela vai
+- **19:45.76** recebendo meu
+- **19:47.56** conteúdo percebem D que isso tem a ver
+- **19:50.52** com a campanha do Pablo tem a ver com
+- **19:52.84** Pablo Maral tem tudo a ver porque por
+- **19:55.76** vocês acham que um cara como Pablo
+- **19:59.28** Marçal que é um grande empresário que
+- **20:01.60** tem um monte de colaborador que tem um
+- **20:03.68** monte de empresa vai passar aquele
+- **20:05.88** papelão né de ir no Roda Viva
+- **20:10.28** e ficar zoando com a
+- **20:12.20** jornalista de ir no debate e ficar
+- **20:15.20** fazendo assim um do 3 faz o m um do 3
+- **20:19.28** faz o m por vocês acham que ele vai
+- **20:21.56** passar aquele papel
+- **20:23.12** ridículo do ponto de vista
+- **20:26.48** político porque ele não tá
+- **20:29.16** com o canal unidimensional que é a TV
+- **20:32.44** ele não tá preocupado com que as pessoas
+- **20:34.44** vão pensar sobre ele na TV a única
+- **20:37.16** preocupação que ele tem é tirar as
+- **20:39.32** pessoas de um grande oceano que é a
+- **20:41.92** mídia
+- **20:43.84** tradicional que é a mídia tradicional
+- **20:46.84** resolveu ele quer tirar as pessoas de um
+- **20:49.48** grande oceano que é a mídia
+- **20:52.56** tradicional e colocar dentro do
+- **20:59.00** aquário dele ele quer colocar dentro da
+- **21:02.32** bolha
+- **21:03.24** dele então ele quer tirar as pessoas da
+- **21:05.92** camada geral e colocar dentro da bolha
+- **21:08.36** dele ele só quer chamar atenção no que
+- **21:10.76** ele chama atenção e coloca dentro da
+- **21:12.44** bolha dele os próprios algoritmos da
+- **21:14.92** rede social os próprios algoritmos da
+- **21:17.72** rede social passam a trabalhar como
+- **21:19.68** escravos para ele ô Luiz manda
+- **21:24.84** disparo mandou
+- **21:26.84** já que do fala que é do do Marsal que
+- **21:30.24** que o nome dele dá dá Buzz aí o pessoal
+- **21:32.32** vem ouvir verdades Então qual que é o
+- **21:34.48** negócio Qual que é o negócio tá Qual que
+- **21:37.96** é o negócio Então na verdade quando eu
+- **21:40.04** coloco as pessoas dentro da minha bolha
+- **21:41.72** aqui eu Controlo a verdade aqui eu
+- **21:43.76** Controlo a comunicação aqui eu controlo
+- **21:45.76** o que as pessoas vem ouvem eu tenho o
+- **21:48.56** controle da Verdade dentro da minha
+- **21:50.24** bolha dentro da minha
+- **21:52.64** tribo os próprios algoritmos escuta isso
+- **21:55.96** aqui cara os próprios algoritmos das
+- **21:58.20** redes sociais trabalham a meu favor se a
+- **22:00.60** pessoa interage comigo e eu sou capaz de
+- **22:03.04** ter
+- **22:04.64** retenção dentro da minha bolha a pessoa
+- **22:07.16** só vai receber a minha narrativa Então
+- **22:09.64** quem tá dentro da bolha do bolos do
+- **22:11.72** bolis né quem tá dentro da bolha do
+- **22:13.96** bolos do bolho do bolos né só recebe as
+- **22:17.44** verdades do bolos enquanto Quem tá
+- **22:19.80** dentro da bolha do Pablo só recebe as
+- **22:21.44** verdades do Pablo só como Pablo ele tem
+- **22:23.52** uma dominação maior da internet o que
+- **22:25.04** que ele faz ele vai lá passa aquele
+- **22:28.12** papel um ridículo na mídia e atrai as
+- **22:31.24** pessoas pra
+- **22:32.40** internet ele só tá pescando no Balde Ele
+- **22:35.68** só tá pescando com Budget da grande
+- **22:37.56** mídia ele tá pegando toda a grande mídia
+- **22:40.12** e falando cara dentro da grande mídia eu
+- **22:41.52** não consigo controlar a verdade dentro
+- **22:43.32** da grande mídia tem jornalismo os caras
+- **22:45.00** vão averiguar tudo que eu falar nos meus
+- **22:46.92** cortes de redes sociais ninguém averigua
+- **22:48.52** nenhuma nos meus cortes de redes
+- **22:50.64** sociais ninguém quer saber do das
+- **22:53.00** verdades
+- **22:54.48** inteiras Então dentro da minha bolha eu
+- **22:56.96** tenho o controle dos três ter
+- **23:00.20** eu tenho controle do território mental
+- **23:02.52** eu tenho controle do território
+- **23:07.52** comportamental e eu tenho território
+- **23:11.12** moral Então por que que ele continua
+- **23:13.60** subindo nas pesquisas essa é a pergunta
+- **23:15.88** por que que ele continua subindo nas
+- **23:17.56** pesquisas chat ele continua subindo nas
+- **23:20.56** pesquisas por causa disso aqui ele
+- **23:23.84** continua subindo nas pesquisas por causa
+- **23:26.24** disso
+- **23:27.44** aqui por causa na capacidade de pegar as
+- **23:30.80** pessoas da mídia tradicional e colocar
+- **23:32.84** dentro da bolha dele onde ele controla
+- **23:35.48** as verdades onde ele controla a
+- **23:37.84** narrativa onde ele diz o que é certo ou
+- **23:40.24** o que é
+- **23:41.64** errado então onde ele converte o
+- **23:44.04** ridículo ote em mim dentro da bolha dele
+- **23:46.40** ele tem todo o tempo do mundo para fazer
+- **23:48.08** isso ele não precisa que as pessoas
+- **23:50.52** respeitem ele na mídia tradicional o que
+- **23:52.52** ele precisa é passar vergonha mesmo é
+- **23:54.20** xingar jornalista mesmo é passar aqueles
+- **23:57.28** papelões meio rid ridículos porque
+- **23:59.16** quando ele faz aquilo ele atrai uma
+- **24:01.28** grande moeda de
+- **24:03.24** atenção e quando ele atrai essa grande
+- **24:05.88** moeda de atenção ele coloca as pessoas
+- **24:08.12** dentro da bolha dele e ele cria essa
+- **24:10.44** bolha internamente ele doutrina essa
+- **24:12.08** bolha internamente fazendo isso ali ele
+- **24:14.00** tem tempo de converter a imagem através
+- **24:16.12** dos cortes dele porque ele controla a
+- **24:18.04** verdade dentro da bolha
+- **24:20.36** dele então todo mundo do lado de fora
+- **24:22.92** tem aquela sensação que eles não sabem o
+- **24:24.60** que tá acontecendo que eles não sabem o
+- **24:27.04** que tá rolando que eles percebem o que
+- **24:29.12** tá rolando Só que essa sensação deles
+- **24:31.40** não perceberem o que tá rolando na
+- **24:32.88** verdade na verdade é porque eles não
+- **24:35.44** estão dentro da bolha eles precisam
+- **24:36.96** entrar na bolha se eles entram na bolha
+- **24:39.52** eles percebem o que tá acontecendo se
+- **24:41.44** eles entram na bolha Eles tomam os
+- **24:42.88** anúncios se eles entram na bolha Eles
+- **24:44.80** tomam os milhares de cortes com aquele
+- **24:46.76** time de cortes violento todo dia fazendo
+- **24:52.36** corte
+- **24:54.16** percebe então ele consegue controlar a
+- **24:56.88** narrativa e combater a grande de mídia é
+- **24:58.88** assim ó um sujeito botou aqui ó você tá
+- **25:01.52** falando merda tá chamando o povo que
+- **25:03.60** vota no Maral de burro não é questão de
+- **25:05.84** burro ou verdade meu irmão é questão de
+- **25:08.20** técnica de comunicação vocês tem que
+- **25:09.76** deixar de ser imbecis e manipuláveis E
+- **25:12.84** acharem que o que ele tá fazendo a coisa
+- **25:14.92** sem intencionalidade é um funil de
+- **25:16.72** conteúdo é um funil de conteúdo é um
+- **25:19.92** funil de conteúdo onde eu tenho uma
+- **25:22.40** grande
+- **25:23.64** atração e ao invés de eu gastar o meu
+- **25:26.92** dinheiro
+- **25:29.52** e ao invés de eu gastar a minha
+- **25:33.80** inteligência para atrair a atenção o que
+- **25:36.64** que eu faço que que eu faço eu uso de um
+- **25:41.44** mecanismo extremamente validado que é a
+- **25:43.68** grande mídia para gerar essa
+- **25:46.84** atração mesmo que pelo ridículo mesmo
+- **25:50.04** que as pessoas não saibam o que eu tô
+- **25:51.48** fazendo eu vou lá boto o bonezinho e
+- **25:53.40** faço assim
+- **25:55.48** ó faz o faz o vai ficar bonito no corte
+- **25:59.88** e fica sacaneando o jornalista e como o
+- **26:02.92** jornalismo brasileiro ele é
+- **26:05.28** despreparado os jornalistas brasileiros
+- **26:07.56** não estão acostumado com esse nível de
+- **26:08.88** baixaria então eles não conseguem lidar
+- **26:11.56** Eles não conseguem lidar
+- **26:15.60** percebe Eles não conseguem
+- **26:18.44** lidar por eles não conseguirem lidar
+- **26:21.24** eles caem no Papa eles caem na retórica
+- **26:23.76** no que eles caem na retórica ele
+- **26:25.24** conseguiu a primeira fase desse funil de
+- **26:27.08** conteúdo que é atração
+- **26:29.56** ele conseguiu a primeira fase desse
+- **26:30.92** funil de conteúdo que é
+- **26:33.44** atração quando ele consegue essa
+- **26:35.48** primeira fase que é atração o que que
+- **26:37.92** ele precisa jogar a pessoa dentro da
+- **26:39.80** bolha dele aqui a pessoa ainda tá fora
+- **26:42.32** da
+- **26:44.40** bolha agora o trabalho que ele quer ter
+- **26:47.12** e o trabalho que ele tem é colocar a
+- **26:49.04** pessoa dentro da bolha dele quando ele
+- **26:51.36** bota a pessoa dentro da bolha dele ele
+- **26:53.24** vai paraas duas fases seguintes a fase
+- **26:56.12** da consciência e a fase do
+- **27:01.96** aquecimento a fase da consciência ele
+- **27:04.60** faz
+- **27:07.72** internamente dentro da bolha dele depois
+- **27:10.84** que os próprios
+- **27:13.48** algoritmos por terem uma comunicação
+- **27:16.12** identitária e multidimensional vão fazer
+- **27:18.68** com que se essas pessoas interagiram com
+- **27:21.12** ele uma vez se essas pessoas falaram o
+- **27:23.56** nome dele uma vez perto do
+- **27:26.60** celular o que que ele faz ele pega essas
+- **27:29.44** pessoas e joga todo mundo dentro do
+- **27:30.80** Pixel dele do Facebook joga todo mundo
+- **27:33.20** dentro do algoritmo dele e usa a
+- **27:35.48** manipulação do algoritmo das redes
+- **27:37.28** sociais a favor dele então lá no começo
+- **27:40.84** o que ele queria era só chamar atenção
+- **27:43.00** agora o que que ele vai fazer eu vou
+- **27:44.56** prever para vocês aqui ele vai mudar
+- **27:46.36** completamente a forma de
+- **27:48.12** comunicação por quê Porque ele já
+- **27:50.16** conseguiu a atração que ele precisava
+- **27:52.84** ele já conseguiu a atenção que ele
+- **27:54.72** precisava o que ele precisa agora é
+- **27:57.16** consciente
+- **27:59.92** então vocês vão ver o discurso dele a
+- **28:02.92** forma dele de falar o tipo de coisa que
+- **28:06.16** ele fala e até o tipo de corte e até o
+- **28:09.16** tipo de
+- **28:10.24** corte Mudando completamente de
+- **28:14.28** foco
+- **28:18.00** percebe Mudando completamente de
+- **28:20.76** foco Mudando completamente de
+- **28:23.84** foco Quando muda completamente de foco
+- **28:26.64** agora ele tem a op de mostrar outras
+- **28:29.24** coisas ele vai querer mostrar
+- **28:31.64** virtude ele vai querer mostrar
+- **28:34.60** família ele vai querer mostrar
+- **28:38.72** empresas e ele vai querer mostrar acima
+- **28:41.88** de tudo
+- **28:44.88** plano ele vai querer mostrar
+- **28:47.40** planejamento que ele tem plano de
+- **28:49.68** governo por quê Porque agora as pessoas
+- **28:51.76** já estão dentro da bolha dele então eles
+- **28:53.72** não vão receber nada do bolos eles não
+- **28:55.52** vão receber nada da Tábata porque eles
+- **28:57.32** já estão interag indo com Pablo então o
+- **28:59.48** próprio algoritmo da rede social vai
+- **29:02.56** entregar a mesma verdade para essas
+- **29:05.28** pessoas e é por isso que elas ficam
+- **29:07.08** fechadas numa mesma
+- **29:08.80** verdade ele não vai receber bolos ele
+- **29:11.20** não vai receber Tábata ele não vai
+- **29:12.92** receber
+- **29:13.96** Nunes ele vai receber só o Pablo ele vai
+- **29:18.48** ver o Pablo maçar o dia todo e como o
+- **29:21.04** maior princípio de doutrinação que
+- **29:22.76** existe se chama tempo de tela Como é o
+- **29:26.12** princípio de doutrinação que existe se
+- **29:27.80** chama tempo de tela o que que ele tá
+- **29:30.76** fazendo ali ele tá retendo as pessoas
+- **29:33.28** dentro desse tempo de tela e tendo tempo
+- **29:35.44** para fazer o que a gente chama aqui na
+- **29:36.96** nossa metodologia de
+- **29:40.68** doutrinação que que é a
+- **29:47.04** doutrinação a doutrinação é o processo
+- **29:51.04** de inserir silenciosamente ideias na
+- **29:53.92** mente da audiência sem que a audiência
+- **29:57.04** perceba ele vai inserindo essas ideias
+- **29:59.56** sem que a audiência perceba agora que
+- **30:01.88** essas pessoas já vieram para dentro da
+- **30:03.56** bolha agora que essas pessoas já
+- **30:05.12** entraram no Pixel dele ele não precisa
+- **30:07.16** mais chamar a atenção delas ele só
+- **30:08.96** precisa manter essas pessoas ali pelo
+- **30:10.64** máximo de tempo
+- **30:12.16** possível para ir inserindo aos poucos
+- **30:15.44** calcificando aos poucos mentalidades
+- **30:18.80** comportamentos famoso instalando os
+- **30:21.28** drives instala o drive aí sim ou não ele
+- **30:23.84** vai instalando os drives na mente das
+- **30:25.48** pessoas silenciosamente sem que elas
+- **30:26.92** percebam
+- **30:28.72** Isso é uma técnica do ministro da
+- **30:31.16** propaganda
+- **30:32.60** nazista que o YouTube não derrube minha
+- **30:35.40** Live mas o próprio Joseph gbbs ensinava
+- **30:39.72** isso gbbs dizia que para as pessoas
+- **30:44.44** acreditarem uma ideia o que eles
+- **30:46.84** precisavam eram receber doses
+- **30:48.96** homeopáticas dessa mesma ideia de uma
+- **30:51.60** forma sequencial dentro de um grande
+- **30:53.48** ciclo de atenção porque as pessoas não
+- **30:56.24** têm nível intelectual nem nível Virtuoso
+- **31:00.24** ou moral para digerir ideias rapidamente
+- **31:02.84** a maior parte do Povo Óbvio que não tem
+- **31:06.04** é assim que a política funciona gente
+- **31:07.48** são as regras do
+- **31:10.48** jogo são as regras do jogo Parem de não
+- **31:13.64** o que eu tô fazendo aqui uma análise
+- **31:14.84** técnica percebe uma análise técnica o
+- **31:17.52** que eu tô falando é como especialista em
+- **31:19.08** comunicação como especialista em criação
+- **31:21.36** de movimentos de tribos de comunidades
+- **31:23.68** de ideologias como esse livro bestseller
+- **31:25.84** que eu lancei marketing ideológico Se
+- **31:28.56** tem uma coisa que eu sei é criar
+- **31:33.12** ideologia Ou seja eu vou colocando essas
+- **31:36.00** ideias aos poucos na mente das pessoas
+- **31:39.36** vou colocando essas
+- **31:41.00** ideias aos poucos para que as pessoas
+- **31:44.00** vão digerindo
+- **31:45.36** pedaços soltos dessas ideias eu não dou
+- **31:48.16** toda a ideia de uma vez só eu vou
+- **31:49.76** colocando nuggets dessas ideias pequenos
+- **31:53.64** pedaços dessas ideias até que aquilo
+- **31:55.80** calcif na mente das pessoas e esse
+- **31:58.56** processo demora mais ou menos 3 meses de
+- **32:01.76** 5 a 10 semanas ou seja 5 a 10 semanas é
+- **32:05.52** o tempo até a eleição é da mudança da
+- **32:09.44** comunicação até a eleição tem de 5 a 10
+- **32:15.08** semanas
+- **32:16.68** percebe ou seja o que que eu tô fazendo
+- **32:19.32** de 5 a 10 semanas é o tempo que o
+- **32:21.12** cérebro demora calificar uma ideia e é
+- **32:23.96** aqui onde eu mudo a minha comunicação a
+- **32:27.08** funil dentro do Funil deixo de falar uma
+- **32:30.92** comunicação de atração só focada em
+- **32:33.48** chamar atenção pelo ridículo só focado
+- **32:36.48** em chamar atenção pela minha
+- **32:38.44** ridicularização e pela ridicularização
+- **32:40.76** do
+- **32:41.84** outro e aqui eu vou começar trazer
+- **32:44.32** consciência eu vou começar a incutir
+- **32:46.00** essas
+- **32:47.60** ideias vou começar a colocar essas
+- **32:51.68** ideias
+- **32:54.64** percebe depois S dias antes da eleição 7
+- **32:59.76** a 10 dias antes da
+- **33:01.52** eleição 7 a 10 dias antes da eleição o
+- **33:04.20** que que vai
+- **33:08.64** haver que que vai haver vai haver o
+- **33:15.28** aquecimento vai haver o
+- **33:18.00** aquecimento quando há o aquecimento que
+- **33:21.12** que eu fortaleço eu fortaleço geração de
+- **33:24.28** desejo
+- **33:28.08** eu fortaleço quebra de
+- **33:36.00** objeção e é aqui onde eu tô muito
+- **33:39.56** próximo de poder fazer o meu Pit de
+- **33:41.56** vendas e dizer Garanta a sua vaga agora
+- **33:44.88** mesmo só que ao invés de jogar as
+- **33:46.96** pessoas num checkout como seria num
+- **33:49.20** lançamento tradicional eu vou botar as
+- **33:51.48** pessoas para votarem em
+- **33:54.44** mim porque o processo de eleição de um
+- **33:58.28** candidato é idêntico ao processo de
+- **34:01.16** venda de um produto se você quer vender
+- **34:03.88** na
+- **34:04.84** internet se o seu foco é vender mais
+- **34:07.32** adquirir mais clientes atrair público
+- **34:10.00** Esse é o foco você precisa primeiro
+- **34:12.20** atrair depois conscientizar depois
+- **34:14.56** aquecer e esse processo de primeiro
+- **34:17.00** atração primeiro consciência e terceiro
+- **34:20.16** aquecimento a gente chama de
+- **34:24.04** funil de doutrinação
+- **34:28.52** então Davi o que que o Pablo massal tá
+- **34:31.04** fazendo com conteúdo funil de
+- **34:33.60** doutrinação funil de
+- **34:36.92** doutrinação eu atraio um grande número
+- **34:39.56** de atenção tiro as pessoas da bolha do
+- **34:42.24** mundo e coloco elas dentro da minha
+- **34:44.68** bolha da minha bolha pessoal onde eu
+- **34:47.68** Controlo a verdade onde eu Controlo a
+- **34:49.28** narrativa E aí eu tenho tempo de tela
+- **34:51.88** para colocar na cabeça das pessoas as
+- **34:53.68** ideias que eu quero que elas
+- **34:56.00** tenham eu tenho tempo de tela para
+- **34:58.84** colocar na cabeça das pessoas todo o meu
+- **35:00.56** projeto todos meus programas tudo que
+- **35:02.04** que eu acredito de fato isso vai
+- **35:04.28** calcificando na mente das pessoas para
+- **35:06.20** que num terceiro momento eu associe isso
+- **35:08.12** com os desejos delas e com as
+- **35:10.72** indignações
+- **35:12.76** delas e faça uma chamada para ação
+- **35:16.32** chamada para ação essa comprar o meu
+- **35:19.84** produto chamada para ação essa votar em
+- **35:23.28** mim então
+- **35:25.24** eleição e marketing digital são duas
+- **35:28.24** coisas iguais Davi mas você não é um
+- **35:30.12** especialista em marketing digital Por
+- **35:31.96** que você tá falando de política porque
+- **35:33.56** eu estive na política eu estive na
+- **35:35.88** política esse livro ele não veio de
+- **35:38.24** técnica do
+- **35:39.88** digital eu me tornei muito conhecido eu
+- **35:42.52** me tornei muito famoso eu me tornei com
+- **35:44.28** tanto resultado mais de 65 milhões aqui
+- **35:46.72** gerados no digital justamente porque eu
+- **35:49.08** vim da política Eu vim da sociologia eu
+- **35:50.80** sou cientista social eu estudei
+- **35:52.64** estrutura da religião e quando a gente
+- **35:54.48** olha para esses padrões e você olha o
+- **35:57.04** que o Pablo tá fazendo sem julgamento
+- **36:00.20** moral é uma aula de criação de
+- **36:03.56** movimento é uma aula de criação de
+- **36:06.60** movimento Onde existe um
+- **36:10.40** líder que através de um
+- **36:14.20** discurso se conecta com uma
+- **36:18.20** tribo engajando essas pessoas através de
+- **36:21.16** um grande
+- **36:25.20** ideal contra um inimigo a
+- **36:28.08** ador esse inimigo ameaçador ele vai
+- **36:30.76** gerar o que a gente chama de pânico
+- **36:34.00** moral vai gerar o medo das pessoas do
+- **36:36.92** inimigo e o combate das pessoas a esse
+- **36:41.28** inimigo
+- **36:44.24** percebe a figura da imagem do líder ela
+- **36:47.08** vai sendo reposicionada ao longo do
+- **36:49.28** tempo porque afinal uma vez que eu
+- **36:52.12** chamei a atenção das
+- **36:54.28** pessoas ISO aqui são as quatro coisas
+- **36:57.00** que eu preciso tá para criar um
+- **36:58.20** movimento um grande ideal um líder um
+- **37:00.24** inimigo e uma tribo tudo isso em volta
+- **37:02.60** de um único discurso E aí dentro dessa
+- **37:05.68** tribo eu tenho
+- **37:08.72** histórias eu tenho
+- **37:11.96** práticas e eu tenho
+- **37:15.52** regras e essas histórias práticas e
+- **37:18.36** regras tomam tomam de forma consequente
+- **37:22.52** Os
+- **37:23.40** territórios mental
+- **37:30.68** mental e moral das
+- **37:36.16** pessoas
+- **37:38.12** Beleza beleza então isso gente não é uma
+- **37:41.60** coisa que o Pablo faz Isa que o Pablo tá
+- **37:43.96** fazendo que o Lula fez a vida toda que o
+- **37:47.00** bolsonaro fez quando veio e que todo
+- **37:49.48** grande político faz assim como toda
+- **37:52.80** instituição religiosa faz a mesma coisa
+- **37:55.20** o meu trabalho aqui é abrir os olhos PR
+- **37:57.08** verdade
+- **37:58.16** e vocês parem de ser pessoas manipulas e
+- **38:01.60** se tornarem
+- **38:04.60** manipuladores Esse é o meu trabalho com
+- **38:06.72** vocês é tornar vocês manipuladores é
+- **38:09.64** tornar vocês capazes de manipular aí
+- **38:11.72** você fala Davi agora você é um
+- **38:14.00** merda agora vou sair da tua Live
+- **38:15.52** liderança é o liderança é Guar e
+- **38:17.64** desenvolver é óbvio que é necessário
+- **38:19.40** haver
+- **38:20.64** Bondade e é por isso que eu falo T sobre
+- **38:23.12** valores aqui masa É iG se um
+- **38:27.96** seja um
+- **38:30.32** Libertador o processo de venda é sempre
+- **38:33.20** igual o processo de convencimento das
+- **38:35.56** massas na psicologia das massas é sempre
+- **38:38.00** igual só que no jogo da internet e na
+- **38:40.60** economia da atenção você escolhe ou você
+- **38:43.32** é um traficante ou você é um usuário ou
+- **38:46.24** você é alguém que vai usar de
+- **38:47.68** ferramentas de manipulação para abrir os
+- **38:50.04** olhos das pessoas já que o mundo ele tá
+- **38:51.96** tão sujo e com tanta merda acontecendo
+- **38:54.40** com tanta gente mal intencionada você
+- **38:56.88** vai usar você como líder de movimento
+- **38:59.04** você se posicionando como liderança de
+- **39:00.96** movimento você vai aprender a usar essas
+- **39:03.56** estratégias ou você vai ver gente mais
+- **39:06.56** mal intencionado
+- **39:08.88** usando
+- **39:11.12** percebe a pessoa ela pode não tá tão bem
+- **39:13.68** intencionada quanto você na hora de usar
+- **39:15.44** isso aqui tá fazendo sentido sim ou não
+- **39:19.20** tá fazendo sentido sim ou não escreve aí
+- **39:21.00** no chat
+- **39:22.96** sim então é muito necessário haver um
+- **39:26.04** julgamento moral mas O objetivo dessa
+- **39:28.52** Live não é ter esse julgamento
+- **39:30.48** moral o objetivo aqui é mostrar para
+- **39:33.08** vocês como manipular a psicologia social
+- **39:35.44** e quais são as ferramentas por trás
+- **39:37.00** disso Vocês estão entendendo as
+- **39:38.44** ferramentas por trás disso então em toda
+- **39:40.08** eleição em toda eleição Eu sempre
+- **39:43.56** tenho
+- **39:45.52** uma lógica que é a lógica das bolhas
+- **39:49.08** principalmente na era digital que é
+- **39:51.92** multidimensional e o que eu preciso é
+- **39:55.24** criar dentro dessas bolhas
+- **39:57.84** o meu movimento Então imagina que eu
+- **39:59.52** tenho assim ó imagina que eu tenho o
+- **40:00.80** seguinte acho que assim vai ficar mais
+- **40:02.24** fácil de desenhar eu tenho
+- **40:04.96** aqui um
+- **40:09.80** discurso eu me posiciono como um líder e
+- **40:14.00** esse discurso ele é para uma tribo ele é
+- **40:17.20** para uma comunidade essa comunidade é a
+- **40:21.56** bolha aqui dentro através das minhas
+- **40:24.84** narrativas
+- **40:27.96** através das minhas práticas e
+- **40:31.40** comportamentos e através do código moral
+- **40:34.36** de Cultura dessa comunidade né ou seja
+- **40:38.84** através da moral através dos nossos
+- **40:41.32** valores das nossas
+- **40:43.60** regras ou chamado também de maneira mais
+- **40:46.36** simples né de
+- **40:48.28** Mito rito e doutrina que são os três
+- **40:53.16** pilares para engajar uma comunidade
+- **40:55.64** quando eu tenho isso aqui na prática o
+- **40:58.40** que que eu consigo fazer eu consigo
+- **41:01.04** através desse discurso de um grande
+- **41:06.40** ideal que vem para um propósito
+- **41:10.96** beleza botar Gi para ficar mais fácil de
+- **41:14.44** um grande ideal contra um grande inimigo
+- **41:17.28** então eu tenho um discurso esse discurso
+- **41:19.44** é o qu nós contra
+- **41:23.16** eles nós Contra Eles
+- **41:27.92** fazemos parte de uma
+- **41:29.92** tribo com as mesmas
+- **41:33.24** narrativas as mesmas práticas e o mes e
+- **41:38.00** o mesmo conjunto de regras o mesmo viés
+- **41:40.72** moral isso aqui é a estrutura de um
+- **41:43.68** movimento ISO aqui é sobretudo a
+- **41:46.04** estrutura de um movimento movimento el
+- **41:47.52** funciona assim o movimento ele é isso
+- **41:50.72** aqui são histrias sempre
+- **41:54.12** repetidas práticas sempre repetidas
+- **41:57.24** regras seguidas que fazem essas pessoas
+- **42:00.36** se sentirem parte de uma tribo ou seja
+- **42:03.12** na prática fazerem parte da
+- **42:06.40** bolha eu atraio as pessoas de fora pelo
+- **42:09.68** meu
+- **42:10.60** discurso transformo elas em uma bolha
+- **42:13.88** dentro dessa bolha eu Controlo a
+- **42:18.76** verdade e eu tenho a capacidade de
+- **42:21.24** exercer um processo chamado
+- **42:23.56** doutrinação né eu tenho a capacidade de
+- **42:27.88** exercer um processo chamado doutrinação
+- **42:30.32** que faz com que essa tribo essa bolha
+- **42:33.32** que eu construí ela me
+- **42:36.00** siga em direção a um
+- **42:38.64** propósito ela me siga em direção a uma
+- **42:43.64** finalidade isso é criação de movimento
+- **42:47.48** isso é como criar um movimento você cria
+- **42:49.60** um movimento dessa forma através você se
+- **42:53.56** posicionando como um
+- **42:55.24** líder você se
+- **42:57.64** como um
+- **42:59.12** líder se posicionando como um
+- **43:02.04** líder você atrai as pessoas por um
+- **43:05.00** discurso de uma grande causa contra um
+- **43:08.08** grande
+- **43:09.40** inimigo você traz essas pessoas para
+- **43:13.16** dentro da sua bolha para dentro da sua
+- **43:16.04** tribo e você direciona essas
+- **43:21.00** pessoas em direção a um grande
+- **43:26.12** propósito em direção a uma grande causa
+- **43:28.60** em direção a uma grande
+- **43:31.24** finalidade Vocês estão entendendo ou
+- **43:36.92** não Vocês estão entendendo ou
+- **43:41.00** não Davi Mas e o o o porquê entra onde
+- **43:44.52** no discurso um discurso ele é formado
+- **43:46.92** por três coisas né ele é formado por uma
+- **43:49.44** causa ele é formado por uma luta e um
+- **43:53.44** legado na prática causa é o porquê é o
+- **43:56.40** nosso por o porqu da
+- **43:59.24** tribo
+- **44:00.76** percebe luta é o problema que a tribo
+- **44:06.76** enfrenta e legado é o propósito
+- **44:11.52** propósito que nós queremos construir
+- **44:16.04** juntos com essa visão com essa estrutura
+- **44:19.64** com esse pensamento eu consigo criar um
+- **44:21.72** movimento Olha a campanha do Pablo você
+- **44:24.96** vai encontrar isso aqui gabaritado
+- **44:29.28** Olha a campanha do Lula você vai
+- **44:31.72** encontrar isso aqui
+- **44:33.32** gabaritado olha a campanha do bolsonaro
+- **44:36.80** você vai encontrar isso aqui gabaritado
+- **44:38.64** olha a Igreja Católica você vai
+- **44:40.20** encontrar gabaritado Olha a igreja
+- **44:41.84** evangélica você vai encontrar gabaritado
+- **44:43.68** Olha a Nike você vai encontrar
+- **44:45.20** gabaritado Olha a Apple você vai
+- **44:46.96** encontrar gabaritado Olha o Davi Ribas
+- **44:48.84** Olha o Pablo massal Olha O Endel
+- **44:50.24** Carvalho Olha o Ícaro de
+- **44:54.80** Carvalho olha Dove
+- **45:00.28** Olha o
+- **45:02.52** nazismo Olha a União Soviética Olha o
+- **45:07.12** comunismo isso é muito poderoso galera
+- **45:10.16** isso é muito poderoso isso é
+- **45:11.88** extremamente poderoso vocês estão
+- **45:14.08** recebendo no YouTube abertamente aqui eu
+- **45:16.52** tô mostrando para vocês a
+- **45:20.28** estrutura a estrutura por trás de um
+- **45:23.80** grande discurso a estrutura por trás de
+- **45:26.36** um MOV
+- **45:28.00** qualquer grande movimento da história
+- **45:30.44** gabarita isso
+- **45:34.40** aqui Davi por que que é importante eu
+- **45:36.76** saber disso um para você
+- **45:38.72** usar no seu
+- **45:41.00** negócio porque dentro da pirâmide
+- **45:43.28** comunic lógica né Eu tenho quatro
+- **45:47.36** níveis
+- **45:48.88** empresa marca tribo movimento Então quem
+- **45:53.68** cria movimento sempre tá no topo da
+- **45:56.48** pirâmide de comunic lógica quem cria
+- **45:58.88** movimento sempre vai ter um maior nível
+- **46:01.36** de
+- **46:03.96** diferenciação sempre vai ter um maior
+- **46:05.80** nível de
+- **46:07.24** autoridade e sempre vai ter um maior
+- **46:09.56** nível de poder de
+- **46:13.60** conversão Davi mas poder de conversão na
+- **46:17.04** eleição O que que tem a ver Ué eu não
+- **46:19.40** quero ter uma alta taxa de
+- **46:21.44** conversão ganhar uma eleição nada mais é
+- **46:24.20** do que ter uma alta taxa de conversão
+- **46:26.20** Vocês conseguem perceber os olhos de
+- **46:28.52** vocês tem que estar treinados para isso
+- **46:30.36** aqui uma eleição uma liderança religiosa
+- **46:33.40** ou você fazer no marketing digital uma
+- **46:35.96** campanha muito bem sucedida tem a mesma
+- **46:38.04** estrutura porque ferramenta ferramenta
+- **46:41.04** não tem cunho
+- **46:44.04** moral ferramenta não tem cunho moral é a
+- **46:46.80** finalidade que eu dou pra ferramenta que
+- **46:48.44** tem o cunho moral é a finalidade que eu
+- **46:51.20** dou pra ferramenta que precisa da minha
+- **46:52.76** bondade mas a primeira coisa que a gente
+- **46:54.76** precisa é entender a ferramenta em si
+- **46:58.40** a primeira coisa que a gente precisa é
+- **46:59.84** entender a ferramenta em
+- **47:01.88** si e só depois que eu entendo a
+- **47:04.76** ferramenta só depois que eu entendo a
+- **47:07.88** ferramenta aí sim eu coloco os meus
+- **47:10.32** valores em função disso eu coloco o meu
+- **47:11.92** propósito em função disso mas preciso
+- **47:13.64** dominar a ferramenta uma faca não a faca
+- **47:17.68** uma faca ela serve para quê Qual que é a
+- **47:21.16** finalidade de uma faca uma faca ela pode
+- **47:24.48** ser usada para cortar um alimento que eu
+- **47:27.12** vou comer que vai me nutrir que vai
+- **47:28.76** fazer eu trabalhar
+- **47:30.20** melhor uma caneta como essa aqui
+- **47:32.60** bonitinha
+- **47:33.88** momblan Qual que é a finalidade da
+- **47:36.08** caneta ela pode ser usada para
+- **47:38.64** escrever e ela vai escrever né ela vai
+- **47:42.64** ou escrever um grande Tratado de
+- **47:45.64** liberdade que retorne o nosso povo à
+- **47:48.56** liberdade ou ela vai escrever um A5 ou
+- **47:52.52** ela vai
+- **47:53.76** escrever uma uma um tratado que
+- **47:57.04** transforma Hitler em chanceler da
+- **48:00.56** Alemanha ou ela vai escrever uma lei que
+- **48:03.04** persegue os cristãos ou que persegue
+- **48:05.24** qualquer outra religião que que eu tô
+- **48:06.80** dizendo que a ferramenta em si ela
+- **48:09.88** precisa ser
+- **48:12.12** conhecida o mais importante é isso aqui
+- **48:14.52** é a ferramenta ser conhecida porque se
+- **48:17.64** eu conheço a ferramenta Primeira coisa
+- **48:22.24** eu não sou manipulado por ela então eu
+- **48:25.28** entendo o que é um movimento
+- **48:27.36** e eu de me tornar um liderado e tenho
+- **48:31.08** acidade de me Torn um lder porque o
+- **48:33.60** líder de movimento ele é alguém que
+- **48:35.88** precisa concer a Fera
+- **48:40.36** movimento precis entender os princípios
+- **48:42.80** porás disso e mesmo tempo eu US US bem
+- **48:48.00** US para liberar eud as pessoas através
+- **48:50.24** do meu negócio através do meu conteúdo
+- **48:53.44** através do meu da minha empresa de
+- **48:55.56** educação
+- **48:57.36** através do meu produto através do meu
+- **48:59.00** serviço então eu coloco essa ferramenta
+- **49:02.44** que é criação de movimento em função de
+- **49:05.08** um propósito verdadeiro mas eu preciso
+- **49:07.00** conhecer e se você observa a campanha
+- **49:09.72** que o Pablo tá
+- **49:11.16** fazendo ela é uma campanha que mostra
+- **49:14.00** isso pra gente ela é uma campanha que
+- **49:17.04** revela essa ferramenta que nos mostra
+- **49:19.36** como essa ferramenta funciona o grande
+- **49:21.92** problema é que vocês tendem a ser muito
+- **49:24.92** enviesados na hora de estudar D isso
+- **49:27.08** aqui e é por isso que vocês não tem a
+- **49:28.96** capacidade de uso da
+- **49:32.28** ferramenta porque vocês estão invad
+- **49:34.80** dentro da narrativa o que eu preciso e o
+- **49:36.68** meu minha função para vocês afinal vocês
+- **49:38.64** são empresários vocês são
+- **49:40.72** empreendedores o meu objetivo aqui com
+- **49:44.12** vocês é vocês terem a capacidade de dar
+- **49:46.64** zoom out e olharem as coisas de
+- **49:49.80** fora e olhar as coisas a partir de
+- **49:52.12** princípios maiores olhando de Fora as
+- **49:55.44** ferramentas olhando de Fora como elas
+- **49:57.16** funcionam e tendo a capacidade de usar
+- **49:59.96** intencionalmente
+- **50:01.32** isso Vocês entenderam ou não Vocês
+- **50:04.04** entenderam ou não faz sentido sim ou não
+- **50:05.80** escreve sim aqui no YouTube eu tô vendo
+- **50:07.52** vocês aqui no chat escreve sim se fez
+- **50:11.80** sentido escreve sim se deu
+- **50:15.16** clareza serviu para dar
+- **50:19.12** clareza deu para mostrar para vocês deu
+- **50:22.36** para mostrar para
+- **50:23.60** vocês a estrutura por trás
+- **50:27.04** conseguiram entender o que que o Pablo
+- **50:28.36** tá fazendo então o que que o Pablo tá
+- **50:29.72** fazendo resumidamente tá pegando as
+- **50:32.40** pessoas de uma bolha já validada e de
+- **50:34.84** uma comunicação unidimensional onde ele
+- **50:37.24** não controla a narrativa onde ele não
+- **50:40.32** controla a narrativa ele tá pegando
+- **50:43.16** essas pessoas de um lugar onde ele não
+- **50:44.80** controla a narrativa e colocando dentro
+- **50:46.56** da bolha dele dentro da tribo dele onde
+- **50:48.20** ele controla a
+- **50:49.80** narrativa onde ele controla a
+- **50:53.40** verdade e aí se eu tenho o controle da
+- **50:55.88** Verdade
+- **50:59.32** se eu tenho controle da verdade se eu
+- **51:00.92** tenho tempo de tela eu tenho tempo de
+- **51:02.96** exercer doutrinação que é a implantação
+- **51:05.48** das ideias eu tenho tempo de implantar
+- **51:07.84** essas ideias então eu não preciso que
+- **51:09.48** gostem de mim de primeira eu não preciso
+- **51:11.12** que né que que que eu seja respeitado de
+- **51:14.92** primeira Porque mesmo que o Nunes seja o
+- **51:18.08** candidato que mais tem tempo de TV que
+- **51:20.16** que Vai eleger o Pablo Marsal que que
+- **51:22.04** vai fazer o Pablo Marçal ser eleito como
+- **51:24.72** prefeito de São Paulo é que mesmo que o
+- **51:26.68** Nunes tem a maior Coligação o cara tá
+- **51:28.20** com bolsonaro com a
+- **51:30.52** toda que que Vai eleger o Pablo o que
+- **51:32.92** Vai eleger o Pablo é que mesmo que todo
+- **51:35.92** mundo tenha mais tempo de TV ele tem
+- **51:38.48** mais tempo de tela porque ele controla a
+- **51:40.96** narrativa de maneira multidimensional
+- **51:42.80** com a ajuda dos algoritmos ninguém cai
+- **51:44.72** no Pixel quando cai no Pixel
+- **51:49.80** fodeu a gente manja de rede social se a
+- **51:53.12** gente manja de rede social a gente sabe
+- **51:55.04** que quando cai no Pixel já é
+- **51:59.00** o cara vai ser implacavelmente
+- **52:00.48** perseguido então o tempo de tela dele é
+- **52:02.28** muito maior tempo de tela dele é muito
+- **52:04.84** maior a oportunidade que ele tem de
+- **52:06.60** controlar a narrativa é muito maior Davi
+- **52:08.40** se ele perder a eleição ele faz um
+- **52:10.68** lançamento faz 200 milhões de Reais tá
+- **52:12.36** tudo
+- **52:15.72** certo percebe aí ele se tornou o top um
+- **52:19.96** do marketing de tal ele virou o player
+- **52:21.68** mais conhecido ele comprou um monte de
+- **52:24.24** público topo de funil que não conheceria
+- **52:25.92** ele por anú ele furou a bolha e trouxe
+- **52:28.48** para dentro da bolha
+- **52:31.40** dele na pior das hipóteses verade vende
+- **52:34.12** o curso governe a sua vida você não pude
+- **52:37.56** governar São Paulo governe sua própria
+- **52:39.28** vida acabou Faz nove dígitos tá tudo
+- **52:45.08** bem por isso que a eleição também é um
+- **52:47.72** fato
+- **52:48.76** isolado por isso que a eleição também é
+- **52:51.16** um fato
+- **52:52.04** isolado só que eu eu eu fico otimista
+- **52:54.80** com essa história toda sabia eu fico
+- **52:56.96** otimista com essa história toda Eu fic
+- **52:58.60** otimista com essa história toda porque o
+- **53:00.44** que tá acontecendo vai fazer a gente
+- **53:02.36** precisar rever o que é a democracia
+- **53:06.36** brasileira porque o controle da
+- **53:09.36** narrativa feito pela mídia que sempre
+- **53:14.76** aconteceu percebe o controle da
+- **53:17.72** narrativa feito pela mídia que sempre
+- **53:19.88** aconteceu as as eleições pautadas em
+- **53:23.64** debates o tempo de tela ser o tempo de
+- **53:26.56** televisão acabou agora quem ganha não é
+- **53:29.12** mais quem tem o mais maior tempo de TV
+- **53:31.20** quem ganha quem tem a bolha mais
+- **53:33.68** robusta isso vai fazer com que qualquer
+- **53:36.40** líder de movimento da internet consiga
+- **53:38.16** se eleger
+- **53:43.12** político isso vai fazer com que qualquer
+- **53:45.68** Pablo massal consiga virar prefeito de
+- **53:47.68** São Paulo então trazendo uma análise
+- **53:50.72** mais macro significa que o Pablo massal
+- **53:53.44** virar prefeito de São Paulo significa
+- **53:55.80** que a democracia brasileira vai precisar
+- **53:57.72** ser
+- **53:59.40** revista a forma da gente de eleger
+- **54:02.04** político vai precisar ser revista porque
+- **54:04.00** se a gente elege gente baseada em tempo
+- **54:05.88** de
+- **54:07.60** telop o sistema percebeu O quê o
+- **54:10.44** Pablo consegue ser eleito ele consegue
+- **54:12.08** vencer a mídia
+- **54:13.60** tradicional é só a prova do Poder das
+- **54:16.36** redes sociais é só a prova de que as
+- **54:18.24** redes sociais e a comunicação
+- **54:19.68** multidimensional já venceram a mídia
+- **54:22.20** tradicional não é uma coisa que está
+- **54:23.76** acontecendo é uma coisa que já aconteceu
+- **54:27.00** é uma coisa que já
+- **54:29.16** aconteceu a mídia multidimensional ela
+- **54:32.00** já venceu a mídia unidimensional o
+- **54:35.88** controle da narrativa já tá nas
+- **54:40.08** tribos digitalmente
+- **54:45.64** criadas então naturalmente a democracia
+- **54:48.72** do Brasil vai precisar ser revista e o
+- **54:50.84** Rigor para ser Legião político vai
+- **54:52.56** precisar ser muito maior
+- **54:57.76** percebem o Rigor político vai precisar
+- **55:00.36** ser muito
+- **55:06.24** maior vocês estão percebendo o que tá
+- **55:11.64** acontecendo o Pablo em é só um pedaço
+- **55:14.24** dessa coisa toda ele não é o centro da
+- **55:15.80** história ele não é o centro da
+- **55:18.48** história o Pablo tá sendo um um um
+- **55:23.32** agente de mudança dessa história
+- **55:27.64** ele tá sendo um agente que tá
+- **55:29.20** acontecendo um fato conhecido que tá só
+- **55:32.44** escancarando na nossa cara o quanto todo
+- **55:35.00** o padrão de comunicação do mundo já
+- **55:37.16** mudou e o quanto a comunicação do mundo
+- **55:39.88** ela já se tornou multidimensional e
+- **55:42.48** agora só domina o jogo seja na política
+- **55:44.76** ou quem ou seja no digital quem tem a
+- **55:47.52** capacidade de liderança digital de
+- **55:49.68** movimento quem tem a capacidade de criar
+- **55:52.20** desenvolver e escalar a própria
+- **55:55.24** bolha porque a verdade ela se tornou
+- **55:57.72** relativa a verdade agora é uma questão
+- **55:59.68** de
+- **56:00.96** perspectiva de qual é que é a tribo que
+- **56:03.36** você
+- **56:05.56** pertence Vocês conseguem perceber a
+- **56:08.04** profundidade do que tá sendo dito nessa
+- **56:09.80** Live
+- **56:14.36** aqui vocês estão percebendo então nos
+- **56:18.28** próximos 3 4 anos vai ter que haver uma
+- **56:21.84** mudança de espectro
+- **56:24.12** político a forma de pessoas vai ter que
+- **56:30.08** mudar percebe porque o Pablo não é o
+- **56:33.44** problema no final das contas o problema
+- **56:36.56** Pablo cara
+- **56:38.48** n se for eleito que seja um ótimo
+- **56:41.20** Prefeito Você tá entendendo Esso é maior
+- **56:43.28** desejo que o povo do Brasil e o povo de
+- **56:45.72** São Paulo tem que parar de
+- **56:48.24** sofrer aquele Nunes lá é um safado
+- **56:51.72** tremendo
+- **56:53.00** entendeu é um bandido tremendo é monte
+- **56:55.92** de bandido tremendo aquela eleição então
+- **56:58.88** cara se for eleito que faça um bom
+- **57:00.88** governo
+- **57:02.20** entendeu se for eleito que faça um bom
+- **57:04.64** governo e que seja e e se não fizer que
+- **57:06.88** seja punido por isso mas o ponto não é
+- **57:08.84** esse o ponto não é esse Eu tô querendo
+- **57:11.28** levar vocês aqui para um nível de
+- **57:14.40** comunicação E para um nível de
+- **57:16.40** compreensão mais
+- **57:18.28** profundo eu tô querendo trazer para
+- **57:21.04** vocês para um nível mais profundo de
+- **57:23.20** conversa se vai ganhar se não vai ganhar
+- **57:25.44** eu acredito que vai ganhar acredito que
+- **57:27.68** grandes chances dele ser eleito E se for
+- **57:29.92** eleito que faça um ótimo governo Você tá
+- **57:34.44** entendendo mas o que eu quero mostrar
+- **57:36.60** para vocês não é isso o que eu quero
+- **57:38.88** mostrar para vocês é a comunicação do
+- **57:42.48** mundo chegou numa terceira
+- **57:47.20** era a comunicação do mundo chegou na
+- **57:50.48** terceira era da comunicação a gente tá
+- **57:53.44** na era da atenção não mais a era da
+- **57:55.60** informação
+- **57:57.08** e essa é a era onde os negócios de vocês
+- **58:00.36** estão
+- **58:04.36** vivos Essa é a era onde os negócios de
+- **58:07.40** vocês estão
+- **58:08.64** vivos se essa é a era onde os negócios
+- **58:11.48** de vocês
+- **58:12.76** existem o mercado da atenção e o mundo
+- **58:16.92** dos
+- **58:19.16** negócios a regra do jogo é que só vai
+- **58:23.32** sobreviver quem for capaz de criar
+- **58:26.80** movimentou É por isso que você vê cada
+- **58:29.20** vez mais os grandes players do mercado
+- **58:31.76** digital se posicionando como líderes de
+- **58:35.68** movimento porque eles entendam que se
+- **58:38.24** eles fizerem isso eles não t mais
+- **58:40.24** concorrência visto que o próprio cunho
+- **58:42.52** da comunicação se tor multidimensional e
+- **58:45.00** identitário vez que a pessoa passa a
+- **58:47.40** fazer parte do meu
+- **58:50.88** movimento uma vez que a pessoa começa a
+- **58:53.32** fazer parte do meu movimento
+- **58:57.56** o próprio algoritmo da rede social Vai
+- **59:01.12** facilitar que essa pessoa tenha o
+- **59:03.20** território mental o território
+- **59:05.56** comportamental e o território
+- **59:10.08** moral tomados pela minha narrativa se eu
+- **59:13.32** sou capaz de fazer isso com a minha
+- **59:19.44** audiência eu sou capaz de literalmente
+- **59:21.68** não ter mais concorrência eu sou capaz
+- **59:24.00** de literalmente aumentar muito o meu
+- **59:25.52** poder de
+- **59:29.84** conversão eu tenho a capacidade maior de
+- **59:32.76** geração de
+- **59:34.68** autoridade eu tenho uma capacidade maior
+- **59:37.32** de
+- **59:39.12** diferenciação isso me faz atrair os
+- **59:41.44** clientes
+- **59:43.00** certos isso me faz engajar essas pessoas
+- **59:47.32** e ter um nível de engajamento muito
+- **59:52.52** maior isso me faz acima de tudo ter a
+- **59:54.96** capacidade de muito
+- **59:57.36** maior de transformação dessa atenção em
+- **01:00:00.20** dinheiro e transformação desse
+- **01:00:03.00** recurso em possibilidade de realmente
+- **01:00:05.64** tornar o meu negócio uma ferramenta de
+- **01:00:07.72** transformação do Brasil porque entendam
+- **01:00:10.76** o que vai transformar esse país não é a
+- **01:00:12.68** política o que vai transformar esse país
+- **01:00:14.44** é a educação multidimensional é o
+- **01:00:17.96** digital o digital é a arma mais perigosa
+- **01:00:21.12** PR destruição do nosso país e ao mesmo
+- **01:00:23.16** tempo a arma mais poderosa PR
+- **01:00:25.16** reconstrução dos nossos valores pra
+- **01:00:27.60** Conservação da nossa cultura pra
+- **01:00:29.88** conservação do que é ser brasileiro e eu
+- **01:00:32.28** estou falando nso como Idealista eu
+- **01:00:33.68** estou falando isso como líder de
+- **01:00:34.84** movimento Mas eu estou falando isso
+- **01:00:36.36** acima de tudo como especialista em
+- **01:00:39.56** comunicação como alguém que entende
+- **01:00:41.64** disso aqui como alguém que gerou mais de
+- **01:00:44.08** 65 milhões pros nossos
+- **01:00:46.48** mentorados que são experts que são
+- **01:00:48.76** especialistas são profissionais do
+- **01:00:50.36** mercado digital que dominaram essa
+- **01:00:52.68** camada de comunicação então toda essa
+- **01:00:55.20** análise que eu faço da campanha do Pablo
+- **01:00:57.36** ela nada mais é do que um aviso para
+- **01:01:01.32** vocês de que o Pablo
+- **01:01:06.72** Marçal que nasceu como
+- **01:01:09.56** um vendedor de curso na
+- **01:01:13.12** Internet vai ser eleito
+- **01:01:16.64** o o o
+- **01:01:19.76** prefeito da cidade que gera a maior
+- **01:01:22.20** receita pro nosso país que que isso
+- **01:01:24.12** significa só nos prova a mudança de era
+- **01:01:27.40** da comunicação E só nos prova a mudança
+- **01:01:31.04** de era da comunicação E o quanto Se você
+- **01:01:34.08** não souber dominar sobre essa era você
+- **01:01:35.96** vai ficar para trás era mais fácil do
+- **01:01:37.56** mundo de Fazer
+- **01:01:38.64** Dinheiro era mais fácil do mundo de de
+- **01:01:41.40** verdade colocar o seu negócio com
+- **01:01:43.32** finalidade com função e com
+- **01:01:46.12** ferramenta de transformação da vida das
+- **01:01:49.60** pessoas é a forma mais
+- **01:01:52.96** rápida de ganhar visibilidade e de ter
+- **01:01:55.88** capacidade de servir as pessoas se você
+- **01:01:57.60** entender como criar movimento porque os
+- **01:01:59.88** líderes de movimento são aqueles que de
+- **01:02:01.80** fato vão ficar no mercado faz sentido
+- **01:02:04.40** sim ou não minha gente faz sentido sim
+- **01:02:06.64** ou não escreve sim aí escreve sim aí
+- **01:02:11.92** vocês gostaram desse formato novo de
+- **01:02:13.52** Live
+- **01:02:17.96** diária vocês gostaram desse formato novo
+- **01:02:20.52** de Live
+- **01:02:21.52** diária espero que vocês tenham gostado
+- **01:02:23.72** desse formato novo de Live di área é
+- **01:02:25.96** negócio que eu vou fazer todos os dias
+- **01:02:27.32** agora desse jeito Desse jeito vou parar
+- **01:02:30.52** de fazer as lives no
+- **01:02:32.88** Instagram né vou parar de fazer as lives
+- **01:02:35.48** no Instagram talvez eu abra no Instagram
+- **01:02:38.12** junto ali só pro pessoal vir pro
+- **01:02:40.40** YouTube Mas eu senti de de fato começar
+- **01:02:43.84** a dar aulas mais detalhadas para
+- **01:02:46.88** vocês falar uns conteúdos mais
+- **01:02:51.00** profundos trazer para cá gente mais
+- **01:02:53.28** qualificada mostrar que essas mesmas
+- **01:02:56.12** ferramentas da política essas mesmas
+- **01:02:57.92** ferramentas da religião se elas forem
+- **01:03:00.48** usadas nos negócios torna de fato vocês
+- **01:03:02.80** líderes dos mercados de vocês faz vocês
+- **01:03:05.16** terem mais autoridade mais diferenciação
+- **01:03:07.28** mais poder de conversão faz vocês
+- **01:03:09.20** faturarem muito mais
+- **01:03:11.12** alto e esse que eu quero ajudar vocês a
+- **01:03:13.68** fazerem e ao mesmo tempo cara eu comecei
+- **01:03:15.88** a valorizar de mais mais o meu tempo
+- **01:03:17.88** também Cheguei num momento em que não dá
+- **01:03:19.40** mais para fazer Live no
+- **01:03:20.52** [Música]
+- **01:03:22.68** Instagram e aí Isso aqui ficando salvo
+- **01:03:26.44** literalmente vocês vão ter uma hora de
+- **01:03:29.20** conteúdo meu todos os dias no
+- **01:03:33.16** YouTube 5 a 6 horas por
+- **01:03:38.76** semana C A se aulas por semana minhas no
+- **01:03:43.24** YouTube 20 horas por mês de
+- **01:03:49.08** conteúdo 250 horas por
+- **01:03:52.88** ano de conteúdo no YouTube então acaba
+- **01:03:56.32** sendo de fato um conteúdo muito
+- **01:03:59.40** bom beleza ó
+- **01:04:02.76** amanhã mais uma live então neste mesmo
+- **01:04:06.56** bate horário nesse mesmo bate canal
+- **01:04:09.60** através do YouTube com essa transmissão
+- **01:04:12.24** maravilhosa que depois vai ser
+- **01:04:14.00** pulverizada em corte para caramba desse
+- **01:04:16.28** meu
+- **01:04:18.96** Brasil e vai ser um prazer estar todos
+- **01:04:21.20** os dias aqui junto com vocês ensinando
+- **01:04:23.92** vocês a tornar a comunicação de você
+- **01:04:25.76** vocês Irresistível ensinando vocês a se
+- **01:04:29.00** posicionarem de forma
+- **01:04:31.20** concreta como lideranças de movimento e
+- **01:04:35.96** a mostrar para vocês que se vocês se
+- **01:04:37.84** posicionarem no digital de fato como
+- **01:04:40.36** idealistas e não só como especialistas
+- **01:04:43.20** de fato como líderes de movimento e não
+- **01:04:45.24** só como vendedores de curso ou mentoria
+- **01:04:47.68** vocês T uma possibilidade muito maior de
+- **01:04:50.28** construir uma tribo extremamente forte a
+- **01:04:54.08** Amanhã é sábado amanhã não tem M não tem
+- **01:05:00.96** segunda-feira segunda-feira
+- **01:05:02.96** segunda-feira Amanhã é sábado não
+- **01:05:05.32** tem
+- **01:05:06.84** beleza beijo para vocês tamo junto
+- **01:05:10.32** contem comigo servir ser visto e ser
+- **01:05:13.88** lembrado Avante idealistas até
+- **01:05:16.76** segunda-feira Adorei esse formato novo
+- **01:05:19.96** daqui a pouco vocês começam a ver os
+- **01:05:21.40** cortes por aí e no YouTube vai ficar
+- **01:05:23.56** salva como sempre é só falar pô Davi
+- **01:05:26.48** mas se vai ficar Salv vou assistir
+- **01:05:28.80** depois burri tu muito mais inteligente
+- **01:05:32.12** se assistir ao vivo inst trocar essa
+- **01:05:34.16** ideia boa eu interagi com vocês no chat
+- **01:05:39.40** né E vocês também irem me trazendo temas
+- **01:05:42.80** quem aí Tá lá no meu canal do Instagram
+- **01:05:46.04** eu tem um canal do Instagram né Tem um
+- **01:05:48.64** canal do Instagram quem tiver lá no meu
+- **01:05:50.72** canal do Instagram naquele canal fechado
+- **01:05:53.36** Joga lá na caixinha eu vou abrir agora
+- **01:05:54.96** lá uma caixinha
+- **01:05:56.28** com temas que vocês querem para essas
+- **01:05:58.16** lives
+- **01:05:59.40** aqui
+- **01:06:02.32** beleza show e ó aqui nos nos comentários
+- **01:06:06.28** já vai est na descrição do vídeo e na
+- **01:06:08.44** descrição do vídeo vai ter uma um
+- **01:06:10.92** linkzinho para você que é um um dono de
+- **01:06:14.28** negócio para você que é um Expert para
+- **01:06:16.04** você que é um especialista e que a minha
+- **01:06:18.00** ajuda pessoal para criar o seu movimento
+- **01:06:20.68** e te tornar um líder de comunidade fazer
+- **01:06:22.52** você construir uma comunidade forte
+- **01:06:23.88** atrair os clientes certos gerar mais
+- **01:06:26.08** autoridade mais diferenciação mais poder
+- **01:06:28.16** de conversão vai ter um link para você
+- **01:06:30.12** aplicar falar com o nosso time nós vamos
+- **01:06:32.60** fazer uma análise gratuita da sua
+- **01:06:34.44** comunicação análise essa que sozinha
+- **01:06:36.80** custaria uns R 1.000 mas que a gente vai
+- **01:06:39.60** abrir cinco vagas sempre pras pessoas
+- **01:06:41.76** desses vídeos de uma análise de
+- **01:06:43.64** comunicação gratuita onde você vai para
+- **01:06:45.52** qual com um dos nossos consultores ele
+- **01:06:47.64** vai analisar tua comunicação analisar o
+- **01:06:49.64** seu negócio e claro se a gente depois de
+- **01:06:52.28** te dar um direcionamento prático que
+- **01:06:54.04** você vai receber nesse entender que a
+- **01:06:56.48** gente realmente pode te ajudar você vai
+- **01:06:58.36** receber a oportunidade de fazer parte de
+- **01:07:01.12** um dos Nossos programas de implementação
+- **01:07:03.64** fechou minha gente então clica aqui no
+- **01:07:05.56** link da descrição e preenche a sua
+- **01:07:08.28** aplicação para fazer parte do nosso
+- **01:07:10.44** programa de implementação da nossa
+- **01:07:12.20** análise de comunicação ao vivo e a cores
+- **01:07:15.60** com o meu time fechou estamos junto
+- **01:07:17.60** minha gente beijo para vocês até a
+- **01:07:19.60** próxima
+<!-- TRANSCRIPT-END -->

@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-0B0RXXsr5r4",
+  "video_id": "0B0RXXsr5r4",
+  "url": "https://www.youtube.com/watch?v=0B0RXXsr5r4",
+  "title": "COPIES QUE VENDEM Todos os Dias usando o ChatGPT | André Cia no Hotmart FIRE",
+  "channel": "Hotmart",
+  "channel_id": "UCtHpJ-e56w6ATVUeoEBJWDg",
+  "duration_seconds": 1653,
+  "priority": 11,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20250501",
+  "caption_files": [
+    "0B0RXXsr5r4.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:00Z",
+  "platform": "YouTube",
+  "caption_sha256": "88e4d6e84607bc3b3e0e7a60fc2e0922d0575bac4a3e48e8c5c58cccff0ac879",
+  "transcript_word_count": 4899,
+  "raw_path": "brutos/fontes/yt-0b0rxxsr5r4.md",
+  "treated_path": "tratados/fontes/yt-0b0rxxsr5r4.md",
+  "metadata_path": "brutos/metadados/yt-0b0rxxsr5r4.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

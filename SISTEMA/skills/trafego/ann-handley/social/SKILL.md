@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-c642425d5d7403b5f07b
+name: social-trafego
 description: "Transformar estratégia em posts e cadência por canal. Use em Tráfego / Conteúdo."
 metadata:
   departamento: trafego
   especialista: ann-handley
   skill-id: TRF-CON-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # social
 
 ## Especialista e contexto

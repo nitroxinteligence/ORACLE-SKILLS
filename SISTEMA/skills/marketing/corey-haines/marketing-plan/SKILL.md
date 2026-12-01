@@ -1,5 +1,5 @@
 ---
-name: oracle-skill-3d23f13e416366e36b64
+name: marketing-plan
 description: When the user needs a comprehensive marketing plan for a client, a company
   they advise, or their own product. Also use when the user mentions "marketing plan,"
   "growth plan," "GTM plan," "go-to-market plan," "AARRR plan," "90-day marketing
@@ -17,12 +17,11 @@ metadata:
   departamento: marketing
   especialista: corey-haines
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 # marketing-plan
 
 Especialista digital: Corey Haines — Marketing.
 
-Leia e aplique o [procedimento completo](../../../../recursos-skills/marketing/skills/marketing-plan/SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/marketing/skills/marketing-plan`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
+Leia e aplique o [procedimento completo](../../../../recursos-skills/marketing/skills/marketing-plan/UPSTREAM-SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/marketing/skills/marketing-plan`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
 
 [[SISTEMA/skills/marketing/corey-haines/indice|Especialista]] · [[SISTEMA/skills/marketing/indice|Departamento]]

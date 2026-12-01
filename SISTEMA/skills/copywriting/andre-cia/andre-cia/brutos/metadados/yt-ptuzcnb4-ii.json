@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-pTuZcnB4-II",
+  "video_id": "pTuZcnB4-II",
+  "url": "https://www.youtube.com/watch?v=pTuZcnB4-II",
+  "title": "Vídeos de Vendas Que Não Convertem  - Problema 1",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 212,
+  "priority": 72,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160404",
+  "caption_files": [
+    "pTuZcnB4-II.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:36:02Z",
+  "platform": "YouTube",
+  "caption_sha256": "3054080a2a0786f999e6cc21aa4b1b3c9f310ab2ee5ed58d9a94706cc600427b",
+  "transcript_word_count": 608,
+  "raw_path": "brutos/fontes/yt-ptuzcnb4-ii.md",
+  "treated_path": "tratados/fontes/yt-ptuzcnb4-ii.md",
+  "metadata_path": "brutos/metadados/yt-ptuzcnb4-ii.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

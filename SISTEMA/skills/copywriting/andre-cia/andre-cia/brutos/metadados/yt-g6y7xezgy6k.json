@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-g6Y7XeZGY6k",
+  "video_id": "g6Y7XeZGY6k",
+  "url": "https://www.youtube.com/watch?v=g6Y7XeZGY6k",
+  "title": "EP#11 - ANDRÉ CIA - A VISÃO DE ANDRÉ CIA SOBRE COPYWRITING E LANÇAMENTOS",
+  "channel": "Podcast Teste AZ",
+  "channel_id": "UCgbC3q25ptgFg0nMWOsHjvA",
+  "duration_seconds": 5606,
+  "priority": 4,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20200128",
+  "caption_files": [
+    "g6Y7XeZGY6k.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:34:51Z",
+  "platform": "YouTube",
+  "caption_sha256": "a2ef7df5804e2ae7e432bf25ee87eb6bfb4a50ee50a0d6303ae2ce6f1a243d8b",
+  "transcript_word_count": 14393,
+  "raw_path": "brutos/fontes/yt-g6y7xezgy6k.md",
+  "treated_path": "tratados/fontes/yt-g6y7xezgy6k.md",
+  "metadata_path": "brutos/metadados/yt-g6y7xezgy6k.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

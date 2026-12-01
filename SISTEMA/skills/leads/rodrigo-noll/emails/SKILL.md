@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-76db1ff9e6284bb0698a
+name: emails-leads
 description: "Desenhar nutrição e lifecycle email por estado do lead. Use em Leads / Relacionamento."
 metadata:
   departamento: leads
   especialista: rodrigo-noll
   skill-id: LEA-REL-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # emails
 
 ## Especialista e contexto

@@ -1,0 +1,443 @@
+[
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/AGENTS.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/perfil.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/indice.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/references/playbooks/fluxo-e-aprovacoes.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/references/playbooks/contexto-e-entrevista.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/references/playbooks/voz-e-narrativa.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/references/playbooks/pesquisa-e-evidencia.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/references/playbooks/plataformas-e-auditorias.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/references/fontes/gv02.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/references/fontes/gv03.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/references/fontes/gv06.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-orquestracao/SKILL.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-orquestracao/references/indice.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-contexto-vault/SKILL.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-contexto-vault/references/indice.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-entrevista/SKILL.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-entrevista/references/indice.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-hooks/SKILL.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-hooks/references/indice.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-roteiros-video/SKILL.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-roteiros-video/references/indice.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-copywriting/SKILL.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-copywriting/references/indice.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-instagram-reels-stories/SKILL.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-instagram-reels-stories/references/indice.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-revisao-final/SKILL.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-revisao-final/references/indice.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/AGENTS.md",
+    "sha256_at_inventory": "8b27a9d4744ff557b3a89dd26ca471664d20201dddc3ec971efdceaa1369cf40",
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/SKILL.md",
+    "sha256_at_inventory": "033949f12aa7a988c36f160c894cfb9746e2d39f8bf76745362815539275eaa6",
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/indice.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/references/operacao.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/etl/configuracao.json",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/etl/relatorio.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento.md",
+    "sha256_at_inventory": "a97ee80660226a0d4642a2e404e923c7641c57f9b4dae63f29ad3cd050d2febb",
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao.md",
+    "sha256_at_inventory": "d2a47382da366dd23a66105e7aff9a54559cb99e5e1f5a7b4b0d2267c7c96695",
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica.md",
+    "sha256_at_inventory": "230366197f434cde108c97019fa83217ec7dda28b4a0248c3b2a9d7639a99e09",
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-qd0rdcd1owo.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/ig-daapbqxoj9t.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/ig-dwkp9rnjhn7.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "AREAS/profissional/ai-cowork-2/index.md",
+    "sha256_at_inventory": "b6ddf043ccdea4ce902aaf5d12d28e8ccd310934e95ba52f84eaf693ced4b416",
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "~/OpenBot/Shared/Transfers/ce2a0491-2a8e-4549-8fe2-fbd868b1901a/00-brief-skill-e-primeiros-cinco-videos.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "~/OpenBot/Shared/Transfers/ce2a0491-2a8e-4549-8fe2-fbd868b1901a/01-movimento-atual-consolidado.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "FONTES/mensagens/2026-10-22-prioridade-cinco-videos-e-skill-gary.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "FONTES/mensagens/2026-10-22-validacao-movimento-bloco-01.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "FONTES/mensagens/2026-10-22-validacao-oposicao-crenca-lideranca.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "FONTES/mensagens/2026-10-22-incorporacao-acrescimos-nome-e-pertencimento.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "FONTES/mensagens/2026-10-22-academy-base-comum-e-aplicacoes.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/assets/40 Ganchos.md",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Leitura semântica nesta execução",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/fontes-preparacao/78-angulos-extraidos.json",
+    "sha256_at_inventory": null,
+    "scope": "78-modelos-integrais",
+    "detail": "Explicação, exemplo e prompt lidos; 78/78 comparados aos HTMLs de origem por verificação de campos, sem contar isso como análise adicional dos HTMLs.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-01/transcricao-cues.json",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Integral em texto: todos os 199 cues da legenda e PDF de 4 páginas. Sem revisão auditiva.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-02/transcricao-cues.json",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Integral em texto: todos os 390 cues e PDF de 5 páginas. Sem revisão auditiva.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-03/transcricao-cues.json",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Integral em texto: todos os 90 cues e PDF de 3 páginas. Sem revisão auditiva.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-04/transcricao-cues.json",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Integral em texto: todos os 49 cues e PDF de 2 páginas. Sem revisão auditiva.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/transcricao-cues.json",
+    "sha256_at_inventory": null,
+    "scope": "trecho-lido",
+    "detail": "Parcial na transcrição: 00:56:00 a 01:02:00. Integrais os dois PDFs: resumo de 9 páginas e anotação Gemini de 7 páginas. Restante da aula pendente.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/transcricao-cues.json",
+    "sha256_at_inventory": null,
+    "scope": "pendente",
+    "detail": "Integral o PDF de 8 páginas. Transcrição completa arquivada, ainda não lida semanticamente nesta etapa.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-07/transcricao-cues.json",
+    "sha256_at_inventory": null,
+    "scope": "trecho-lido",
+    "detail": "Parcial na transcrição: 00:00:03.450 a 00:08:00. Nenhum anexo exibido na aula. Restante pendente.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-01/anexos/Aula--01-----Como--usar--a--biblioteca--de--a_ngulos--_resumo_.txt",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Texto extraído de todas as páginas; não alegar inspeção visual integral.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-02/anexos/Aula--02-----Como--criar--roteiros--poderosos--_resumo_.txt",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Texto extraído de todas as páginas; não alegar inspeção visual integral.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-03/anexos/Aula--03-----Como--criar--infinitos--anu_ncios--sem--precisar--de--criatividade--_resumo_.txt",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Texto extraído de todas as páginas; não alegar inspeção visual integral.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-04/anexos/Aula--04-----Outras--bibliotecas--pra--ter--resultado--mais--ra_pido--_resumo_.txt",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Texto extraído de todas as páginas; não alegar inspeção visual integral.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/anexos/Aula--05-----Bo_nus-----Mecanismos_--provas--e--objec_o_es--_resumo_.txt",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Texto extraído de todas as páginas; não alegar inspeção visual integral.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/anexos/Reunia_o--iniciada--a_s--2026_08_28--13_53--GMT-03_00-----Anotac_o_es--do--Gemini.txt",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Texto extraído de todas as páginas; não alegar inspeção visual integral.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/anexos/Aula--06-----Super--aula_o-----O--processo--de--6--etapas--para--100--anu_ncios--em--1--dia--_resumo_.txt",
+    "sha256_at_inventory": null,
+    "scope": "integral-textual",
+    "detail": "Texto extraído de todas as páginas; não alegar inspeção visual integral.",
+    "evidence": "conteúdo retornado pelas ferramentas nesta execução; hash da cópia conferido separadamente no inventário"
+  }
+]

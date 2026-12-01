@@ -1,0 +1,999 @@
+---
+id: "dr-tratados-transcricoes-yt-ll086pjmxeq"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/lL086pJMXEQ.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=lL086pJMXEQ"
+source_path: "brutos/davi/youtube_native/lL086pJMXEQ.json"
+captured_at: "2026-10-21T18:59:32-03:00"
+sha256: "dab316a226e8242a83296594c79bde7b8e4e27611e184672854fdbb85da0cf09"
+trust_status: "unreviewed"
+source_id: "yt:lL086pJMXEQ"
+source_date: "2024-11-14"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2535
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #35 Coragem de não agradar
+
+Fonte: [Hora Idealista #35 Coragem de não agradar](https://www.youtube.com/watch?v=lL086pJMXEQ). Publicação: 2024-11-14. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/lL086pJMXEQ.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/estudos-de-caso|Estudos de caso]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.36** tudo bem senhoras e senhores como é que
+- **00:02.20** vocês estão sejam bem-vindos a mais uma
+- **00:04.96** live obviamente ao vivo mais uma live
+- **00:07.64** obviamente diária aqui nesse nosso
+- **00:10.48** maravilhoso
+- **00:12.32** YouTubers YouTub
+- **00:15.08** YouTub YouTube Meu Deus que que eu não
+- **00:18.88** consigo simplesmente falar YouTube né E
+- **00:23.60** aí galera vocês são a favor do fim da
+- **00:25.68** escala 6 por
+- **00:30.08** Ah cara como eu amo o Brasil como eu amo
+- **00:33.80** o Brasil estou ao vivo falando
+- **00:37.20** sobre falando sobre coragem de não
+- **00:41.76** agradar E aí tudo bem com vocês como é
+- **00:45.68** que vocês estão gente tranquilo esse
+- **00:48.84** negócio de escal seis por um tá dando o
+- **00:50.80** que falar né
+- **00:54.04** cara eu acho que nas últimas quatro Nos
+- **00:57.64** últimos quatro dias assim
+- **01:02.00** é Talvez nos últimos quatro dias a
+- **01:05.44** décima vez que me perguntam hoje eu
+- **01:07.40** respondi Acabei de responder na caixinha
+- **01:10.04** acabei de responder na caixinha eu
+- **01:11.84** acredito que seja tá a décima vez em
+- **01:14.72** quatro dias que alguém me responde me
+- **01:16.72** faz a mesma pergunta
+- **01:19.24** sobre sobre o fim da escala se por um o
+- **01:22.48** que que vocês acham do fim da escala 6is
+- **01:24.16** por um ain Eu eu escrevi o seguinte vou
+- **01:28.20** me me auto parafrasear
+- **01:30.68** sobre o tema para vocês pararem de me
+- **01:32.20** perguntar essa [ __ ] e a gente poder
+- **01:33.52** falar de assunto de assuntos mais dentro
+- **01:36.40** da nossa linha
+- **01:38.20** editorial Davi Ribas disse aprovar essa
+- **01:41.92** PEC com medida isolada será um tiro na
+- **01:45.36** cabeça de milhões de pequenos e médios
+- **01:48.36** empreendedores que não tem caixa para
+- **01:50.60** trocar turno ou ter muitos
+- **01:53.04** funcionários primeira coisa então
+- **01:55.72** primeira visão sobre essa história de
+- **01:57.36** escala 6 por1 cara
+- **02:01.84** pequeno empresário e Médio empresário
+- **02:03.64** não tem caixa para ter troca de
+- **02:07.04** turno então a empresa dele vai ficar
+- **02:09.24** ociosa em dias da semana se ele diminuir
+- **02:11.68** a escala de trabalho isso dá
+- **02:13.72** prejuízo eu pessoalmente eu pessoalmente
+- **02:17.44** trabalho 24 por7 sem parar mas [ __ ]
+- **02:20.88** eu sou dono vejo no trabalho uma forma
+- **02:23.64** de vocação não sou a favor de Burnout
+- **02:27.32** nem de exploração do trabalho aqui na
+- **02:30.04** éter nesta empresa que é a minha empresa
+- **02:33.16** a gente tem o escritório perto da praia
+- **02:35.68** horário flexível salários altos para
+- **02:38.56** caramba clima saudável descontraído mas
+- **02:41.88** é preciso levar em
+- **02:44.16** consideração que como medida isolada o
+- **02:47.04** fim do se por um vai gerar muito
+- **02:49.60** prejuízo portanto eh se será melhor PR
+- **02:53.00** os trabalhadores Ok mas precisa vir
+- **02:55.80** acompanhada de grandes diminuições
+- **02:58.20** tributárias reforma mas sérias nos juros
+- **03:01.16** bancários desburocratização do
+- **03:03.32** empreendedorismo do contrário é injusta
+- **03:06.40** e desfavorece o pequeno e médio
+- **03:08.72** empreendedor por fim querem diminuir a
+- **03:11.08** escala de trabalho ótimo aumentem os
+- **03:14.16** incentivos fiscais diminuam os impostos
+- **03:17.12** controlem as taxas de juro pro crédito e
+- **03:20.16** capital de alavancagem flexibilizem os
+- **03:22.28** encargos trabalhistas E ajudem o
+- **03:23.92** empresário a crescer para que quando o
+- **03:26.24** colaborador estiver descansando
+- **03:30.36** ele não perca o sono sem saber como vai
+- **03:33.00** pagar as contas no dia seguinte nesse
+- **03:35.88** caso aqui eu estou falando sobre o
+- **03:37.92** empresário né ajudem o empresário para
+- **03:41.36** que quando o colaborador estiver
+- **03:43.64** descansando em sua escala de trabalho
+- **03:47.04** reduzida
+- **03:49.32** né o nosso querido empresário não
+- **03:53.32** percuss deixa eu aumentar o áudio ali
+- **03:55.08** pera aí
+- **04:01.44** é no output no output aumentou aumentou
+- **04:05.88** aumentou aumentou
+- **04:10.24** aumentou Ô Luiz tu mexeu ah agora foi
+- **04:13.92** agora foi agora foi agora foi agora foi
+- **04:15.80** agora foi agora foi agora sim eu dei um
+- **04:17.68** gritão vocês devem ter ouvido dentro da
+- **04:20.12** Alma aí
+- **04:26.44** né Tá então bom [ __ ] minha opinião
+- **04:29.84** Sobre a escala se por um essa
+- **04:32.44** aí quem concorda concorda quem discorda
+- **04:35.28** tá errado tamos junto é nós tá
+- **04:40.48** bom beleza Não falemos mais sobre o
+- **04:44.24** assunto porque eu não acho que ele seja
+- **04:46.60** Central pra nossa coisa aqui né muita
+- **04:48.44** gente fala ai meu Deus Davi mas o Lula
+- **04:50.88** quero acabar com o Brasil e não sei o qu
+- **04:53.32** cara e vocês TM que entender que numa
+- **04:56.68** democracia
+- **04:58.16** presidencialista que é é o que o Brasil
+- **05:00.88** infelizmente é ou felizmente por outro
+- **05:04.44** lado ninguém vai lá e vai
+- **05:08.72** né criar de hoje para amanhã uma lei
+- **05:13.96** ninguém vai inventar de hoje para amanhã
+- **05:15.96** uma lei isso vai entrar em vigor amanhã
+- **05:19.24** né é um [ __ ] processo aí para correr se
+- **05:23.40** passar da câmara vai pro Senado se
+- **05:25.88** passar do Senado olhe lá tem tempo ainda
+- **05:28.64** para discutir essa [ __ ] vamos falar de
+- **05:30.28** coisa que realmente importa que é o
+- **05:31.72** seguinte que que eu decidi dar essa
+- **05:33.52** opinião claramente aqui para vocês
+- **05:35.12** porque provavelmente é uma coisa que
+- **05:36.88** vocês não fizeram né O que que você que
+- **05:39.08** que a gente não fez da vi D opinião
+- **05:40.96** muitos de vocês aqui T essa dificuldade
+- **05:43.32** a dificuldade de conseguir expressar de
+- **05:46.20** forma
+- **05:47.80** Clara As opiniões de vocês no conteúdo
+- **05:51.36** na linha Editorial de vocês nas redes
+- **05:53.20** sociais de vocês em algum nível com
+- **05:55.68** aquela percepção de que isso vá a
+- **05:59.04** afastar os clientes ideais de vocês
+- **06:03.00** né quem é que já teve essa visão escreve
+- **06:06.12** eu aí quem que já teve essa percepção de
+- **06:09.44** que se você disser exatamente o que você
+- **06:12.08** acredita na sua rede social existem
+- **06:14.36** chances de você repelir o seu cliente
+- **06:16.44** ideal existem chances de você vender
+- **06:18.84** menos existem chances da sua marca ser
+- **06:21.48** menos respeitada e de você em algum
+- **06:23.60** nível destruir ou atrapalhar sua
+- **06:26.24** reputação quem é que já sentiu isso né
+- **06:29.92** isso na verdade é uma tremenda de uma
+- **06:31.40** ilusão porque pera aí se falar suas
+- **06:33.80** opiniões afasta o seu cliente ideal será
+- **06:36.64** que ele é realmente o seu cliente dela ó
+- **06:39.80** pergunta uma pergunta para vocês se
+- **06:43.28** falar o que eu acredito afasta meu
+- **06:46.80** cliente ideal então ele é de fato meu
+- **06:49.92** cliente
+- **06:53.92** ideal
+- **06:55.52** né ou não
+- **07:00.96** creio eu que não creio eu que não creio
+- **07:04.16** eu que a pessoa que ela é afastada pela
+- **07:07.60** emissão de uma opinião da minha parte ou
+- **07:09.68** seja eu tô lá e eu falo uma coisa para
+- **07:11.68** essa pessoa eu emito uma opinião para
+- **07:13.80** essa pessoa a pessoa que ela é afastada
+- **07:16.80** por essa
+- **07:17.96** opinião
+- **07:20.08** ela não é o meu cliente ideal porque o
+- **07:22.96** meu cliente
+- **07:24.56** ideal a própria palavra já diz por ser
+- **07:27.72** ideal ele é um um tipo de pessoa
+- **07:31.04** naturalmente atraída por aquilo que eu
+- **07:33.68** sou e a minha marca é então por exemplo
+- **07:36.32** a Nike né uma marca de tênis como a Nike
+- **07:39.16** ela tem uma opinião muito clara sobre
+- **07:42.08** vencer e sobre o mérito isso é inclusive
+- **07:45.08** o discurso da marca Winning isn't for
+- **07:49.36** everyone Vencer não é para todos iso é
+- **07:52.04** uma coisa que a Nike defende Vencer não
+- **07:54.76** é para todos Beleza se a Nike ela
+- **07:58.24** defende que vencer não é para todos pera
+- **08:01.80** aí deixa eu botar o meu celular aqui
+- **08:04.36** para abrir Live no Instagram também ao
+- **08:06.56** mesmo tempo pra galera tentar por lá
+- **08:09.48** poder acompanhar em algum nível isso
+- **08:11.28** aqui que eu acho que esse papo tá legal
+- **08:12.72** tá no YouTube é legal que eu posso puxar
+- **08:14.64** iPad posso dar aula mas o pessoal pediu
+- **08:17.08** para eu abrir no Instagram aqui também
+- **08:18.60** vou
+- **08:20.00** abrir Live
+- **08:25.56** diária coragem de não agradar Então olha
+- **08:29.64** só você que já tá aqui no YouTube
+- **08:31.32** continua aqui no YouTube beleza acender
+- **08:33.64** essa [ __ ] aqui atrás F bonitão
+- **08:35.96** ó moleque vamos lá então o que acontece
+- **08:40.16** tá gente basicamente basicamente
+- **08:42.20** basicamente basicamente que que acontece
+- **08:45.12** que
+- **08:46.60** acontece se a Nike que é uma marca ela
+- **08:50.28** tem
+- **08:51.28** uma discurso né que é o discurso da mar
+- **08:54.44** que é aquilo que ela comunica que é
+- **08:56.32** Winning isn't for everyone
+- **08:59.88** Vencer não é para todos Vencer não é
+- **09:02.20** para todos é isso que a marca prega é
+- **09:04.96** isso que a marca diz pra gente é isso
+- **09:06.84** que ela tem como mensagem isso que ela
+- **09:08.64** tem como discurso né Vencer não é para
+- **09:11.08** todos se vencer não é para
+- **09:13.48** todos alguém que não acredita nisso não
+- **09:16.76** é um cliente ideal Nike não é um cliente
+- **09:19.92** ideal Nike então a Nike ela não pode ter
+- **09:22.96** o medo de expor essa opinião ela não
+- **09:25.76** pode ter medo de expor Essa visão de
+- **09:27.56** mundo dela porque tem medo do cliente do
+- **09:30.56** outro lado não se agradar por essa visão
+- **09:32.68** de mundo e deixar de comprar Nike porque
+- **09:36.16** se a pessoa se desagrada por essa visão
+- **09:38.20** de mundo se ela não concorda se ela não
+- **09:40.36** tem uma coisa chamada similaridade
+- **09:42.84** ideológica tá então se ela não tem
+- **09:45.08** similaridade ideológica a gente parte do
+- **09:48.36** princípio que ela não é o cliente
+- **09:51.16** ideal perfeito a gente parte do
+- **09:54.20** princípio que ela não é o cliente
+- **09:56.76** ideal é desse princípio que a gente tem
+- **09:59.12** que
+- **10:00.32** Tá bom então o meu cliente ideal ele
+- **10:04.08** precisa
+- **10:06.00** precisa necessariamente ter similaridade
+- **10:10.44** ideológica comigo eu precisa ser alguém
+- **10:13.36** que acredita nas coisas que a minha
+- **10:15.12** marca acredita ele precisa ser alguém
+- **10:17.08** que concorda com as coisas que a minha
+- **10:18.88** marca concorda ele precisa ser alguém
+- **10:20.88** que defende a mesma visão de mundo que
+- **10:23.44** eu que compartilha de certo modo de um
+- **10:26.56** mesmo estilo de vida de uma forma de uma
+- **10:28.64** mesma filosof Filosofia de vida de uma
+- **10:30.56** mesma forma de enxergar a realidade se
+- **10:32.72** eu como influenciador como Expert como
+- **10:35.68** criador de conteúdo tenho medo de expor
+- **10:37.88** o que eu acredito tenho medo de falar o
+- **10:40.00** que eu penso tenho medo de dizer o que
+- **10:41.92** eu sou por medo do meu cliente ideal se
+- **10:46.44** desagradar Ah mas eu vou eu não vou
+- **10:49.00** atrair um melhor cliente esse não é o
+- **10:50.88** seu melhor
+- **10:52.56** cliente Essa não é a pessoa certa que
+- **10:55.08** você quer atrair você precisa reajustar
+- **10:57.92** a Sua percepção de quem é o seu cliente
+- **10:59.96** ideal porque era justamente Essa visão
+- **11:02.04** de mundo esse conjunto de valores essa
+- **11:05.04** cosmovisão E essas opiniões de modo mais
+- **11:08.56** direto mesmo era justamente essas
+- **11:10.56** opiniões que iriam te diferenciar eram
+- **11:14.80** justamente essas opiniões que iriam
+- **11:16.68** fazer as pessoas escolherem você ao
+- **11:18.56** invés de qualquer outra pessoa do seu
+- **11:20.56** mercado que venda exatamente o mesmo
+- **11:22.88** produto que você que tenha uma solução
+- **11:25.44** muito parecida que tenha exatamente a
+- **11:27.68** mesma coisa para oferecer
+- **11:30.36** percebe
+- **11:32.72** então diferenciação tem tudo a ver com
+- **11:35.88** coragem de não agradar só coragem de não
+- **11:38.52** agradar não é sobre ter coragem de não
+- **11:41.24** agradar todo mundo né eu inclusive
+- **11:44.32** acredito que a a coragem de não
+- **11:47.80** agradar ela é um conceito legal mas
+- **11:52.76** mas o próprio desejo de agradar por si
+- **11:56.60** só já começa errado
+- **11:59.88** eu tenho que entender o seguinte olha ou
+- **12:01.44** eu tenho desejo de educar ou eu tenho
+- **12:03.44** desejo de agradar ou eu tenho desejo de
+- **12:05.72** servir ou eu tenho desejo de agradar não
+- **12:07.56** dá para ter os dois não dá para ter os
+- **12:10.04** dois não dá para ter os dois não dá para
+- **12:12.68** ter os dois ou eu tenho o desejo de
+- **12:14.56** servir ou eu tenho desejo de
+- **12:18.52** agradar ou eu tenho desejo de servir ou
+- **12:21.16** eu tenho desejo de agradar o que que eu
+- **12:22.60** tenho mais desejo servir ou agradar
+- **12:24.04** educar ou agradar Então escreve aí
+- **12:26.24** escreve aí você prefere qual que é o teu
+- **12:28.80** desejo Central teu desejo Central é
+- **12:31.36** educar ou o seu desejo Central é
+- **12:34.12** agradar seu desejo Central é servir ou o
+- **12:37.56** seu desejo Central é agradar porque se
+- **12:39.72** eu tenho a vontade o desejo central de
+- **12:43.40** agradar alguém eu não posso ter o desejo
+- **12:46.76** central e eu não posso ter o objetivo
+- **12:49.00** central do meu negócio sem
+- **12:51.12** servir nem posso ter o objetivo central
+- **12:54.28** do meu negócio em
+- **12:57.52** educar percebe
+- **12:59.84** não posso não posso não posso de forma
+- **13:04.96** alguma senão eu tô mentindo PR mim mesmo
+- **13:08.68** eu tô mentindo para mim mesmo eu tô
+- **13:10.60** sendo eu tô sendo descaradamente desleal
+- **13:13.56** comigo
+- **13:15.00** mesmo ou eu quero servir e educar ou eu
+- **13:18.20** quero agradar por quê porque normalmente
+- **13:21.00** o processo de servir alguém de Educar
+- **13:23.80** alguém ele necessariamente precisa de um
+- **13:27.48** desagrado
+- **13:29.64** vamos imaginar aquele filme Eu não sei
+- **13:31.68** se vocês Já assistiram essa [ __ ]
+- **13:33.16** aqueles filmes antigos de kung fu
+- **13:35.80** aqueles filmes antigos de de de arte
+- **13:38.92** marcial Kate Kid [ __ ] quem aqui já viu
+- **13:41.28** Kate Kid todo mundo já viu Kate Kid é um
+- **13:44.68** clássico dentro do Kate Kid o Senor
+- **13:48.72** miag ele passa a maior parte do tempo
+- **13:51.72** agradando o Daniel San ou ele passa a
+- **13:54.96** maior parte do tempo servindo e educando
+- **13:57.52** o Daniel San uma pergunta escreve aí
+- **14:01.28** pode escrever aqui você que tá no
+- **14:02.52** Instagram escreve aí nos comentários
+- **14:03.96** você que tá no
+- **14:05.44** YouTube ele passa a maior parte do tempo
+- **14:08.12** fazendo o quê agradando o Daniel San ou
+- **14:12.76** servindo e educando o Daniel San por
+- **14:15.28** mais que o Daniel San se desagrade tem
+- **14:17.84** muita hora que o miag vira pro Daniel
+- **14:19.92** San e fala assim vai lá bate prego na
+- **14:23.72** madeira limpa meu carro limpa minha
+- **14:26.36** cerca é o Daniel [ __ ] mas eu não quero
+- **14:28.60** fazer
+- **14:29.68** fala [ __ ] é o que você tem que fazer
+- **14:31.16** porque você quer aprender comigo caguei
+- **14:33.88** você ele não tá ali vendo o Daniel s
+- **14:37.84** como
+- **14:39.96** cliente ele não tá observando a
+- **14:42.40** audiência né o Daniel San naquele
+- **14:44.28** momento é audiência do Senor miag ele
+- **14:46.56** não tá ali observando o Senor miag como
+- **14:49.76** audiência como um
+- **14:52.44** um um cliente que o Senor miag tem que
+- **14:56.24** promover conforto tem que fazer ele ser
+- **14:59.12** feliz tem que fazer ele est o tempo
+- **15:01.12** inteiro agradado não ele não quer
+- **15:03.16** agradar o Daniel San o Daniel San foi lá
+- **15:06.40** e pediu para aprender o Daniel sunan não
+- **15:09.04** sabia karatê e por isso estava apanhando
+- **15:11.52** Então vamos vamos fazer um paralelo ele
+- **15:13.04** tinha uma dor né o Daniel San tinha uma
+- **15:16.76** dor e ele precisava de uma solução para
+- **15:19.84** essa dor ele tinha dor ele apanhava na
+- **15:22.16** escola e ele precisava de uma solução
+- **15:24.36** para essa dor de um de um caminho de
+- **15:27.36** solução de uma cura para essa frustração
+- **15:29.88** que era aprender
+- **15:31.60** karatê então o Sr miag não foi lá e
+- **15:36.28** obrigou Daniel San aprender
+- **15:39.32** carat ele não foi lá botou uma arma na
+- **15:42.08** cabeça do Daniel San e falou assim ó
+- **15:43.76** você vai vir na minha casa né o Karate
+- **15:46.52** kide não é a história de um
+- **15:48.80** sequestro definitivamente Karate kide
+- **15:52.44** não é a história de um sequestro cara
+- **15:54.84** não é a história de um sequestro o shor
+- **15:57.48** miag não chegou no meio da robo a arma
+- **15:59.40** na cabeça do Daniel s e falou assim ó
+- **16:00.88** filha da [ __ ] tu vai agora na minha casa
+- **16:02.64** eu vou te escravizar você vai trabalhar
+- **16:04.64** de graça para mim não foi assim não foi
+- **16:07.32** assim pelo contrário o Daniel San tava
+- **16:10.04** tomando porrada na rua aí vem o senhor
+- **16:13.00** miag velhinho dá-lhe uma dá-lhe uma
+- **16:16.36** cacetada nos nos adolescentes enfia a
+- **16:18.52** porrada em todos ali aí o Daniel s
+- **16:22.28** [ __ ] eu queria meter ele a porrada
+- **16:23.48** assim também eu quero ficar forte assim
+- **16:25.28** eu quero aprender
+- **16:27.00** katê aí o o sen Beleza você quer
+- **16:29.84** aprender carater quero aprender carater
+- **16:31.88** surgiu a necessidade com audiência com
+- **16:35.40** seguidores funciona da mesma maneira o
+- **16:38.08** seu seguidor a sua audiência ele tem uma
+- **16:41.12** frustração ele tá frustrado com alguma
+- **16:43.88** coisa ele tem a falta de alguma
+- **16:46.72** coisa ele tá
+- **16:49.44** sofrendo você aparece como alguém
+- **16:53.12** capaz como alguém capaz de tirar esse
+- **16:57.84** sofrimento você aparece como alguém
+- **16:59.84** capaz de dar um caminho de tirada desse
+- **17:01.92** sofrimento de alívio desse sofrimento
+- **17:04.20** que é a sua solução que é o seu conteúdo
+- **17:06.44** que é o seu método que é o seu serviço
+- **17:08.28** você tá aliviando o sofrimento de uma
+- **17:11.12** pessoa só que você é o detentor desse
+- **17:14.52** método você é o dono desse conhecimento
+- **17:17.60** você é o detentor desta ferramenta que
+- **17:20.56** tira o sofrimento da pessoa que tá do
+- **17:23.20** outro lado então a bola tá na mão de
+- **17:25.76** quem
+- **17:29.00** aí a pergunta que eu faço é por que que
+- **17:30.88** ao invés de ensinar katê pro Daniel
+- **17:32.84** Sansa tá deixando ele ficar confortável
+- **17:35.08** imagina se o s miag tivesse medo de usar
+- **17:37.60** o método dele imagina se o Senor miag
+- **17:40.00** tivesse mtodo de falar o que ele pensa
+- **17:42.08** imagina se o Senor miag não Daniel San
+- **17:45.16** como você prefere que eu me porte né
+- **17:46.88** então o mestre ele vira pro discípulo e
+- **17:49.96** pergunta como você prefere que eu me
+- **17:52.08** porte é você perguntando pra tua
+- **17:54.48** audiência como a audiência prefere que
+- **17:56.36** você se porte como a audiência prere que
+- **17:59.52** eu me vista como a audiência prefere que
+- **18:01.28** eu me porte como a audiência quer que eu
+- **18:03.52** aja pera aí gente pera aí né lá no car
+- **18:08.88** Kid oor pergunta pro Daniel Daniel você
+- **18:13.64** prefere que euer ou usa roupa
+- **18:16.96** normal
+- **18:20.44** [ __ ] não né não é assim não é
+- **18:25.12** assim não pergun Dan você prefere Us
+- **18:28.76** materno ou roupa normal não o o Senor
+- **18:31.24** miag se veste como ele quer como ele
+- **18:34.00** acha que deve Afinal a casa é dele o
+- **18:35.72** caratê é dele né e ele tava lá vivendo a
+- **18:38.84** vida dele tranquila de aposentadoria até
+- **18:40.96** que o Daniel San apareceu pedindo
+- **18:46.16** ajuda você não foi na casa do teu
+- **18:48.88** seguidor colocou uma arma na cabeça dele
+- **18:50.68** e falou agora tu vai me seguir no
+- **18:52.00** Instagram e acompanhar o meu conteúdo
+- **18:53.48** você não foi você não foi você não foi
+- **18:55.68** lá fazer isso dá uma porrada no teu
+- **18:58.32** seguidor dizer ó agora você vai ver meu
+- **19:00.08** conteúdo todo dia 24 horas por dia e vai
+- **19:02.80** comprar o meu produto não foi a pessoa
+- **19:04.84** decidiu te seguir a pessoa decidiu
+- **19:07.36** comprar de você a pessoa decidiu que
+- **19:10.20** aquilo que você tava propondo era o que
+- **19:12.56** ela
+- **19:16.80** precisava Ninguém é
+- **19:19.24** obrigado Ninguém é obrigado tua pergunta
+- **19:23.08** é por que que você não tá agindo como
+- **19:26.84** mestre a pergunta
+- **19:30.04** sincera então a coragem de não
+- **19:33.28** agradar a necessidade da coragem de não
+- **19:36.64** agradar só existe quando existe primeiro
+- **19:40.04** um desejo ou uma necessidade de agradar
+- **19:43.28** quando agradar faz parte da linha
+- **19:48.48** editorial só que aí eu trago a pergunta
+- **19:51.00** Sincera sua função aqui na rede social é
+- **19:55.68** agradar é só agradar a audiência o seu e
+- **19:59.28** vender o seu produto ou serviço se for
+- **20:01.40** tudo bem Tá se for tudo bem mas aí
+- **20:04.28** convenhamos isso que eu tô falando aqui
+- **20:06.00** não é para você isso que eu tô falando
+- **20:08.32** aqui não te cabe muito se o seu objetivo
+- **20:10.80** com o Instagram é só esse não Davi o que
+- **20:13.24** eu quero é ser um influencer eu quero
+- **20:15.20** agradar a audiência eu quero que as
+- **20:17.40** pessoas gostem de mim eu quero que elas
+- **20:20.12** se agradem pelo que eu falo eu quero ser
+- **20:22.68** soft e eu quero vender uma coisinha ou
+- **20:24.76** outra
+- **20:25.72** aqui quero vender uma coisinha ou outra
+- **20:28.04** é o que você vocês querem quero fazer
+- **20:30.68** parceria com marca quero ser cara Quero
+- **20:33.08** ser o influenciador soft que todo mundo
+- **20:35.32** gosta vamos sambar Love né Eu quero ser
+- **20:38.28** o sambar Love digital você quer ser um
+- **20:40.92** sambar Love digital vocês aí do
+- **20:42.64** Instagram vocês querem ser um sambar
+- **20:44.64** Love digital escreve aí fala assim ó
+- **20:46.28** quero ser um sambar Love Que beleza aí
+- **20:49.04** tudo bem aí eu me escolho aí beleza o
+- **20:50.92** meu conteúdo não necessariamente é para
+- **20:52.48** você meu conteúdo não é para você isso
+- **20:55.04** que eu tô ensinando não te cabe muito se
+- **20:56.76** você quer ser um sambari love dig tal se
+- **20:59.12** você quer ser o cara que ele agrada todo
+- **21:00.72** mundo se o seu objetivo é ser amado é
+- **21:04.12** não eu tô eu tô na internet para as
+- **21:05.56** pessoas gostarem de mim eu vou me vestir
+- **21:07.84** como a audiência quer que eu me vista eu
+- **21:09.48** vou falar o que a audiência quer que eu
+- **21:11.56** fale eu vou ensinar o que a audiência
+- **21:14.08** quer que eu ensine eu vou vender o que a
+- **21:15.68** audiência quer que eu venda e eu vou
+- **21:17.16** ganhar meu dinheirinho no bolso tá tudo
+- **21:18.72** bem beleza Isso é uma filosofia sua
+- **21:21.56** função aqui é
+- **21:23.32** agradar Tá tudo bem Tá tudo certo não é
+- **21:27.12** a minha a minha função que é
+- **21:29.48** educar então se a se a sua função é
+- **21:32.48** educar muda tudo se a sua função é
+- **21:35.68** educar muda tudo inverte o processo
+- **21:43.40** completamente inverte o processo
+- **21:45.32** completamente o meu objetivo é te
+- **21:48.76** educar tá bom te
+- **21:52.60** educar te servir te mostrar um caminho
+- **21:56.00** melhor que você desconhece se o meu
+- **21:58.56** obtivo é te educar te servir e te
+- **22:01.04** mostrar um caminho melhor que você
+- **22:02.64** desconhece automaticamente eu não tenho
+- **22:05.40** que est preocupado em agradar Afinal a
+- **22:08.32** sua perspectiva é uma perspectiva
+- **22:12.08** errônea visto que a sua consciência
+- **22:14.92** sobre o fato e a sua consciência sobre o
+- **22:17.32** campo de conhecimento que eu estou
+- **22:20.08** ensinando aqui é pequena você não sabe
+- **22:23.48** se você não sabe te Falta informação se
+- **22:26.08** te Falta informação a sua perspectiva é
+- **22:29.40** ada Vocês conseguem entender a sua
+- **22:32.76** perspectiva não é válida a partir do
+- **22:35.36** momento que te falta informação você não
+- **22:38.36** sabe então a sua opinião ela não é de
+- **22:41.28** todo uma opinião válida pelo contrário
+- **22:44.84** eu tô aqui para te ensinar um negócio eu
+- **22:47.16** sou como eu sou e eu sei uma coisa que
+- **22:49.72** você não
+- **22:50.68** sabe eu tenho uma coisa que você precisa
+- **22:53.68** ou eu sei uma coisa que você não sabe e
+- **22:55.64** quer saber porque eu não botei uma arma
+- **22:57.56** na tua cabeça para tu me seguir no
+- **22:58.84** Instagram Você tá entendendo eu não
+- **23:00.60** botei eu não obriguei ninguém a est
+- **23:02.32** nessa Live você não obrigou tua
+- **23:04.12** audiência a te seguir você só falou que
+- **23:06.08** você tinha dizer e as pessoas decidiram
+- **23:08.28** te seguir as pessoas decidiram comprar
+- **23:10.88** de você as pessoas decidiram estar
+- **23:13.08** dentro dos seus programas então pera aí
+- **23:15.28** pera
+- **23:17.16** aí vocês não acham que se inverte um
+- **23:19.84** pouco o processo e eu não preciso estar
+- **23:22.48** tão preocupado em agradar
+- **23:24.80** assim visto que eu tô certo e as pessoas
+- **23:27.68** são ignorante elas não sabem eu preciso
+- **23:31.16** informar para elas eu preciso contar
+- **23:33.20** para elas eu preciso mostrar para elas o
+- **23:35.88** caminho certo eu tenho uma função de
+- **23:40.84** educar um outro exemplo imagina que você
+- **23:43.56** tem uma empresa sobre pneu tá uma
+- **23:46.48** empresa de pneu vou dar um exemplo Merda
+- **23:48.60** assim desse bem bem simplórios para
+- **23:50.92** vocês entenderem Então você tem uma
+- **23:52.64** empresa de
+- **23:53.92** pneu chega uma [ __ ] de um cliente no
+- **23:56.64** teu balcão da tua empresa de pneu falar
+- **23:58.68** assim ó eu quero um pneu careca me dá um
+- **24:02.00** pneu careca Eu prefiro pneu careca
+- **24:04.28** porque eu acho mais
+- **24:05.96** bonito gente pneu careca acontece o quê
+- **24:08.76** ele derrapa e o carro quebra né ou seja
+- **24:10.92** isso é um conhecimento que eu tenho por
+- **24:12.44** qu porque eu sou dono de uma empresa de
+- **24:14.24** pneu hipoteticamente aqui dentro da
+- **24:16.28** nossa história tem um dono de uma
+- **24:18.96** empresa de pneu esse dono da empresa de
+- **24:21.16** pneu recebe um cliente o
+- **24:24.52** cliente fala assim eu quero um pneu
+- **24:27.84** careca que eu acho mais bonito mais
+- **24:29.56** lisinho isso é a opinião do
+- **24:32.88** cliente só que eu tenho conhecimento
+- **24:35.36** sobre pneu e sei que a [ __ ] do pneu
+- **24:37.64** careca derrapa e eu vou falar para esse
+- **24:40.40** cliente Sim Senhor Claro é se o pneu
+- **24:43.28** fosse careca você compraria aí o cliente
+- **24:45.88** compraria adoraria comprar um pneu
+- **24:48.24** careca eu vou lá e vendo um pneu careca
+- **24:49.96** pro cliente sabe o que que vai acontecer
+- **24:51.88** o cara vai derrapar o carro dele e vai
+- **24:53.28** fazer merda é isso que vai acontecer que
+- **24:55.28** que eu vou falar para esse cliente se eu
+- **24:56.40** tiver um mínimo de bom senso e o mínimo
+- **24:59.60** de virtude eu vou virar para esse cara e
+- **25:00.92** vou dizer meu irmão se tu botar um pneu
+- **25:02.44** careca no teu carro teu carro vai virar
+- **25:05.00** na Avenida ele vai
+- **25:09.12** derrapar na primeira curva que você
+- **25:11.48** fizer se tiver chovendo ainda [ __ ] você
+- **25:14.52** tá morto meu amigo então Deixa eu te
+- **25:17.00** explicar o pneu ele tem que ter esse
+- **25:20.24** relevo porque é esse relevo que vai
+- **25:23.00** gerar né a fricção com o solo e vai
+- **25:26.76** manter o seu carro equilibrado aí o cara
+- **25:29.24** ah não sabia pô mas eu acho o pneu
+- **25:32.44** careca tão mais bonito eu fale Então mas
+- **25:34.12** você que é um pneu bonito ou você que um
+- **25:35.44** pneu que te leve algum lugar o cara eu
+- **25:37.64** quero um pneu que me leve algum lugar
+- **25:39.16** portanto então eu tenho aqui esse pneu
+- **25:40.92** que não é careca o cara ah beleza ele
+- **25:42.60** vai lá e compra o pneu careca isso é
+- **25:44.64** educar isso é educar a audiência is tem
+- **25:47.88** que ser uma mentalidade instalada dentro
+- **25:49.64** de vocês quando vocês estão produzindo
+- **25:51.32** conteúdo cara tem que ser uma
+- **25:53.96** mentalidade instalada na cabeça de vocês
+- **25:56.04** quando vocês estão produzindo conteúdo
+- **26:00.48** para de vender pneu careca é de querer
+- **26:02.48** ser o pneu careca só porque a tua
+- **26:04.00** audiência pediu que o pneu fosse careca
+- **26:06.52** sua audiência não sabe uma pessoa com
+- **26:08.80** desconhecimento não pode ter opinião
+- **26:10.92** levada em consideração
+- **26:12.68** ponto guarda isso uma pessoa com
+- **26:18.24** desconhecimento uma pessoa com falta de
+- **26:20.68** conhecimento sobre um assunto específico
+- **26:23.68** não pode ter a opinião sobre aquele
+- **26:25.68** assunto específico levada em
+- **26:29.08** nunca nunca nunca é a mesma coisa para
+- **26:32.28** quem aí for closer para quem for
+- **26:33.84** vendedor para você que vende alguma
+- **26:35.92** coisa faz um Call de vendas para vender
+- **26:37.64** no teu negócio cara para de levar em
+- **26:39.92** consideração as objeções do
+- **26:42.08** cliente para de levar em consideração
+- **26:45.12** para de levar audiência tanto em
+- **26:46.76** consideração entendeu a sua função ali é
+- **26:49.40** mostrar pro cara uma coisa que ele não
+- **26:51.08** viu a sua função ali é contar para ele
+- **26:53.60** uma coisa que ele não sabe portanto a
+- **26:55.72** opinião dele é só criança an a opinião
+- **26:59.56** dele é só paradigma portanto para que
+- **27:02.80** como é que eu vou querer agradar esse
+- **27:06.40** cara Daí vem a tal da coragem de não
+- **27:10.84** agradar partindo do pressuposto de que
+- **27:13.60** essa pessoa tem
+- **27:15.52** desconhecimento uma pessoa que nunca
+- **27:17.52** estudou medicina pode dar opinião sobre
+- **27:20.48** o estado de saúde de um paciente
+- **27:25.08** hã Pedro levou a mãe dele no hospital
+- **27:29.76** né e na espera do médico na fila pro
+- **27:33.20** médico chega um outro paciente do
+- **27:35.92** hospital e fala assim tua mãe tá com
+- **27:38.52** câncer Eu acho que a sua mãe tá com
+- **27:40.56** câncer aí o Pedro Você é médico é o cara
+- **27:47.84** não mas eu acho que a tua mãe tá com
+- **27:52.12** câncer tá mas você é médico
+- **27:56.24** não Aí lá vai por que que você tá tá
+- **28:00.48** escutando opinião de quem não é médico
+- **28:02.68** sobre seu estado de
+- **28:07.48** saúde entendeu então trazendo pra
+- **28:11.68** prática Parem de ouvir a
+- **28:15.72** audiência Parem de ouvir a
+- **28:19.04** audiência nesse sentido específico do
+- **28:22.04** que agrada ou não agrada sua função não
+- **28:24.72** é agradar sua função é educar E servir
+- **28:29.48** educar E servir ensinar e servir Essa é
+- **28:32.84** a sua função se eu tenho a função de
+- **28:35.24** servir alguém eu tenho que fazer o que é
+- **28:37.32** melhor para essa pessoa mesmo que isso
+- **28:39.72** desagrade a pessoa no primeiro momento
+- **28:42.12** não importa é o famoso agora você me
+- **28:44.36** xinga depois tu me
+- **28:46.48** agradece mas eu vou fazer o que é certo
+- **28:48.92** eu vou fazer o que é melhor para você
+- **28:50.56** porque aí para isso que eu estou sendo
+- **28:52.48** contratado para fazer e é isso que vocês
+- **28:54.44** estão me pagando para fazer todos vocês
+- **28:56.76** nesse exato momento estão me pagando
+- **28:58.64** aqui Como assim tô te pagando Davi eu
+- **29:01.52** não tô te dando dinheiro Talvez já seja
+- **29:03.68** teu aluno Ou talvez não mas não importa
+- **29:06.12** você tá me entregando aqui o seu tempo e
+- **29:08.52** a sua
+- **29:10.40** atenção se você tá me entregando aqui o
+- **29:13.24** seu tempo e a sua
+- **29:15.20** atenção automaticamente a minha função é
+- **29:18.44** dizer aqui o que é melhor para vocês
+- **29:20.12** para que vocês tenham resultado e para
+- **29:21.80** que vocês consigam aquilo que vocês
+- **29:23.28** vieram buscar não agradar vocês não
+- **29:25.88** agradar vocês então cor de não agradar
+- **29:29.00** ela começa quando eu paro de ter o
+- **29:30.60** desejo de
+- **29:35.52** agradar a coragem de não agradar começa
+- **29:38.56** quando eu paro de ter o desejo de
+- **29:42.20** agradar Como ter mais coragem de não
+- **29:44.76** agradar parando de ter o desejo de
+- **29:46.24** agradar você tem que parar de Querer
+- **29:47.72** agradar
+- **29:50.68** tá costumer centric é mito Então eu só
+- **29:54.60** consigo colocar o consumidor como centro
+- **29:57.44** quando a minha função quando a função da
+- **29:59.60** minha empresa é a de agradar Então olha
+- **30:03.20** eu quero agradar o meu objetivo é
+- **30:06.04** agradar o cliente e vender uma coisa que
+- **30:08.52** ele
+- **30:10.84** quer OK aí eu posso ser cumer
+- **30:14.72** Cent eu não sou cumer
+- **30:22.92** Cent porque a função do o meu negócio
+- **30:25.80** ele tem função definida
+- **30:29.36** ele tem a função de contar pras pessoas
+- **30:31.20** uma coisa que elas não sabem ele tem a
+- **30:33.72** função de Educar e de servir é por isso
+- **30:35.64** que eu tô falando cara vocês tem que ter
+- **30:37.48** clareza sobre Qual a função do negócio
+- **30:39.32** de
+- **30:40.16** vocês tudo bem Se a sua função é só
+- **30:43.64** vender exatamente o cliente quer galgar
+- **30:46.76** uma fatia de mercado perceber uma
+- **30:49.00** demanda fazer uma oferta para essa
+- **30:50.68** demanda e ganhar um dinheiro beleza Isso
+- **30:53.28** é uma filosofia não é a minha filosofia
+- **30:55.84** não é o jeito que eu faço o negócio não
+- **30:58.16** é o jeito que eu vejo o mundo nem os
+- **31:02.32** meus a minha galera é uma galera que tem
+- **31:05.08** propósito por trás da própria empresa a
+- **31:07.40** minha galera é uma galera que tem a
+- **31:08.84** função de Educar E servir as pessoas é
+- **31:11.88** isso que nós somos nós nós somos
+- **31:14.56** empreendedores idealistas nós somos
+- **31:17.24** donos de negócio idealistas nós somos
+- **31:19.88** experts
+- **31:22.08** idealistas então o nosso objetivo é cara
+- **31:24.68** a gente ter um propósito por trás da
+- **31:26.44** nossa empresa a nossa empresa ela tem
+- **31:28.40** uma transformação que ela tem para fazer
+- **31:30.52** no
+- **31:32.00** mundo ela tem uma um um propósito para
+- **31:36.32** entregar a gente vê um jeito diferente
+- **31:39.64** que a gente acha que as coisas deveriam
+- **31:41.44** ser e a gente persegue
+- **31:44.12** isso a gente persegue
+- **31:47.04** isso como a gente persegue isso a gente
+- **31:49.76** acha que o nosso mercado poderia ser
+- **31:51.24** diferente a gente acha que a vida das
+- **31:52.88** pessoas poderia ser diferente então o
+- **31:54.96** nosso objetivo aqui é esse
+- **31:59.80** O Idealista ele não é costumer centric O
+- **32:03.80** Idealista ele é ideological centric eu
+- **32:07.16** coloco a tribo como centro a comunidade
+- **32:09.52** Mas qual comunidade é a minha tribo a
+- **32:11.60** minha comunidade tá então eu não
+- **32:14.40** acredito em customer LED growth Eu
+- **32:16.80** acredito em community LED growth é a
+- **32:20.04** comunidade no centro e sim eu escuto a
+- **32:22.80** minha comunidade Só que essa comunidade
+- **32:25.08** ela já é formada por pessoas que são
+- **32:27.08** conectadas com o propósito do meu
+- **32:28.72** negócio com a mensagem do meu negócio
+- **32:31.20** com o discurso do meu negócio aí sim aí
+- **32:34.96** sim Então eu só tenho o direito de
+- **32:37.76** escutar a minha audiência se essa
+- **32:39.68** audiência já tiver sido formada
+- **32:42.00** ideologicamente por mim se essas pessoas
+- **32:44.52** elas já acreditam no que eu acredito se
+- **32:47.04** elas já vem o mundo como eu vejo se elas
+- **32:49.64** já pensam como eu penso se elas já são
+- **32:52.32** compatíveis em visão de mundo porque um
+- **32:54.80** cliente que não é compatível em visão de
+- **32:56.64** mundo vai te dar dor de cabeça por mais
+- **32:58.60** caro que ele
+- **33:00.32** pague por mais caro que ele pague uma
+- **33:03.76** pessoa incompatível com a sua visão de
+- **33:05.56** mundo ela vai te dar dor de cabeça ela
+- **33:08.40** vai te dar dor de cabeça então eu só
+- **33:11.20** escuto alguém que eu sei que tá dentro
+- **33:13.08** da minha cultura não tá dentro da minha
+- **33:15.12** cultura não tem que fazer parte da minha
+- **33:17.00** audiência porque essa pessoa ela não tem
+- **33:19.04** conhecimento suficiente para poder ter
+- **33:20.88** opinião formada é a mesma coisa de você
+- **33:23.68** escutar uma opinião de uma pessoa que
+- **33:25.24** não é médica sobre seu estado de saúde
+- **33:27.12** não faz sentido [ __ ] como é que essa
+- **33:29.04** pessoa vai saber o meu estado de saúde
+- **33:31.00** né imagina você vai deixar o teu vizinho
+- **33:33.44** falar como é que tem que ser o pé
+- **33:34.72** direito da minha da tua casa tu quer o
+- **33:36.84** teu vizinho ou Engenheiro quem é melhor
+- **33:39.60** né para dizer de Qual tamanho tem que
+- **33:42.24** ser o pé direito da tua casa seu vizinho
+- **33:44.36** ou o
+- **33:46.52** engenheiro Eu prefiro a [ __ ] do
+- **33:48.52** engenheiro que é o cara que sabe aí eu
+- **33:50.12** posso falar não Engenheiro mas eu queria
+- **33:52.12** um pé direito torto ele vai dizer mas o
+- **33:54.80** teu teto vai cair na tua cabeça tu quer
+- **33:57.08** não [ __ ] é que eu tenho eu não tenho
+- **33:59.72** conhecimento Então eu tenho que ter a
+- **34:01.76** humildade de entender que eu não tenho
+- **34:03.72** conhecimento sobre aquele assunto [ __ ]
+- **34:05.68** eu não sou engenheiro civil eu não sei
+- **34:07.60** montar um pé direito de uma casa então
+- **34:09.56** eu não tenho direito à
+- **34:13.20** opinião eu não tenho direito à opinião
+- **34:15.92** eu não tenho direito à opinião se eu
+- **34:18.40** contratar um engenheiro civil para fazer
+- **34:20.08** a minha casa eu não tenho direito a
+- **34:22.44** opinião sobre como é que tem que ser a
+- **34:24.52** [ __ ] do pé direito porque o cara é um
+- **34:27.12** engenheiro civil viil ele que sabe se o
+- **34:28.80** negócio vai cair na minha cabeça ou não
+- **34:30.44** o que eu posso fazer é estudar sob pé
+- **34:32.76** direito de
+- **34:36.04** casa isso eu posso fazer eu posso
+- **34:39.20** estudar sobre pé direito de
+- **34:42.16** casa eu posso conhecer mais sobre teto
+- **34:45.96** eu posso conhecer mais sobre base tá
+- **34:48.60** beleza deixa eu estudar então para eu
+- **34:50.52** poder dar opinião para eu poder dar
+- **34:53.20** opinião eu tenho que poder conversar com
+- **34:54.96** esse engenheiro civil no mesmo nível de
+- **34:57.76** conhecimento que ele ou no nível
+- **34:59.80** parecida é claro que ele [ __ ] por ser
+- **35:01.52** um engenheiro civil ele vai saber mais
+- **35:03.84** sobre engenharia civil sobre eu sobre do
+- **35:06.04** que eu sou um marqueteiro [ __ ] né só
+- **35:09.12** que eu preciso ter os conhecimentos
+- **35:11.40** básicos necessários para conseguir
+- **35:13.32** conversar com esse cara então eu vou lá
+- **35:16.52** e estudo Quais são os princípios de um
+- **35:19.84** pé direito Qual é o cálculo usado pra
+- **35:23.00** altura de um pé
+- **35:24.60** direito quais são as bases para um teto
+- **35:27.76** C em pé como eu faço para uma casa não
+- **35:30.76** cair se bater um vento ou uma chuva tá
+- **35:33.92** mesmo que de forma Rasa agora eu conheço
+- **35:37.32** mesmo que de forma Rasa agora eu sei eu
+- **35:39.96** detenho esse conhecimento aí sim eu
+- **35:43.16** posso dizer cara eu preferia que o pé
+- **35:45.72** direito fosse mais alto e eu queria um
+- **35:47.80** entortados no teto porque eu acho bonito
+- **35:50.16** só que olha vamos fazer um entortados de
+- **35:52.64** tantos metros que aí não vai cair né Aí
+- **35:55.32** ele é não se a gente fizer um entortar
+- **35:57.96** peeno não vai cair eu consegui a [ __ ]
+- **36:00.00** do meu teto
+- **36:03.12** torto só que eu tive que ter o
+- **36:05.40** conhecimento necessário para
+- **36:07.76** isso então assim Não escute a opinião da
+- **36:11.60** sua audiência escute opinião dos seus
+- **36:13.64** alunos daqueles que realmente tem
+- **36:15.28** resultado isso eu escuto tá então se eu
+- **36:18.16** quero saber se o meu conteúdo tá bom ou
+- **36:20.28** ruim se eu quero saber se eu tô atraindo
+- **36:22.16** ou não a pessoa certa se eu quero saber
+- **36:24.44** se o meu serviço tá bom se o meu produto
+- **36:26.20** tá bom
+- **36:28.20** se o meu conteúdo tá bom para quem eu
+- **36:30.24** pergunto pros meus alunos que fazem o
+- **36:33.36** que eu pedi para
+- **36:34.56** fazerem porque esses eles têm autoridade
+- **36:37.28** para falar né Eu tenho um aluno agora
+- **36:39.88** que no evento do final do ano no e
+- **36:42.24** summit vai receber placa de R milhões
+- **36:44.40** deais faturados dentro da nossa
+- **36:48.00** metodologia vai ter gente com placa de 1
+- **36:50.52** Milhão vai ter gente com placa de 5
+- **36:52.20** milhões vai ter gente com placa de de
+- **36:54.88** 100.000 troféu né no nosso caso a gente
+- **36:56.92** gosta de faz diferente então não é placa
+- **36:59.32** é troféu um troféu
+- **37:01.44** bonitão Vai ter um monte de aluno
+- **37:03.56** recebendo troféu esse aluno por exemplo
+- **37:05.72** que recebeu o troféu de R 1 milhão deais
+- **37:07.52** faturados com a minha metodologia aí
+- **37:09.64** vocês concordam comigo que ele tem
+- **37:12.08** autoridade para me
+- **37:14.32** dizer e me dar certas opiniões
+- **37:19.24** por quê Porque ele tá conversando comigo
+- **37:22.36** on num nível onde ele tem conhecimento
+- **37:25.32** suficiente para opinião dele ser válida
+- **37:29.60** ele comprou de mim se tornou meu aluno
+- **37:31.72** aplicou o que eu ensinei e teve
+- **37:33.32** resultado ou seja Agora sim agora esse
+- **37:36.40** cara tem direito à
+- **37:38.92** opinião agora a opinião dele sobre o meu
+- **37:41.92** conteúdo agora a opinião dele sobre o
+- **37:43.76** meu trabalho se tornou válida se tornou
+- **37:47.40** válida a opinião dele tem fundamento
+- **37:50.52** agora porque ele tá dando a opinião a
+- **37:52.72** partir do moment do momento consciente
+- **37:54.36** ele sabe sobre o que ele tá falando
+- **37:57.08** igual eu querer opinar sobre como el
+- **37:59.08** musk tem que construir foguete dele
+- **38:01.40** [ __ ] eu não sou né eu eu não eu não
+- **38:04.80** eu não sei construir foguete é por isso
+- **38:07.20** inclusive que eu acredito que deveria
+- **38:09.16** ter Enem para ter título de eleitor tá
+- **38:11.44** isso é uma das minhas opiniões mais
+- **38:13.48** polêmica sobre a nossa nação mas Eu
+- **38:16.84** Acredito fortemente que deveria ter tipo
+- **38:19.80** um Enem para poder ter título de eleitor
+- **38:23.04** Porque eu só posso opinar sobre política
+- **38:25.24** se eu tenho o conhecimento básico ponto
+- **38:31.72** raciocina 3 segundos e você vai entender
+- **38:34.56** como é que eu posso dar para alguém
+- **38:36.96** direito à opinião sobre um assunto que a
+- **38:39.16** pessoa não domina
+- **38:41.80** basicamente basicamente os fundamentos
+- **38:44.52** básicos é igual o assunto que a gente
+- **38:46.36** começou nessa Live aqui nego discutindo
+- **38:48.28** pack de seis por um
+- **38:51.32** cara você sabe como isso afeta a
+- **38:54.00** economia Não então cala tua boca [ __ ]
+- **38:58.76** [ __ ] Então se você você sabe como
+- **39:01.84** como a mudança da escala de trabalho
+- **39:07.44** né afeta a economia
+- **39:12.64** não você
+- **39:14.84** entende como isso afeta a economia
+- **39:18.08** brasileira
+- **39:20.32** não tu tá dando opinião por [ __ ] tu
+- **39:24.80** tem que saber como isso afeta
+- **39:30.28** sabia que daria para aprovar a escala 6
+- **39:32.96** por um a diminuição da escala se a gente
+- **39:35.36** tivesse junto uma reforma
+- **39:37.60** tributária daria daria hipoteticamente
+- **39:40.72** né se querem aprovar essa [ __ ] tem que
+- **39:43.00** ter junto uma big reforma tributária
+- **39:45.48** senão os empresários vão tomar muito no
+- **39:47.40** cu e quando eu falo os empresários eu
+- **39:49.52** não tô falando explorador burguês safado
+- **39:51.88** dono da multinacional tô falando a gente
+- **39:54.00** pô pequeno e médio empresário do Brasil
+- **39:56.32** tá bom
+- **39:59.60** Beleza então assim a principal principal
+- **40:02.00** drive a principal coisa que eu queria
+- **40:03.36** falar para vocês nessa Live Era isso tá
+- **40:06.40** a coragem de não agradar começa quando
+- **40:09.24** você Define um que a função do seu
+- **40:12.64** negócio é servir e ensinar é servir e
+- **40:16.96** educar sendo assim pessoas que não
+- **40:20.12** dominam sobre a área de atuação do seu
+- **40:23.24** negócio Não tem direito à opinião sobre
+- **40:25.32** ele porque a sua função é educar as
+- **40:27.56** pessoas Então você tem que parar de
+- **40:29.00** Querer agradar quem você quer educar
+- **40:31.08** porque ou você quer ser útil Ou você
+- **40:33.04** quer agradar é muito difícil ser útil e
+- **40:36.80** agradar ao mesmo tempo porque muitas
+- **40:38.88** vezes para que eu seja realmente útil
+- **40:40.88** para minha audiência eu preciso falar
+- **40:42.60** coisas e eu preciso dizer coisas eu
+- **40:44.16** preciso ensinar coisas que são
+- **40:45.80** desconfortáveis para
+- **40:48.16** mesmo Tá bom eu vou precisar dizer
+- **40:52.08** coisas eu vou precisar emitir opiniões
+- **40:53.96** eu vou precisar agir de uma forma que é
+- **40:57.36** diferente do que a audiência esperava de
+- **40:59.28** mim mas é porque a minha função é
+- **41:01.56** liderar o meu movimento a minha função é
+- **41:03.56** entregar o meu conteúdo a minha função é
+- **41:05.44** educar as pessoas não agradar então
+- **41:08.72** dividam bem isso na cabeça de vocês fez
+- **41:12.04** sentido minha gente gostaram dessa Live
+- **41:14.92** simultânea no Instagram e no
+- **41:17.40** YouTube Eu acho que eu vou fazer mais
+- **41:19.68** isso vou abrir também no Instagram todo
+- **41:21.72** dia e aí o pessoal do Instagram fica no
+- **41:24.44** Instagram o pessoal do YouTube fica no
+- **41:26.16** YouTube Quem prefere ver grande e fica
+- **41:28.76** salvo depois ver grande e fica salvo e
+- **41:31.36** quem quiser só entrar rapidinho para
+- **41:32.76** trocar uma ideia comigo eu abro aqui no
+- **41:34.84** Instagram também fica massa né esse esse
+- **41:37.64** formatinho legal de de de Instagram e
+- **41:42.08** YouTube né que eu consigo trocar uma
+- **41:44.72** ideia rápida com quem tá aqui e aqui
+- **41:46.64** fica uma aula mais mais profunda ó
+- **41:49.52** galera do Instagram ó dá um oi pra
+- **41:51.60** galera do
+- **41:53.72** YouTube beleza galera tamo junto até
+- **41:56.92** amanhã amh amanhã mesmo bate horário
+- **41:59.16** canal mesmo mesmo horário mesmo tudo
+- **42:01.08** aqui meio-dia todo dia tá Live diária
+- **42:03.56** acontece todos os dias meio-dia aqui
+- **42:07.52** através do YouTube e para quem tá no
+- **42:10.64** Instagram agora através do Instagram
+- **42:12.48** também beleza beijo PR você
+<!-- TRANSCRIPT-END -->

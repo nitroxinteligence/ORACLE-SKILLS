@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-174a6f04fb6c43380f6d
+name: client-onboarding-kit
 description: "Gerar welcome pack, agenda de kickoff, checklist e handoff. Use em Entrega / Onboarding."
 metadata:
   departamento: entrega
   especialista: donna-weber
   skill-id: ENT-ONB-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # client-onboarding-kit
 
 ## Especialista e contexto

@@ -1,5 +1,5 @@
 ---
-name: oracle-skill-b5f87e6af2c6f95620d0
+name: brand-identity
 description: Create a visual identity brief for a brand — logo direction, color palette,
   typography, imagery style, and design system foundations. Use when the user says
   "visual identity", "brand identity", "logo brief", "logo direction", "design brief",
@@ -12,12 +12,11 @@ metadata:
   departamento: marketing
   especialista: estrategista-de-marca
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 # brand-identity
 
 Especialista digital: Estrategista de marca.
 
-Leia e aplique o [procedimento completo](../../../../recursos-skills/brand-building/skills/brand-identity/SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/brand-building/skills/brand-identity`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
+Leia e aplique o [procedimento completo](../../../../recursos-skills/brand-building/skills/brand-identity/UPSTREAM-SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/brand-building/skills/brand-identity`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
 
 [[SISTEMA/skills/marketing/estrategista-de-marca/indice|Especialista]] · [[SISTEMA/skills/marketing/indice|Departamento]]

@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-6FbrrRMRdcg",
+  "video_id": "6FbrrRMRdcg",
+  "url": "https://www.youtube.com/watch?v=6FbrrRMRdcg",
+  "title": "3Ps para  ter um produto digital de sucesso",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 306,
+  "priority": 20,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160610",
+  "caption_files": [
+    "6FbrrRMRdcg.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:08Z",
+  "platform": "YouTube",
+  "caption_sha256": "dc74eba550b9fec735467c6a92108f63e54f0258ae9771cdad70b8c8983091a5",
+  "transcript_word_count": 925,
+  "raw_path": "brutos/fontes/yt-6fbrrrmrdcg.md",
+  "treated_path": "tratados/fontes/yt-6fbrrrmrdcg.md",
+  "metadata_path": "brutos/metadados/yt-6fbrrrmrdcg.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

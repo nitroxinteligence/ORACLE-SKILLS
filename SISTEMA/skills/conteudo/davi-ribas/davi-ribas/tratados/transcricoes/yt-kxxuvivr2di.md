@@ -1,0 +1,1351 @@
+---
+id: "dr-tratados-transcricoes-yt-kxxuvivr2di"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/KxxuVivR2dI.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=KxxuVivR2dI"
+source_path: "brutos/davi/youtube_native/KxxuVivR2dI.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "2f88767f2f494c1098628b269fea115e9e2f285801d7366bca9ee063d89f5bbd"
+trust_status: "unreviewed"
+source_id: "yt:KxxuVivR2dI"
+source_date: "2024-09-26"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3390
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #10: O passo a passo para vender mais
+
+Fonte: [Hora Idealista #10: O passo a passo para vender mais](https://www.youtube.com/watch?v=KxxuVivR2dI). Publicação: 2024-09-26. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/KxxuVivR2dI.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/vendas-e-confianca|Vendas e confiança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/ofertas-e-monetizacao|Ofertas e monetização]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:01.24** Fala meu povo minha pova como é que
+- **00:03.32** vocês estão sejam bem-vindos a mais uma
+- **00:06.52** live obviamente ao vivo mais uma live
+- **00:09.12** obviamente diária tão bem tão bem demais
+- **00:13.92** me digam como é que estão aqui no
+- **00:16.04** YouTube falemos hoje sobre vendas vocês
+- **00:19.60** estão me
+- **00:20.64** ouvindo estão me ouvindo né falem aí
+- **00:23.88** através dos comentários se vocês estão
+- **00:25.76** me vendo bem se vocês estão me ouvindo
+- **00:27.52** bem vamos trocar essa ideia aqui cara eu
+- **00:30.32** gosto muito desse tema aqui gosto muito
+- **00:32.72** de falar de vendas principalmente vendas
+- **00:35.56** do ponto de vista do Expert né porque
+- **00:37.44** quando a gente fala de vendas muita
+- **00:39.12** gente associa a te comercial Ou seja
+- **00:41.44** você ter closers você ter SDR você ter
+- **00:44.20** social Sellers pessoas vendendo para
+- **00:46.20** você mas eu acredito que de fato uma das
+- **00:50.44** Skills mais importantes que um sujeito
+- **00:52.68** precisa ter para que ele lidere o seu
+- **00:56.00** movimento para que ele construa uma
+- **00:57.36** comunidade engajada É de fato o sujeito
+- **01:00.08** saber vender cara é o sujeito de saber
+- **01:02.12** ter uma comunicação que vende é o
+- **01:03.88** sujeito aprender a conversar com as
+- **01:06.08** pessoas o processo de venda ele é um
+- **01:08.52** processo muito mais simples do que
+- **01:11.08** parece o processo de venda ele é um
+- **01:13.40** processo que deveria ser natural costumo
+- **01:15.32** dizer que venda é um lifestyle não é uma
+- **01:19.00** técnica você tem que aprender a ser um
+- **01:21.44** sujeito que vende a ser um sujeito que
+- **01:23.20** conversa com as pessoas observando
+- **01:25.92** oportunidades de conversão observando
+- **01:28.88** oportunidades de transformar essas
+- **01:31.16** pessoas em clientes eu falo que a
+- **01:34.32** primeira grande grana que eu fiz na
+- **01:36.20** internet não foi fazendo lançamento não
+- **01:39.00** foi rodando Perpétuo não foi fazendo
+- **01:41.68** evento presencial a primeira grande
+- **01:43.80** grana que eu fiz na internet foi de fato
+- **01:47.00** de fato de fato conversando com as
+- **01:49.44** pessoas no Direct cara conversando com
+- **01:51.64** as pessoas no Direct conversando com as
+- **01:54.00** pessoas no WhatsApp conversando com as
+- **01:56.00** pessoas na caixinha de pergunta
+- **01:57.68** conversando com as pessoas
+- **02:00.16** conversando com as pessoas e nessas
+- **02:01.92** conversas com as pessoas observando
+- **02:04.32** oportunidades que existiam de
+- **02:08.60** conversão tanto para levar as pessoas
+- **02:10.76** para calls quanto para trocar ideia e
+- **02:12.80** vender no próprio Direct toda vez que eu
+- **02:15.84** queria dinheiro eu ia lá e eu abria a
+- **02:18.36** minha lista de contatos eu abria o meu
+- **02:20.08** Direct eu postava três quatro Stories
+- **02:21.84** fazia ali uma sequência abria ali uma
+- **02:23.24** caixinha de pergunta trocava ideia com
+- **02:25.28** as pessoas observava oportunidade de
+- **02:27.20** venda e vendia só que as pessoas elas
+- **02:29.20** não t mentalidade voltada para vendas
+- **02:31.48** elas não TM uma forma de enxergar o
+- **02:33.36** mundo vendedora então elas estão o tempo
+- **02:35.92** inteiro sentindo que ao vender e ao
+- **02:37.88** oferecer um produto ao conversar com as
+- **02:40.04** pessoas para levar para uma reunião ao
+- **02:41.72** adquirir oportunidades elas estão
+- **02:43.68** incomodando alguém inventou esse negócio
+- **02:46.52** de que o vendedor
+- **02:48.08** incomoda de que quem oferece o seu
+- **02:50.68** produto oferece o seu serviço oferece a
+- **02:53.64** sua solução tá incomodando as outras
+- **02:55.68** pessoas isso virou uma crença no que
+- **02:58.96** isso virou uma crença a gente tem en
+- **03:01.24** Rais essa crença Então fala comigo aí
+- **03:04.12** através dos comentários essa coisa
+- **03:06.08** simples Quem de vocês quem de vocês
+- **03:09.24** alguma vez na vida alguma vez na vida já
+- **03:12.96** sentiu já se sentiu mal já sentiu um
+- **03:16.76** certo desconforto já sentiu uma certa
+- **03:18.24** vergonha na hora de oferecer o seu
+- **03:20.12** produto para alguém na hora de fazer um
+- **03:22.20** pit de vendas na hora de fazer um Call
+- **03:24.28** de vendas na hora de dizer olha eu tenho
+- **03:26.04** um produto eu posso te ajudar causa um
+- **03:27.96** certo desconforto né uma coisa
+- **03:29.24** impressionante is cara causa um certo
+- **03:31.36** desconforto muitas vezes esse
+- **03:33.80** desconforto ele é causado porque a gente
+- **03:35.84** tem uma mania feia uma mania ruim de ver
+- **03:38.92** o cliente como prêmio da
+- **03:41.64** situação é uma mania errada de fato a
+- **03:44.84** mania de enxergar o cliente como prêmio
+- **03:47.28** da situação se eu enxergo o outro como
+- **03:50.28** prêmio da situação Eu sempre fico num
+- **03:52.76** lugar meio serviçal Eu sempre fico num
+- **03:55.48** lugar meio com medo Eu sempre fico num
+- **03:57.64** lugar meio menor meio me diminuindo meio
+- **03:59.76** assim olha olha eu tenho um produto aqui
+- **04:01.60** eu tenho um serviço aqui eu tenho uma
+- **04:02.88** coisa assim mas olha né Deixa eu te
+- **04:05.08** ajudar você para de ter a postura de de
+- **04:08.32** fato entender que aquilo que você tem
+- **04:09.88** vale mais do que o dinheiro do teu
+- **04:11.32** cliente que é uma cabeça que as pessoas
+- **04:14.12** têm que ter se tu vai paraa internet
+- **04:16.12** achando que o dinheiro do teu cliente
+- **04:17.68** vale mais do que aquilo que você tem
+- **04:19.00** para entregar para ele percebe que você
+- **04:21.44** já perdeu no dia zero você já perdeu na
+- **04:24.28** hora zero automaticamente você não vai
+- **04:26.20** conseguir ter uma coisa chamada postura
+- **04:27.76** de enfrentamento Diante do mundo e você
+- **04:30.00** vai vender menos porque se inverte a
+- **04:32.92** polaridade Então eu quero que você
+- **04:34.72** imagine o seguinte existe no digital uma
+- **04:37.84** coisa chamada polaridade de valor anota
+- **04:40.92** isso aqui na cabeça de vocês que esse
+- **04:42.60** assunto ele é importante o que que é a
+- **04:44.52** polaridade de valor em toda conversa em
+- **04:47.32** toda negociação em toda comunicação
+- **04:50.68** entre você e a sua audiência em toda
+- **04:52.52** comunicação Você cons seguidor no Direct
+- **04:54.76** você com alguém na ali nos comentários
+- **04:57.04** na Live nos caixinha de pergunta no
+- **04:58.88** WhatsApp por a v
+- **05:00.48** sempre tem uma polaridade de valor toda
+- **05:03.00** conversa tem uma polaridade de valor tem
+- **05:04.76** alguém que domina a conversa e que é o
+- **05:08.00** prêmio da situação e tem alguém que é o
+- **05:10.68** premiado da situação é uma situação
+- **05:12.84** prêmio premiado alguém tá ganhando
+- **05:14.72** alguma coisa e alguém tá dando alguma
+- **05:16.92** coisa para que o outro possa ganhar Isso
+- **05:18.76** é uma relação social padrão tá isso
+- **05:21.48** anota isso aqui isso aqui é uma relação
+- **05:22.96** social padrão tem sempre alguém ganhando
+- **05:25.36** alguma coisa e alguém dando alguma coisa
+- **05:28.28** para que alguém possa ganhar Beleza é
+- **05:30.76** assim que funciona o mundo quando eu tô
+- **05:33.32** conversando com a minha audiência todo
+- **05:35.08** dia lá por exemplo através dos Stories
+- **05:37.24** quando eu tô lá respondendo caixinha de
+- **05:38.88** pergunta quando eu respondo vocês no
+- **05:41.56** Direct quando eu inclusive chamo vocês
+- **05:44.36** no Direct para
+- **05:45.96** conversar eu já entro com uma postura de
+- **05:49.36** polaridade invertida então eu inverto a
+- **05:51.80** polaridade da venda a polaridade natural
+- **05:54.56** da venda Qual é o cliente é o prêmio e
+- **05:57.48** eu preciso me provar para que o cliente
+- **06:00.04** compre de mim sim ou não sim ou não essa
+- **06:03.36** é a polaridade da venda não é a
+- **06:05.04** polaridade natural é essa eu preciso me
+- **06:07.84** provar para que o cliente compre de mim
+- **06:10.32** eu preciso convencê-lo a comprar de mim
+- **06:13.24** eu preciso mostrar o meu valor para que
+- **06:15.32** ele queira comprar o meu produto eu
+- **06:17.44** preciso
+- **06:19.52** agradá-lo eu preciso não é ser aquele
+- **06:24.92** que agrada ser aquele que gera uma
+- **06:27.32** percepção de valor eu preciso ser o
+- **06:29.64** jeito que faz a pessoa se sentir bem e
+- **06:32.00** por isso ela compra de mim se eu não
+- **06:34.00** entregar tudo que eu tenho se eu não for
+- **06:36.68** aceito por essa pessoa naturalmente a
+- **06:38.88** chance dela comprar é menor sim ou não
+- **06:40.64** isso é uma lógica que existe no mercado
+- **06:43.08** só que vamos lá a verdade é que essa
+- **06:45.56** polaridade na minha cabeça ela é
+- **06:47.96** invertida e todo líder de movimento tem
+- **06:50.76** que entrar para conversar com a tua
+- **06:52.12** audiência com essa polaridade já
+- **06:55.32** invertida Então você precisa começar a
+- **06:57.64** conversar com a tua audiência do zero
+- **06:59.60** com a polaridade já invertida que que
+- **07:01.36** isso quer dizer eu sou o prêmio da
+- **07:04.48** situação eu sou o prêmio da
+- **07:07.32** situação é o cliente quem precisa me
+- **07:10.48** mostrar que o meu produto que a minha
+- **07:13.36** comunicação que o meu conhecimento que
+- **07:15.44** aquilo que eu tenho de extremo valor é
+- **07:16.88** para ele quando eu entro para fazer
+- **07:21.04** Stories quando eu entro para fazer minha
+- **07:23.56** lives aqui quando eu chamo a minha
+- **07:25.68** audiência no Direct troco ideia com as
+- **07:27.92** pessoas a partir dessa perspectiva de
+- **07:31.44** que eu tenho algo que você
+- **07:34.40** precisa Portanto vamos conversar vamos
+- **07:36.68** desenvolver uma boa conversa mas se eu
+- **07:38.88** puder te ajudar bom eu tenho algo que
+- **07:40.88** você precisa Então quem precisa merecer
+- **07:43.60** Então quem precisa se provar Então qual
+- **07:46.32** é a polaridade positiva e negativa da
+- **07:48.48** conversa é a minha
+- **07:51.04** polaridade o prêmio da situação é
+- **07:53.92** justamente você conseguir comprar o meu
+- **07:55.52** produto o prêmio da situação é você
+- **07:57.16** fazer parte daquilo que eu tenho que te
+- **07:59.16** ajuda e que te guia para onde você quer
+- **08:00.76** chegar Afinal eu já tenho o que eu
+- **08:03.88** vendo e aí você percebe que essa
+- **08:06.48** mentalidade ela acaba completamente com
+- **08:08.72** aquela coisa que as pessoas conhecem
+- **08:10.72** como a tal da síndrome do impostor o que
+- **08:13.72** que é síndrome do impostor é o
+- **08:15.68** sentimento que você tem de não ter
+- **08:17.92** aquilo que você tá oferecendo então é
+- **08:19.92** como que eu tivesse que te convencer e
+- **08:21.72** eu tivesse que trazer uma extrema de uma
+- **08:24.88** aceitação e
+- **08:27.36** reconhecimento e me jogar Os pés da
+- **08:30.08** audiência para que a audiência reconheça
+- **08:33.36** o meu
+- **08:35.16** valor como se o meu valor ele fosse uma
+- **08:37.92** coisa determinada pela percepção do
+- **08:41.68** outro sendo que na verdade se você tem
+- **08:45.00** aquilo que você vende você já tem o que
+- **08:48.64** você vende a outra pessoa não tem o que
+- **08:50.48** você vende se você já tem a outra pessoa
+- **08:53.04** não tem automaticamente a toda a
+- **08:55.52** polaridade ela é invertida por que que
+- **08:58.00** eu tô falando isso para vocês tá porque
+- **09:00.24** isso aqui tem que ser um setting mental
+- **09:02.92** tem que ser um setting mental tem que
+- **09:04.44** ser uma forma de
+- **09:05.60** pensar mais importante até do que eu
+- **09:08.00** falar de técnica de venda que é uma
+- **09:09.36** coisa que eu vou falar ainda nessa Call
+- **09:11.08** você precisa entender o setting mental
+- **09:13.88** que é o setting mental com o qual eu
+- **09:15.80** começo a produzir todos os meus
+- **09:17.32** conteúdos é o setting mental com o qual
+- **09:20.24** eu direciono todas as minhas lives é o
+- **09:22.44** setting mental que eu ligo toda vez que
+- **09:24.36** eu subo no palco porque aí eu nunca mais
+- **09:27.08** fico Abrindo mão do que eu acredito e eu
+- **09:29.48** nunca mais perco percepção de valor para
+- **09:32.44** agradar o outro para vender de qualquer
+- **09:35.04** jeito com certo desespero com aquela
+- **09:39.00** sensação que é uma sensação ruim para
+- **09:40.96** que é aquela sensação que você tá
+- **09:43.04** implorando PR as pessoas te darem
+- **09:44.88** atenção aquela sensação que você tá
+- **09:47.00** implorando PR as pessoas comprarem de
+- **09:48.80** você Sabe aquela sensação de tá
+- **09:50.76** implorando quem é que já sentiu isso
+- **09:53.40** digita eu aquela coisa de que parece que
+- **09:56.24** você tá sempre
+- **09:57.56** implorando parece que você tá sempre em
+- **09:59.80** segundo lugar parece que você tá sempre
+- **10:01.92** precisando da aprovação das
+- **10:05.76** pessoas sendo que na verdade se eu tenho
+- **10:08.48** o que eu vendo eu já tenho o que eu
+- **10:10.24** vendo e a outra pessoa que precisa Então
+- **10:12.72** eu perco a barreira de conseguir
+- **10:15.40** simplesmente ter uma boa
+- **10:17.68** conversa eu perco a barreira de achar
+- **10:20.04** que tô incomodando quando eu tenho uma
+- **10:21.60** boa conversa ou quando eu pergunto sobre
+- **10:23.88** os problemas dos meus clientes que eu
+- **10:25.68** posso resolver então você quer aprender
+- **10:27.76** a vender mais
+- **10:29.64** como é que você vende maisis fala com
+- **10:32.60** mais gente parece Óbvio mas é tão óbvio
+- **10:35.68** que é idiota mesmo ah Davi mas eu tenho
+- **10:38.16** 1000 seguidores no Instagram isso é
+- **10:39.96** pouca gente para conseguir fazer
+- **10:41.20** dinheiro será que é você mandou mensagem
+- **10:43.64** para 1000
+- **10:45.72** pessoas você mandou mensagem para 1000
+- **10:50.04** pessoas você falou com 1000 pessoas uma
+- **10:52.88** atrás da outra você falou com 1000
+- **10:54.84** pessoas mandou mensagem para 1000
+- **10:56.48** pessoas conversou com 1000 pessoas e não
+- **10:59.68** é chegar e falar Oi tudo bem bem-vindo
+- **11:01.60** por aqui então eu tenho uma mentoria
+- **11:03.12** Vamos fazer uma Call conversa com
+- **11:04.92** a pessoa se importa com ela de verdade e
+- **11:08.52** se você não puder ajudar que bom você
+- **11:09.92** teve uma boa conversa ótimo perfeito
+- **11:12.52** legal você conversou com a pessoa você
+- **11:14.12** conheceu um pouco mais da sua audiência
+- **11:15.60** você fez
+- **11:17.72** pesquisa conversar com pessoas que não
+- **11:20.32** vão seguir para comprar de você também é
+- **11:22.64** pesquisa então é muito bom falar com
+- **11:24.40** gente porque na pior das hipóteses você
+- **11:26.32** fez pesquisa na pior das hipóteses você
+- **11:28.80** entendeu quem não é o seu cliente Na
+- **11:31.12** pior das hipóteses você entendeu quem
+- **11:32.84** você não quer liderar quem não faz
+- **11:34.84** sentido para você quem não é a pessoa
+- **11:36.88** ideal para comprar o seu produto que
+- **11:38.64** maravilha agradeça por isso na pior das
+- **11:41.32** hipóteses percebe Então se Na pior das
+- **11:44.20** hipóteses eu ganho
+- **11:46.64** experiência na pior das hipóteses o que
+- **11:49.00** eu tô fazendo no final das contas é
+- **11:51.60** pesquisa percebe o quanto fica simples
+- **11:54.60** eu desenvolver uma rotina de conversar
+- **11:57.76** com cinco pessoas por dia cara escreve
+- **12:01.44** aí cinco pessoas por dia cinco pessoas
+- **12:03.84** por dia cinco pessoas por dia nós
+- **12:05.96** estamos falando de 3 x 5 3 x 5 a gente
+- **12:10.00** tá falando de 15
+- **12:11.56** né 5 10 15 então em 30 dias você falou
+- **12:16.32** com 150
+- **12:19.68** pessoas em 30 dias você falou com
+- **12:23.16** 150 pessoas Você conversou com 150
+- **12:26.36** pessoas você desenvolveu um assunto
+- **12:28.00** normal com 150 coisa normal pessoas
+- **12:30.52** conversarem Qual o medo que vocês TM de
+- **12:33.20** conversar de trocar ideia de entender o
+- **12:36.20** momento da pessoa de se importar de
+- **12:37.84** verdade um pouco com a do ser
+- **12:39.60** humano que tá do outro lado
+- **12:41.72** cara cinco pessoas no dia cinco eu
+- **12:44.76** converso com cinco todos os dias cinco
+- **12:46.88** pessoas cinco novas pessoas é impossível
+- **12:50.88** que dessas cinco novas pessoas 10 dessas
+- **12:54.84** 150 novas pessoas no no mês no caso né
+- **12:57.28** cinco pessoas por dia no mês 150 pessoas
+- **13:00.84** é impossível que dessas 150 10 pessoas
+- **13:04.44** você não possa
+- **13:06.16** ajudar é impossível é impossível é
+- **13:08.88** matematicamente impossível que de 150
+- **13:11.92** pessoas que te seguem no
+- **13:14.16** Instagram 10 10 350 pessoas você não
+- **13:17.20** possa ajudar é um troço impossível é um
+- **13:19.76** troço impossível é um troço que não
+- **13:21.00** existe cara é um troço que não
+- **13:24.32** existe não existe
+- **13:29.64** não existe
+- **13:31.24** mesmo 10 tu pode ajudar tu pode não
+- **13:34.08** conseguir ajudar 30 Tu pode não
+- **13:35.68** conseguir ajudar 50 mas 10 10 você
+- **13:39.24** consegue ajudar se você consegue ajudar
+- **13:41.52** 10 são 10 potenciais vendas que você fez
+- **13:44.48** você tem um produto de 20 de de 10 de de
+- **13:48.96** R 2.000 vai vamos descer mais ainda você
+- **13:52.16** tem um produto de r000 uma mentoria
+- **13:54.72** custa R 2000 não precisa ser cara se for
+- **13:58.40** cara nessa casa
+- **13:59.92** melhor e você vende para cinco dessas
+- **14:03.00** pessoas dessas 10 que você poderia
+- **14:04.80** ajudar cinco decidem fechar
+- **14:07.44** contigo cara tu fez r$
+- **14:11.84** 1.000 de graça no orgânico conversando
+- **14:15.08** com pessoas são r$ 1.000 a mais de caixa
+- **14:17.20** que entram na tua empresa isso assim se
+- **14:19.20** tu tem 500 seguidores no Instagram
+- **14:21.40** 1000 seguidores no
+- **14:23.44** Instagram
+- **14:25.28** né já fez 10.000 bota desses 10.000 que
+- **14:28.64** tu fez 2000 em tráfego esses 1000
+- **14:30.80** seguidores que você fez no Instagram
+- **14:32.32** viram 2000 seguidores você conversa em
+- **14:35.44** vez de 150 você dobra fala com 10
+- **14:38.24** pessoas por
+- **14:41.00** dia desenvolve 10 Boas conversas chama
+- **14:44.24** 10 pessoas por dia são 300 pessoas no
+- **14:48.08** final de um mês dessas 300 é impossível
+- **14:51.36** que 20 você não possa ajudar e que para
+- **14:53.64** 10 você não venda você fez R 20.000 no
+- **14:57.40** orgânico
+- **15:01.84** Direct
+- **15:03.52** Direct aí você posta Stories vê quem vê
+- **15:07.12** tuas caixinhas chama essas pessoas que
+- **15:08.84** vê tuas
+- **15:10.68** caixinhas conversa com as pessoas
+- **15:12.88** responde os comentários aprende a trocar
+- **15:15.40** ideia aprende a observar a oportunidades
+- **15:18.08** de negócio em conversas comuns isso é
+- **15:20.32** que eu tô falando para vocês que é o
+- **15:21.76** setting mental de vendas o setting
+- **15:25.48** mental de eu sou o prêmio da situação
+- **15:28.28** ele te dá essa capacidade Vocês estão
+- **15:30.64** entendendo ou não ele dá essa capacidade
+- **15:33.08** qual a capacidade a capacidade de em
+- **15:35.28** conversas comuns observar oportunidade
+- **15:37.84** de realmente ajudar essas
+- **15:40.44** pessoas isso vira oportunidade de
+- **15:42.96** dinheiro no meu bolso e eu começo a me
+- **15:45.68** comunicar num geral de uma forma que é
+- **15:47.56** mais vendedora eu começo a me comunicar
+- **15:49.44** num geral de uma forma que abre essas
+- **15:51.56** oportunidades porque eu escuto as
+- **15:54.44** pessoas Eu pergunto pras pessoas é
+- **15:57.80** impressionante como vocês não faz a
+- **15:59.60** coisa básica que é pergunta Cara
+- **16:02.16** pergunta mais do que você fala troca
+- **16:04.88** ideia com as pessoas entende com um
+- **16:07.76** pouco mais de profundidade Quais são os
+- **16:10.52** anseios e as indignações
+- **16:13.40** que dó na alma desse sujeito e se você
+- **16:16.92** puder ajudar elas de verdade ótimo você
+- **16:19.12** tem aí oportunidades de
+- **16:21.28** venda é por isso que eu eu acho a
+- **16:23.80** pergunta como começar no digital uma
+- **16:26.20** pergunta
+- **16:27.04** idiota é por isso que quando vem alguém
+- **16:29.48** no meu Direct não é e fala Davi como
+- **16:32.68** começar no digital vem alguém no meu
+- **16:34.76** caixinha de pergunta e fala Davi como
+- **16:36.32** começar no digital conversa com
+- **16:38.64** as
+- **16:39.56** pessoas tem complexidade nenhuma de
+- **16:41.88** fazer
+- **16:42.84** isso tem complexidade nenhuma de fazer
+- **16:45.48** isso se você posta conteúdo de uma forma
+- **16:49.08** ruim mal feita alguém vai ver e dessas
+- **16:52.32** pessoas que viram conversa com elas
+- **16:54.40** desenvolve papos inteiros faz boas
+- **16:57.40** perguntas e observa oportunidades de
+- **17:00.16** ajudar pronto você já não tá mais sem
+- **17:01.92** dinheiro
+- **17:02.80** nenhum pronto você já não tá mais
+- **17:05.00** começando do zero é por isso que eu falo
+- **17:06.88** não existe começar do zero de um dia pro
+- **17:09.04** outro você deixa de estar começando do
+- **17:10.64** zero de um dia pro outro simplesmente
+- **17:13.16** conversando com cinco pessoas você tem
+- **17:15.12** cinco pessoas na sua lista de contatos
+- **17:16.92** hoje que você poderia ajudar você tem
+- **17:18.80** cinco pessoas dentro da tua tribo cinco
+- **17:21.16** pessoas dentro da tua audiência cinco
+- **17:23.48** seguidores no Instagram escreve eu aí eu
+- **17:26.76** sei que é ridícula essa pergunta mas
+- **17:28.28** vamos isso aqui até pros maiores é muito
+- **17:30.44** importante cara isso aqui até paraas
+- **17:32.24** pessoas que são mais avançados é muito
+- **17:33.76** importante você tem cinco pessoas que
+- **17:36.08** você consegue falar todo dia escreve aí
+- **17:38.64** sim ou não você tem cinco
+- **17:44.44** pessoas se você tem cinco pessoas que
+- **17:48.12** você pode falar você já não tá mais do
+- **17:50.88** zero você já começou fala com essas
+- **17:52.64** pessoas observa uma oportunidade vende
+- **17:55.00** para elas pronto acabou resolvido Ei
+- **17:56.84** começou validou o teu produto validou
+- **17:58.88** tua oferta validou tua
+- **18:00.68** entrega aí que que eu faço depois que eu
+- **18:03.64** vendi pra pessoa Davi como é que eu faço
+- **18:05.32** para transformar em mais venda
+- **18:07.32** conversa com o sujeito que você
+- **18:09.36** vendeu que maravilha que coisa incrível
+- **18:12.28** que genial Davi meu Deus eu nunca tinha
+- **18:14.40** pensado nisso conversa com a criatura
+- **18:16.76** que você vendeu vem cá sujeito que que
+- **18:19.24** você comprou de mim hein que que te
+- **18:21.16** chamou atenção nisso aqui que eu te
+- **18:22.40** vendi o que que mais te ajudou o que que
+- **18:24.28** mais fez sentido eu pego essas mesmas
+- **18:25.96** palavras e levo pro meu conteúdo pronto
+- **18:29.96** eu atraí uma pessoa eu percebi que eu
+- **18:32.12** podia ajudar ela eu consegui transformar
+- **18:34.28** ela de fato gerar resultado para ela
+- **18:36.32** melhorar minha entrega e a partir do
+- **18:37.80** momento que eu entreguei eu converso com
+- **18:39.40** ela e falo
+- **18:41.24** fulano e aí que que te fez tomar essa
+- **18:45.04** decisão isso Qual foi o maior problema
+- **18:47.64** que eu resolvi
+- **18:49.96** isso qual para você foi o ponto alto da
+- **18:52.96** da nossa entrega aqui esse você
+- **18:55.76** indicaria para alguém indicaria para
+- **18:57.32** quem a pessoa vai lá e Indica para
+- **18:58.80** alguém eu vou lá e faço o quê converso
+- **19:00.52** com a
+- **19:01.40** pessoa e assim a gente
+- **19:04.68** vai E assim a gente vai ol Olha só isso
+- **19:08.56** é óbvio isso que eu tô falando aqui é um
+- **19:09.88** negócio Óbvio dia zero só que são esses
+- **19:13.72** pequenos óbvios ignorados por vocês que
+- **19:16.92** fazem toda a
+- **19:19.16** diferença em 10 20 30 R 40.000 a mais
+- **19:23.12** que entra no teu caixa todo
+- **19:26.36** mês não é
+- **19:29.68** vocês TM métrica do tempo de tela de
+- **19:31.60** vocês dentro do
+- **19:34.36** Instagram vocês TM métrica vocês tem a
+- **19:36.96** métrica de quanto tempo Vocês passam por
+- **19:40.32** dia dentro do
+- **19:43.04** Instagram agora Me responde uma outra
+- **19:46.12** coisa esse tempo que vocês passam todos
+- **19:48.84** os dias dentro do Instagram se ao invés
+- **19:51.28** de assistir conteúdo de outros players e
+- **19:53.60** ficasse comparando com eles você olhasse
+- **19:56.32** a do teu Direct e conversasse com
+- **19:59.64** a caralha das pessoas que estão vendo o
+- **20:01.48** seu conteúdo e te dando
+- **20:06.52** atenção todo o tempo que você gasta se
+- **20:09.40** comparando com o mercado olhando
+- **20:12.68** concorrente gastando tempo a toa se você
+- **20:16.24** gastasse esse mesmo tempo conversando
+- **20:19.36** com as pessoas no seu
+- **20:21.00** Direct ouvindo a sua audiência e ouvindo
+- **20:24.24** de forma ativa tá porque ouvir de forma
+- **20:26.48** passiva e ouvir de forma ativa são
+- **20:28.80** coisas
+- **20:29.72** diferentes conversar de forma passiva e
+- **20:33.04** conversar de forma ativa também são
+- **20:34.96** coisas diferentes porque eu posso ouvir
+- **20:36.80** a minha audiência de formativa o que que
+- **20:38.72** é ouvir a minha audiência de formativa
+- **20:41.48** ouvir a minha audiência de formativa é
+- **20:44.08** ouvir a minha audiência como forma de
+- **20:48.16** pesquisa por que vocês acham que eu abro
+- **20:50.68** caixinha de pergunta todos os dias eu
+- **20:52.64** ajudo vocês eu elevo o nível de
+- **20:54.60** consciência de vocês e eu tô fazendo um
+- **20:56.36** negócio chamado pesquisa eu tô
+- **20:58.12** conversando com as pessoas eu tô
+- **21:00.08** entendendo Quais coisas eu falo que
+- **21:03.00** tocam mais nelas quais narrativas eu
+- **21:06.80** trago que mais funcionam quais temas Eu
+- **21:09.80** me abro a falar que mais fazem sentido e
+- **21:13.00** aí o que que eu faço eu replico
+- **21:16.72** isso eu vejo boas pessoas na minha
+- **21:19.20** caixinha o que que eu faço eu vou lá e
+- **21:20.60** eu converso com
+- **21:22.20** elas aprofundo a conversa
+- **21:26.16** entendo exatamente o motivo estarem ali
+- **21:29.76** porque se eu consigo entender exatamente
+- **21:31.76** o motivo das pessoas estarem
+- **21:34.84** ali eu consigo entender o que que eu
+- **21:37.36** preciso levar pros meus anúncios que que
+- **21:39.20** eu preciso levar pros meus conteúdos que
+- **21:41.12** que eu preciso levar pros meus
+- **21:42.20** lançamentos para que eu Atraia uma
+- **21:43.84** multidão cada vez maior de idealistas e
+- **21:45.68** lider o meu movimento então é um
+- **21:47.52** detalhezinho no micro cara é o arroz com
+- **21:50.60** feijão escreve assim escreve
+- **21:54.32** assim pesquisa
+- **21:58.92** pesquisa e rastreamento de
+- **22:01.96** oportunidade escreve isso aí anota aí
+- **22:05.04** toma nota no papel se você tá anotando a
+- **22:07.96** Live toma nota no papel se você tá aí
+- **22:10.60** mais trocando ideia nos comentários
+- **22:12.24** escreve nos comentários pesquisa e
+- **22:15.20** rastreamento de
+- **22:16.84** oportunidade isso aqui é o ouro para
+- **22:19.20** você vender mais é você aprender a ter
+- **22:22.96** uma comunicação ativa com a sua
+- **22:26.64** audiência de uma forma que toda caixinha
+- **22:29.16** que alguém te manda todo Direct que
+- **22:31.32** alguém te manda todo Story te que alguém
+- **22:33.88** vê e você vê aquela pessoa tem cara de
+- **22:36.32** cliente famosa cara de cas cara de pix
+- **22:39.44** que que você faz você vai lá abre o
+- **22:43.12** Direct chama essas pessoas e conversa
+- **22:45.84** com elas Coloca na tua rotina iniciar
+- **22:49.72** pelo menos cinco conversas todos os
+- **22:54.28** dias mesmo que não vire venda no final
+- **22:56.84** você fez pesquisa você entendeu melhor a
+- **22:58.92** sua audiência você ouviu melhor as
+- **23:01.08** pessoas você ouviu mais a sua comunidade
+- **23:03.36** e agora você consegue aumentar o teu
+- **23:06.04** repertório semântico ou seja falar a
+- **23:09.20** mesma coisa que você já fala você não
+- **23:10.80** vai mudar a sua mensagem você não vai
+- **23:12.28** mudar o teu discurso Mas você vai
+- **23:14.24** adaptar as coisas que você fala adaptar
+- **23:16.84** os entregáveis do seu produto e a
+- **23:19.16** mensagem que você tem para uma coisa
+- **23:21.16** chamada Campo
+- **23:22.48** semântico você vai adaptar ao campo
+- **23:25.08** semântico da sua audiência às palavras
+- **23:27.16** aos termos às dores as indignações que a
+- **23:29.68** sua audiência já te traz
+- **23:31.64** naturalmente E aí sabe o que que vai
+- **23:34.04** acontecer bingo elas vão prestar atenção
+- **23:36.68** é isso que vai acontecer as pessoas vão
+- **23:38.32** prestar atenção e elas vão querer
+- **23:40.92** comprar e aí você vai vender e aí você
+- **23:43.80** vai perceber o dinheiro que tá na mesa
+- **23:45.96** por você não entender a função básica
+- **23:47.96** das redes sociais que é construir
+- **23:50.48** diálogos a função básica da rede social
+- **23:53.04** É essa a construção de
+- **23:56.56** diálogos diálogos entre entre mim entre
+- **23:59.68** audiência diálogos multidimensionais e
+- **24:02.56** até conversas num um a
+- **24:04.52** um quando eu faço uma caixinha de
+- **24:07.16** pergunta que ele é um diálogo
+- **24:08.56** multidimensional eu tô conversando com
+- **24:10.52** uma pessoa mas um monte de gente que tá
+- **24:12.08** ali no Stories tá que assistindo a
+- **24:15.92** conversa essas pessoas estão assistindo
+- **24:18.36** a conversa e elas podem também se
+- **24:20.44** interessar pelo assunto eu vejo se elas
+- **24:22.48** estão assistindo vou lá e chamo elas e
+- **24:24.24** aí Fulano Beleza Pedro curtiu a caixinha
+- **24:27.16** que eu acabei de responder curti massa
+- **24:30.24** mano por que que ela fez sentido pro seu
+- **24:31.92** momento me conta aí o cara ah Davi Então
+- **24:34.40** isso que você falou sobre o funil de
+- **24:36.08** doutrinação fez muito sentido porque é
+- **24:38.16** exatamente esse problema que eu tô de
+- **24:40.04** conteúdo Ah você tá com problema de
+- **24:42.04** conteúdo Então me fala um pouco mais
+- **24:43.60** sobre
+- **24:44.88** isso Como assim um problema de conteúdo
+- **24:47.76** Ah então Davi é que os meus conteúdos
+- **24:50.16** Eles não estão atraindo as pessoas
+- **24:51.40** certas eu posto posto posto mas eles não
+- **24:53.72** atraem as pessoas certas e aí essa é a
+- **24:55.48** coisa que você falou de alinhar o
+- **24:56.80** discurso e de construir esse funil de
+- **24:59.00** doutrinação fez sentido para mim Ah
+- **25:01.24** entendi o teu conteúdo ele não tá
+- **25:02.56** atraindo as pessoas certas agora me fala
+- **25:04.68** uma coisa isso tá fazendo você fazer
+- **25:06.60** menos dinheiro mano tá tá fazendo eu
+- **25:08.60** fazer menos dinheiro porque o meu
+- **25:09.68** principal canal de aquisição é o
+- **25:11.00** conteúdo então se eu não atraio as
+- **25:12.68** pessoas certas eu faturo muito menos ã
+- **25:14.88** você fatura muito menos cara me fala uma
+- **25:17.08** coisa eu posso te ajudar velho eu sei te
+- **25:19.12** ajudar a montar um conteúdo que
+- **25:20.48** realmente atrai as pessoas certas Vamos
+- **25:22.36** fazer um Call para eu te dar uma clareza
+- **25:23.88** de como funciona vamos pronto eu arrumei
+- **25:26.08** uma Call de venda
+- **25:29.48** pronto É difícil fazer isso vamos lá vou
+- **25:33.28** ensinar para vocês Vocês já leram um
+- **25:35.48** livro gente chamado Spin selling que eu
+- **25:37.56** acabei de falar essa tá Esso é o
+- **25:39.08** básico é pergunta de existe a pergunta
+- **25:42.52** de
+- **25:44.44** situação a pergunta de problema a
+- **25:47.08** pergunta de
+- **25:48.32** implicação e a pergunta de necessidade
+- **25:50.80** de solução isso forma aquele negocinho
+- **25:53.60** chamado Spin olha só
+- **25:59.68** isso é o básico tá isso aqui é o basicão
+- **26:01.60** isso aqui é básico do básico mesmo mas
+- **26:04.36** eu vou vou escrever aqui para clarear a
+- **26:07.20** cabeça de
+- **26:09.36** vocês toda conversa de pesquisa ou toda
+- **26:12.56** conversa de oportunidade você só precisa
+- **26:15.40** entender três coisas nessa conversa de
+- **26:17.60** pesquisa ou nessa conversa de
+- **26:19.88** oportunidade você precisa pegar um
+- **26:21.76** negócio chamado Campo
+- **26:25.24** semântico que que é o campo semântico
+- **26:27.52** Campo semântico
+- **26:28.80** são as
+- **26:33.28** palavras
+- **26:37.80** utilizadas pela
+- **26:42.44** audiência
+- **26:46.72** para se
+- **26:52.24** referir as suas
+- **26:56.24** dores isso é Campo semântico e sonhos
+- **27:02.32** né então Campo semântico são as palavras
+- **27:06.40** utilizadas pela audiência para se
+- **27:09.36** referir às suas dores e
+- **27:12.28** sonhos e aí para pegar esse campo tanto
+- **27:15.40** para pegar o campo semântico Quanto para
+- **27:18.68** quanto
+- **27:20.36** para encontrar possibilidades de venda
+- **27:24.40** encontrar oportunidad de conversão eu
+- **27:27.20** vou fazer aqui duas coisas
+- **27:30.32** ok eu vou fazer aqui duas coisas
+- **27:33.96** primeira coisa que eu vou fazer primeira
+- **27:36.52** coisa que eu vou fazer a primeira
+- **27:38.64** chama-se
+- **27:40.24** Spin que que é Spin isso vem de um livro
+- **27:43.16** Spin selling é bem conhecida é a técnica
+- **27:45.32** mais mais conhecida de vendas e é
+- **27:47.80** basicamente o seguinte
+- **27:51.44** situação
+- **27:55.12** problema implicação
+- **28:01.08** necessidade de
+- **28:06.76** solução de novo básico do
+- **28:09.68** básico só que qual é o ouro aqui que que
+- **28:12.84** o Davi Ribas tem para me dizer de
+- **28:14.60** diferente sobre Spin selling eu uso spin
+- **28:17.52** selling para venda e eu também uso spin
+- **28:20.12** selling para
+- **28:22.32** pesquisa então muitas vezes lá no meu
+- **28:25.04** Direct eu fico fazendo essa estrutura
+- **28:27.80** Spin né que é
+- **28:31.68** situação
+- **28:36.68** situação problema implicação necessidade
+- **28:40.60** PR pesquisa cara PR pesquisa Às vezes eu
+- **28:44.52** não vou te chamar para um Call Agora não
+- **28:45.88** vou te vender nada mas eu vou lá e eu
+- **28:47.72** pergunto Fulano fala para mim cara você
+- **28:49.92** tá aqui no meu você tá aqui no meu
+- **28:51.12** Instagram Pedrão qual o conteúdo mais te
+- **28:53.32** chamou atenção ah o conteúdo que você
+- **28:55.56** falou sobre o mrd sobre construir uma
+- **28:57.68** comunid engajada pô fando massa PR
+- **29:00.44** caramba cara sobre construir comunidade
+- **29:03.04** engajada legal então você tá nesse
+- **29:04.96** momento aí de construir uma comunidade
+- **29:06.56** engajada Como é que tá a tua comunidade
+- **29:08.36** você sente que a tua audiência não
+- **29:09.56** engaja que que você pode até ter uma
+- **29:13.60** audiência mas você não tem uma tribo
+- **29:15.40** forte é exatamente cara eu não tenho uma
+- **29:17.32** tribo é é difícil porque a minha
+- **29:19.40** audiência não engaja ó já entendi eu tô
+- **29:22.12** com baixo engajamento as pessoas não me
+- **29:23.76** vem como líder não comparecem nas minhas
+- **29:25.92** lives não assistem os meus Lan entos meu
+- **29:28.88** comparecimento tá baixo minha retenção
+- **29:30.84** tá baixa cara entendi pode crer e cara
+- **29:33.84** me fala uma coisa isso tá prejudicando
+- **29:35.72** tua taxa de conversão tá tá prejudicando
+- **29:38.04** minha taxa de conversão Porque como vão
+- **29:39.48** poucas pessoas na Live eu vendo muito
+- **29:41.20** menos Pronto peguei a implicação do
+- **29:43.60** problema
+- **29:45.84** também cara e se eu te falar que eu tô
+- **29:49.04** montando uma mentoria especificamente
+- **29:51.40** sobre construção de uma comunidade
+- **29:53.76** engajada só sobre isso só sobre mrd e
+- **29:56.64** construção de tribo faria sentido para
+- **29:58.80** você entrar bicho Faria Ah cara massa
+- **30:01.68** quando eu abrir turma eu vou te chamar
+- **30:03.04** pode ser pode ser às vezes eu nem vou
+- **30:05.00** vender pro cara agora eu vou vender para
+- **30:06.32** ele num lançamento numa outra campanha
+- **30:08.04** só que eu fiz pesquisa eu fiz pesquisa
+- **30:11.40** eu entendi olha existe uma demanda para
+- **30:14.84** um produto ou para um conteúdo
+- **30:17.08** especificamente sobre construção de
+- **30:18.96** comunidade então pera aí eu sei ensinar
+- **30:22.12** isso aí eu vou lá e pergunto para mais
+- **30:24.96** quatro pessoas aí eu vou lá e pergunto
+- **30:28.32** para mais quatro eu vou lá pergunto para
+- **30:29.88** mais quatro eu eu faço a mesma coisa tá
+- **30:33.16** eu gosto de chamar isso aqui de 4 x12
+- **30:36.72** que é durante 4 dias chamar 12 pessoas
+- **30:41.12** por dia isso aqui eu aprendi com Ito
+- **30:43.44** marcil esse esse numerozinho 4x 12 chama
+- **30:47.48** 12 pessoas por dia durante 4 dias e aí
+- **30:50.68** eu identifico oportunidades de
+- **30:56.08** venda e eu identifico Campo semântico
+- **31:00.52** porque quem não for oportunidade de
+- **31:02.96** venda na hora que que eu consegui fazer
+- **31:05.44** eu consegui pegar as palavras que esses
+- **31:08.08** sujeitos utilizam para se referir as
+- **31:11.16** suas dores eu vou planilhar isso eu vou
+- **31:13.80** guardar isso num dox pronto eu tenho ali
+- **31:16.48** uma porrada de narrativa de de evento eu
+- **31:18.76** tenho uma porrada de narrativa de
+- **31:20.00** lançamento eu tenho uma porrada de
+- **31:21.48** produto que eu posso criar eu tenho uma
+- **31:23.04** porrada de reunião que eu posso fazer eu
+- **31:24.72** tenho uma porrada de oportunidade de
+- **31:26.16** venda
+- **31:28.60** Então como vender maisis Davi sem
+- **31:31.76** precisar implorar ou dar desconto
+- **31:33.56** conversa com as pessoas conversa com as
+- **31:36.48** pessoas é tão básico que parece idiota
+- **31:39.56** Eu muitas vezes até me sinto até meio
+- **31:42.04** meio meio meio meio
+- **31:43.88** meio
+- **31:45.72** constrangido de entregar esse tipo de
+- **31:48.00** conteúdo numa Live logo eu que tenho um
+- **31:49.84** conteúdo Tão Profundo mas é um negócio
+- **31:51.96** que é de uma profundidade porque a gente
+- **31:54.60** se acostumou a enxergar o marketing de
+- **31:57.36** uma forma exata a ver marketing como
+- **32:00.00** planilha como anúncio como funil sendo
+- **32:02.84** que no final das contas eu já falei isso
+- **32:04.64** milhões de vezes cara o marketing é a
+- **32:07.76** ciência que deriva do entendimento do
+- **32:11.24** comportamento humano Eu só consigo
+- **32:14.36** dominar marketing se eu for capaz de
+- **32:16.52** compreender como um humano funciona e a
+- **32:19.24** melhor forma de compreender como o
+- **32:21.04** humano funciona É conversando com o
+- **32:23.32** filha da é falando com o
+- **32:26.84** sujeito é desenvolvendo um diálogo que
+- **32:29.76** me faça perceber como essa pessoa se
+- **32:32.68** refere aos seus sonhos como essa pessoa
+- **32:34.76** se refere aos seus problemas se eu sei
+- **32:36.32** que eu posso ajudar ela se eu sei que eu
+- **32:39.20** tenho algo que ela precisa ouvir um
+- **32:43.64** discurso um produto um caminho que vai
+- **32:45.32** fazê-la evoluir de fato o que que eu
+- **32:48.88** preciso eu preciso conversar com ela
+- **32:51.92** para entender como ela se refere a isso
+- **32:54.32** e através dessa conexão através dessa
+- **32:57.20** soci
+- **32:58.92** que é no final das contas a função da
+- **33:00.96** rede
+- **33:03.52** social eu consigo identificar
+- **33:06.32** oportunidade de
+- **33:08.68** venda eu consigo identificar potenciais
+- **33:12.16** clientes e eu consigo fazer pesquisa
+- **33:15.32** Qual o ticket mínimo em média para essa
+- **33:17.76** abordagem cara tu não precisa nem ter
+- **33:19.48** produto é isso que eu tô explicando
+- **33:21.28** bicho tu pode nem ter a do produto
+- **33:24.28** vai lá e conversa com 45 pessoas você
+- **33:27.32** vai criar
+- **33:29.44** produto se você nem tem o produto e você
+- **33:32.44** vai lá e conversa com 50 pessoas pronto
+- **33:35.24** você criou o produto Você tem o produto
+- **33:37.08** Você tem os entregáveis
+- **33:38.76** você tem a oferta você tem as dores
+- **33:43.12** dessas pessoas Você tem os desejos
+- **33:44.80** dessas pessoas e você consegue colocar o
+- **33:47.40** teu discurso embalar o seu discurso
+- **33:49.24** embalar a sua mensagem
+- **33:51.64** dentro desse produto agora e dizer que
+- **33:54.84** ele é o caminho paraa pessoa atingir o
+- **33:56.72** que ela quer atingir o que você pode
+- **33:58.36** obviamente entregar para ela o que você
+- **33:59.96** tem a dizer né Não adianta fazer Ai vou
+- **34:02.32** ver o que as pessoas querem e vou moldar
+- **34:04.56** meu posicionamento inteiro tô falando
+- **34:06.08** especificamente de vendas de oferta de
+- **34:07.80** entregáveis não de posicionamento Não
+- **34:10.96** confundam eu não estou falando de
+- **34:12.84** posicionamento posicionamento cria com
+- **34:14.76** base em você mas venda oferta produto
+- **34:17.44** entregáveis é sempre com base em
+- **34:19.48** pesquisa é sempre com base em pesquisa
+- **34:22.00** Eu comunico o que eu tenho a comunicar e
+- **34:23.80** eu vou atrair alguém aí depois que eu
+- **34:25.48** atrair essa pessoa como é que eu faço
+- **34:26.84** para transformar essa as pessoas que eu
+- **34:28.32** atraí em dinheiro eu converso com elas
+- **34:30.84** quando eu converso com elas só de
+- **34:33.84** eu conversar pensa bicho pensa se você
+- **34:35.92** fizer essa se você fizer essa que eu te
+- **34:37.72** ensinei aí do 4x 122 né uma coisa besta
+- **34:41.28** é uma coisa besta mesmo né Se fizer essa
+- **34:43.72** estrutura do 4x 122 que que você vai ter
+- **34:45.84** feito você vai ter durante 12
+- **34:49.60** dias durante 4
+- **34:54.36** dias você vai ter falado com 12 pessoas
+- **34:59.64** isso vai fazer no final desses 4
+- **35:03.40** dias você falar com 48
+- **35:09.72** pessoas cara quando eu falei com 48
+- **35:13.68** pessoas eu tive uma escuta ativa Eu tive
+- **35:17.56** uma conversa ativa uma conversa
+- **35:19.20** intencional vocês tem que aprender um
+- **35:21.04** negócio que é
+- **35:22.40** intencionalidade não existe liderança de
+- **35:24.76** movimento sem intencionalidade eu
+- **35:27.00** preciso
+- **35:29.12** intencional que eu tenho um objetivo
+- **35:31.20** para com essa tribo Eu tenho um lugar
+- **35:32.88** que eu vou levar essas pessoas Então eu
+- **35:34.44** preciso conversar com elas de forma
+- **35:39.48** intencional então se eu converso com 48
+- **35:42.92** pessoas de forma ativa e intencional o
+- **35:45.48** que que eu tenho aqui eu entendo as
+- **35:47.84** dores e indignações
+- **35:50.44** eu entendo os sonhos e
+- **35:55.76** desejos eu entendo Campo
+- **35:59.80** semântico e mais e mais
+- **36:02.72** ainda eu consigo pegar aqui produtos que
+- **36:06.20** elas já compraram e foram ruins
+- **36:09.28** né produtos que frustraram as pessoas eu
+- **36:12.44** consigo pegar ofertas que elas receberam
+- **36:14.40** e que foram frustrantes E aí o que que
+- **36:17.16** eu faço eu vou lá entendo como é que tão
+- **36:19.28** os entregáveis desse produto e entrego
+- **36:21.60** algo que as pessoas não TM
+- **36:27.88** eu consigo entender formato de
+- **36:32.20** consumo eu consigo entender
+- **36:38.76** paradigmas crenças
+- **36:42.88** limitantes cara eu consigo entender
+- **36:46.32** tudo eu consigo entender
+- **36:48.96** terreno eu consigo entender desejo e eu
+- **36:52.68** consigo entender Credo da minha
+- **36:54.44** audiência simplesmente conversando com
+- **36:56.96** as pessoas com quatro pessoas com 12
+- **37:00.96** pessoas por dia durante 4 dias uma coisa
+- **37:04.24** besta não tem o produto pronto isso te
+- **37:06.72** dá um produto não tem oferta validada
+- **37:08.64** pronto isso valida a oferta preciso de
+- **37:10.80** dinheiro preciso de cliente rápido
+- **37:12.52** pronto isso te dá os clientes pesquisa
+- **37:14.40** cara pesquisa pesquisa pesquisa pesquisa
+- **37:17.28** pesquisa pesquisa então vamos
+- **37:19.60** lá
+- **37:21.48** posicionamento
+- **37:23.28** discurso
+- **37:25.64** comunicação quem sou eu o que eu vim
+- **37:28.08** trazer movimento sobretudo é uma coisa
+- **37:31.12** que não se cria com base na audiência
+- **37:33.60** movimento se cria com base em você é o
+- **37:35.76** que você tem a
+- **37:37.12** dizer produto vendas oferta Mais até do
+- **37:42.00** que produto mas produto e
+- **37:44.16** Oferta se cria com base em pesquisa
+- **37:47.40** conversa entrevista ganha a postura
+- **37:51.08** ativa de conversar com as pessoas e de
+- **37:53.72** não fazer uma conversa fria uma conversa
+- **37:56.64** vazia só para
+- **37:58.68** vender
+- **38:00.28** é ter uma postura ativa intencional se
+- **38:03.52** importando de verdade com o sujeito que
+- **38:05.60** tá do outro lado
+- **38:07.44** identificando
+- **38:09.20** pesquisa e reconhecimento de
+- **38:11.96** oportunidade identificando ferramentas
+- **38:15.00** de pesquisa e reconhecendo oportunidad
+- **38:17.84** através de conversas
+- **38:19.56** genuínas através de conversas
+- **38:21.64** verdadeiras tem muita gente aqui que não
+- **38:23.60** vende que não vai vender Sabe por que
+- **38:25.48** não vai vender
+- **38:27.56** é duro falar é duro falar mas tem muita
+- **38:31.08** gente cara vai passar muitos anos sem
+- **38:33.64** conseguir vender sem conseguir crescer
+- **38:35.80** estagnado no mesmo lugar porque não se
+- **38:38.36** importa com a da
+- **38:40.92** audiência vocês não se importam com
+- **38:43.08** essas pessoas é de um puro e mero
+- **38:45.40** egoísmo o seu posicionamento no digital
+- **38:49.04** o seu o seu conteúdo ele é um conteúdo
+- **38:51.76** de puro e mero egoísmo você quer tirar
+- **38:54.48** um dinheirinho dessas pessoas é isso que
+- **38:56.36** você quer você não quer guiá-las ela
+- **38:58.32** para uma grande revolução na vida delas
+- **39:00.20** de verdade você não tá Ah preocupado em
+- **39:03.24** concluir um projeto um propósito uma
+- **39:05.16** finalidade concreta que realmente faça
+- **39:07.12** bem pro mundo você não se importa com o
+- **39:09.36** sucesso dessas pessoas de verdade então
+- **39:11.52** não vai bicho não vai desiste dessa
+- **39:14.44** sabe vai fazer um vestibular vai fazer
+- **39:17.36** um vai fazer um concurso público ganhar
+- **39:20.00** seus 20 conto por mês meter-lhe um Honda
+- **39:23.24** Civic quatro portas na garagem e um e um
+- **39:27.52** um apartamentinho de 3 Quart
+- **39:33.28** entendeu ganha 20.000 por mês aí por
+- **39:35.80** alguns anos 10.000 por mês por alguns
+- **39:40.60** anos bota o dinheirinho lá investido e
+- **39:43.40** tá com a vida feita pronto não é pr você
+- **39:46.32** essa de liderança de movimento
+- **39:48.36** cara não é para você esse negócio de
+- **39:51.04** dominar mercado de dominar nicho de
+- **39:53.40** criar Império não é para você porque
+- **39:55.16** você não se importa com as pessoas você
+- **39:57.64** não se importa com as
+- **39:59.08** pessoas o que você quer é só bancar o
+- **40:01.64** teu conforto é só a forma mais fácil de
+- **40:03.40** vender mais aí você não tem projeto de
+- **40:05.24** verdade
+- **40:06.96** entendeu quem que vai ter facilidade de
+- **40:09.48** fazer isso aqui quem tem projeto que ter
+- **40:12.20** projeto você tem um plano pra vida
+- **40:13.96** dessas pessoas de verdade você tem algo
+- **40:16.32** que você pode ajudar elas de verdade
+- **40:19.00** você tem o caminho que elas precisam de
+- **40:20.76** verdade então você seta mentalmente se
+- **40:23.00** Enxergar como o prêmio da situação faz a
+- **40:26.12** audiência compreender que que ela
+- **40:27.68** precisa de
+- **40:29.04** você conversa com as pessoas para
+- **40:31.56** melhorar o teu Pit para melhorar a tua
+- **40:35.32** oferta valida a tua oferta conversando
+- **40:38.40** com as pessoas e melhora isso ao longo
+- **40:40.40** do tempo simplesmente dominando o duas
+- **40:43.40** coisas cara o se relacionar E fazer
+- **40:45.76** perguntas então se eu trago pro meu
+- **40:48.32** repertório cognitivo comportamental de
+- **40:51.08** expert um conversar com a minha
+- **40:53.32** audiência dois ao conversar com a minha
+- **40:55.84** audiência fazer per perguntas no modelo
+- **40:58.32** Spin são duas coisas simples conversar
+- **41:01.48** sempre com a minha audiência é a
+- **41:03.32** primeira coisa segunda coisa fazer
+- **41:06.00** perguntas no modelo
+- **41:09.24** Spin pronto
+- **41:18.40** pronto
+- **41:22.76** percebe percebe
+- **41:30.20** Então
+- **41:32.60** pronto Fica simples Se for assim fica
+- **41:35.40** fácil Se for
+- **41:38.28** assim Davi falo para logistas de moda
+- **41:41.68** feminina vendo uma nova era do logista
+- **41:44.56** mas não tenho loja e não vejo isso como
+- **41:47.52** a liberdade das pessoas eu não acredito
+- **41:50.00** nisso como fazer muda de nicho
+- **41:52.20** você tá dizend Você tá me dizendo
+- **41:54.72** assim ó Davi eu não acredito no o que eu
+- **41:57.72** vendo ué pronto muda de
+- **42:03.20** nicho você tá falando para uma pessoa
+- **42:06.36** cuja transformação que você tá vendendo
+- **42:08.36** para ela você não acredita é isso que
+- **42:10.44** você tá dizendo não é Ó você escreveu o
+- **42:13.60** seguinte cara Vocês são muito perdidos
+- **42:15.04** não é possível não é possível não é
+- **42:16.48** possível não é possível você me
+- **42:18.12** perguntou o seguinte Davi falo para
+- **42:21.72** logistas de moda feminina
+- **42:24.96** Ok vendo a nova era do logista mas não
+- **42:29.08** vivo a a nova era do logista afinal não
+- **42:31.16** tenho loja então como é que eu vendo um
+- **42:34.04** negócio que eu não vivo é estranho né
+- **42:36.80** você não tem a da lóg você quer
+- **42:38.44** vender a nova era do
+- **42:41.60** logista eu não vejo isso como a
+- **42:43.84** liberdade das
+- **42:45.20** pessoas eu não acredito nisso então pera
+- **42:48.00** aí você você tá fazendo assim eu vendo
+- **42:51.16** um negócio que eu não sei e que eu não
+- **42:53.12** acredito
+- **43:03.36** né eu vendo um negócio que eu não sei e
+- **43:07.24** que eu não acredito a você tá me dizendo
+- **43:09.64** é isso que tá escrito aqui no seu
+- **43:11.64** comentário eu tô lendo os comentários de
+- **43:13.44** vocês aqui no celular é isso que tá
+- **43:16.64** escrito É isso ou não gente é isso ou
+- **43:19.56** não vocês interpretaram a mesma coisa
+- **43:20.96** aqui eu digam para
+- **43:23.32** mim eu falo para logistas de moda
+- **43:26.48** feminina
+- **43:27.88** Ok até aí vendo a nova era do
+- **43:33.16** logista mas não vivo essa nova era do
+- **43:35.92** logista e não acredito nisso no que
+- **43:38.24** então você
+- **43:40.04** acredita o que então você tem para dizer
+- **43:42.48** pras pessoas hoje eu vivo do digital
+- **43:45.56** então talvez você não tenha que contar
+- **43:47.04** para esses Lojistas que se eles
+- **43:48.68** posicionarem a loja deles no digital e
+- **43:50.80** que você eles trouxerem para o digital a
+- **43:53.56** comunicação da loja deles eles vão ter
+- **43:55.56** mais Liberdade
+- **44:01.32** isso abre mais com aquilo que você tem
+- **44:04.08** dentro do teu coração você acredita mais
+- **44:07.44** nessa tese então é isso você tem
+- **44:09.16** que falar então é isso você tem que
+- **44:10.80** falar senão você fica para sempre nessa
+- **44:12.36** dessa Crise existencial galera a
+- **44:14.72** Crise existencial Ela só vem e o medo de
+- **44:18.12** vender eu tô falando de tudo isso por
+- **44:19.44** causa de medo de vender o medo de vender
+- **44:21.76** o medo de oferecer a dificuldade ter que
+- **44:24.68** ficar implorando ter que ficar dando
+- **44:26.12** desconto
+- **44:27.64** o não conseguir simplesmente conversar
+- **44:30.24** com a tua audiência desenvolver
+- **44:32.20** conversas genuínas e buscar
+- **44:34.40** oportunidades a partir disso tudo isso
+- **44:36.92** nasce de uma dissonância vocês não
+- **44:39.36** associam o que vocês fazem com que vocês
+- **44:42.08** acreditam vocês faz o que da vida
+- **44:44.80** cara vocês faz o que da vida mesmo se eu
+- **44:48.12** não trasse comgo que produz no mundo os
+- **44:52.16** meus valores as minhas virtudes as
+- **44:53.68** minhas visões estaria depressivo não faz
+- **44:55.76** menor sentido eu não sei se Vocês
+- **44:58.32** entenderam mas se você não segue essa
+- **45:00.84** regra passar o seu dia inteiro
+- **45:02.84** trabalhando por algo que você acredita e
+- **45:04.80** vive de dentro do teu coração e da tua
+- **45:07.12** alma e você quer gritar isso pro mundo
+- **45:08.84** como a maior verdade que existe se não
+- **45:11.00** for assim não faz sentido nenhum
+- **45:13.40** cara se não for assim não fazo nenhum eu
+- **45:16.40** não consigo entender eu juro eu juro eu
+- **45:19.16** juro para vocês eu não consigo
+- **45:20.68** compreender uma pessoa que ela acorda
+- **45:22.28** todos os dias para
+- **45:24.00** trabalhar que ela vende um produto que
+- **45:26.36** ela bota era na câmera que ela constrói
+- **45:28.16** um
+- **45:29.28** negócio e que aquilo ali não ressoa
+- **45:32.16** completamente com a alma do sujeito o
+- **45:34.32** que que ele tá fazendo nesse mundo aí
+- **45:37.56** nasce síndrome do impostor medo de
+- **45:39.92** vender não consegue falar com a
+- **45:41.44** audiência não consegue chamar quatro
+- **45:44.00** pessoas por dia durante né 12 pessoas
+- **45:46.20** por dia durante quatro
+- **45:47.96** dias não consegue desenvolver conversas
+- **45:50.48** genuínas com cinco pessoas por dia não
+- **45:52.60** consegue identificar oportunidades se
+- **45:54.68** sabota de todas as formas possíveis
+- **45:57.04** porque você não tá no lugar certo cara
+- **45:59.36** você tá você tá Você tá no lugar errado
+- **46:01.12** entendeu Você tá no lugar
+- **46:04.76** errado percebo muito egoísmo em mim
+- **46:07.32** agora que bom que bom Sandra Que bom
+- **46:10.56** Sandra é
+- **46:11.52** que bom cara que bom que bom que
+- **46:14.60** você percebe egoísmo em você Isso é uma
+- **46:16.92** forma maravilhosa de você melhorar e
+- **46:19.16** entender que você tava querendo escalar
+- **46:21.88** teu negócio pelo motivo errado e aí você
+- **46:24.72** não vai escalar e mesmo que ganhe
+- **46:26.52** dinheiro nesse processo mesmo que escale
+- **46:28.60** você vai bater num platô o platô de
+- **46:32.24** faturamento para todo mundo que tá num
+- **46:34.52** platô de faturamento aí na Live tá o
+- **46:37.48** platô de faturamento ele só existe
+- **46:40.28** quando existe uma dissonância entre
+- **46:44.72** discurso
+- **46:50.64** Ok causa barra vocação e trabalho
+- **46:59.80** tá só vai dar problema quando existe uma
+- **47:02.96** dissonância entre as coisas só vai dar
+- **47:05.44** problema quando eu não falo o que eu
+- **47:09.16** vivo e não prego o que eu
+- **47:12.12** vivo só vai dar problema quando eu só
+- **47:15.08** veio uma quando eu só vejo uma
+- **47:17.88** finalidade no meu trabalho que é o
+- **47:19.40** dinheiro vai dar problema vai chegar vai
+- **47:22.36** chegar vai chegar num platô de
+- **47:24.20** faturamento
+- **47:30.52** tá esse platô de faturamento ele só
+- **47:33.72** acontece quando o único motivo de você
+- **47:37.24** tá crescendo é o dinheiro porque pode
+- **47:39.84** chegar no platô de 100.000 pode chegar
+- **47:41.80** no platô de 300.000 pode chegar no platô
+- **47:43.88** de 1 milhão por mês mas vai chegar num
+- **47:46.68** platô e além de chegar num platô vai
+- **47:49.96** perder o sentido cara assim ó eu vou
+- **47:52.00** falar uma verdade para vocês aqui que a
+- **47:54.32** minha a minha função nessas que eu faço
+- **47:57.56** diariamente também é também
+- **48:00.28** é apresentar para vocês um outro lado do
+- **48:04.08** digital e existe um outro lado do
+- **48:06.60** digital que é a maior parte das pessoas
+- **48:10.76** cara que são Big players do mercado
+- **48:12.84** muitos deles muitos muitos muitos muitos
+- **48:14.96** muit muitos muitos
+- **48:17.72** mesmo mesmo faturando muito alto tão em
+- **48:20.80** Profundas crises
+- **48:23.36** existenciais são Pessoas vazias são
+- **48:25.76** pessoas sem brilho do olho são pessoas
+- **48:27.56** sem entusiasmo são pessoas sem vontade
+- **48:29.80** de fazer nenhuma viciadas em
+- **48:35.08** droga viciadas em comprar viciadas até
+- **48:38.96** muitas vezes em
+- **48:42.04** trabalho porque não
+- **48:44.96** enxergam um sentido maior por trás do
+- **48:48.72** que elas fazem e normalmente essas não
+- **48:51.32** conseguem ser minhas clientes porque a
+- **48:53.16** liderança de
+- **48:55.08** movimento ela precisa que haja Um
+- **49:00.88** movimento não existe liderança de
+- **49:03.44** movimento sem haver um movimento uma
+- **49:05.48** causa pela qual
+- **49:08.08** lutar um discurso para levar pras
+- **49:10.88** pessoas um propósito a ser
+- **49:13.76** concluído os três princípios básicos do
+- **49:17.48** movimento são uma causa lembra isso uma
+- **49:22.20** luta e um
+- **49:24.80** legado uma causa pela pela qual lutar e
+- **49:27.60** um propósito para construir se não
+- **49:29.88** existe isso não dá para ser líder de
+- **49:32.20** movimento você vai ser vendedor de
+- **49:35.12** curso você vai ser vendedor de curso a
+- **49:38.36** liderança de movimento necessita que
+- **49:42.04** haja um motivo maior do que o
+- **49:46.00** dinheiro necessita
+- **49:48.56** necessita talvez essa seja a única
+- **49:52.28** regra Acabei de encontrar uma falha na
+- **49:55.36** minha metodologia que
+- **49:57.24** Legal acabei de encontrar uma falha na
+- **49:59.64** minha metodologia que legal que massa
+- **50:03.44** porque há pouco tempo atrás eu dizia o
+- **50:05.28** seguinte não criação de movimento
+- **50:07.72** funciona para qualquer nicho para
+- **50:09.04** qualquer pessoa que se comunique com com
+- **50:10.60** a
+- **50:12.56** audiência e até vai funcionar se não
+- **50:15.20** houver um motivo maior do que o dinheiro
+- **50:17.76** como narrativa né funciona como
+- **50:19.80** narrativa mas não dura muito tempo não
+- **50:22.72** dura muito tempo rápido a pessoa rápido
+- **50:25.16** A pessoa cansa aí de funcionar Então na
+- **50:28.80** verdade temos isso Davi para quem
+- **50:31.32** criação de movimento não funciona para
+- **50:33.28** quem liderança de movimento não funciona
+- **50:35.72** para quem não tem motivo nenhum pro
+- **50:37.64** trabalho Além do dinheiro para quem tá
+- **50:41.80** na da parte debaixo da pirâmide das três
+- **50:44.36** finalidades né lembra das três
+- **50:46.88** finalidades de um
+- **50:49.72** negócio não
+- **51:01.48** percebe se a única finalidade do negócio
+- **51:04.48** é a finalidade material tu vai parar no
+- **51:07.44** Ponto V tu vai parar no ponto porque tu
+- **51:09.28** é pobre Essa é a realidade realidade é
+- **51:11.76** que você não tem
+- **51:13.96** dinheiro Então de duas uma quem tem
+- **51:16.72** muito dinheiro quem tem muito dinheiro e
+- **51:19.24** a única finalidade e a única
+- **51:22.04** finalidade é o dinheiro essa pessoa
+- **51:24.52** entra em Crise existencial ela entra em
+- **51:27.16** depressão ela entra em Vícios ela entra
+- **51:29.36** em Pecado
+- **51:31.68** tá guarda isso se eu tenho muito
+- **51:34.80** dinheiro muito dinheiro e a única
+- **51:37.12** finalidade do meu trabalho é o dinheiro
+- **51:39.40** eu vou entrar em Crise
+- **51:43.24** existencial se eu tenho pouco dinheiro e
+- **51:46.92** a única finalidade do meu trabalho é o
+- **51:49.12** dinheiro é porque eu ainda sou pobre
+- **51:58.32** percebe as pessoas mais ricas que eu
+- **52:01.08** conheço as pessoas mais prósperas que eu
+- **52:03.16** conheço os maiores líderes que eu
+- **52:05.16** conheço os maiores influenciadores que
+- **52:07.36** eu conheço pessoas que
+- **52:10.04** realmente
+- **52:11.56** constroem impérios realmente arrastam
+- **52:15.44** Multidões realmente ajudam um monte de
+- **52:18.40** gente Realmente são líderes de movimento
+- **52:21.96** líder de movimento Guarda essa
+- **52:24.96** palavra sente o o sentido dela líder de
+- **52:28.48** movimento você é a pessoa à frente de
+- **52:31.68** uma causa pela qual lutar de uma tribo
+- **52:33.96** que precisa de um caminho de um
+- **52:36.88** significado de algo maior do que nós não
+- **52:40.96** existe liderança de movimento se você
+- **52:42.88** não acreditar em algo maior do que você
+- **52:44.88** não existe se você não tiver trabalhando
+- **52:47.40** por algo maior do que você mesmo não
+- **52:49.04** existe não existe não existe aí eu acho
+- **52:52.40** melhor você que tá nessa minha Live ir
+- **52:54.24** lá seguir guru de internet ir lá segir
+- **52:56.76** guru de de de funil porque você não é
+- **52:59.44** meu público Cara você não é meu
+- **53:01.64** público as pessoas que eu ajudo que eu
+- **53:04.16** quero ajudar são aquelas que V no
+- **53:06.56** trabalho uma fera de Constru algo maior
+- **53:09.96** do que
+- **53:10.80** nós são as pessoas que V no Ofício do
+- **53:13.68** dia a que V na venda do dia a dia que V
+- **53:16.72** adquirir mais clientes em construir
+- **53:18.12** negócio em criar time em construir
+- **53:20.92** Império um
+- **53:22.92** caminho para viver por algo maior do que
+- **53:25.64** nós
+- **53:29.84** beleza faz sentido ou não isso ressoa
+- **53:32.68** com você se não ressoa pode sair da Live
+- **53:34.88** se ressoa fica aqui que é poderoso e a
+- **53:37.52** gente faz Live todo
+- **53:39.28** dia já tem uma comunidade muito bem
+- **53:41.92** posicionada no topo da
+- **53:43.72** pirâmide tribo barra
+- **53:47.12** comunidade só que não sei como levar o
+- **53:50.04** rumo da conversa para venda Cara eu já
+- **53:52.40** te falei conversa com as pessoas faz
+- **53:55.16** essa técnica que eu falei
+- **53:57.12** Spin situação problema implicação
+- **54:00.64** necessidade de solução a pessoa vai
+- **54:02.60** perceber necessidade de solução que ela
+- **54:04.44** tem é só você oferecer para
+- **54:07.16** ela pesquisa sobre isso Spin selling
+- **54:10.60** Spin selling eu mostrei para vocês aqui
+- **54:12.16** na live Depois assiste a Live gravada aí
+- **54:14.00** que vai ter lá
+- **54:16.60** Spin
+- **54:23.20** Spin faz sentido ou não minha gente faz
+- **54:26.68** sentido ou não
+- **54:28.36** faz Amanhã meio-dia estamos aqui ao vivo
+- **54:32.72** novamente ó vamos fazer o seguinte manda
+- **54:34.72** aqui nos comentários manda aqui nos
+- **54:36.52** comentários sugestão de tema para amanhã
+- **54:39.00** vamos combinar o tema de amanhã vamos
+- **54:40.56** combinar o tema de amanhã eu acho que eu
+- **54:42.84** vou fazer isso eu sempre for combinar o
+- **54:44.56** tema do dia
+- **54:46.28** seguinte baseado no tema do dia de
+- **54:49.60** hoje E aí me deem sugestões aí de tema
+- **54:53.96** para amanhã qual é qual é faz pergunta
+- **54:56.84** vocês me respondem Qual é o maior
+- **54:59.96** gargalo do negócio de vocês hoje escreve
+- **55:03.00** os gargalos aí qual é o maior gargalo do
+- **55:05.76** negócio de vocês hoje ele tá a
+- **55:08.08** onde el tá a onde melhorar seu
+- **55:12.48** conteúdo legal Dá fazer uma live sobre
+- **55:15.68** conteúdo mandem aí meu conteúdo tá muito
+- **55:18.24** amplo Quero trazer mais clareza Vamos
+- **55:20.68** fazer uma live sobre conteúdo
+- **55:22.68** Amanhã vamos fazer uma live sobre
+- **55:24.96** conteúdo amanhã
+- **55:27.28** sobre conteúdo sobre atrair e engajar e
+- **55:30.20** gerar desejo nas pessoas certas fazer
+- **55:32.64** uma aulão maneiro mesmo sobre
+- **55:39.24** conteúdo vamos falar sobre conteúdo
+- **55:41.68** amanhã amanhã então quinta-feira nossa
+- **55:43.80** Live será sobre conteúdo sobre conteúdo
+- **55:47.16** sobre conteúdo de
+- **55:48.60** doutrinação beleza ou
+- **55:53.28** não Beleza ou não conteúdo que gera
+- **55:56.36** venda tá conteúdo que atrai as pessoas
+- **55:58.60** certas que gera tribo e que gera venda
+- **56:01.00** você quer três coisas você quer
+- **56:02.64** construir audiência você quer construir
+- **56:05.36** comunidade e você quer transformar essa
+- **56:07.20** comunidade em dinheiro e tem uma
+- **56:08.64** estrutura de conteúdo que chama conteúdo
+- **56:11.16** de doutrinação que te entrega essas três
+- **56:13.24** coisas então amanhã vamos falar disso ao
+- **56:16.04** vivo meio-dia Beleza amanhã mesmo bate
+- **56:19.00** horário mesmo bate canal aqui ao vivo no
+- **56:21.20** YouTube meio-dia falaremos então sobre
+- **56:24.32** conteúdo fechou beijo para vocês estamos
+- **56:27.84** junto até amanhã contem comigo tchau
+<!-- TRANSCRIPT-END -->

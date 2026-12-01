@@ -1,0 +1,953 @@
+{
+  "assigned_total": 46,
+  "assigned_ids": [
+    "njZnDsTq4U0",
+    "ZUyf68HOvRM",
+    "hkrs7bg9Y4c",
+    "GltTyJsDJkc",
+    "p8ZYMERY14E",
+    "9eEjJXQ6lqc",
+    "xcTbzrFOPOQ",
+    "i1YTDUNv2VQ",
+    "DpnDQXfl70k",
+    "K6BFZ1vIToo",
+    "XLhQnAzl3IQ",
+    "7fyk1W6gofE",
+    "ZRH5yW78b08",
+    "yMkryzaI7ME",
+    "oVYTIlvhAbY",
+    "hP2c2jLlrfs",
+    "cFvQa5EtF3I",
+    "WksKKhkVVzs",
+    "iRFF6qPcMZU",
+    "xOYU1VJd28M",
+    "7q5paVLFaIU",
+    "lXShs59pPsg",
+    "8bbkB6VNSRY",
+    "FR82diLOjik",
+    "ZeloxYXwhjA",
+    "NZMjCOERqXU",
+    "pZy6QFdorX8",
+    "83lNChMk4ZI",
+    "FVRXX4GNLbE",
+    "Wv7rRvhSg3s",
+    "O6wlFi3ToRA",
+    "ANpd9PmpbmM",
+    "W56O8HzZPAk",
+    "h-rlI_nw4tA",
+    "95lGk-qJlm4",
+    "23cxF7gD6Cc",
+    "J87HggD5ccs",
+    "Z-k9z-eqaOE",
+    "dAmtgAw5nhE",
+    "AOHNGTUOO0o",
+    "IFqk1RxRu3Y",
+    "VyFmDhBOrNo",
+    "LJwqwedDFKs",
+    "jlx0HFfMe1s",
+    "StaK788Md4E",
+    "798XEWmSyIE"
+  ],
+  "read_ids": [
+    "njZnDsTq4U0",
+    "ZUyf68HOvRM",
+    "hkrs7bg9Y4c",
+    "GltTyJsDJkc",
+    "p8ZYMERY14E",
+    "9eEjJXQ6lqc",
+    "xcTbzrFOPOQ",
+    "i1YTDUNv2VQ",
+    "DpnDQXfl70k",
+    "K6BFZ1vIToo",
+    "XLhQnAzl3IQ",
+    "7fyk1W6gofE",
+    "ZRH5yW78b08",
+    "yMkryzaI7ME",
+    "oVYTIlvhAbY",
+    "hP2c2jLlrfs",
+    "cFvQa5EtF3I",
+    "WksKKhkVVzs",
+    "iRFF6qPcMZU",
+    "xOYU1VJd28M",
+    "7q5paVLFaIU",
+    "lXShs59pPsg",
+    "8bbkB6VNSRY",
+    "FR82diLOjik",
+    "ZeloxYXwhjA",
+    "NZMjCOERqXU",
+    "pZy6QFdorX8",
+    "83lNChMk4ZI",
+    "FVRXX4GNLbE",
+    "Wv7rRvhSg3s",
+    "O6wlFi3ToRA",
+    "ANpd9PmpbmM",
+    "W56O8HzZPAk",
+    "h-rlI_nw4tA",
+    "95lGk-qJlm4",
+    "23cxF7gD6Cc",
+    "J87HggD5ccs",
+    "Z-k9z-eqaOE",
+    "dAmtgAw5nhE",
+    "AOHNGTUOO0o",
+    "IFqk1RxRu3Y",
+    "VyFmDhBOrNo",
+    "LJwqwedDFKs",
+    "jlx0HFfMe1s",
+    "StaK788Md4E",
+    "798XEWmSyIE"
+  ],
+  "pending_ids": [],
+  "videos": {
+    "njZnDsTq4U0": {
+      "status": "read_complete",
+      "title": "Value Creation: How To Make Your First $10k Online (6h+ Masterclass Course)",
+      "transcript_chars": 469210,
+      "segment_count": 9352,
+      "transcript_sha256": "e581e8496daa3c2ac6b9a4fa8d2d13496d58f6d92944bbf8bd5156153436563f",
+      "transcript_text_sha256": "3f7b0f320313e8d6312dba5bf029602a8bf7e4e1b6b48637082cf3c5e3b2419c",
+      "qna_ids": [
+        "YB-0001",
+        "YB-0002",
+        "YB-0003",
+        "YB-0004",
+        "YB-0005",
+        "YB-0006",
+        "YB-0007",
+        "YB-0008",
+        "YB-0009",
+        "YB-0010",
+        "YB-0011",
+        "YB-0012",
+        "YB-0013"
+      ],
+      "enrichment_targets": [
+        "YT-0008",
+        "YT-0013",
+        "YT-0019",
+        "YT-0023",
+        "YT-0024",
+        "YT-0026",
+        "YT-0007",
+        "YT-0054"
+      ],
+      "notes": "Transcrição integral lida em 30 blocos sequenciais de até 16 mil caracteres. Curso amplo sobre identidade, modelo de microeducação, conteúdo, oferta, planejamento e execução. Claims numéricos e autobiográficos são declarações do autor; o próprio relato do prejuízo no e-commerce apresenta dívida de US$115 mil e perda coletiva de cerca de US$30 mil sem esclarecer a relação entre os valores."
+    },
+    "ZUyf68HOvRM": {
+      "status": "read_complete",
+      "title": "9 Bottlenecks Of A Coaching Or Consulting Business (How To Fix Them)",
+      "transcript_chars": 142696,
+      "segment_count": 2864,
+      "transcript_sha256": "2848b2481aef6469572c7d00a6bc3722b9cc6a179bdf8c5820b1a172ad382301",
+      "transcript_text_sha256": "b40aef9e636afac2ec44c22b3acb5321e1f20de0a88b34f685246e1c20b5371c",
+      "qna_ids": [
+        "YB-0014",
+        "YB-0015",
+        "YB-0016",
+        "YB-0017"
+      ],
+      "enrichment_targets": [
+        "YB-0001",
+        "YB-0002",
+        "YB-0003",
+        "YB-0005",
+        "YT-0008",
+        "YT-0009",
+        "YT-0058",
+        "YT-0007"
+      ],
+      "notes": "Transcrição integral lida em blocos sequenciais de até 15 mil caracteres. Workshop percorre os nove gargalos de negócio, oferta, marca, conteúdo, captação, vendas e entrega. Relatos numéricos e de desempenho são declarações de Tom; o vídeo também relata adaptação de ideias e, em seguida, cópia literal de ganchos virais."
+    },
+    "hkrs7bg9Y4c": {
+      "status": "read_complete",
+      "title": "Breaking down a $60k/month coaching offer, so you can just copy it",
+      "transcript_chars": 133592,
+      "segment_count": 2637,
+      "transcript_sha256": "f81784d008be611555cca467fd15be7559a6203f3af86d06d39d83ea268acbe5",
+      "transcript_text_sha256": "455bfdd228577f92da5657cb4ff1c7070c690a5bd8c00a69a30949c22137526a",
+      "qna_ids": [
+        "YB-0018"
+      ],
+      "enrichment_targets": [
+        "YT-0001",
+        "YT-0010",
+        "YT-0016",
+        "YB-0005",
+        "YT-0053",
+        "YT-0006",
+        "YT-0012"
+      ],
+      "notes": "Transcrição integral lida em blocos sequenciais de até 15 mil caracteres. Entrevista de caso com Ben, videógrafo e coach, que relata mudanças de oferta, limites geográficos para evitar conflito entre clientes, conteúdo diário quase por 90 dias e leads inbound. Separadas as falas do convidado e do host; faturamento, retenção e alcance são relatos não verificados."
+    },
+    "GltTyJsDJkc": {
+      "status": "read_complete",
+      "title": "Breaking down a $36k/m coaching offer, so you can just copy it",
+      "transcript_chars": 121479,
+      "segment_count": 2354,
+      "transcript_sha256": "670c2434596127ce5099dacff575bc80c87127cae8b542ab9df8c38a531874dd",
+      "transcript_text_sha256": "93c95435572b81fc30153eb92bfe7d9f28c6b93777554367374257939acff92e",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0001",
+        "YT-0006",
+        "YT-0007",
+        "YT-0008",
+        "YT-0010",
+        "YT-0011",
+        "YT-0023",
+        "YT-0024",
+        "YT-0026",
+        "YT-0005",
+        "YT-0052",
+        "YT-0053"
+      ],
+      "notes": "Transcrição integral lida em 9 blocos sequenciais de 14.000 caracteres. Entrevista de caso com Angus, quiroprático e coach para profissionais associados que desejam abrir prática solo. Foram acrescentados enriquecimentos ao seed quando o assunto já estava coberto; 0 Q&As novos. Preço, meta de AUD 200 mil, métricas e planos são relatos ou propostas da conversa, sem verificação externa."
+    },
+    "p8ZYMERY14E": {
+      "status": "read_complete",
+      "title": "Breaking down a $97k/month coaching offer, so you can just copy it",
+      "transcript_chars": 95367,
+      "segment_count": 1880,
+      "transcript_sha256": "ec3fa0daecbac35d52409cc87e46aa59bb50f35aa39645306098a80178823ed6",
+      "transcript_text_sha256": "b6f9b5aa8bcf0457674f60b8dd19991c9b503d73acad8f91097c174df369f64e",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0001",
+        "YT-0015",
+        "YT-0016",
+        "YT-0017",
+        "YT-0028",
+        "YT-0037",
+        "YT-0005",
+        "YT-0008",
+        "YT-0009",
+        "YT-0053",
+        "YT-0053",
+        "YT-0054",
+        "YT-0055",
+        "YT-0027",
+        "YT-0058",
+        "YT-0024"
+      ],
+      "notes": "Transcrição integral lida em 7 blocos sequenciais de 14.000 caracteres. Entrevista de caso com Nick, coach de donos de salão e ex-operador de salões. Foram acrescentados enriquecimentos aos intents já cobertos no seed; nenhum Q&A novo. Valores, métricas, resultados e planos são declarações dos participantes e não foram verificados externamente."
+    },
+    "9eEjJXQ6lqc": {
+      "status": "read_complete",
+      "title": "8 Systems You Need To Build To Get Rich With Skool (sponsored by Hormozi)",
+      "transcript_chars": 88012,
+      "segment_count": 1677,
+      "transcript_sha256": "89586e9a2251806d310a964f4593b584c5d36049b8a4da55af9ed95d1d1447e0",
+      "transcript_text_sha256": "6a559c2ed40ba144b07d8d5b92b2d812d25a28d55b8f2e9204342785d443aa96",
+      "qna_ids": [
+        "YB-0019",
+        "YB-0020"
+      ],
+      "enrichment_targets": [
+        "YT-0013",
+        "YT-0023",
+        "YT-0009",
+        "YT-0058",
+        "YT-0052",
+        "YT-0016",
+        "YT-0056",
+        "YT-0017",
+        "YT-0008",
+        "YT-0011",
+        "YT-0010"
+      ],
+      "notes": "Transcrição integral lida em 7 blocos sequenciais de 14.000 caracteres. Vídeo apresenta oito sistemas para um negócio de creator/coaching: fome, crenças, entrega de valor, atração, aquisição, conversão, finanças e gratificação adiada. Foi criado um Q&A de síntese e um Q&A específico de caixa; temas que já tinham intent no seed receberam enriquecimentos. Alegações sobre resultados, métricas e práticas são autorrelatos de Tom."
+    },
+    "xcTbzrFOPOQ": {
+      "status": "read_complete",
+      "title": "How Chris Went From Plumber To $3m Online Business Owner In 2 Years",
+      "transcript_chars": 82797,
+      "segment_count": 1565,
+      "transcript_sha256": "ab9123c8aedd41e13f37dab1a4b4fd4e3a8b89215649584871abd1ead9188704",
+      "transcript_text_sha256": "fe1d22a7ef152877131344307527aea3f7621983308e64f40ef787fe732cf469",
+      "qna_ids": [
+        "YB-0021",
+        "YB-0022"
+      ],
+      "enrichment_targets": [
+        "YT-0006",
+        "YT-0052"
+      ],
+      "notes": "Transcrição integral lida em seis blocos sequenciais de aproximadamente 14 mil caracteres. Chris relata uma primeira fase de viagem com receita e sistemas insuficientes, divisão de responsabilidades entre três familiares na marca Amazon e recomendação de estadias mais longas para conciliar trabalho e viagem. Tom propõe uma aprendizagem gamificada e sequencial; ainda era plano. Valores e metas são declarações dos participantes."
+    },
+    "i1YTDUNv2VQ": {
+      "status": "read_complete",
+      "title": "How I Started My One-Person Business (9-5 to Full Time Creator)",
+      "transcript_chars": 67499,
+      "segment_count": 1296,
+      "transcript_sha256": "ef82db9095f687fb1de89995dc10349125f7ee4ac322927a5f2c5a4a4145577a",
+      "transcript_text_sha256": "31618390f4e6b9a789907f5bff8527576bd47b87cd44736031b1ddacb802712c",
+      "qna_ids": [
+        "YB-0023"
+      ],
+      "enrichment_targets": [
+        "YB-0010",
+        "YT-0005",
+        "YT-0007",
+        "YT-0006",
+        "YT-0015",
+        "YT-0016",
+        "YT-0017",
+        "YT-0053",
+        "YT-0058"
+      ],
+      "notes": "Transcrição integral lida em cinco blocos sequenciais de aproximadamente 14 mil caracteres. Tom descreve a passagem da agência de comunidades para uma empresa de educação, a coorte beta, a revisão do plano de equipe e da estratégia de canais, a oferta com níveis de acesso, a valorização de resultados antes da escala e lições sobre relação com clientes e prazo. Metas, resultados e cronologia são autorrelatos; há revisão da meta antiga de lista de e-mail."
+    },
+    "DpnDQXfl70k": {
+      "status": "read_complete",
+      "title": "Case Study: How Austin Went From 9-5 Grind To Full-Time 6-Figure Creator In 6 Months",
+      "transcript_chars": 63742,
+      "segment_count": 1199,
+      "transcript_sha256": "3f0c5e3bb42af3d37f4139596daf6de633f01de587899b5f447aa38978fcfd98",
+      "transcript_text_sha256": "8e5abd935b588ddf09982ba9c3a31b822ecc3c67452784d2e399a4a0190f9c1f",
+      "qna_ids": [
+        "YB-0024"
+      ],
+      "enrichment_targets": [
+        "YB-0001",
+        "YT-0004",
+        "YT-0015",
+        "YT-0050",
+        "YT-0056"
+      ],
+      "notes": "Transcrição integral lida em cinco blocos sequenciais de aproximadamente 14 mil caracteres. Austin relata a mudança de perseguir visualizações para vender serviço baseado em marketing de produto, um primeiro lançamento por participação na receita, o uso do estudo de caso para obter demanda e os cuidados que considerou ao deixar o emprego. Tom e Austin enfatizam prova de resultados antes de alavancar. Métricas, trajetória e condições são autorrelatadas."
+    },
+    "K6BFZ1vIToo": {
+      "status": "read_complete",
+      "title": "What Making $1m Taught Me About Life, Money and Freedom",
+      "transcript_chars": 58234,
+      "segment_count": 1143,
+      "transcript_sha256": "9d5933bb1601c3ea5d2fe34ebf4882882c62359bc52fc95d7fd315a21cf955f6",
+      "transcript_text_sha256": "3f7ef47a66bfc43add8b8643ab1bc73412502ee8aa795d3f741183deec5aef4d",
+      "qna_ids": [
+        "YB-0025"
+      ],
+      "enrichment_targets": [
+        "YB-0010",
+        "YB-0013",
+        "YB-0007",
+        "YT-0056",
+        "YT-0035"
+      ],
+      "notes": "Transcrição integral lida em cinco blocos sequenciais de aproximadamente 14 mil caracteres. Tom apresenta 20 lições pessoais sobre decisões, curiosidade, fé, método científico, leitura, foco, dinheiro, gratidão, relacionamentos, sono e identidade. Temas já presentes no seed foram registrados como enriquecimentos. Alegações de renda, datas e resultados são autorrelatos; heurísticas psicológicas e espirituais não são validadas no vídeo."
+    },
+    "23cxF7gD6Cc": {
+      "status": "read_complete",
+      "title": "Coaching Is Over, Here’s What Will Replace It",
+      "transcript_chars": 16977,
+      "segment_count": 331,
+      "transcript_sha256": "f6600ac0fbd4a3e3c213e949d863e0d9b4780c68f1f72a1e7eca1201646f66c3",
+      "transcript_text_sha256": "9ddf492fc025a10ea2afe27966e8e5547735d9c6abdde11ee739b5754febe281",
+      "qna_ids": [
+        "YB-0026"
+      ],
+      "enrichment_targets": [
+        "YT-0014",
+        "YT-0055",
+        "YT-0051"
+      ],
+      "notes": "Transcrição integral lida em dois blocos sequenciais. Tom relata um intensivo de dois dias e apresenta previsões sobre agentes autônomos, serviços como software, propriedade intelectual e educação personalizada em escala. Alega que a plataforma da Scale 20 já recomendava o próximo foco dos membros. Predições, demonstrações, métricas de mercado e resultados de clientes são declarações dos participantes, sem verificação independente."
+    },
+    "XLhQnAzl3IQ": {
+      "status": "read_complete",
+      "title": "How To Become A Value Creator In 2024 (FREE Notion Template)",
+      "transcript_chars": 55602,
+      "segment_count": 1084,
+      "transcript_sha256": "0eb72f4ec6a6a5f04560f4abdf6e07e4dd5a3cb3c7640d2d556dfc77cd040490",
+      "transcript_text_sha256": "5c617d2a459a41c32a3db700b5b6cad390920c25958336336febc1cd71f85fb7",
+      "qna_ids": [
+        "YB-0027"
+      ],
+      "enrichment_targets": [
+        "YT-0023",
+        "YT-0026",
+        "YB-0006",
+        "YB-0007",
+        "YT-0006",
+        "YB-0005",
+        "YT-0053",
+        "YT-0054"
+      ],
+      "notes": "Transcrição integral lida em blocos sequenciais de até 12 mil caracteres. O vídeo apresenta um template de Notion em três áreas (visão, planejamento e ação), ciclo trimestral, reviews, foco de canal e um fluxo de pesquisa/organização de conteúdo. Tom relata uso próprio e promove o template; as recomendações e resultados pessoais não são verificados externamente. O exemplo de networking tem uma inconsistência aritmética: 20 contatos por trimestre é primeiro associado a 60 por ano, depois corrigido para 80."
+    },
+    "7fyk1W6gofE": {
+      "status": "read_complete",
+      "title": "Skool: NEW High-Ticket Funnel For Coaches & Consultants",
+      "transcript_chars": 51051,
+      "segment_count": 980,
+      "transcript_sha256": "1f00d8b6e60c0b2d3e999b916d33eda4c062064dc99d4ba67a528952477aa3e1",
+      "transcript_text_sha256": "86e3058c5a44ff3e8b4c69934906fa98c7c35bf3068dd96b3ac5b9f5529d2aff",
+      "qna_ids": [
+        "YB-0028"
+      ],
+      "enrichment_targets": [
+        "YT-0004",
+        "YT-0013",
+        "YT-0010",
+        "YT-0057",
+        "YT-0005",
+        "YT-0011"
+      ],
+      "notes": "Transcrição integral lida em blocos sequenciais de até 8.500 caracteres. Tom descreve um flywheel de quatro sistemas, comunidade gratuita, ofertas BTC avulsas no Skool Classroom e conteúdo como mecanismo de confiança. A regra 7-11-4 é atribuída por ele a pesquisa do Google, mas nenhum relatório é identificado. Relatos de desempenho, preços e número de membros são falas comerciais/autobiográficas não verificadas; a contagem da comunidade aparece como 1.140 no início e depois como “1300 1130”, ambígua na transcrição."
+    },
+    "ZRH5yW78b08": {
+      "status": "read_complete",
+      "title": "The Correct Way To Grow An Online Education Business (Step-By-Step Blueprint)",
+      "transcript_chars": 48016,
+      "segment_count": 927,
+      "transcript_sha256": "01fb04c9187f3641390bf63f9cb115c75b7be589ff78b48c60362d54368c0933",
+      "transcript_text_sha256": "f6beb03ca8f77b0d7a777d5e907fc6016c6a75a3d2846073887122bd0186b435",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YB-0001",
+        "YT-0007",
+        "YT-0012",
+        "YT-0002",
+        "YT-0005",
+        "YT-0006",
+        "YT-0008",
+        "YT-0010",
+        "YT-0013",
+        "YT-0001"
+      ],
+      "notes": "Transcrição integral lida em blocos sequenciais de até 8 mil caracteres. O vídeo enumera dez componentes para um negócio de microeducação e descreve acesso por níveis, flywheel, diferenciação e marca. Embora atribua a si resultados de clientes e métricas, todos são relatos comerciais/autobiográficos sem verificação independente; não foi criada nova pergunta porque o modelo principal já está coberto por YB-0001 e perguntas do seed."
+    },
+    "yMkryzaI7ME": {
+      "status": "read_complete",
+      "title": "Barcelona Scale20™️ Mastermind + Hyrox",
+      "transcript_chars": 47287,
+      "segment_count": 991,
+      "transcript_sha256": "31d185792794ad026b78767620b307a555b84d277fe5bcea6669043539faa6f5",
+      "transcript_text_sha256": "0dfa24de23fe43cea58e53b52809753240448562dc26cce4510c423a5feafbf4",
+      "qna_ids": [
+        "YB-0029"
+      ],
+      "enrichment_targets": [
+        "YB-0005",
+        "YT-0025"
+      ],
+      "notes": "Transcrição integral de 47.287 caracteres e 991 segmentos lida em blocos sequenciais de até 20 mil caracteres. O vídeo registra um mastermind de dois dias com 12 clientes de longa duração, um bloco sobre decisões de negócio e a participação de alguns clientes em uma prova Hyrox. Inclui recomendações de conteúdo e de entrevista de prospects. Relatos de receita, audiência, resultado e metas são declarações de Tom; a data exata não consta no inventário."
+    },
+    "oVYTIlvhAbY": {
+      "status": "read_complete",
+      "title": "If I Wanted To Grow To 50k+ Followers FAST in 2026, I’d Do This",
+      "transcript_chars": 44836,
+      "segment_count": 860,
+      "transcript_sha256": "01f16f7a8ee4d542d203ece8f99948e65d75947cbedc6fb48db31138274fc3bf",
+      "transcript_text_sha256": "cbde35351966b0723cd71f611372585116934ad105ed16dcf76f948f5a84bb47",
+      "qna_ids": [
+        "YB-0030"
+      ],
+      "enrichment_targets": [
+        "YT-0013",
+        "YB-0005",
+        "YB-0010",
+        "YT-0006",
+        "YT-0053"
+      ],
+      "notes": "Transcrição integral de 44.836 caracteres e 860 segmentos lida em três blocos sequenciais de 15 mil caracteres. Tom apresenta um plano de conteúdo orgânico para 2026, seleção de plataforma, níveis de consciência, três funções de conteúdo, pesquisa de posts com maior engajamento, consistência de formato e prática de escrita. Inclui autorrelatos sobre audiência e clientes, com uma contagem de seguidores de Matisse que muda de cerca de 22 mil para 30 mil dentro do vídeo."
+    },
+    "hP2c2jLlrfs": {
+      "status": "read_complete",
+      "title": "Case Study: How Stephen Went From $0 to $30k/m In Just 6 Months (Online Coaching Business)",
+      "transcript_chars": 41254,
+      "segment_count": 775,
+      "transcript_sha256": "d8cbb86b896ff7d7a3b85b19d67e5810d5788518022a9bb01c8eb54cb1526a11",
+      "transcript_text_sha256": "6b0c7487cc7171afc0e5039ae402718ce2e8c1db63359e5d448cfd09ba23f73a",
+      "qna_ids": [
+        "YB-0031",
+        "YB-0032",
+        "YB-0033"
+      ],
+      "enrichment_targets": [],
+      "notes": "Transcrição integral de 41.254 caracteres lida em quatro blocos sequenciais. Stephen Choy relata que começou uma nova oferta de coaching aproveitando sua rede, testou uma hipótese ampla com os primeiros cinco clientes e percebeu públicos de dating e de transformação pessoal. Após publicar diariamente por cerca de três a quatro meses sem receita, passou a tratar conteúdo como jogo de longo prazo e a buscar uma cadência sustentável. Ele também descreve a intenção de passar de uma série de chamadas 1:1 para programa de grupo, comunidade e aulas estruturadas. Alegações de receita, número de conversas e resultados são autorrelatos do convidado e de Tom."
+    },
+    "cFvQa5EtF3I": {
+      "status": "read_complete",
+      "title": "Building A $1,000,000 Education Business In 29 Minutes",
+      "transcript_chars": 41329,
+      "segment_count": 781,
+      "transcript_sha256": "9a12a3115e7a60b2f7aa6a5e094a92c1e8965f007ffd2b6718a4d8d3fb072708",
+      "transcript_text_sha256": "1df7e5f2106794b3f8b7f927a0dc32e75e92f775f6012297453f76091bde9d61",
+      "qna_ids": [
+        "YB-0034"
+      ],
+      "enrichment_targets": [
+        "YT-0052",
+        "YB-0015",
+        "YT-0014"
+      ],
+      "notes": "Transcrição integral de 41.329 caracteres lida em quatro blocos sequenciais. Tom apresenta cinco pilares de desenho educacional: sequência, andaimes de apoio, ciclo de domínio, aprendizagem ativa e design motivacional. Mostra a ordem de habilidades e de sistemas de negócio; acesso progressivo condicionado a prova de implementação revisada manualmente; regra de 100 repetições e ciclo de feedback; IA com IP próprio para retorno; aprendizagem pela ação e envio de entregáveis antes da perfeição; e marcos, tokens, dashboards e prêmios para motivar. Alegações de resultados, eficiência e desempenho de clientes são relatos do apresentador."
+    },
+    "WksKKhkVVzs": {
+      "status": "read_complete",
+      "title": "5 Steps To Grow Your Coaching or Consulting Business Past $30k Per Month",
+      "transcript_chars": 37098,
+      "segment_count": 704,
+      "transcript_sha256": "d4b372b94ce991ad82ae084acc88965c7d89f37c817b21e72d8e5beefb6b5227",
+      "transcript_text_sha256": "ae583de0a6f1f4d7a7be2c3331608a4b352ac54447ba546204f251b51801faf6",
+      "qna_ids": [
+        "YB-0035"
+      ],
+      "enrichment_targets": [
+        "YT-0013",
+        "YB-0017",
+        "YB-0012",
+        "YT-0052"
+      ],
+      "notes": "Transcrição integral de 37.098 caracteres lida em quatro blocos sequenciais. Tom organiza a escala de coaching em cinco frentes: microeducação híbrida, flywheel de atração e autoridade, síntese de valor em ativos de venda, domínio de vendas e entrega escalável. Detalha um fluxo de sete passos em canais Meta, ativos longos, DMs e chamadas; estruturas ACA e CLOSER para vendas; e um roadmap personalizado com acompanhamento e múltiplas camadas de accountability. O vídeo promove o programa Creator Launch e inclui estatísticas, previsões e resultados de clientes não verificados."
+    },
+    "iRFF6qPcMZU": {
+      "status": "read_complete",
+      "title": "build an AI infrastructure in 2 days (with Claude Code)",
+      "transcript_chars": 38130,
+      "segment_count": 769,
+      "transcript_sha256": "f35aa8f7deabfc249cbf3f6a8251bf06879b6ff28c8eb9ef0b36fd4bfbc46ca8",
+      "transcript_text_sha256": "74fca65c7fcdee15e46dd6bfaeda8a7106315dcdf897964c366c59255c7ab1f0",
+      "qna_ids": [
+        "YB-0036",
+        "YB-0037"
+      ],
+      "enrichment_targets": [
+        "YT-0014",
+        "YT-0017",
+        "YT-0054"
+      ],
+      "notes": "Transcrição integral de 38.130 caracteres lida em quatro blocos sequenciais. Tom apresenta um AI OS e infraestrutura em quatro camadas: dados, contexto, acesso e construção; recomenda primeiro validar processos/IP, depois acelerar operações e criar ciclos de melhoria. Descreve três tipos de agentes: assistentes, consultores conectados a dados e desenvolvedores. Defende educação personalizada em escala por diferenças entre alunos, dashboards baseados em dados e pesquisa de conteúdo assistida. O vídeo promove um intensivo pago e contém projeções e resultados comerciais não verificados."
+    },
+    "xOYU1VJd28M": {
+      "status": "read_complete",
+      "title": "Case Study: How Ollie Made $81,974 In Just 7 Weeks",
+      "transcript_chars": 36820,
+      "segment_count": 710,
+      "transcript_sha256": "403821ebc1dec8b8a0a74525ff20319f5b532d6ae7f0e87dd10dd0f83bb06324",
+      "transcript_text_sha256": "1be5dfe72d4985b0e43c56ccaeac259f6f24f09811508a5beaf9fc052b6b7b9c",
+      "qna_ids": [
+        "YB-0038"
+      ],
+      "enrichment_targets": [
+        "YT-0056"
+      ],
+      "notes": "Transcrição integral de 36.820 caracteres lida em quatro blocos sequenciais. O cliente Ollie relata uma mudança de uma consultoria 1:1 com vários funcionários e coaches delegados, que o afastava da operação e tinha margens finas, para uma oferta com posicionamento mais claro. Ele descreve a tática de declarar oposição a metodologias, crenças e conselhos genéricos, não atacar pessoas; isso reativou conversas com leads já na pipeline e filtrou compatibilidade cultural. Também descreve um exercício de identidade e visão. As métricas de venda variam no próprio vídeo: Tom anuncia quase US$ 80 mil, enquanto Ollie menciona US$ 60 mil em cinco semanas; o título indica US$ 81.974. Relatos não verificados."
+    },
+    "7q5paVLFaIU": {
+      "status": "read_complete",
+      "title": "37yo entrepreneur building a simple $1m per year consulting business in London",
+      "transcript_chars": 36581,
+      "segment_count": 743,
+      "transcript_sha256": "6c24cc4bf9700acedf1ac08f3e2061238e520873be8c8fa5ee4380bef64abe85",
+      "transcript_text_sha256": "e16a707cddf61c1bd9072d3b70069752c867ba285cda751b3202dc690f800828",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YB-0001",
+        "YB-0023",
+        "YT-0054",
+        "YT-0014",
+        "YT-0037"
+      ],
+      "notes": "Transcrição integral de 36.581 caracteres lida em três blocos sequenciais; JSONL integral carregado para referências 1-based. Atualização pessoal em Londres: expertise de serviço antes de ensinar, composição da equipe, pesquisa de conteúdo com IA e portal de performance. Nenhuma nova pergunta: os assuntos ampliam intents existentes. Valores, resultados de clientes e economia prometida são autorrelatos. Há autocorreções de nove meses para quase um ano sem sales calls e de economia mensal para anual."
+    },
+    "lXShs59pPsg": {
+      "status": "read_complete",
+      "title": "rare example of using Claude Code to make $$$ and ACTUALLY help clients get results",
+      "transcript_chars": 34648,
+      "segment_count": 707,
+      "transcript_sha256": "39975a1a782147a8ef33b8b5959bea337569a822b8ecdb6540853301367cc83a",
+      "transcript_text_sha256": "6d3918df7dc4a5a33255e3b31af81ac7f4603a790a1a16f3cea43bf4c01f16e5",
+      "qna_ids": [
+        "YB-0039"
+      ],
+      "enrichment_targets": [
+        "YB-0036",
+        "YT-0052",
+        "YT-0054",
+        "YT-0037"
+      ],
+      "notes": "Transcrição integral de 34.648 caracteres lida em três blocos; JSONL integral carregado para referências 1-based. Demonstração relatada da plataforma Scale 20: camadas integradas, checklist por fases, métricas quantitativas, quiz qualitativo de diagnóstico, bots e pesquisa de outliers. Um Q&A novo sobre a auditoria combinada; os demais temas enriquecem intents existentes. A migração dos recursos do Skool estava em staging, não lançada. Receita, margens, ROAS e quantidade de dados são declarações do apresentador."
+    },
+    "8bbkB6VNSRY": {
+      "status": "read_complete",
+      "title": "The Fastest Way To $20k/m As A Coach or Consultant (NEW Micro-Education Model)",
+      "transcript_chars": 31938,
+      "segment_count": 608,
+      "transcript_sha256": "e95ff9be05ecbcbd0f7d24820889a22fb88c40c3dec3006955ae950a34054d67",
+      "transcript_text_sha256": "b0032fb0e0b52eea3b927f0e08986532adceb0fca3bb190382dd2ddad67acac7",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0024",
+        "YT-0002",
+        "YT-0013",
+        "YT-0007",
+        "YT-0015"
+      ],
+      "notes": "Transcrição integral de 31.938 caracteres lida em três blocos; JSONL carregado para referências 1-based. Vídeo comercial de apresentação do microeducation/flywheel e de uma versão inicial da Scale 20. Nenhum novo Q&A porque temas centrais já estão cobertos. Foram preservadas a elegibilidade mais ampla desta versão, os quatro componentes e o cronograma de oferta, sem tratá-los como condições atuais. Estatísticas de custo de vida, resultados e promessas não são verificadas."
+    },
+    "FR82diLOjik": {
+      "status": "read_complete",
+      "title": "How To Build Your Own Creator Business In 2024",
+      "transcript_chars": 29482,
+      "segment_count": 602,
+      "transcript_sha256": "ba4e432654368aeab05f65e184924cc94f61f23f4b6b15c1a98f1c8b8deb94bc",
+      "transcript_text_sha256": "80cebdf9aaac616eb0430aba6e4aa3d89e7e5a0bc709caea5286da54cfe35b3c",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0002",
+        "YT-0009",
+        "YB-0017",
+        "YT-0030",
+        "YB-0012"
+      ],
+      "notes": "Transcrição integral de 29.482 caracteres lida em três blocos; JSONL carregado para referências 1-based. Versão Creator Launch chamada follow funnel, com anúncios frios, nutrição, DMs, chamadas, onboarding e provas realimentando anúncios. Nenhuma nova pergunta porque os mecanismos ampliam intents existentes. Preservada a diferença entre esta versão com calls e anúncios para tráfego frio e as versões posteriores sem calls/retargeting. Benchmarks e margens são propostas/declarações de Tom, não dados validados."
+    },
+    "ZeloxYXwhjA": {
+      "status": "read_complete",
+      "title": "This Got Me 10,371 High Ticket Leads In 55 days (My Secret Automation)",
+      "transcript_chars": 27279,
+      "segment_count": 515,
+      "transcript_sha256": "f0c2747fd6f275c874bc2f6cf42a3c0a8be4ade16164b0b8f95cbf54523afb50",
+      "transcript_text_sha256": "9e42e996309194c63605d5cfb6ad05077686a694cbeebe0c5eebbfdb83af8cdf",
+      "qna_ids": [
+        "YB-0040"
+      ],
+      "enrichment_targets": [
+        "YT-0011",
+        "YT-0009",
+        "YB-0005"
+      ],
+      "notes": "Transcrição integral de 27.279 caracteres lida em dois blocos; JSONL integral carregado para referências. Um Q&A novo sobre authority jacking, mais três enriquecimentos. Não há tutorial de configuração ManyChat no vídeo: Tom diz que ficou para outro conteúdo. Alega 10 mil leads em janelas descritas como sete semanas ou dois meses; o título usa 55 dias. Métricas de alcance, ROI e resultados de clientes são autorrelatos sem atribuição causal verificada."
+    },
+    "NZMjCOERqXU": {
+      "status": "read_complete",
+      "title": "Ep 3 - BTS: Building A $1m Per Year Solo Consulting Biz | Wednesday",
+      "transcript_chars": 25906,
+      "segment_count": 513,
+      "transcript_sha256": "f1a1a724910f6e6906571a9c8d08181550fb677928c48019ce8f9e89f2d43640",
+      "transcript_text_sha256": "e81bb6b9fc0aa17b6980dfce140c2192d080dc67c94527dff04ca49d7d804aed",
+      "qna_ids": [
+        "YB-0041"
+      ],
+      "enrichment_targets": [
+        "YT-0056",
+        "YB-0006"
+      ],
+      "notes": "Transcrição integral de 25.906 caracteres lida em dois blocos; JSONL carregado integralmente para citações. Um Q&A novo sobre daily deep link clicks; dois enriquecimentos sobre práticas de identidade e revisão de métricas. O vídeo inclui leitura de Psycho-Cybernetics e promoção de outros dois livros, alegações de manifestação e resultados de clientes. Essas passagens ficam atribuídas a Tom/livros citados e não são tratadas como ciência demonstrada ou garantia de retorno."
+    },
+    "pZy6QFdorX8": {
+      "status": "read_complete",
+      "title": "Ep 1 - BTS: Building A $1m Per Year Solo Consulting Biz | Monday",
+      "transcript_chars": 25266,
+      "segment_count": 514,
+      "transcript_sha256": "500d06e985e7f02cfc157f2db2451f96f85e60e883a91bb10e6f9444c7c275ed",
+      "transcript_text_sha256": "7e3feb48add6f0d7479962277d546b94c03bdd672ce58b8d39dd94f41a61d656",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YB-0013",
+        "YT-0032",
+        "YB-0010",
+        "YT-0010"
+      ],
+      "notes": "Transcrição integral de 25.266 caracteres lida em dois blocos; JSONL integral carregado para referências. Vlog de segunda-feira, com agenda, foco de clientes, projeto de CRM/onboarding e teste de inscrições limitadas. Nenhum Q&A novo, quatro enriquecimentos em intents existentes. Planos de viagem, metas de impacto e faturamento são relatos; tempo de tela de quatro horas e quarenta e dois minutos não comprova duração total de trabalho."
+    },
+    "83lNChMk4ZI": {
+      "status": "read_complete",
+      "title": "Ep 2 - BTS: Building A $1m Per Year Solo Consulting Biz | Tuesday",
+      "transcript_chars": 24406,
+      "segment_count": 495,
+      "transcript_sha256": "6641db9617c0931ad120f1c97d5146ae5f06d7201746807c0a909ccd6a6ce7ac",
+      "transcript_text_sha256": "84b653cfd2d261e0e3e406db29217cb5589b1a7a095ae461cee1dc7539654476",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0033",
+        "YB-0034",
+        "YT-0007",
+        "YT-0030"
+      ],
+      "notes": "Transcrição integral de 24.406 caracteres lida em dois blocos; JSONL integral carregado. Vlog de terça-feira com história do primo e da torrefação, projeto de CRM/Airtable, formulários e limite de atenção no Slack. Quatro enriquecimentos, nenhum Q&A novo. As passagens sobre treino, livros e trajetória são experiências pessoais; não foram convertidas em prescrição de saúde, prova de retorno de mentalidade ou cronologia externamente validada."
+    },
+    "FVRXX4GNLbE": {
+      "status": "read_complete",
+      "title": "Change Your Life In 6 Months (The Success Equation)",
+      "transcript_chars": 22259,
+      "segment_count": 435,
+      "transcript_sha256": "c1547af130fc4ef485993071a1356de2b04fd54b42593663f08a96a6598f589c",
+      "transcript_text_sha256": "f91e78d38527902e86be062c46a2b7edbda1db2f8bbae1f2755887786be5ad01",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YB-0012",
+        "YB-0027",
+        "YT-0032"
+      ],
+      "notes": "Transcrição integral de 22.259 caracteres lida em dois blocos; JSONL integral carregado. Vídeo da equação de sucesso com clareza, sistemas, accountability e tempo. Três enriquecimentos, nenhum Q&A novo. Accountability pods e novos relatórios são propostas para o ano; resultados apresentados como rápidos são explicitamente chamados de casos excepcionais com trabalho prévio de cerca de um ano. A legenda contém valores possivelmente corrompidos, preservados apenas como incerteza, sem corrigir por adivinhação."
+    },
+    "Wv7rRvhSg3s": {
+      "status": "read_complete",
+      "title": "EXCLUSIVE Notes From Alex Hormozi's Private Skool Games One Day Event (1h Offer Masterclass)",
+      "transcript_chars": 21381,
+      "segment_count": 405,
+      "transcript_sha256": "33dbfa28c6051047e4219801082d1d25b51fcc92b9fdc9db4941933f5daa8a8f",
+      "transcript_text_sha256": "1e6ac2f255edb9605aec6eaf2f03f39c65784092d166e155fd636215498a9c3d",
+      "qna_ids": [
+        "YB-0042",
+        "YB-0043"
+      ],
+      "enrichment_targets": [
+        "YT-0052",
+        "YT-0010",
+        "YT-0025",
+        "YB-0003"
+      ],
+      "notes": "Transcrição integral de 21.381 caracteres lida em dois blocos; JSONL integral carregado. Tom sintetiza notas de uma aula de Alex Hormozi, não uma entrevista direta. Dois Q&As novos sobre estrutura de depoimentos e activation moment; quatro enriquecimentos. Separadas as ideias atribuídas a Hormozi dos testes e mudanças que Tom ainda planejava. Acesso ao evento, preços e regras da plataforma são históricos da fala, sem verificação atual."
+    },
+    "O6wlFi3ToRA": {
+      "status": "read_complete",
+      "title": "i hope this NEVER happens to you",
+      "transcript_chars": 21204,
+      "segment_count": 434,
+      "transcript_sha256": "40126a75ccbdc1ad278ff78a4de85e5a6cc2ab350d927e6b2c430308a942e08c",
+      "transcript_text_sha256": "3249a0961ab4195ad2ab924af2d35fb86f78a0a55263e2b3b65ffe4cb1a4b671",
+      "qna_ids": [
+        "YB-0044"
+      ],
+      "enrichment_targets": [
+        "YT-0056"
+      ],
+      "notes": "Transcrição integral de 21.204 caracteres lida em dois blocos; JSONL integral carregado. Um Q&A novo sobre motivação pessoal e um enriquecimento sobre lidar com frustração. Tom narra impedimento de embarque, família e presente à mãe. Regras de passaporte, atribuições à companhia aérea e generalizações sobre herdeiros são opiniões/relatos não verificados, sem conversão em orientação jurídica ou afirmação factual sobre terceiros."
+    },
+    "ANpd9PmpbmM": {
+      "status": "read_complete",
+      "title": "How To Learn Things So Fast It Feels Illegal",
+      "transcript_chars": 20133,
+      "segment_count": 377,
+      "transcript_sha256": "f33b4280ce448551b07a60d225dcc6a7f822f9f4abbd8e647448c093349f3e64",
+      "transcript_text_sha256": "196f64ad2e30e58f8c3f27cc7c17c5c375f685a3a3f3f20d835817a1359a942d",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YB-0034",
+        "YT-0014"
+      ],
+      "notes": "Transcrição integral de 20.133 caracteres lida em dois blocos; JSONL integral carregado. Reapresenta os mesmos cinco princípios já cobertos por YB-0034, portanto não gera novo Q&A. Dois enriquecimentos preservam bloqueio por prova de implementação, recompensas simbólicas e assistente de feedback. Receita e explicações de ciência cognitiva são alegações do apresentador, sem pesquisa identificada; a fala de filme inserida não foi atribuída a Tom."
+    },
+    "W56O8HzZPAk": {
+      "status": "read_complete",
+      "title": "I spent $15k on a mastermind in Dubai, I can't believe what happened",
+      "transcript_chars": 19657,
+      "segment_count": 413,
+      "transcript_sha256": "64fc455b52220389dc36bb02b8500a2bb76dda5f040ba3dfada042cbe946d6ce",
+      "transcript_text_sha256": "98861c4929ac779a67af238e2c21c93c781cfda64bd306bca20ff6997df93a71",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0044",
+        "YB-0011",
+        "YT-0056"
+      ],
+      "notes": "Transcrição integral de 19.657 caracteres lida em dois blocos; JSONL integral carregado. Reflexão sobre saída da agência, educação, fé e contato feito em mastermind. Três enriquecimentos, nenhum Q&A novo. O convite a Necker Island era uma viagem futura, não encontro já realizado. Valores de empréstimo alternam cifras/moedas e autocorreções; não foi inventada conciliação. Garantias de retorno de investimento são opinião promocional, sem validação."
+    },
+    "h-rlI_nw4tA": {
+      "status": "read_complete",
+      "title": "The Collapse Of Courses (& The Future Of Online Education)",
+      "transcript_chars": 18437,
+      "segment_count": 349,
+      "transcript_sha256": "a90b33a976feafdeb5542141e71d46942913e427724a6fc617b511a3c4f4d9a0",
+      "transcript_text_sha256": "a15a2559cd9e8da041c182ace97af15112215e3b009c2eb28a36126b7b2a5aa2",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0055",
+        "YT-0007",
+        "YB-0035",
+        "YT-0014"
+      ],
+      "notes": "Transcrição integral de 18.437 caracteres lida em dois blocos; JSONL integral carregado. Sete previsões sobre educação online: identidade, status/rede, comunidade, prova, experiências, personalização e estilo de vida. Quatro enriquecimentos, nenhum novo Q&A porque amplia perguntas existentes. Previsões de desaparecimento de cursos, estatísticas educacionais e resultados/valores de clientes são declarações de Tom sem verificação. Críticas a garantias de terceiros não identificados são alegações, não fatos auditados."
+    },
+    "95lGk-qJlm4": {
+      "status": "read_complete",
+      "title": "Five Secret Lessons From 8-Figure Educators (Ali Abdaal, Sabri Suby, Maria Wendt, Ryan Deiss)",
+      "transcript_chars": 17425,
+      "segment_count": 347,
+      "transcript_sha256": "2579c77e539ff7c84c5f3a19f6497cb0d3570c011f1478fc8f1b248f3e0b7e61",
+      "transcript_text_sha256": "8445e913d7a3dc59587d7e21517b461884f0ff65c3dc7bfcefed0992f43e6db0",
+      "qna_ids": [
+        "YB-0045"
+      ],
+      "enrichment_targets": [
+        "YT-0009",
+        "YT-0045",
+        "YB-0023",
+        "YT-0025"
+      ],
+      "notes": "Transcrição integral de 17.425 caracteres lida em dois blocos; JSONL integral carregado. Reflexões de Tom após evento, com ideias atribuídas a Sabri Suby, Maria Wendt, Ryan Deiss, Ali Abdaal e Taki Moore. Um Q&A novo sobre character diamond e quatro enriquecimentos. São relatos indiretos, não falas dos convidados identificadas por diarização. A regra de câmeras/microfones atribuída a Maria é explicitamente informação de segunda mão; não foi tratada como fato confirmado."
+    },
+    "J87HggD5ccs": {
+      "status": "read_complete",
+      "title": "How To Close More High-Ticket Clients This Summer (Full Script)",
+      "transcript_chars": 15957,
+      "segment_count": 298,
+      "transcript_sha256": "24eed5140d5a5e63cf54345211fed1532045bbac7569f83f273da4bb15be0479",
+      "transcript_text_sha256": "9faed2b7b032b66d2478b9d6d2282f4404bbcbb5725769557cf60946d63bfc43",
+      "qna_ids": [
+        "YB-0046"
+      ],
+      "enrichment_targets": [
+        "YB-0016"
+      ],
+      "notes": "Transcrição integral de 15.957 caracteres lida em dois blocos; JSONL integral carregado. Um Q&A novo sobre objeção de falta de tempo e um enriquecimento de crenças de compra. Alegações de sazonalidade, atraso de marketing e taxa futura de fechamento não são dados verificados. A atribuição histórica a Albert Ellis/CBT é fala de Tom sem fonte consultada; a abertura contém voz citada ou montagem sem atribuição segura, não usada como prova da biografia de Tom."
+    },
+    "Z-k9z-eqaOE": {
+      "status": "read_complete",
+      "title": "Top 8 Books To Start Your One-Person Business",
+      "transcript_chars": 15329,
+      "segment_count": 296,
+      "transcript_sha256": "dd23a52abb613bf7d02eb9e33cd48fb84fd4855154a5b3b634fc44a2cb61655a",
+      "transcript_text_sha256": "0a6fd17ade411e658d1d5ec450d96366189f1dd67157137dd478eb55fa52b903",
+      "qna_ids": [
+        "YB-0047"
+      ],
+      "enrichment_targets": [
+        "YB-0007"
+      ],
+      "notes": "Transcrição integral de 15.329 caracteres lida em dois blocos; JSONL integral carregado. Um Q&A novo sobre a sequência de leituras narrada e um enriquecimento sobre reescrita diária de metas. O título anuncia oito livros, a fala final diz nove e há agrupamento de dois títulos equivalentes mais um caderno; não foi imposta contagem conciliada. O título do livro de funis de Russell Brunson está corrompido na legenda. A introdução faz referência humorística/clipe a Tai Lopez, sem prova de amizade pessoal."
+    },
+    "dAmtgAw5nhE": {
+      "status": "read_complete",
+      "title": "chilled recovery weekend in the Austrian Alps",
+      "transcript_chars": 15294,
+      "segment_count": 310,
+      "transcript_sha256": "6ba9a29afa747af127068ae5aa960645d3e86a37f5d0954ccc0ecd56390e3f25",
+      "transcript_text_sha256": "55d534b7ace498129e7a8153282fe504dd3ab72a789f6e3f2266fa00b78281a1",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0046",
+        "YT-0021"
+      ],
+      "notes": "Transcrição integral de 15.294 caracteres lida em dois blocos; JSONL integral carregado. Vlog pessoal nos Alpes sobre recuperação, aprendizagem com pares mais avançados e flexibilidade da agenda. Dois enriquecimentos, nenhum Q&A novo. Conteúdo sobre tratamentos da companheira e experiência pessoal com intervenção médica não foi convertido em orientação clínica. Nomes geográficos e do programa não foram completados por suposição; o retorno a emprego corporativo é explicitamente um sonho, não fato biográfico."
+    },
+    "AOHNGTUOO0o": {
+      "status": "read_complete",
+      "title": "Is Alex Hormozi lying about Skool?",
+      "transcript_chars": 13945,
+      "segment_count": 261,
+      "transcript_sha256": "ab733fe145f2317e4b6996c23e537d04e8baefa03c1ca252d07bc97e5b7cb31b",
+      "transcript_text_sha256": "fcbb5542526def38836cfd84b6b8b578d53c9c9d9d25b5a841075f07e16842b1",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YB-0010",
+        "YT-0006",
+        "YT-0004"
+      ],
+      "notes": "Transcrição integral de 13.945 caracteres lida em dois blocos; JSONL integral carregado. Blueprint proposto no início de 2024 para usar Skool, metas, canais e curso gratuito. Três enriquecimentos, nenhum Q&A novo. Tom diz explicitamente não saber se a aposta funcionaria e não confirma que Skool seja o modelo mais fácil. Abertura contém clipe/voz citada, não atribuído como fala autobiográfica de Tom. Incentivos, afiliação e números são condições e relatos históricos."
+    },
+    "IFqk1RxRu3Y": {
+      "status": "read_complete",
+      "title": "How To Get Paid To Get New High-Ticket Clients (With ZERO Extra Work)",
+      "transcript_chars": 13741,
+      "segment_count": 287,
+      "transcript_sha256": "100977a03f8ba43df40b4f3aa5b8688a23abec81411720c7d5e76cff957405dd",
+      "transcript_text_sha256": "07fa439a8a65b9216a6b8a21328569e99bc446d26e8b37ea6f78d1a7604063cb",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0005",
+        "YT-0003"
+      ],
+      "notes": "Transcrição integral de 13.741 caracteres lida por inteiro em uma leitura; JSONL integral carregado. Explica behind the curtains micro offers, já cobertas pelo seed, portanto nenhum Q&A novo. Dois enriquecimentos com reaproveitamento do workshop como produto e tipos de convites diários. Oito de dez clientes anteriores eram compradores é proporção retrospectiva dos clientes relatados, não taxa de conversão de compradores para high-ticket. CTA até 14 de agosto de 2024 é histórico."
+    },
+    "VyFmDhBOrNo": {
+      "status": "read_complete",
+      "title": "How Tiny Channels Can Make $1M+ From YouTube",
+      "transcript_chars": 12804,
+      "segment_count": 250,
+      "transcript_sha256": "727cc1f94c23a24b3f09d4b6223eab49511f7be71b9988ec2b38775666fbed5d",
+      "transcript_text_sha256": "60552bd8910b35cd9050f6c305590e3c608eda9f76f45eb4fb40f45681cf1a90",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0053",
+        "YB-0035"
+      ],
+      "notes": "Transcrição integral de 12.804 caracteres lida por inteiro; JSONL integral carregado. Dois enriquecimentos sobre produção de aulas longas com baixa fricção e reciprocidade/mudança de crenças. Nenhum novo Q&A porque formatos e ativos de venda já têm intents. Os números do experimento são alcance e consumo, sem receita atribuída a essas aulas; o título não comprova faturamento de um milhão. Resultados de Evan e análises internas são autorrelatos do apresentador."
+    },
+    "LJwqwedDFKs": {
+      "status": "read_complete",
+      "title": "I never thought this would happen",
+      "transcript_chars": 11259,
+      "segment_count": 239,
+      "transcript_sha256": "ca85e3e37ef5f9cc04fb7c921ebc18ba68de49fe35c6fea743a5d301f92a628b",
+      "transcript_text_sha256": "487ebe789dfca98c74169eaa1412c58773addf218be04f8bbabc2dd153ae81d2",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0030",
+        "YB-0025",
+        "YT-0003"
+      ],
+      "notes": "Transcrição integral de 11.259 caracteres lida por inteiro; JSONL integral carregado. Três enriquecimentos sobre notificação de entrada, entrevistas para criar relações e compra em prazo longo; nenhum Q&A novo. Contratação por Ross/Toby, resultados e renda são relatos de Tom, sem confirmação dos citados. A saída da agência é situada aqui em maio de 2023 e em outros vídeos em junho/julho; cronologia não foi forçada a coincidir."
+    },
+    "jlx0HFfMe1s": {
+      "status": "read_complete",
+      "title": "the next adventure",
+      "transcript_chars": 10631,
+      "segment_count": 219,
+      "transcript_sha256": "095fa878d18e0365b20e2164b614375203b6d9c6c8232527a736858d63dcdd2c",
+      "transcript_text_sha256": "d204f3ec3b80efa394b51a976a9e2f7e46d774fccd97779550d095f420a7663c",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YB-0012",
+        "YT-0016",
+        "YB-0010"
+      ],
+      "notes": "Transcrição integral de 10.631 caracteres lida por inteiro; JSONL integral carregado. Mensagem aos clientes sobre longo prazo, evolução do programa e intenção de relação duradoura. Três enriquecimentos, nenhum novo Q&A. Previsão de doze entradas, viagens futuras e programa perfeito são intenções/estimativas. Dificuldades financeiras/emocionais e efeitos de positividade são autorrelatos, sem diagnóstico clínico ou garantia causal."
+    },
+    "StaK788Md4E": {
+      "status": "read_complete",
+      "title": "Feeling overwhelmed? Good.",
+      "transcript_chars": 9347,
+      "segment_count": 211,
+      "transcript_sha256": "706c6b60e162f42193776f9f0addacca5e3bd81c6f57319dab4e305a2c3b0d41",
+      "transcript_text_sha256": "0bbd19fb1379e797b4d5f9c7553b6ef8d47593f07768464022afd5ecd10324fa",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0056"
+      ],
+      "notes": "Transcrição integral de 9.347 caracteres lida por inteiro; JSONL integral carregado. Um enriquecimento de mentalidade, nenhum novo Q&A. Reenquadra overwhelm como parte de aprender e volta à história de colegas na faculdade. As explicações evolutivas, a regra de que ansiedade indica direção correta e o conselho de procurar desconforto são opiniões/generalizações sem validação clínica. Preservada a tensão com vídeos posteriores que buscam reduzir overwhelm pelo desenho educacional."
+    },
+    "798XEWmSyIE": {
+      "status": "read_complete",
+      "title": "it's over",
+      "transcript_chars": 8466,
+      "segment_count": 187,
+      "transcript_sha256": "c7c86733b174c865310d551bfe39e5fe32fc00be5eb52ea6d5c6afe9a9934d84",
+      "transcript_text_sha256": "391d394ffe44647868268add204ddf8f71e4ed1f207c43c06ea6c0901426d761",
+      "qna_ids": [],
+      "enrichment_targets": [
+        "YT-0056",
+        "YT-0019"
+      ],
+      "notes": "Transcrição integral de 8.466 caracteres lida por inteiro; JSONL integral carregado. Dois enriquecimentos sobre mudança de linguagem/hábitos e escolha de um modelo compatível com estilo de vida, nenhum Q&A novo. Declarações de renda, previsão de doze clientes e efeitos dos hábitos são autorrelatos, não causalidade comprovada. A menção a enrollment call é mantida como versão da fala e não apagada por declarações de ausência de sales calls em outros vídeos. Viagens ainda eram planos."
+    }
+  },
+  "counts": {
+    "qna_new": 47,
+    "enrichments": 201,
+    "rejections": 0
+  },
+  "updated_at": "2026-11-07T12:58:41.429872+00:00",
+  "completed_at": "2026-11-07T12:58:41.429872+00:00",
+  "status": "read_complete_mechanical_audit_passed",
+  "semantic_acceptance": false,
+  "mechanical_audit": {
+    "path": "source-audit-final.json",
+    "findings": 0,
+    "references": 402,
+    "supporting_segments_checked": 18297,
+    "source_files_checked": 92,
+    "transcript_characters": 2283803,
+    "transcript_segments": 44894,
+    "historical_time_bound_corrections": 41,
+    "historical_enrichment_metadata_completed": 24
+  },
+  "semantic_review": {
+    "status": "pending_global_deduplication",
+    "candidates_path": "semantic-merge-candidates.json",
+    "preserve_ids": true,
+    "note": "Os 47 Q&As sao registros produzidos no pool; aceitacao e contagem unica global dependem da revisao do coordenador. Enriquecimentos nao sao novos Q&As."
+  }
+}

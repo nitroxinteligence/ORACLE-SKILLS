@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-e066af538000e27bd6a5
+name: planejamento-de-entrega-e-marcos
 description: "Converter promessa contratada em entregáveis, marcos binários, capacidade e riscos. Use em Entrega / Projetos."
 metadata:
   departamento: entrega
   especialista: ricardo-vargas
   skill-id: ENT-PRJ-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # planejamento-de-entrega-e-marcos
 
 ## Especialista e contexto

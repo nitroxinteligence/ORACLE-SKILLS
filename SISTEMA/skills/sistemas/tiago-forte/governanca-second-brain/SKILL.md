@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-fb7671f577a085e0a0e5
+name: governanca-second-brain
 description: "Definir taxonomia, proveniência, lifecycle, roteamento e saúde do vault/skills. Use em Sistemas / Tecnologia."
 metadata:
   departamento: sistemas
   especialista: tiago-forte
   skill-id: SIS-TEC-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # governanca-second-brain
 
 ## Especialista e contexto

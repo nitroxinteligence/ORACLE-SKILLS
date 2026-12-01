@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-da06c7a4bae22715098b
+name: agentic-customer-success
 description: "Orquestrar ciclo de CS, handoffs e artefatos. Use em Entrega / Sucesso do cliente."
 metadata:
   departamento: entrega
   especialista: lincoln-murphy
   skill-id: ENT-CS-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # agentic-customer-success
 
 ## Especialista e contexto

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Research Add Fields"
+  short_description: "Add field definitions to existing research outline."

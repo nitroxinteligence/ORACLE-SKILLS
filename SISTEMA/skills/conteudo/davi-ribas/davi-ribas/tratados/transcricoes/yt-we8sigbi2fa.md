@@ -1,0 +1,1325 @@
+---
+id: "dr-tratados-transcricoes-yt-we8sigbi2fa"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/we8SIgbI2fA.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=we8SIgbI2fA"
+source_path: "brutos/davi/youtube_native/we8SIgbI2fA.json"
+captured_at: "2026-10-21T18:59:33-03:00"
+sha256: "72be923e1a12d626ce84cd9031937b1cb28b9639e4b404cb85b84df8959557bc"
+trust_status: "unreviewed"
+source_id: "yt:we8SIgbI2fA"
+source_date: "2024-09-09"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3442
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #2: Os 4 níveis de Comunicação
+
+Fonte: [Hora Idealista #2: Os 4 níveis de Comunicação](https://www.youtube.com/watch?v=we8SIgbI2fA). Publicação: 2024-09-09. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/we8SIgbI2fA.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/identidade-e-pertencimento|Identidade e pertencimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/estudos-de-caso|Estudos de caso]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:02.56** estamos ao vivo como é que eu sei se
+- **00:05.64** estamos ao
+- **00:09.32** vivo E aí minha
+- **00:12.08** gente
+- **00:15.40** beleza mais uma live obviamente ao vivo
+- **00:18.60** mais uma live obviamente diária vou
+- **00:20.32** ligar aqui no Instagram digita
+- **00:27.40** YouTube para assistir com
+- **00:34.32** som aí vai ficar sem som no
+- **00:38.80** Instagram beleza aí vocês V pro YouTube
+- **00:41.64** e vocês aqui do YouTube como é que
+- **00:44.24** estamos minha gente uma ótima
+- **00:45.68** segunda-feira para vocês podem falar
+- **00:48.24** comigo aí através dos comentários E
+- **00:52.48** aí boa tarde para todo mundo aulinha
+- **00:55.88** hoje sobre os quatro níveis da
+- **00:57.48** comunicação isso aqui talvez seja o
+- **01:00.12** conteúdo de longe disparado mais
+- **01:02.32** importante da metodologia tá que é o
+- **01:04.96** Ponto Central é o eixo central
+- **01:06.72** entendendo esse eixo central você
+- **01:08.32** entende muita coisa e você entende hoje
+- **01:10.84** o principal motivo pelo qual o seu
+- **01:12.80** negócio Ele ainda tá numa trava de
+- **01:14.56** escala tá essa Live É principalmente
+- **01:16.72** para você que encontrou uma trava de
+- **01:19.04** escala encontrou um platô de escala Por
+- **01:21.36** mais que você tenha um bom produto mas
+- **01:22.96** você tem um bom serviço por mais você
+- **01:24.68** Ten o que dizer pras pessoas em algum
+- **01:27.12** nível essa comunicação ela ainda não é
+- **01:29.92** escalável tá bom em algum nível essa
+- **01:34.08** comunicação ainda não é escalável eu vou
+- **01:35.92** mostrar para vocês os quatro níveis da
+- **01:37.96** comunicação que foi uma tese que eu
+- **01:39.40** desenvolvi que foi pro meu livro
+- **01:41.32** marketing ideológico e que se tornou as
+- **01:43.80** principais teses da publicidade digital
+- **01:47.20** moderna minha gente a galera tá vindo
+- **01:48.88** atrás disso saiu como capa de revista tô
+- **01:51.48** palestrando em diversos eventos sobre
+- **01:53.44** essa tese da pirâmide que literalmente
+- **01:55.84** explica
+- **01:57.36** matematicamente o por O seu negó ne não
+- **02:00.64** consegue escalar vocês não são muito
+- **02:02.68** inteligentes né minha gente Pessoal Cadê
+- **02:04.76** o som e tá escrito na Live digite
+- **02:07.48** YouTube para assistir com som é porque
+- **02:10.00** não é para você ficar no Instagram é
+- **02:11.32** para você vir pro YouTube Vem pro
+- **02:13.44** YouTube E aí gente beleza Quem tá aí
+- **02:17.20** quem já chegou escreve assim ó tô aqui
+- **02:19.52** eu não consigo ver quantas pessoas tem
+- **02:21.24** ao vivo Então eu só consigo ver aqui
+- **02:22.88** através do OBS quando vocês me mandam
+- **02:27.36** mensagem então escreve assim ó tô aqui
+- **02:30.72** pra gente já começar essa aula
+- **02:33.64** maravilhosa que que vocês T que entender
+- **02:35.60** gente que olhando pro principal motivo
+- **02:39.04** pelo qual a maior parte dos experts não
+- **02:41.60** tem resultado do mercado digital então
+- **02:43.36** pera aí eu tô falando o seguinte ó Hoje
+- **02:45.52** eu vou mostrar para vocês o principal
+- **02:48.16** motivo pelo qual os experts não t
+- **02:51.24** resultado no digital não é o motivo pelo
+- **02:53.68** qual eles têm resultado não é o motivo
+- **02:55.52** pelo qual eles crescem é o motivo pelo
+- **02:57.44** qual eles param de crescer entender isso
+- **02:59.68** aqui aqui é entender o motivo pelo qual
+- **03:01.40** eles param de crescer eu quero que você
+- **03:03.64** entenda que o principal a principal
+- **03:05.92** coisa que você precisa para fazer o seu
+- **03:08.80** cliente ir do ponto a ao ponto b e
+- **03:10.48** comprar de você é a comunicação quero
+- **03:13.00** que você imagine que funis de vendas né
+- **03:16.40** funis de
+- **03:18.04** vendas e
+- **03:20.84** campanhas funis de vendas e campanhas
+- **03:24.60** são no final das contas como se fossem
+- **03:26.72** uma ponte beleza são como fosse uma
+- **03:30.28** ponte e o que que eu preciso eu preciso
+- **03:32.52** que o meu cliente Esse sujeitinho aqui
+- **03:37.20** ele atravesse essa ponte quando ele
+- **03:41.04** atravessa essa ponte ele o quê ele
+- **03:43.12** compra Beleza então o processo todo de
+- **03:46.04** marketing é o processo da geração do
+- **03:48.84** desejo desse sujeito seu Jeremias meu
+- **03:51.96** cliente atravessar a ponte de
+- **03:54.52** consciência e no final decidi comprar o
+- **03:57.48** meu produto tá Por que que eu tô dizendo
+- **04:00.08** isso para vocês porque muitas vezes
+- **04:02.28** vocês acham que o que faz ele atravessar
+- **04:04.28** a ponte é o funil o que faz ele
+- **04:06.20** atravessar a ponte é a campanha mas o
+- **04:08.40** funil ou a campanha que você vai tá
+- **04:10.92** usando nada mais é nada mais é do que
+- **04:15.20** simplesmente a ponte em si só que existe
+- **04:18.80** uma coisa chamada motivo que é o motivo
+- **04:22.16** pelo qual esse sujeito é o motivo pelo
+- **04:24.96** qual esse seu Jeremias ele atravessa a
+- **04:27.48** ponte beleza e é s sobre isso
+- **04:30.12** principalmente que a gente vai falar
+- **04:31.20** aqui sobre esse motivo o nome desse
+- **04:33.56** motivo é
+- **04:35.56** comunicação então é a comunicação
+- **04:38.08** Correta que faz as pessoas atravessarem
+- **04:41.08** a ponte é a comunicação Correta que leva
+- **04:43.28** o seu cliente de um lado ao outro da
+- **04:44.88** ponte e faz ele de fato no final comprar
+- **04:47.32** de você tendo isso entendido né Tendo
+- **04:50.76** isso entendido a gente entende o
+- **04:52.08** seguinte todos os negócios do mercado
+- **04:55.12** todos os negócios é que eu cheguei mais
+- **04:56.56** perto do microfone melhorou o som ó ó
+- **04:58.76** quer ver o sacan vocês é fazer assim
+- **05:02.52** ó quem tiver de fone fica puto comigo
+- **05:05.76** nessa H é que tem um microfonezinho
+- **05:07.80** bonitinho aqui ó microfonezinho de
+- **05:10.44** Podcast hoje nós vamos dar uma aula de
+- **05:13.60** comunicação para
+- **05:15.76** vocês então vamos lá imagina o seguinte
+- **05:18.76** gente quando eu falo sobre quando eu
+- **05:21.16** falo sobre comunicação quando eu falo
+- **05:24.04** sobre comunicação eu tô falando sobre o
+- **05:26.16** seguinte tá eu tô falando sobre tudo
+- **05:28.40** aquilo que comunica então eu tô falando
+- **05:31.12** sobre vídeos eu tô falando sobre lives
+- **05:34.76** eu tô falando sobre
+- **05:37.64** conteúdos eu tô falando sobre
+- **05:41.04** cpis campanhas e por aí vai tá E por aí
+- **05:45.40** vai E por aí vai
+- **05:48.44** beleza falando de tudo que comunica de
+- **05:51.92** imagem de
+- **05:53.96** texto tudo aquilo que comunica
+- **05:56.60** obviamente obviamente é comunicação tá
+- **06:00.56** tudo aquilo que comunica obviamente é
+- **06:02.48** comunicação é coisa que eu não preciso
+- **06:03.88** falar né tudo tudo que eu preciso fazer
+- **06:07.12** é comunicação tudo que eu preciso
+- **06:09.08** comunicar é comunicação
+- **06:11.36** correto só que existem quatro níveis de
+- **06:14.72** discurso quatro níveis de sofisticação
+- **06:17.12** do discurso que a sua comunicação pode
+- **06:19.08** ter eu quero que vocês Imaginem comigo
+- **06:21.68** uma pirâmide uma pirâmide Ok onde Dentro
+- **06:26.48** dessa pirâmide quanto mais para cima
+- **06:28.48** dela você tá
+- **06:30.16** quanto mais para cima dessa pirâmide
+- **06:31.88** você se encontra seu negócio se comunica
+- **06:35.32** maior o nível de três coisas
+- **06:38.60** principais
+- **06:43.88** diferenciação
+- **06:47.52** autoridade e
+- **06:50.64** conversão quando eu quero dominar
+- **06:53.00** mercado quando eu quero produzir
+- **06:54.52** conteúdo para ser visto como líder
+- **06:56.00** quando eu quero transformar seguidores
+- **06:57.52** em clientes o que eu preciso fazer é
+- **07:00.64** isso aqui o que eu preciso fazer é isso
+- **07:03.40** aqui é gerar diferenciação é gerar
+- **07:06.20** autoridade e é gerar conversão é fazer
+- **07:08.80** as pessoas me escolherem dentre os
+- **07:10.52** iguais é fazer as pessoas olharem para
+- **07:13.32** mim me verem como autoridade me verem
+- **07:15.00** como líder de fato e eu preciso gerar
+- **07:17.88** conversão fazer as pessoas seguirem o
+- **07:20.16** meu CTA quanto mais para cima dessa
+- **07:22.48** pirâmide eu tô quanto mais para cima
+- **07:24.68** dessa pirâmide eu tô mais diferenciado
+- **07:26.80** com mais autoridade e com mais conversão
+- **07:28.72** eu tô correto
+- **07:30.12** entendendo isso entendendo isso a gente
+- **07:32.16** entende o seguinte ó tem a
+- **07:34.80** pirâmide e essa pirâmide ela tem quatro
+- **07:37.48** níveis de sofisticação o primeiro nível
+- **07:41.00** o primeiro nível chama-se empresa ou
+- **07:46.08** produto empresa produto ou especialista
+- **07:51.72** n o segundo nível chama-se
+- **07:55.12** marca o terceiro nível chama-se tribo e
+- **07:59.52** nível chama-se
+- **08:01.16** movimento então o que que eu quero que
+- **08:03.20** vocês entendam que existem quatro níveis
+- **08:05.88** em cada um desses quatro níveis você vai
+- **08:08.00** ter um tipo de sofisticação diferente
+- **08:10.40** que a sua comunicação pode ter
+- **08:12.24** dependendo do tipo diferente de
+- **08:14.00** comunicação no primeiro nível onde a
+- **08:17.20** gente comunica produto onde a gente
+- **08:19.64** comunica especialista né então empresa
+- **08:22.36** barra
+- **08:24.72** especialista Ah detalhe a maior parte
+- **08:27.76** das pessoas do mercado digital não
+- **08:29.12** escala porque tá nesses dois níveis aqui
+- **08:31.04** tá então a maior parte das pessoas
+- **08:33.56** dominante parte das pessoas que estão no
+- **08:35.72** mercado digital elas não Elas Não elas
+- **08:39.96** não precisam de mais um funil elas não
+- **08:43.96** precisam de mais uma estrutura elas não
+- **08:45.56** precisam sofisticar a operação O
+- **08:47.20** problema é que elas estão nos níveis de
+- **08:49.08** baixo de comunicação eu vou explicar
+- **08:50.92** cada um dos níveis para você entende o
+- **08:52.76** seguinte ó primeiro nível empresa ou
+- **08:55.32** especialista é quando o motivo de compra
+- **08:57.60** ele é utilitário
+- **08:59.60** então o que que é o motivo de compra
+- **09:00.84** utilitário acima de tudo tá que que é o
+- **09:03.40** motivo de compra utilitário é quando o
+- **09:05.92** que eu tô vendendo o que eu tô
+- **09:07.44** oferecendo é única e simplesmente a
+- **09:09.52** utilidade do produto Então o que eu tô
+- **09:11.64** te oferecendo o que eu tô te vendendo é
+- **09:13.00** o que o meu produto faz eu tô com sede
+- **09:15.48** eu tô com sede o que que eu vou fazer eu
+- **09:17.40** tô com sede eu vou beber água e não
+- **09:19.92** importa muito de qual marca é água não
+- **09:22.28** importa muito Qual água é eu só tô com
+- **09:24.20** sede bicho se eu só tô com sede eu só
+- **09:26.12** quero beber qualquer tipo de água porque
+- **09:28.20** eu tô travado na utilidade do produto no
+- **09:31.96** benefício
+- **09:35.84** Lógico que esse produto tem para me
+- **09:38.48** entregar é aqui onde eu tenho o menor
+- **09:41.04** nível de diferenciação é aqui eu tenho o
+- **09:43.68** menor nível de autoridade é aqui onde eu
+- **09:45.64** tenho menor nível de pod de conversão
+- **09:47.56** porque eu sou mais um dentre os iguais
+- **09:50.08** visto que o que Eu comunico o que Eu
+- **09:52.56** comunico PR as pessoas é simplesmente a
+- **09:55.60** utilidade prática do meu produto a
+- **09:57.80** comunicação genérica Vocês conseguem
+- **10:00.12** perceber é uma comunicação genérica é
+- **10:03.28** utilitária é compre essa caneta porque
+- **10:05.96** ela escreve é compre o meu curso porque
+- **10:08.12** ele ensina inglês é compre o meu curso
+- **10:10.24** porque ele ensina Finanças o motivo que
+- **10:12.40** eu dou o motivo que a minha cop traz o
+- **10:15.04** motivo que o meu conteúdo Traz ele é
+- **10:16.96** 100%
+- **10:18.88** utilitário qualquer um consegue entregar
+- **10:21.32** um motivo 100% utilitário ainda mais
+- **10:23.76** qualquer pessoa consegue ter o mesmo
+- **10:25.36** motivo utilitário que eu então a jornada
+- **10:28.32** de decisão do cliente ela vira uma
+- **10:30.44** jornada lógica que que isso significa
+- **10:32.20** ele vai olhar para você vai olhar pro
+- **10:33.96** teu concorrente os dois fazem exatamente
+- **10:36.20** a mesma coisa não tem nenhuma motivação
+- **10:38.40** intrínseca não existe nenhuma motivação
+- **10:40.60** emocional não existe nenhuma motivação
+- **10:43.36** profunda a motivação ela é superficial
+- **10:45.84** por se tratar de uma motivação lógica
+- **10:47.84** ela é superficial toda lógica ela é
+- **10:50.24** superficial porque ela depende do
+- **10:52.00** neocórtex humano trabalhar se eu dependo
+- **10:54.44** do neocórtex humano trabalhar
+- **10:56.32** automaticamente Toda a relação é
+- **10:57.88** superficial porque eu preciso que a
+- **10:59.04** pessa pessoa pense compare e esse
+- **11:02.48** pensamento e essa comparação vai levar a
+- **11:04.40** pessoa ao ao Lógico que é quera o melhor
+- **11:06.92** custo benefício Então como é que marcas
+- **11:09.72** de luxo vendem como é que Rolex vende
+- **11:11.88** como é que Luis Vuitton
+- **11:13.72** vende percebe como é que a Ferrari vende
+- **11:17.84** como é que eu consigo me diferenciar
+- **11:19.72** perante os iguais é quando eu venho para
+- **11:22.64** um segundo nível onde a comunicação ela
+- **11:25.52** deixa de ser genérica e utilitária e ela
+- **11:27.84** vira uma comunicação e
+- **11:32.04** emocional que eu deixo de me comunicar
+- **11:34.84** apenas como um especialista ou como uma
+- **11:37.60** empresa e eu começo a construir uma
+- **11:41.52** marca Esse é o segundo nível de
+- **11:45.56** sofisticação aqui a concorrência ainda é
+- **11:47.80** alta porque o motivo de compra ele é
+- **11:51.12** dopaminérgico escreve aí ó nos
+- **11:53.04** comentários dopaminérgico escreve essa
+- **11:55.24** palavra para vocês lembrarem que que é o
+- **11:57.24** motivo de compra dopaminérgico sempre
+- **11:58.96** que a fala de dopamina guarda o seguinte
+- **12:02.12** dopamina é alta potência com baixa
+- **12:04.96** consistência alta intensidade com baixa
+- **12:07.32** consistência então quando eu crio um
+- **12:09.56** motivo de compra completamente emocional
+- **12:11.88** para as pessoas comprarem de mim o que
+- **12:14.04** que eu tô fazendo eu tô dando um impulso
+- **12:16.16** dopamin eu tô dando um impulso emocional
+- **12:18.08** a coisa límbica só que tem baixa
+- **12:21.72** consistência é o impacto de uma vez só e
+- **12:24.04** se eu quiser gerar esse Impacto de novo
+- **12:26.36** eu preciso sofisticar cada vez mais a
+- **12:28.28** minha promessa
+- **12:30.16** eu preciso deixar minha promessa cada
+- **12:31.72** vez mais sofisticada eu preciso deixar o
+- **12:33.36** meu produto cada vez mais sofisticado eu
+- **12:35.24** preciso que a promessa ela seja cada vez
+- **12:36.88** mais agressiva E é isso que acontece no
+- **12:39.64** mercado digital com aquele monte de
+- **12:41.48** gente que começa a agressivar a promessa
+- **12:43.80** o cara agressiva através de agressivo o
+- **12:45.88** cara agressivo através de agressivo o
+- **12:47.36** tempo todo ele tá deixando mais sexy
+- **12:49.68** mais profundo e mais mentiroso muitas
+- **12:51.88** vezes por que que o cara precisa de uma
+- **12:53.88** C mentirosa é porque ele quer gerar um
+- **12:57.84** desejo dopamin
+- **12:59.84** e o único motivo do desejo o único
+- **13:01.80** motivo de compra é emocional tá fazendo
+- **13:04.36** sentido sim ou não isso é o segundo
+- **13:06.92** nível é o nível marca quando o motivo de
+- **13:09.60** compra é única e exclusivamente
+- **13:12.76** emocional aqui é marca ou marca pessoal
+- **13:15.84** tá pros experts principalmente aqui a
+- **13:18.28** gente tá falando de marca pessoal a
+- **13:20.28** pessoa se conecta ou não emocionalmente
+- **13:22.56** com você o grande problema é que quando
+- **13:25.32** você trava nesse nível aqui vai
+- **13:27.28** acontecer uma coisa com você vai acon
+- **13:29.12** isso é uma coisa triste com você quando
+- **13:30.84** você trava no nível marca você fica
+- **13:32.88** dependente da audiência você fica
+- **13:35.24** dependente da audiência porque o que a
+- **13:37.20** audiência comprou foi uma imagem
+- **13:39.20** Projetada que ela teve de você então
+- **13:41.60** você vai ficar para sempre escravo de
+- **13:43.56** ser de vestir de viver o que eles querem
+- **13:48.52** de vender o que eles querem e aí você
+- **13:50.56** entra naquela do venda o que eles querem
+- **13:52.28** venda o que eles querem venda o que eles
+- **13:53.96** querem as pessoas não sabem o que elas
+- **13:56.36** querem mas se eu tenho uma comunicação
+- **13:59.12** totalmente pautada em marca pessoal se
+- **14:01.16** eu tenho uma comunicação totalmente
+- **14:03.08** pautada em calcificar uma imagem e Uma
+- **14:05.48** emoção específica eu preciso ser
+- **14:08.28** extremamente fiel com isso porque se eu
+- **14:11.40** dissociar um momento dessa emoção
+- **14:13.16** específica se tiver qualquer tipo de
+- **14:16.04** coisa diferente do que a audiência
+- **14:18.04** dopaminergic veio buscar ela desconecta
+- **14:21.24** então eu acabo ficando escravo da
+- **14:23.12** audiência igual aquela influenciadora
+- **14:24.80** que vendeu menos porque cortou o cabelo
+- **14:26.36** vocês viram
+- **14:27.44** essa teve uma influenciador aí não vou
+- **14:30.16** saber o nome agora que ela foi fazer uma
+- **14:32.40** campanha e ela literalmente vendeu menos
+- **14:35.72** ela literalmente vendeu menos
+- **14:38.04** literalmente vendeu menos porque ela
+- **14:41.24** cortou o
+- **14:44.56** cabelo Imagina isso cara tu troca de
+- **14:46.96** roupa tu corta o cabelo você passa a se
+- **14:49.64** comportar de um jeito um pouquinho
+- **14:51.08** diferente a sua audiência Ela olha para
+- **14:53.20** você e não respeita ela olha para você e
+- **14:55.12** não é aquilo que ela veio querer da
+- **14:56.68** primeira vez Esse é o problema do nível
+- **14:58.68** mar
+- **15:00.64** que é o segundo nível de
+- **15:03.40** sofisticação a gente tem um terceiro
+- **15:05.28** nível que é o nível comunidade ou nível
+- **15:10.08** tribo que é quando há aqui uma coisa
+- **15:13.20** chamada
+- **15:15.92** pertencimento então o motivo de compra
+- **15:18.36** ele se torna um motivo
+- **15:20.76** identitário eu compro para
+- **15:24.32** pertencer Eu não compro mais só pelo
+- **15:27.12** benefício utilitário do
+- **15:29.80** produto então meu raciocínio na hora de
+- **15:32.44** comprar o raciocínio da audiência na
+- **15:34.04** hora de comprar não é mais um raciocínio
+- **15:35.96** de qual o melhor custo
+- **15:37.72** benefício ou não é mais o raciocínio de
+- **15:40.84** se a comunicação no primeiro momento
+- **15:42.80** conecta ou não emocionalmente
+- **15:45.04** comigo é um raciocínio pautado em fazer
+- **15:48.08** parte é um raciocínio pautado no
+- **15:51.28** pertencimento é aqui que as marcas de
+- **15:53.76** luxo vendem
+- **15:56.32** muito é aqui que as marcas de luxo
+- **15:59.20** vendem muito Por que que as marcas de
+- **16:01.16** luxo vendem muito aqui Davi Por que que
+- **16:03.92** as marcas de luxo vendem muito aqui
+- **16:05.96** porque toda a base de comunicação do
+- **16:10.04** Luxo é uma b faltada e uma B é
+- **16:14.52** uma B é uma
+- **16:17.32** B é uma B é uma base pautada do céu
+- **16:22.60** AIC é uma base pautada
+- **16:27.04** em seletividade
+- **16:31.16** então literalmente as pessoas que
+- **16:32.68** compram luxo Elas compram para pertencer
+- **16:35.80** o único motivo de comprar o luxo eu
+- **16:38.08** quero ter a bolsa da Lis vitton por eu
+- **16:40.04** quero fazer parte da parte da sociedade
+- **16:42.48** que usa Lis Vuitton eu quero ter a bolsa
+- **16:44.88** da GU eu quero fazer parte da parte da
+- **16:47.04** sociedade que usa Gu eu quero ter o
+- **16:48.92** relógio da Rolex eu quero ter o Pat
+- **16:50.68** Felipe eu quero ter n a
+- **16:54.32** Ferrari São marcas fechadas seletas
+- **16:57.08** exclusivas
+- **16:58.96** compra pelo pertencimento é uma compra
+- **17:00.88** muito mais forte e é um nível de desejo
+- **17:04.08** muito mais forte do que o emocional ou
+- **17:07.16** utilitário Então imagina que quando a
+- **17:09.64** minha comunicação ela é utilitária eu
+- **17:11.88** tenho desejo nível
+- **17:16.76** um quando a minha comunicação é
+- **17:19.12** emocional o meu nível de desejo já sobe
+- **17:21.60** ele vira um nível
+- **17:23.84** dois quando ela é pautada no
+- **17:26.12** pertencimento vir um nível TR só que o
+- **17:29.24** pertencimento pelo pertencimento ele é
+- **17:31.04** só um pertencimento ao grupo então
+- **17:33.32** muitas vezes quando eu crio uma
+- **17:34.68** comunidade forte mas eu não tenho a
+- **17:37.04** última camada dominada o que que acaba
+- **17:40.08** acontecendo eu acabo ficando muitas
+- **17:42.00** vezes um friend zone com audiência
+- **17:45.16** escreve eu aqui no YouTube nos
+- **17:47.32** comentários aí quem aqui já entrou na
+- **17:49.44** friend zone com audiência que que é
+- **17:51.68** friend zone com audiência é mais ou
+- **17:53.44** menos assim ó você vende um
+- **17:56.24** negócio só que a audiência ela ficou tão
+- **17:58.84** tão acostumada a pertencer sem um
+- **18:01.72** propósito e uma liderança clara ou tão
+- **18:04.64** acostumada a se conectar com você como
+- **18:06.40** um amigo que seria o nível marca pessoal
+- **18:09.28** aqui que naturalmente a hora que você
+- **18:12.04** vende alguma coisa É como se a audiência
+- **18:14.60** quase se ofendesse não é como se a
+- **18:17.48** audiência quase se ofendesse parece que
+- **18:19.24** você ofende a audiência ao vender parece
+- **18:21.52** que você ofende a audiência a fazer uma
+- **18:23.00** oferta pera aí por
+- **18:25.56** quê Porque a motivação de compra e a
+- **18:30.24** motivação de seguir a motivação de
+- **18:32.08** acompanhar tá
+- **18:33.64** errada Davi qual é a motivação mais
+- **18:36.76** poderosa a motivação mais poderosa é o
+- **18:39.36** nível 4 da pirâmide movimento que é
+- **18:43.68** quando o motivo de compra ele se torna
+- **18:46.32** um motivo
+- **18:49.40** ideológico então por exemplo a Nike foi
+- **18:51.88** lá e fez aquele rebranding da Nike
+- **18:53.84** dizendo Win is for Vencer não é para
+- **18:57.48** todos quando aike que vai e diz Vencer
+- **19:00.08** não é para todos que que ela tá fazendo
+- **19:01.96** ali que que ela tá fazendo ali ela tá
+- **19:05.00** setando um muro específico e dizendo
+- **19:08.72** Olha se você não é todo mundo minha
+- **19:11.16** marca é para você se você acredita em
+- **19:13.36** Just do It minha marca é para
+- **19:16.88** você percebe se você acredita nisso
+- **19:19.92** minha marca é para você o motivo de
+- **19:22.12** compra e o motivo do desejo ele se torna
+- **19:25.20** um desejo ideológico Ou seja é pautado
+- **19:28.12** em
+- **19:31.52** pertencimento à
+- **19:34.28** causa a diferença inclusive entre
+- **19:36.92** comunidade e movimento é essa tá muita
+- **19:40.00** gente acha que
+- **19:42.52** comunidade e movimento é a mesma
+- **19:46.76** coisa mas não é a mesma coisa não é a
+- **19:49.64** mesma coisa
+- **19:50.88** Definitivamente não é a mesma coisa
+- **19:53.92** comunidade É sobre o grupo de pessoas
+- **19:57.00** única e exclusivamente sobre grupo
+- **19:59.76** movimento é quando o pertencimento ele
+- **20:01.96** deixa de ser um pertencimento só ao
+- **20:04.36** grupo e ele vira um pertencimento à
+- **20:06.28** causa ele vira um pertencimento ao
+- **20:08.08** propósito ele vira um pertencimento à
+- **20:10.28** aquele estilo de vida o que a Nike vende
+- **20:14.24** é uma Filosofia de vida o que a Apple
+- **20:15.84** vende é uma Filosofia de vida o que a
+- **20:17.28** Harley Davidson vende é uma Filosofia de
+- **20:19.64** vida se você olhar pra maior parte das
+- **20:21.92** grandes marcas todas elas tão nessa
+- **20:25.24** camada de cima eu tenho até uma
+- **20:27.48** apresentação que mostra aí isso cara
+- **20:29.60** dentro
+- **20:30.48** das dentro dos mercados eu vou eu vou
+- **20:33.12** ver se eu encontro aqui para mostrar
+- **20:34.28** para vocês Vocês estão entendendo ou não
+- **20:36.24** escreve
+- **20:37.40** aí vocês estão entendendo os quatro
+- **20:39.80** níveis existe uma conta para saber em
+- **20:41.76** qual nível você tá a gente vai fazer ela
+- **20:43.68** junto aqui ainda nessa
+- **20:47.76** Live Deixa eu ver se eu
+- **20:51.80** encontro a pirâmide com os
+- **20:54.52** níveis
+- **20:56.16** tangibilizar eu usava na na minha
+- **20:58.96** palestra cara onde é que tá isso
+- **21:06.12** agora não vou saber onde tá mas eu usava
+- **21:09.76** isso aqui na minha palestra era uma era
+- **21:11.48** uma vou vou explicar para vocês vocês
+- **21:14.12** vão conseguir visualizar imagina o
+- **21:15.56** seguinte a mesma pirâmide que eu
+- **21:16.92** desenhei tá a mesma pirâmide que eu
+- **21:19.56** desenhei só que aqui ela era
+- **21:21.80** tangibilizar nas marcas do mercado
+- **21:24.64** Beleza então eu tinha aqui as marcas eu
+- **21:28.60** tinha os níveis empresa marca comunidade
+- **21:31.48** movimento e aí por exemplo eu tinha aqui
+- **21:33.88** em empresa ou especialista Motorola a
+- **21:37.60** Motorola ela tem uma comunicação que é
+- **21:39.84** uma comunicação
+- **21:41.16** utilitária que que a Motorola vende ai
+- **21:43.96** nosso chip nosso celular tem dois chips
+- **21:46.60** aí nossa nossa tela é feita de não sei o
+- **21:50.52** quê Nossa memória tem tanto de memória o
+- **21:54.80** eu tô falando só de né motivos úteis
+- **21:58.04** motivos utilitários motivos pautados na
+- **22:00.92** finalidade
+- **22:02.76** prática e essa finalidade prática ela
+- **22:05.44** tem um valor muito
+- **22:07.60** pequeno porque a maior parte do desejo
+- **22:10.20** de compra ele não é pautado na
+- **22:11.80** finalidade prática é pautado na
+- **22:13.80** finalidade filosófica do que a gente
+- **22:15.60** compra isso é a diferença muito grande
+- **22:18.40** entre essas duas coisas finalidade
+- **22:20.52** prática e finalidade filosófica
+- **22:23.08** finalidade prática é eu compro essa
+- **22:25.68** caneta porque eu quero
+- **22:27.52** escrever finalidade filosófica eu
+- **22:29.84** comprei essa caneta ó da M Blan por ela
+- **22:33.44** tem uma simbólica ela tem uma finalidade
+- **22:35.80** filosófica tem um sentimento associado
+- **22:38.56** tem um motivo de eu comprar isso aqui
+- **22:40.72** que é um motivo maior do que
+- **22:44.20** simplesmente
+- **22:46.64** né do que
+- **22:50.40** simplesmente o
+- **22:53.24** escrever do que simplesmente o escrever
+- **22:55.56** o motivo é muito maior do que o
+- **22:56.96** simplesmente escrever
+- **22:59.00** e é por isso que se paga R 4.000 numa
+- **23:01.68** caneta R 5000 numa caneta R 10.000 na
+- **23:04.76** caneta R 20.000 na caneta é por um
+- **23:06.64** motivo só exe um motivo só para você
+- **23:08.68** pagar R 100.000 numa bolsa para você
+- **23:10.92** pagar R 200.000 num relógio para você
+- **23:13.00** pagar R 5000 R 10.000 numa caneta é que
+- **23:17.04** existe uma motivação filosófica por trás
+- **23:19.44** da compra e a maior parte da comunicação
+- **23:21.80** de vocês por que que não dá certo não dá
+- **23:24.24** certo porque vocês estão focados demais
+- **23:26.04** na motivação prática e na motivação
+- **23:29.24** sendo que a motivação prática é a última
+- **23:31.44** camada psicológica do processo de
+- **23:33.52** decisão normalmente normalmente
+- **23:35.92** normalmente o que que o cérebro humano
+- **23:38.04** faz ele primeiro toma uma
+- **23:41.04** decisão ele primeiro toma uma decisão
+- **23:48.96** inconsciente então o inconsciente ele é
+- **23:54.08** influenciado para depois isso se tornar
+- **23:57.80** uma decisão
+- **24:02.48** límbica e depois Virá uma decisão
+- **24:10.92** racional então primeiro a pessoa ela
+- **24:13.56** toma decisão baseada em uma coisa
+- **24:15.44** chamada sistema de
+- **24:18.68** crenças então isso quer dizer o seguinte
+- **24:21.00** pra gente o primeiro nível de decisão
+- **24:23.52** ele é sempre
+- **24:25.08** ideológico a primeira camada o primeiro
+- **24:27.92** nível de decisão ele é sempre ideológico
+- **24:31.44** porque ele é baseado no sistema de
+- **24:33.12** crenças na sua
+- **24:35.36** visão de mundo e essa visão de mundo ela
+- **24:39.08** tá calcificada no seu inconsciente tem a
+- **24:42.36** ver com a sua orientação moral tem a ver
+- **24:45.00** com a tua orientação simbólica tem a ver
+- **24:47.36** com como eu enxergo o tecido da
+- **24:49.36** realidade e quais significados eu dou
+- **24:51.88** pro mundo o primeiro campo da decisão
+- **24:54.32** ele é aqui ó ele é no campo filosófico
+- **24:59.68** ele é no campo dos
+- **25:04.88** significados para depois do Campo dos
+- **25:09.32** significados né Como diz minha mulher
+- **25:11.96** das memórias referenciais A Letícia ela
+- **25:14.64** fala que o nome disso é memória
+- **25:15.92** referencial né então primeiro a decisão
+- **25:18.84** é tomada baseada nesses significados nas
+- **25:21.52** ideias nas histórias ó nas
+- **25:25.52** histórias nos comportamentos
+- **25:32.08** e na orientação moral ou seja nas
+- **25:35.36** crenças que foram calcificadas dentro do
+- **25:38.44** meu inconsciente aí é o primeiro é o
+- **25:41.00** primeiro campo Esse é o primeiro campo
+- **25:43.84** de decisão depois o que que eu faço eu
+- **25:46.00** só justifico essa decisão de maneira
+- **25:50.52** límbica eu justifico essa decisão de
+- **25:53.32** maneira
+- **25:54.64** emocional baseado nessa orientação
+- **25:57.24** inconsciente que eu tenho eu sinto
+- **25:59.32** alguma
+- **26:00.44** coisa E aí depois eu justifico o que eu
+- **26:04.08** sinto através de uma
+- **26:06.84** C eu justifico o que eu sinto para mim
+- **26:09.80** mesmo através de uma C através de uma
+- **26:15.84** narrativa através de um argumento Lógico
+- **26:19.20** que pode muitas vezes até ser utilitário
+- **26:21.76** não tem problema mas aqui tudo bem o
+- **26:24.24** argumento de compra final seu utilitário
+- **26:27.20** visto que o processo
+- **26:30.08** inconsciente e límbico já
+- **26:33.52** aconteceu tão entendendo então quando a
+- **26:35.80** gente olha pra
+- **26:37.16** pirâmide O que que a Motorola faz ela
+- **26:40.00** ela prende o próprio marketing as
+- **26:41.92** próprias campanhas só ao motivo
+- **26:44.52** utilitário de forma que ela não vai
+- **26:46.72** conseguir escalar ela vai ser sempre uma
+- **26:48.56** marca de segundo lugar porque os níveis
+- **26:50.84** de diferenciação vão ser
+- **26:54.52** baixos os níveis de autoridade vão ser
+- **26:57.68** baixos
+- **26:59.96** e o poder de conversão vai ter
+- **27:03.72** axo Davi Mas por que vai ser baixo me
+- **27:07.16** explica por vai ser baixo por um motivo
+- **27:09.40** muito simples porque eu tô falando com o
+- **27:11.00** cérebro do filha da eu tô falando
+- **27:13.48** com a razão se eu falo com a razão a
+- **27:16.44** chance né do próprio fator crítico ou a
+- **27:20.24** chance do próprio momento atual da
+- **27:22.56** pessoa questionar o meu processo de
+- **27:24.20** convencimento é muito grande é muito
+- **27:26.64** difícil vender PR razão
+- **27:29.16** movimentos não são criados no campo
+- **27:31.28** racional não são criados tribos
+- **27:34.56** engajadas posicionamentos fortes líderes
+- **27:37.76** amados e seguidos normalmente não
+- **27:40.04** trabalham o campo
+- **27:41.88** racional porque o racional ele é só uma
+- **27:44.72** consequência do que aconteceu
+- **27:47.04** simbolicamente e do que aconteceu
+- **27:49.96** limbic isso faz sentido para vocês se o
+- **27:52.52** racional é só uma consequência Por que
+- **27:54.84** que a Motorola não vai ser nunca a maior
+- **27:56.68** do mercado por um motivo muito simples
+- **27:58.80** porque a comunicação dela é
+- **28:02.16** exclusivamente
+- **28:05.16** racional aí no segundo nível o que que a
+- **28:07.48** gente tem a gente tem
+- **28:09.92** Samsung a gente tem a Samsung que que é
+- **28:13.56** a Samsung é uma comunicação
+- **28:17.80** emocional Ela Vem de um já vem de um
+- **28:20.56** lifestyle específico
+- **28:23.00** né então existe o lifestyle do executivo
+- **28:26.36** ali existe arquetipo tipicamente existe
+- **28:29.24** a construção né do lifestyle do
+- **28:31.80** executivo do cara que resolve várias
+- **28:33.96** coisas da pessoa de negócios né você vê
+- **28:36.48** toda a campanha da Samsung ela é pautada
+- **28:38.64** muito na
+- **28:41.08** produtividade percebe que a emoção
+- **28:43.84** associada a maior parte das campanhas da
+- **28:46.96** Samsung é uma emoção de produtividade é
+- **28:49.56** uma coisa associada à
+- **28:52.36** produtividade
+- **28:53.96** percebe que que isso traz pra gente né
+- **28:56.60** que que isso traz pra gente traz pra
+- **28:58.68** gente justamente o que a Samsung quer
+- **29:01.40** dizer e o tipo de comunicação que a
+- **29:03.92** Samsung tem isso torna ela um pouquinho
+- **29:06.60** maior no mercado né o nível de
+- **29:08.92** diferenciação da Samsung é um pouco
+- **29:10.88** maior mas por por exemplo que a
+- **29:14.20** xiaomi se tornou mais famosa do que a
+- **29:18.00** Samsung em um dado momento as pessoas
+- **29:20.36** começaram a comparar xiaomi com Apple e
+- **29:23.08** não só Samsung com Apple por quê Por um
+- **29:26.24** motivo muito simples pera aí Ah xiaom
+- **29:29.56** ela criou uma comunidade ela criou
+- **29:32.76** pertencimento ela criou uma tribo de
+- **29:35.00** defensores mas não era pertencimento a
+- **29:36.96** uma causa era pertencimento ao grupo
+- **29:38.96** Somos usuários de xaomi somos usuários
+- **29:42.16** de xaomi por isso somos parecidos não
+- **29:44.32** tinha nenhum motivo maior para esse
+- **29:46.00** pertencimento O que torna fraco e fez o
+- **29:48.92** Hype da chom
+- **29:51.08** passar beleza quem que continua
+- **29:54.20** dominando o mercado escreve aí
+- **29:58.24** continua sendo uma das empresas mais
+- **29:59.88** valiosas do mundo a nossa
+- **30:03.24** querida
+- **30:05.32** Apple Nossa maravilhosa nossa querida
+- **30:08.04** Nossa deliciosa Apple que que é a Apple
+- **30:11.80** a Apple ela tem uma comunicação
+- **30:16.00** ideológica o que ela tá vendendo é think
+- **30:20.12** different pensar diferente ela é a marca
+- **30:23.28** de tecnologia daqueles que pensam
+- **30:25.28** diferente ela é a marca de Tecnologia da
+- **30:28.00** aqueles que inovam ela é a marca de
+- **30:30.00** tecnologia daqueles que estão fora da
+- **30:31.64** caixa que estão fora do sistema que
+- **30:33.84** rejeitam o
+- **30:35.12** status ela é a marca de tecnologia
+- **30:37.92** dessas pessoas então que ela tá vendendo
+- **30:40.56** não é uma utilidade prática de um prodo
+- **30:43.36** não é um simples impulso emocional nem o
+- **30:46.72** pertencimento a um grupo o que ela tá
+- **30:48.32** vendendo é fazer parte de um
+- **30:51.08** movimento que é basicamente uma
+- **30:54.56** tribo engajada em direção a uma causa
+- **30:58.16** isso é um movimento então a Apple ela tá
+- **31:00.52** vendendo um movimento e é por isso que
+- **31:02.16** ela continua sendo a marca de celular
+- **31:04.52** mais valiosa é por isso que ela continua
+- **31:07.40** sendo a marca de celular mais valiosa é
+- **31:09.36** porque existe uma coisa chamada valor
+- **31:16.40** intrinseco que é muito mais poderoso do
+- **31:19.16** que o valor prático que seria o do
+- **31:21.76** primeiro nível né Muito mais poderoso do
+- **31:24.92** que o valor prático
+- **31:28.76** muito mais poderoso que o valor
+- **31:31.88** emocional do que o valor
+- **31:36.32** identitário é um valor intrínseco é um
+- **31:38.92** valor associado ao
+- **31:41.80** significado tá fazendo sentido gente a
+- **31:44.88** pirâmide Dá para colocar outras marcas
+- **31:47.40** aqui também sei lá se a gente tá falando
+- **31:49.16** de moto né se a gente tá falando de moto
+- **31:52.12** ao invés de celular a gente poderia
+- **31:53.64** estar falando de moto aqui eu
+- **31:55.36** substituiria rapidamente a Apple por
+- **31:57.24** Harley
+- **32:01.52** e a explicação Seria a mesma aqui a
+- **32:04.68** gente teria né a Indian a gente teria
+- **32:09.72** BMW a gente teria
+- **32:12.04** Indian e a gente teria sei lá aqui
+- **32:14.64** embaixo a como é que é o nome
+- **32:18.12** yamarra
+- **32:19.72** né
+- **32:21.44** percebe a gente poderia também tá
+- **32:23.92** falando de sapato de tênis de corrida
+- **32:27.08** aqui embaixo eu teria sei lá
+- **32:29.68** olímpicos ninguém sai de casa e fala
+- **32:31.92** assim Nossa cara que tesão hoje eu vou
+- **32:34.80** comprar um olímpicos que vontade de sair
+- **32:37.76** de casa gastar o meu dinheiro comprando
+- **32:39.84** Olímpicos de viajar pros estos Unidos e
+- **32:42.64** voltar de lá com Olímpico ninguém cara
+- **32:45.40** ninguém não há desejo é uma coisa
+- **32:47.64** totalmente prática preciso de um tênis
+- **32:49.60** com uma mola boa vou lá e compro
+- **32:50.88** Olímpico é mais barato eu vou lá comprar
+- **32:53.04** olímpic por isso que é mais barato só
+- **32:54.72** por isso é o único motivo de eu comprar
+- **32:56.08** um olímpic não tem mais nenhum motivo
+- **32:58.80** percebe aí depois lá no valor emocional
+- **33:01.40** a tem Puma né a Puma já tem um valor
+- **33:04.40** emocional pô Neymar usa né pô Neymar usa
+- **33:07.64** esse é o motivo pô Neymar usa tem um
+- **33:10.08** valor emocional ela já é mais cara e ela
+- **33:13.20** já tem uma percepção maior de valor por
+- **33:14.96** causa disso num terceiro nível a gente
+- **33:18.24** tem aqui o identitário né
+- **33:20.20** Adidas o cara da Adidas né Ele não gosta
+- **33:23.28** de Nike o cara da Adidas não gosta da
+- **33:25.96** Nike
+- **33:29.08** Ele defende Adidas ele usa o kit inteiro
+- **33:31.28** Adidas já tem um pertencimento ao grupo
+- **33:33.64** entendeu só que não existe um
+- **33:35.52** pertencimento ideológico não existe um
+- **33:37.88** pertencimento à causa não existe uma
+- **33:40.60** motivação uma finalidade filosófica uma
+- **33:43.52** finalidade no
+- **33:45.36** significado é o grupo pelo grupo
+- **33:47.44** entendeu comunidade é isso é fazer parte
+- **33:49.32** do grupo pelo grupo mas quem que domina
+- **33:51.28** o mercado de tênis de corrida gente é a
+- **33:53.56** Nike e o que a Nike vende é um movimento
+- **33:56.80** o que a Nike vende
+- **33:59.28** que a nik
+- **34:01.00** vende não existe linha de chegada tem a
+- **34:03.56** corrida na veia é isso que a Nike vende
+- **34:05.96** é a filosofia de vida dessas
+- **34:08.76** pessoas é a filosofia de vida dessas
+- **34:12.28** pessoas Vocês estão entendendo Então
+- **34:15.32** essa pirâmide da comunicação ela explica
+- **34:18.36** altamente e basicamente qualquer nível
+- **34:21.32** de
+- **34:22.12** negócio e a Mai parte dos níveis de
+- **34:25.04** negócio esal
+- **34:26.72** vocês não escalam pelo seguinte motivo
+- **34:29.12** vocês estão travados em empresa e marca
+- **34:34.04** nos níveis de baixo então ou a
+- **34:36.00** comunicação de vocês ela tá utilitária
+- **34:38.44** demais pautada 100% na utilidade prática
+- **34:41.96** do
+- **34:43.12** produto na lógica por trás do produto
+- **34:46.04** nos entregáveis do produto nas horas de
+- **34:48.20** curso nas col de mentoria no entregável
+- **34:51.32** lógico ou ela tá focada só na promessa
+- **34:54.52** dopaminérgica no entregável emocional
+- **34:58.36** mesmo assim você vai ter um nível de
+- **34:59.96** diferenciação e de autoridade menor
+- **35:02.56** porque é fácil de concorrer marca
+- **35:04.52** pessoal com marca pessoal e é fácil de
+- **35:06.92** concorrer utilidade com utilidade o cara
+- **35:09.52** pode te achar bonitinho e achar outro
+- **35:11.16** bonitinho assim como pode ver a
+- **35:12.72** utilidade prática do seu produto ver
+- **35:14.40** outra e querer o mais barato vocês estão
+- **35:16.40** percebendo só que quando eu subo pros
+- **35:18.60** níveis de
+- **35:19.64** cima e eu construo ou pertencimento ao
+- **35:23.04** grupo ou idealmente um movimento que é o
+- **35:25.92** certo tá o certo é já come de cima eu
+- **35:28.84** não preciso subir os quatro níveis de
+- **35:31.88** comunicação eu não preciso subir os
+- **35:33.96** quatro níveis eu não preciso começar
+- **35:36.48** como marca começar como empresa depois
+- **35:39.20** virar marca depois virar comunidade
+- **35:41.24** depois virar movimento eu posso começar
+- **35:43.04** do dia zero me comunicando como um
+- **35:45.72** movimento reposicionando a minha
+- **35:47.72** comunicação para me comunicar como um
+- **35:50.80** movimento quando eu me comunico como um
+- **35:53.20** movimento o que que eu tô fazendo eu tô
+- **35:55.08** afetando eu tô conversando com a parte
+- **35:57.76** muito mais intrínseca do ser humano eu
+- **36:00.56** tô conversando com vieses antropológicos
+- **36:03.04** muito mais profundos eu tô falando com o
+- **36:05.44** teu sistema de
+- **36:08.32** crenças tô falando com a tua alma né
+- **36:11.24** percebe tô falando com a alma com o
+- **36:12.64** coração do sujeito não é com a emoção da
+- **36:15.52** recompensa imediata dopamin ética eu
+- **36:17.52** falo com o coração da pessoa ela passa a
+- **36:19.80** de fato fazer parte daquilo porque
+- **36:22.08** aquilo dá sentido pra vida dela existe
+- **36:24.68** uma causa maior associada é muito mais
+- **36:27.00** difícil copiar é quase impossível
+- **36:29.72** concorrer quando você tem um movimento
+- **36:31.44** forte se a gente for olhar pro mercado
+- **36:34.00** de tráfego pago né você vai perceber que
+- **36:37.52** tem várias pessoas no nível nos níveis
+- **36:39.60** mas o Pedro Sobral Ele tá aqui em cima
+- **36:42.24** Pedro sobral é movimento se a gente for
+- **36:45.40** olhar para desenvolvimento pessoal não é
+- **36:49.28** você vê Pablo Marçal aqui em
+- **36:53.12** cima se a gente for olhar não é se a
+- **36:55.92** gente for olhar por exemplo por exemplo
+- **36:59.12** PR filosofia e amadurecimento você vê
+- **37:02.64** Ítalo marcil aqui em
+- **37:06.36** cima percebe marketing digital cara não
+- **37:10.48** tem Ícaro de Carvalho tá aqui em
+- **37:15.84** cima conseguem
+- **37:18.52** perceber cas cases nossos
+- **37:20.88** micropigmentação Case mail aan padon tá
+- **37:23.96** aqui em cima
+- **37:35.32** percebe então todo mundo que tá fazendo
+- **37:38.44** oito dígitos todo mundo que tá dominando
+- **37:41.16** o mercado se comunica como um movimento
+- **37:43.84** existe um viés ideológico por trás não é
+- **37:47.04** um viés unicamente prático o cara que
+- **37:50.20** vai lá no evento do Pedro Sobral ele não
+- **37:53.28** chega lá e fala Nossa eu adorei o curso
+- **37:55.76** de tráfego pago do Pedro Sobral não ele
+- **37:58.28** fala assim ó eu sou subido ele bate no
+- **38:01.36** peito e fala eu sou subido a função de
+- **38:04.96** um movimento e a função da criação de um
+- **38:07.96** movimento em especial é essa é o jeito
+- **38:12.08** olhar para você e falar eu sou eu sou
+- **38:14.80** Idealista eu sou subido eu sou imparável
+- **38:19.40** eu sou
+- **38:22.04** GW Eu sou o general do reino eu sou
+- **38:25.52** obstinado
+- **38:27.56** eu sou antifrágil esse eu sou é o que
+- **38:32.24** H é uma coisa muito mais voltada a uma
+- **38:35.12** identificação verdadeira a uma uma
+- **38:37.40** sublimação da identidade individual e
+- **38:40.28** uma identidade coletiva porque é isso
+- **38:42.04** que acontece quando a sua audiência
+- **38:43.88** quando você cria uma comunicação de
+- **38:46.20** movimento tem inclusive ó Isso aqui é
+- **38:48.52** legal tem uma pesquisa de Oxford tá da
+- **38:52.24** Business insider Deixa eu ver se eu acho
+- **38:54.32** ela aqui para mostrar para vocês deixa
+- **38:56.64** eu mostrar para vocês vocês aqui Apple
+- **38:59.16** Religion Olha isso aqui olha isso aqui
+- **39:02.56** olha isso
+- **39:11.08** aqui Apple Religion Business insider
+- **39:14.76** vamos
+- **39:18.24** olhar é da revista business insider uma
+- **39:22.16** pesquisa aqui ó
+- **39:24.60** aqui se liga se liga nisso aqui aqui
+- **39:29.56** ó It's official Apple fism is a Religion
+- **39:35.44** neuroscientist find both triggers same
+- **39:38.48** reaction in Brain que que isso significa
+- **39:41.32** que que isso significa tá tem toda aqui
+- **39:43.40** vocês podem ler depois esse artigo tá é
+- **39:45.72** um artigo científico feito pela
+- **39:48.00** Universidade de Oxford tá em parceria
+- **39:50.76** com a business insider para um
+- **39:53.00** documentário da BBC esse aqui o Secret
+- **39:55.80** of super brands tá podem ler depois esse
+- **39:58.92** artigo Cara é muito massa é muito massa
+- **40:01.16** que que esse artigo aqui fala ele fala o
+- **40:03.36** seguinte que eles colocaram algumas
+- **40:04.76** pessoas para usar um aparelho de
+- **40:06.80** ressonância magnética funcional né e
+- **40:10.12** através dessa ressonância magnética
+- **40:12.04** funcional deixa eu ver se eles encontram
+- **40:16.24** ó através desse aparelho de ressonância
+- **40:19.08** magnética funcional eles leram o cérebro
+- **40:21.40** desses sujeitos aqui eles leram o
+- **40:24.08** cérebro o cara aqui ó ele tá assim
+- **40:26.36** porque lançou o iPhone
+- **40:29.24** Você tá entendendo tipo assim ele tá
+- **40:30.96** assim que ele vai gastar 000 no celular
+- **40:34.40** ele tá
+- **40:35.24** assim como se a mãe dele tivesse sido
+- **40:37.72** libertada uma ditadura sanguinária meu
+- **40:39.60** irmão Ele tá assim por causa disso como
+- **40:42.48** é que eu faço o meu Lead ficar assim
+- **40:44.72** como é que eu faço eu lançar o meu
+- **40:46.40** produto e a relação e a reação do meu
+- **40:49.20** Lead ser é essa aqui bicho olha olha a
+- **40:51.84** cara desse sujeito Olha a cara dessa
+- **40:54.52** criatura que participou do experimento
+- **40:57.52** Resumindo tá isso aqui depois vocês leem
+- **40:59.76** lá isso explica de fato o artigo
+- **41:01.64** científico mas basicamente eles usaram
+- **41:04.40** um aparelho de ressonância magnética
+- **41:06.48** funcional para ler quais eram os
+- **41:09.16** gatilhos no cérebro que eram ativados
+- **41:11.12** quando as pessoas viam imagens
+- **41:12.72** relacionadas a Apple que na época estava
+- **41:14.96** se tornando a empresa mais valiosa do
+- **41:16.52** mundo depois eles colocaram essas mesmas
+- **41:19.76** pessoas para ver imagens relacionadas à
+- **41:22.64** igreja e ao cristianismo tá a igreja
+- **41:25.40** católica e eles perceberam que as
+- **41:28.60** reações no cérebro eram as mesmas Olha
+- **41:31.44** que doideira a reação neuro remocion de
+- **41:34.56** uma pessoa que é fiel a uma religião
+- **41:36.72** pode ser a mesma de uma pessoa que é
+- **41:38.24** fiel a uma marca se isso existe existe
+- **41:41.04** um padrão de comunicação e esse padrão
+- **41:42.84** de comunicação é o que eu vendo para
+- **41:44.56** vocês chama-se criação de movimento
+- **41:47.60** quando eu crio esse padrão de
+- **41:49.08** comunicação eu Gero essas reações na
+- **41:51.84** pessoa os elementos de um movimento eles
+- **41:54.52** geram essas reações na pessoa reações
+- **41:56.76** pautadas na fidelidade pautadas no
+- **41:59.08** pertencimento pautadas no engajamento
+- **42:01.48** moral na conexão por sistema de crenças
+- **42:04.16** na identificação a pessoa ela de fato se
+- **42:06.44** sente parte daquilo e aí comprar o seu
+- **42:09.36** produto vira só um
+- **42:11.12** detalhe comprar o seu produto vira só um
+- **42:13.92** detalhe comprar um produto vira só o
+- **42:15.48** detalhe porque o motivo pelo qual Ele tá
+- **42:17.72** te seguindo o motivo pelo qual ele tá
+- **42:20.12** indo até você ó para ficar mais claro
+- **42:21.84** aqui a a pirâmide ó tá vendo comprar o
+- **42:25.76** produto aqui é um detalhe
+- **42:28.20** porque o motivo que o cara tá vindo até
+- **42:30.92** você é um motivo já ideológico ele já se
+- **42:34.32** identifica com os princípios e Valores
+- **42:36.44** do seu
+- **42:37.40** posicionamento com a cosmovisão ele já
+- **42:40.72** ele já se conecta
+- **42:43.20** verdadeiramente E aí naturalmente as
+- **42:45.64** partes boas de todos os níveis de baixo
+- **42:48.12** são automaticamente desbloqueadas Então
+- **42:50.68** eu preciso construir uma comunicação de
+- **42:56.12** movimentoo Constru uma comunicação de
+- **42:59.92** movimento e a primeiraa que eu preciso é
+- **43:02.84** mapear o que eu Ch de discurso
+- **43:07.72** ideológico tá discurso ideológico que
+- **43:10.48** vai ser o tema da Live de amanhã tá vai
+- **43:13.92** ser tema da Live deã belã aqui no
+- **43:17.28** YouTube ao vivo eu sobrea aqui que
+- **43:20.44** primeiro Pilar para você construir um
+- **43:23.44** movimento que é você mapear um bom
+- **43:25.28** discurso ideológico
+- **43:28.28** beleza Vocês entenderam gente então
+- **43:30.48** assim ó na verdade na verdade isso é
+- **43:33.44** poderosíssimo e a gente tá
+- **43:36.00** explorando ferramentas que já existem no
+- **43:38.60** comportamento humano movimento el não
+- **43:40.32** foi negócio que eu inventei Eu Não
+- **43:42.04** inventei esse negócio de movimento eu
+- **43:44.00** mapei esse negócio de movimento
+- **43:45.56** transformei em metodologia transformei
+- **43:47.16** em livro transformei em estratégia de
+- **43:49.36** marketing movimento é um fenômeno
+- **43:52.40** sociológico padrão ele vai acontecer com
+- **43:54.32** ou sem você as pessoas elas t tendência
+- **43:57.60** natural a seguir movimento a escolha que
+- **43:59.24** você tem que fazer é as pessoas vão
+- **44:00.96** seguir o seu movimento ou vão seguir o
+- **44:03.12** movimento de um concorrente porque algum
+- **44:04.60** elas vão seguir o mimetismo é um troço
+- **44:07.12** que naturalmente faz parte do ser humano
+- **44:09.00** então o ser humano ele precisa mimetizar
+- **44:12.16** ele precisa copiar e se ajustar ao
+- **44:15.16** comportamento coletivo isso é uma coisa
+- **44:17.40** intrínseca já que a gente associa a
+- **44:20.12** falta de amor com a morte para um ser
+- **44:23.28** humano para um ser humano a falta do
+- **44:26.20** amor social
+- **44:27.84** significa morte para um ser humano a
+- **44:30.24** falta do amor social
+- **44:32.48** significa não
+- **44:35.68** sobrevivência uma criança abandonada não
+- **44:38.20** sobrevive uma criança Não Amada não
+- **44:39.88** sobrevive então se eu for aceito
+- **44:42.40** reconhecido e amado pelo meio eu me
+- **44:44.92** sinto seguro como humano porque o ser
+- **44:47.40** humano ele é um ser social é uma
+- **44:49.88** tendência natural A escolha é você vai
+- **44:53.72** usar dessa tendência natural ou você vai
+- **44:56.40** contra essa tendência natural só que
+- **44:58.60** contra a natureza é o negócio faz menor
+- **45:04.00** sentido e contra a natureza não faz o
+- **45:07.40** menor sentido
+- **45:09.08** tá então é interessante que eu aprenda
+- **45:11.52** aí a favor dessa tendência natural e
+- **45:13.48** aprenda a utilizar os pilares da criação
+- **45:15.64** de movimento na minha comunicação né o
+- **45:18.92** discurso o discurso ideológico que é que
+- **45:21.16** eu vou ensinar para vocês amanhã é a
+- **45:22.84** coisa mais importante porque quando eu
+- **45:24.48** crio esse discurso ideológico que ele é
+- **45:27.60** ele é feito de três coisas né um
+- **45:29.56** discurso ideológico ele é feito de causa
+- **45:32.44** luta e legado então eu mapeio causa
+- **45:36.20** mapeio luta e mapeio legado Amanhã eu
+- **45:39.16** vou
+- **45:39.80** explicar isso forma o meu
+- **45:42.48** discurso quando eu chego no meu discurso
+- **45:45.24** ideológico que é a parte mais importante
+- **45:47.72** de um movimento é o discurso ideológico
+- **45:50.60** de fato tá alinhado com você que é o
+- **45:53.32** líder depois eu extraio desse discurso
+- **45:56.00** os sete elementos
+- **45:57.72** grande ideal
+- **46:02.96** inimigo comunidade
+- **46:06.04** aí elementos os elementos da comunidade
+- **46:09.28** Eu extraio também mitos então eu eu
+- **46:11.96** extraio história de
+- **46:16.64** criação jornada do líder argumentos da
+- **46:19.76** causa símbolos rituais culos jargões
+- **46:23.64** bordões mantras eu extraio tudo isso do
+- **46:26.72** meu meu discurso ideológico então se eu
+- **46:28.80** tenho clareza do discurso ideológico já
+- **46:31.40** é um de um passo para extrair
+- **46:33.44** depois os sete elementos da criação de
+- **46:36.12** movimento só que existe uma parte
+- **46:38.24** importantíssima nisso que eu vou falar
+- **46:40.84** muito amanhã quando
+- **46:43.84** quando eu falo de subir nesses níveis da
+- **46:46.72** pirâmide a primeira coisa antes até de
+- **46:50.00** eu construir o meu discurso ideológico é
+- **46:52.16** eu saber em qual nível da pirâmide eu tô
+- **46:55.48** então vocês querem fazer um um exercício
+- **46:57.52** prático para saber em qual nível da
+- **46:59.56** pirâmide vocês estão vamos fazer um
+- **47:01.80** exercício prático aqui para saber em
+- **47:03.44** qual o nível da pirâmide vocês
+- **47:08.04** estão bora deixa eu abrir aqui no
+- **47:12.28** YouTube Vamos fazer um exercício prático
+- **47:15.32** escreve aí
+- **47:17.76** bora escreve aí bora meu Deus olha olha
+- **47:21.12** a thumbnail Olha a thumbnail que foi pro
+- **47:24.60** YouTube
+- **47:25.84** bicho sou eu com aquele cara sou eu
+- **47:28.40** rindo daquele cara meu Deus Olha
+- **47:32.72** thumbnail escreve aí bora que
+- **47:35.96** acontece que
+- **47:37.96** acontece como é que eu vou mapear Em
+- **47:40.96** qual nível eu estou beleza como é que eu
+- **47:44.60** vou mapear em qual dos níveis de
+- **47:46.84** comunicação eu estou é extremamente
+- **47:49.76** simples tá é extremamente simples vamos
+- **47:52.28** lá eu vou fazer para vocês cinco
+- **47:55.16** perguntas
+- **47:58.64** E essas cinco perguntas elas vão ser
+- **48:01.04** vocês vão poder responder de 0 a 10
+- **48:05.04** Beleza então eu vou fazer cinco
+- **48:07.32** perguntas e vocês vão responder de 0 a
+- **48:10.44** 10 de 0 a
+- **48:13.20** 10 a média final de 0 a 10 é a resposta
+- **48:18.80** beleza a média final de 0 a 10 é a
+- **48:21.32** resposta então por exemplo de 0 a 10 de
+- **48:24.84** 0 a 10 de de 0 a 10 primeira pergunta
+- **48:29.04** podem escrever nos comentários aí ou
+- **48:31.28** anotar de 0 a 10 o quanto você se sente
+- **48:36.48** capaz de vender o seu produto sem
+- **48:40.36** precisar explicar os entregáveis ou seja
+- **48:42.80** vou vou resumir o quanto sua audiência
+- **48:45.68** precisa saber detalhes de dentro do
+- **48:48.36** produto para querer comprar me dá uma
+- **48:50.76** resposta de 0 a
+- **48:53.76** 10 então o quanto você precisa
+- **48:57.32** falar dos entregáveis e detalhar
+- **48:59.12** entregáveis bônus horas de aula horas de
+- **49:01.68** curso para vender o seu produto é a
+- **49:04.20** primeira pergunta segunda
+- **49:06.72** pergunta o quanto você se considera de
+- **49:09.32** zer a 10 top of mind que que é top of
+- **49:12.52** mind o quanto eu sou pão na minha
+- **49:15.32** solução Elas Pensam no meu serviço Elas
+- **49:17.76** Pensam no meu produto Elas Pensam
+- **49:19.20** primeiro em
+- **49:21.00** mim de 0 a 10 o quanto você é o primeiro
+- **49:24.48** nome que vem quando as pessoas pensam no
+- **49:27.44** seu
+- **49:28.88** nicho
+- **49:32.44** beleza terceira pergunta de 0 a
+- **49:35.80** 10 o quanto a sua
+- **49:39.00** audiência segue os teus C Action Call to
+- **49:44.20** Action ou seja suas chamadas para ação
+- **49:46.56** se você falar escreve as pessoas
+- **49:48.20** escrevem você falar vem pra Live as
+- **49:50.40** pessoas vem se você falar clica as
+- **49:52.36** pessoas clicam se você falar se inscreve
+- **49:54.24** no evento as pessoas se inscrevem de zer
+- **49:56.76** 10 o quanto você mede o seu poder de
+- **50:00.28** CTA Beleza quarta pergunta de 0 a 10
+- **50:05.56** como você avalia sua média de
+- **50:09.36** retenção como você avalia sua média de
+- **50:11.92** retenção o quanto você é bom em manter a
+- **50:14.96** atenção das
+- **50:17.36** pessoas Beleza o quanto você é bom em
+- **50:21.40** manter a atenção das pessoas
+- **50:27.60** e a última pergunta e
+- **50:31.16** matadora o quanto as pessoas compram
+- **50:33.96** novamente de
+- **50:35.40** você quanto pessoas que já compraram de
+- **50:38.36** você tendem a querer acender ou renovar
+- **50:41.92** comprar novamente de você de 0 a
+- **50:46.24** 10 são cinco perguntas são cinco
+- **50:50.32** perguntas Agora vamos fazer um exercício
+- **50:53.40** Legal vamos fazer um exercício
+- **50:55.64** legal pega as respostas Gerais dessas
+- **50:59.84** perguntas tá Então imagina aqui ó que
+- **51:02.80** você respondeu que aqui é três aqui é
+- **51:06.84** quatro aqui é C aqui é sete e aqui é 4
+- **51:12.84** um exemplo tá aí eu vou somar eu vou
+- **51:15.84** somar eu vou
+- **51:18.52** somar ó vou Somar 3 + 4 + 5 + 7 mais 4
+- **51:28.52** deu
+- **51:29.52** 23 show agora vou dividir 23 por
+- **51:33.64** 5 deu
+- **51:38.12** 4.6
+- **51:39.68** Beleza então pega o número final que der
+- **51:43.44** a soma e divide por C divide pelas cinco
+- **51:46.84** perguntas que que eu vou encontrar a
+- **51:48.80** média Geral das cinco perguntas aí vai
+- **51:52.04** dar um número vai dar um número de vai
+- **51:56.32** dar o número de 0 a
+- **51:58.76** 10 vai dar algum número final de 0 a 10
+- **52:02.32** beleza Davi me explica agora por dessa
+- **52:05.40** do número final de 0 a 10 lembra da
+- **52:08.68** pirâmide lembra da pirâmide 1 2 3 são
+- **52:14.80** quatro níveis de 0 a TR a comunicação tá
+- **52:22.64** utilitária de TR a 5 Você já consegue
+- **52:25.92** construir uma comunicação
+- **52:33.48** emocional de c a oito você tem
+- **52:36.24** princípios da construção de uma
+- **52:38.00** comunidade você já é um pouco capaz de
+- **52:40.96** gerar
+- **52:45.92** pertencimento de 8 a
+- **52:49.48** 10 você tem mesmo que inconscientemente
+- **52:53.48** e mesmo que sem método você tem Pilares
+- **52:56.80** e e e uma comunicação mais ideológica
+- **53:00.24** não quer dizer que você tenha um
+- **53:01.48** movimento como um todo mas você tenha
+- **53:03.92** uma comunicação
+- **53:06.92** ideológica já muitas vezes até natural
+- **53:09.88** de você beleza então sabendo a sua conta
+- **53:14.08** final do número final dividido por
+- **53:17.20** C você consegue sempre chegar no
+- **53:19.72** denominador comum que é o seu nível
+- **53:24.28** atual E aí qual de nível atual de
+- **53:28.20** vocês vocês tão empresa tão marca tão
+- **53:36.04** comunidade qual está o nível atual de
+- **53:38.64** vocês esse exercício é esse
+- **53:41.52** exercício é massa para caramba cara é
+- **53:43.80** muito legal muito legal fazer
+- **53:46.16** exercício Qual tá o nível atual de
+- **53:50.28** vocês escreve
+- **53:52.76** aí aí no momento em que eu sei o meu
+- **53:55.76** nível atual o que que eu preciso eu
+- **53:57.36** preciso saber como subir de nível então
+- **53:59.28** a pergunta que talvez você me faça é
+- **54:00.92** Davi que que eu preciso aplicar para
+- **54:03.80** criar um
+- **54:05.48** movimento que que eu preciso aplicar
+- **54:07.84** para criar um movimento a resposta tá na
+- **54:10.96** descrição desse vídeo aqui na descrição
+- **54:13.92** desse vídeo tem a aplicação você vai
+- **54:17.92** poder preencher um formulário de
+- **54:19.24** inscrição pro nosso programa de
+- **54:21.52** implementação onde eu eu
+- **54:24.04** pessoalmente crio junto com você os seu
+- **54:26.60** movimento e acompanho todo o
+- **54:28.44** reposicionamento da sua comunicação para
+- **54:30.56** você se posicionar como liderança de
+- **54:32.12** movimento construir uma comunidade
+- **54:34.20** forte escalar com muito mais facilidade
+- **54:37.08** que que você vai fazer se faz sentido
+- **54:38.96** para você ter o meu acompanhamento e a
+- **54:40.60** minha ajuda para criar o seu movimento e
+- **54:42.68** ajustar sua comunicação para você
+- **54:44.12** escalar Você vai clicar aqui embaixo no
+- **54:46.68** link que tem na
+- **54:48.36** descrição e você vai preencher o
+- **54:52.48** formulário depois desse formulário tem
+- **54:54.80** uma análise do meu time seu vai receber
+- **54:56.76** uma análise gratuita se você for
+- **54:58.44** aprovado no formulário tá caso você seja
+- **55:01.48** aprovado no formulário você vai receber
+- **55:03.76** uma análise gratuita da sua comunicação
+- **55:05.76** com o meu time então meu time vai
+- **55:07.60** literalmente entrar numa reunião com
+- **55:08.96** você entender exatamente em qual nível
+- **55:11.28** da pirâmide você tá e te D
+- **55:13.16** direcionamentos práticos do que você
+- **55:14.92** pode mudar e do que você deve
+- **55:16.20** implementar para melhorar isso aí E caso
+- **55:19.16** a gente entenda que você é o tipo de
+- **55:20.88** negócio que eu posso ajudar você vai
+- **55:23.00** receber uma proposta especialíssima uma
+- **55:25.84** de de uma oferta especial para
+- **55:27.80** fazer parte de um dos Nossos programas
+- **55:30.00** de implementação seja o ether Academy de
+- **55:33.56** 5.000 por ano com plataforma e aula ao
+- **55:36.28** vivo semanal comigo que era mensal agora
+- **55:38.60** vai para semanal galera da ter Academy
+- **55:40.84** pode bater palma nossas aulas a partir
+- **55:43.32** do mês que vem começaram a ser semanais
+- **55:46.20** ou o Eternity que é o nosso programa
+- **55:48.40** mais avançado de implementação que custa
+- **55:50.60** r$ 2 20.000 e que eu te acompanho de uma
+- **55:53.60** maneira muito mais próxima com quatro
+- **55:55.40** entregas personalizadas por mês uma
+- **55:58.04** imersão presencial de TRS dias então
+- **56:01.00** escreve aqui embaixo tá quer dizer clica
+- **56:05.56** no link aí tem um link aí não tem clica
+- **56:07.48** no link aí para preencher a aplicação e
+- **56:10.24** fazer parte de um dos Nossos programas
+- **56:13.36** Beleza você preenche a aplicação fala
+- **56:15.28** com o meu time que eles te dão todos os
+- **56:17.52** detalhes minha gente ó lembrando as
+- **56:20.04** lives diárias elas agora acontecem
+- **56:22.48** através do YouTube todos os dias no
+- **56:24.72** YouTube
+- **56:26.40** todo dia as lives diárias acontecem no
+- **56:28.52** YouTube agora então já vai lá no meu
+- **56:31.60** canal do YouTube Ó aqui embaixo mesmo e
+- **56:34.56** ativa o Sininho sabe o famoso Sininho
+- **56:37.60** ativa as notificações do canal para toda
+- **56:39.76** vez que eu abrir Live meio-dia o YouTube
+- **56:42.28** notificar vocês e eu poder dar essas
+- **56:44.68** aulas mais aprofundadas essas aulas mais
+- **56:47.48** diferenciadas e realmente com Ipad com
+- **56:50.04** exemplos abrindo coisa aqui e dando
+- **56:53.04** conteúdos mais aprofundados para vocês
+- **56:55.68** beleza meus
+- **56:57.24** queridos beijo para vocês estamos junos
+- **56:59.92** servi ser visto ser lembrado boa semana
+- **57:02.72** idealistas amanhã ao vivo vamos falar
+- **57:06.12** sobre a construção de um discurso
+- **57:07.64** ideológico Tá então não se esqueça de
+- **57:10.40** vir amanhã ao vivo a gente vai falar
+- **57:12.40** sobre construção de um discurso
+- **57:14.00** ideológico que é o primeiro passo mais
+- **57:16.28** importante para você conseguir criar um
+- **57:18.48** movimento beijo para vocês estamos junto
+- **57:21.12** conta comigo
+<!-- TRANSCRIPT-END -->

@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-004b547c9a2f6b48bbf9
+name: ads-test
 description: "Desenhar e ler experimentos de mídia com hipótese, métrica e janela. Use em Tráfego / Mídia paga."
 metadata:
   departamento: trafego
   especialista: frederick-vallaeys
   skill-id: TRF-MID-03
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # ads-test
 
 ## Especialista e contexto

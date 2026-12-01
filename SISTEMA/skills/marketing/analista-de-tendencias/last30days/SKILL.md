@@ -1,5 +1,5 @@
 ---
-name: oracle-skill-68769231dbce179057cc
+name: last30days
 version: 3.23.1
 description: Research what people actually say about any topic in the last 30 days.
   Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket,
@@ -71,12 +71,11 @@ metadata:
   departamento: marketing
   especialista: analista-de-tendencias
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 # last30days
 
 Especialista digital: Analista de tendências.
 
-Leia e aplique o [procedimento completo](../../../../recursos-skills/last-30-days/skills/last30days/SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/last-30-days/skills/last30days`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
+Leia e aplique o [procedimento completo](../../../../recursos-skills/last-30-days/skills/last30days/UPSTREAM-SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/last-30-days/skills/last30days`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
 
 [[SISTEMA/skills/marketing/analista-de-tendencias/indice|Especialista]] · [[SISTEMA/skills/marketing/indice|Departamento]]

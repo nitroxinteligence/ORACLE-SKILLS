@@ -669,7 +669,7 @@
         "SISTEMA/Tutoriais/produtividade-e-metas/modelo-oaati-para-alcancar-metas.md"
       ]
     },
-    "SISTEMA/prompts/AI Frontliner \u2014 GPT-6 Astra \u2014 9 prompts.md": {
+    "SISTEMA/prompts/AI Frontliner — GPT-6 Astra — 9 prompts.md": {
       "department_id": "unassigned",
       "dependencies": [
         {
@@ -687,9 +687,9 @@
       "dependencies_reviewed": true,
       "id": "prompt-8ad72a399b6fc16d91d9",
       "license_reviewed": true,
-      "name": "AI Frontliner \u2014 GPT-6 Astra \u2014 9 prompts",
+      "name": "AI Frontliner — GPT-6 Astra — 9 prompts",
       "required_files": [
-        "SISTEMA/prompts/AI Frontliner \u2014 GPT-6 Astra \u2014 9 prompts.md"
+        "SISTEMA/prompts/AI Frontliner — GPT-6 Astra — 9 prompts.md"
       ]
     },
     "SISTEMA/prompts/ai-cowork/oferta-e-entrega/the-meeting-summarizer.md": {
@@ -1060,125 +1060,69 @@
         "SISTEMA/prompts/produtos-agentes-sistemas/arquitetura/parallel-task-coordinator.md"
       ]
     },
-    "SISTEMA/skills/codigo/engenheiro-de-software/branch-pr-distribuicao/SKILL.md": {
-      "department_id": "code",
-      "dependencies": [],
-      "dependencies_reviewed": true,
-      "id": "skill-4a7b49082b8bb418e991",
-      "license_reviewed": true,
-      "name": "branch-pr-distribuicao",
-      "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/branch-pr/SKILL.md",
-        "SISTEMA/skills/codigo/engenheiro-de-software/branch-pr-distribuicao/SKILL.md"
-      ]
-    },
     "SISTEMA/skills/codigo/engenheiro-de-software/branch-pr/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "branch-pr",
       "id": "skill-1ce325d654022a59eb16",
       "license_reviewed": true,
       "name": "branch-pr",
       "required_files": [
-        "SISTEMA/recursos-skills/code/skills/branch-pr/SKILL.md",
+        "SISTEMA/recursos-skills/code/skills/branch-pr/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/branch-pr/SKILL.md"
-      ]
-    },
-    "SISTEMA/skills/codigo/engenheiro-de-software/chained-pr-distribuicao/SKILL.md": {
-      "department_id": "code",
-      "dependencies": [],
-      "dependencies_reviewed": true,
-      "id": "skill-7556919a5203370b5317",
-      "license_reviewed": true,
-      "name": "chained-pr-distribuicao",
-      "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/chained-pr/SKILL.md",
-        "SISTEMA/recursos-skills/code/internal/assets/skills/chained-pr/references/chaining-details.md",
-        "SISTEMA/skills/codigo/engenheiro-de-software/chained-pr-distribuicao/SKILL.md"
       ]
     },
     "SISTEMA/skills/codigo/engenheiro-de-software/chained-pr/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "chained-pr",
       "id": "skill-cc935454bcc745b8aa05",
       "license_reviewed": true,
       "name": "chained-pr",
       "required_files": [
-        "SISTEMA/recursos-skills/code/skills/chained-pr/SKILL.md",
+        "SISTEMA/recursos-skills/code/skills/chained-pr/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/code/skills/chained-pr/references/chaining-details.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/chained-pr/SKILL.md"
-      ]
-    },
-    "SISTEMA/skills/codigo/engenheiro-de-software/cognitive-doc-design-distribuicao/SKILL.md": {
-      "department_id": "code",
-      "dependencies": [],
-      "dependencies_reviewed": true,
-      "id": "skill-ee2f5d83dea4c9f36201",
-      "license_reviewed": true,
-      "name": "cognitive-doc-design-distribuicao",
-      "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/cognitive-doc-design/SKILL.md",
-        "SISTEMA/skills/codigo/engenheiro-de-software/cognitive-doc-design-distribuicao/SKILL.md"
       ]
     },
     "SISTEMA/skills/codigo/engenheiro-de-software/cognitive-doc-design/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "cognitive-doc-design",
       "id": "skill-0bd2898afe3f1bdb4f0b",
       "license_reviewed": true,
       "name": "cognitive-doc-design",
       "required_files": [
-        "SISTEMA/recursos-skills/code/skills/cognitive-doc-design/SKILL.md",
+        "SISTEMA/recursos-skills/code/skills/cognitive-doc-design/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/cognitive-doc-design/SKILL.md"
-      ]
-    },
-    "SISTEMA/skills/codigo/engenheiro-de-software/comment-writer-distribuicao/SKILL.md": {
-      "department_id": "code",
-      "dependencies": [],
-      "dependencies_reviewed": true,
-      "id": "skill-77166f176a312aa7079f",
-      "license_reviewed": true,
-      "name": "comment-writer-distribuicao",
-      "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/comment-writer/SKILL.md",
-        "SISTEMA/skills/codigo/engenheiro-de-software/comment-writer-distribuicao/SKILL.md"
       ]
     },
     "SISTEMA/skills/codigo/engenheiro-de-software/comment-writer/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "comment-writer",
       "id": "skill-abb9c4ea4dad1b721b1c",
       "license_reviewed": true,
       "name": "comment-writer",
       "required_files": [
-        "SISTEMA/recursos-skills/code/skills/comment-writer/SKILL.md",
+        "SISTEMA/recursos-skills/code/skills/comment-writer/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/comment-writer/SKILL.md"
-      ]
-    },
-    "SISTEMA/skills/codigo/engenheiro-de-software/gentle-ai-bench-distribuicao/SKILL.md": {
-      "department_id": "code",
-      "dependencies": [],
-      "dependencies_reviewed": true,
-      "id": "skill-4daa1a2d174b991230cf",
-      "license_reviewed": true,
-      "name": "gentle-ai-bench-distribuicao",
-      "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/gentle-ai-bench/SKILL.md",
-        "SISTEMA/skills/codigo/engenheiro-de-software/gentle-ai-bench-distribuicao/SKILL.md"
       ]
     },
     "SISTEMA/skills/codigo/engenheiro-de-software/gentle-ai-bench/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gentle-ai-bench",
       "id": "skill-865776d569bbe9f5d27b",
       "license_reviewed": true,
       "name": "gentle-ai-bench",
       "required_files": [
-        "SISTEMA/recursos-skills/code/skills/gentle-ai-bench/SKILL.md",
+        "SISTEMA/recursos-skills/code/skills/gentle-ai-bench/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/gentle-ai-bench/SKILL.md"
       ]
     },
@@ -1186,11 +1130,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gentle-ai-collab-perfect",
       "id": "skill-8f6dbf114235e3931bf5",
       "license_reviewed": true,
       "name": "gentle-ai-collab-perfect",
       "required_files": [
-        "SISTEMA/recursos-skills/code/skills/gentle-ai-collab-perfect/SKILL.md",
+        "SISTEMA/recursos-skills/code/skills/gentle-ai-collab-perfect/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/gentle-ai-collab-perfect/SKILL.md"
       ]
     },
@@ -1198,11 +1143,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "go-testing",
       "id": "skill-de8b3b2ac75f308f6415",
       "license_reviewed": true,
       "name": "go-testing",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/go-testing/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/go-testing/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/code/internal/assets/skills/go-testing/references/examples.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/go-testing/SKILL.md"
       ]
@@ -1211,11 +1157,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "hermes-ephemeral-delegation",
       "id": "skill-f3e6bd0a0afb2baea6e1",
       "license_reviewed": true,
       "name": "hermes-ephemeral-delegation",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/hermes-ephemeral-delegation/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/hermes-ephemeral-delegation/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/code/internal/assets/skills/hermes-ephemeral-delegation/references/tuning-knobs.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/hermes-ephemeral-delegation/SKILL.md"
       ]
@@ -1224,11 +1171,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "issue-creation",
       "id": "skill-a7fc1d31f40144026e2f",
       "license_reviewed": true,
       "name": "issue-creation",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/issue-creation/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/issue-creation/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/code/internal/assets/skills/issue-creation/references/delegated-workflow-actions.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/issue-creation/SKILL.md"
       ]
@@ -1237,11 +1185,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "issue-root-resolution",
       "id": "skill-2b206b15a386facb6fe0",
       "license_reviewed": true,
       "name": "issue-root-resolution",
       "required_files": [
-        "SISTEMA/recursos-skills/code/skills/issue-root-resolution/SKILL.md",
+        "SISTEMA/recursos-skills/code/skills/issue-root-resolution/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/issue-root-resolution/SKILL.md"
       ]
     },
@@ -1249,11 +1198,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "judgment-day",
       "id": "skill-492ac703adea3f15484e",
       "license_reviewed": true,
       "name": "judgment-day",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/judgment-day/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/judgment-day/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/code/internal/assets/skills/judgment-day/references/prompts-and-formats.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/judgment-day/SKILL.md"
       ]
@@ -1262,37 +1212,27 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "rdd-advisory-transport",
       "id": "skill-fe83a567fa90f6e9aae0",
       "license_reviewed": true,
       "name": "rdd-advisory-transport",
       "required_files": [
-        "SISTEMA/recursos-skills/code/skills/rdd-advisory-transport/SKILL.md",
+        "SISTEMA/recursos-skills/code/skills/rdd-advisory-transport/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/code/skills/rdd-advisory-transport/references/issue-impact-matrix.md",
         "SISTEMA/recursos-skills/code/skills/rdd-advisory-transport/references/shared-advisory-transport-proposal.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/rdd-advisory-transport/SKILL.md"
-      ]
-    },
-    "SISTEMA/skills/codigo/engenheiro-de-software/rdd-defect-workflow-distribuicao/SKILL.md": {
-      "department_id": "code",
-      "dependencies": [],
-      "dependencies_reviewed": true,
-      "id": "skill-d6128fb189e88a4483d6",
-      "license_reviewed": true,
-      "name": "rdd-defect-workflow-distribuicao",
-      "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/rdd-defect-workflow/SKILL.md",
-        "SISTEMA/skills/codigo/engenheiro-de-software/rdd-defect-workflow-distribuicao/SKILL.md"
       ]
     },
     "SISTEMA/skills/codigo/engenheiro-de-software/rdd-defect-workflow/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "rdd-defect-workflow",
       "id": "skill-5691797ed52ebd08fcf4",
       "license_reviewed": true,
       "name": "rdd-defect-workflow",
       "required_files": [
-        "SISTEMA/recursos-skills/code/skills/rdd-defect-workflow/SKILL.md",
+        "SISTEMA/recursos-skills/code/skills/rdd-defect-workflow/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/rdd-defect-workflow/SKILL.md"
       ]
     },
@@ -1300,11 +1240,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sdd-apply",
       "id": "skill-f18a25170ef8ea941534",
       "license_reviewed": true,
       "name": "sdd-apply",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-apply/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-apply/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-apply/strict-tdd.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/sdd-apply/SKILL.md"
       ]
@@ -1313,11 +1254,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sdd-archive",
       "id": "skill-2a0668adaf84007cd8d6",
       "license_reviewed": true,
       "name": "sdd-archive",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-archive/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-archive/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/sdd-archive/SKILL.md"
       ]
     },
@@ -1325,11 +1267,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sdd-design",
       "id": "skill-74789e4e9abe57ef7ce7",
       "license_reviewed": true,
       "name": "sdd-design",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-design/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-design/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-design/references/threat-matrix.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/sdd-design/SKILL.md"
       ]
@@ -1338,11 +1281,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sdd-explore",
       "id": "skill-43c8d7a833af35656f69",
       "license_reviewed": true,
       "name": "sdd-explore",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-explore/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-explore/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/sdd-explore/SKILL.md"
       ]
     },
@@ -1350,11 +1294,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sdd-init",
       "id": "skill-1e122c0f47aaf8cd3654",
       "license_reviewed": true,
       "name": "sdd-init",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-init/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-init/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-init/references/init-details.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/sdd-init/SKILL.md"
       ]
@@ -1363,11 +1308,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sdd-onboard",
       "id": "skill-dfd10c78ac1dbf7cded8",
       "license_reviewed": true,
       "name": "sdd-onboard",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-onboard/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-onboard/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/sdd-onboard/SKILL.md"
       ]
     },
@@ -1375,11 +1321,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sdd-propose",
       "id": "skill-b3a0740ec22d5207e8f2",
       "license_reviewed": true,
       "name": "sdd-propose",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-propose/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-propose/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/sdd-propose/SKILL.md"
       ]
     },
@@ -1387,11 +1334,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sdd-research",
       "id": "skill-20e3f1381f2049f4eaf6",
       "license_reviewed": true,
       "name": "sdd-research",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-research/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-research/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/sdd-research/SKILL.md"
       ]
     },
@@ -1399,11 +1347,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sdd-spec",
       "id": "skill-418a97b9805ba11b8683",
       "license_reviewed": true,
       "name": "sdd-spec",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-spec/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-spec/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/sdd-spec/SKILL.md"
       ]
     },
@@ -1411,11 +1360,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sdd-tasks",
       "id": "skill-0386bd74de76e7020c51",
       "license_reviewed": true,
       "name": "sdd-tasks",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-tasks/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-tasks/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/sdd-tasks/SKILL.md"
       ]
     },
@@ -1423,11 +1373,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sdd-verify",
       "id": "skill-87a59d290da9aa8eb94b",
       "license_reviewed": true,
       "name": "sdd-verify",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-verify/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-verify/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-verify/references/report-format.md",
         "SISTEMA/recursos-skills/code/internal/assets/skills/sdd-verify/strict-tdd-verify.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/sdd-verify/SKILL.md"
@@ -1437,11 +1388,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "skill-creator",
       "id": "skill-d24f87717dc9ffc7afeb",
       "license_reviewed": true,
       "name": "skill-creator",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/skill-creator/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/skill-creator/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/code/internal/assets/skills/skill-creator/references/skill-style-guide.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/skill-creator/SKILL.md"
       ]
@@ -1450,11 +1402,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "skill-improver",
       "id": "skill-5c4d9c1a5d45d258e5e1",
       "license_reviewed": true,
       "name": "skill-improver",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/skill-improver/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/skill-improver/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/code/internal/assets/skills/skill-improver/references/skill-style-guide.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/skill-improver/SKILL.md"
       ]
@@ -1463,59 +1416,38 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "skill-registry",
       "id": "skill-2fd37b5776dc2210a3a1",
       "license_reviewed": true,
       "name": "skill-registry",
       "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/skill-registry/SKILL.md",
+        "SISTEMA/recursos-skills/code/internal/assets/skills/skill-registry/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/skill-registry/SKILL.md"
-      ]
-    },
-    "SISTEMA/skills/codigo/engenheiro-de-software/systemic-issue-triage-distribuicao/SKILL.md": {
-      "department_id": "code",
-      "dependencies": [],
-      "dependencies_reviewed": true,
-      "id": "skill-e45a45514947f52e6807",
-      "license_reviewed": true,
-      "name": "systemic-issue-triage-distribuicao",
-      "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/systemic-issue-triage/SKILL.md",
-        "SISTEMA/skills/codigo/engenheiro-de-software/systemic-issue-triage-distribuicao/SKILL.md"
       ]
     },
     "SISTEMA/skills/codigo/engenheiro-de-software/systemic-issue-triage/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "systemic-issue-triage",
       "id": "skill-6cf9254de924c54f18eb",
       "license_reviewed": true,
       "name": "systemic-issue-triage",
       "required_files": [
-        "SISTEMA/recursos-skills/code/skills/systemic-issue-triage/SKILL.md",
+        "SISTEMA/recursos-skills/code/skills/systemic-issue-triage/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/systemic-issue-triage/SKILL.md"
-      ]
-    },
-    "SISTEMA/skills/codigo/engenheiro-de-software/work-unit-commits-distribuicao/SKILL.md": {
-      "department_id": "code",
-      "dependencies": [],
-      "dependencies_reviewed": true,
-      "id": "skill-a10c97e1640eb33f84ef",
-      "license_reviewed": true,
-      "name": "work-unit-commits-distribuicao",
-      "required_files": [
-        "SISTEMA/recursos-skills/code/internal/assets/skills/work-unit-commits/SKILL.md",
-        "SISTEMA/skills/codigo/engenheiro-de-software/work-unit-commits-distribuicao/SKILL.md"
       ]
     },
     "SISTEMA/skills/codigo/engenheiro-de-software/work-unit-commits/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "work-unit-commits",
       "id": "skill-0f0e17c34b9fe41ade7f",
       "license_reviewed": true,
       "name": "work-unit-commits",
       "required_files": [
-        "SISTEMA/recursos-skills/code/skills/work-unit-commits/SKILL.md",
+        "SISTEMA/recursos-skills/code/skills/work-unit-commits/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/engenheiro-de-software/work-unit-commits/SKILL.md"
       ]
     },
@@ -1523,11 +1455,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brandkit",
       "id": "skill-d8ba388519d9305a9c00",
       "license_reviewed": true,
       "name": "brandkit",
       "required_files": [
-        "SISTEMA/recursos-skills/frontend/skills/brandkit/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/brandkit/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/brandkit/SKILL.md"
       ]
     },
@@ -1535,11 +1468,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brutalist-skill",
       "id": "skill-a6894587f724da24b4e9",
       "license_reviewed": true,
       "name": "brutalist-skill",
       "required_files": [
-        "SISTEMA/recursos-skills/frontend/skills/brutalist-skill/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/brutalist-skill/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/brutalist-skill/SKILL.md"
       ]
     },
@@ -1547,11 +1481,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gpt-tasteskill",
       "id": "skill-cea91cc44d2478fc15b5",
       "license_reviewed": true,
       "name": "gpt-tasteskill",
       "required_files": [
-        "SISTEMA/recursos-skills/frontend/skills/gpt-tasteskill/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/gpt-tasteskill/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/gpt-tasteskill/SKILL.md"
       ]
     },
@@ -1559,11 +1494,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "image-to-code-skill",
       "id": "skill-ca5465c28958cb0ef3b3",
       "license_reviewed": true,
       "name": "image-to-code-skill",
       "required_files": [
-        "SISTEMA/recursos-skills/frontend/skills/image-to-code-skill/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/image-to-code-skill/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/image-to-code-skill/SKILL.md"
       ]
     },
@@ -1571,11 +1507,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "imagegen-frontend-mobile",
       "id": "skill-e32dc2159841dbc14494",
       "license_reviewed": true,
       "name": "imagegen-frontend-mobile",
       "required_files": [
-        "SISTEMA/recursos-skills/frontend/skills/imagegen-frontend-mobile/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/imagegen-frontend-mobile/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/imagegen-frontend-mobile/SKILL.md"
       ]
     },
@@ -1583,11 +1520,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "imagegen-frontend-web",
       "id": "skill-bcd155a3a4b27f9da7df",
       "license_reviewed": true,
       "name": "imagegen-frontend-web",
       "required_files": [
-        "SISTEMA/recursos-skills/frontend/skills/imagegen-frontend-web/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/imagegen-frontend-web/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/imagegen-frontend-web/SKILL.md"
       ]
     },
@@ -1595,6 +1533,7 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "impeccable",
       "id": "skill-4396c6650ed263d62318",
       "license_reviewed": true,
       "name": "impeccable",
@@ -1694,11 +1633,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "minimalist-skill",
       "id": "skill-85d1cfb9bcdd82dafe5e",
       "license_reviewed": true,
       "name": "minimalist-skill",
       "required_files": [
-        "SISTEMA/recursos-skills/frontend/skills/minimalist-skill/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/minimalist-skill/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/minimalist-skill/SKILL.md"
       ]
     },
@@ -1706,11 +1646,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "output-skill",
       "id": "skill-2eb9dfdefc41c7e3ecf3",
       "license_reviewed": true,
       "name": "output-skill",
       "required_files": [
-        "SISTEMA/recursos-skills/frontend/skills/output-skill/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/output-skill/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/output-skill/SKILL.md"
       ]
     },
@@ -1718,11 +1659,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "redesign-skill",
       "id": "skill-24588c8381fdccb6c47c",
       "license_reviewed": true,
       "name": "redesign-skill",
       "required_files": [
-        "SISTEMA/recursos-skills/frontend/skills/redesign-skill/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/redesign-skill/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/redesign-skill/SKILL.md"
       ]
     },
@@ -1730,6 +1672,7 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "richard-design",
       "id": "skill-77980fa63792f346f0c7",
       "license_reviewed": true,
       "name": "richard-design",
@@ -1772,7 +1715,6 @@
         "SISTEMA/skills/codigo/frontend/richard-design/assets/2022255404743381289__4.jpg",
         "SISTEMA/skills/codigo/frontend/richard-design/assets/2022255404743381289__5.jpg",
         "SISTEMA/skills/codigo/frontend/richard-design/assets/2023777916673220817__q__1.jpg",
-        "SISTEMA/skills/codigo/frontend/richard-design/assets/2024076972565963186__q__1.mp4",
         "SISTEMA/skills/codigo/frontend/richard-design/assets/2024141244717281514__1.jpg",
         "SISTEMA/skills/codigo/frontend/richard-design/assets/2025246347587162602__q__1.jpg",
         "SISTEMA/skills/codigo/frontend/richard-design/assets/2026605258152038780__1.jpg",
@@ -1844,11 +1786,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "soft-skill",
       "id": "skill-f9ecda171be74b0ee641",
       "license_reviewed": true,
       "name": "soft-skill",
       "required_files": [
-        "SISTEMA/recursos-skills/frontend/skills/soft-skill/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/soft-skill/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/soft-skill/SKILL.md"
       ]
     },
@@ -1856,12 +1799,13 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "stitch-skill",
       "id": "skill-e33560faa59ff119c0d7",
       "license_reviewed": true,
       "name": "stitch-skill",
       "required_files": [
         "SISTEMA/recursos-skills/frontend/skills/stitch-skill/DESIGN.md",
-        "SISTEMA/recursos-skills/frontend/skills/stitch-skill/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/stitch-skill/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/stitch-skill/SKILL.md"
       ]
     },
@@ -1869,11 +1813,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "taste-skill-v1",
       "id": "skill-acfae1f1e0f0a962d092",
       "license_reviewed": true,
       "name": "taste-skill-v1",
       "required_files": [
-        "SISTEMA/recursos-skills/frontend/skills/taste-skill-v1/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/taste-skill-v1/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/taste-skill-v1/SKILL.md"
       ]
     },
@@ -1881,11 +1826,12 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "taste-skill",
       "id": "skill-593f3ff36df91bd47a41",
       "license_reviewed": true,
       "name": "taste-skill",
       "required_files": [
-        "SISTEMA/recursos-skills/frontend/skills/taste-skill/SKILL.md",
+        "SISTEMA/recursos-skills/frontend/skills/taste-skill/UPSTREAM-SKILL.md",
         "SISTEMA/skills/codigo/frontend/taste-skill/SKILL.md"
       ]
     },
@@ -1893,27 +1839,27 @@
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "ask-matt",
       "id": "skill-c43319bf2d8defe25dc0",
       "license_reviewed": true,
       "name": "ask-matt",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/01-getting-started/ask-matt/PHASE-BOUNDARIES.md",
         "SISTEMA/skills/codigo/matt-pocock/01-getting-started/ask-matt/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/01-getting-started/ask-matt/agents/openai.yaml"
       ],
-      "source_sha256": "8b8e41d2976f1e3e3fdc3db3b0e2615d4ba6af30aa470d234f98727175fa0208"
+      "entry_role": "skill",
+      "source_sha256": "57ed70ddf3ac8bc89a60f9082e59102c0d84b41e56e11372a13d79d195976155",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/01-getting-started/setup-matt-pocock-skills/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "setup-matt-pocock-skills",
       "id": "skill-e76b56ce1c80259ec184",
       "license_reviewed": true,
       "name": "setup-matt-pocock-skills",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/01-getting-started/setup-matt-pocock-skills/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/01-getting-started/setup-matt-pocock-skills/agents/openai.yaml",
@@ -1923,249 +1869,265 @@
         "SISTEMA/skills/codigo/matt-pocock/01-getting-started/setup-matt-pocock-skills/issue-tracker-local.md",
         "SISTEMA/skills/codigo/matt-pocock/01-getting-started/setup-matt-pocock-skills/triage-labels.md"
       ],
-      "source_sha256": "30859546b847f6da501279ad0f9fca88521608f1ddafb9bbb181e560e2e7105d"
+      "entry_role": "skill",
+      "source_sha256": "6d45ac98243520ad673bad8078fd77eefd6a817d2a36023963b2a00096571ec3",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/02-main-flow/code-review/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "code-review",
       "id": "skill-83a90a3677ff4efd44d7",
       "license_reviewed": true,
       "name": "code-review",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/02-main-flow/code-review/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/02-main-flow/code-review/agents/openai.yaml"
       ],
-      "source_sha256": "214e9b71ff469207843fa5db0c11c00a46df3bb10f2ac3bf0efe7e59528c4a6d"
+      "entry_role": "skill",
+      "source_sha256": "47f4e52c21694def9c7c11cbfbf891ca35eac7a93e395797515be3c8a409ae50",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/02-main-flow/grill-with-docs/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "grill-with-docs",
       "id": "skill-8b80479387c17b07129b",
       "license_reviewed": true,
       "name": "grill-with-docs",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/02-main-flow/grill-with-docs/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/02-main-flow/grill-with-docs/agents/openai.yaml"
       ],
-      "source_sha256": "0dc2c49d965da6f0ea768c76ed40bdd7ad3fa5456f56c8e13d3de780fdebd7ef"
+      "entry_role": "skill",
+      "source_sha256": "fc6401cbf34f1f3b6cb5e97253e25671d822733fc3f985117fe0d162639abf61",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/02-main-flow/implement/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "implement",
       "id": "skill-422eaae96209d5e6f0be",
       "license_reviewed": true,
       "name": "implement",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/02-main-flow/implement/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/02-main-flow/implement/agents/openai.yaml"
       ],
-      "source_sha256": "c95a65c0cd021329f70ebe7b1a623c3f9fef5a08a6a76e72b37b7239c000a044"
+      "entry_role": "skill",
+      "source_sha256": "dc27831f466b865bf9e95f28c9361e9e99d59bcfb72a9585aa49a6829b3de3f8",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/02-main-flow/to-spec/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "to-spec",
       "id": "skill-54c2cd5f3b4a8c938787",
       "license_reviewed": true,
       "name": "to-spec",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/02-main-flow/to-spec/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/02-main-flow/to-spec/agents/openai.yaml"
       ],
-      "source_sha256": "0444a21faccd4f73671b3885bc7ad2bb664c02365deb5e4b9a5742ebc55c0043"
+      "entry_role": "skill",
+      "source_sha256": "13c5b992d278aa49f366e6baa8acf76e99e130e7a80ca9b813ff20ff9528e617",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/02-main-flow/to-tickets/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "to-tickets",
       "id": "skill-b7911a3eda33753500b0",
       "license_reviewed": true,
       "name": "to-tickets",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/02-main-flow/to-tickets/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/02-main-flow/to-tickets/agents/openai.yaml"
       ],
-      "source_sha256": "872d7f51012554960ce1feba6e01d15b74a9ef6e14219bb8a772e4edf9c5ca35"
+      "entry_role": "skill",
+      "source_sha256": "611ff3528bbf210d964c794f1994c0343b03e27be9bacc70794727d1104a7f06",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/03-shaping/prototype/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "prototype",
       "id": "skill-35001208f3c7bcd936c0",
       "license_reviewed": true,
       "name": "prototype",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/03-shaping/prototype/LOGIC.md",
         "SISTEMA/skills/codigo/matt-pocock/03-shaping/prototype/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/03-shaping/prototype/UI.md",
         "SISTEMA/skills/codigo/matt-pocock/03-shaping/prototype/agents/openai.yaml"
       ],
-      "source_sha256": "0b20af7d44dc3d94703fd8be2f4c185662b3d47f19c9a16a1434a47b6610b7f0"
+      "entry_role": "skill",
+      "source_sha256": "714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/03-shaping/research/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "research-codigo",
       "id": "skill-5903bb3c0a898c9707e7",
       "license_reviewed": true,
       "name": "research",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/03-shaping/research/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/03-shaping/research/agents/openai.yaml"
       ],
-      "source_sha256": "61cc9356d10d1b2fbe3c69e8c66bc7dcdbc0179824f1a9d6cd7150f6a39c8ef5"
+      "entry_role": "skill",
+      "source_sha256": "247bae91b35c545e88c7a88dc65fed675b4de40f07708f1d8e3fb8d63a034097",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/03-shaping/wayfinder/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "wayfinder",
       "id": "skill-62080837365a605c20e0",
       "license_reviewed": true,
       "name": "wayfinder",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/03-shaping/wayfinder/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/03-shaping/wayfinder/agents/openai.yaml"
       ],
-      "source_sha256": "297189e8a55bfbf05ecdf3d0f2081f36e03a85d2ee2a5810d459ef90ae4ed94d"
+      "entry_role": "skill",
+      "source_sha256": "d6cebf5a9714865037dc3a379d687b19e5c6aeb09e34c708b58e78101e558d99",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/04-upkeep/diagnosing-bugs/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "diagnosing-bugs",
       "id": "skill-2710af90d0a6a7f4c8bc",
       "license_reviewed": true,
       "name": "diagnosing-bugs",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/diagnosing-bugs/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/diagnosing-bugs/agents/openai.yaml",
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/diagnosing-bugs/scripts/hitl-loop.template.sh"
       ],
-      "source_sha256": "cc801204a119ef3de1baf5aaa839ab85c3dc87bbbed824c50abd7b009634a054"
+      "entry_role": "skill",
+      "source_sha256": "77f3cf31bc99b2f49af943222526531fcc9fc41d047626d3640e875e85af3e84",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/04-upkeep/improve-codebase-architecture/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "improve-codebase-architecture",
       "id": "skill-da79468a6a92142ed5c2",
       "license_reviewed": true,
       "name": "improve-codebase-architecture",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/improve-codebase-architecture/HTML-REPORT.md",
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/improve-codebase-architecture/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/improve-codebase-architecture/agents/openai.yaml"
       ],
-      "source_sha256": "2ce567c886158cd096e233c4d24f40ad7358ba3fc494a674a8134c4c5890d260"
+      "entry_role": "skill",
+      "source_sha256": "7f56f1ddbdec147b6f7ebc92c549d9ad98d846c5abe208e4857da14df2589c8b",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/04-upkeep/resolving-merge-conflicts/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "resolving-merge-conflicts",
       "id": "skill-1c4499e3890f8a09e011",
       "license_reviewed": true,
       "name": "resolving-merge-conflicts",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/resolving-merge-conflicts/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/resolving-merge-conflicts/agents/openai.yaml"
       ],
-      "source_sha256": "0797ccea8555a275b1e5942d4cb572f3156313247c504ae1d180c2898e3e7e49"
+      "entry_role": "skill",
+      "source_sha256": "9d8114f8ef0b31f535a265fc05c364bd8cf2e2895a830040e06c22acb11f54b0",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/04-upkeep/triage/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "triage",
       "id": "skill-c7559f766bf455bfbae0",
       "license_reviewed": true,
       "name": "triage",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/triage/AGENT-BRIEF.md",
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/triage/OUT-OF-SCOPE.md",
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/triage/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/triage/agents/openai.yaml"
       ],
-      "source_sha256": "3a8afef92142dd82af84e0b766fe9226ecb6fc63b79e9e86419a03feeccf6101"
+      "entry_role": "skill",
+      "source_sha256": "82916426b26d370aa1e894127ddda4cd51fecb889219608b33854fd5475b2cd0",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/04-upkeep/wizard/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "wizard",
       "id": "skill-9c7dd8137e4af174470d",
       "license_reviewed": true,
       "name": "wizard",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/wizard/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/wizard/agents/openai.yaml",
         "SISTEMA/skills/codigo/matt-pocock/04-upkeep/wizard/template.sh"
       ],
-      "source_sha256": "66907426032bdc6a352f696a3ad62266e14667df4e95674439f2b2baf3a98a29"
+      "entry_role": "skill",
+      "source_sha256": "bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/05-productivity/grill-me/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "grill-me",
       "id": "skill-55766d9c794f7b1982f0",
       "license_reviewed": true,
       "name": "grill-me",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/grill-me/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/grill-me/agents/openai.yaml"
       ],
-      "source_sha256": "be28aab1cd5b6e6d043a3d2ec00bcc7caa743b7aed0804d1291a2bc0f79cb278"
+      "entry_role": "skill",
+      "source_sha256": "e0a2070992b1ed7f4d4d8504e0fae0cf9c96c8bab4dd50c37989b0f4c7ff1010",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/05-productivity/handoff/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "handoff",
       "id": "skill-9b02317a8c14f903d5d1",
       "license_reviewed": true,
       "name": "handoff",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/handoff/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/handoff/agents/openai.yaml"
       ],
-      "source_sha256": "fc76f0d46e435462b639a8972609f0f97f96bb05e64a45e813889471d668e37d"
+      "entry_role": "skill",
+      "source_sha256": "5f074926b416fee6100a40a9bba9109af6e8b842331101d0cf147e754aff0dc5",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/05-productivity/teach/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "teach",
       "id": "skill-9fb843f40d44762efa17",
       "license_reviewed": true,
       "name": "teach",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/teach/GLOSSARY-FORMAT.md",
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/teach/LEARNING-RECORD-FORMAT.md",
@@ -2174,124 +2136,134 @@
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/teach/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/teach/agents/openai.yaml"
       ],
-      "source_sha256": "98e9d730e2a785157c4b2c0359cd05f0ec8f0bb31f929538c9c2cf8619088cd0"
+      "entry_role": "skill",
+      "source_sha256": "0d67ddd65ac13c0cc6d5b78091c037584234e87f5aae07725b0ef92c31d3e292",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/05-productivity/to-questionnaire/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "to-questionnaire",
       "id": "skill-4f2bdd36f36e23585b90",
       "license_reviewed": true,
       "name": "to-questionnaire",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/to-questionnaire/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/to-questionnaire/agents/openai.yaml"
       ],
-      "source_sha256": "5411c5269cc8ddb10cb6e231f89278afaf6f8582efed25f64aa45cd5dacd2e60"
+      "entry_role": "skill",
+      "source_sha256": "f6f8227600d4ccf60ac4f39a27baea1d5a73bbcca3864e11a9e3b3c0ef3e077f",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/05-productivity/wait-what/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "wait-what",
       "id": "skill-43abb53611717f51725e",
       "license_reviewed": true,
       "name": "wait-what",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/wait-what/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/wait-what/agents/openai.yaml"
       ],
-      "source_sha256": "d6aaf600e409b91ac8764cf83b8022a987ad615ac74e85cdb57c5fc1005f187e"
+      "entry_role": "skill",
+      "source_sha256": "3ec28b97e0783fe49ea89f5a016e622396b9ab9c5704916d3a26b52ed9dac01a",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/05-productivity/writing-for-agents/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "writing-for-agents",
       "id": "skill-3e73ce360f2273adea72",
       "license_reviewed": true,
       "name": "writing-for-agents",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/writing-for-agents/SKILL-MECHANICS.md",
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/writing-for-agents/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/05-productivity/writing-for-agents/agents/openai.yaml"
       ],
-      "source_sha256": "6d2f34fd92171fbef3de81c92b28f776f2f396461df947ad188df3210604518b"
+      "entry_role": "skill",
+      "source_sha256": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/06-reference/codebase-design/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "codebase-design",
       "id": "skill-dc958140012be5daaec4",
       "license_reviewed": true,
       "name": "codebase-design",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/06-reference/codebase-design/DEEPENING.md",
         "SISTEMA/skills/codigo/matt-pocock/06-reference/codebase-design/DESIGN-IT-TWICE.md",
         "SISTEMA/skills/codigo/matt-pocock/06-reference/codebase-design/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/06-reference/codebase-design/agents/openai.yaml"
       ],
-      "source_sha256": "d815f6ff9d198e094ce7035e22990427bd60fa3e020b5f1ab142ddf50830fd27"
+      "entry_role": "skill",
+      "source_sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/06-reference/domain-modeling/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "domain-modeling",
       "id": "skill-7710f0149bcb40380901",
       "license_reviewed": true,
       "name": "domain-modeling",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/06-reference/domain-modeling/ADR-FORMAT.md",
         "SISTEMA/skills/codigo/matt-pocock/06-reference/domain-modeling/CONTEXT-FORMAT.md",
         "SISTEMA/skills/codigo/matt-pocock/06-reference/domain-modeling/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/06-reference/domain-modeling/agents/openai.yaml"
       ],
-      "source_sha256": "3a2bc78f3da7ccf04823fcb7f52f7d6cb37c8adb7f4bb43ae28cbb4183273d78"
+      "entry_role": "skill",
+      "source_sha256": "327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/06-reference/grilling/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "grilling",
       "id": "skill-dfb06544a6c095ea2cf7",
       "license_reviewed": true,
       "name": "grilling",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/06-reference/grilling/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/06-reference/grilling/agents/openai.yaml"
       ],
-      "source_sha256": "7864adaed73550378b48d44e5bbb5e7fb4768eee339a527cbf663aca27e75b10"
+      "entry_role": "skill",
+      "source_sha256": "10ff989e7498b23b5acb49d5048f11dcd906757d2f79c5cdf8a00001381296f2",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/codigo/matt-pocock/06-reference/tdd/SKILL.md": {
       "department_id": "code",
       "dependencies": [],
       "dependencies_reviewed": true,
-      "entry_role": "skill",
+      "host_name": "tdd",
       "id": "skill-839b1194ff303c83ef0a",
       "license_reviewed": true,
       "name": "tdd",
-      "reason": "Previously signed and reviewed nested entry",
       "required_files": [
         "SISTEMA/skills/codigo/matt-pocock/06-reference/tdd/SKILL.md",
         "SISTEMA/skills/codigo/matt-pocock/06-reference/tdd/agents/openai.yaml",
         "SISTEMA/skills/codigo/matt-pocock/06-reference/tdd/mocking.md",
         "SISTEMA/skills/codigo/matt-pocock/06-reference/tdd/tests.md"
       ],
-      "source_sha256": "7774b8f2a8b6b0d60b2fbdd869a3f5b61b44dfefbb6fe93216cdf6d396796ac8"
+      "entry_role": "skill",
+      "source_sha256": "cb01f66bebfaa25fa1f88e6b7e769cd9fd9f35b1120b8563749820738814c927",
+      "reason": "Previously signed and reviewed nested entry"
     },
     "SISTEMA/skills/conteudo/criacao-de-video/vibeediting-after-effects/SKILL.md": {
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "vibeediting-after-effects",
       "id": "skill-9dc8312bfa5921eea013",
       "license_reviewed": true,
       "name": "vibeediting-after-effects",
@@ -2304,6 +2276,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "vibeediting-capcut",
       "id": "skill-15b3f1ef728d29b450cc",
       "license_reviewed": true,
       "name": "vibeediting-capcut",
@@ -2316,6 +2289,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "vibeediting-computer-use",
       "id": "skill-f8407b49aeae29485eb6",
       "license_reviewed": true,
       "name": "vibeediting-computer-use",
@@ -2328,6 +2302,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "vibeediting-davinci-resolve",
       "id": "skill-9893344215cd065e505c",
       "license_reviewed": true,
       "name": "vibeediting-davinci-resolve",
@@ -2340,6 +2315,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "vibeediting-hypit",
       "id": "skill-df016826e0edcb4e77e9",
       "license_reviewed": true,
       "name": "vibeediting-hypit",
@@ -2352,6 +2328,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "vibeediting-motion-mcp",
       "id": "skill-66ee480c19f8f8978026",
       "license_reviewed": true,
       "name": "vibeediting-motion-mcp",
@@ -2364,6 +2341,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "vibeediting-premiere",
       "id": "skill-094a9093b076b56473ba",
       "license_reviewed": true,
       "name": "vibeediting-premiere",
@@ -2376,6 +2354,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "video-entrevista",
       "id": "skill-12756e410968b3b3e9fc",
       "license_reviewed": true,
       "name": "video-entrevista",
@@ -2388,6 +2367,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "video-orquestracao",
       "id": "skill-8c218f15b2e5b680deb6",
       "license_reviewed": true,
       "name": "video-orquestracao",
@@ -2400,6 +2380,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "video-revisao-exportacao",
       "id": "skill-398a8ed9cd79a478eba3",
       "license_reviewed": true,
       "name": "video-revisao-exportacao",
@@ -2408,10 +2389,31 @@
         "SISTEMA/skills/conteudo/criacao-de-video/video-revisao-exportacao/references/guia.md"
       ]
     },
+    "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/SKILL.md": {
+      "department_id": "content",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "criativos-em-video-movimento-ganchos-angulos",
+      "id": "skill-2f690cb9ddfcdbc299c3",
+      "license_reviewed": true,
+      "name": "criativos-em-video-movimento-ganchos-angulos",
+      "required_files": []
+    },
+    "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/SKILL.md": {
+      "department_id": "content",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "davi-ribas",
+      "id": "skill-bae6713c9c4defe8a40b",
+      "license_reviewed": true,
+      "name": "davi-ribas",
+      "required_files": []
+    },
     "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-auditoria-instagram/SKILL.md": {
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-auditoria-instagram",
       "id": "skill-79c8a28f343e6dc7888d",
       "license_reviewed": true,
       "name": "gary-auditoria-instagram",
@@ -2424,6 +2426,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-auditoria-linkedin",
       "id": "skill-5e92f34fc45103f637b3",
       "license_reviewed": true,
       "name": "gary-auditoria-linkedin",
@@ -2436,6 +2439,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-auditoria-tiktok",
       "id": "skill-ff386d26458e4e47d948",
       "license_reviewed": true,
       "name": "gary-auditoria-tiktok",
@@ -2448,6 +2452,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-auditoria-x",
       "id": "skill-e36fda6bef1be40ead1f",
       "license_reviewed": true,
       "name": "gary-auditoria-x",
@@ -2460,6 +2465,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-auditoria-youtube",
       "id": "skill-cc6d92e9d3ee189ea2eb",
       "license_reviewed": true,
       "name": "gary-auditoria-youtube",
@@ -2472,6 +2478,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-carrossel-visual",
       "id": "skill-0fb827aa7e2b2f60f083",
       "license_reviewed": true,
       "name": "gary-carrossel-visual",
@@ -2484,6 +2491,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-comunidade",
       "id": "skill-5a521cd74653a2d80c77",
       "license_reviewed": true,
       "name": "gary-comunidade",
@@ -2496,6 +2504,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-contexto-vault",
       "id": "skill-5c323f83f630420a1a9f",
       "license_reviewed": true,
       "name": "gary-contexto-vault",
@@ -2508,6 +2517,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-copywriting",
       "id": "skill-14b929cadcdf0ebafd79",
       "license_reviewed": true,
       "name": "gary-copywriting",
@@ -2520,6 +2530,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-direcao-visual",
       "id": "skill-35d2a162796a2d896221",
       "license_reviewed": true,
       "name": "gary-direcao-visual",
@@ -2532,6 +2543,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-entrevista",
       "id": "skill-115432051527eb074a02",
       "license_reviewed": true,
       "name": "gary-entrevista",
@@ -2544,6 +2556,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-estrategia",
       "id": "skill-ebf629fc3358ea6d2330",
       "license_reviewed": true,
       "name": "gary-estrategia",
@@ -2556,6 +2569,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-hooks",
       "id": "skill-6e98eee827e9dc1c6683",
       "license_reviewed": true,
       "name": "gary-hooks",
@@ -2568,6 +2582,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-ideacao",
       "id": "skill-452ec47891018bcc2b8b",
       "license_reviewed": true,
       "name": "gary-ideacao",
@@ -2580,6 +2595,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-imagens-openai",
       "id": "skill-f92fc97d5c55208022c0",
       "license_reviewed": true,
       "name": "gary-imagens-openai",
@@ -2592,6 +2608,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-instagram-carrossel",
       "id": "skill-be970283c5c9f712b430",
       "license_reviewed": true,
       "name": "gary-instagram-carrossel",
@@ -2604,6 +2621,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-instagram-reels-stories",
       "id": "skill-864ba722c4faf8c45b5c",
       "license_reviewed": true,
       "name": "gary-instagram-reels-stories",
@@ -2616,6 +2634,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-linkedin-conteudo",
       "id": "skill-650701c3e990d4aa570c",
       "license_reviewed": true,
       "name": "gary-linkedin-conteudo",
@@ -2628,6 +2647,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-linkedin-video",
       "id": "skill-db69bfb57336ca421a55",
       "license_reviewed": true,
       "name": "gary-linkedin-video",
@@ -2640,6 +2660,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-metricas-experimentos",
       "id": "skill-fc4a246d2b87bbcabd85",
       "license_reviewed": true,
       "name": "gary-metricas-experimentos",
@@ -2652,6 +2673,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-orquestracao",
       "id": "skill-b01a9873bb85b56714da",
       "license_reviewed": true,
       "name": "gary-orquestracao",
@@ -2664,6 +2686,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-pesquisa-aprofundada",
       "id": "skill-610138408b0fd499118d",
       "license_reviewed": true,
       "name": "gary-pesquisa-aprofundada",
@@ -2676,6 +2699,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-pesquisa-conteudo",
       "id": "skill-67ae432ed3e1811ccf89",
       "license_reviewed": true,
       "name": "gary-pesquisa-conteudo",
@@ -2688,6 +2712,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-planejamento",
       "id": "skill-6900b26da8dc5844057d",
       "license_reviewed": true,
       "name": "gary-planejamento",
@@ -2700,6 +2725,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-posicionamento",
       "id": "skill-8edc7c50ef46e544e0d7",
       "license_reviewed": true,
       "name": "gary-posicionamento",
@@ -2712,6 +2738,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-reaproveitamento",
       "id": "skill-2ee2255894291d1034e6",
       "license_reviewed": true,
       "name": "gary-reaproveitamento",
@@ -2724,6 +2751,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-revisao-final",
       "id": "skill-c7e48938a02f08397d6e",
       "license_reviewed": true,
       "name": "gary-revisao-final",
@@ -2736,6 +2764,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-roteiros-video",
       "id": "skill-6e245df826db971c2c6b",
       "license_reviewed": true,
       "name": "gary-roteiros-video",
@@ -2748,6 +2777,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-thumbnails",
       "id": "skill-4ed81e1f507fab693729",
       "license_reviewed": true,
       "name": "gary-thumbnails",
@@ -2760,6 +2790,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-tiktok",
       "id": "skill-af46e489785488c6b709",
       "license_reviewed": true,
       "name": "gary-tiktok",
@@ -2772,6 +2803,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-x-conteudo",
       "id": "skill-abc35211ec924211e35e",
       "license_reviewed": true,
       "name": "gary-x-conteudo",
@@ -2784,6 +2816,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-x-video",
       "id": "skill-7c2e477f56facf2d1695",
       "license_reviewed": true,
       "name": "gary-x-video",
@@ -2796,6 +2829,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-youtube-longo",
       "id": "skill-8e865ee71dc5d0b9b4ad",
       "license_reviewed": true,
       "name": "gary-youtube-longo",
@@ -2808,6 +2842,7 @@
       "department_id": "content",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gary-youtube-shorts",
       "id": "skill-b454f73df685418af102",
       "license_reviewed": true,
       "name": "gary-youtube-shorts",
@@ -2816,10 +2851,31 @@
         "SISTEMA/skills/conteudo/gary-vaynerchuk/gary-youtube-shorts/references/indice.md"
       ]
     },
+    "SISTEMA/skills/conteudo/patrick-hanlon/patrick-hanlon/SKILL.md": {
+      "department_id": "content",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "patrick-hanlon",
+      "id": "skill-f2e95b8cf1090417dbaf",
+      "license_reviewed": true,
+      "name": "patrick-hanlon",
+      "required_files": []
+    },
+    "SISTEMA/skills/conteudo/social-media/social-media/SKILL.md": {
+      "department_id": "content",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "social-media",
+      "id": "skill-98f248b956799f132e3c",
+      "license_reviewed": true,
+      "name": "social-media",
+      "required_files": []
+    },
     "SISTEMA/skills/conversao/joanna-wiebe/copy-editing/SKILL.md": {
       "department_id": "conversao",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "copy-editing-conversao",
       "id": "skill-b2e737fa51c06db52463",
       "license_reviewed": true,
       "name": "copy-editing",
@@ -2839,6 +2895,7 @@
       "department_id": "conversao",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "copywriting-conversao",
       "id": "skill-5d63f1dff3d63e8a6db8",
       "license_reviewed": true,
       "name": "copywriting",
@@ -2857,6 +2914,7 @@
       "department_id": "conversao",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "vsl-e-workshop",
       "id": "skill-2ca069b5dd4046e635f9",
       "license_reviewed": true,
       "name": "vsl-e-workshop",
@@ -2869,6 +2927,7 @@
       "department_id": "conversao",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "ab-testing-conversao",
       "id": "skill-582c1a5114094d593f6c",
       "license_reviewed": true,
       "name": "ab-testing",
@@ -2887,6 +2946,7 @@
       "department_id": "conversao",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "cro-conversao",
       "id": "skill-3150fad77923b27d8048",
       "license_reviewed": true,
       "name": "cro",
@@ -2905,6 +2965,7 @@
       "department_id": "conversao",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "signup-conversao",
       "id": "skill-19360ffbb0f71d19560b",
       "license_reviewed": true,
       "name": "signup",
@@ -2917,10 +2978,21 @@
         "SISTEMA/skills/conversao/peep-laja/signup/references/upstream/procedimento.md"
       ]
     },
+    "SISTEMA/skills/copywriting/andre-cia/andre-cia/SKILL.md": {
+      "department_id": "copywriting",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "andre-cia",
+      "id": "skill-a6060b3cb14b172b5ff3",
+      "license_reviewed": true,
+      "name": "andre-cia",
+      "required_files": []
+    },
     "SISTEMA/skills/entrega/donna-weber/client-onboarding-kit/SKILL.md": {
       "department_id": "entrega",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "client-onboarding-kit",
       "id": "skill-174a6f04fb6c43380f6d",
       "license_reviewed": true,
       "name": "client-onboarding-kit",
@@ -2936,6 +3008,7 @@
       "department_id": "entrega",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "onboarding-entrega",
       "id": "skill-7940860402bfd6dfbaf5",
       "license_reviewed": true,
       "name": "onboarding",
@@ -2955,6 +3028,7 @@
       "department_id": "entrega",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "agentic-customer-success",
       "id": "skill-da06c7a4bae22715098b",
       "license_reviewed": true,
       "name": "agentic-customer-success",
@@ -2981,6 +3055,7 @@
       "department_id": "entrega",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "case-study-writeup",
       "id": "skill-4b495e35997da5626373",
       "license_reviewed": true,
       "name": "case-study-writeup",
@@ -2996,6 +3071,7 @@
       "department_id": "entrega",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "churn-prevention-entrega",
       "id": "skill-3f9960ababb0a157bf82",
       "license_reviewed": true,
       "name": "churn-prevention",
@@ -3016,6 +3092,7 @@
       "department_id": "entrega",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "planejamento-de-entrega-e-marcos",
       "id": "skill-e066af538000e27bd6a5",
       "license_reviewed": true,
       "name": "planejamento-de-entrega-e-marcos",
@@ -3028,6 +3105,7 @@
       "department_id": "entrega",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "project-status-report",
       "id": "skill-f3279bf38af0dd4ce2cb",
       "license_reviewed": true,
       "name": "project-status-report",
@@ -3043,6 +3121,7 @@
       "department_id": "leads",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "first-customer-finder",
       "id": "skill-c374687bb3440a191a3b",
       "license_reviewed": true,
       "name": "first-customer-finder",
@@ -3062,6 +3141,7 @@
       "department_id": "leads",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "lead-magnets-leads",
       "id": "skill-2491bfca568265ee58b7",
       "license_reviewed": true,
       "name": "lead-magnets",
@@ -3080,6 +3160,7 @@
       "department_id": "leads",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "prospecting-leads",
       "id": "skill-4e4e12e52632612cd08d",
       "license_reviewed": true,
       "name": "prospecting",
@@ -3116,6 +3197,7 @@
       "department_id": "leads",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "community-marketing-leads",
       "id": "skill-bfb2defb1fb5579d5527",
       "license_reviewed": true,
       "name": "community-marketing",
@@ -3133,6 +3215,7 @@
       "department_id": "leads",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "emails-leads",
       "id": "skill-76db1ff9e6284bb0698a",
       "license_reviewed": true,
       "name": "emails",
@@ -3159,6 +3242,7 @@
       "department_id": "leads",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "referrals-leads",
       "id": "skill-c264bc6936a4c86bd3d3",
       "license_reviewed": true,
       "name": "referrals",
@@ -3186,12 +3270,13 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "last30days",
       "id": "skill-68769231dbce179057cc",
       "license_reviewed": true,
       "name": "last30days",
       "required_files": [
         "SISTEMA/recursos-skills/last-30-days/skills/last30days/.skillignore",
-        "SISTEMA/recursos-skills/last-30-days/skills/last30days/SKILL.md",
+        "SISTEMA/recursos-skills/last-30-days/skills/last30days/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/last-30-days/skills/last30days/agents/openai.yaml",
         "SISTEMA/recursos-skills/last-30-days/skills/last30days/assets/aging-portrait.jpeg",
         "SISTEMA/recursos-skills/last-30-days/skills/last30days/assets/claude-code-rap.mp3",
@@ -3325,15 +3410,26 @@
         "SISTEMA/skills/marketing/analista-de-tendencias/last30days/SKILL.md"
       ]
     },
+    "SISTEMA/skills/marketing/copywriter/copywriter/SKILL.md": {
+      "department_id": "marketing",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "copywriter",
+      "id": "skill-f0d61e76ce0289897eff",
+      "license_reviewed": true,
+      "name": "copywriter",
+      "required_files": []
+    },
     "SISTEMA/skills/marketing/corey-haines/ab-testing/SKILL.md": {
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "ab-testing-marketing",
       "id": "skill-f2557aaf840302155243",
       "license_reviewed": true,
       "name": "ab-testing",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/ab-testing/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/ab-testing/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/ab-testing/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/ab-testing/references/sample-size-guide.md",
         "SISTEMA/recursos-skills/marketing/skills/ab-testing/references/test-templates.md",
@@ -3344,11 +3440,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "ad-creative-marketing",
       "id": "skill-ff37919b0c8f54a0d8af",
       "license_reviewed": true,
       "name": "ad-creative",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/ad-creative/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/ad-creative/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/ad-creative/assets/creative-review-template.html",
         "SISTEMA/recursos-skills/marketing/skills/ad-creative/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/ad-creative/references/creative-review-page.md",
@@ -3368,11 +3465,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "ads",
       "id": "skill-018b8cadb91250065750",
       "license_reviewed": true,
       "name": "ads",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/ads/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/ads/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/ads/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/ads/references/abm-playbook.md",
         "SISTEMA/recursos-skills/marketing/skills/ads/references/ad-copy-templates.md",
@@ -3395,11 +3493,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "ai-seo",
       "id": "skill-6387f35aa0ce4ea0ec79",
       "license_reviewed": true,
       "name": "ai-seo",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/ai-seo/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/ai-seo/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/ai-seo/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/ai-seo/references/agent-readiness.md",
         "SISTEMA/recursos-skills/marketing/skills/ai-seo/references/citations-vs-recommendations.md",
@@ -3416,11 +3515,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "analytics",
       "id": "skill-06e618f3f9518894a53e",
       "license_reviewed": true,
       "name": "analytics",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/analytics/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/analytics/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/analytics/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/analytics/references/event-library.md",
         "SISTEMA/recursos-skills/marketing/skills/analytics/references/ga4-implementation.md",
@@ -3432,11 +3532,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "aso-corey-haines",
       "id": "skill-508c3413a2ba2c2a750f",
       "license_reviewed": true,
       "name": "aso",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/aso/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/aso/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/aso/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/aso/references/apple-specs.md",
         "SISTEMA/recursos-skills/marketing/skills/aso/references/benchmarks.md",
@@ -3450,11 +3551,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "attribution",
       "id": "skill-7de7e0f422a8361dfa83",
       "license_reviewed": true,
       "name": "attribution",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/attribution/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/attribution/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/attribution/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/attribution/references/attribution-models.md",
         "SISTEMA/recursos-skills/marketing/skills/attribution/references/by-business-type.md",
@@ -3467,11 +3569,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "churn-prevention-marketing",
       "id": "skill-13046852718c7ac3c85f",
       "license_reviewed": true,
       "name": "churn-prevention",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/churn-prevention/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/churn-prevention/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/churn-prevention/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/churn-prevention/references/cancel-flow-patterns.md",
         "SISTEMA/recursos-skills/marketing/skills/churn-prevention/references/dunning-playbook.md",
@@ -3482,11 +3585,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "co-marketing",
       "id": "skill-63a15cf046e8568f7187",
       "license_reviewed": true,
       "name": "co-marketing",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/co-marketing/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/co-marketing/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/co-marketing/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/co-marketing/references/partnership-types.md",
         "SISTEMA/skills/marketing/corey-haines/co-marketing/SKILL.md"
@@ -3496,11 +3600,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "cold-email",
       "id": "skill-996f014abe8405518f56",
       "license_reviewed": true,
       "name": "cold-email",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/cold-email/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/cold-email/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/cold-email/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/cold-email/references/benchmarks.md",
         "SISTEMA/recursos-skills/marketing/skills/cold-email/references/follow-up-sequences.md",
@@ -3514,11 +3619,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "community-marketing-marketing",
       "id": "skill-80b3ea9f6b9b6fe11a65",
       "license_reviewed": true,
       "name": "community-marketing",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/community-marketing/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/community-marketing/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/community-marketing/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/community-marketing/references/community-models.md",
         "SISTEMA/skills/marketing/corey-haines/community-marketing/SKILL.md"
@@ -3528,11 +3634,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "competitor-profiling",
       "id": "skill-843e98c7f2f965d92b2b",
       "license_reviewed": true,
       "name": "competitor-profiling",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/competitor-profiling/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/competitor-profiling/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/competitor-profiling/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/competitor-profiling/references/templates.md",
         "SISTEMA/recursos-skills/marketing/skills/competitor-profiling/references/tool-reference.md",
@@ -3543,11 +3650,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "competitors",
       "id": "skill-d44bed64dfad584be4ff",
       "license_reviewed": true,
       "name": "competitors",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/competitors/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/competitors/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/competitors/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/competitors/references/content-architecture.md",
         "SISTEMA/recursos-skills/marketing/skills/competitors/references/templates.md",
@@ -3558,11 +3666,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "content-strategy-marketing",
       "id": "skill-1ef1329335f5f66303f4",
       "license_reviewed": true,
       "name": "content-strategy",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/content-strategy/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/content-strategy/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/content-strategy/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/content-strategy/references/content-distribution.md",
         "SISTEMA/recursos-skills/marketing/skills/content-strategy/references/headless-cms.md",
@@ -3573,11 +3682,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "copy-editing-marketing",
       "id": "skill-379d168b15bf215b90c8",
       "license_reviewed": true,
       "name": "copy-editing",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/copy-editing/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/copy-editing/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/copy-editing/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/copy-editing/references/checklist.md",
         "SISTEMA/recursos-skills/marketing/skills/copy-editing/references/content-refresh.md",
@@ -3589,11 +3699,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "copywriting-marketing",
       "id": "skill-d8a217b39d587b251f3f",
       "license_reviewed": true,
       "name": "copywriting",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/copywriting/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/copywriting/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/copywriting/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/copywriting/references/copy-frameworks.md",
         "SISTEMA/recursos-skills/marketing/skills/copywriting/references/natural-transitions.md",
@@ -3604,11 +3715,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "cro-marketing",
       "id": "skill-9ed7841b447117957bf4",
       "license_reviewed": true,
       "name": "cro",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/cro/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/cro/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/cro/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/cro/references/experiments.md",
         "SISTEMA/recursos-skills/marketing/skills/cro/references/form.md",
@@ -3619,11 +3731,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "customer-research",
       "id": "skill-2daf80f42de7304403f0",
       "license_reviewed": true,
       "name": "customer-research",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/customer-research/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/customer-research/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/customer-research/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/customer-research/references/interviews-and-surveys.md",
         "SISTEMA/recursos-skills/marketing/skills/customer-research/references/source-guides.md",
@@ -3634,11 +3747,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "directory-submissions",
       "id": "skill-b31a3e2ecdee36c45d9c",
       "license_reviewed": true,
       "name": "directory-submissions",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/directory-submissions/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/directory-submissions/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/directory-submissions/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/directory-submissions/references/directory-list.md",
         "SISTEMA/recursos-skills/marketing/skills/directory-submissions/references/positioning-variations.md",
@@ -3650,11 +3764,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "emails-marketing",
       "id": "skill-fbe9fe96255851ff04a6",
       "license_reviewed": true,
       "name": "emails",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/emails/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/emails/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/emails/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/emails/references/copy-guidelines.md",
         "SISTEMA/recursos-skills/marketing/skills/emails/references/email-types.md",
@@ -3666,11 +3781,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "events",
       "id": "skill-8dc5a402d186f618573f",
       "license_reviewed": true,
       "name": "events",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/events/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/events/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/events/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/events/references/event-portfolio-strategy.md",
         "SISTEMA/recursos-skills/marketing/skills/events/references/speaking.md",
@@ -3683,11 +3799,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "free-tools",
       "id": "skill-96dff8336a9a3e375f38",
       "license_reviewed": true,
       "name": "free-tools",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/free-tools/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/free-tools/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/free-tools/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/free-tools/references/tool-benchmarks.md",
         "SISTEMA/recursos-skills/marketing/skills/free-tools/references/tool-types.md",
@@ -3698,11 +3815,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "image",
       "id": "skill-6665296a286582741a5c",
       "license_reviewed": true,
       "name": "image",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/image/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/image/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/image/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/image/references/ai-image-prompting.md",
         "SISTEMA/skills/marketing/corey-haines/image/SKILL.md"
@@ -3712,11 +3830,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "influencer-marketing-corey-haines",
       "id": "skill-30027b94e652e49e7a8d",
       "license_reviewed": true,
       "name": "influencer-marketing",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/influencer-marketing/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/influencer-marketing/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/influencer-marketing/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/influencer-marketing/references/ugc-creator-program.md",
         "SISTEMA/skills/marketing/corey-haines/influencer-marketing/SKILL.md"
@@ -3726,11 +3845,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "launch-marketing",
       "id": "skill-ee88b8c67394c1b3492a",
       "license_reviewed": true,
       "name": "launch",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/launch/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/launch/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/launch/evals/evals.json",
         "SISTEMA/skills/marketing/corey-haines/launch/SKILL.md"
       ]
@@ -3739,11 +3859,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "lead-magnets-marketing",
       "id": "skill-c0f30bd9e7339b3bad67",
       "license_reviewed": true,
       "name": "lead-magnets",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/lead-magnets/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/lead-magnets/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/lead-magnets/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/lead-magnets/references/benchmarks.md",
         "SISTEMA/recursos-skills/marketing/skills/lead-magnets/references/format-guide.md",
@@ -3754,11 +3875,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "marketing-council",
       "id": "skill-8160628567a7cb3811c0",
       "license_reviewed": true,
       "name": "marketing-council",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/marketing-council/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/marketing-council/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/marketing-council/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/marketing-council/references/advisor-template.md",
         "SISTEMA/recursos-skills/marketing/skills/marketing-council/references/advisors/alex-hormozi.md",
@@ -3780,11 +3902,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "marketing-ideas",
       "id": "skill-8155934fcf299971d5dc",
       "license_reviewed": true,
       "name": "marketing-ideas",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/marketing-ideas/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/marketing-ideas/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/marketing-ideas/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/marketing-ideas/references/guerrilla-marketing.md",
         "SISTEMA/recursos-skills/marketing/skills/marketing-ideas/references/ideas-by-category.md",
@@ -3795,11 +3918,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "marketing-loops",
       "id": "skill-f104adf82330a7848d09",
       "license_reviewed": true,
       "name": "marketing-loops",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/marketing-loops/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/marketing-loops/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/marketing-loops/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/marketing-loops/references/loop-catalog.md",
         "SISTEMA/recursos-skills/marketing/skills/marketing-loops/references/loop-guardrails.md",
@@ -3813,11 +3937,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "marketing-plan",
       "id": "skill-3d23f13e416366e36b64",
       "license_reviewed": true,
       "name": "marketing-plan",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/marketing-plan/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/marketing-plan/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/marketing-plan/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/marketing-plan/references/aarrr-framework.md",
         "SISTEMA/recursos-skills/marketing/skills/marketing-plan/references/budget-planning.md",
@@ -3839,11 +3964,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "marketing-psychology",
       "id": "skill-a53acca68cb9a79ba198",
       "license_reviewed": true,
       "name": "marketing-psychology",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/marketing-psychology/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/marketing-psychology/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/marketing-psychology/evals/evals.json",
         "SISTEMA/skills/marketing/corey-haines/marketing-psychology/SKILL.md"
       ]
@@ -3852,11 +3978,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "offers-marketing",
       "id": "skill-766df36cfcf43da475c7",
       "license_reviewed": true,
       "name": "offers",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/offers/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/offers/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/offers/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/offers/references/bonus-stacking.md",
         "SISTEMA/recursos-skills/marketing/skills/offers/references/examples.md",
@@ -3873,11 +4000,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "onboarding-marketing",
       "id": "skill-051eb6ef6960c341c1b3",
       "license_reviewed": true,
       "name": "onboarding",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/onboarding/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/onboarding/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/onboarding/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/onboarding/references/activation-models.md",
         "SISTEMA/recursos-skills/marketing/skills/onboarding/references/experiments.md",
@@ -3889,11 +4017,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "paywalls-marketing",
       "id": "skill-42494987c3536dd33fd8",
       "license_reviewed": true,
       "name": "paywalls",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/paywalls/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/paywalls/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/paywalls/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/paywalls/references/experiments.md",
         "SISTEMA/skills/marketing/corey-haines/paywalls/SKILL.md"
@@ -3903,11 +4032,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "popups",
       "id": "skill-8d1e3187caa7cd7b1429",
       "license_reviewed": true,
       "name": "popups",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/popups/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/popups/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/popups/evals/evals.json",
         "SISTEMA/skills/marketing/corey-haines/popups/SKILL.md"
       ]
@@ -3916,11 +4046,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "pricing-marketing",
       "id": "skill-3e8f15409400abaaa3f0",
       "license_reviewed": true,
       "name": "pricing",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/pricing/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/pricing/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/pricing/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/pricing/references/pricing-models.md",
         "SISTEMA/recursos-skills/marketing/skills/pricing/references/pricing-page-teardown.md",
@@ -3933,11 +4064,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "product-marketing",
       "id": "skill-35ab6914a997125f35ed",
       "license_reviewed": true,
       "name": "product-marketing",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/product-marketing/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/product-marketing/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/product-marketing/evals/evals.json",
         "SISTEMA/skills/marketing/corey-haines/product-marketing/SKILL.md"
       ]
@@ -3946,11 +4078,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "programmatic-seo",
       "id": "skill-34574796a2bff7c011b4",
       "license_reviewed": true,
       "name": "programmatic-seo",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/programmatic-seo/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/programmatic-seo/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/programmatic-seo/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/programmatic-seo/references/playbooks.md",
         "SISTEMA/skills/marketing/corey-haines/programmatic-seo/SKILL.md"
@@ -3960,11 +4093,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "prospecting-marketing",
       "id": "skill-b0261a3992d4bd3aafb8",
       "license_reviewed": true,
       "name": "prospecting",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/prospecting/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/prospecting/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/prospecting/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/prospecting/references/b2b-prospecting.md",
         "SISTEMA/recursos-skills/marketing/skills/prospecting/references/compliance.md",
@@ -3979,11 +4113,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "public-relations",
       "id": "skill-a441adcbd2cfbb47861d",
       "license_reviewed": true,
       "name": "public-relations",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/public-relations/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/public-relations/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/public-relations/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/public-relations/references/journalist-pitching.md",
         "SISTEMA/recursos-skills/marketing/skills/public-relations/references/media-outlets.md",
@@ -3998,11 +4133,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "referrals-marketing",
       "id": "skill-2e902aacc9e4e5de785c",
       "license_reviewed": true,
       "name": "referrals",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/referrals/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/referrals/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/referrals/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/referrals/references/affiliate-programs.md",
         "SISTEMA/recursos-skills/marketing/skills/referrals/references/program-examples.md",
@@ -4014,11 +4150,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "revops-marketing",
       "id": "skill-316914f3ee0942889cb3",
       "license_reviewed": true,
       "name": "revops",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/revops/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/revops/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/revops/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/revops/references/automation-playbooks.md",
         "SISTEMA/recursos-skills/marketing/skills/revops/references/lifecycle-definitions.md",
@@ -4031,11 +4168,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sales-enablement-marketing",
       "id": "skill-1c25f19b6ef24b6e1459",
       "license_reviewed": true,
       "name": "sales-enablement",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/sales-enablement/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/sales-enablement/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/sales-enablement/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/sales-enablement/references/deck-frameworks.md",
         "SISTEMA/recursos-skills/marketing/skills/sales-enablement/references/demo-scripts.md",
@@ -4048,11 +4186,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "schema",
       "id": "skill-b3e0a331a3e49d371689",
       "license_reviewed": true,
       "name": "schema",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/schema/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/schema/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/schema/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/schema/references/schema-examples.md",
         "SISTEMA/skills/marketing/corey-haines/schema/SKILL.md"
@@ -4062,11 +4201,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "seo-audit",
       "id": "skill-ba478507a985f7698afd",
       "license_reviewed": true,
       "name": "seo-audit",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/seo-audit/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/seo-audit/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/seo-audit/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/seo-audit/references/ai-writing-detection.md",
         "SISTEMA/recursos-skills/marketing/skills/seo-audit/references/international-seo.md",
@@ -4077,11 +4217,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "signup-marketing",
       "id": "skill-94e335862d1842c31949",
       "license_reviewed": true,
       "name": "signup",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/signup/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/signup/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/signup/evals/evals.json",
         "SISTEMA/skills/marketing/corey-haines/signup/SKILL.md"
       ]
@@ -4090,11 +4231,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "site-architecture",
       "id": "skill-86dc20f9d48ff67bd480",
       "license_reviewed": true,
       "name": "site-architecture",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/site-architecture/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/site-architecture/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/site-architecture/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/site-architecture/references/mermaid-templates.md",
         "SISTEMA/recursos-skills/marketing/skills/site-architecture/references/navigation-patterns.md",
@@ -4106,11 +4248,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sms",
       "id": "skill-55ab78f66d5925ecc0b3",
       "license_reviewed": true,
       "name": "sms",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/sms/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/sms/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/sms/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/sms/references/compliance.md",
         "SISTEMA/recursos-skills/marketing/skills/sms/references/platforms.md",
@@ -4122,11 +4265,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "social-marketing",
       "id": "skill-46fc5f86518651a689fa",
       "license_reviewed": true,
       "name": "social",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/social/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/social/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/social/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/social/references/carousel-frameworks.md",
         "SISTEMA/recursos-skills/marketing/skills/social/references/listening-sources-template.md",
@@ -4143,11 +4287,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "video-marketing",
       "id": "skill-620b3ff1a467f65784da",
       "license_reviewed": true,
       "name": "video",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/video/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/video/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/marketing/skills/video/evals/evals.json",
         "SISTEMA/recursos-skills/marketing/skills/video/references/ai-video-prompting.md",
         "SISTEMA/recursos-skills/marketing/skills/video/references/edit-anatomy.md",
@@ -4158,6 +4303,7 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "slides",
       "id": "skill-de5e772a9b4e8ac7ea16",
       "license_reviewed": true,
       "name": "slides",
@@ -4332,17 +4478,18 @@
       "entry_role": "resource",
       "license_reviewed": true,
       "reason": "Previously signed resource without independent skill entry",
-      "source_sha256": "8172841845a34036c37f77391c85733bbd231e5460f94309e7a3e47249443337"
+      "source_sha256": "832994fe1dfcce2aa7ceca9a1b7b708eca94becef242713999855f4e946cf4d5"
     },
     "SISTEMA/skills/marketing/estrategista-de-marca/aso/SKILL.md": {
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "aso-estrategista-de-marca",
       "id": "skill-df7a478408e3e91927fc",
       "license_reviewed": true,
       "name": "aso",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/aso/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/aso/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/aso/SKILL.md"
       ]
     },
@@ -4350,11 +4497,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "b2b-brand-marketing",
       "id": "skill-709ba2595792dfb1e7cd",
       "license_reviewed": true,
       "name": "b2b-brand-marketing",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/b2b-brand-marketing/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/b2b-brand-marketing/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/b2b-brand-marketing/SKILL.md"
       ]
     },
@@ -4362,11 +4510,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-architecture",
       "id": "skill-2dc213bd463649f02ea9",
       "license_reviewed": true,
       "name": "brand-architecture",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-architecture/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-architecture/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-architecture/SKILL.md"
       ]
     },
@@ -4374,11 +4523,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-audit",
       "id": "skill-0f113b06acc04f5a3453",
       "license_reviewed": true,
       "name": "brand-audit",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-audit/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-audit/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/brand-building/skills/brand-audit/evals/evals.json",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-audit/SKILL.md"
       ]
@@ -4387,11 +4537,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-context",
       "id": "skill-5f50516dd8ce418ad932",
       "license_reviewed": true,
       "name": "brand-context",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-context/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-context/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-context/SKILL.md"
       ]
     },
@@ -4399,11 +4550,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-guidelines",
       "id": "skill-3c1d667e2991b957a489",
       "license_reviewed": true,
       "name": "brand-guidelines",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-guidelines/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-guidelines/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-guidelines/SKILL.md"
       ]
     },
@@ -4411,11 +4563,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-identity",
       "id": "skill-b5f87e6af2c6f95620d0",
       "license_reviewed": true,
       "name": "brand-identity",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-identity/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-identity/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-identity/SKILL.md"
       ]
     },
@@ -4423,11 +4576,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-launch",
       "id": "skill-30de7fe549a3074e1df3",
       "license_reviewed": true,
       "name": "brand-launch",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-launch/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-launch/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-launch/SKILL.md"
       ]
     },
@@ -4435,11 +4589,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-manifesto",
       "id": "skill-af99e50b8afc0967b8f6",
       "license_reviewed": true,
       "name": "brand-manifesto",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-manifesto/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-manifesto/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-manifesto/SKILL.md"
       ]
     },
@@ -4447,11 +4602,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-measurement",
       "id": "skill-b002c19b1c5d66aaedba",
       "license_reviewed": true,
       "name": "brand-measurement",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-measurement/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-measurement/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-measurement/SKILL.md"
       ]
     },
@@ -4459,11 +4615,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-messaging",
       "id": "skill-97ec739fb4860c00b276",
       "license_reviewed": true,
       "name": "brand-messaging",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-messaging/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-messaging/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-messaging/SKILL.md"
       ]
     },
@@ -4471,11 +4628,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-naming",
       "id": "skill-9653caac2ddb43582b84",
       "license_reviewed": true,
       "name": "brand-naming",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-naming/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-naming/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/brand-building/skills/brand-naming/evals/evals.json",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-naming/SKILL.md"
       ]
@@ -4484,11 +4642,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-packaging",
       "id": "skill-b6dc6e173b1196b5988d",
       "license_reviewed": true,
       "name": "brand-packaging",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-packaging/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-packaging/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-packaging/SKILL.md"
       ]
     },
@@ -4496,11 +4655,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-partnerships",
       "id": "skill-66242621e1483c8f4edf",
       "license_reviewed": true,
       "name": "brand-partnerships",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-partnerships/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-partnerships/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-partnerships/SKILL.md"
       ]
     },
@@ -4508,11 +4668,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-positioning",
       "id": "skill-ae7781a3044d3b13c0d9",
       "license_reviewed": true,
       "name": "brand-positioning",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-positioning/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-positioning/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/brand-building/skills/brand-positioning/evals/evals.json",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-positioning/SKILL.md"
       ]
@@ -4521,11 +4682,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-story",
       "id": "skill-53bedaef9ce49f6fa489",
       "license_reviewed": true,
       "name": "brand-story",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-story/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-story/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-story/SKILL.md"
       ]
     },
@@ -4533,11 +4695,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-strategy",
       "id": "skill-a73964b30c589234a923",
       "license_reviewed": true,
       "name": "brand-strategy",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-strategy/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-strategy/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/brand-building/skills/brand-strategy/evals/evals.json",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-strategy/SKILL.md"
       ]
@@ -4546,11 +4709,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "brand-voice",
       "id": "skill-0c1e5f19b72d8179b3f2",
       "license_reviewed": true,
       "name": "brand-voice",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/brand-voice/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/brand-voice/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/brand-voice/SKILL.md"
       ]
     },
@@ -4558,11 +4722,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "competitor-branding",
       "id": "skill-9f39f02987c468793ba4",
       "license_reviewed": true,
       "name": "competitor-branding",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/competitor-branding/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/competitor-branding/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/competitor-branding/SKILL.md"
       ]
     },
@@ -4570,11 +4735,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "d2c-marketing",
       "id": "skill-a8547d646943ba20c810",
       "license_reviewed": true,
       "name": "d2c-marketing",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/d2c-marketing/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/d2c-marketing/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/d2c-marketing/SKILL.md"
       ]
     },
@@ -4582,11 +4748,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "email-marketing",
       "id": "skill-9baa871e7b0ba1903128",
       "license_reviewed": true,
       "name": "email-marketing",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/email-marketing/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/email-marketing/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/email-marketing/SKILL.md"
       ]
     },
@@ -4594,11 +4761,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "google-ads",
       "id": "skill-f8e41b99a4b14c847348",
       "license_reviewed": true,
       "name": "google-ads",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/google-ads/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/google-ads/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/google-ads/SKILL.md"
       ]
     },
@@ -4606,11 +4774,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "influencer-marketing-estrategista-de-marca",
       "id": "skill-7182e96944e75522d651",
       "license_reviewed": true,
       "name": "influencer-marketing",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/influencer-marketing/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/influencer-marketing/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/influencer-marketing/SKILL.md"
       ]
     },
@@ -4618,11 +4787,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "meta-ads",
       "id": "skill-6c1469679629424fa6ee",
       "license_reviewed": true,
       "name": "meta-ads",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/meta-ads/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/meta-ads/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/meta-ads/SKILL.md"
       ]
     },
@@ -4630,11 +4800,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "personal-brand",
       "id": "skill-9e88a2d681d68d97f76c",
       "license_reviewed": true,
       "name": "personal-brand",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/personal-brand/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/personal-brand/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/personal-brand/SKILL.md"
       ]
     },
@@ -4642,11 +4813,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "rebranding",
       "id": "skill-1113105a895da9f05c59",
       "license_reviewed": true,
       "name": "rebranding",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/rebranding/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/rebranding/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/rebranding/SKILL.md"
       ]
     },
@@ -4654,11 +4826,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "target-audience",
       "id": "skill-1b8fb8ac78879d95663d",
       "license_reviewed": true,
       "name": "target-audience",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/target-audience/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/target-audience/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/target-audience/SKILL.md"
       ]
     },
@@ -4666,11 +4839,12 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "ugc-strategy",
       "id": "skill-f321d51b877193c6e8ce",
       "license_reviewed": true,
       "name": "ugc-strategy",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/ugc-strategy/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/ugc-strategy/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/ugc-strategy/SKILL.md"
       ]
     },
@@ -4678,18 +4852,30 @@
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "whatsapp-marketing",
       "id": "skill-371a19eaaedaacc0db1c",
       "license_reviewed": true,
       "name": "whatsapp-marketing",
       "required_files": [
-        "SISTEMA/recursos-skills/brand-building/skills/whatsapp-marketing/SKILL.md",
+        "SISTEMA/recursos-skills/brand-building/skills/whatsapp-marketing/UPSTREAM-SKILL.md",
         "SISTEMA/skills/marketing/estrategista-de-marca/whatsapp-marketing/SKILL.md"
       ]
+    },
+    "SISTEMA/skills/marketing/pagina-de-vendas/pagina-de-vendas/SKILL.md": {
+      "department_id": "marketing",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "pagina-de-vendas",
+      "id": "skill-8bf600182667eb8f3e9c",
+      "license_reviewed": true,
+      "name": "pagina-de-vendas",
+      "required_files": []
     },
     "SISTEMA/skills/marketing/rory-vaden/personal-branding/SKILL.md": {
       "department_id": "marketing",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "personal-branding",
       "id": "skill-d72ef16fbcf5f1d19179",
       "license_reviewed": true,
       "name": "personal-branding",
@@ -4708,6 +4894,7 @@
       "department_id": "oferta",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "gate-de-validacao-da-oferta",
       "id": "skill-48fae2e59dbb3488b1bd",
       "license_reviewed": true,
       "name": "gate-de-validacao-da-oferta",
@@ -4720,6 +4907,7 @@
       "department_id": "oferta",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "launch-oferta",
       "id": "skill-764deb3fa5283c884f65",
       "license_reviewed": true,
       "name": "launch",
@@ -4737,11 +4925,12 @@
       "department_id": "oferta",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "offers-oferta",
       "id": "skill-49b70d524c4c49622b78",
       "license_reviewed": true,
       "name": "offers",
       "required_files": [
-        "SISTEMA/recursos-skills/marketing/skills/pricing/SKILL.md",
+        "SISTEMA/recursos-skills/marketing/skills/pricing/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/perfis/alex-hormozi-estrategia-da-oferta/perfil.md",
         "SISTEMA/skills/oferta/alex-hormozi/offers/LICENSE",
         "SISTEMA/skills/oferta/alex-hormozi/offers/SKILL.md",
@@ -4762,6 +4951,7 @@
       "department_id": "oferta",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "monetizacao-e-escada-de-valor",
       "id": "skill-b285a6e67e51b5c6be6a",
       "license_reviewed": true,
       "name": "monetizacao-e-escada-de-valor",
@@ -4774,6 +4964,7 @@
       "department_id": "oferta",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "paywalls-oferta",
       "id": "skill-318903d0ea00dcbde561",
       "license_reviewed": true,
       "name": "paywalls",
@@ -4791,6 +4982,7 @@
       "department_id": "oferta",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "pricing-oferta",
       "id": "skill-c8eab047ffe72c6f57d9",
       "license_reviewed": true,
       "name": "pricing",
@@ -4807,15 +4999,76 @@
         "SISTEMA/skills/oferta/madhavan-ramanujam/pricing/references/upstream/references/tier-structure.md"
       ]
     },
+    "SISTEMA/skills/pesquisa/deep-research/agent-reach/SKILL.md": {
+      "department_id": "research",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "agent-reach",
+      "id": "skill-1cf3ec2e462ed8fa78cf",
+      "license_reviewed": true,
+      "name": "agent-reach",
+      "required_files": []
+    },
+    "SISTEMA/skills/pesquisa/deep-research/research-add-fields/SKILL.md": {
+      "department_id": "research",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "research-add-fields",
+      "id": "skill-a0adcc8eaf8586104cfa",
+      "license_reviewed": true,
+      "name": "research-add-fields",
+      "required_files": []
+    },
+    "SISTEMA/skills/pesquisa/deep-research/research-add-items/SKILL.md": {
+      "department_id": "research",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "research-add-items",
+      "id": "skill-35261065cdbd46d089c9",
+      "license_reviewed": true,
+      "name": "research-add-items",
+      "required_files": []
+    },
+    "SISTEMA/skills/pesquisa/deep-research/research-deep/SKILL.md": {
+      "department_id": "research",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "research-deep",
+      "id": "skill-b9e0837d8be668b52d62",
+      "license_reviewed": true,
+      "name": "research-deep",
+      "required_files": []
+    },
+    "SISTEMA/skills/pesquisa/deep-research/research-report/SKILL.md": {
+      "department_id": "research",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "research-report",
+      "id": "skill-5c4b6f7c8c7ccfbf4aae",
+      "license_reviewed": true,
+      "name": "research-report",
+      "required_files": []
+    },
+    "SISTEMA/skills/pesquisa/deep-research/research/SKILL.md": {
+      "department_id": "research",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "research-pesquisa",
+      "id": "skill-c9fd330a74a5bc01f3d1",
+      "license_reviewed": true,
+      "name": "research",
+      "required_files": []
+    },
     "SISTEMA/skills/sistemas/assistente-de-produtividade/i-have-adhd/SKILL.md": {
       "department_id": "sistemas",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "i-have-adhd",
       "id": "skill-429785b7b670d2c5be14",
       "license_reviewed": true,
       "name": "i-have-adhd",
       "required_files": [
-        "SISTEMA/recursos-skills/i-have-adhd/skills/i-have-adhd/SKILL.md",
+        "SISTEMA/recursos-skills/i-have-adhd/skills/i-have-adhd/UPSTREAM-SKILL.md",
         "SISTEMA/recursos-skills/i-have-adhd/skills/i-have-adhd/agents/gemini.toml",
         "SISTEMA/recursos-skills/i-have-adhd/skills/i-have-adhd/agents/openai.yaml",
         "SISTEMA/skills/sistemas/assistente-de-produtividade/i-have-adhd/SKILL.md"
@@ -4825,6 +5078,7 @@
       "department_id": "sistemas",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "delegation",
       "id": "skill-73f26b44dc8808ca0c19",
       "license_reviewed": true,
       "name": "delegation",
@@ -4840,6 +5094,7 @@
       "department_id": "sistemas",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "hiring",
       "id": "skill-921f66aacc8622b7e435",
       "license_reviewed": true,
       "name": "hiring",
@@ -4855,6 +5110,7 @@
       "department_id": "sistemas",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "one-on-ones",
       "id": "skill-9b747da986eb2b00efd5",
       "license_reviewed": true,
       "name": "one-on-ones",
@@ -4870,6 +5126,7 @@
       "department_id": "sistemas",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sop-writer",
       "id": "skill-7407022907d3940cd2f3",
       "license_reviewed": true,
       "name": "sop-writer",
@@ -4885,6 +5142,7 @@
       "department_id": "sistemas",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "weekly-review",
       "id": "skill-5962f92e4f6f6b617a7e",
       "license_reviewed": true,
       "name": "weekly-review",
@@ -4900,6 +5158,7 @@
       "department_id": "sistemas",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "ai-workflow-designer",
       "id": "skill-786e455fb5f13429631c",
       "license_reviewed": true,
       "name": "ai-workflow-designer",
@@ -4915,6 +5174,7 @@
       "department_id": "sistemas",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "governanca-second-brain",
       "id": "skill-fb7671f577a085e0a0e5",
       "license_reviewed": true,
       "name": "governanca-second-brain",
@@ -4923,10 +5183,21 @@
         "SISTEMA/skills/sistemas/tiago-forte/governanca-second-brain/SKILL.md"
       ]
     },
+    "SISTEMA/skills/sistemas/tom-youngs/tom-youngs/SKILL.md": {
+      "department_id": "sistemas",
+      "dependencies": [],
+      "dependencies_reviewed": true,
+      "host_name": "tom-youngs",
+      "id": "skill-f1f9999bd8b17f0a8113",
+      "license_reviewed": true,
+      "name": "tom-youngs",
+      "required_files": []
+    },
     "SISTEMA/skills/trafego/ann-handley/content-strategy/SKILL.md": {
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "content-strategy-trafego",
       "id": "skill-e3e8425213fef96af57c",
       "license_reviewed": true,
       "name": "content-strategy",
@@ -4948,6 +5219,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "social-trafego",
       "id": "skill-c642425d5d7403b5f07b",
       "license_reviewed": true,
       "name": "social",
@@ -4972,6 +5244,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "video-trafego",
       "id": "skill-f2410628e810bef867dc",
       "license_reviewed": true,
       "name": "video",
@@ -4992,6 +5265,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "ad-creative-trafego",
       "id": "skill-bdda5de2b8e9d7d32f6f",
       "license_reviewed": true,
       "name": "ad-creative",
@@ -5025,6 +5299,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "ads-plan",
       "id": "skill-c5d058734bdd0ba0869b",
       "license_reviewed": true,
       "name": "ads-plan",
@@ -5172,6 +5447,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "ads-test",
       "id": "skill-004b547c9a2f6b48bbf9",
       "license_reviewed": true,
       "name": "ads-test",
@@ -5307,6 +5583,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "fv-acessos-revogacao",
       "id": "skill-201031e953170e95c799",
       "license_reviewed": true,
       "name": "fv-acessos-revogacao",
@@ -5320,6 +5597,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "fv-auditoria-relatorios",
       "id": "skill-139ab50fb598afac4583",
       "license_reviewed": true,
       "name": "fv-auditoria-relatorios",
@@ -5333,6 +5611,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "fv-conector-terceiros",
       "id": "skill-eaa9722968f990097051",
       "license_reviewed": true,
       "name": "fv-conector-terceiros",
@@ -5346,6 +5625,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "fv-criativos-handoff",
       "id": "skill-a419f49b8b1a526d7da6",
       "license_reviewed": true,
       "name": "fv-criativos-handoff",
@@ -5359,6 +5639,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "fv-google-conectar",
       "id": "skill-2260e14ecd498abb61a3",
       "license_reviewed": true,
       "name": "fv-google-conectar",
@@ -5372,6 +5653,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "fv-google-operar",
       "id": "skill-1f5e70b1d968c7cbbddb",
       "license_reviewed": true,
       "name": "fv-google-operar",
@@ -5385,6 +5667,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "fv-mensuracao",
       "id": "skill-78334d2522895b26dbe8",
       "license_reviewed": true,
       "name": "fv-mensuracao",
@@ -5398,6 +5681,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "fv-meta-conectar",
       "id": "skill-c2021872d44fbe817917",
       "license_reviewed": true,
       "name": "fv-meta-conectar",
@@ -5411,6 +5695,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "fv-meta-operar",
       "id": "skill-a33bde9baa0343bcfcf3",
       "license_reviewed": true,
       "name": "fv-meta-operar",
@@ -5424,6 +5709,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "fv-otimizacao",
       "id": "skill-be3e1ef3fd8887d5818c",
       "license_reviewed": true,
       "name": "fv-otimizacao",
@@ -5437,6 +5723,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "fv-trafego-entrevista",
       "id": "skill-27e815b9a3b2fc7ee002",
       "license_reviewed": true,
       "name": "fv-trafego-entrevista",
@@ -5450,6 +5737,7 @@
       "department_id": "trafego",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "fv-trafego-orquestracao",
       "id": "skill-fc19921017708275598b",
       "license_reviewed": true,
       "name": "fv-trafego-orquestracao",
@@ -5463,6 +5751,7 @@
       "department_id": "sales",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "discovery-call",
       "id": "skill-f86a3974e1537ca03f34",
       "license_reviewed": true,
       "name": "discovery-call",
@@ -5478,6 +5767,7 @@
       "department_id": "sales",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "negotiation",
       "id": "skill-c9e4285e0d5cabef111c",
       "license_reviewed": true,
       "name": "negotiation",
@@ -5493,6 +5783,7 @@
       "department_id": "sales",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "sales-enablement-vendas",
       "id": "skill-e0391119965598032d4d",
       "license_reviewed": true,
       "name": "sales-enablement",
@@ -5515,6 +5806,7 @@
       "department_id": "sales",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "call-debrief",
       "id": "skill-a35d232d491b18005daa",
       "license_reviewed": true,
       "name": "call-debrief",
@@ -5530,6 +5822,7 @@
       "department_id": "sales",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "proposal-pricing",
       "id": "skill-a0f52b02f1177cc46577",
       "license_reviewed": true,
       "name": "proposal-pricing",
@@ -5545,6 +5838,7 @@
       "department_id": "sales",
       "dependencies": [],
       "dependencies_reviewed": true,
+      "host_name": "revops-vendas",
       "id": "skill-265781e787e3139832ff",
       "license_reviewed": true,
       "name": "revops",
@@ -5575,9 +5869,53 @@
   },
   "licenses": [
     {
+      "permission": "Redistribution expressly authorized by the author; third-party license terms remain in their packages.",
+      "scope": "original Oracle-authored skills, procedures, wrappers, indices, profiles, templates, tests and documentation; third-party terms remain preserved"
+    },
+    {
+      "license": "MIT",
+      "path": "SISTEMA/recursos-skills/brand-building/LICENSE",
+      "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685"
+    },
+    {
+      "license": "MIT",
+      "path": "SISTEMA/recursos-skills/code/LICENSE",
+      "sha256": "2806e215dd306b614fe3211e24186652c7d56c1a57340537fc8f2f6822bc74f5"
+    },
+    {
+      "license": "MIT",
+      "path": "SISTEMA/recursos-skills/frontend/LICENSE",
+      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df"
+    },
+    {
+      "license": "MIT",
+      "path": "SISTEMA/recursos-skills/i-have-adhd/LICENSE",
+      "sha256": "8acbb618089b738404f76ac60fca1aaa995d9a87995eddf95f0b777acd7f7d2c"
+    },
+    {
+      "license": "MIT",
+      "path": "SISTEMA/recursos-skills/last-30-days/LICENSE",
+      "sha256": "31803213a789825dc419de43542381e1d570b4408cf2bcf2e8a9947a6d3fd2ab"
+    },
+    {
+      "license": "MIT",
+      "path": "SISTEMA/recursos-skills/last-30-days/skills/last30days/scripts/lib/vendor/bird-search/LICENSE",
+      "sha256": "62316704df7426e5a79d2827ff8aca36e9abb3a73b8e68557030749ebefec667"
+    },
+    {
+      "license": "MIT",
+      "path": "SISTEMA/recursos-skills/marketing/LICENSE",
+      "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+    },
+    {
       "license": "Source-available; exact terms retained",
       "path": "SISTEMA/skills/codigo/frontend/richard-design/LICENSE",
       "sha256": "29e6d8b0a1e3dd78776b46b22b9a9a3df94fdbf6a73482f59d688dee7fd38e32"
+    },
+    {
+      "license": "MIT",
+      "path": "SISTEMA/skills/codigo/matt-pocock/LICENSE",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
     },
     {
       "license": "MIT",
@@ -5695,6 +6033,11 @@
       "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
     },
     {
+      "license": "Upstream license retained (reviewed)",
+      "path": "SISTEMA/skills/pesquisa/deep-research/LICENSE",
+      "sha256": "1883a89d5fe9b87f5137eb7f2755df95a95c6c75aaf8eb1d9eec2cb794471c72"
+    },
+    {
       "license": "MIT",
       "path": "SISTEMA/skills/sistemas/laszlo-bock/delegation/LICENSE",
       "sha256": "7a38bb6077558853f9f51c1b560faf76f15718c39cc95296db4c6b421d7eb23d"
@@ -5785,62 +6128,16 @@
       "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
     },
     {
-      "license": "MIT",
-      "path": "SISTEMA/recursos-skills/brand-building/LICENSE",
-      "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685"
-    },
-    {
-      "license": "MIT",
-      "path": "SISTEMA/recursos-skills/code/LICENSE",
-      "sha256": "2806e215dd306b614fe3211e24186652c7d56c1a57340537fc8f2f6822bc74f5"
-    },
-    {
-      "license": "MIT",
-      "path": "SISTEMA/recursos-skills/frontend/LICENSE",
-      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df"
-    },
-    {
-      "license": "MIT",
-      "path": "SISTEMA/recursos-skills/i-have-adhd/LICENSE",
-      "sha256": "8acbb618089b738404f76ac60fca1aaa995d9a87995eddf95f0b777acd7f7d2c"
-    },
-    {
-      "license": "MIT",
-      "path": "SISTEMA/recursos-skills/last-30-days/LICENSE",
-      "sha256": "31803213a789825dc419de43542381e1d570b4408cf2bcf2e8a9947a6d3fd2ab"
-    },
-    {
-      "license": "MIT",
-      "path": "SISTEMA/recursos-skills/last-30-days/skills/last30days/scripts/lib/vendor/bird-search/LICENSE",
-      "sha256": "62316704df7426e5a79d2827ff8aca36e9abb3a73b8e68557030749ebefec667"
-    },
-    {
-      "license": "MIT",
-      "path": "SISTEMA/recursos-skills/marketing/LICENSE",
-      "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
-    },
-    {
-      "permission": "Redistribution expressly authorized by the author; third-party license terms remain in their packages.",
-      "scope": "original Oracle-authored skills, procedures, wrappers, indices, profiles, templates, tests and documentation; third-party terms remain preserved"
-    },
-    {
-      "origin_url": "author-authorization-20260912",
-      "path": "SISTEMA/prompts/ORACLE-LICENSE.txt",
-      "sha256": "1635ffe67727e3a19e7e4224251ca4ad079473a2d051a29a9a9d55ba5e2a1391",
-      "spdx": "LicenseRef-Oracle-Author"
-    },
-    {
       "origin_url": "author-authorization-20260912",
       "path": "SISTEMA/Tutoriais/ORACLE-LICENSE.txt",
       "sha256": "1635ffe67727e3a19e7e4224251ca4ad079473a2d051a29a9a9d55ba5e2a1391",
       "spdx": "LicenseRef-Oracle-Author"
     },
     {
-      "license": "MIT",
-      "origin_url": "https://github.com/mattpocock/skills",
-      "path": "SISTEMA/skills/codigo/matt-pocock/LICENSE",
-      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
-      "source_commit": "959a8e9f1edc3adbe2f7e3054bb6fbefa6696260"
+      "origin_url": "author-authorization-20260912",
+      "path": "SISTEMA/prompts/ORACLE-LICENSE.txt",
+      "sha256": "1635ffe67727e3a19e7e4224251ca4ad079473a2d051a29a9a9d55ba5e2a1391",
+      "spdx": "LicenseRef-Oracle-Author"
     }
   ],
   "machine_path_reviews": {
@@ -6202,42 +6499,42 @@
     "SISTEMA/recursos-skills/last-30-days/CONFIGURATION.md": {
       "classification": "documentation-example",
       "reason": "Reviewed upstream example, fixture or maintainer source. These paths are not resolved or executed by the Oracle installer. External scripts require their documented platform and user-selected inputs.",
-      "sha256": "dba568d6974e7e3b64b6730a3a07733667d17acc96a5ce5761f37e8f0ddca1fa"
+      "sha256": "ce7b14f3f6c5c56e26cd765891c4ea3e07f5d32f5719cd98c54a7992e26ac173"
     },
     "SISTEMA/recursos-skills/last-30-days/README.de.md": {
       "classification": "documentation-example",
       "reason": "Reviewed upstream example, fixture or maintainer source. These paths are not resolved or executed by the Oracle installer. External scripts require their documented platform and user-selected inputs.",
-      "sha256": "2f4a10d4b81796f417af5426626fa7c6dccf07048a0e6c7d5260096abf41ee48"
+      "sha256": "c89e3d2d71e55192621e8379a2127fd0c70806ee3485230ae193d493e178582d"
     },
     "SISTEMA/recursos-skills/last-30-days/README.es.md": {
       "classification": "documentation-example",
       "reason": "Reviewed upstream example, fixture or maintainer source. These paths are not resolved or executed by the Oracle installer. External scripts require their documented platform and user-selected inputs.",
-      "sha256": "38e7ae7796b15b0b12f29625a12a401ec80e0eb949d65a0ea5be1f08b06f8b77"
+      "sha256": "e4337badbc81a11f6ed0bb9b82569d2d1d6aa7b51609d3f0f52045145fc01539"
     },
     "SISTEMA/recursos-skills/last-30-days/README.fr.md": {
       "classification": "documentation-example",
       "reason": "Reviewed upstream example, fixture or maintainer source. These paths are not resolved or executed by the Oracle installer. External scripts require their documented platform and user-selected inputs.",
-      "sha256": "0abbf1c80193945540c12ff47c7aa22ceb991c96a31aee65f77aa8a1585b5dfa"
+      "sha256": "65dc696498dc99856574b17f04358902b334261f7af7258984f3ccade20834c2"
     },
     "SISTEMA/recursos-skills/last-30-days/README.ja.md": {
       "classification": "documentation-example",
       "reason": "Reviewed upstream example, fixture or maintainer source. These paths are not resolved or executed by the Oracle installer. External scripts require their documented platform and user-selected inputs.",
-      "sha256": "f4e4b46ab83f4e355c061351b9a96941cfa6c1550fe6884c06b44d1aaa10d98f"
+      "sha256": "f63b830de388299c208533d4b8560a73a79e00f5639f9805ae91788ee9ee4424"
     },
     "SISTEMA/recursos-skills/last-30-days/README.md": {
       "classification": "documentation-example",
       "reason": "Reviewed upstream example, fixture or maintainer source. These paths are not resolved or executed by the Oracle installer. External scripts require their documented platform and user-selected inputs.",
-      "sha256": "95fc4a8227d259a5ca2f62ce8f954adb290c22cf9348cced00245c9688b00612"
+      "sha256": "cd47fff3b11294605c793e2970866fb9cf30ce1988ffd7e7f29887197f38ea26"
     },
     "SISTEMA/recursos-skills/last-30-days/README.pt-BR.md": {
       "classification": "documentation-example",
       "reason": "Reviewed upstream example, fixture or maintainer source. These paths are not resolved or executed by the Oracle installer. External scripts require their documented platform and user-selected inputs.",
-      "sha256": "dc8fb2eabfa5e468aec2974b4aa8edc410752c3cdcfca8abd729acaa1ff32966"
+      "sha256": "ea203ba55e6ea077d182afca0e11f339a1c062bdf6520dfe41576d16302d88b9"
     },
     "SISTEMA/recursos-skills/last-30-days/README.zh-CN.md": {
       "classification": "documentation-example",
       "reason": "Reviewed upstream example, fixture or maintainer source. These paths are not resolved or executed by the Oracle installer. External scripts require their documented platform and user-selected inputs.",
-      "sha256": "a622c99464d05c7c7d1e2f76bea8a0f4d037e094e1212e3eb89aad2d45c18c99"
+      "sha256": "21be203390f95ee8b8b3b8ea4ac8db93af5d742da8bfc6045852f16a49b3e0c5"
     },
     "SISTEMA/recursos-skills/last-30-days/skills/last30days/scripts/lib/cookie_extract.py": {
       "classification": "upstream-maintainer-source",
@@ -6277,12 +6574,12 @@
     "SISTEMA/skills/marketing/designer-de-apresentacoes/slides/SKILL.md": {
       "classification": "documentation-example",
       "reason": "Reviewed upstream example, fixture or maintainer source. These paths are not resolved or executed by the Oracle installer. External scripts require their documented platform and user-selected inputs.",
-      "sha256": "2fc4f1725d705f4f016381fa1759ca519414466cc7d94e66cacebd1cd3178b60"
+      "sha256": "4f906a6a8742871ba1f6eb133181789736222b8247b9a2e9c2632fbd878102ad"
     },
     "SISTEMA/skills/marketing/designer-de-apresentacoes/slides/plugins/frontend-slides/skills/frontend-slides/SKILL.md": {
       "classification": "documentation-example",
       "reason": "Reviewed upstream example, fixture or maintainer source. These paths are not resolved or executed by the Oracle installer. External scripts require their documented platform and user-selected inputs.",
-      "sha256": "8172841845a34036c37f77391c85733bbd231e5460f94309e7a3e47249443337"
+      "sha256": "832994fe1dfcce2aa7ceca9a1b7b708eca94becef242713999855f4e946cf4d5"
     }
   },
   "maximum_file_bytes": 32000000,

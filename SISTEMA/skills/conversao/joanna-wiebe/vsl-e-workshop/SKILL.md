@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-2ca069b5dd4046e635f9
+name: vsl-e-workshop
 description: "Criar argumento, roteiro VSL/workshop e matriz de prova sem copiar fórmulas fechadas. Use em Conversão / Copy."
 metadata:
   departamento: conversao
   especialista: joanna-wiebe
   skill-id: CNV-COP-03
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # vsl-e-workshop
 
 ## Especialista e contexto

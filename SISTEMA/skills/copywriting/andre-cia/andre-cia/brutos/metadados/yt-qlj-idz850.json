@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-QLj-_Idz850",
+  "video_id": "QLj-_Idz850",
+  "url": "https://www.youtube.com/watch?v=QLj-_Idz850",
+  "title": "Como Recuperar a Lista de E mails Que Não Comprou",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 187,
+  "priority": 61,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160416",
+  "caption_files": [
+    "QLj-_Idz850.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:50Z",
+  "platform": "YouTube",
+  "caption_sha256": "ce6850af948cc83dc327ad64d9e5be6e894975cc530d91e096a92b1916ddbbce",
+  "transcript_word_count": 556,
+  "raw_path": "brutos/fontes/yt-qlj-idz850.md",
+  "treated_path": "tratados/fontes/yt-qlj-idz850.md",
+  "metadata_path": "brutos/metadados/yt-qlj-idz850.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

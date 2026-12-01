@@ -1,0 +1,1094 @@
+{
+  "sources": [
+    {
+      "video_id": "6ZJD0fXnLiI",
+      "reading_scope": "recorte-textual",
+      "summary": "Na entrevista, os trechos examinados apresentam IA como apoio que exige repertório de copy e julgamento do profissional. André descreve a necessidade de contextualizar tarefas, pedir avaliação crítica e continuar a conversa depois da primeira resposta. Ao comentar experiências com modelos de headlines, reconhece que referências podem ajudar a gerar ideias sem entregar a versão final satisfatória. Outro conjunto de trechos trata da distância crescente entre produtores bem sucedidos e a realidade de seus clientes. A orientação é revisar ofertas e narrativas a partir dos problemas da audiência. Falas dos apresentadores foram separadas contextualmente; não houve identificação técnica de vozes.",
+      "topics": [
+        "IA",
+        "revisão",
+        "pesquisa",
+        "oferta",
+        "audiência"
+      ],
+      "limitations": [
+        "Leitura de recortes textuais; não integral.",
+        "Opiniões sobre funcionamento técnico ou treinamento de modelos não foram verificadas.",
+        "Exemplo do documento raiz apresentado por outro interlocutor não foi atribuído a André."
+      ],
+      "source_id": "yt-6ZJD0fXnLiI",
+      "title": "O uso da INTELIGÊNCIA ARTIFICIAL em COPYS: ANDRÉ CIA no Hotmart Fire 2024 | Hotmart Cast",
+      "reading_artifact": "work/leitura/6ZJD0fXnLiI.txt",
+      "attribution_method": "Contexto da conversa ou palestra; sem diarização e sem revisão de áudio.",
+      "reading_ranges_seconds": [
+        [
+          724,
+          857
+        ],
+        [
+          1533,
+          1827
+        ],
+        [
+          2231,
+          2392
+        ],
+        [
+          2444,
+          2550
+        ]
+      ]
+    },
+    {
+      "video_id": "F_Iue-JCI4g",
+      "reading_scope": "recorte-textual",
+      "summary": "Os recortes da conversa de 2016 mostram André relacionando seu trabalho de copywriting à escolha de estratégias de comercialização e ao desenvolvimento continuado de habilidade. Ele distingue fundamentos que continuam úteis de táticas que precisam acompanhar o mercado. Relata situações em que produto e modelo de venda estavam desalinhados, sem detalhar projetos por compromisso de sigilo. Ao descrever sua mentoria, destaca sequência de aulas, execução de atividades, encontros e acompanhamento da aplicação. Para iniciantes, recomenda aprofundar uma habilidade antes de trocar continuamente de direção. Os números de faturamento mencionados são relatos pessoais da entrevista, sem verificação independente nesta curadoria.",
+      "topics": [
+        "copywriting",
+        "estratégia",
+        "oferta",
+        "prática",
+        "aprendizagem"
+      ],
+      "limitations": [
+        "Leitura de recortes textuais; não integral.",
+        "Exemplos comerciais e faturamentos são relatos, não resultados auditados.",
+        "Calendário da mentoria pertence a 2016 e não descreve oferta atual."
+      ],
+      "source_id": "yt-F_Iue-JCI4g",
+      "title": "Bate Papo com André Cia: Mais de 5 milhões em Vendas Online em 6 Meses - ME #66",
+      "reading_artifact": "work/leitura/F_Iue-JCI4g.txt",
+      "attribution_method": "Contexto da conversa ou palestra; sem diarização e sem revisão de áudio.",
+      "reading_ranges_seconds": [
+        [
+          905,
+          1090
+        ],
+        [
+          1461,
+          1620
+        ],
+        [
+          1673,
+          1859
+        ],
+        [
+          1941,
+          2207
+        ]
+      ]
+    },
+    {
+      "video_id": "UefRmr8LYGg",
+      "reading_scope": "recorte-textual",
+      "summary": "Nos trechos selecionados, André discute erros de construção narrativa e apresentação de ofertas. Ele critica a tentativa de usar todos os passos da jornada do herói em qualquer vídeo, especialmente quando a história se torna longa e atrasa a oferta. Defende clareza, comprovação de acontecimentos difíceis de acreditar e variação das estruturas narrativas. Também propõe diferenciação por entrega, suporte, promessa e método, em vez de depender apenas de redução de preço. Na discussão de bônus e abertura, relaciona relevância ao problema do público e a escolha do início da mensagem ao nível de consciência do cliente. As estruturas citadas possuem referências anteriores, não autoria exclusiva dele.",
+      "topics": [
+        "storytelling",
+        "VSL",
+        "oferta",
+        "diferenciação",
+        "consciência"
+      ],
+      "limitations": [
+        "Leitura de recortes textuais; não integral.",
+        "Legenda contém erros nos nomes e nas siglas; não normalizar frameworks sem fonte adicional.",
+        "Referências a outros autores foram tratadas como atribuições do palestrante."
+      ],
+      "source_id": "yt-UefRmr8LYGg",
+      "title": "André Cia - Copy - Este Realmente sabe Tudo de Copy - Empreendedorismo e Marketing Digital - Luciano",
+      "reading_artifact": "work/leitura/UefRmr8LYGg.txt",
+      "attribution_method": "Contexto da conversa ou palestra; sem diarização e sem revisão de áudio.",
+      "reading_ranges_seconds": [
+        [
+          832,
+          1049
+        ],
+        [
+          1075,
+          1212
+        ],
+        [
+          1315,
+          1476
+        ],
+        [
+          2008,
+          2145
+        ],
+        [
+          2172,
+          2462
+        ]
+      ]
+    },
+    {
+      "video_id": "OcA_s6b77rc",
+      "reading_scope": "recorte-textual",
+      "summary": "A palestra contém demonstrações práticas de estruturas de comunicação, das quais esta leitura selecionou quatro conjuntos. André explica como planejar uma história começando pelo resultado ou ação desejada, depois identificando o problema e escolhendo a experiência que vai ilustrá-lo. Recomenda construir uma biblioteca de referências de copy para estudo e consulta. Em uma dinâmica de palco, organiza o convite em contexto, valor, promessa, escassez e chamada para ação. Por fim, mostra a passagem de características para benefícios por perguntas sobre a consequência prática para o comprador. Os exemplos e as declarações de desempenho não constituem validação independente das estruturas.",
+      "topics": [
+        "copywriting",
+        "storytelling",
+        "oferta",
+        "benefícios",
+        "biblioteca"
+      ],
+      "limitations": [
+        "Leitura de recortes textuais; não integral.",
+        "Dinâmica presencial não foi revista em vídeo; interpretação limitada à legenda.",
+        "Declarações de faturamento e efeitos comerciais não foram auditadas."
+      ],
+      "source_id": "yt-OcA_s6b77rc",
+      "title": "Ofertas que vendem: segredos do Copywriting com André Cia no FIRE FESTIVAL 2019",
+      "reading_artifact": "work/leitura/OcA_s6b77rc.txt",
+      "attribution_method": "Contexto da conversa ou palestra; sem diarização e sem revisão de áudio.",
+      "reading_ranges_seconds": [
+        [
+          166,
+          298
+        ],
+        [
+          970,
+          1056
+        ],
+        [
+          1689,
+          1817
+        ],
+        [
+          1895,
+          2029
+        ]
+      ]
+    },
+    {
+      "video_id": "0B0RXXsr5r4",
+      "reading_scope": "integral-textual",
+      "summary": "A palestra articula copywriting e inteligência artificial por demonstrações de programação de tarefas, criação de ideias e revisão de páginas. André apresenta promessa, mecanismo, ideia e apresentação como pontos de atenção para a comunicação de produtos. Mostra instruções que combinam tarefa, boas práticas, coleta de informações e comando, defendendo respostas detalhadas do responsável pelo negócio. Explica uma análise comparativa de páginas com critérios de copy e uma carta de vendas voltada a produtos de menor preço. A interação com a ferramenta inclui perguntas e ajustes sucessivos. Também reconhece a necessidade de refinar o texto gerado e critica tanto ignorar a IA quanto depender totalmente dela.",
+      "topics": [
+        "IA",
+        "promessa",
+        "mecanismo",
+        "páginas",
+        "pesquisa"
+      ],
+      "limitations": [
+        "Leitura integral do TXT disponível, não revisão de áudio ou slides.",
+        "O início do arquivo contém fragmento de edição; leitura integral do texto não equivale a palestra original completa.",
+        "Interfaces, versões e recursos de ferramentas pertencem ao momento da gravação.",
+        "Percentuais de texto alterado não demonstram percentuais de tempo economizado."
+      ],
+      "source_id": "yt-0B0RXXsr5r4",
+      "title": "COPIES QUE VENDEM Todos os Dias usando o ChatGPT | André Cia no Hotmart FIRE",
+      "reading_artifact": "work/leitura/0B0RXXsr5r4.txt",
+      "attribution_method": "Contexto da conversa ou palestra; sem diarização e sem revisão de áudio.",
+      "reading_ranges_seconds": [
+        [
+          0,
+          1653
+        ]
+      ]
+    },
+    {
+      "video_id": "JoF8tzAitfA",
+      "reading_scope": "integral-textual",
+      "summary": "O vídeo alterna comentários do apresentador e trechos de uma aula de André sobre transformar contatos em compradores por uma apresentação ao vivo. Nas falas contextualizadas como aula, ele organiza o conteúdo em partes e desenvolve uma transição para a oferta por ajuda, promessa, explicação da entrega e motivos para comprar. Distingue características de benefícios usando consequências práticas para o usuário. Ao tratar de retorno, inclui resultados tangíveis e percepções subjetivas, sugerindo consultar clientes para entender quais vantagens procuram. Os bônus devem ter relação com a oferta principal. A narração do apresentador não foi tomada como fala de André nem como evidência de resultado.",
+      "topics": [
+        "webinário",
+        "oferta",
+        "benefícios",
+        "pesquisa",
+        "bônus"
+      ],
+      "limitations": [
+        "Leitura integral do TXT disponível; vídeo é montagem de aula com narração de host.",
+        "Atribuição contextual, sem diarização e sem revisão do áudio.",
+        "Exemplos de resultados financeiros ou físicos são ilustrações, não aconselhamento nem resultados garantidos."
+      ],
+      "source_id": "yt-JoF8tzAitfA",
+      "title": "Como transformar leads em compradores com André Cia | Jornada Hotmart MASTERS",
+      "reading_artifact": "work/leitura/JoF8tzAitfA.txt",
+      "attribution_method": "Contexto da conversa ou palestra; sem diarização e sem revisão de áudio.",
+      "reading_ranges_seconds": [
+        [
+          0,
+          840
+        ]
+      ]
+    },
+    {
+      "video_id": "4XNB5Kir7eA",
+      "reading_scope": "recorte-textual",
+      "summary": "Os recortes da palestra de 2020 apresentam campanhas como sistemas de comunicação que conectam público, aquisição, relacionamento e oferta. André começa ajustando a promessa ao estágio do cliente, para que a mensagem faça sentido à situação atual da pessoa. Em seguida, diferencia o contato pago por anúncio do relacionamento mantido por uma lista e recomenda construir esse canal. Ao discutir aulas, sugere experimentar ao vivo antes de consolidar uma versão gravada e pesquisar problemas e desejos para criar o convite. Outros trechos abordam headline, complemento de promessa e chamada na captura, além da explicação do valor e do processo de compra na oferta.",
+      "topics": [
+        "campanhas",
+        "pesquisa",
+        "promessa",
+        "páginas",
+        "oferta"
+      ],
+      "limitations": [
+        "Leitura de recortes textuais; não integral.",
+        "Legenda especialmente ruidosa; não reconstruí nomes ou detalhes ilegíveis de diagramas.",
+        "Não houve inspeção visual das páginas e esquemas de campanha exibidos."
+      ],
+      "source_id": "yt-4XNB5Kir7eA",
+      "title": "Palestra How To Do 2020 | Andre Cia | Sábado - Tarde",
+      "reading_artifact": "work/leitura/4XNB5Kir7eA.txt",
+      "attribution_method": "Contexto da conversa ou palestra; sem diarização e sem revisão de áudio.",
+      "reading_ranges_seconds": [
+        [
+          530,
+          716
+        ],
+        [
+          1716,
+          1844
+        ],
+        [
+          2130,
+          2260
+        ],
+        [
+          3573,
+          3677
+        ],
+        [
+          4133,
+          4314
+        ]
+      ]
+    },
+    {
+      "video_id": "LaTPHc2mqCs",
+      "reading_scope": "integral-textual",
+      "summary": "O trecho de palestra apresenta uma estrutura extensa de vídeo de vendas e depois demonstra uma oferta presencial. André passa de promessa e problema para sentimentos, história de conexão, conteúdo, produto, provas, valor e condições comerciais. A entrega prática é usada para tornar visível a sequência, incluindo explicação da compra, bônus, garantia, revisão e chamada para ação. Ele condiciona escassez à sua existência e recomenda uma história real de superação. Na parte final, menciona comunicação curta e conversacional para dispositivos móveis. Os números usados para valorizar a oferta são declarações do palestrante, não verificação de desempenho ou valor econômico do material apresentado.",
+      "topics": [
+        "VSL",
+        "oferta",
+        "storytelling",
+        "CTA",
+        "mobile"
+      ],
+      "limitations": [
+        "Leitura integral do TXT disponível; arquivo é trecho de palestra maior.",
+        "Sem revisão de áudio, slides ou demonstração presencial.",
+        "Lista histórica de palavras associadas a spam não foi obtida nem validada atualmente."
+      ],
+      "source_id": "yt-LaTPHc2mqCs",
+      "title": "Como Fazer um Vídeo de Vendas na Prática - André Cia - Palestra -  How to Do 2017",
+      "reading_artifact": "work/leitura/LaTPHc2mqCs.txt",
+      "attribution_method": "Contexto da conversa ou palestra; sem diarização e sem revisão de áudio.",
+      "reading_ranges_seconds": [
+        [
+          0,
+          821
+        ]
+      ]
+    },
+    {
+      "video_id": "y8ghK2W1-KQ",
+      "reading_scope": "recorte-textual",
+      "summary": "Nos trechos examinados da palestra de 2015, André coloca pesquisa de público antes da escrita e descreve conversas, formulários e grupos de pessoas representativas como meios de entender desejos, dores, necessidades e objeções. A análise de concorrentes busca reconhecer públicos semelhantes, diferenças relevantes e oportunidades de posicionamento, sem denegrir outras empresas. Na parte de otimização, ele separa título, texto e imagem de anúncios e discute promessa e chamada para ação nas páginas de venda. Relata uma comparação entre versões de páginas e o refinamento posterior pela pesquisa. A avaliação por períodos de setenta e duas horas é uma prática relatada, sem fundamentação estatística apresentada.",
+      "topics": [
+        "pesquisa",
+        "concorrência",
+        "criativos",
+        "páginas",
+        "testes"
+      ],
+      "limitations": [
+        "Leitura de recortes textuais; não integral.",
+        "Casos de melhoria são relatos sem dados brutos ou métricas auditadas.",
+        "Janela de 72 horas não é regra universal de significância estatística.",
+        "Ferramentas e cenários pertencem a 2015."
+      ],
+      "source_id": "yt-y8ghK2W1-KQ",
+      "title": "Copywriting  - Estratégias para vendas na internet -  Palestra Conapin",
+      "reading_artifact": "work/leitura/y8ghK2W1-KQ.txt",
+      "attribution_method": "Contexto da conversa ou palestra; sem diarização e sem revisão de áudio.",
+      "reading_ranges_seconds": [
+        [
+          889,
+          1052
+        ],
+        [
+          1660,
+          1795
+        ],
+        [
+          2988,
+          3119
+        ],
+        [
+          3304,
+          3538
+        ]
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "id": "c-01",
+      "question": "Como usar IA para criticar uma ideia de copy em vez de receber apenas elogios?",
+      "answer": "André descreve uma programação em que a ferramenta recebe uma função de revisão, examina a ideia e aponta aspectos positivos e negativos. A conversa continua a partir dessa avaliação, com pedidos de melhoria orientados pelo objetivo do trabalho. O ensino é tratar a primeira resposta como parte de uma interação e dar à IA uma tarefa crítica explícita. Isso não demonstra que o sistema ficou imparcial nem substitui o julgamento do responsável pela mensagem.",
+      "topics": [
+        "IA",
+        "revisão"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-6ZJD0fXnLiI",
+          "start_seconds": 1640,
+          "end_seconds": 1720,
+          "evidence_paraphrase": "André propõe função de revisor, crítica de ideias e sugestões ajustadas pela interação."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; resultados não auditados."
+    },
+    {
+      "id": "c-02",
+      "question": "Por que um prompt inicial não encerra o processo de criação?",
+      "answer": "No exemplo da revisão, a resposta da IA devolve material para o usuário trabalhar. André compara essa continuidade a uma troca em que ainda é preciso completar a jogada: ler, escolher uma direção e pedir avanço até o resultado pretendido. Contexto, objetivo e forma de interação fazem parte da preparação. A orientação documentada é continuar o raciocínio com a ferramenta, sem presumir que uma solicitação isolada produzirá automaticamente a versão que deve ser publicada.",
+      "topics": [
+        "IA",
+        "processo",
+        "copywriting"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-6ZJD0fXnLiI",
+          "start_seconds": 1667,
+          "end_seconds": 1720,
+          "evidence_paraphrase": "Depois da avaliação inicial, o usuário lê, interage e direciona o aprimoramento."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; resultados não auditados."
+    },
+    {
+      "id": "c-03",
+      "question": "Carregar uma coleção de headlines garante títulos finais melhores?",
+      "answer": "O relato de André não sustenta essa garantia. Ele diz ter experimentado referências próprias e uma coleção adicional de tipos de headline, mas ter encontrado resultados que ainda precisavam de trabalho. Na conversa, o material ajuda a gerar ideias e pode prender a produção a certos padrões. A aplicação prudente é usar exemplos para ampliar alternativas e depois avaliar adequação, clareza e interesse. Essa conclusão se refere ao experimento narrado, sem estabelecer um limite permanente das ferramentas.",
+      "topics": [
+        "IA",
+        "headlines",
+        "referências"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-6ZJD0fXnLiI",
+          "start_seconds": 1747,
+          "end_seconds": 1800,
+          "evidence_paraphrase": "André relata viés e necessidade de refinamento após carregar exemplos de headlines."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; resultados não auditados."
+    },
+    {
+      "id": "c-04",
+      "question": "Como evitar que a oferta acompanhe apenas a evolução pessoal do produtor?",
+      "answer": "Nos trechos sobre distanciamento do público, André alerta para mudar a oferta e a narrativa porque o produtor passou a viver outros problemas. O cliente pode continuar buscando uma habilidade básica, enquanto quem vende passou a se interessar por gestão ou expansão. A orientação é retornar à situação concreta da audiência e reconhecer seus problemas presentes. O exemplo mostra um risco de desalinhamento; não permite concluir que toda evolução de posicionamento seja errada ou que o público nunca mude.",
+      "topics": [
+        "oferta",
+        "pesquisa",
+        "audiência"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-6ZJD0fXnLiI",
+          "start_seconds": 2231,
+          "end_seconds": 2379,
+          "evidence_paraphrase": "André critica mudança de oferta e narrativa guiada pelo novo momento do produtor."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; resultados não auditados."
+    },
+    {
+      "id": "c-05",
+      "question": "O que André distingue entre fundamentos e táticas de marketing?",
+      "answer": "Na entrevista, André recomenda revisitar o conhecimento e acompanhar mudanças do mercado. Ele faz uma distinção entre bases estratégicas que continuam úteis e procedimentos táticos que podem perder força quando usados da mesma maneira em outro período. Isso sugere manter repertório e aplicação atualizados, sem trocar de direção apenas pela novidade. A fala é histórica e não especifica quais técnicas de uma plataforma continuam funcionando hoje; essa verificação exigiria evidências atuais e próprias do contexto.",
+      "topics": [
+        "copywriting",
+        "estratégia",
+        "aprendizagem"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-F_Iue-JCI4g",
+          "start_seconds": 931,
+          "end_seconds": 985,
+          "evidence_paraphrase": "André relaciona atualização de táticas à mudança do mercado e revisão dos estudos."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; resultados não auditados."
+    },
+    {
+      "id": "c-06",
+      "question": "Que problema surge quando o modelo de venda não combina com o produto?",
+      "answer": "André relata situações em que alguém utilizava lançamento, venda contínua ou recorrência de maneira que ele considerava inadequada ao negócio. O ponto documentado é que seu trabalho não terminava no texto: também incluía estruturar a comercialização. A leitura sugere examinar a escolha do modelo quando uma campanha falha, em vez de pressupor que o único defeito é a redação. Como os exemplos foram mantidos superficiais por sigilo, o trecho não fornece critérios completos para escolher cada modelo.",
+      "topics": [
+        "oferta",
+        "estratégia",
+        "campanhas"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-F_Iue-JCI4g",
+          "start_seconds": 1461,
+          "end_seconds": 1488,
+          "evidence_paraphrase": "Relata desalinhamentos entre produto e lançamento, perpétuo ou recorrência, sem detalhar projetos."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; resultados não auditados."
+    },
+    {
+      "id": "c-07",
+      "question": "Como a prática e o acompanhamento aparecem na formação descrita por André?",
+      "answer": "Ao apresentar sua mentoria, André descreve aulas organizadas, encontros ao vivo para atividades e dúvidas e contato para acompanhar a aplicação no negócio. O elemento relevante é a ligação entre sequência de ensino, execução e revisão. A aprendizagem não aparece apenas como consumo de vídeos. O trecho documenta o desenho que ele anunciava para aquela turma de 2016, mas não comprova que todos os participantes executaram as tarefas nem que o mesmo formato continua disponível atualmente.",
+      "topics": [
+        "prática",
+        "aprendizagem",
+        "revisão"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-F_Iue-JCI4g",
+          "start_seconds": 1673,
+          "end_seconds": 1833,
+          "evidence_paraphrase": "A descrição da mentoria inclui cronograma, atividades, dúvidas e acompanhamento da aplicação."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; resultados não auditados."
+    },
+    {
+      "id": "c-08",
+      "question": "Qual orientação ele dá a quem troca constantemente de especialidade?",
+      "answer": "André recomenda encontrar uma atividade de interesse e aprofundá-la o suficiente para formar uma base. Na entrevista, ele explica que as muitas possibilidades do mercado podem manter o iniciante sempre mudando de caminho e sem progresso consistente. A orientação não exige ignorar outras áreas: primeiro conhecer opções, depois escolher uma direção e praticar. O exemplo pessoal dele é o aprofundamento em copywriting estratégico. Isso constitui conselho de aprendizagem, sem prazo universal ou promessa de renda.",
+      "topics": [
+        "copywriting",
+        "aprendizagem",
+        "foco"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-F_Iue-JCI4g",
+          "start_seconds": 1992,
+          "end_seconds": 2072,
+          "evidence_paraphrase": "Ao iniciante, recomenda escolher um caminho e aprofundar conhecimento antes de trocar continuamente."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; resultados não auditados."
+    },
+    {
+      "id": "c-09",
+      "question": "Por que a jornada do herói pode atrapalhar uma VSL?",
+      "answer": "André critica a aplicação obrigatória de todos os passos da jornada do herói a qualquer narrativa de vendas. A história pode ficar comprida, cansativa e distante da experiência real, fazendo a apresentação demorar a chegar à oferta. Ele admite situações específicas em que essa estrutura pode funcionar. O critério do trecho é adequar a forma ao que precisa ser contado e ao tempo disponível, em vez de preencher etapas apenas porque um modelo conhecido as contém.",
+      "topics": [
+        "VSL",
+        "storytelling",
+        "estrutura"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-UefRmr8LYGg",
+          "start_seconds": 832,
+          "end_seconds": 1025,
+          "evidence_paraphrase": "A palestra relaciona uso indiscriminado da jornada do herói a histórias longas e atraso da oferta."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; resultados não auditados."
+    },
+    {
+      "id": "c-10",
+      "question": "Como sustentar uma história que parece difícil de acreditar?",
+      "answer": "No trecho sobre narrativa, André diz que acontecimentos extraordinários podem gerar descrença se forem apresentados sem prova. Recomenda reunir registros, como imagens, áudio e vídeo, capazes de sustentar o que será contado. A preocupação acompanha a clareza da história: não basta ter vivido algo; o público precisa conseguir compreender e acreditar na comunicação. Isso não significa que qualquer arquivo prove qualquer alegação. A relação precisa entre evidência e afirmação deve ser examinada durante a revisão.",
+      "topics": [
+        "storytelling",
+        "prova",
+        "credibilidade"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-UefRmr8LYGg",
+          "start_seconds": 1075,
+          "end_seconds": 1158,
+          "evidence_paraphrase": "André recomenda banco de registros para sustentar histórias que poderiam parecer inacreditáveis."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; resultados não auditados."
+    },
+    {
+      "id": "c-11",
+      "question": "Como diferenciar uma oferta sem depender apenas de preço menor?",
+      "answer": "Ao comparar produtos semelhantes, André contrapõe competição por preço e percepção de valor. Ele cita entrega, suporte, autoridade, promessa e método como possíveis dimensões de diferenciação. A orientação é tornar relevante uma diferença que o cliente perceba, especialmente quando a aquisição de tráfego tem custo. O trecho alerta para o efeito da disputa por preço sobre o resultado do negócio. Não oferece um cálculo de margem nem prova que baixar preço seja sempre uma decisão inadequada.",
+      "topics": [
+        "oferta",
+        "diferenciação",
+        "valor"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-UefRmr8LYGg",
+          "start_seconds": 1335,
+          "end_seconds": 1470,
+          "evidence_paraphrase": "A palestra aponta entrega, suporte, autoridade, promessa e método como dimensões de diferenciação."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; resultados não auditados."
+    },
+    {
+      "id": "c-12",
+      "question": "Como o nível de consciência influencia a abertura da copy?",
+      "answer": "André descreve situações distintas: pessoas que ainda não reconhecem um problema, que procuram uma solução, que conhecem um produto ou que já desejam comprá-lo. A apresentação conecta essas situações a maneiras diferentes de iniciar a comunicação, como história, explicação do problema, método, promessa ou oferta direta. O ensino é ajustar a abertura ao conhecimento prévio da audiência. As classificações são referências comentadas por ele; a legenda ruidosa não permite reconstruir uma tabela completa com nomenclatura exata.",
+      "topics": [
+        "consciência",
+        "abertura",
+        "copywriting"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-UefRmr8LYGg",
+          "start_seconds": 2172,
+          "end_seconds": 2440,
+          "evidence_paraphrase": "O início da comunicação muda conforme o reconhecimento do problema, da solução e do produto."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; resultados não auditados."
+    },
+    {
+      "id": "c-13",
+      "question": "Por onde começar a planejar uma história de copy?",
+      "answer": "No exercício da palestra, André orienta definir primeiro a solução ou a ação que a comunicação deverá entregar. Depois, identificar um problema reconhecível pela audiência e escolher uma história pessoal que permita conduzir até a solução. A ordem de planejamento fica distinta da ordem em que a narrativa será contada. Isso ajuda a preservar propósito na história, em vez de inserir uma experiência apenas porque ela parece interessante. O trecho não fornece um roteiro único para todos os formatos.",
+      "topics": [
+        "storytelling",
+        "copywriting",
+        "planejamento"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-OcA_s6b77rc",
+          "start_seconds": 166,
+          "end_seconds": 290,
+          "evidence_paraphrase": "Planejar pela solução desejada, relacionar um problema e selecionar uma história para narrar."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-14",
+      "question": "Qual é a função de uma biblioteca de copy na orientação de André?",
+      "answer": "André recomenda reunir referências em um lugar durável e fácil de recuperar. Na palestra, menciona transcrições de vídeos, e-mails recebidos e páginas de vendas que despertaram interesse. A função explícita é formar repertório para consulta e estudo. Uma organização por finalidade, público ou estrutura seria uma aplicação adicional possível, não uma taxonomia ensinada nesse trecho. A recomendação de manter referências não equivale a autorização para reproduzir material alheio ou prometer que copiá-lo produzirá resultados semelhantes.",
+      "topics": [
+        "biblioteca",
+        "referências",
+        "pesquisa"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-OcA_s6b77rc",
+          "start_seconds": 970,
+          "end_seconds": 1040,
+          "evidence_paraphrase": "Recomenda guardar transcrições, e-mails e páginas de vendas em biblioteca de consulta."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-15",
+      "question": "Que sequência de convite é explicitada depois da dinâmica de palco?",
+      "answer": "André nomeia uma sequência de cinco elementos: criar contexto, apresentar valor, fazer uma promessa, trabalhar escassez e pedir a ação. A explicação procura mostrar como a dinâmica produziu interesse antes da apresentação completa do objeto oferecido. O trecho sustenta essa ordem como exemplo de estrutura de comunicação. Sua aplicação exige preencher cada elemento com conteúdo verdadeiro e adequado ao público; a demonstração não prova efeito universal nem justifica inventar uma limitação de vagas ou um prazo inexistente.",
+      "topics": [
+        "oferta",
+        "CTA",
+        "estrutura"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-OcA_s6b77rc",
+          "start_seconds": 1689,
+          "end_seconds": 1795,
+          "evidence_paraphrase": "Após a dinâmica, explicita contexto, valor, promessa, escassez e chamada para ação."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-16",
+      "question": "Como transformar uma característica em benefício para o comprador?",
+      "answer": "Na parte sobre apresentação de produtos, André propõe perguntar qual consequência a característica tem para a pessoa. Um treinamento online, por exemplo, pode permitir estudar em casa, escolher horários ou repetir uma aula. O trabalho de copy consiste em ligar o que o produto possui a uma vantagem compreensível. Não basta trocar uma palavra por um elogio: é preciso reconhecer uma utilidade real para aquele cliente. O trecho usa exemplos de comunicação, sem medir seu impacto isolado nas vendas.",
+      "topics": [
+        "benefícios",
+        "oferta",
+        "produto"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-OcA_s6b77rc",
+          "start_seconds": 1895,
+          "end_seconds": 2015,
+          "evidence_paraphrase": "Perguntar a consequência de cada característica ajuda a explicitar uma vantagem concreta."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-17",
+      "question": "Como estruturar um pedido de criação de promessa para a IA?",
+      "answer": "Na demonstração, André divide a programação em tarefa, boas práticas, informações a coletar e comando. A IA precisa entender o que deve produzir e receber contexto do negócio por perguntas, antes de gerar alternativas. Entre os critérios mencionados estão especificidade e foco no benefício. O conteúdo dos slides não foi inspecionado, portanto não é possível reproduzir todas as regras ou perguntas mostradas. O procedimento documentado é preparar uma solicitação informada, sem tratar o nome da função como suficiente.",
+      "topics": [
+        "IA",
+        "promessa",
+        "pesquisa"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-0B0RXXsr5r4",
+          "start_seconds": 341,
+          "end_seconds": 419,
+          "evidence_paraphrase": "A programação combina tarefa, boas práticas, perguntas de contexto e comando."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-18",
+      "question": "Que aspectos de uma página de vendas André propõe analisar com IA?",
+      "answer": "A palestra enumera aspectos como título, subtítulo, proposta de valor, estrutura do texto, prova social, chamadas, estímulos emocionais, objeções, elementos visuais, garantias e urgência. André propõe analisar páginas separadamente e comparar os resultados. A utilidade é tornar a revisão mais organizada e obter hipóteses sobre diferenças entre mensagens. A lista transcrita não substitui a inspeção do conteúdo real, e o parecer da IA não comprova que uma página converte mais do que outra.",
+      "topics": [
+        "IA",
+        "páginas",
+        "análise"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-0B0RXXsr5r4",
+          "start_seconds": 827,
+          "end_seconds": 968,
+          "evidence_paraphrase": "Apresenta critérios de copy, análise separada de páginas e comparação dos resultados."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-19",
+      "question": "Por que o levantamento de informações vem antes da carta gerada pela IA?",
+      "answer": "Ao demonstrar uma carta para produto de menor preço, André separa o trabalho em coleta e geração. A ferramenta pergunta, espera as respostas e só então usa essas informações para escrever a estrutura. Ele ressalta que respostas superficiais tendem a produzir uma carta igualmente superficial. A orientação documentada é investir na qualidade do contexto fornecido. O exemplo tem escopo de oferta de entrada ou menor preço; não autoriza transportar a mesma estrutura automaticamente para qualquer produto de maior valor.",
+      "topics": [
+        "IA",
+        "pesquisa",
+        "páginas",
+        "oferta"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-0B0RXXsr5r4",
+          "start_seconds": 1182,
+          "end_seconds": 1290,
+          "evidence_paraphrase": "O fluxo pergunta, aguarda respostas e gera carta para oferta de menor preço."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-20",
+      "question": "O texto gerado pela IA deve ser publicado sem revisão?",
+      "answer": "O relato da palestra aponta o contrário. André descreve uma carta em que parte expressiva do texto veio da ferramenta, mas que ele ainda precisou corrigir e refinar manualmente. Esse exemplo documenta intervenção humana no resultado final. O percentual citado se refere à comparação que ele diz ter feito entre versões; não permite concluir economia equivalente de horas nem garantia de qualidade. A revisão deve examinar o resultado concreto, mesmo quando a primeira versão parece pronta para uso.",
+      "topics": [
+        "IA",
+        "revisão",
+        "copywriting"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-0B0RXXsr5r4",
+          "start_seconds": 1105,
+          "end_seconds": 1170,
+          "evidence_paraphrase": "André afirma ter refinado manualmente uma carta, em vez de usar todo o texto gerado."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-21",
+      "question": "Como a aula pode conduzir do conteúdo para a apresentação da oferta?",
+      "answer": "Nos trechos da aula, André sugere dividir o conteúdo em partes e anunciar ajuda para quem quiser aprofundar ou melhorar o resultado. A transição conecta a explicação à promessa do treinamento e ao que será recebido. A oferta passa a continuar o tema trabalhado, em vez de surgir sem relação com a aula. Isso descreve uma construção de apresentação; não demonstra que qualquer aula organizada em blocos gera vendas nem exige uma quantidade fixa de pilares.",
+      "topics": [
+        "webinário",
+        "oferta",
+        "estrutura"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-JoF8tzAitfA",
+          "start_seconds": 107,
+          "end_seconds": 218,
+          "evidence_paraphrase": "Trechos da aula dividem conteúdo em partes e introduzem a oferta como ajuda relacionada."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-22",
+      "question": "O que distingue características e benefícios na explicação de André?",
+      "answer": "Características descrevem o que o produto é ou possui, como formato, materiais ou quantidade de aulas. Benefícios explicam a vantagem que essas características podem trazer ao usuário. André usa um objeto cotidiano para mostrar que a descrição ganha sentido quando se conecta a estabilidade ou durabilidade. A aplicação é explicar por que uma propriedade importa ao comprador. Os exemplos são didáticos e precisam ser confirmados no produto real antes de entrar em uma promessa comercial.",
+      "topics": [
+        "benefícios",
+        "oferta",
+        "produto"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-JoF8tzAitfA",
+          "start_seconds": 242,
+          "end_seconds": 375,
+          "evidence_paraphrase": "A aula diferencia propriedades do produto das vantagens que o cliente pode obter."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-23",
+      "question": "Como descobrir benefícios quando o retorno é subjetivo ou intangível?",
+      "answer": "Ao discutir a explicação do retorno, André reconhece mercados em que o benefício pode envolver confiança, bem-estar ou outra experiência subjetiva. Sua recomendação é conversar com clientes, preferencialmente pessoas que já consumiram, para entender os benefícios que procuram ou reconhecem. Quando ainda não existe histórico, é necessário examinar o que realmente pode ser prometido. O trecho sustenta pesquisa e alinhamento com a entrega; não autoriza inventar depoimentos ou transformar um desejo do público em resultado garantido.",
+      "topics": [
+        "pesquisa",
+        "promessa",
+        "benefícios"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-JoF8tzAitfA",
+          "start_seconds": 536,
+          "end_seconds": 617,
+          "evidence_paraphrase": "Sugere consultar clientes sobre benefícios e examinar limites da promessa quando não há histórico."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-24",
+      "question": "Quando um bônus faz sentido dentro da oferta?",
+      "answer": "Na aula, André defende bônus relacionados ao produto principal e à situação de quem compra. Para uma formação de aulas ao vivo, menciona materiais sobre anúncios, e-mails ou páginas como complementos coerentes. Contrasta isso com assuntos sem ligação com o objetivo do treinamento. O critério documentado é relevância, não quantidade. Uma aplicação é verificar se o complemento ajuda o aluno a executar a proposta principal, sem transformar a pilha de itens em substituto da clareza da oferta.",
+      "topics": [
+        "bônus",
+        "oferta",
+        "relevância"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-JoF8tzAitfA",
+          "start_seconds": 692,
+          "end_seconds": 726,
+          "evidence_paraphrase": "Bônus devem se relacionar à oferta principal e ao problema do comprador."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-25",
+      "question": "Por que a promessa precisa considerar o estágio atual do cliente?",
+      "answer": "André contrasta uma promessa distante da realidade do iniciante com uma proposta básica demais para quem já avançou. O ponto é conhecer a situação da pessoa antes de formular a mensagem. Uma promessa pode ter grande impacto verbal e ainda assim parecer irrelevante porque conversa com outro momento do negócio. A orientação documentada é ajustar a comunicação às dores, aos desejos e ao contexto do grupo atendido. O trecho não estabelece faixas de renda como segmentação obrigatória.",
+      "topics": [
+        "promessa",
+        "pesquisa",
+        "audiência"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-4XNB5Kir7eA",
+          "start_seconds": 530,
+          "end_seconds": 690,
+          "evidence_paraphrase": "Exemplos contrastam promessas para iniciantes e pessoas que já superaram aquela etapa."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-26",
+      "question": "Que papel a lista tem em uma campanha além dos anúncios?",
+      "answer": "No trecho sobre campanha, André explica que anúncios levam pessoas a uma página e que depender exclusivamente deles exige pagar novamente para alcançar o público. A lista de contatos é apresentada como um canal para continuar a comunicação com pessoas que já entraram no relacionamento. A orientação é construir esse ativo junto da aquisição. Isso não significa alcance gratuito garantido nem dispensa consentimento ou qualidade da mensagem; o trecho trata da lógica de relacionamento, sem comparar custos atuais de ferramentas.",
+      "topics": [
+        "campanhas",
+        "lista",
+        "relacionamento"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-4XNB5Kir7eA",
+          "start_seconds": 1716,
+          "end_seconds": 1840,
+          "evidence_paraphrase": "Contrasta pagamento recorrente para contato por anúncio com comunicação por lista construída."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-27",
+      "question": "Por que testar uma aula ao vivo antes de consolidar a gravação?",
+      "answer": "André recomenda experimentar a aula ao vivo repetidas vezes para melhorar o conteúdo e a apresentação da oferta antes de gravar uma versão final. Na sequência, liga o convite ao maior problema e ao maior desejo do público, obtidos por pesquisa. A síntese útil é tratar convite, aula e oferta como partes que precisam conversar. O trecho não apresenta um número mínimo de sessões nem métricas para afirmar que a versão está validada ou pronta para escalar.",
+      "topics": [
+        "webinário",
+        "testes",
+        "pesquisa"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-4XNB5Kir7eA",
+          "start_seconds": 2130,
+          "end_seconds": 2245,
+          "evidence_paraphrase": "Recomenda melhorar conteúdo e oferta em aulas ao vivo e pesquisar motivos do público."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-28",
+      "question": "O que precisa ficar claro na apresentação do preço e da compra?",
+      "answer": "Nos recortes finais, André relaciona o valor oferecido a alternativas, custos e ao problema que o produto procura resolver. Depois, apresenta preço e condições e explica o que a pessoa deve fazer para comprar. A orientação documentada é dar contexto à decisão e tornar o próximo passo compreensível. Como a legenda é ruidosa, não reconstruí a tabela de preços nem a sequência completa do slide. Comparações de custo também precisam corresponder à situação real do cliente.",
+      "topics": [
+        "oferta",
+        "valor",
+        "CTA"
+      ],
+      "kind": "sintese",
+      "sources": [
+        {
+          "source_id": "yt-4XNB5Kir7eA",
+          "start_seconds": 4181,
+          "end_seconds": 4310,
+          "evidence_paraphrase": "A apresentação conecta valor, alternativas, condições de pagamento e instrução do próximo passo."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-29",
+      "question": "Como André diferencia problema e agitação do problema em uma VSL?",
+      "answer": "Na explicação inicial da estrutura, André distingue nomear o problema e falar do sentimento que acompanha a experiência de tê-lo. Depois, propõe uma história real de conexão e superação antes do conteúdo e da apresentação do produto. A orientação é tornar a situação reconhecível para a pessoa, em vez de apenas listar uma dificuldade abstrata. Isso não exige intensificar artificialmente o medo do público, e a história escolhida precisa corresponder ao que de fato ocorreu.",
+      "topics": [
+        "VSL",
+        "storytelling",
+        "problema"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-LaTPHc2mqCs",
+          "start_seconds": 27,
+          "end_seconds": 82,
+          "evidence_paraphrase": "Problema identifica a dificuldade; agitação descreve o sentimento associado, seguido de história real."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-30",
+      "question": "Como a passagem do conteúdo para o produto aparece na estrutura apresentada?",
+      "answer": "André descreve uma transição que sinaliza aprofundamento, revela o produto e conecta sua solução ao que foi explicado. Na sequência, aparecem provas, valor, preço e explicação da compra. O ensino é preservar o vínculo entre conteúdo e oferta, permitindo que o comprador entenda por que aquele produto está sendo apresentado. A legenda registra a sequência geral, mas não os detalhes de todos os slides. A estrutura não é prova de conversão nem substitui pesquisa sobre o público.",
+      "topics": [
+        "VSL",
+        "oferta",
+        "estrutura"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-LaTPHc2mqCs",
+          "start_seconds": 82,
+          "end_seconds": 133,
+          "evidence_paraphrase": "A sequência conecta aprofundamento, produto, solução, provas, valor, preço e compra."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-31",
+      "question": "Qual função a explicação do processo de compra e a revisão da oferta cumprem?",
+      "answer": "A demonstração torna explícito o gesto esperado para comprar e volta a apresentar o que está incluído, os bônus e a garantia. André faz novas chamadas após acrescentar informações relevantes. A síntese operacional é reduzir dúvidas sobre ação e condições antes de repetir um pedido de compra. O exemplo acontece no palco e usa uma oferta específica; adaptá-lo a uma página exige explicar o fluxo real de pagamento, entrega e atendimento, sem reproduzir mecanicamente a dinâmica presencial.",
+      "topics": [
+        "CTA",
+        "oferta",
+        "garantia"
+      ],
+      "kind": "sintese",
+      "sources": [
+        {
+          "source_id": "yt-LaTPHc2mqCs",
+          "start_seconds": 478,
+          "end_seconds": 665,
+          "evidence_paraphrase": "Na demonstração, explica o gesto de compra, acrescenta bônus e garantia e recapitula a oferta."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-32",
+      "question": "Como a recomendação de copy para mobile se relaciona à conversa?",
+      "answer": "Na parte final, André recomenda pensar em dispositivos móveis e adotar comunicação curta, próxima de um diálogo. Ele menciona canais de conversa como exemplos do contexto de uso. O ensinamento registrado é adequar a escrita à interação de quem lê, sem pressupor que todo material precise manter o formato de uma carta longa. O trecho não fixa limite de caracteres nem prova que textos curtos sempre convertem melhor; a recomendação depende do canal e da etapa da comunicação.",
+      "topics": [
+        "mobile",
+        "copywriting",
+        "diálogo"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-LaTPHc2mqCs",
+          "start_seconds": 730,
+          "end_seconds": 758,
+          "evidence_paraphrase": "Recomenda comunicação curta e conversacional ao pensar em canais móveis."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-33",
+      "question": "Como pesquisar o público antes de escrever uma oferta?",
+      "answer": "André sugere conversar com pessoas que representam o grupo atendido, enviar pesquisas aos contatos captados e realizar entrevistas para entender dúvidas, medos, necessidades e desejos. Relata um projeto em que não encontrou pesquisa e criticou a tentativa de resolver o problema apenas com gatilhos mentais. A orientação é conhecer a audiência antes de escolher argumentos. O trecho não apresenta um formulário completo nem amostragem estatística, e a experiência narrada não prova causalidade isolada entre pesquisa e resultado.",
+      "topics": [
+        "pesquisa",
+        "audiência",
+        "oferta"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-y8ghK2W1-KQ",
+          "start_seconds": 889,
+          "end_seconds": 1035,
+          "evidence_paraphrase": "Propõe conversas, formulários e entrevistas, criticando argumentos sem conhecimento do público."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-34",
+      "question": "Como a análise de concorrentes pode orientar o posicionamento?",
+      "answer": "Nos recortes, André recomenda entender o produto e o público dos concorrentes para encontrar diferenças relevantes. O exemplo compara ofertas de exercícios dirigidas a pessoas com preferências distintas, mesmo quando outros dados parecem semelhantes. A oportunidade está em comunicar com precisão para quem a solução foi pensada. Ele também recomenda elevar o próprio produto sem atacar o outro. O exemplo ilustra uma linha de investigação; não demonstra que qualquer diferença de preferência constitui demanda comercial suficiente.",
+      "topics": [
+        "concorrência",
+        "posicionamento",
+        "pesquisa"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-y8ghK2W1-KQ",
+          "start_seconds": 1660,
+          "end_seconds": 1785,
+          "evidence_paraphrase": "Investigar produto, público e diferenças permite buscar posicionamento sem denegrir concorrentes."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-35",
+      "question": "Que componentes revisar quando um anúncio não atrai os cliques esperados?",
+      "answer": "André separa headline, texto de apoio e imagem. A headline pode passar despercebida, o texto pode não se conectar ao desejo do público e a imagem pode não destacar o anúncio. Ele sugere alterar os componentes e acompanhar se a resposta melhora ou piora. A orientação documentada ajuda a formular hipóteses de revisão, sem identificar automaticamente a causa do desempenho. Sua referência histórica a avaliações em setenta e duas horas não fornece uma regra estatística universal para encerrar testes.",
+      "topics": [
+        "criativos",
+        "anúncios",
+        "testes"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-y8ghK2W1-KQ",
+          "start_seconds": 2988,
+          "end_seconds": 3110,
+          "evidence_paraphrase": "A análise distingue título, texto e imagem, relacionando ajustes à observação dos cliques."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    },
+    {
+      "id": "c-36",
+      "question": "Por que testar promessas diferentes em páginas de vendas?",
+      "answer": "André relata comparar versões de páginas e perceber que uma alternativa teve desempenho melhor. Na sequência, descreve novo refinamento da promessa após conhecer melhor o público. O ponto documentado é que uma mensagem pronta não deve ser mantida apenas pelo trabalho já investido: a oferta pode precisar de clareza e alinhamento com o cliente. O caso é narrado sem dados brutos, tamanho de amostra ou condições completas, portanto não permite afirmar o ganho percentual nem a significância do teste.",
+      "topics": [
+        "páginas",
+        "promessa",
+        "testes"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-y8ghK2W1-KQ",
+          "start_seconds": 3304,
+          "end_seconds": 3530,
+          "evidence_paraphrase": "Relata comparação de páginas e posterior melhoria da promessa orientada por pesquisa."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, atribuição contextual sem diarização ou revisão do áudio. Escopo de leitura registrado na fonte; exemplos e resultados não auditados."
+    }
+  ],
+  "notes": [
+    "Curadoria sem novas buscas: somente artefatos textuais locais fornecidos.",
+    "Três fontes tiveram leitura integral do TXT disponível; seis tiveram leitura de recortes exatos. As demais partes dos seis vídeos não foram lidas integralmente.",
+    "Nenhum áudio ou vídeo foi revisto. Atribuição a André é contextual e tem confiança média.",
+    "Não foram incluídos excertos literais; respostas e resumos são paráfrases originais.",
+    "Uma listagem preliminar de linhas por palavras-chave foi usada apenas para localizar trechos; ela não foi contabilizada como leitura integral."
+  ]
+}

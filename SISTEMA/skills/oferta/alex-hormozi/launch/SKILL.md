@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-764deb3fa5283c884f65
+name: launch-oferta
 description: "Planejar lançamento, audiência, canais, marcos e riscos. Use em Oferta / Estratégia da oferta."
 metadata:
   departamento: oferta
   especialista: alex-hormozi
   skill-id: OFE-EST-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # launch
 
 ## Especialista e contexto

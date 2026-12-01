@@ -1,0 +1,2152 @@
+[
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/catalogo-fontes.json",
+    "working_copy_sha256": "93175cf7fae205beb7399acc76c247343695c07d8093656f8f23abeda0e853e0",
+    "reading_updated": "2026-10-22T22:13:47.137025+00:00",
+    "semantic_note": "Catálogo de 290 fontes:126 reels,102 shorts,43 streams,13 vídeos e6 podcasts;289 textos disponíveis e1 áudio sem texto. Inspeção dos títulos,estados,flags,normalizações e notas editoriais de todas as entradas; caminhos,hashes,URLs e metadados técnicos repetidos tratados como proveniência, não ensino. Os290 registros são not_diarized e human_audio_review=false;140 ainda dizem collected_and_indexed_not_individually_synthesized,estado legado do catálogo que não prova nem nega o diário posterior. Preservar 5 quarentenas e separar música,ficção,terceiros e ASR patológico. Indexação não valida números,algoritmos,previsões políticas ou autoria vocal; novas leituras do diário não reescrevem retrospectivamente esta fonte.",
+    "reading_mode": "conteúdo editorial integral das entradas JSON; URLs,hashes,caminhos,timestamps e metadados repetidos omitidos da visualização semântica; sem revisão audiovisual",
+    "entries_reviewed": 290
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/fichas/reels.json",
+    "working_copy_sha256": "bdf586c14cc514f86cd5316084b5afd5a0793885c9fdc5f6424aca4d2ae50552",
+    "reading_updated": "2026-10-22T22:13:47.137720+00:00",
+    "semantic_note": "Fichário derivado de126 reels. Síntese autoral exige repertório,visão de mundo e expressão,com distinção entre autenticidade percebida e autoria;defesa de linguagem concreta,crítica aos elogios da IA e à multiplicação de conteúdo raso. IA pode ampliar autoria quando a direção e a crítica permanecem humanas. Há teatro/personagem como representação intencional de valores reais,sem fabricar biografia;foco em público-herói,marca-guia e produto-veículo. Preserva teses culturais/algorítmicas não demonstradas,contradições de versões,proporção60/30/10 contextual e ensino técnico como lente da causa. Formato serve habilidade do comunicador, não obrigatório. Fontes de depoimentos,canções,ASR vazio/patológico e ficção não fundamentam ensinamento autobiográfico. Para AI COWORK:argumento concreto sobre preservar correção e dirigir agentes,sem humilhar iniciantes,tomar previsões como fato ou copiar polêmica.",
+    "reading_mode": "conteúdo editorial integral das entradas JSON; URLs,hashes,caminhos,timestamps e metadados repetidos omitidos da visualização semântica; sem revisão audiovisual",
+    "entries_reviewed": 126
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/fichas/youtube.json",
+    "working_copy_sha256": "d56aba1e9a3b528fb2835465fa8e904c63d0e417f67f73c08e66751c5e39f3d9",
+    "reading_updated": "2026-10-22T22:13:47.137900+00:00",
+    "semantic_note": "Fichário derivado de24 vídeos YouTube. Registra leitura temática histórica de vários materiais,distinta da leitura integral posterior de seus corpos. Separa modelos de4/5/7componentes,MRD,CNP,ecossistema e causa;distingue manifesto e websérie ficcional de biografia. ETER001..006 ampliam autoria para síntese cultural e IA,repertório em T,visão de mundo e expressão;Tornar-se Brasil é artigo coassinado com Lídia Brito,não autoria individual exclusiva de Davi. Algumas fichas são integrais só de legenda,outras parciais explicitamente;não promover as próprias fichas a revisão audiovisual. Preservar autoria contextual,incertezas ASR,referências externas não lidas e previsões2027..2034 não verificadas. Para AI COWORK:extrair princípio de condução e expressão própria,sem importar causa nacional,regras comerciais ou promessas dos exemplos.",
+    "reading_mode": "conteúdo editorial integral das entradas JSON; URLs,hashes,caminhos,timestamps e metadados repetidos omitidos da visualização semântica; sem revisão audiovisual",
+    "entries_reviewed": 24
+  },
+  {
+    "index": 3,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt--claoeh8lgo.md",
+    "working_copy_sha256": "23096713fda98f4afda837ed17bcd255b03f4fb396b5e77f701b12936a699d36",
+    "semantic_note": {
+      "ensinamentos": [
+        "Organiza movimento como líder, propósito/ideal, inimigo identificado e tribo. Produto é mecanismo para chegar ao ideal, em vez de objetivo final da comunicação.",
+        "Distingue autoridade declarada de autoridade percebida e storytelling de storydoing: mostrar prática coerente e colocar cliente como herói, líder como guia.",
+        "Distingue dor sentida, problema causador e inimigo responsabilizado; o inimigo deve ser identificado na realidade.",
+        "Audiência, comunidade, lista e receita são etapas; encontro recorrente ao vivo é proposto como centro editorial para acumular tempo de atenção, consciência e pertencimento.",
+        "Campanha é macroagenda; funil organiza consciência e conversão; jornada descreve caminho; canal materializa o contato. Exemplos de metas são contas hipotéticas.",
+        "Defende um produto e um tipo de campanha antes da expansão e pesquisa diária com cinco seguidores, registrando dores, desejos e motivo de acompanhamento antes de construir oferta."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Demonstrar operação enxuta, agentes e preservação de conhecimento como meios para autonomia do dono. Mostrar cenas reais de correções e decisões, apenas quando comprovadas.",
+        "Usar coerência entre peças e destino Academy; entrevistar Mateus e pesquisar audiência antes de personalizar promessa. Separar narrativa editorial da engenharia comercial."
+      ],
+      "contradicoes_e_limites": [
+        "Obrigatoriedade de live semanal e recomendação de webinar semanal pertencem ao método do expositor; não aplicar ao AI COWORK, cuja estratégia exclui webinar/workshop.",
+        "A retórica de inimigo culpado pode simplificar causas sistêmicas; preferir dependência e reexplicação como práticas reais, sem inventar culpados pessoais.",
+        "O fim do corpo termina durante a apresentação comercial dos programas, sem fechamento completo da fala."
+      ],
+      "alegacoes_nao_verificadas": [
+        "Superioridade absoluta da criação de movimento, otimização de 200%, maior conversão e menor custo de público envolvido não são provas apresentadas.",
+        "R$100 mil, taxas e volumes são metas/exemplos ou alegações do expositor, não resultados de Mateus. Etimologia e exemplos de terceiros não foram checados."
+      ]
+    },
+    "reading_mode": "leitura semântica integral do corpo TRANSCRIPT; timestamps e metadados omitidos; áudio não revisado; sem diarização",
+    "coverage": {
+      "normalized_chars": 41487,
+      "block_size_max": 18000,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          41487
+        ]
+      ],
+      "complete": true,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 4,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-0yiw87fc-8s.md",
+    "working_copy_sha256": "53de7d896854b34ee062309677e874131bfb4a54ead6331b277b235aa3af7766",
+    "semantic_note": {
+      "ensinamentos": [
+        "Propõe eras de comunicação unidimensional, bidimensional e multidimensional; atenção e interação identitária alimentariam comunidades digitais.",
+        "Descreve atração, consciência e aquecimento como sequência de conteúdo; estudo da campanha de Pablo Marçal interpreta polêmica na mídia como aquisição e cortes como retenção e reposicionamento.",
+        "Movimento reúne líder, ideal, inimigo e tribo; mito/narrativas, ritos/práticas e doutrina/regras buscariam ocupar territórios mental, comportamental e moral. Discurso se organiza em causa, luta e legado.",
+        "Tempo de tela e repetição de ideias em pequenas parcelas são apresentados como caminho para familiaridade e conversão. Encerra com oferta de análise comercial gratuita e aplicação."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Adaptar sequência atração, explicação e decisão com cenas verificáveis da operação; consistência e repetição não dispensam clareza ou liberdade de discordância.",
+        "Usar o modelo para entender distribuição e pertencimento, sem importar a análise política nem suas táticas de humilhação."
+      ],
+      "contradicoes_e_limites": [
+        "O expositor afirma valores libertadores ao mesmo tempo que defende controlar a verdade e inserir ideias sem percepção. Para AI COWORK, transparência e autonomia devem prevalecer.",
+        "Hipótese de vitória eleitoral é reiterada com certeza e depois relativizada; é previsão situada na gravação, não fato confirmado.",
+        "Declarações de que usuários só recebem sua bolha para sempre e não há concorrência são deterministas; não sustentam promessa."
+      ],
+      "alegacoes_nao_verificadas": [
+        "Acesso a áudio falado perto do celular como gatilho de distribuição, prazo cerebral de5a10semanas, etimologias e mecanismo algorítmico não foram demonstrados.",
+        "R$65milhões, bestseller, possível lançamento deR$200milhões e casos políticos são relatos/hipóteses dos expositores.",
+        "Acusações contra candidatos são falas da fonte, não fatos apurados nem adequadas ao conteúdo de Mateus."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT, timestamps/metadados omitidos; sem áudio revisado ou diarização",
+    "coverage": {
+      "normalized_chars": 51653,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          51653
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 5,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-4enmjpzdezi.md",
+    "working_copy_sha256": "dc4483a427556af6d7f5e2655f2c6864457ae61fa7ee84f2bec48daf34d71fa7",
+    "semantic_note": {
+      "ensinamentos": [
+        "Contrapõe aquisição infinita à fidelização de uma base de fãs; propõe pensar em LTV e recorrência, segmentando ritmos de avanço do cliente.",
+        "Quatro pilares: grande ideal, líder, inimigo comum, comunidade; nome dá forma simbólica e reconhecimento.",
+        "Sete elementos de engajamento: história de criação/procedência, crenças, ícones, rituais, palavras sagradas, descrentes e liderança por exemplo. Ritual exige significado compartilhado, não repetição vazia.",
+        "Crenças atraem identificação; conteúdo posterior aprofunda relação. Recomenda cliente que paga, demanda menos e tem afinidade, e portfólio para necessidades da mesma tribo.",
+        "Perguntas finais: consórcio pode abrir recorrência/comunidade; uma loja infantil percebe perda de seguidores ao opinar; crença deve ser autêntica e não necessariamente agressiva; um movimento pode abrigar várias promessas e produtos."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Usar história real de Mateus e hábitos verificáveis de trabalhar com agentes; nome e vocabulário devem corresponder ao modo de operação que o aluno aprende.",
+        "Distinguir curso Academy e mentoria individual como entregas para necessidades reais, sem inventar recorrência ou comunidade existente.",
+        "Investigar crenças, origem e cenas pessoais na entrevista; preservar relação com alunos e necessidades após aprendizado."
+      ],
+      "contradicoes_e_limites": [
+        "Advoga camaleão social e apropriação de símbolos, depois reconhece que crença falsa não sustenta. Usar somente identidade autêntica.",
+        "Ideal inalcançável e muros que impedem saída contradizem autonomia e transformação verificável; não adotar dependência como fidelização.",
+        "Recomenda cancelamento estratégico e tratar haters como mídia; são táticas do palestrante, inadequadas como premissa automática de AI COWORK.",
+        "Abandonar preocupação com reputação não substitui responsabilidade pela entrega."
+      ],
+      "alegacoes_nao_verificadas": [
+        "Mil fãs garantirem negócio multimilionário vitalício, dinheiro infinito e CAC sempre menor são hipérboles/hipóteses.",
+        "Exemplos Apple, Marçal e faturamento de40milhões são relatos não auditados. Dados de90% dos pensamentos, universalidades antropológicas e etimologias não foram comprovados.",
+        "Analogias com religiões e regimes são analogias do palestrante, sem validação histórica aqui."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT sem timestamps/metadados; áudio não revisado; sem diarização",
+    "coverage": {
+      "normalized_chars": 49823,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          49823
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 6,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-5979og1eeqg.md",
+    "working_copy_sha256": "aa88659fad48249180a60ef0f83bce28ba8fac9cea1f9ecc5ffea5ea1f916d73",
+    "semantic_note": {
+      "ensinamentos": [
+        "Análise do perfil de Pedro Andrade, cujo propósito declarado é libertar gestores de tráfego da prestação de serviços via direct response. Diagnóstico: excesso técnico, pouca crença/opinião e pouca visualização da liberdade prometida.",
+        "Rede social é descrita como espaço de concordar, discordar, entreter e pertencer. Conteúdo técnico deve aparecer como moral de uma história e ferramenta contextualizada pelo ideal.",
+        "Propõe trazer lifestyle dos destaques para feed, contando o porquê de viagens, família e rotina. Mostrar o outro lado da ponte, unindo verbal, visual e simbólico.",
+        "Avalia abertura de vídeo: representar frustração concreta antes de promessa distante para gerar reconhecimento. Revolução pode ser individual e cotidiana, sem gritar ou fabricar polêmica.",
+        "Coerência editorial exige uma tese repetida em cenas variadas, convidando transformação antes de apresentar mecanismo/produto."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Mostrar o antes de reexplicar e o depois de preservar conhecimento, com tela/cena real e limites do processo. Agentes são mecanismo, operação com autonomia é finalidade.",
+        "Investigar quais aspectos cotidianos Mateus já vive e pode mostrar; não importar viagens, dólar ou lifestyle financeiro de Pedro.",
+        "Abrir roteiros por uma situação reconhecível do dono e entregar demonstração técnica com motivo explícito."
+      ],
+      "contradicoes_e_limites": [
+        "Proposta de apresentar qualquer oferta como maior revolução e dizer que pouco importa produto pode superdimensionar promessa e reduzir importância da entrega. AI COWORK precisa corresponder ao estágio real Academy.",
+        "Culpar mercado brasileiro, CLT ou pressionar com julgamento da esposa são escolhas do analista, não premissas transferíveis.",
+        "Estimativa de multiplicar400views para4000 trocando abertura não é resultado testado."
+      ],
+      "alegacoes_nao_verificadas": [
+        "Faturamentos,35milhões geridos, mil membros, seis dígitos com três horas e comparações de rendimentos são relatos do caso analisado.",
+        "Cotação, previsões cambiais e generalizações de superioridade do mercado estrangeiro são situadas e não checadas.",
+        "Afirmações universais sobre pertencimento irracional e conversão são argumentos retóricos, não estudo causal."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT sem timestamps/metadados; sem áudio revisado/diarização",
+    "coverage": {
+      "normalized_chars": 39265,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          39265
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 7,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ayzck963vg4.md",
+    "working_copy_sha256": "15a375fbbab2c4fb5661d8e3a4ef1f5183c223edef8f797a8aa5e930e4dfcbb8",
+    "semantic_note": {
+      "ensinamentos": [
+        "Leitura comentada de Tornar-se Brasil, artigo atribuído a coautoria com Lídia Brito; apresenta comunidade como participante de curadoria e autoria editorial.",
+        "Usa individuação de Jung como analogia de identidade nacional: reconhecer origem e integrar contradições, em vez de projetar um futuro copiado de outros países.",
+        "Critica país do futuro, dependência de validação estrangeira e ciclos de esperança/frustração; propõe autoria cultural adaptada a necessidades locais, com Plano Real/Pix como exemplos.",
+        "Tese de sintropismo: construir unidade na multiplicidade sem apagar partes, em contraponto a projetos definidos apenas por negar adversário ou passado.",
+        "Alerta que otimismo, improviso e alegria podem encobrir falta de profundidade, planejamento e continuidade. Fecha advertindo contra mudanças instantâneas e rupturas totais."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Adaptar como princípio de contextualização: operação deve partir do contexto e conhecimento do dono, não copiar stack ou rotina estrangeira por prestígio.",
+        "Preservar história, correções e individualidade dos colaboradores ao integrar agentes; usar continuidade como hipótese de valor a demonstrar.",
+        "Coautoria e escuta de alunos podem orientar conteúdo, sem alegar comunidade/curadoria que Academy ainda não entregou."
+      ],
+      "contradicoes_e_limites": [
+        "Aqui se critica polarização, negação e ruptura que outras aulas do acervo incentivam como inimigo e revolução. Priorizar contexto, autonomia e prova na adaptação.",
+        "Analogia psicológica de um país não equivale a diagnóstico científico nem explicação causal suficiente de economia/política.",
+        "Não incorporar posições político-culturais como crenças pessoais de Mateus."
+      ],
+      "alegacoes_nao_verificadas": [
+        "Afirmações sobre todos os candidatos/discursos importados, colapso americano, Brasil mais miscigenado e causas de desenvolvimento chinês são interpretações do autor não checadas.",
+        "Referências a Jung,Fanon,Darcy Ribeiro,Plínio Salgado e natureza/entropia são citadas na fala sem consulta às obras.",
+        "Datas de candidatura e fatos eleitorais são conteúdo histórico da transcrição, sem confirmação externa."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT sem timestamps/metadados; sem áudio revisado/diarização",
+    "coverage": {
+      "normalized_chars": 33644,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          33644
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 8,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-b05xygmrubw.md",
+    "working_copy_sha256": "0bf488ec2e66c48705290b1491cd35710a8f1ef3412e11867e36ee351b6608ab",
+    "semantic_note": {
+      "ensinamentos": [
+        "Análises de Teacher Igor e Traci/Tracy: foto limpa deve comunicar personalidade e coerência com discurso, sem personagem visual desconexo. Bio em autoridade, promessa e CTA opcional; clareza supera nome de método e promessa genérica.",
+        "Critica persona inventada antes da audiência. Propõe emitir crença autêntica, observar receptores e pesquisar seguidores reais para melhorar promessa/oferta. Público inconsciente pode continuar qualificado.",
+        "Fixados: manifesto/muro ideológico, prova de autoridade e conexão pessoal. Destacam visão, evidência e pessoa; não escolher apenas vídeos virais ou explicação de mentoria.",
+        "Destaques são micronarrativas com capas convidativas, encadeamento e ação; stories contam histórias que elevam entendimento.",
+        "Métricas centrais propostas: retenção, compartilhamento e resposta ao CTA. Dicas utilitárias e comentários genéricos não bastam para inferir relação ou venda.",
+        "Conteúdo integra visão de mundo, método e lifestyle: discurso é tema do filme, conteúdo são diálogos/cenas, vida é cenário. No inglês, discutir motivo e destino de aprender, além da gramática. Na prosperidade, comunicar com voz própria e contexto real em vez de cenas genéricas, notas de dinheiro e CTAs vazios."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Bio e fixados podem explicitar tese de autonomia, uma prova real de processo e origem pessoal, após entrevista; evidência operacional não pode virar prova de faturamento.",
+        "Usar cenas reais de trabalho como cenário para explicar por que manter conhecimento e correções importa; curso como meio concreto.",
+        "Pesquisar audiência efetiva e avaliar ação/entendimento, não assumir curtidas ou views como vendas."
+      ],
+      "contradicoes_e_limites": [
+        "Fonte rejeita persona imaginária, mas presume desejos e acusa falta de propósito a partir de perfil. Hipóteses exigem entrevista.",
+        "Dizer que toda desconexão só pode ser hipocrisia é uma falsa exclusividade; edição, habilidade narrativa e estágio também afetam comunicação.",
+        "Recomendação de não fixar oferta ou começar com pitch depende do objetivo; é método do expositor, não regra universal.",
+        "Muro ideológico e convicção do líder não autorizam impor visão ou substituir necessidade real do aluno."
+      ],
+      "alegacoes_nao_verificadas": [
+        "Leitura ocular em Z dita cientificamente comprovada, autoridade em60segundos, explosão de Instagram e aumento exponencial não são demonstrados.",
+        "15mil alunos,6milhões, matérias e resultados citados pertencem aos perfis/exemplos, sem auditoria.",
+        "Hipóteses sobre sistema impedir inglês e causalidade família/prosperidade são propostas de copy do analista, não fatos de Mateus."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT sem timestamps/metadados; sem áudio revisado/diarização",
+    "coverage": {
+      "normalized_chars": 65562,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          54000
+        ],
+        [
+          54000,
+          65562
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 9,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-bisuxk5js1g.md",
+    "working_copy_sha256": "76319f6eaa4766bf9a5a183a8fa0e973957cefba15f8900c9234b8e38617e76c",
+    "semantic_note": {
+      "ensinamentos": [
+        "Discurso ideológico é narrativa de percepção de mundo compartilhada pela tribo, criando unidade de linguagem, comportamento e conduta. Contrasta com vender só utilidade e competir por custo/entregável.",
+        "Exercício operacional: escrever um parágrafo de causa/motivação de existência, um de luta/problema e um de legado/finalidade; sintetizar os três em um discurso e extrair ideal, inimigo, líder, tribo, símbolos e histórias.",
+        "Causa responde o que vim trazer; luta identifica falta a suprir; legado aponta destino comum. Origem autoral precede estudo dos receptores na abordagem do palestrante.",
+        "Exemplo inglês: democratizar uma habilidade considerada importante em vez de apenas ensinar bilinguismo. Exemplo personal: saúde/força/resiliência e geração saudável em vez de só dieta.",
+        "Epicidade é dar significado à mudança e ao cotidiano, não necessariamente ostentação ou mudança grandiosa; o líder é descrito como guia que resgata sentido."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Separar motivação, problema e destino em linguagem provisória, validando entrevista antes de declarar propósito de Mateus.",
+        "Tese disponível: dono preserva conhecimento e correções para conduzir operação enxuta com agentes e colaboradores-chave; mecanismos de IA devem concretizar isso.",
+        "Dar significado a pequenas cenas reais de decisão, revisão e memória, evitando promessas abstratas ou espetaculares."
+      ],
+      "contradicoes_e_limites": [
+        "Especialista presumir que sabe o que público quer não dispensa pesquisa e validação; os próprios materiais recomendam pesquisar seguidores.",
+        "Exemplo de emagrecimento usa estigma e obrigação contra vontade; não transferir essa retórica para alunos.",
+        "Reduz toda motivação utilitária a cliente desqualificado e toda ideologia a maior valor é generalização não sustentada.",
+        "Críticas a globalismo e política pertencem à cosmovisão do expositor, não ao AI COWORK."
+      ],
+      "alegacoes_nao_verificadas": [
+        "História da revolução cognitiva, linguagem/identidade nacional e atribuições a Harari são exposição simplificada sem verificação.",
+        "Todas campanhas de sete/oito dígitos teriam epicidade e taxas muito maiores são alegações sem comparação apresentada.",
+        "A habilidade mais importante e geração mais magra são exemplos de construção de discurso, não fatos científicos ou promessas aprovadas."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT sem timestamps/metadados; sem áudio revisado/diarização",
+    "coverage": {
+      "normalized_chars": 44800,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          44800
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 10,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-brbhbn8cll0.md",
+    "working_copy_sha256": "e47a86417c009c8d842e3b1888d0379123c89defdb9e2077013c5883d8c7d4a7",
+    "semantic_note": {
+      "ensinamentos": [
+        "Autenticidade é apresentada como consciência do eu e fidelidade imagética/comportamental a ele. Autoralidade exige digerir referências e produzir ideias próprias, não reproduzir narrativas automaticamente.",
+        "Modelo do eu soma biografia ancestral e biografia pessoal/circunstâncias; propõe pesquisar origem, virtudes e erros familiares e fazer pazes com a história.",
+        "Exercício: extrair quatro ou cinco elementos/virtudes da história, encontrar interseção e escolher o que se quer representar; finalidade usa singularidade para manifestar valores.",
+        "Rejeita arquétipo escolhido por catálogo para parecer high ticket: pessoa é totalidade, podendo expressar diferentes símbolos conforme contexto. Arquétipos seriam fragmentos interpretativos, não identidade inteira.",
+        "Usa teatro como analogia: atuar em si mesmo conscientemente, imaginando personagem fiel à melhor versão. Integra visão, conteúdo técnico e vida. Relata família de artistas, experiência política, filosofia e espiritualidade como interseção de seu próprio método."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Entrevistar Mateus sobre origem, mudanças de opinião, experiências e cenas antes de definir sua voz. Distinguir valores próprios de fórmulas dos autores.",
+        "Escolher símbolos e linguagem coerentes com operação real e personalidade, sem criar personagem corporativo ou arquétipo artificial.",
+        "Tornar autoria observável em opiniões fundamentadas e demonstrações do próprio uso, preservando simplicidade."
+      ],
+      "contradicoes_e_limites": [
+        "A abordagem mistura filosofia, metafísica e genética como se fossem o mesmo tipo de prova. Pode ser exercício reflexivo, não explicação científica.",
+        "Autonomia é defendida junto de desqualificação de quem não adere como massa/chimpanzé; essa retórica não deve compor a comunicação de Mateus.",
+        "Interpretar melhor versão não autoriza fabricar resultados ou biografia."
+      ],
+      "alegacoes_nao_verificadas": [
+        "Transmissão direta de memórias, traumas, crenças limitantes e habilidades aprendidas pelo DNA é alegação não demonstrada e não adotar como fato.",
+        "Explicação de genótipo+fenótipo=estereótipo e inevitabilidade metafísica são conceitos próprios da fala, não validação científica.",
+        "Narrativa causal sobre Heath Ledger e atuação, prêmio pessoal e atribuições filosóficas não foram checadas."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT sem timestamps/metadados; sem áudio revisado/diarização",
+    "coverage": {
+      "normalized_chars": 47206,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          47206
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 11,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-d-blyufbkss.md",
+    "working_copy_sha256": "9a5236f97f1e50c66c6eaa66fe58fd949f1b61c5c6f4504c7fa8ecfea66e9af5",
+    "semantic_note": {
+      "ensinamentos": [
+        "Reapresenta pirâmide empresa/utilidade, marca/emoção, comunidade/identidade e movimento/ideologia. Movimento cria comunidade em torno de tese própria em vez de moldar toda identidade a uma comunidade existente.",
+        "Promete diferenciação, fidelização e consistência com menos dependência de estruturas comerciais complexas; o fundamento proposto é significado e desejo compartilhado.",
+        "Critica copiar estética high ticket, conservadorismo clássico, religião ou misticismo para vender. Elegância funciona quando é própria, mas não é requisito de preço alto.",
+        "Preço alto é associado também a escassez de oferta e demanda, reconhecendo que nem todos precisam vender caro.",
+        "Direção prática: tornar intencional personalidade, mensagem e rotina já existentes; esclarecer quem sou, o que entrego, quem ajudo e que problema resolvo para sustentar linguagem consistente."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Evitar vestir Mateus de guru high ticket; a comunicação deve nascer de sua operação, opiniões e objetivo validados.",
+        "Buscar tese estável de autonomia e memória operacional, deixando instrumentos e exemplos variarem conforme necessidade.",
+        "Academy pode ter preço e entrega próprios sem importar símbolos da mentoria de terceiros."
+      ],
+      "contradicoes_e_limites": [
+        "Diz não precisar criar nada, mas exige produzir ideias próprias e construir desejo; interpretar como organizar experiência própria, não dispensar trabalho editorial.",
+        "Domínio total da cultura e desejo da comunidade conflita com autonomia; AI COWORK não deve vender conformidade ao líder.",
+        "Rótulos depreciativos de grupos e pessoas são estilo da fala e não conteúdo a reproduzir."
+      ],
+      "alegacoes_nao_verificadas": [
+        "Única forma futura de escalar, lucro maior, CAC menor e LTV maior são previsões/generalizações sem dados.",
+        "História de gerações/consumo inclui inconsistências e não foi verificada.",
+        "Comparações de vendas de terceiros e previsão de presidente são alegações do expositor."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT sem timestamps/metadados; sem áudio revisado/diarização",
+    "coverage": {
+      "normalized_chars": 42440,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          42440
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 12,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ebj8b-wyavg.md",
+    "working_copy_sha256": "c3b6dd3c77a9e3a493ac6413e76b9a90a63301d4ec4f6be497bd2296e715f778",
+    "semantic_note": {
+      "ensinamentos": [
+        "Defende virtude como ponto cardeal e crescimento de negócio aliado ao desenvolvimento humano e contribuição histórica. Liderança é exemplo de sabedoria/verdade/beleza.",
+        "Usa alegoria da caverna: quem aprendeu retorna para guiar outros; causa e estilo de vida devem demonstrar aquilo que se ensina.",
+        "Perfil do líder não depende de temperamento fixo ou DISC: vontade de servir, visão de futuro e técnica de comunicação treinável são mais centrais.",
+        "Emprega oração de São Francisco, alquimia e mitologia como interpretações simbólicas de serviço e transformação; marketing e digital são meios para expandir mensagem, inclusive em produtos físicos e serviços.",
+        "Perguntas finais abordam medo de julgamento, espiritualidade, comunicação e livros. Relato autobiográfico: pais ligados ao teatro/circo, campanhas políticas e entrada no digital na pandemia; encerra com oferta Infinity para empresários, não iniciantes."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Demonstrar serviço e competência real de Mateus em vez de títulos ou perfis psicológicos. Comunicação pode ser aprendida e ajustada sem personagem.",
+        "Relacionar lucro a utilidade entregue e continuidade de conhecimento; não atribuir causa espiritual ou cultural ao produto sem fala real de Mateus.",
+        "Separar relato biográfico do autor da biografia ainda a entrevistar de Mateus."
+      ],
+      "contradicoes_e_limites": [
+        "Prega empatia e retorno à caverna, mas também despreza públicos e manifestações culturais; isso é tensão de método, não exigência editorial.",
+        "A aula critica cultura materialista, mas encerra seleção por mentoria cara e milhões; significado não comprova entrega ou retorno.",
+        "Simbolismo religioso é interpretação pessoal e não demonstra causalidade financeira."
+      ],
+      "alegacoes_nao_verificadas": [
+        "Tese de sertanejo reduzir produtividade/libido e causar pobreza não é apoiada por evidência apresentada.",
+        "TikTok chinês/norte-coreano deliberadamente virtuoso e Brasil degradado, censura por falar verdade e plano de manipulação são alegações não verificadas.",
+        "História de Sócrates, alquimia como fachada da Inquisição, atribuições de oração e feitos de faturamento não foram checados."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT sem timestamps/metadados; sem áudio revisado/diarização",
+    "coverage": {
+      "normalized_chars": 42243,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          42243
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 13,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-epkig3zdd-y.md",
+    "working_copy_sha256": "e7ace76e9315c9db6c104df55548af76bdf18172eafad757175e96828e0690a5",
+    "semantic_note": {
+      "ensinamentos": [
+        "Kiwicast200 aprofunda método e biografia atribuída ao convidado. Corrige chamada de50milhões: soma de projetos em que participou, não dinheiro integral no bolso nem causalidade exclusiva; cita dois a quatro milhões como parcela própria sem auditoria.",
+        "Relata arte/teatro, militância política adolescente, copy freela, cursos de conquista, pacotes de consultoria e posterior organização de princípios em metodologia. Posicionamento número1 é explicado como foco exclusivo na categoria, não ranking independente.",
+        "Movimento dentro de marketing ideológico: ideal, líder corajoso, inimigo ameaçador, comunidade identificada. MRD: mito/histórias de origem,jornada e micronarrativas; ritos/práticas; doutrina/crenças e regras.",
+        "Pesquisa tem sequência: mapear identidade/mensagem interna, depois credo,desejos e cultura da audiência, ajustando narrativa sem inventar identidade. Explicitamente rejeita promessa de fórmula em três dias.",
+        "Duas estruturas narrativas: medo passa por indignação,futuro,presente,luta,provação,recompensa; sonho por futuro,dor presente,jornada,limiar e recompensa. Exemplos políticos/religiosos servem de analogia do expositor.",
+        "Funil CNP: crença ampla atrai, narrativa explica tema e promessa/conversão alcança envolvidos; relata polêmicas intencionais para chegar a clientes de consultoria. Define papel de conselheiro/guia do líder em vez de disputar protagonismo com cliente.",
+        "Marca e rosto podem se construir juntos: líder representa mensagem, produto é ferramenta, marca busca perpetuidade. Fecha com perguntar porquê repetidas vezes, servir para ser visto e fazer para ser lembrado."
+      ],
+      "aplicacoes_ai_cowork": [
+        "A correção de50milhões exemplifica distinção necessária entre participação, receita de projeto, lucro e resultado pessoal. Não reutilizar números como prova de Mateus.",
+        "Pesquisar crenças e contexto real do dono após recuperar sua história; relacionar produto a transformação demonstrável, sem omitir entrega.",
+        "Adaptar sequência crença, explicação e decisão sem polêmica fabricada. Mateus pode aparecer como guia de autonomia, enquanto aluno conserva decisão.",
+        "Mapa causa/luta/legado é ferramenta reflexiva para entrevista, não diagnóstico pronto."
+      ],
+      "contradicoes_e_limites": [
+        "Reconhece que bom produto importa, mas repete que produto não importa e qualquer coisa vende após crença. A realidade da entrega deve orientar comunicação AI COWORK.",
+        "Defende autenticidade, porém relata ter vendido antes itens em que não acreditava e usar cancelamento estratégico. São etapas/relatos próprios, não recomendação automática.",
+        "Afirma que não vende sem aparecer e quem não aparece não acredita ou tem impostor; generalização e associação com adoecimento não são evidência.",
+        "Equiparar compra a violência histórica apaga diferenças materiais e éticas; manter modelos narrativos apenas como descrição crítica."
+      ],
+      "alegacoes_nao_verificadas": [
+        "R$50milhões,total pessoal,consultorias de70a100mil e resultados de clientes/players são autorrelatos ou falas dos apresentadores.",
+        "Viralização garantida com um de cinco elementos em2segundos,retargeting50%,CAC inferior e previsão de futuro do marketing não foram testados aqui.",
+        "Causalidade doença/ética, características do TikTok,explicações históricas do nazismo e citações deKotler,TonyRobbins,King eSinek não foram verificadas."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT sem timestamps/metadados; áudio não revisado; sem diarização, atribuições somente pelo contexto textual",
+    "coverage": {
+      "normalized_chars": 83794,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          54000
+        ],
+        [
+          54000,
+          72000
+        ],
+        [
+          72000,
+          83794
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 14,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-fltvasreqei.md",
+    "working_copy_sha256": "8740b20c47c0eaf75a90d0345b2351cad224ce592bf80803e82c1662114e5024",
+    "semantic_note": {
+      "ensinamentos": [
+        "Conversa Growth Machine sobre fim de um modelo de marketing, não desaparecimento do digital. Discute custo de aquisição, saturação de lançamentos e migração a tribos,retenção,LTV,recorrência e acompanhamento.",
+        "Distingue lançamento como pico intencional de vendas de modelo de negócio sustentável. Participantes relatam que parar operação recorrente por60dias para lançar desviava oportunidades e aumentava risco de caixa.",
+        "Defende alinhar marketing e entrega até sucesso do cliente; contato rápido com lead,oferta adequada ao estágio e acompanhamento podem ser mais relevantes que CPL isolado.",
+        "Discussão sobre simplificação didática: abrir com problema acessível,inserir camada profunda e concluir simples; não copiar formatos apenas por aparente economia de esforço.",
+        "Relatos de curso comprado mas não executado motivam serviço mais próximo, validação de etapas, mentor por aluno e acompanhamento de ausência. Preço e oferta devem corresponder ao valor/necessidade do cliente.",
+        "Gamificação: pequenas vitórias e recompensas intermediárias conectam esforço atual a objetivo distante; reconhecer progresso real em equipes e alunos.",
+        "Criação de comunidade em alicerce,doutrinação e escala: ideal,líder,inimigo,identidade,nome; sete elementos Primal Branding; expansão quando mensagem se sustenta além do mensageiro.",
+        "Polêmica é discutida como atração e interação, mas final alerta que promessa agressiva pode produzir clientes frustrados e inimigos. Encerra priorizando resultado do cliente e persistência diante de dificuldade."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Usar etapa validada,feedback e correção preservada como experiência de aprendizado, apenas conforme formato Academy realmente planejado.",
+        "Tornar promessa concreta e compatível com esforço do aluno; demonstrar processo e limites em vez de prometer resultado instantâneo ou vida de luxo.",
+        "Distinguir curso assíncrono de mentoria individual e não importar recorrência,acompanhamento ou gamificação como entregas já existentes.",
+        "Voz simples pode traduzir arquitetura operacional sem empobrecer demonstração; pequenas cenas com consequência observável são úteis."
+      ],
+      "contradicoes_e_limites": [
+        "Fonte oferece cliente feliz/transformação como centro, mas também recomenda lançamento fake,provocar discordância mesmo quando afirmação é falsa e criar engajamento com haters. Não aplicar engano ou polêmica fabricada.",
+        "Defende que conhecimento deve se democratizar, depois normaliza massa ignorante como necessária à economia; não assumir esse enquadramento para alunos.",
+        "Reconhece ciclos e contexto ao mesmo tempo que generaliza que acompanhamento/recorrência serão sempre próximos vencedores. São hipóteses datadas.",
+        "Transcrição tem erros extensos em nomes,termos e números, sem áudio revisado; evitar citações e precisão não sustentada."
+      ],
+      "alegacoes_nao_verificadas": [
+        "CPLs,2milhõesLTV,95%engajamento,20%da audiência disposta a pagar mais,conversão4vezes e receitas finais são relatos sem auditoria.",
+        "Conspirações de Nova Ordem Mundial,censura e controle de doenças/energia são especulação da conversa.",
+        "Masaru Emoto,frequência da água afetando prosperidade,música causando pobreza e explicações hormonais são alegações não comprovadas aqui.",
+        "Etimologias,regras algorítmicas,episódios PauloCoelho/Raul e causalidade de cópia zerar criatividade não foram verificados."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT sem timestamps/metadados; sem áudio revisado ou diarização; erros ASR preservados na interpretação",
+    "coverage": {
+      "normalized_chars": 82436,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          54000
+        ],
+        [
+          54000,
+          72000
+        ],
+        [
+          72000,
+          82436
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 15,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-hm9z-clsp5e.md",
+    "working_copy_sha256": "72e9cb22799893215b4c8661faebdd1f1a15b35d0f44b486c51a532f5e749356",
+    "semantic_note": {
+      "ensinamentos": [
+        "Live comercial de Autoridade Imediata gravada em imersão. Classifica feirante,professor,atrasado,vitimista e idealista para enquadrar desconto,tecnicismo,cópia,inércia e liderança.",
+        "Perfil: personalidade visível na foto; bio com autoridade,promessa,CTA; fixados com crenças/manifesto,prova de autoridade e conexão pessoal. Depois conteúdo de atração,consciência e aquecimento.",
+        "Autoridade é definida como confiança apoiada em fazer o que se ensina. Prova deve corresponder ao resultado prometido, não necessariamente ostentar dinheiro ou luxo.",
+        "Reconhecer história singular pode sustentar diferenciação; aprender e aplicar antecedem resultado. Método é descrito como teoria,prática e ferramenta.",
+        "Oferta Ether Academy inclui segundo a fala trilhas,exercícios,mentoria mensal,acompanhamento de equipe e bônus de implementação para compradores daquela live; são condições da fonte, não de AI COWORK."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Alinhar prova ao que Mateus pode demonstrar: rotina,artefato e correção preservada em operação com agentes, sem extrapolar faturamento.",
+        "Adaptar arquitetura dos três fixados somente após entrevista e evidências; não atribuir fracasso de audiência a rótulos.",
+        "Explicitar entrega,esforço e limites Academy; curso e mentoria individual devem conservar formatos reais."
+      ],
+      "contradicoes_e_limites": [
+        "Fonte diz que não é sobre nova mentoria e responsabiliza quem comprou várias, mas todo arco leva a comprar sua mentoria.",
+        "Diz que promessa é primeiros100mil em10semanas e também100mil/mês em10semanas; alternância não resolvida, não tratar como garantia comprovada.",
+        "Repreende desconto como feirante, mas anuncia condição especial de pagamento e bônus; diferenciação entre concessão comercial e desvalorização não é explicada.",
+        "Insistência de que falta de dinheiro é mentira e só aluno causa fracasso é pressão comercial, inadequada à entrevista ou à comunicação de Mateus."
+      ],
+      "alegacoes_nao_verificadas": [
+        "20segundos por fixado,leitura universal emZ e compra/confiança em60segundos são alegações sem teste mostrado.",
+        "Trilha matematicamente comprovar100mil,independência de nicho,casos de100mil e40milhões são autorrelatos/promessas sem auditoria.",
+        "Oferta,bônus,vagas e garantia são históricos da gravação e não informação comercial atual."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT sem timestamps/metadados; sem áudio revisado/diarização",
+    "coverage": {
+      "normalized_chars": 49158,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          49158
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 16,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-hwfqa9s5r9k.md",
+    "working_copy_sha256": "4cba6806d67dc335a76e60e38b2840e2344bd5a150435aba37a1795ab8d33112",
+    "semantic_note": {
+      "ensinamentos": [
+        "Live especulativa sobre próximos10anos. Tese:IA,cripto e publicação distribuída reduzem barreiras de criação; comunidades e pertencimento seriam proteção de marca quando utilidade se torna mais acessível.",
+        "Apresenta community-led growth e movimento para equity como leitura de marcas construindo tribos,identidade e causas que atravessam produtos e plataformas.",
+        "Projeta migração de mídias unidimensionais para multidimensionais e lives como evidência de presença/autenticidade frente à geração sintética.",
+        "Tarô/Mago é explicitamente proposto como metáfora de ferramentas disponíveis, não instrução esotérica literal. Mitologia de Cronos/Zeus representa causas e valores que resistem ao tempo.",
+        "Desenha jornada arquetípica própria:comum,explorador,rebelde,inocente,amante; enfrentar dragão vira herói/mago,compartilhar elixir vira prestativo/governante/sábio. Recusa de enfrentar desafios ou compartilhar pode fixar no bobo/mago sombrio.",
+        "Defende conhecimento como serviço:retornar para ensinar,criar sucessores e usar dinheiro como meio para conforto,experiência,família,saúde e causa. Encerra anunciando masterclass histórica Movimento e Lucro."
+      ],
+      "aplicacoes_ai_cowork": [
+        "Acesso a IA não equivale a operação confiável:demonstrar como dono organiza ferramenta,conhecimento e correção com contexto real.",
+        "Usar autonomia de criação como possibilidade,sem dizer que IA cria renda automática,elimina dependência econômica ou garante previsão de mercado.",
+        "Histórias de decisão,erro e aprendizado podem mostrar uso responsável de ferramentas. Preservar identidade do dono e relações com colaboradores como componentes humanos reais.",
+        "Não converter anúncio antigo de masterclass em CTA atual; estratégia AI COWORK não terá webinar/workshop."
+      ],
+      "contradicoes_e_limites": [
+        "Fonte afirma IA democratiza conhecimento e criação e simultaneamente que só movimento resta e causa é impossível de copiar; são prognósticos filosóficos, não limites técnicos demonstrados.",
+        "Ao vivo é tratado como indício definitivo de autenticidade,mas a própria fala cogita IA fazendo live; não prometer proteção absoluta contra conteúdo sintético.",
+        "Tese de emancipação individual convive com pertencimento usado por empresas para impedir saída do capitalismo; preservar escolha e autonomia do aluno.",
+        "Escala de arquétipos é modelo narrativo do expositor, não avaliação psicológica de Mateus nem percurso obrigatório de vida."
+      ],
+      "alegacoes_nao_verificadas": [
+        "Colapso inevitável do capitalismo,desglobalização,domínio de lives e única sobrevivência dos líderes são previsões não verificadas.",
+        "IA prever bolsa/câmbio/criar dinheiro sozinha,cripto permitir controle universal de capital e igualdade de poder econômico não são capacidades comprovadas aqui.",
+        "Tempo só existir na Terra,verdade ser produzida por viralização e censura coordenada por falar tendências são alegações/metáforas da fala, não fatos.",
+        "Convites de marcas dosEUA,condição financeira e datas da masterclass são autorrelatos históricos sem validação externa."
+      ]
+    },
+    "reading_mode": "leitura semântica integral TRANSCRIPT sem timestamps/metadados; sem áudio revisado ou diarização",
+    "coverage": {
+      "normalized_chars": 49880,
+      "blocks_read": [
+        [
+          0,
+          18000
+        ],
+        [
+          18000,
+          36000
+        ],
+        [
+          36000,
+          49880
+        ]
+      ],
+      "complete": true,
+      "block_size_max": 18000,
+      "normalization": "remove somente prefixos de timestamp de cada linha e troca quebras de linha por espaço; corpo entre marcadores completo"
+    }
+  },
+  {
+    "index": 17,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-hxkytjlgkoa.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-hxkytjlgkoa.md",
+    "working_copy_sha256": "a975f9a67be6c87a473d5922516fcfd33cfa40030eb89103edb636a6cf030236",
+    "semantic_note": {
+      "ensinamentos": "React distingue reação inédita de análise preparada. Desmonta anúncio de avaliações remuneradas e VSL de sinais: promessa de dinheiro sem vender, esforço ou exposição; luxo como autoridade; jornada de origem para identificação; suposto segredo russo e IA como mecanismo; depoimentos diversos para identificação; inimigo comum (corretoras); escassez de proxies e preço baixo para fechar. A habilidade de persuasão pode vender algo útil ou prejudicial; propõe que agentes bem-intencionados aprendam comunicação e ocupem espaço público. Julga resultado econômico inseparável da finalidade ética.",
+      "aplicacoes_ai_cowork": "Mostrar trabalho real e mecanismo operacional, responsabilidade, limites e decisão do dono; explicar onde agentes ajudam e onde exigem revisão. Evitar promessas de ganho automático, ausência de trabalho, segredo, universalidade, lucro certo ou autoridade por ostentação. Uma cena de reexplicação de contexto pode ligar problema e método verificável sem inventar história nem resultados. Usar identificação e narrativa somente com relatos reais de Mateus. Academy em preparação não comporta depoimentos de alunos inventados.",
+      "contradicoes_e_limites": "O apresentador reconhece boa copy mas usa generalizações sobre pobreza, gênero, escolaridade, regiões e moralidade. Acusa fraude, locação de carros, depoimentos comprados, identidade fictícia, cloaking, lavagem e destino dos pagamentos sem demonstrar comprovação documental. Afirmações sobre extradição/Dubai, renda brasileira, plataformas e legalidade não verificadas. Associação espiritual entre fraude, câncer e perda de filhos não é evidência causal nem aplicação editorial. A mudança de chamar sujeito de malvado para pessoa iludida expõe tensão entre ataque e recuperação. Não atribuir a Mateus nem converter acusação em fato."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 43827,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 43827,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 18,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-ij2eop4cnse.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-ij2eop4cnse.md",
+    "working_copy_sha256": "1f2f170dbce9e1c1ac0676b4a93ba36b92c8f66c3db930e5c578c5ea36df0e1c",
+    "semantic_note": {
+      "ensinamentos": "Propõe tecnofeudalismo como lente de dependência de plataformas e de extração de dados e atenção, comparando proprietários de plataformas a senhores feudais. Defende tecnologia aberta, auditabilidade, escolha de vieses e domínio consciente das ferramentas. Apresenta ciclo comportamental: estímulo, interação capturada, previsão, novo estímulo. Semiótica dos algoritmos lê métricas como proxies: compartilhamento comunica identidade/social currency, salvar utilidade ou aspiração, comentar atrito relacional, curtir validação, tempo de tela atenção; YouTube enfatizaria inscrição, watch time, compartilhamento, avaliação e thumbnail. Pergunta estratégica: quais signos representam público a ponto de este usá-los para falar de si? Demonstra integração entre aula, acervo, oferta e aplicação seletiva.",
+      "aplicacoes_ai_cowork": "Dependência e soberania podem orientar pergunta concreta: quem mantém contexto, conhecimento e correções quando colaborador ou ferramenta muda? Tratar portabilidade e revisão como capacidades a demonstrar na operação enxuta. Conteúdo deve representar dono com colaboradores-chave e agentes, permitindo que compartilhe sua própria situação. Ler métricas como hipóteses sobre significado e testar qualitativamente antes de atribuir intenção. Adaptar profundidade em ferramenta prática e pequena entrega observável, sem copiar os números promocionais da Ether.",
+      "contradicoes_e_limites": "Fim do capitalismo e dinheiro, equivalência entre plataformas e teocracia, governança por CEOs, anúncios em sonhos em cinco anos, câmera observando olhar, planos atribuídos a executivos e relações históricas são teses, previsões e acusações não verificadas. A ciência biológica/algorítmica está simplificada; nenhuma documentação das plataformas é apresentada para a hierarquia de métricas ou significados universais. Usa plataformas/assinatura para defender independência delas e sustenta aproveitar sistema para superá-lo; distinguir tensão estratégica de prova. Claims de 50 horas e economia de meses são do ofertante, não Mateus. Vocabulário de seleção por inteligência e insultos não deve ser importado automaticamente."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 54776,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 54000,
+          "read": true
+        },
+        {
+          "start": 54000,
+          "end_exclusive": 54776,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 19,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-kkhisohty98.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-kkhisohty98.md",
+    "working_copy_sha256": "26691b141d4833f300f97501d8cc728aba68b7241d2cf725c806891366673a89",
+    "semantic_note": {
+      "ensinamentos": "Método é referência, não garantia. Repertório e leitura de cenário permitem microdecisões qualitativas que passo a passo não cobre. Autoria adapta premissas observáveis ao contexto em vez de copiar trajetória. Simplificar exige compreender complexidade e eleger variáveis determinantes, não remover palavras e achatar conceito. Bom gosto é critério construído por experimentação e repertório. Separa sucesso quantitativo de coerência qualitativa. Metáfora das bolhas: atenção agregada em grupos, movimentos como pigmentos disputando hegemonia; síntese de audiências, domínio, interferência e colisão externa. Recomenda concentração autoral para crescer sem diluir identidade, incorporando referências nos próprios termos.",
+      "aplicacoes_ai_cowork": "Ensinar raciocínio e critérios de revisão, além de comandos e receitas. Preservar decisões e correções na base do negócio torna explícito parte do repertório sem eliminar julgamento do dono. Evitar Academy como caminho que garante mesmo resultado em qualquer operação. Explicar fluxo real com decisões e adaptações. Voz de Mateus deve emergir de cenas, opiniões e limites da entrevista, sem parecer guru genérico ou cópia de Ribas. Traduzir complexidade operacional em demonstração simples mantendo causa e responsabilidade.",
+      "contradicoes_e_limites": "Início diz duas posições dignas e depois chama uma de ingrata/mesquinha; transcrição aparenta trocar primeiro e segundo tipo, não resolver atribuição por inferência. Generalizações de que bom normalmente dá certo, gosto melhor vence e autoralidade é única solução são persuasivas, sem comprovação universal. Metáfora das bolhas é modelo interpretativo, não descrição documentada do ranking. Etimologia, citações de Machado/Leonardo e acusações genéricas sobre IA não checadas. Não equivale a rejeitar métodos: o próprio texto preserva fundamentos e admite reprodução para aprender."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 42336,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 42336,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 20,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-kxxuvivr2di.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-kxxuvivr2di.md",
+    "working_copy_sha256": "be468b386f5c76e085efb61cfea427404863f2f6b5406906e0bd41c4158a01a2",
+    "semantic_note": {
+      "ensinamentos": "Vendas como hábito de conversa e escuta ativa, com pesquisa e rastreamento de oportunidade. Sugere cinco conversas diárias ou 12 por dia durante quatro dias (atribuído a Ítalo Marsili). SPIN estrutura situação, problema, implicação e necessidade de solução, tanto para vender quanto para pesquisar. Registrar palavras exatas de dores, sonhos, compras frustrantes, entregáveis desejados, formatos e crenças para adequar campo semântico. Após venda, perguntar motivo da escolha, problema resolvido, ponto alto e indicação. Distingue posicionamento baseado na convicção do líder de oferta e entregáveis pesquisados com público. Polaridade de valor: entrar na conversa com confiança no valor real em vez de implorar aprovação. No final revê universalidade do próprio método: movimento exige causa, luta e legado além de dinheiro.",
+      "aplicacoes_ai_cowork": "Na entrevista recuperar palavras reais de Mateus e depois dúvidas reais do público, evitando anunciar dor inventada. Exemplo SPIN operacional: qual rotina depende do dono, onde contexto é reexplicado, qual consequência concreta e qual mudança seria útil. Guardar descobertas e correções como conhecimento aproveitável em aula e conteúdo. Preservar convicções sem vender a quem não será ajudado. Conversas comerciais ou mensagens exigem autorização própria; esta nota não executa abordagem. Validar promessa Academy e entrega antes de ofertar.",
+      "contradicoes_e_limites": "Afirma ser matematicamente impossível não converter parte de150 conversas e projeta faturamentos sem base, além de números confusos na legenda; são exemplos/retórica, nenhuma garantia ou evidência de Mateus. Afirma platô existir só por desalinhamento entre discurso e causa e associa riqueza sem propósito a depressão/vício/pecado: reducionismo e alegações psicológicas não verificadas. Relação prêmio/premiado e exigência de cliente merecer podem contradizer cuidado genuíno e não devem justificar coerção. A resposta inicial a lojista presume desconhecimento por não ter loja e depois acha ajuste de tese; mostra necessidade de perguntar antes de diagnosticar. Referência SPIN não equivale à leitura do livro."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 45548,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 45548,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 21,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-mo7lt83cqpg.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-mo7lt83cqpg.md",
+    "working_copy_sha256": "31d3bb7a36e04ba707a6154f9353cfb7aba7b35a1f72ebcabc78ab3e5a7aaeda",
+    "semantic_note": {
+      "ensinamentos": "Concorrência inclui todo destino de atenção, tempo e orçamento do cliente, inclusive entretenimento e atividades fora do nicho. Diferencia volume de seguidores de retenção e capacidade de gerar ação em CTA. Recomenda mapear o que público faz e assiste em cada horário, pensar na rotina e adaptar canal/formato. Exemplo do próprio programa: almoço e deslocamento motivam simultâneo YouTube/Instagram. Comunicação alterna informação, história, opinião, curiosidade e conteúdo denso, aproximando-se de programação de TV. A comunidade deve conversar e participar de discurso coletivo; só depois vem oferta. Visão autoral e estilo de vida constroem reconhecimento, práticas compartilhadas e crenças.",
+      "aplicacoes_ai_cowork": "Mapear intervalos reais de consumo do dono ocupado antes de decidir duração/formato. Retenção pode vir de cenas operacionais reconhecíveis e opinião concreta, não de exposição técnica longa. Construir conversa sobre o peso de reexplicar e dependência operacional, mostrando como decide, corrige e preserva conhecimento. Separar consumo de entretenimento de falta de qualificação: empresário pode consumir memes e continuar cliente adequado. CTA medido deve corresponder a entrega e estado real da Academy, sem convite a evento inexistente.",
+      "contradicoes_e_limites": "Chama likes/comentários de vaidade e limita engajamento a retenção/comando, contrastando com a aula posterior de semiótica que dá valor identitário aos compartilhamentos; contextos e datas diferem. Diz não precisar melhor proposta e que concorrente do nicho sempre ajuda, superestimando efeito de liderança; tese sem prova geral. Números de compras anuais atribuídos à Hotmart sem documento. Exemplos sobre influenciadores e vendas, preços de almoço/café e equivalência a mentorias caras são relatos/claims não verificados. Etimologia de sociologia mistura latim/Logos e não prova finalidade da rede. Expressões dominar espaço moral/comportamental são lente do autor, não licença para manipulação nem necessidade de invadir privacidade."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 40063,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 40063,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 22,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-mwvbnda-fhi.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-mwvbnda-fhi.md",
+    "working_copy_sha256": "9ce5e0ebd55d48e1ad6d55c3ba87298564377b55811a8690f3b63f0f189488ae",
+    "semantic_note": {
+      "ensinamentos": "Masterclass de venda articula diagnóstico de saturação em cadeia (mais competidores por atenção/anúncios), mecanismo de marca por identidade e pertencimento, prova alegada, exercícios e oferta de evento pago. Três pilares: criação de movimento, ecossistema de produtos e funis de doutrinação. Pirâmide empresa/produto, marca/significado, comunidade/pertencimento, movimento/identidade. Movimento possui ideal, líder, inimigo e comunidade; MRD (mitos/histórias, ritos/práticas, doutrina/regras) sustenta repetição e engajamento. Causa, luta e legado resumem mensagem. Mapeamento separa crenças de mundo e de mercado; linguagem da tribo deve embalar promessa. CNP: captar pela crença, reter pela narrativa e converter pela promessa em anúncios sequenciais. Ecossistema combina escadas de educação, serviços, tecnologia etc ao redor de comunidade; começar principal/upsell/downsell, expandir no longo prazo. Cinco entradas propostas para viralizar: polêmica, crença forte, contraintuitivo, recompensa rápida, curiosidade.",
+      "aplicacoes_ai_cowork": "Aproveitar princípios de identidade coerente e repetição demonstrável, sem transplantar evento de2023 para estratégia atual. Academy ainda em preparação exige promessa apoiada no que realmente será ensinado. Contexto enxuto, conhecimento preservado, correções reutilizadas e dono dirigindo agentes podem organizar crenças a validar com Mateus. Ecossistema é perspectiva futura e não obrigação de criar novos produtos; curso e mentoria individual não devem receber upsells inventados. Selecionar hook pela cena real e confirmar entrega antes de empregar contraste ou curiosidade. Discussão de movimento pertence ao responsável Ribas; oferta/funil ao responsável Hormozi.",
+      "contradicoes_e_limites": "Alegações de número um, primeiro livro mundial,50/60milhões,ROAS de20mil para300mil, duplicação/triplicação e aplicabilidade universal são do ofertante e não verificadas. Etnologias, classificações de marcas e uso de anúncios pela Apple/Nike carecem de documentação. Exemplo inventado de medicina integrativa demoniza indústria e sugere substituir remédios por lifestyle, sem base médica; não usar como conselho. Promessa de viralização em2s, compra de qualquer produto após crença e imunidade à saturação são absolutas e não garantidas. Oferece passo a passo como simples enquanto aulas posteriores criticam receita validada. Objeções são tratadas com humilhação e pressão (sócio, cônjuge, dinheiro), não importar esse padrão. Evento, preços e datas são históricos e transcrição confunde números/lotes. Garantia muda condições na fala, não presumir termos jurídicos."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 72265,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 54000,
+          "read": true
+        },
+        {
+          "start": 54000,
+          "end_exclusive": 72000,
+          "read": true
+        },
+        {
+          "start": 72000,
+          "end_exclusive": 72265,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 23,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-oljtnhht6ny.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-oljtnhht6ny.md",
+    "working_copy_sha256": "f6189888b255036667968ea779eb02c848b96b344f522ee608af2cab8d056bbd",
+    "semantic_note": {
+      "ensinamentos": "Conteúdo é apresentado como repetição de crenças e retenção, antecedendo campanhas de venda. Funil atração/consciência/aquecimento pode distribuir funções em posts ou combiná-las em roteiro/carrossel atraconsciencioso. Atração: polêmica, crença forte, contraintuitivo, recompensa rápida, curiosidade, aplicadas nos2/3s ou8..12palavras iniciais; texto anuncia seis mas lista cinco. Consciência: educação de problema/solução, quebra de paradigma, estudo/análise, técnico teórico/prático. Aquecimento: autoridade, bastidores, depoimento, quebra de objeção e antecipação. Diagnóstico define proporção: pouca base requer atração; base inconsciente requer consciência; campanha próxima requer aquecimento. MRD reforça rotina e retenção. Autoralidade combina visão pessoal e prática técnica, em vez de cópia. Defende ensinar fundamentos para adaptar técnica, e metas de transformação social como finalidade maior do trabalho.",
+      "aplicacoes_ai_cowork": "Usar função clara por peça e diagnosticar estágio real antes de cinco roteiros. Gancho pode começar em cena concreta e levar a explicação verificável de contexto/correções e decisão do dono. Consciência útil esclarece por que biblioteca de prompts isolada não resolve rotina, desde que isso reflita opinião e prova de Mateus. Bastidor deve mostrar funcionamento presente; depoimento só se real e autorizado. Não usar webinar nem campanha histórica. Repertório preservado e critérios explícitos podem apoiar autonomia, sem prometer que agentes dispensam pensamento. Avaliar impacto observável de uma aula e não inventar meta ou transformação pessoal.",
+      "contradicoes_e_limites": "Chama marketing de manipulação da verdade e defende implantar ideias silenciosamente; analogia com manusear objeto não resolve implicação ética de persuadir pessoas. Recomenda ensinar o quê, esconder/desorganizar o como para criar dependência, mas depois diz não querer escravos e ensinar autonomia; tensão central que não deve ser importada. Água contaminada/câncer é exemplo imaginado, não diagnóstico; história de Bernays/bacon, Goebbels, etimologias e citação de Berger não verificadas. Algoritmos de métrica única, fim da segmentação por interesse da Meta, curvaJ trimestral/semestral e3..6meses são afirmações sem documentação. Casos/views/comentários e resultados dos mentorados são relatos do autor. Promessas de inevitabilidade de sucesso e associações entre dinheiro/propósito/depressão são retóricas. Julgamento sobre quem pode se dizer cristão é convicção religiosa do locutor, não fundamento de campanha nem fato sobre Mateus."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 70369,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 54000,
+          "read": true
+        },
+        {
+          "start": 54000,
+          "end_exclusive": 70369,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 24,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-pgx8-7p60xi.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-pgx8-7p60xi.md",
+    "working_copy_sha256": "6e27260a8620727c2ea31b1d48b798f0f2a1e65f988bcd6bb125b9c85821d9fd",
+    "semantic_note": {
+      "ensinamentos": "Tese de renascimento brasileiro combina janela tecnológica da IA com recursos naturais e criatividade cultural sincrética. Contrasta pensamento industrial repetível e criatividade relacional; IA barateia padrões e processos, aumentando valor percebido de autoria e singularidade. Criatividade combina repertório de origem para problemas presentes. Copiar referências sem abandonar origem difere de mimetismo de modelo estrangeiro. Identifica obstáculo como crise de identidade e escoamento econômico por rentismo, propondo empreendedores simultaneamente intelectuais, artistas e economicamente prósperos. Ether organiza-se como reunir, preparar e amplificar essa vanguarda com leitura cultural, repertório, ferramentas e ambiente. Início exemplifica começar antes de estrutura perfeita e melhorar produção entre lives; horário respeita rotina real do apresentador e consumo no almoço.",
+      "aplicacoes_ai_cowork": "Usar IA para organizar rotina e converter insumos reais em entregas enquanto preserva escolha, contexto e voz brasileira do dono. Valor não precisa vir de produzir mais material genérico, mas da aplicação em operação real. Perguntar a Mateus exemplos de adaptações ao próprio negócio em vez de copiar template. Aula ou conteúdo deve mostrar um processo já praticado com revisão e limite, sem adotar teses nacionais como diagnóstico obrigatório. Utilizar bastidor de evolução de processo, evitando perfeccionismo que paralisa.",
+      "contradicoes_e_limites": "Generalizações nacionais/linguísticas (inglês sem humor/criatividade; brasileiro naturalmente visionário), equivalências de civilizações e história industrial simplificada não são fatos comprovados. Afirma exclusividade brasileira em recursos,47milhões empreendedores,60% de conteúdo IA,40% de gastos para dívida e20% privilégios sem fontes inspecionadas. Relações entre Selic, inflação, dívida, banqueiros, capital internacional e asfixia são tese econômica não validada; acusações de corrupção/lobby/intenção e pagamentos a ministros carecem de prova. Suposto plano Palantir para destruir pluralidade brasileira é interpretação do locutor. Fim do capitalismo e cronologia2027..2034 são projeções; não usar como evidência nem mencionar60% em campanha. Própria fala admite uso intenso de Apple e necessidade da China, expondo tensão com independência. Relatos de investimento/indústria e biografias de gênios pertencem à fonte e não Mateus."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 68122,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 54000,
+          "read": true
+        },
+        {
+          "start": 54000,
+          "end_exclusive": 68122,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 25,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-qiref9tgbxm.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-qiref9tgbxm.md",
+    "working_copy_sha256": "e8bb32630999899765e8dee32b93d913340e0da8ca08775c30d73c950cad3390",
+    "semantic_note": {
+      "ensinamentos": "Distingue propósito (ferramenta concreta aplicada a manifestar valores), vocação (missão espiritual vivida) e zona de genialidade (facilidade desenvolvida por trajetória). Exercício: listar cinco valores inegociáveis; esclarecer produto/ferramenta e limites; avaliar se clientes passam a viver esses valores. Propósito orienta escolhas e discurso de causa, luta e finalidade. Recursos e lucro sustentam finalidade imaterial sem substituí-la. Movimento é comunidade em direção ao propósito. Delegar áreas de menor aptidão e concentrar esforço no que gera melhor contribuição. Congruência entre discurso e offline fundamenta presença no online. Relata polarização após live anterior: perda de interessado e adesão de outro, sugerindo posicionamento seletivo.",
+      "aplicacoes_ai_cowork": "Entrevistar Mateus sobre valores já manifestados em decisões e exemplos, sem impor missão inventada. Vincular autonomia, continuidade de conhecimento e responsabilidade do dono apenas se confirmados como valores seus. Definir o que Academy entrega concretamente e onde para; operação enxuta combina dono, colaboradores-chave e agentes em responsabilidades reais. Demonstrações podem avaliar se decisão/correção deixa de ser reexplicada, sem inventar métricas. Separar propósito de promessas religiosas ou diagnóstico psicológico e evitar confundir preço/receita com valor moral.",
+      "contradicoes_e_limites": "Zonas de habilidade, DNA/neuroplasticidade, medo de julgamento como autoimagem defeituosa e incapacidade de liderança de pessoas afetivas são formulações simplificadas, sem avaliação clínica ou científica. Alega escala limitada a1/2milhões sem propósito e reconhecimento inevitável de utilidade, com ressalvas posteriores; não é regra. Humilha quem critica palavrões, mas chama cuidado de amor: tensão entre vínculo e agressão. Acusa agenda de fundos/música/pornografia/IA para destruir valores sem documentação. Casos de40% de conversão versus10% previsto, evento de1milhão, vendas e parentesco artístico são relatos do locutor, não Mateus nem prova independente. Trecho de Nietzsche é citação na legenda e não leitura da obra; não resolver erros pela memória nem atribuir versão exata. Vocação espiritual é visão pessoal do autor."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 53405,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 53405,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 26,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-r5jjewzcjpe.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-r5jjewzcjpe.md",
+    "working_copy_sha256": "d7eb97f2dd3e5d91e7ce9ee257f464e9ba008faa1e74b42ce21670e6510d14e2",
+    "semantic_note": {
+      "ensinamentos": "Primeiro Éter ao vivo apresenta programa diário para desenvolver ideias além de90s e conectar repertório/acervo/comunidade. Futures literacy é exposta como identificar sinais de borda, conectar padrões, conferir fontes, estimar tempo, escrever cenários e contrastar história. A convergência tecnológica/cultural explicaria tese de década brasileira, comparada a Renascimento, Iluminismo e modernismo americano. Criatividade é combinação de peças diferentes e cultura sincrética seria ativo. Contrapõe uso passivo de IA/plataformas à agência e autoria. Tecnofeudalismo aparece como colonização de dados/subjetividade e massificação, enquanto redes/IA também permitem distribuição e expressão antes inacessíveis.",
+      "aplicacoes_ai_cowork": "A disciplina de explicitar sinal, fonte e cenário é útil para diferenciar observação operacional de hipótese de conteúdo. No caso Mateus: demonstrar o que acontece com informação, agentes, correções e decisões em rotina concreta, sem anunciar inevitável futuro de empresas ou país. Formato longo pode desenvolver uma ideia real depois recortável, mas precisa respeitar rotina e profundidade disponível. Usar IA de maneira dirigida e revisada preserva autoria, compatível com dono operando enxuto; não equivale a rejeitar ferramenta.",
+      "contradicoes_e_limites": "Cronologia,80h de pesquisa,70/200mil compartilhamentos, estatísticas EUA, dados de capital/turismo/minerais/energia, desempenho de marcas e atribuição de tendências não verificados. Texto diz certeza maior alegria por Oscar que Copa e admite não ter dados: marcar opinião explicitamente. Analogias históricas e inevitabilidade de superpotência são tese, não previsão garantida. Afirma fim do capitalismo ao ChatGPT100milhões em uma semana; métricas e marco não verificados. Acusa planos de controle global/Palantir, elite inteira em Epstein e causas psicológicas do slop sem prova. Datas/nomes/modelos tecnológicos truncados na legenda. Fontes citadas (AmyWebb, CarlotaPerez, Varoufakis, DarcyRibeiro, outros) não lidas por esta leitura. Etnologia simplificada, referência a PlínioSalgado e origem da feijoada merecem contextualização independente. Fonte tem flag out_of_duration_segment_excluded_from_search; leitura cobre corpo tratado disponível, não áudio nem supostos segmentos ausentes."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END do arquivo tratado; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 51962,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 51962,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 27,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-sokdizrrety.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-sokdizrrety.md",
+    "working_copy_sha256": "6fa542bca2ec765dfc1b37e81daa1c1d2502c8d23a25e82d6c95a160b690d144",
+    "semantic_note": {
+      "ensinamentos": "Erro central seria concentrar conteúdo na ferramenta sem tornar problema e transformação inteligíveis. Analogia viagem: vender interesse pelo destino antes da passagem. Separa dor/frustração(sintoma), problema(doença), solução(cura), mecanismo/remédio. GoldenCircle é adaptado como porquê/movimento, oquê/promessa e como/produto, com proporção60/30/10 sugerida. Recheio da mensagem é prioridade sobre técnica/formato da massa; clareza própria antecede clareza para público. Reinterpreta caverna de Platão em estágios: inconsciência, consciência do problema, necessidade de solução, consciência da solução e plenitude após caminho. Lifestyle seria demonstração da possibilidade de mudança. Alterna conteúdo e oferta histórica de Summit presencial com garantia condicionada.",
+      "aplicacoes_ai_cowork": "Falar de cena de perda de contexto e consequência antes de listar ferramentas ou agentes. Transformação possível: dono dirige operação enxuta e conhecimento/correções persistem, sustentada por exemplo real e limites. Não tomar reexplicação como sintoma de doença nem garantir saída universal. Explicar mecanismo suficiente para promessa ser avaliável; curso em preparação exige especificar entrega. Comparação destino/passagem pode organizar roteiro sem obscurecer o como. Não adotar oferta de evento ou meta de faturamento do locutor.",
+      "contradicoes_e_limites": "Fonte critica conteúdo desorganizado para vender versão organizada, exatamente técnica defendida na aula#11; divergência cronológica real. Também usa aula prática detalhada e vende evento prático enquanto diz ensinar menos para vender mais. Modelo de Platão é adaptação comercial livre, não exposição fiel provada; nomes gregos/transcrição e atribuição GoldenCircle não conferidos na obra. Analogias de sintomas, toxinas, imunidade e remédio são hipotéticas e cientificamente não verificadas. Percentuais60/30/10 não têm validação empírica apresentada. Afirmações de conversão/faturamento e garantia3vezes em90dias são promocionais, não resultados de Mateus. Opinião contra propaganda política e plano50anos é visão pessoal. Mudanças de níveis de consciência e números na legenda são imperfeitos: conservar ressalva em qualquer uso."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 35438,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 35438,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 28,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-sy1vomr7rho.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-sy1vomr7rho.md",
+    "working_copy_sha256": "94bece82223b6fcb4e3d0d9fac19614da1f9257c883dc53ba8e91d9e1217292f",
+    "semantic_note": {
+      "ensinamentos": "Replay de lançamento longo mescla aula, interação, objeções, depoimentos e venda de imersãoAtoFinal97reais com próxima oferta explícita de comunidade. Três posicionamentos: professor que só informa, vendedor/feirante que insiste em produto e líder que organiza causa compartilhada. Comunidade é grupo, movimento é sonho/causa; autenticamente comunicar convicções substitui personagem de status. Discurso junta causa/porquê, luta/problema e legado/promessa, distinguindo problema prático de significado filosófico. Atenção aquecida multiplicada pelo tempo é metáfora de valor; métricas prioritárias propostas são ação emCTA, comparecimento/retenção e conversão. Linha editorial: atração para desconhecidos(polêmica, crença forte, contraintuitivo, recompensa rápida, curiosidade, identificação); consciência para base(quebra de paradigma, caso, técnico teórico/prático, necessidade de solução); aquecimento(sequência de venda, anúncio orgânico, autoridade, depoimento, bastidor). Recomenda testar formato em vez de regra universal deReels/carrossel. Expõe produto como meio entre comunidade e sonho; MRD organiza histórias, rituais, crenças. Repetição é necessária com novos entrantes e entendimento desigual. Audiência pequena permitiria testar discurso. Metáfora muro/bandeira/fresta combina valores, causa e curiosidade de pertencer.",
+      "aplicacoes_ai_cowork": "Definir antes do roteiro qual convicção real de Mateus e qual problema operacional ela ilumina. Representar desejo de conduzir negócio sem dependência e reexplicação constante usando cena verdadeira, sem prometer resultado financeiro. Aquecimento pode ser bastidor verificável de conhecimento/correções preservados, com dono revisando decisões e colaboradores-chave. Testar formato com público real e medir compreensão/ação útil, não só views. Curso em preparação e mentoria individual têm entregas distintas; não copiarAtoFinal, evento, comunidade, lançamentos ou valores do autor. Manter escopo de formação explícito e exemplos como exemplos. Nunca inventar depoimentos nem adotar classificação de comprador como moralmente superior.",
+      "contradicoes_e_limites": "Inúmeras alegações não verificadas:65milhões,100mil em10semanas,10milhões/ano, casos350/600mil, eficiência matemática/auditável universal, previsão de vendas durante live e pesquisaOxford2011 sobreApple/religião. Não transformam promessa em evidência. Neuroquímica dopamina/ocitocina e medo de não pertencer=morte são simplificações; FOMO e etimologias latim/sociologia não sustentadas por documentação. Diz nunca entregar como, mas ensina exercício prático de discurso; garante não fazer outra imersãoonline apesar de fonte2023 já ofertar3diasonline. Declara aula sem replay, mas o arquivo éReplay. Aumenta bônus de100autografados para1000livros e varia datas/preços; acesso12meses dito com incerteza. Afirma falta de dinheiro ser mentira/falta de compromisso, humilha participantes e trata dúvida de compra como burrice; não importar coerção nem culpa. Afirma produto físico não escala e todo prestador precisa infoproduto, contradiz universalidade anterior. Acusações religiosas/políticas e fala sobre violência não são fatos validados. Fonte éASRlocalMLXsmall com exclusões repetitivas; leitura integral do corpo tratado disponível não equivale ao áudio nem recupera trechos excluídos. Relatos biográficos, de clientes e equipe são do locutor/convidados."
+    },
+    "reading_mode": "integral_semantic_local_asr_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END do tratado disponível; timestamps/metadados omitidos; espaços normalizados; ressalvas ASR e exclusões repetitivas preservadas na nota",
+      "normalized_characters": 133257,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 54000,
+          "read": true
+        },
+        {
+          "start": 54000,
+          "end_exclusive": 72000,
+          "read": true
+        },
+        {
+          "start": 72000,
+          "end_exclusive": 90000,
+          "read": true
+        },
+        {
+          "start": 90000,
+          "end_exclusive": 108000,
+          "read": true
+        },
+        {
+          "start": 108000,
+          "end_exclusive": 126000,
+          "read": true
+        },
+        {
+          "start": 126000,
+          "end_exclusive": 133257,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 29,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-uihoongdxeu.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-uihoongdxeu.md",
+    "working_copy_sha256": "ec459279d74ccdb121d5104da7a83dc941e9667145b0760abfdb4c84619ea8ac",
+    "semantic_note": {
+      "ensinamentos": "Pitch é narrativa ligando conteúdo e oferta; entregáveis são parte tardia. AdaptaEthos/Pathos/Logos em identificação/concordância moral, emoção e argumentos lógicos. Sequência: delimitar público/levantar muro; identificar/concordar; tocar feridas e implicações cotidianas; distinguir dor da causa; nomear inimigo externo; projetar sonho/esperança; apresentar solução; voltar ao presente; apresentar produto/oque/paraquem; showroom rápido; ancoragem/oferta; CTA imperativo; depois três ciclos de conteúdo, objeção e repetição de oferta. Recomenda oferta antes do fim, deixando continuação para quem precisa esclarecer. Mostra improvisos com gestão3P(pessoas/processos/propósito) e baléfuncional, explicitando que os exemplos são inventados. Oferta final da própria live é diagnóstico de comunicação por equipe com eventual proposta de programa.",
+      "aplicacoes_ai_cowork": "Uma narrativa curta pode estabelecer a quem se destina, cena e consequência reais, mudança possível e entrega concreta. Exemplo de gestão aproxima-se do tema dono sobrecarregado mas é imaginado pelo autor: não assumir autobiografia de Mateus nem promessa da Academy. AI COWORK deve preservar direção do dono, colaboradores-chave e agentes, sem prometer empresa autônoma ou ausência de erros/roubo/conflitos. Não criar inimigo acusatório para absolver responsabilidade; descrever mecanismo de dependência/contexto que pode ser demonstrado. Oferta e preço precisam revisão do responsávelHormozi e autorização específica antes de ação externa.",
+      "contradicoes_e_limites": "Declara objetivo de desligar fator crítico pela emoção e pressiona culpa familiar/ruína após recusa; não importar coerção. Comparação monarquia/família é argumento hipotético e não prova causal ou política. Ethos/Pathos/Logos são adaptados para ordem fixa; leitura não conferiuRetórica. Alegações de10milhões,duplicação de conversão,40%, cases/printsCatani e2000comentários são relatos promocionais. Exemplos médicos/fitness inventam causalidade de mente/células/gordura e descartam calorias/nutricionista; o próprio autor avisa estar inventando, portanto não usar como orientação científica. Promessa de certeza absoluta de negócio rodar sem dono é exagero do exemplo. Preço parcelado primeiro/escassez e garantia só podem refletir condições reais. Não confundir retórica convincente com verdade ou evidência de transformação."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 45524,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 45524,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 30,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-v-7kvmzfwum.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-v-7kvmzfwum.md",
+    "working_copy_sha256": "b832320706cfb199a94e59fa204823303ea245a52e4db3e963f6826cca8da28c",
+    "semantic_note": {
+      "ensinamentos": "Critica nicho/persona quando viram limites artificiais que achatam marca e cliente. Não nega existência de segmento: propõe discurso e tribo como unidade, conhecer pessoas reais profundamente e abrir espaço para complexidade. Referências externas, experiências, valores, gostos e repertório pessoal geram diferenciação psicográfica/autoral. Metáfora guarda-roupa: em vez de cueca de outra cor na mesma gaveta, criar outra categoria percebida com motivo próprio. Produto materializa ideal; público compatível compraria representação e produto como acesso. Etapas de movimento: discurso, posicionamento do líder, identidade da tribo, ativação, doutrinação e conversão. ExemploAlanSpadoni usa ecossistema de produtos/serviços à mesma tribo. Ao fim comenta morte/ressurreição doDuolingo como padrão narrativo reconhecível de queda e retorno.",
+      "aplicacoes_ai_cowork": "Não reduzir dono de negócio a persona plana; entrevista deve captar rotina, opiniões, desejos, linguagem e provas. Diferencial de Mateus pode surgir de como conduz operação enxuta e mantém conhecimento/correções com colaboradores e agentes, desde que casos verdadeiros sustentem. Trazer referências de sua prática para explicar conceito novo sem renomear genericamente automação e alegar exclusividade. Discurso não dispensa clareza de produto, curso em preparação, adequação e limites de suporte. Manter distância entre ecossistema ilustrativo de terceiros e ofertas atuais Academy/mentoria individual. NenhumCTA de imersão/evento histórico.",
+      "contradicoes_e_limites": "Afirma nicho/persona não existirem e usa ambos como segmento/tribo no desenvolvimento: crítica é ao enquadramento rígido, não prova de inexistência. Aula2023manda focar um movimento/tema e esta permite música/negócios pelo eixo autoral, tensão resolvida apenas por coerência real de visão e público, sem licença para falar qualquer coisa. Promete movimento em7dias e clientes certos a partir deamanhã; afirma todos comprarão sistematicamente sem discutir entregáveis e produto não ter valor: generalizações sem garantia. Relatos de palco, direitos autorais,Alan/liderançaLatAm e atribuição de1000fãs aSethGodin não foram conferidos. EtimologiaPersona apresentada como grego e universalidade de mito religioso sem fonte validada. Autor chamaDuolingo negócio brasileiro informalmente; não validar origem com esta fala. Diferenciação autoral não torna qualquer história literalmente incopiável, nem elimina concorrência técnica/preço. Agressões a persona/curiosos não substituem pesquisa ou transparência comercial."
+    },
+    "reading_mode": "integral_semantic_native_captions_text_no_audio_no_diarization",
+    "coverage": {
+      "scope": "corpo completo TRANSCRIPT-BEGIN/END; timestamps e metadados omitidos; espaços normalizados",
+      "normalized_characters": 35832,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 35832,
+          "read": true
+        }
+      ],
+      "complete": true
+    }
+  },
+  {
+    "index": 31,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-v6llxpnrk5m.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-v6llxpnrk5m.md",
+    "hash": "eb2d1a868ad2f82ba3e01e4e9db6e6abefafcdbaa4094b54cfdb34af40d95027",
+    "normalized_length": 39413,
+    "status": "leitura-semantica-integral-concluida",
+    "blocos": [
+      {
+        "start": 0,
+        "end": 18000,
+        "semantic_note": "Análise de comunicação de Thiago Finch distingue discordância de valores de reconhecimento técnico. Interpreta outlier como identidade de tribo e lifestyle como tela mental de liberdade/ambição. Três camadas: movimento/porquê atrai, promessa/o quê convence e produto/como monetiza. Analisa trechos reproduzidos do lançamento: crenças, compromisso, jornada do líder e analogias cotidianas antes da revelação do mecanismo. Público/classe social e números são inferências/alegações do analista, não dados verificados."
+      },
+      {
+        "start": 18000,
+        "end": 36000,
+        "semantic_note": "Continua análise dos CPLs como progressão motivo, objetivo e método, sugerindo60/30/10 como regra autoral de comunicação, não proporção validada ou meta AI COWORK. Doutrinação e promessa predominam; consciência depende do público. Relata próprio lançamento pago, CAC e receita sem documentação auditada. Interpreta ClickMax como estratégia de infoproduto com software/recorrência/equity (termo de legenda incerto), hipótese de modelo comercial e não confirmação societária. Vozes alternam análise, gravação e perguntas lidas."
+      },
+      {
+        "start": 36000,
+        "end": 39413,
+        "semantic_note": "Explicita função comercial da análise: repetir tese por exemplos de players para tornar movimento compreensível e vender evento. CTA ingresso para Summit7/8dez e promoção de mentorados/premiação são históricos. Não usar como destino atual ou prova de Mateus. Fim integral do texto alcançado."
+      }
+    ],
+    "semantic_note": "Discurso analisado pela relação ideologia, promessa e mecanismo; lifestyle prova aspiração e crenças preparam conversão. Análise comercial e hipótese do autor sobre terceiro, com trechos reproduzidos e chamada histórica de evento. Não demonstra faturamento nem causalidade.",
+    "working_copy_sha256": "eb2d1a868ad2f82ba3e01e4e9db6e6abefafcdbaa4094b54cfdb34af40d95027",
+    "reading_mode": "Leitura semântica textual sequencial integral do corpo normalizado sem prefixos de timestamps; sem revisão de áudio e sem diarização. Intervalos início inclusivo/fim exclusivo.",
+    "coverage": {
+      "complete": true,
+      "normalized_characters": 39413,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 39413,
+          "read": true
+        }
+      ]
+    }
+  },
+  {
+    "index": 32,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-vybex4-sz2s.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-vybex4-sz2s.md",
+    "hash": "70cd2251b2befb9922e7e4d751ca6428bed8efbb650ab723708cd42478ae79c4",
+    "normalized_length": 99144,
+    "status": "leitura-semantica-integral-concluida",
+    "blocos": [
+      {
+        "start": 0,
+        "end": 18000,
+        "semantic_note": "Podcast com apresentador e Davi, sem diarização acústica. Trajetória de política adolescente, família artística, circo e teatro é relato pessoal do convidado, não de Mateus. Teatro ensina observação, emoção e presença; copy descrita como fala escrita e adaptação da voz do expert. Política fornece causa, adversário, tribo e emoção para lançamentos. Patrocínio interrompe conversa. Explicações sobre atuação/cérebro e histórias de atores não verificadas."
+      },
+      {
+        "start": 18000,
+        "end": 36000,
+        "semantic_note": "Compara aspiração/ostentação com identificação ideológica. Generalizações depreciativas sobre classes e racionalidade são opiniões problemáticas da fala, não caracterizações factuais do público. Dopamina versus ocitocina é simplificação neurocientífica não demonstrada. Golden Circle: produto, promessa e valores/cosmovisão. Erros: impor movimento de fora, impaciência e inconsistência; precisa ser verdade sustentável no líder e repetida ao longo do tempo."
+      },
+      {
+        "start": 36000,
+        "end": 54000,
+        "semantic_note": "Terceiro erro é buscar regra útil sem fundamentos. Contrapõe cliente/aluno com autoritarismo pedagógico, tese do convidado e não regra nossa. Líder exige convicção, coragem, entusiasmo, imaginação e bondade. Descreve ecossistema Ether e missões, marca registrada e ofertas próprias sem comprovação externa. Discute limitações recíprocas entre digital e corporativo, educação/entretenimento como aquisição, rosto do dono e livro como legitimidade."
+      },
+      {
+        "start": 54000,
+        "end": 72000,
+        "semantic_note": "Crises analisadas por pânico moral, urgência e menor deliberação. Conjectura que polêmicas de Pablo Marçal barateiam leads; críticas e acusações são opinião de interlocutores, sem auditoria. Distingue admiração de números e rejeição de meios; defende possibilidade de movimento baseado em virtudes sem mentira. Previsões econômicas, médicas/climáticas e culturais são afirmações não verificadas, não conselho ou fato científico."
+      },
+      {
+        "start": 72000,
+        "end": 90000,
+        "semantic_note": "Mito ocupa mental (origem, jornada e argumentos); rito ocupa comportamento (práticas/símbolos); doutrina ocupa moral (crenças/dialeto/identidade). Pesquisa Apple/religião citada sem referência verificável. Inimigo proposto na interseção indignação do líder e dores da tribo, como sistema/ideologia/crise. Apresentador questiona culpabilização de indústrias e pede autorresponsabilidade, preservar divergência. Generalizações Oriente/Ocidente sem evidência. Criatividade como combinação de inputs e repertório; inventar histórias ao observar é exercício ficcional, não dados pessoais reais."
+      },
+      {
+        "start": 90000,
+        "end": 99144,
+        "semantic_note": "Repertório plural em T, observação do cotidiano e histórias com aprendizagem alimentam comunicação. Reitera60% opinião/valores,30% promessa/tela mental e10% técnica como regra autoral, sem validação universal. Ensino dentro do produto versus atração pública por narrativa é visão comercial. Encerramento promove livro, contato e canal; preços, cronograma e evento históricos. Fim integral alcançado."
+      }
+    ],
+    "semantic_note": "Entrevista abrange trajetória, teatro/copy, filosofia de pertencimento, coerência e repetição, leitura de crises e arquitetura mito/rito/doutrina. Há promoção, acusações opinativas sobre terceiros e neurociência simplificada, sem checagem externa. Conteúdo não autoriza reproduzir vergonha, medo, acusações ou certeza de resultado como fatos.",
+    "working_copy_sha256": "70cd2251b2befb9922e7e4d751ca6428bed8efbb650ab723708cd42478ae79c4",
+    "reading_mode": "Leitura semântica textual sequencial integral do corpo normalizado sem prefixos de timestamps; sem revisão de áudio e sem diarização. Intervalos início inclusivo/fim exclusivo.",
+    "coverage": {
+      "complete": true,
+      "normalized_characters": 99144,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 54000,
+          "read": true
+        },
+        {
+          "start": 54000,
+          "end_exclusive": 72000,
+          "read": true
+        },
+        {
+          "start": 72000,
+          "end_exclusive": 90000,
+          "read": true
+        },
+        {
+          "start": 90000,
+          "end_exclusive": 99144,
+          "read": true
+        }
+      ]
+    }
+  },
+  {
+    "index": 33,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-w6rxi2nltvk.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-w6rxi2nltvk.md",
+    "hash": "83249d2c538864b540942b56a23f2e3605b02df7d8dd0e54ce4a6f35ddc27131",
+    "normalized_length": 50361,
+    "status": "leitura-semantica-integral-concluida",
+    "blocos": [
+      {
+        "start": 0,
+        "end": 18000,
+        "semantic_note": "Live promove plataforma/revista Ether e autoralidade como diferenciação diante de cópias e IA. Define autoralidade como marca pessoal impressa em obras, personalidade/biografia/valores/repertório coerentes. Distingue autenticidade (percepção externa) e autoria (contribuição do criador). Alegação de ausência de concorrência é retórica; exemplos artísticos e etimologias são interpretações sem checagem."
+      },
+      {
+        "start": 18000,
+        "end": 36000,
+        "semantic_note": "Aprofunda distinção autenticidade, originalidade e autoralidade, reconhece autoria pode ser ruim e não totalmente inédita. Três pilares: repertório, visão de mundo e identidade de expressão visual/verbal/comportamental. Framework T combina amplitude em3a5 assuntos e profundidade num núcleo ligado ao negócio. Combinar direito/cinema ou psicologia/arte são exemplos hipotéticos, não cases. IA como biblioteca sem lente pessoal ilustra tese de diferenciação."
+      },
+      {
+        "start": 36000,
+        "end": 50361,
+        "semantic_note": "Visão de mundo: causador (notícia ou repertório), eixo (convicções/valores) e tese. Exemplo médico/urbanismo é exercício hipotético, sem validar afirmação clínica. Listar opiniões contra senso comum, simplificar e buscar eixo coerente; traduzir narrativa em visual, verbal e comportamento. Repertório e convicções se desenvolvem continuamente. Promove assinatura, exercícios na revista e próxima live; não houve leitura da revista inteira nesta fonte. Fim integral alcançado."
+      }
+    ],
+    "semantic_note": "Autoralidade resulta de repertório amplo/profundo articulado por visão de mundo e expressão própria coerente. Extrair convicções e cruzar áreas permite formular tese, em vez de copiar aparência. É exposição metodológica com publicidade de revista; não prova universal de sucesso nem verificação das pesquisas citadas.",
+    "working_copy_sha256": "83249d2c538864b540942b56a23f2e3605b02df7d8dd0e54ce4a6f35ddc27131",
+    "reading_mode": "Leitura semântica textual sequencial integral do corpo normalizado sem prefixos de timestamps; sem revisão de áudio e sem diarização. Intervalos início inclusivo/fim exclusivo.",
+    "coverage": {
+      "complete": true,
+      "normalized_characters": 50361,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 50361,
+          "read": true
+        }
+      ]
+    }
+  },
+  {
+    "index": 34,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-w9zculwtvsm.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-w9zculwtvsm.md",
+    "hash": "280ce7dce08eb20d70a332f4adc5117f228ae3f36b125afea9a24b3578fd671d",
+    "normalized_length": 89470,
+    "status": "leitura-semantica-integral-concluida",
+    "blocos": [
+      {
+        "start": 0,
+        "end": 18000,
+        "semantic_note": "AdsCast, apresentadores Fernando/Rafael e convidado Davi, sem diarização. Trajetória política/teatro/copy e descoberta do framework no espelho são relatos próprios. Pirâmide utilidade, aspiração, identidade e ideologia; causa/líder/inimigo/comunidade com mito/rito/doutrina. Publicidade de advogado interrompe abertura. Alegações de pioneirismo, resultados e liderança são promocionais não verificadas."
+      },
+      {
+        "start": 18000,
+        "end": 36000,
+        "semantic_note": "Pertencimento expresso como eu sou, rosto humano reforça marca. Prazo de implementação depende de contexto e experiência, não binário. Causa/luta/legado antecede discurso e sete pilares; exemplo arroz sustentável é hipótese criativa, não case. Stories articulam origem, jornada, argumentos, rituais, culto e símbolos com repetição consistente. Indicações de livros e divulgação do livro próprio são recomendações da fala, sem consulta às obras nesta leitura."
+      },
+      {
+        "start": 36000,
+        "end": 54000,
+        "semantic_note": "Produto como ferramenta para causa; uma comunidade com níveis recorrentes de acesso fundamenta community-led growth. Apple/Nike educacionais são exemplos hipotéticos, Amazon analogia. Descreve planos de SaaS/holding e exit, não fatos atuais confirmados. Defende autoria brasileira e adaptação cultural de modelos, com generalizações nacionais. Reconhece uso nocivo de movimentos e explica intencionalidade/métricas/debriefing como diferença da aplicação deliberada."
+      },
+      {
+        "start": 54000,
+        "end": 72000,
+        "semantic_note": "IA pode auxiliar perguntas de autoconhecimento e execução a partir de estrutura extraída; não substituir olhar próprio. Lançamento ideológico anunciado em10semanas e cases com números sem auditoria; foco no discurso versus ajustes de funil. Afirmações de primazia total do tom sobre argumento não são ciência validada aqui. Oferta histórica de comunidade/implementação/consultoria e recorrência, combinação evento/perpétuo/lançamento. Segue biografia, Floripa, idade, amizades e desenvolvimento da personalidade; psicologia simplificada não diagnóstico."
+      },
+      {
+        "start": 72000,
+        "end": 89470,
+        "semantic_note": "Reflexão sobre amadurecimento e jornada do herói, com opiniões estigmatizantes sobre juventude/depressão que não são fatos clínicos. Pulseira e histórias indígenas sobre aceitar fatos, felicidade e chuva ilustram valores; relatos próprios/de terceiros, sem generalizar todos os povos. Metáfora de conselho interno para pensamentos/emoções e busca de self é reflexão filosófica. Encerramento divulga redes e patrocinadores advogado/CopBase, não ferramenta testada. Fim integral alcançado."
+      }
+    ],
+    "semantic_note": "Entrevista liga trajetória do autor a causa/luta/legado, sete pilares, Stories e comunidade recorrente. Produto serve causa e comunicação orienta conversão; IA auxilia extração/execução. Oferta, casos e psicologia espiritual são relatos/teses sem validação externa; separar da realidade de Mateus e da estratégia atual.",
+    "working_copy_sha256": "280ce7dce08eb20d70a332f4adc5117f228ae3f36b125afea9a24b3578fd671d",
+    "reading_mode": "Leitura semântica textual sequencial integral do corpo normalizado sem prefixos de timestamps; sem revisão de áudio e sem diarização. Intervalos início inclusivo/fim exclusivo.",
+    "coverage": {
+      "complete": true,
+      "normalized_characters": 89470,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 54000,
+          "read": true
+        },
+        {
+          "start": 54000,
+          "end_exclusive": 72000,
+          "read": true
+        },
+        {
+          "start": 72000,
+          "end_exclusive": 89470,
+          "read": true
+        }
+      ]
+    }
+  },
+  {
+    "index": 35,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-we8sigbi2fa.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-we8sigbi2fa.md",
+    "hash": "2164ec72c35122da7c20519814eacbcce599a798845be9e0d5ae2036fcdf0287",
+    "normalized_length": 44561,
+    "status": "leitura-semantica-integral-concluida",
+    "blocos": [
+      {
+        "start": 0,
+        "end": 18000,
+        "semantic_note": "Live apresenta pirâmide empresa/especialista, marca, tribo e movimento como explicação de diferenciação/autoridade/conversão. Funil é ponte, comunicação fornece motivo para atravessar. Níveis: utilitário, emocional, identitário e ideológico (pertencer à causa). Advertências sobre dependência da audiência e friendzone são modelos retóricos do autor. Dopamina/neocórtex e decisão simplificados, sem validação clínica ou experimental."
+      },
+      {
+        "start": 18000,
+        "end": 36000,
+        "semantic_note": "Exemplos Motorola/Samsung/Xiaomi/Apple, motos e tênis ilustram classificação, não estudo comparativo de mercado. Alega decisão ideológica precede emoção e razão; universalidade não demonstrada. Cita artigo BusinessInsider/BBC/Oxford sobre imagens Apple/religião como prova do método, extrapolação não verificada. Pertencimento e mimetismo sustentam tese; pode iniciar comunicação ideológica sem passar etapas. Não confundir analogia com comprovação de causalidade."
+      },
+      {
+        "start": 36000,
+        "end": 44561,
+        "semantic_note": "Causa/luta/legado forma discurso, do qual extrai ideal, líder, inimigo, comunidade e mito/rito/doutrina. Exercício autorrelatado0a10: vender sem detalhar entrega, top of mind, CTA, retenção e recompra, média em faixas0-3/3-5/5-8/8-10; primeira pergunta reformulada de modo potencialmente inverso, instrumento sem validação. Fecha com aplicação/análise comercial, Academy5mil/ano e Eternity20mil históricos. Fim integral alcançado."
+      }
+    ],
+    "semantic_note": "Quatro níveis de motivo de compra orientam reposicionamento em torno de causa, sem dispensar utilidade do produto. Aula usa analogias de marcas e pesquisa alegada e termina em autodiagnóstico comercial. Não tratar pontuação como instrumento científico nem preços/ofertas como atuais ou pertencentes a Mateus.",
+    "working_copy_sha256": "2164ec72c35122da7c20519814eacbcce599a798845be9e0d5ae2036fcdf0287",
+    "reading_mode": "Leitura semântica textual sequencial integral do corpo normalizado sem prefixos de timestamps; sem revisão de áudio e sem diarização. Intervalos início inclusivo/fim exclusivo.",
+    "coverage": {
+      "complete": true,
+      "normalized_characters": 44561,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 44561,
+          "read": true
+        }
+      ]
+    }
+  },
+  {
+    "index": 36,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-xabbczglecw.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-xabbczglecw.md",
+    "hash": "65f1dbf82c3283956a3d537f63b3db35ed9c7a4eb7e5d7826646d5de8f6da1dd",
+    "normalized_length": 80376,
+    "status": "leitura-semantica-integral-concluida",
+    "blocos": [
+      {
+        "start": 0,
+        "end": 18000,
+        "semantic_note": "Entrevista com Fermento; abertura tem montagem e pedido de inscrição com métrica do canal. Digital definido como canal de aquisição, não botão de riqueza. Comparação TV/digital ressalta segmentação e rastreamento, com custos ilustrativos não verificados. Linha do tempo lançamentos, perpétuo, high ticket e comunidade é modelo narrativo do autor, não cronologia completa. Adverte sobre custo de gestão/entrega e caixa versus faturamento parcelado."
+      },
+      {
+        "start": 18000,
+        "end": 36000,
+        "semantic_note": "Aquário versus oceano ilustra audiência própria/comunidade e menor aquisição; recomenda combinar estratégias comerciais. Exemplos Cimed/Apple e pirâmide utilitário/emocional/identitário/ideológico; méritos tecnológicos e pesquisa Apple/religião são alegações não verificadas. Contrapõe feirante, professor e líder: rede social para entreter, concordar, discordar e pertencer, com ensino ocasional. Sequência audiência, comunidade, lista e venda."
+      },
+      {
+        "start": 36000,
+        "end": 54000,
+        "semantic_note": "Defende conteúdo de desejo/doutrinação: consciência de problema, quebra de paradigma e crença central repetida em muitos ângulos. Causa/luta/legado na interseção define discurso; exemplo psicólogo/ansiedade é hipotético e não orientação clínica. Líder/discurso/ideal/inimigo e territórios mental/comportamental/moral articulam comunidade. Anuncia Summit e promessa de triplicar faturamento90dias, promocional e sem garantia validada."
+      },
+      {
+        "start": 54000,
+        "end": 72000,
+        "semantic_note": "Pitch de evento com cupom/escassez e convidados, afirmações de Nobel/autismo sem verificação. Exemplo sushi tradicional que vira restaurante genérico critica agradar todos. Defende ser útil aos compatíveis e arrogância positiva; aluno sem direito a opinião é posição autoritária da fala, não orientação nossa. Paradoxo de bons temerem reputação e ruins aparecerem. Começa rejeição de persona fictícia e nicho imposto."
+      },
+      {
+        "start": 72000,
+        "end": 80376,
+        "semantic_note": "Conclui você como persona/nicho e posicionamento como congruência verbal, não verbal, paraverbal e simbólica; escolher aspectos reais a mostrar. Tese de impossível não atrair cliente ideal é exagero sem prova. Não confundir ruído com diagnóstico mental, apesar de linguagem estigmatizante do autor. Encerramento promove evento/cupom, podcasts e networking com promessa comercial. Fim integral alcançado."
+      }
+    ],
+    "semantic_note": "Digital como aquisição e comunidade como retenção/conversão sustentam tese da quarta onda. Discurso único, causa/luta/legado e congruência pessoal substituem fórmulas genéricas no modelo do convidado. Distinguir ensino de persuasão, afirmações científicas não verificadas e oferta histórica Summit; promessas/números não se aplicam a AI COWORK.",
+    "working_copy_sha256": "65f1dbf82c3283956a3d537f63b3db35ed9c7a4eb7e5d7826646d5de8f6da1dd",
+    "reading_mode": "Leitura semântica textual sequencial integral do corpo normalizado sem prefixos de timestamps; sem revisão de áudio e sem diarização. Intervalos início inclusivo/fim exclusivo.",
+    "coverage": {
+      "complete": true,
+      "normalized_characters": 80376,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 54000,
+          "read": true
+        },
+        {
+          "start": 54000,
+          "end_exclusive": 72000,
+          "read": true
+        },
+        {
+          "start": 72000,
+          "end_exclusive": 80376,
+          "read": true
+        }
+      ]
+    }
+  },
+  {
+    "index": 37,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-y2bqsvmej80.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-y2bqsvmej80.md",
+    "hash": "c167070b4ec835c7246ff4053b524cef0bf4bdd94e7f74d71cea70a2fb6927af",
+    "normalized_length": 129782,
+    "status": "leitura-semantica-integral-concluida",
+    "blocos": [
+      {
+        "start": 0,
+        "end": 18000,
+        "semantic_note": "Podcast ao vivo Papito/CamboriúPlay, apresentador Pedro e Davi. Vídeo eleição descrito como gancho de atenção. Quatro pilares ideal, líder corajoso, inimigo e comunidade são aplicados à eleição2022, com interpretações partidárias e arquétipos não verificadas. Diferente de fontes posteriores, aqui defende posicionamento arquetípico e imagem deliberada; preservar evolução/divergência, não harmonizar artificialmente. Defende fim do marketing político, opinião normativa."
+      },
+      {
+        "start": 18000,
+        "end": 36000,
+        "semantic_note": "Continua leitura eleitoral e narrativa como persuasão. Mente programável, energia e hipnose são analogias/extrapolações sem validação científica. Exemplo restaurante fictício TripAdvisor é relato sem fonte conferida. Atenção/reação/reset e loops guiam retenção. Analisa arquétipos próprios e de terceiros; cita Primal Branding e Durkheim como influências. Não leu essas obras aqui nem confirma segredos/consultorias alegados."
+      },
+      {
+        "start": 36000,
+        "end": 54000,
+        "semantic_note": "Distingue política por alianças/poder além da venda digital e reconhece método pode servir seitas/nazismo, dependente de princípios. Intervalo leva demonstração de antecipação narrativa. Exemplos improvisados de emagrecer15-20kg, enzimas, energéticos, compostos secretos e barba são cópias fictícias/sensacionalistas, explicitamente não evidência médica nem composição real. Dor/problema/mecanismo/solução e promessa/história/prova/pitch são estruturas ensinadas. Debate limites de promessa e produto entregar, dropshipping e alegações falsas."
+      },
+      {
+        "start": 54000,
+        "end": 72000,
+        "semantic_note": "Discute esfera digital e permanência do marketing, efeito manada/FOMO e dança de Derek Sivers. Briefing do ideal por crenças, líder, inimigo e comunidade; prefeito usado como exemplo hipotético, não acusação. Apresentador compara experiência própria iPhone/Samsung; convidado interpreta Apple como causa e signos comunitários. Ostentação depende do público e oferta; generalizações de classe são visão do interlocutor. Valor simbólico/experiência não comprova superioridade técnica."
+      },
+      {
+        "start": 72000,
+        "end": 90000,
+        "semantic_note": "Autoridade percebida e declarada via símbolos, terno/armadura, carro/cavalo e relógio/medalhão são interpretações simbólicas, não causalidades demonstradas. Host deve construir público próprio e causa para não depender do convidado; fala sobre Flow/Monark e reputação é leitura opinativa. Jornada do líder e herói estrutura histórias reais, selecionando o que é relevante sem fabricar. Perguntas ao vivo retornam a eleições e uso ético; afirmações políticas/contextuais históricas sem checagem."
+      },
+      {
+        "start": 90000,
+        "end": 108000,
+        "semantic_note": "Responde audiência sobre idade e ritmo; declara público avançado e clientes de100/200mil/mês buscando escala, sem comprovar resultados. Críticas à escola/faculdade e autobiografia são teses e experiências de Davi/Pedro, não recomendação universal. Método em versões2/3 e avanço antes de ensinar; risco de copiar sem criar. Mensagem maior que mensageiro deve permitir operação/marca independente, analogia com Jesus/apóstolos. Não validar pretensões bilionárias ou liderança de mercado como fatos."
+      },
+      {
+        "start": 108000,
+        "end": 126000,
+        "semantic_note": "Modelo híbrido: físico/networking/experiência e digital/escala, diversificação de tráfego. Evento/plataforma em parceria são anúncios históricos. Caixinha de perguntas como conversa multidimensional, contexto e utilidade para motivar perguntas. Debate autenticidade versus arquétipo: realçar parte verdadeira em vez de fingir vida. Sombras de arquétipos, ego e sedução são modelos simbólicos, não diagnóstico psicológico ou consentimento. Relato íntimo e livro/recomendações pertencem aos interlocutores."
+      },
+      {
+        "start": 126000,
+        "end": 129782,
+        "semantic_note": "Encerramento com pitch satírico político, CTA de redes e aulas próprias. Evento20outubroSãoPauloR$497 e futuro encontroR$35mil são históricos/alegados, sem ligação com preço AI COWORK. Elogios e promessa de transformação são promoção; brincadeiras finais não propostas reais. Fim integral alcançado."
+      }
+    ],
+    "semantic_note": "Fonte histórica mistura análise política2022, arquitetura do movimento, arquétipos e demonstrações ficcionais de copy. Recomenda causa, líder, inimigo/comunidade, repetição e retenção, explorando relação identidade/pertencimento. Preservar divergência de fontes posteriores sobre arquétipos, maturidade do método e público. Compostos, promessas médicas e histórias improvisadas são exemplos inventados na conversa; nunca prova ou ensinamento científico.",
+    "working_copy_sha256": "c167070b4ec835c7246ff4053b524cef0bf4bdd94e7f74d71cea70a2fb6927af",
+    "reading_mode": "Leitura semântica textual sequencial integral do corpo normalizado sem prefixos de timestamps; sem revisão de áudio e sem diarização. Intervalos início inclusivo/fim exclusivo.",
+    "coverage": {
+      "complete": true,
+      "normalized_characters": 129782,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 54000,
+          "read": true
+        },
+        {
+          "start": 54000,
+          "end_exclusive": 72000,
+          "read": true
+        },
+        {
+          "start": 72000,
+          "end_exclusive": 90000,
+          "read": true
+        },
+        {
+          "start": 90000,
+          "end_exclusive": 108000,
+          "read": true
+        },
+        {
+          "start": 108000,
+          "end_exclusive": 126000,
+          "read": true
+        },
+        {
+          "start": 126000,
+          "end_exclusive": 129782,
+          "read": true
+        }
+      ]
+    }
+  },
+  {
+    "index": 38,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-y6lnfwff84g.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-y6lnfwff84g.md",
+    "hash": "3f85c45310b23db9ce838fa0d057b7615e4b31c1619e38b8f4e5a9d8ce9dc70e",
+    "normalized_length": 58172,
+    "status": "leitura-semantica-integral-concluida",
+    "blocos": [
+      {
+        "start": 0,
+        "end": 18000,
+        "semantic_note": "Live inclui preparação técnica de luz/áudio e moderação de comentário. Critica receitas algorítmicas de volume/horário/apagar Stories; funções propostas: feed como coluna/mural, Stories como crônicas vividas, Reels cenas rápidas, live ao vivo e Direct diálogo. Etimologias e Nárnia usados como interpretação narrativa, não documentação de plataforma. Storydoing começa unindo lifestyle, conteúdo e opinião."
+      },
+      {
+        "start": 18000,
+        "end": 36000,
+        "semantic_note": "Produto é meio para transformação, não fim da história. Lifestyle é cenário que demonstra vida/promessa, opinião é moral e conteúdo é ferramenta para compreender/viver; documentar vida em vez de inventar. Exemplos de elegância, vendas e saúde feminina são explicações/repostas sem exame clínico ou comprovação de case. Mapear valores, pontos de desejo e conexão; agir intencionalmente importa mais que regra de post diário."
+      },
+      {
+        "start": 36000,
+        "end": 54000,
+        "semantic_note": "Estrutura fora de campanha: atração3a5Stories por polêmica/crença/contraintuição/recompensa/curiosidade/identificação; interação/ritual, consciência3a5, nova interação e aquecimento por respostas reais para desejo/objeções. CTA no meio, continuar conversa depois. Prática+mantra traduz valor. Relato de viagem e análise de crise Thales/G4 é exemplo opinativo histórico, não apuração do caso. Diálogo acima de monólogo, personalidade/dimensão comportamental além de técnica. Campanha é anunciada, mas não recebe detalhamento separado no texto."
+      },
+      {
+        "start": 54000,
+        "end": 58172,
+        "semantic_note": "Recapitula documentar liderança/vida e conversar; três vezes por semana recomendado, sem demonstrar garantia de engajamento. Encerramento comercial distingue curso de oratória e Academy5mil/ano, cita objetivos100mil/1milhão como promessas/autorrelatos históricos. Esses preços/resultados não pertencem a Mateus. Fim integral alcançado."
+      }
+    ],
+    "semantic_note": "Stories como storydoing combina cena real, visão/moral e conteúdo/ferramenta. Ciclo atração-consciência-aquecimento com interação, rituais e CTA intermediário evita vitrine e previsibilidade do pitch final. Modelo autoral e exemplos da fonte, não regra algorítmica oficial nem garantia; documentação precisa ser verdadeira.",
+    "working_copy_sha256": "3f85c45310b23db9ce838fa0d057b7615e4b31c1619e38b8f4e5a9d8ce9dc70e",
+    "reading_mode": "Leitura semântica textual sequencial integral do corpo normalizado sem prefixos de timestamps; sem revisão de áudio e sem diarização. Intervalos início inclusivo/fim exclusivo.",
+    "coverage": {
+      "complete": true,
+      "normalized_characters": 58172,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 54000,
+          "read": true
+        },
+        {
+          "start": 54000,
+          "end_exclusive": 58172,
+          "read": true
+        }
+      ]
+    }
+  },
+  {
+    "index": 39,
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-yywfjmmfu8w.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-yywfjmmfu8w.md",
+    "hash": "33e887dd44499f65a4b56d722b0e0f3e17bf811234600e1ebbb1ef3c00fef894",
+    "normalized_length": 42103,
+    "status": "leitura-semantica-integral-concluida",
+    "blocos": [
+      {
+        "start": 0,
+        "end": 18000,
+        "semantic_note": "React de Roberto Brandini/Dieta da Selva com vídeos reproduzidos, comentários e análise do apresentador, não voz única. Autorrelato de aluno e métricas mostradas/ditas21milhõesviews,27milseguidores etc não auditadas. Analisa crenças/polêmica, rituais e identidade masculina como atração para comunidade barata. Recomendações de sol sem proteção/óleo, água com sal, gordura/hormônios são falas do vídeo não verificadas e não conselho de saúde. Visibilidade não demonstra veracidade nem eficácia clínica."
+      },
+      {
+        "start": 18000,
+        "end": 36000,
+        "semantic_note": "Repetição de rituais/frases gera memória, enquanto crenças/opiniões geram atenção na tese. Apresentador explicitamente recusa julgar verdade médica, valorizando desempenho comercial; essa separação limita confiabilidade do material para saúde. Propõe consciência faltante por fundamentos/evidência e explicação de porquês, distinguindo atração/consciência/aquecimento (ACA comparado AIDA). Analisa página fraca/incoerente com natureza/selva e contrapõe Rafael Gratta como exemplo. Métricas e causalidade atribuída não provadas; comentários incluem vozes divergentes."
+      },
+      {
+        "start": 36000,
+        "end": 42103,
+        "semantic_note": "Página deve apresentar produto/promessa e VSL, conteúdo gratuito explica porquê, produto ensina como. Sugestões de copy emagrecimento/sol/carne/jejum são improvisos comerciais sem validação médica. Formato deve ser testado por pessoa, Reels sugerido sem regra universal. Previsões políticas/opiniões2026 não fatos futuros confirmados. Pergunta sobre excesso de consciência respondida pela distinção porquê/como; encerra promovendo conteúdo diário. Fim integral alcançado."
+      }
+    ],
+    "semantic_note": "Estudo de comunicação e métricas alegadas de Dieta da Selva, sem avaliação científica da dieta. Tese: opinião/ritual atrai e marca memória, mas precisa consciência/provas/porquê e página coerente para converter. Não tratar popularidade como verdade, não importar conselhos médicos, números ou promessa de resultado como evidência de Mateus.",
+    "working_copy_sha256": "33e887dd44499f65a4b56d722b0e0f3e17bf811234600e1ebbb1ef3c00fef894",
+    "reading_mode": "Leitura semântica textual sequencial integral do corpo normalizado sem prefixos de timestamps; sem revisão de áudio e sem diarização. Intervalos início inclusivo/fim exclusivo.",
+    "coverage": {
+      "complete": true,
+      "normalized_characters": 42103,
+      "blocks": [
+        {
+          "start": 0,
+          "end_exclusive": 18000,
+          "read": true
+        },
+        {
+          "start": 18000,
+          "end_exclusive": 36000,
+          "read": true
+        },
+        {
+          "start": 36000,
+          "end_exclusive": 42103,
+          "read": true
+        }
+      ]
+    }
+  },
+  {
+    "source": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-zl4hgfebp0y.md",
+    "working_copy": "~/OpenBot/Shared/ai-cowork/2026-10-22/conteudo-gary/estudo-local/davi-ribas/tratados/transcricoes/yt-zl4hgfebp0y.md",
+    "hash": "d4c349320c90ef181072879a0e65e2769e046a0ff721f99046782d6966d34f66",
+    "reading_mode": "Leitura semântica textual sequencial do corpo TRANSCRIPT-BEGIN/END, retirados somente prefixos de timestamp. Sem revisão de áudio; sem diarização. Intervalos de caracteres no corpo normalizado, início inclusivo/fim exclusivo.",
+    "normalized_length": 509120,
+    "blocos": [
+      {
+        "block": 1,
+        "start": 0,
+        "end": 18000,
+        "semantic_note": "Abertura com manifesto de legado e visão de Brasil, montagem repetida de depoimentos promocionais sobre clareza, autenticidade, entrega e valor da mentoria de Davi. Vozes não diarizadas. Longa espera musical com letras e falas incidentais; não é ensinamento contínuo nem evidência independente de resultados."
+      },
+      {
+        "block": 2,
+        "start": 18000,
+        "end": 36000,
+        "semantic_note": "Fim da espera musical e manifesto. Anfitrião inicia evento presencial, estabelece compromissos e tom confrontador; a fala se refere nominalmente a Davi, mas arquivo não diarizado. Critica cópia de nicho, concorrente e persona; propõe identidade e visão de mundo como diferenciação. Define ideologia como imagem ideal da própria vida e da comunidade, com pertencimento como tese de compra. Alegações de faturamento, autoria, neurociência e comparação tecnológica não verificadas."
+      },
+      {
+        "block": 3,
+        "start": 36000,
+        "end": 54000,
+        "semantic_note": "Contrapõe especialista focado em produto/preço a idealista que lidera valores e movimento. Arquitetura: idealista, movimento, ecossistema comunitário, funis de doutrinação/conversão. Quatro níveis: utilitário, emocional, identitário e ideológico; exercício autorrelatado de conversão, referência, recompra, incomparabilidade e alinhamento pessoal, sem validade diagnóstica demonstrada. Movimento definido por líder, discurso e tribo unidos por ideal. Narrativa de quatro ondas do digital culmina em movimentos a partir de 2025; previsão retórica da fonte, não fato validado. Introduz próximo palestrante."
+      },
+      {
+        "block": 4,
+        "start": 54000,
+        "end": 72000,
+        "semantic_note": "Palestrante apresentado como André Diamant inicia Sexy Canvas. Questiona pesquisas declarativas com exemplos hipotéticos de pet shop e casamento: desejos privados diferem de respostas socialmente aprovadas. Encoraja perguntas, autoria e exposição pessoal. Generalizações culturais, religiosas e biológicas com humor sexual e linguagem ofensiva são visão do palestrante, não validação científica; exemplos de foguetes e estatísticas sem verificação."
+      },
+      {
+        "block": 5,
+        "start": 72000,
+        "end": 90000,
+        "semantic_note": "Continua crítica à submissão e tentativa/erro, ilustrando previdência, carvão e artesanato. Propõe eletrificação por pecados capitais e emoções da criança interior, apresenta trajetória pessoal e liberdade como objetivo. Corte promocional de bastidores anuncia podcasts e palestras. Alegações de faturamento/cases, inevitabilidade de substituição por IA e explicações religiosas são retóricas da fonte, não transferíveis a Mateus."
+      },
+      {
+        "block": 6,
+        "start": 90000,
+        "end": 108000,
+        "semantic_note": "Exposição da origem alegada do Sexy Canvas por Freud, id/ego/superego e busca de fórmula de sucesso. Reconhece especulação sexual sobre logotipos, sem confirmação das marcas, e corrige teoria inicial ao observar McDonalds. Sete pecados usados como heurística de desejo: gula, preguiça, avareza, vaidade etc. Neurologia e causalidade comercial simplificadas. Exemplos/propagandas e humor explícito não equivalem a evidência."
+      },
+      {
+        "block": 7,
+        "start": 108000,
+        "end": 126000,
+        "semantic_note": "Corte para entrevista com Guimy Dornelas: entretenimento, comunidade Clube Imparável e patrocínio. Objetivos comuns, rituais, regras e exclusão por descumprimento sustentam ambiente; posicionamento deve considerar limites contratuais e coerência de patrocinadores. Sugere gravar sem postar pensando em pessoa concreta para vencer bloqueio. Opiniões políticas e defesa de pessoas são dos entrevistados. Retorno ao palco conclui Sexy Canvas com manifesto promocional e chamada à expressão; anfitrião introduz modelos de negócio."
+      },
+      {
+        "block": 8,
+        "start": 126000,
+        "end": 144000,
+        "semantic_note": "Anfitrião defende braço educacional como aquisição e expansão de marcas físicas, usando Companhia do Sono e analogias Nike/Apple/Harley. Apresenta patrocinador Voomp/Cogna e convidado Donato. Corte para entrevista André Diamant: autenticidade, coragem e análise multidimensional de desejo por 14 itens; Davi usado como exemplo de diversão, segurança, curiosidade, pertencimento e estética. É avaliação e promoção recíproca, não prova independente."
+      },
+      {
+        "block": 9,
+        "start": 144000,
+        "end": 162000,
+        "semantic_note": "Entrevista André termina: autoconhecimento, dinheiro como meio de liberdade, programa Self1/2/3 e promoção do curso. Relato de internações é alegação preocupante do palestrante, sem prontuários ou verificação, jamais modelo terapêutico. Retorno a Donato: valor empresarial exige ativos (produto, marca, canal), caixa/margem e crescimento. Primeiras estratégias: conhecer cliente específico por conversa, pesquisa, entrevista, feedback e concorrência; criar produto único por MVP, posicionamento e qualidade igual à promessa. Difere da rejeição anterior a persona/concorrentes, preservar pluralidade."
+      },
+      {
+        "block": 10,
+        "start": 162000,
+        "end": 180000,
+        "semantic_note": "Donato conclui qualidade como promessa cumprida, excelência no serviço, esteira e LTV. Estratégias restantes: narrativa (Coca-Cola e fórmula atribuída a Blair Warren), aquisição multicanal por audiência, tráfego, vendas, comunidade/eventos orientados por dados; disciplina com visão, plano, foco, parceria, rotina e cultura. Segue promoção Voomp, certificação e pós-graduação. História pessoal de intercâmbio ilustra persistência e sorte construída; não de Mateus. Alegações MEC e ofertas históricas requerem confirmação própria."
+      },
+      {
+        "block": 11,
+        "start": 180000,
+        "end": 198000,
+        "semantic_note": "Encerramento comercial Voomp; anfitrião anuncia tarde prática e oferece consultoria própria de R$250mil, duas vagas alegadas. Reforça uma ideia repetida mil vezes. Propaganda PagCorp sobre despesas/cartões. Entrevista Donato promove plataforma e selo, define especialista por conhecimento, comunicação e disponibilidade, com autenticidade. Defende posicionamento claro sem necessidade de grosseria; trajetória corporativa própria e conteúdo consistente como início de audiência. Promessas de sucesso são opiniões, sem garantia."
+      },
+      {
+        "block": 12,
+        "start": 198000,
+        "end": 216000,
+        "semantic_note": "Entrevista final reafirma conexão além da informação e primeiro tijolo diário. Intervalo vira extensa repetição de depoimentos/manifesto promocionais: concorrência irrelevante, clareza de identidade e aplicação. Não há novo método ou comprovação independente; manter contagem de leitura de todo material, sem contar repetições como novas evidências."
+      },
+      {
+        "block": 13,
+        "start": 216000,
+        "end": 234000,
+        "semantic_note": "Continuação integral do loop de manifesto/depoimentos, depois apresentação musical Clube do Groove com letras e falas de intervalo. Distinção: conteúdo artístico e promoção repetida, sem aula técnica nova; legenda automática fragmentada."
+      },
+      {
+        "block": 14,
+        "start": 234000,
+        "end": 252000,
+        "semantic_note": "Fim da música e loop; volta ao palco, anfitrião caracteriza público como outsiders. Corte para breve entrevista fitness sobre saúde equilibrada e viralização, identidade não confirmada. Depoimento de aluna sobre crescimento e clareza de discurso, alegação autorrelatada. Inicia teoria de interseção de porquê/problema/propósito ou causa/luta/legado. Visão de mundo, frustração enfrentada e futuro prometido devem convergir numa comunicação clara; exemplos estéticos e de metodologia são exemplos da fonte."
+      },
+      {
+        "block": 15,
+        "start": 252000,
+        "end": 270000,
+        "semantic_note": "Exercício: por que negócio existe, frustração principal e futuro prometido; reunir em acredito X para eliminar Y e alcançar Z. Conteúdo deriva de muitos ângulos para mesma conclusão, chamado doutrinação; repetição consistente de tese orienta hooks. Afirmações de metade do tempo/dobro do resultado e dinheiro fácil são promoção não demonstrada. Fala confrontadora defende serviço acima de aceitação e autoridade sobre audiência; tese de que aluno não tem opinião não deve ser tratada como regra nossa nem autorização para ignorar feedback."
+      },
+      {
+        "block": 16,
+        "start": 270000,
+        "end": 288000,
+        "semantic_note": "Posicionamento descrito como coerência entre valores/visão, filosofia/lifestyle, sonhos/frustrações da comunidade e mecanismo/produto. Exercício lista três valores, vida que encarna promessa, sonho/frustração e caminho. Ações: opinar, mostrar vida/prova concreta de uso e limites vencidos, apresentar caminho. Rede social deve gerar comunidade além de vitrine. Introdução de convidado sobre nove personalidades, com estatísticas de implementação autorais não demonstradas."
+      },
+      {
+        "block": 17,
+        "start": 288000,
+        "end": 306000,
+        "semantic_note": "Palestra de Rafa interpreta personalidade como padrão defensivo e espiritual, distingue alma e persona. Propõe método de leitura, condução e fechamento personalizado; afirma leitura em dez minutos sem demonstrar validação. Corte entrevista Iuri sobre eixo pessoal e saberes ancestrais, atribuições a Gary/Dan Koe são fala do convidado sem verificação. Retorno: dor/desejo/oferta/venda, padrão familiar e sabotagem por pertencimento. Narrativas espirituais e origem milenar da tipologia devem ser rotuladas crenças, não psicologia comprovada."
+      },
+      {
+        "block": 18,
+        "start": 306000,
+        "end": 324000,
+        "semantic_note": "Rafa exemplifica tipo três competitivo, linguagem centrada no eu e desejo de resultado rápido; leitura por linguagem/perguntas, condução e conversão intencional. Promove teste próprio e exercício da casa como metáfora de padrão aprendido. História pessoal de carreira, família e pandemia conduz à primazia de alma/serviço sobre ego/dinheiro. Interpreta olhos, dor e ansiedade espiritualmente, sem fundamento clínico estabelecido no texto. Não exportar como diagnóstico nem recomendação de saúde."
+      },
+      {
+        "block": 19,
+        "start": 324000,
+        "end": 342000,
+        "semantic_note": "Dinâmica guiada de respiração e visualização da infância, criança interior e futuro como líder; experiência afetiva, sem validação terapêutica. Corte entrevista Thiago visagista e Gabriel sobre roupa autêntica, contexto e intenção, com chinelo como marca lembrada. Anfitrião volta, simboliza presépio e transformações camelo/leão/criança de Nietzsche para liberdade criativa. Conteúdo filosófico/religioso e simplificações históricas são interpretação da palestra, não relato de Mateus."
+      },
+      {
+        "block": 20,
+        "start": 342000,
+        "end": 360000,
+        "semantic_note": "Indignação e inimigo comum estruturam narrativa; anfitrião ilustra risco com Hitler, reconhecendo faca de dois gumes. Entrevista Rafa retoma autoconhecimento, padrões e dor; analogias médicas/espirituais não são tratamento. Retorno ao palco: decisão pessoal inspira comunidade como ondas no lago; atenção é disputa com qualquer conteúdo. Repetição/live diária e serviço da causa acima de medo. Prepara oferta com pressão moral de relevância/legado e história mitológica de menino que quer voar; distinguir persuasão comercial de aula."
+      },
+      {
+        "block": 21,
+        "start": 360000,
+        "end": 378000,
+        "semantic_note": "História do menino/pena vira ponte para pitch Eternity: método, decisão e ação. Oferta de implementação personalizada com diagnóstico, preparação, imersão de dois dias, plano, consultor, tutorias, bootcamps, grupo e premiação. Usa risco de perder dinheiro/tempo/mercado e irrelevância; casos autorrelatados e certeza de resultado são persuasão comercial, não demonstração causal. Metáfora de voo não é orientação literal. Oferta, entregas e números pertencem ao evento histórico de Davi."
+      },
+      {
+        "block": 22,
+        "start": 378000,
+        "end": 396000,
+        "semantic_note": "Pitch continua com bônus, playbooks, casos e ancoragem. Garantia anunciada de 12 meses condicionada a provar implementação integral e não recuperar investimento; não é risco zero. Preço alegado usual R$30mil ou8x4225, condição do evento taxa R$1mil e12x1700,70 vagas e jantar exclusivo, seleção/reembolso alegados. Depois música e entrevistas de Clara e Paulo sobre comunicação e produção de evento. Nada constitui proposta de Mateus nem aprovação de compra."
+      },
+      {
+        "block": 23,
+        "start": 396000,
+        "end": 414000,
+        "semantic_note": "Entrevistas Caroline sobre influência/UGC e curso, Elton Plácido sobre comunidade macrofinanceira e Fernando Araújo sobre Brabos, com15mil alegados. Elogios ao evento, expectativas e dimensões são autorrelatos promocionais. Intervalo musical e repetição de depoimentos. Volta ao palco: Breno descreve consultoria fitness, mentorias anteriores, compra de webinário e programa; crescimento de30mil/mês para25mil/semana é testemunho sem auditoria disponível."
+      },
+      {
+        "block": 24,
+        "start": 414000,
+        "end": 432000,
+        "semantic_note": "Casos Breno, empresa de branding e personal trainer promovem implementação/comunidade; números e conversões são depoimentos sem prova independente. Aula define doutrinação como ideia repetida por ângulos. Hannah Franklin entra com filme A Origem: ideia simples e conclusão que audiência percebe como própria. Respiração de abertura; intenção de comando é destino comercial/castelo, cada conteúdo degrau. Compra envolve produto, personalidade e movimento. Sementes vêm de histórias que provam funcionamento e esclarecem conceitos, histórias pessoais e causa."
+      },
+      {
+        "block": 25,
+        "start": 432000,
+        "end": 450000,
+        "semantic_note": "Hannah: vulnerabilidade voluntária e histórias de origem alimentam personalidade/movimento. Atrair por tema relevante e deixar semente como moral, como mágico que conduz atenção. Temas atuais dependem de timing; universais incluem relação, morte, medo e conquista. IHC: identificação (já senti/conheço/vivi), história (conflito, virada, consequência) e conteúdo como conclusão. Exemplos autobiográficos de Betina e Pedro Sobral ilustram; cortes de transmissão para depoimento interrompem exemplos, não recuperar por imaginação. Contraste emocional reforça percepção."
+      },
+      {
+        "block": 26,
+        "start": 450000,
+        "end": 468000,
+        "semantic_note": "Fim da fala Hannah. Anfitrião usa estudo alegado de Apple/cristianismo e ressonância para justificar analogia religião/marca; fonte científica não identificada, conclusão de marca ser religião é inferência exagerada não verificada. Estrutura comercial céu, medo do inferno e caminho de salvação, cultura por histórias/práticas/regras; reconhece potencial de seitas/nazismo, sem torná-lo recomendação nossa. Propõe audiência, comunidade, pesquisa e produto validado conversando após venda. Corte para entrevista Hannah sobre conflito, autenticidade por sentir/pensar/agir e experimentação; voz adicional não confirmada."
+      },
+      {
+        "block": 27,
+        "start": 468000,
+        "end": 486000,
+        "semantic_note": "Entrevista Hannah/Alef: inspiração modular em múltiplas fontes e engenharia reversa, olhar de criador, começar antes de identidade perfeita. Características: ousadia, constância paciente, inconformismo; estudo, empatia e diversão. Promoção do ambiente/eventos e do canal. Retorno ao palco já em exemplo de rotina alimentar: lifestyle com sentido, práticas repetidas que audiência pode adotar, símbolos identificadores (pulseira/óculos) e valores. Parte de explicação anterior de mito/rito pode ter sido substituída pela entrevista na transmissão; não alegar áudio ausente lido."
+      },
+      {
+        "block": 28,
+        "start": 486000,
+        "end": 504000,
+        "semantic_note": "Doutrina/valores definem compatibilidade ideológica de público. Dialeto usa frases e piadas da própria fala; nome dá identidade à tribo. Reforça marketing como humanas, métricas como leitura de comportamento e rotina/histórias existentes como matéria-prima. Consistência intencional, repetição e aperfeiçoamento superam intensidade; argumentação segue ligada ao pitch. Grande ideal sintetiza discurso em frase filosófica, slogan curto ou sigla, podendo ir a objetos/brindes. Exercício de frase de personagem; estrutura final: grande ideal, líder, inimigo, comunidade, mito/rito/doutrina amparados por discurso."
+      },
+      {
+        "block": 29,
+        "start": 504000,
+        "end": 509120,
+        "semantic_note": "Síntese final no palco conecta discurso, ideal, oposição, lifestyle/mecanismo e histórias/práticas/regras. Último reforço comercial do jantar, aplicação e taxa, com pressão sobre inteligência de quem não entra; condição limitada ao evento histórico. Avisos de horário do dia seguinte e encerramento do primeiro dia. Faixa final é música e letras com legendas degradadas, sem aula técnica adicional. Corpo TRANSCRIPT-END alcançado em509120 caracteres normalizados."
+      }
+    ],
+    "status": "leitura-semantica-integral-concluida",
+    "semantic_note": {
+      "sintese_por_secao": [
+        {
+          "secao": "Abertura e tese de marketing ideológico",
+          "blocos": [
+            1,
+            2,
+            3
+          ],
+          "sintese": "Manifesto e prova social promocional antecedem tese de visão de mundo e pertencimento. Quatro níveis de comunicação culminam em ideologia. Movimento exige líder, discurso e tribo. Quarta onda do digital é previsão do palestrante."
+        },
+        {
+          "secao": "Sexy Canvas, palestra e entrevista",
+          "blocos": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "sintese": "André, apresentado nominalmente, defende perguntas, autoria, coragem e desejos além da pesquisa socialmente desejável.14 itens combinam pecados e emoções da criança. Explicações freudianas, neurobiológicas e culturais são heurísticas e crenças da fala, com especulações expressamente reconhecidas. Não demonstram metodologia clínica nem garantias comerciais."
+        },
+        {
+          "secao": "Negócio educacional e Voomp",
+          "blocos": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "sintese": "Anfitrião propõe braço educacional e convidado Donato distingue ativos, rentabilidade e crescimento. Cinco estratégias: cliente, produto único, narrativa, aquisição e execução. Aula e promoção do patrocinador se misturam; certificação, preços e condições são históricos. Há divergência legítima entre pesquisar cliente/concorrência e a rejeição inicial desses conceitos."
+        },
+        {
+          "secao": "Intervalos promocionais e musicais",
+          "blocos": [
+            1,
+            2,
+            12,
+            13,
+            14,
+            22,
+            23,
+            29
+          ],
+          "sintese": "Loops de depoimentos e manifesto mais música integram todo corpo lido. Repetição é função de evento/transmissão, não novas provas nem ensino adicional. Letras automáticas apresentam falhas."
+        },
+        {
+          "secao": "Discurso e posicionamento",
+          "blocos": [
+            14,
+            15,
+            16
+          ],
+          "sintese": "Causa/luta/legado integra porquê, problema e futuro. Frase acredito X para eliminar Y e alcançar Z orienta muitos ângulos da mesma tese. Posicionamento exige coerência valores/visão, vida cotidiana, mecanismo e sonhos/frustrações. Aplicação depende de exemplos reais, não fabricação de biografia/prova."
+        },
+        {
+          "secao": "Nove personalidades e estado da alma",
+          "blocos": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "sintese": "Convidado chamado Rafa ensina personalização por padrões e sequência conexão/condução/conversão, exemplificando tipo competitivo. Tipologia e origem milenar não validadas neste texto. História pessoal, simbolismo espiritual e visualização da criança compõem experiência, sem sustentação clínica demonstrada. Entrevistas intercaladas interrompem continuidade."
+        },
+        {
+          "secao": "Pitch Eternity e testemunhos",
+          "blocos": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            26,
+            28,
+            29
+          ],
+          "sintese": "Decisão/método/ação, medo de irrelevância, ancoragem, bônus, seleção, jantar e garantia condicional articulam venda. Entregas e números são anúncios/testemunhos do evento de Davi. Não comprovar causalidade, não importar ofertas ou garantias a AI COWORK."
+        },
+        {
+          "secao": "Hannah Franklin e entrevista com Alef",
+          "blocos": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "sintese": "Destino/intenção de comando organiza conteúdo. Sementes abrangem produto, personalidade e movimento; tema relevante captura atenção e história leva à moral. IHC organiza identificação, história de conflito/virada/consequência e conteúdo. Contraste, repertório, inspiração modular, empatia, teste e diversão sustentam criação. Exemplos intercalados por cortes permanecem parcialmente indisponíveis na transmissão."
+        },
+        {
+          "secao": "Cultura comunitária e grande ideal",
+          "blocos": [
+            26,
+            27,
+            28,
+            29
+          ],
+          "sintese": "Analogias religiosas apresentam céu/inferno/caminho; método sintetizado por histórias, práticas e regras. Lifestyle com significado, símbolos, valores, dialeto e nome articulam pertencimento. Grande ideal é frase filosófica, slogan ou sigla que sintetiza tese, reforçada por repetição intencional. Analogia religiosa e pretensas comprovações neurocientíficas não são fatos científicos confirmados."
+        }
+      ],
+      "limites": [
+        "Leitura integral apenas do texto local disponível entre marcadores, sem assistir ou ouvir gravação.",
+        "Transcrição nativa automática e não diarizada; nomes de convidados são apresentações textuais, não identificação acústica de cada frase.",
+        "Cortes, falhas de legenda, repetições e mudança para entrevistas podem suprimir partes das palestras originais.",
+        "Testemunhos, faturamentos, taxas de conversão, estatísticas, causalidade, certificação e pesquisas citadas não receberam verificação externa.",
+        "Este estudo não aplica estratégia, não cria roteiros, não valida diagnóstico e não altera oferta AI COWORK."
+      ],
+      "adaptacao_possivel_a_validar": [
+        "Extrair crença real, oposição concreta e futuro compatível com entrega antes de escrever.",
+        "Mostrar cenas verdadeiras da operação enxuta, colaboradores/agentes e preservação de conhecimento/correções para evitar reexplicação constante.",
+        "Usar IHC e ângulos de mesma tese com histórias/provas de Mateus, sem atribuir a eles eventos ou resultados de Davi."
+      ],
+      "nao_transferir": [
+        "Garantias de resultado ou erro zero.",
+        "Metas financeiras e percentuais sem prova.",
+        "Webinar, workshop e pitch histórico Eternity como campanha atual.",
+        "Histórias pessoais e depoimentos dos palestrantes como biografia ou prova de Mateus."
+      ]
+    },
+    "working_copy_sha256": "d4c349320c90ef181072879a0e65e2769e046a0ff721f99046782d6966d34f66"
+  }
+]

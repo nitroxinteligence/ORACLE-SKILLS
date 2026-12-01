@@ -1,0 +1,998 @@
+---
+id: "dr-tratados-transcricoes-yt-ayzck963vg4"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/ayZck963Vg4.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=ayZck963Vg4"
+source_path: "brutos/davi/youtube_native/ayZck963Vg4.json"
+captured_at: "2026-10-21T18:59:32-03:00"
+sha256: "d2bd1d3be1342336d531b4fe3c9db2459b2748ea346038cc818630dc8b9eca61"
+trust_status: "unreviewed"
+source_id: "yt:ayZck963Vg4"
+source_date: "2026-08-04"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2324
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# ETER Ao Vivo | 006
+
+Fonte: [ETER Ao Vivo | 006](https://www.youtube.com/watch?v=ayZck963Vg4). Publicação: 2026-08-04. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/ayZck963Vg4.json`)
+
+Notas de revisão textual: `{"speaker_attribution": {"principal": "Davi Ribas, atribuição pelo contexto da publicação e pela apresentação; não houve diarização nem conferência audiovisual.", "coauthored_material": "Davi apresenta o artigo Tornar-se Brasil como trabalho em coautoria com Lídia Brito e alterna sua leitura com comentários próprios. Não se atribui a ele sozinho todo o texto lido.", "references": "Jung e Darcy Ribeiro são referências comentadas ou parafraseadas por Davi; não são falas desses autores na gravação.", "other_voices": "Há intervenções da audiência e possível inserção breve na legenda; elas não são usadas como posições de Davi."}, "caveats": ["Fonte: work/davi/youtube_native/ayZck963Vg4.json, normalizada de legendas nativas do YouTube em JSON3. Revisão humana do áudio e do vídeo não realizada.", "Leitura temática: 1.164 segundos de intervalos analíticos em vídeo de 2.324 segundos. Amostras curtas de navegação fora desses intervalos não são contadas como leitura analítica integral.", "Os limites são janelas aproximadas; foram lidos os segmentos de legenda iniciados dentro delas. Trechos não listados não sustentam a síntese.", "Diagnósticos sobre identidade nacional, grupos políticos, história, economia e futuro são teses ou avaliações do expositor e do artigo, não conclusões desta pesquisa.", "A analogia entre individuação individual e identidade nacional não é apresentada aqui como explicação psicológica validada de um país.", "As referências a entropia, biologia e natureza no sintropismo são analogias do autor; não constituem demonstração científica.", "Plano Real e Pix são exemplos mobilizados retoricamente. Não foram verificadas suas origens, causalidades nem alegações sobre adoção internacional.", "Legendas contêm erros, ruídos e uma aparente contradição local sobre identidade por volta de 2024 a 2027 segundos. A síntese usa a formulação contextual repetida, sem transformar esse trecho isolado em mudança de posição."], "reading_mode": "thematic_native_caption_reading", "reading_ranges_seconds": [[120, 240], [280, 640], [1320, 1560], [1880, 2324]]}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/identidade-e-pertencimento|Identidade e pertencimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/jornada-do-heroi|Jornada do herói]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/grande-ideal|Grande ideal]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/narrativa-e-storytelling|Narrativa e storytelling]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/autoralidade-e-autenticidade|Autoralidade e autenticidade]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:10.28** Estamos ao vivo, produção.
+- **00:14.32** In the same link
+- **00:17.20** or not? Acho que sim. E aí, agora sim
+- **00:22.36** estamos ao vivo, produção. Como é que
+- **00:24.76** vocês estão, minha gente? E sejam
+- **00:27.04** bem-vindos a mais um Éter ao vivo, o
+- **00:30.04** programa favorito do empreendedor
+- **00:31.92** criativo brasileiro. Uma ótima
+- **00:34.32** segunda-feira, dia 3 de agosto. Não sei
+- **00:36.96** quantos graus tá fazendo aqui ou no
+- **00:39.08** lugar do mundo que você esteja agora.
+- **00:41.28** Mas hoje, minha gente, em mais uma
+- **00:43.48** semaninha que tá começando, eu quero ler
+- **00:46.80** com vocês um artigo.
+- **00:50.28** E por que que eu quero ler esse artigo
+- **00:51.44** com vocês?
+- **00:53.16** Nessa última semana, principalmente
+- **00:55.12** nesse último final de semana, aí
+- **00:57.76** aconteceu, tem acontecido os lançamentos
+- **01:00.92** das candidaturas à presidência da
+- **01:03.32** República do Brasil, né? Esse ano é um
+- **01:06.16** ano de eleição.
+- **01:08.00** Então para nós aqui que não temos na
+- **01:11.64** política o tema principal do nosso
+- **01:13.52** canal,
+- **01:16.40** mas que naturalmente como nós falamos de
+- **01:18.16** comunicação e nós falamos de cultura,
+- **01:20.92** nós falamos de posicionamento de
+- **01:22.84** identidade brasileira, de renascimento
+- **01:24.88** cultural brasileiro, é natural que o
+- **01:27.84** assunto da eleição se esbarre,
+- **01:30.96** influencie no nosso discurso. Então eu
+- **01:34.48** analisei, cara, todos os lançamentos que
+- **01:38.44** aconteceram, se eu não, se eu não me
+- **01:39.80** engano, semana passada, alguns dias
+- **01:42.16** atrás, nasceu
+- **01:45.00** o do Flávio, né? Depois a gente teve o
+- **01:46.76** do Renan, se eu não me engano, seguido
+- **01:48.24** do Lula. Enfim, estão havendo os
+- **01:50.04** lançamentos das candidaturas, anunciaram
+- **01:52.68** o Aldo Rebelo como vice do Caiado.
+- **01:55.52** Enfim, tá acontecendo esse movimento. É,
+- **01:57.76** acompanhando a discussão, acompanhando o
+- **01:59.80** início ali dos debates sobre Brasil e
+- **02:03.20** sobre a eleição e sobre o futuro do país
+- **02:05.72** e todas essas coisas que muito nos
+- **02:07.96** importam aqui. Eu fiquei impressionado,
+- **02:10.64** cara, com o quanto esse artigo que eu
+- **02:12.88** quero ler para vocês aqui, ele faz
+- **02:16.04** sentido nesse contexto, né? Ele é um
+- **02:19.08** artigo da Éter, naturalmente, deixa eu
+- **02:21.00** mostrar aqui para vocês. E ele não é um
+- **02:23.56** artigo sobre política, ele é um artigo
+- **02:25.28** sobre identidade, mas ele acaba
+- **02:27.64** esbarrando de um jeito muito inteligente
+- **02:30.96** na questão da política. E por isso eu
+- **02:33.28** acho que vale a pena a gente ler ele
+- **02:34.92** junto aqui. Ele é um artigo que foi
+- **02:36.64** escrito em coautoria com a Lídia Brito,
+- **02:39.76** que é uma membra da nossa comunidade. Se
+- **02:41.76** você não sabe, dentro da éter nós
+- **02:45.32** escrevemos e criamos em coautoria com os
+- **02:48.60** nossos membros. Então, os membros da
+- **02:50.24** comunidade participam ativamente da
+- **02:53.00** nossa curadoria de conteúdo e aqueles
+- **02:55.80** que trazem ideias que se destacam e que
+- **02:58.24** são interessantes, acabam também eh
+- **03:01.56** fazendo coma autoria em artigos dentro
+- **03:03.84** da revista e na nossa plataforma
+- **03:05.96** editorial, né? E aí, cara, esse artigo
+- **03:09.04** ele chama-se Tornar-se Brasil. A Lídia é
+- **03:11.96** uma especialista em estudos de futuro,
+- **03:14.52** personal for site, membro fundador da
+- **03:16.80** nossa comunidade. E é muito interessante
+- **03:19.28** como naturalmente esse artigo, por mais,
+- **03:22.76** como eu disse, que ele não fale
+- **03:24.24** diretamente acerca do tema da política,
+- **03:27.52** ele traduz de forma muito clara e de
+- **03:30.88** forma muito específica e de forma muito
+- **03:33.68** muito muito muito sã
+- **03:36.92** o que tá acontecendo na política
+- **03:38.12** brasileira hoje e o cenário que se
+- **03:40.52** desenha pro Brasil em termos de país, em
+- **03:42.88** termos de potencial de identidade
+- **03:44.52** nacional, eh, para nós empreendedores
+- **03:46.96** brasileiros que vive vivemos em algum
+- **03:48.96** nível do soft power e da identidade
+- **03:50.84** brasileira de maneira direta ou
+- **03:52.84** indireta,
+- **03:53.88** >> se você quer que as suas ideias de
+- **03:55.16** conteúdo,
+- **03:55.76** >> mas é interessante pensar o seguinte,
+- **03:57.20** gente, o Brasil, né? Então vamos ler
+- **03:59.68** esse artigo pra gente entender aqui e eu
+- **04:02.08** vou acompanhando e explicando para vocês
+- **04:04.32** onde eu quero chegar no meio do
+- **04:05.88** processo.
+- **04:07.84** O Brasil tem essa coisa, né? como tá
+- **04:09.44** escrito aqui, que durante muito tempo
+- **04:11.76** foi visto como o país do futuro. Existe
+- **04:14.48** essa promessa sempre pairando no
+- **04:17.44** espírito tempo do Brasil, né? O
+- **04:19.44** brasileiro vive essa coisa forte de se
+- **04:23.52** sentir no país do futuro, que é uma
+- **04:25.24** concepção que surgiu a partir do
+- **04:27.84** crescimento do Brasil economicamente em
+- **04:31.08** várias áreas diferentes, em várias fases
+- **04:33.80** diferentes da nossa história. Então
+- **04:35.56** existe esse estigma do país do futuro.
+- **04:40.12** Toda vez que o Brasil cresce, né, vem
+- **04:42.96** essa coisa da potência emergente, uma
+- **04:44.88** nação que ainda vai acontecer. É uma
+- **04:47.88** ideia de que o Brasil ele não aconteceu.
+- **04:49.76** O Brasil ele não existe, ele é um
+- **04:51.40** potencial, ele é uma coisa que um dia
+- **04:53.96** virá a ser, mas que ainda não é, né?
+- **04:56.52** Existe um pouco essa esse sentimento.
+- **04:58.64** Vocês vocês conhecem esse sentimento?
+- **05:00.16** Vocês como brasileiros que acompanham o
+- **05:03.68** cenário geral da mídia, você observa
+- **05:05.80** naturalmente essa narrativa ser
+- **05:07.36** construída. Só que existe uma diferença
+- **05:09.92** muito grande entre você crescer e você
+- **05:12.44** tornar-se quem se é, né? Então o que que
+- **05:14.52** a gente escreveu aqui? Durante muito
+- **05:15.88** tempo, o Brasil foi a promessa de um
+- **05:17.96** país do futuro, de uma potência
+- **05:19.64** emergente, uma nação que ainda vai
+- **05:21.36** acontecer, mas existe uma diferença
+- **05:23.84** grande entre crescer e tornar-se quem se
+- **05:26.72** é. E aí a gente entra numa coisa
+- **05:29.00** interessante aqui trazendo Jung. Yung
+- **05:31.08** dizia que a individuação é um processo
+- **05:34.00** de integração da própria identidade. O
+- **05:37.84** momento em que alguém deixa de viver
+- **05:39.56** apenas para partir de expectativas
+- **05:42.32** externas e começa a reconhecer sua
+- **05:44.80** própria essência. Se pararmos para
+- **05:47.00** pensar, países, atenção, também passam
+- **05:50.44** por algo parecido.
+- **05:52.72** Em muitos sentidos, o Brasil passou
+- **05:55.00** décadas tentando se enxergar pelos olhos
+- **05:57.88** de outras civilizações
+- **06:00.64** e nossas referências sempre vieram de
+- **06:03.44** fora. Outro modelo econômico, outra
+- **06:05.84** estética, outra ideia de progresso,
+- **06:07.92** outra referência cultural. Então, o que
+- **06:10.04** que a gente tá dizendo aqui? A gente tá
+- **06:11.40** dizendo aqui o seguinte, olha que o
+- **06:12.68** Brasil ele tem esse estigma, ele tem
+- **06:14.52** essa ideia que paira na nossa cabeça
+- **06:17.48** sobre sermos o país do futuro toda vez
+- **06:21.64** que o país cresce, mas parece que esse
+- **06:24.36** crescimento não acompanha um processo de
+- **06:27.44** individuação nacional,
+- **06:30.28** né? E aqui a gente usa a individuação
+- **06:33.08** justamente como essa ferramenta do Yung,
+- **06:36.04** da psicologia, para compreender esse
+- **06:38.24** processo onde integra-se com a própria
+- **06:40.40** identidade, deixando de viver a partir
+- **06:42.56** das expectativas externas e começando a
+- **06:45.24** reconhecer-se conscientemente em si
+- **06:47.08** mesmo. E os países, né, países como eles
+- **06:50.60** são conjuntos de relações, conjuntos de
+- **06:53.36** indivíduos, eles formam também uma certa
+- **06:56.20** a individuação de uma certa ideia
+- **06:58.00** nacional, de um certo espírito nacional.
+- **07:00.60** de uma certa representação do que é o
+- **07:03.52** Brasil em termos de alguém, né? O Brasil
+- **07:06.40** é um lugar, é algo, é algo palpável, é
+- **07:08.56** uma ideia concreta. E o Brasil ele passa
+- **07:11.44** muito tempo e durante muito tempo a
+- **07:13.16** gente continua assim até hoje se
+- **07:15.88** espelhando em ideias do que é um país,
+- **07:18.04** do que é uma constituição, do que é uma
+- **07:19.48** democracia, do que é um mercado, do que
+- **07:21.44** é um mundo, que não são ideias nossas. A
+- **07:24.56** gente eh foi colonizado ao longo de
+- **07:27.60** muito tempo por ideias europeias.
+- **07:30.16** principalmente francesas, porque os
+- **07:32.16** portugueses durante uma certa época eram
+- **07:34.40** muito pagua, né? Eh, ideias burguesas,
+- **07:38.92** francesas, iluministas, que depois
+- **07:41.80** avançaram para ideias positivistas, que
+- **07:44.16** tem um lado super interessante, mas por
+- **07:45.92** outro lado, eh, nos tornaram um país que
+- **07:49.40** perdeu os seus símbolos originais de
+- **07:52.64** criação e que acabou se tornando, na
+- **07:55.04** proclamação da República, os Estados
+- **07:56.92** Unidos do Brasil. Isso foi o nome do
+- **07:58.52** nosso país, eh, depois da proclamação da
+- **08:01.00** República, né? Então, quando isso
+- **08:02.60** acontece e quando isso não é resolvido
+- **08:04.68** ao longo do tempo, mesmo depois com a
+- **08:06.24** Era Vargas e com tudo que a gente passou
+- **08:07.96** até aqui, a gente sempre foi um país que
+- **08:12.08** se orientou por perspectivas externas do
+- **08:14.72** que é um país. Depois de um tempo, a
+- **08:16.04** gente se tornou uma cópia dos Estados
+- **08:17.80** Unidos em tudo. E a gente é é quase um
+- **08:19.64** Estados Unidos não realizado no Sul da
+- **08:22.24** América, né? Os Estados Unidos da
+- **08:23.64** América do Sul tem essa coisa. Então,
+- **08:28.16** o que acontece é que naturalmente essa
+- **08:31.64** coisa ela é também o que fragmenta
+- **08:36.12** a identidade brasileira, esse senso de
+- **08:39.00** identidade nacional,
+- **08:41.08** que como a gente argumenta aqui, mas no
+- **08:42.88** século XX, com o mundo
+- **08:46.64** centralizado, mais fragmentado e cada
+- **08:48.92** vez mais aberto à pluralidade, a
+- **08:51.40** autoralidade genuinamente brasileira,
+- **08:54.48** ela deixa de ser uma expressão pessoal
+- **08:57.72** de um povo e se torna uma vantagem
+- **09:00.60** civilizacional. Lembrando, esse artigo
+- **09:03.32** tá na edição Torna-te Quem Tu É, que é
+- **09:05.68** uma edição sobre autoralidade, tá?
+- **09:08.12** Então, se você quiser compreender mais
+- **09:09.96** sobre autoralidade, eu recomendo que
+- **09:11.80** você e assista as minhas duas aulas
+- **09:14.16** anteriores, né? As aulas anteriores,
+- **09:16.96** essa, se eu não me engano, é aula número
+- **09:18.24** seis. Então, você vai assistir a quatro
+- **09:19.84** e a cinco, que são aulas anteriores que
+- **09:21.68** foram dadas aí ao longo das últimas
+- **09:24.00** semanas. Aí, você consegue aprofundar
+- **09:25.60** claramente nesse assunto de
+- **09:27.24** autoralidade. Eu não vou parar para
+- **09:29.12** explicar o conceito aqui porque senão
+- **09:30.44** não vai dar tempo, tá? Eh, no nosso
+- **09:32.52** tempo da da aula diária aqui. Mas que
+- **09:35.36** que a gente entende? Que essa
+- **09:36.40** autoralidade brasileira, ela se torna
+- **09:38.32** uma vantagem civilizacional. Por que uma
+- **09:41.16** vantagem civilizacional? Porque no
+- **09:43.76** momento em que nós vivemos do mundo, que
+- **09:46.96** é um momento que valoriza o Brasil e é
+- **09:50.92** um momento que dá oportunidade de
+- **09:53.04** crescimento ao Brasil, visto que nós
+- **09:56.08** temos os recursos culturais e naturais
+- **09:58.60** mais importantes da nova economia,
+- **10:01.12** nós hoje vivemos um Brasil com uma
+- **10:02.92** identidade fragmentada.
+- **10:06.12** Nós temos uma identidade fragmentada.
+- **10:10.84** E por que nós temos uma identidade
+- **10:12.60** fragmentada? Nós temos uma identidade
+- **10:14.36** fragmentada porque existem várias ideias
+- **10:16.00** de Brasil. E essas ideias de Brasil não
+- **10:18.32** conversam entre si, não criam novas
+- **10:22.52** ideias únicas e novas produções e
+- **10:25.40** sínteses entre si. Se você conversar com
+- **10:28.64** um petista, você conversar com um
+- **10:30.24** bolsonarista e você eh conversar com
+- **10:33.24** seguidor do Renan Santos, você vai ficar
+- **10:35.84** maluco. Com o que, Davi? Que você fica
+- **10:37.92** maluco nesse sentido? com o fato de como
+- **10:40.00** eles enxergam realidades objetivamente
+- **10:42.20** completamente diferentes.
+- **10:44.72** É assustador. É assustador hoje no
+- **10:46.96** Brasil conversar com um petista,
+- **10:48.56** conversar com um bolsonarista e
+- **10:50.24** conversar com um missãozista,
+- **10:51.84** renanzista, sei lá o nome deles, né? Eh,
+- **10:55.36** cara, é assustador, pô. Eles estão
+- **10:57.20** enxergando realidades objetivamente
+- **10:59.00** diferentes. A linguagem deles é
+- **11:00.48** completamente diferente.
+- **11:03.60** O que eles veem em termos de Brasil é
+- **11:05.80** completamente diferente. E a gente vai
+- **11:07.92** transcender um pouco a discussão de, ah,
+- **11:10.68** mas sabe, é completamente diferente, é
+- **11:13.84** por isso que tá polarizado, mas um deles
+- **11:15.92** vai ganhar, tá? Não importa muito quem
+- **11:18.12** vai ganhar no fundo, porque vai
+- **11:20.24** continuar fragmentado.
+- **11:22.40** Na próxima eleição pode vir que vença um
+- **11:24.44** outro e na próxima um outro e na próxima
+- **11:26.28** um outro. Mas até quando a gente vai
+- **11:28.40** seguir esse mesmo ciclo de fragmentação,
+- **11:31.16** onde existem vários corpos diferentes
+- **11:34.00** tentando ocupar o mesmo espaço e se pela
+- **11:37.00** violência não se consegue construir uma
+- **11:39.24** harmonia nacional, não se consegue
+- **11:40.52** construir um senso de identidade, porque
+- **11:42.08** tá todo mundo olhando para Bras. É um
+- **11:45.16** Brasil fragmentado, com a própria
+- **11:47.08** identidade fragmentada, com as próprias
+- **11:49.20** sombras mal resolvidas. Exatamente. O
+- **11:51.56** diagnóstico do Jung.
+- **11:53.48** E é por isso que eu gosto de usar essa
+- **11:55.48** ferramenta do processo e um guiano de de
+- **11:58.52** de individuação para explicar o Brasil.
+- **12:01.44** O Brasil é um país que essencialmente
+- **12:03.60** não completou o seu processo de
+- **12:05.84** individuação por causa de uma orfandade,
+- **12:09.16** de uma orfandade simbólica. Afinal, como
+- **12:11.28** nós somos filhos de várias nações,
+- **12:14.24** apesar de termos sido colonizados por
+- **12:16.28** portugueses, nós também somos tão
+- **12:19.00** indígenas quanto portugueses e tão
+- **12:21.24** pretos quanto indígenas. e tão japoneses
+- **12:23.96** e tão alemães e tão italianos. O Brasil
+- **12:26.56** é o país mais missigenado do mundo, né?
+- **12:29.08** Então nós temos todas as partes da
+- **12:31.32** humanidade em um único povo. Ele é um
+- **12:33.92** povo sem pai, ele é um povo sem origem,
+- **12:36.16** ele é um povo que precisou criar a si
+- **12:38.40** mesmo, como argumento da Ribeiro no
+- **12:41.72** livro O povo brasileiro, que eu
+- **12:43.28** recomendo que vocês leiam. Ele explica
+- **12:44.64** essa O Plínio Salgado também fala
+- **12:47.40** eh sobre isso de maneira muito
+- **12:48.96** interessante, né? Quer dizer, o Brasil
+- **12:50.96** ele é esse microcosmos do mundo, ele é
+- **12:53.88** esse sujeito que é a união de todos os
+- **12:56.76** sujeitos, mas que não necessariamente
+- **12:58.76** reduz todos os sujeitos. O Brasil não é
+- **13:01.28** um país que reduz a sua pluralidade
+- **13:06.32** para poder assim eh formar uma
+- **13:10.20** identidade nacional única. Não, a
+- **13:12.36** identidade nacional única brasileira,
+- **13:14.64** ela é definida pela própria pluralidade,
+- **13:17.92** pela própria figura sintrópica da
+- **13:20.56** pluralidade. Não à toa, uma das marcas
+- **13:23.12** registradas da nossa cultura é o
+- **13:25.36** sincretismo religioso, né? Uma das
+- **13:27.52** marcas registradas da nossa cultura só é
+- **13:29.68** o sincretismo religioso, porque o Brasil
+- **13:31.84** consegue fazer essa coisa, onde a a
+- **13:34.56** mistura não necessariamente dissolve as
+- **13:36.76** partes, mas constrói algo maior do que
+- **13:38.80** as partes em que elas ainda estão
+- **13:41.48** inclusas. Só que a gente não tá
+- **13:43.32** conseguindo fazer isso com a identidade
+- **13:44.68** brasileira. Por mais que esse seja o
+- **13:46.32** espírito, por mais que essa seja a
+- **13:47.84** vocação, por mais que esse seja o
+- **13:49.96** caminho natural da identidade
+- **13:51.88** brasileira, a gente não tá conseguindo
+- **13:53.68** fazer isso. A gente não tá conseguindo
+- **13:56.36** fazer isso por quê? Por causa de uma
+- **13:58.84** incompletude no processo de
+- **14:01.56** individuação,
+- **14:03.72** né? A gente vive hoje uma versão
+- **14:07.12** fragmentada e importada de Brasil. Mais
+- **14:09.80** do que isso, várias versões fragmentadas
+- **14:12.44** e igualmente importadas. Essa cultura
+- **14:15.16** woke do pessol e essa coisa identitária
+- **14:17.80** da esquerda hoje em dia é uma coisa
+- **14:20.48** importada da Angela Davis e dos Estados
+- **14:22.36** Unidos, assim como ah o que hoje se
+- **14:26.60** apresenta no Brasil como direita nos
+- **14:28.44** dois casos, no caso do Flávio Bolsonaro
+- **14:31.32** e no caso ah do partido missão. Ambos no
+- **14:36.04** fundo tortação
+- **14:38.84** estética, uma importação de discurso.
+- **14:41.80** são cópias da direita e da esquerda
+- **14:43.68** norte-americanas,
+- **14:45.60** entende? Então isso impossibilita
+- **14:48.56** a gente discutir identidade nacional,
+- **14:51.24** cria uma eleição extremamente
+- **14:52.68** conflituosa, porque ninguém ali tá
+- **14:54.36** olhando para o Brasil como ele é em
+- **14:57.48** termos da identidade brasileira.
+- **15:00.04** Tá se havendo uma importação de
+- **15:01.72** discurso. Uma importação de discurso. E
+- **15:04.16** se você for, eu não preciso provar essa
+- **15:06.04** ideia, você pode ir lá olhar as fontes.
+- **15:07.76** Olha as fontes do discurso central da
+- **15:10.52** esquerda hegemônica atual. Ele é um
+- **15:12.96** discurso ou importado da Europa ou
+- **15:15.68** importado dos Estados Unidos.
+- **15:18.44** Ponto. Ponto. Agora você vai olhar pro
+- **15:21.48** discurso da direita, seja qual for a
+- **15:23.36** direita no Brasil, é um discurso
+- **15:25.28** importado dos Estados Unidos também,
+- **15:27.68** igualmente importado,
+- **15:30.20** o que cria um grande problema, porque é
+- **15:31.88** uma fragmentação de partes que não são
+- **15:33.80** nem nossas. Quer dizer, é o indivíduo e
+- **15:36.16** um guiano convivendo com sombras que
+- **15:38.40** foram postas ali e não sombras que são
+- **15:41.12** sombras dele, que que representam a
+- **15:43.68** escuridão da caverna que o herói precisa
+- **15:46.52** passar para conseguir de fato vencer a
+- **15:49.80** jornada do herói e voltar com elixir,
+- **15:51.72** né? Sombras necessárias paraa
+- **15:53.48** integração. Elas são sombras importadas,
+- **15:55.80** postas ali artificiais,
+- **15:58.16** não são sombras verdadeiras,
+- **16:01.36** verdadeiramente nacionais, né?
+- **16:03.00** Genuinamente nacionais. não tem a ver
+- **16:04.52** com o Brasil. Inclusive a questão
+- **16:06.64** racial, inclusive a questão social,
+- **16:09.08** inclusive a questão de gênero, a questão
+- **16:10.60** da liberdade econômica. A maioria das
+- **16:12.72** questões hoje discutidas no pleito
+- **16:14.88** político, elas são questões que não são
+- **16:16.48** questões genuinamente brasileiras, né?
+- **16:19.64** Nós somos um país de enorme potência,
+- **16:21.92** mas que sempre carrega essa sensação
+- **16:23.64** constante de insuficiência.
+- **16:27.84** A gente sente orgulho da própria
+- **16:29.28** cultura,
+- **16:31.28** mas desdenha da própria cultura ao mesmo
+- **16:33.76** tempo. Existe concretamente uma
+- **16:36.08** admiração pela criatividade brasileira,
+- **16:39.40** mas uma dificuldade histórica de ter
+- **16:41.36** confiança plena naquilo que nasce no
+- **16:43.56** Brasil. A gente é um país que exporta
+- **16:45.28** música, estética, criatividade pro mundo
+- **16:47.24** inteiro, mas mede o seu próprio valor a
+- **16:50.32** partir da validação externa, né? Quando
+- **16:52.48** eu falo sobre o Brasil importa muito e
+- **16:55.40** eh e eh e não reconhece a própria
+- **16:57.20** identidade, dizem: "Não, Davi, isso é
+- **16:58.52** mentira. O Brasil exporta muita coisa
+- **17:00.92** boa, o Brasil tem muita coisa boa". É só
+- **17:03.28** que a gente ainda mede o nosso valor
+- **17:06.12** pela perspectiva e pela validação
+- **17:07.88** externa. Então isso cria esse sentimento
+- **17:11.16** de eh de fragmentação, né? Isso cria
+- **17:15.84** esse sentimento gigantesco de
+- **17:18.40** fragmentação. E esse sentimento de
+- **17:21.04** fragmentação,
+- **17:22.60** principalmente desde o 7 a 1. E eu acho
+- **17:25.48** que o 7 a 1 contra a Alemanha, ele ele
+- **17:30.12** ele explorou de maneira muito clara e
+- **17:32.04** ele mostrou pra gente muito clara isso,
+- **17:33.64** né? Quer dizer, essa ambiguidade do
+- **17:36.16** Brasil, essa, né, contradição central de
+- **17:40.60** confiar, mas não confiar em si mesmo e
+- **17:42.96** ser, mas não ser completamente, né, e
+- **17:46.24** não conseguir se formar enquanto
+- **17:49.04** indivíduo concreto, né, enquanto
+- **17:52.32** indivíduo concreto, quer dizer, como
+- **17:53.80** como de fato uma identidade nacional,
+- **17:57.04** como de fato uma nação, como de fato um
+- **17:58.72** país.
+- **18:00.64** Essa coisa toda tem a ver com o fato dos
+- **18:04.56** ciclos de esperança e frustração que a
+- **18:06.40** gente vive, né, que cria esse
+- **18:09.40** desencontro coletivo.
+- **18:12.40** Então é uma coisa mais ou menos assim. E
+- **18:13.80** o 7 a1 ele escancara isso muito, né? O 7
+- **18:15.88** a 1, o ano do 7 a talvez tenha sido
+- **18:18.68** historicamente desde 2002 o ano onde
+- **18:21.84** mais houve empolgação pelo exa, o ano
+- **18:24.72** onde houve mais empolgação pelo futebol
+- **18:27.08** brasileiro, né? Houve ali, cara, em 2000
+- **18:29.76** e foi 2014, né, o 7 a1, se eu não me
+- **18:32.00** engano, eu lembro do sentimento, eu
+- **18:34.44** lembro das ruas pintadas de verde
+- **18:36.32** amarelo. Existia ali um grande otimismo,
+- **18:38.84** afinal o Brasil tinha saído de um grande
+- **18:40.60** ciclo de crescimento econômico também
+- **18:43.76** com Buom das Commodities 2008 e por aí
+- **18:47.12** vai. Então, quando a gente chega ali,
+- **18:49.44** eh, em
+- **18:51.96** 2014,
+- **18:53.88** ao mesmo tempo que tava se formando no
+- **18:55.68** Brasil uma grande resistência ao governo
+- **18:57.52** Dilma e tava se formando aquela coisa, o
+- **18:59.88** MBL tava começando ali as manifestações
+- **19:02.72** de 2013 que começaram por causa da
+- **19:06.68** começaram por causa da
+- **19:09.32** tarifa zero em São Paulo, né, por causa
+- **19:11.28** do passe livre e depois viraram
+- **19:13.16** manifestações nacionais antigo
+- **19:16.72** tava havendo um primeiro, uma primeira
+- **19:19.12** revelação grande dessa contradição de
+- **19:21.08** maneira muito clara que criou o que a
+- **19:23.08** gente vai chamar depois de polarização.
+- **19:25.08** Mas essa polarização ela é um
+- **19:26.56** desencontro, ela é uma nação que tem
+- **19:28.60** potência, mas não consegue justificar
+- **19:31.96** uma visão contínua de longo prazo
+- **19:34.44** suficiente sobre si mesma. Isso acontece
+- **19:36.56** desde a República. Desde a proclamação
+- **19:39.36** da República, o Brasil vive um ciclo de
+- **19:42.04** quases. A gente quase se torna uma
+- **19:44.72** potência. A gente quase cresce, a gente
+- **19:46.60** quase enriquece, a gente quase vence.
+- **19:49.56** Mas é um eterno quase. E esse eterno
+- **19:52.04** quase vem de uma coisa do Brasil. E aí
+- **19:55.16** vamos imaginar que o Brasil como um
+- **19:56.80** indivíduo, como uma pessoa, para ficar
+- **19:58.72** mais fácil, não conseguir sustentar uma
+- **20:01.88** autoimagem sobre si mesmo por tempo
+- **20:04.76** suficiente para de fato se tornar aquilo
+- **20:07.00** que ele é. Quer dizer, é um país que ele
+- **20:09.56** se vê grande, mas ele não consegue
+- **20:12.72** sustentar essa visão de grandeza por
+- **20:14.48** tempo suficiente, porque sempre há uma
+- **20:17.20** contradição de identidade que aparece
+- **20:20.08** para impedir isso e causar de novo
+- **20:22.00** viralatismo cultural, de novo a
+- **20:23.36** degradação. E a gente vive esse ciclo de
+- **20:25.56** ser e não ser infinito, né, que é no
+- **20:28.12** fundo vai causando cada vez mais
+- **20:30.32** fragmentação. As visões de Brasil, elas
+- **20:33.92** não se elas não se ou silêncio, cara. As
+- **20:39.24** visões de Brasil elas não se integram.
+- **20:42.08** Não há uma integração, é uma
+- **20:44.04** fragmentação da identidade nacional.
+- **20:46.64** Isso é a política brasileira hoje. E
+- **20:48.88** isso acontece por quê? Isso acontece por
+- **20:51.88** causa de um processo colonial que
+- **20:56.08** aconteceu e que a gente sabe que
+- **20:58.16** aconteceu, né? Então, e essa ideia de
+- **21:01.28** que o moderno, de que o do futuro, de
+- **21:03.40** que o o o progresso ele sempre vem de
+- **21:07.04** fora,
+- **21:08.76** hum,
+- **21:11.04** essa colonização simbólica, né,
+- **21:14.88** que criou essa ideia de que o nosso
+- **21:16.48** valor, como diz o Franz Fanon, eh, vem
+- **21:19.24** de fora, vem do outro, vem de lá. Não
+- **21:21.80** quer dizer, o que é o que é daqui não é
+- **21:23.16** tão valioso assim, mas o que o que o que
+- **21:24.96** vem de lá é mais valioso, o que vem de
+- **21:27.32** fora é mais valioso. Isso é parte da
+- **21:29.36** formação cultural do Brasil, né? A gente
+- **21:31.04** criou uma relação estranha com a nossa
+- **21:33.00** própria identidade. Parece que quanto
+- **21:34.60** mais distante algo tá do Brasil, mais
+- **21:36.64** sofisticado é. Isso aparece na
+- **21:38.92** arquitetura, no consumo, na publicidade,
+- **21:40.76** nos padrões estéticos, na valorização
+- **21:42.60** dos idiomas estrangeiros, até na maneira
+- **21:44.80** que a gente enxerga o sucesso, né? Pensa
+- **21:47.12** aí comigo.
+- **21:48.80** Ah, pensa assim, ó. uma pessoa de
+- **21:50.28** sucesso. Cara, muita gente vai imaginar
+- **21:52.76** um homem de terno, uma mulher de terno
+- **21:54.32** andando em Wall Street. Vai imaginar
+- **21:56.04** aquela imagem meio suits, né, com aquela
+- **21:58.20** roupa, aquele casaco correndo em Nova
+- **22:00.00** York. Existe essa Pensa escola,
+- **22:02.92** escola para adolescentes, né? E você vai
+- **22:06.04** pensar numa escola americana. Existe
+- **22:07.60** essa coisa que foi construída. O
+- **22:08.68** superhomem. Quem é o superhomem? É um
+- **22:10.24** cara com as cores da bandeira americana,
+- **22:11.96** o Capitão América. Tudo isso cria no
+- **22:15.24** nosso imaginário essa ideia de que
+- **22:19.36** existem outros heróis, outras estéticas,
+- **22:21.56** outras vidas, outras outros modelos
+- **22:24.32** referenciais que são mais valiosos do
+- **22:26.52** que os nossos modelos internos aqui, né?
+- **22:30.64** Então, ser desenvolvido sempre
+- **22:33.36** significou se aproximar de um eu ideal
+- **22:36.24** europeu, norte-americano, que construiu
+- **22:39.00** pra gente o hábito de importar futuros
+- **22:41.64** prontos. Ou seja, o que que eu preciso
+- **22:44.64** me tornar no futuro? Eu não preciso me
+- **22:46.08** tornar quem eu já sou, eu preciso me
+- **22:47.40** tornar uma outra coisa. Isso cria a
+- **22:49.88** espécie, cria essa espécie, essa
+- **22:52.08** dinâmica de país do futuro, que no fundo
+- **22:55.24** é o grande problema da da fragmentação
+- **22:57.72** política, porque cada um dos projetos
+- **23:00.24** políticos tá imaginando um futuro
+- **23:02.88** diferente e algo que o Brasil precisa
+- **23:05.04** vir a ser,
+- **23:07.24** mas todos eles estão errados.
+- **23:09.68** No fundo, o Brasil já é. E o que vai
+- **23:13.20** resolver esse problema não é um novo vir
+- **23:16.24** a ser, uma nova terceira via. Pode vir a
+- **23:18.68** terceira, quarta, quinta, sexta, sétima,
+- **23:20.68** oitava via. Enquanto essas vias forem
+- **23:23.88** projetos de poder, de sociedade, de
+- **23:26.40** dinheiro e de e de identidade nacional,
+- **23:29.48** que partem de discursos importados,
+- **23:32.72** que partem de um modelo de futuro que
+- **23:34.96** não é desenvolvido genuinamente por
+- **23:37.68** mentes pensantes, pela intelectualidade,
+- **23:40.32** pela cultura e pelo povo brasileiro.
+- **23:44.56** Os nossos sonhos não serão sonhos
+- **23:47.52** brasileiros. Nós não teremos
+- **23:49.60** objetivamente um sonho brasileiro, o que
+- **23:51.76** deveria ser extremamente importante
+- **23:54.04** nesse momento de colapso do sonho
+- **23:56.28** americano. Você vai dizer: "Não, Davi,
+- **23:57.72** mas esse essa narrativa do sonho
+- **23:59.96** brasileiro, ela vai ser extremamente
+- **24:01.64** capturada pela política. Vai, mas é uma
+- **24:03.52** mentira.
+- **24:05.32** Não há um sonho genuinamente brasileiro,
+- **24:07.40** porque o sonhador não está sonhando um
+- **24:09.28** sonho brasileiro. O sonhador quer se
+- **24:11.28** tornar uma outra coisa. Ele não quer se
+- **24:13.72** tornar um brasileiro. Então, o sonho ele
+- **24:15.80** é um sonho importado, né?
+- **24:20.04** E aí a gente percebe um outro lado dessa
+- **24:23.44** história também, que é a seguinte,
+- **24:25.00** quando o Brasil sai dessa brincadeira,
+- **24:28.84** né, quando o Brasil
+- **24:31.56** de fato
+- **24:33.44** decide
+- **24:35.40** olhar pra própria identidade com um
+- **24:37.36** pouco mais de carinho e olhar pra
+- **24:39.64** própria identidade com um pouco mais de
+- **24:41.80** verdade, tem uma coisa interessante que
+- **24:43.92** acontece, hã,
+- **24:46.76** a gente tem uma capacidade gigantesca de
+- **24:48.32** inovação. olha para Plano Real,
+- **24:50.84** olha para Pix,
+- **24:53.24** né? Por exemplo, que foram dois momentos
+- **24:56.40** transformadores
+- **24:57.96** da economia brasileira e que não foram
+- **25:00.60** cópias de modelos externos, foram
+- **25:02.88** respostas econômicas profundamente
+- **25:05.32** adaptadas à complexidade econômica
+- **25:08.20** brasileira.
+- **25:10.68** O Pix também, né? é uma coisa
+- **25:14.16** brasileira, criada a partir das nossas
+- **25:16.48** necessidades locais de consumo direto. E
+- **25:19.64** é uma coisa genial que o mundo inteiro
+- **25:21.32** quer agora. Por quê? Porque todas as
+- **25:23.56** melhores soluções sempre aparecem e no
+- **25:26.28** fundo sempre vão aparecer do
+- **25:28.80** reconhecimento de quem somos e de onde
+- **25:30.52** queremos chegar como quem somos. Quer
+- **25:32.28** dizer, eu não vou pensar em como é que é
+- **25:34.48** o modelo econômico dos Estados Unidos e
+- **25:36.48** importar o modelo econômico pro Brasil.
+- **25:38.40** Eu não vou pensar quais são as soluções
+- **25:40.12** financeiras da China e quar soluções
+- **25:43.32** financeiras da China pro Brasil. Não, eu
+- **25:45.16** vou pensar, pera aí, qual é a formação
+- **25:47.36** econômica do Brasil? Como o Brasil
+- **25:48.92** concretamente funciona? Quem somos e
+- **25:51.32** quem desejamos continuar sendo e nos
+- **25:54.28** tornar enquanto brasileiros? E dado
+- **25:57.84** isso, quais são as inovações criativas
+- **26:00.04** necessárias pro nosso contexto que nós
+- **26:02.52** precisamos fazer?
+- **26:04.96** Entende?
+- **26:06.88** E num momento como século XX, em que a
+- **26:08.92** gente vive uma gigante multipolaridade
+- **26:10.84** cultural
+- **26:13.16** com países como Coreia do Sul, Índia,
+- **26:15.24** China, Emirados Árabes construindo
+- **26:17.68** influência global sem copiar modelos
+- **26:22.20** ocidentais tradicionais,
+- **26:24.48** a gente tem que olhar para esses países,
+- **26:26.00** mas não querer ir lá e copiar a cultura
+- **26:27.60** da Coreia do Sul, mas entender o que a
+- **26:28.80** Coreia do Sul fez, cara. Entendeu o que
+- **26:31.52** os Emirados Árabes estão fazendo?
+- **26:33.28** Entendeu o que a China fez? A China é a
+- **26:36.12** China que é hoje, não por conta apenas
+- **26:38.72** de um projeto econômico, mas
+- **26:40.16** principalmente por conta de um
+- **26:42.00** renascimento cultural que ah resgatou o
+- **26:46.08** confusionismo e a filosofia tradicional
+- **26:49.00** chinesa, que havia sido quase eh eh
+- **26:53.40** extinguida do país por causa da invasão
+- **26:55.76** japonesa na Segunda Guerra.
+- **26:59.92** E a partir dessa formação cultural
+- **27:02.08** profunda, quer dizer, um processo
+- **27:04.84** eunguiano mesmo, no fundo, de a partir
+- **27:07.12** do entendimento das próprias sombras
+- **27:08.92** interiores, da jornada interior, dos
+- **27:10.88** fragmentos de si mesmo, integrar esses
+- **27:13.88** fragmentos de si mesmo, as muitas partes
+- **27:17.12** desconectadas da cultura e,
+- **27:21.32** né,
+- **27:22.92** transformar em uma ideia de China,
+- **27:24.44** transformar em uma ideia de Índia,
+- **27:26.08** transformar em uma ideia de Coreia do
+- **27:28.00** Sul. E essa ideia ser o guia
+- **27:32.92** estético, ser o guia imagético, ser o
+- **27:37.00** guia moral e em algum nível o guia de
+- **27:39.84** projeto político desse país. Hã, aí sim
+- **27:45.32** a gente tem uma coisa interessante. Aí
+- **27:46.92** sim a gente pode pensar em quem vai
+- **27:48.56** ganhar a eleição, entende? Antes dessa
+- **27:50.28** conversa, qualquer um que ganhar a
+- **27:51.36** eleição só vai deixar a coisa mais
+- **27:53.24** fragmentada ainda, sacou? E vão surgir
+- **27:55.68** terceiras e quartas e quintas e sextas e
+- **27:57.60** sétimas e oitavas e nonas terceiras
+- **27:59.80** vias. Mas aqui essas vias elas sempre
+- **28:02.44** incorrem em negação das anteriores, né?
+- **28:04.92** Eu vi um discurso do Renan Santos muito
+- **28:07.20** interessante dizendo, eh eh nós não
+- **28:11.08** somos o Lula, nem nós somos o Bolsonaro.
+- **28:13.32** Eu queremos que os dois vão pra lata do
+- **28:14.88** lixo. Pera aí, bicho. Mas no fundo o que
+- **28:17.92** você tá dizendo nesse caso é que você tá
+- **28:20.92** de novo incorrendo no mesmo erro, que é
+- **28:23.36** você tá construindo uma frente política
+- **28:25.24** em negação às frentes políticas
+- **28:27.56** anteriores.
+- **28:29.36** Só que toda negação
+- **28:31.56** vai causar uma nova negação. Quer dizer,
+- **28:33.72** se você ganhar o máximo que vai
+- **28:35.32** acontecer, sabe o que que vai acontecer?
+- **28:36.68** Vai acontecer que vai surgir uma frente
+- **28:38.00** política em negação à sua, que vai
+- **28:39.64** aparecer em negação à sua, pode crescer
+- **28:41.32** tanto quanto você e ganhar a eleição nos
+- **28:43.40** próximos 4, 8 anos, como é no Brasil,
+- **28:45.32** desde que o Brasil é república, pôra.
+- **28:48.36** Entendeu? Porque 4 anos não dá para
+- **28:50.64** fazer nada, nem 8 anos fazer nada. Não,
+- **28:52.76** não, não se constrói projeto de país em
+- **28:54.52** 8 anos, não dá tempo,
+- **28:57.60** Entendeu? Não dá tempo. Então, todos
+- **28:59.84** esses discursos de uma negação do
+- **29:01.92** passado para agora uma mudança que vai
+- **29:04.16** construir um futuro são discurso
+- **29:06.00** perigoso para sacou? Porque esse
+- **29:08.60** futuro ele já existe. Nós já temos as
+- **29:12.12** condições necessárias para que esse
+- **29:14.28** futuro se manifeste no presente.
+- **29:18.04** Só que para isso eu não posso projetar
+- **29:20.44** futuros em negação
+- **29:23.44** a um passado ou em negação a uma
+- **29:26.04** história, porque senão vira uma briga de
+- **29:28.32** quem nega qual parte da história, que é
+- **29:29.88** hoje a briga, entendeu? A briga hoje,
+- **29:31.48** você for assistir o ICL, que é tipo o
+- **29:33.96** Brasil paralelo da esquerda, e você fori
+- **29:36.16** assistir o Brasil paralelo, que é o ICL
+- **29:38.52** da direita, que que você vai perceber?
+- **29:40.48** Que coisa interessantíssima. Então, os
+- **29:42.80** dois escolhendo qual eles negam,
+- **29:47.80** como é que vai haver o debate, como é
+- **29:49.72** que vai haver a conversa, como é que vai
+- **29:51.84** haver qualquer possibilidade de
+- **29:54.04** entendimento de um senso de identidade
+- **29:55.96** nacional,
+- **29:58.28** né,
+- **30:00.00** Não tem, não tem
+- **30:02.56** capacidade de discussão política. Davi
+- **30:05.76** deveria ser deputado por Santa Catarina.
+- **30:07.64** Primeiro que eu sou carioca. E segundo,
+- **30:10.08** eh, que nem cara. Nem
+- **30:12.52** Você acha que eu eu
+- **30:15.56** vou me enfiar no Assembleia Legislativa?
+- **30:17.96** Você acha que eu? Nossa Senhora. Tá
+- **30:20.12** maluco.
+- **30:21.92** Tá maluco.
+- **30:23.76** Não vou me enfiar num Congresso
+- **30:24.96** Nacional, mas nem por um irmão.
+- **30:27.64** Mas nem por um Sabe por quê,
+- **30:29.36** irmão? Porque não resolve? Porque não
+- **30:31.32** resolve? Porque não resolve. Não resolve
+- **30:33.48** o problema. É preciso questionar o
+- **30:36.60** modelo político do Brasil das bases. A a
+- **30:40.08** questão no Brasil e a e a questão que eu
+- **30:41.76** me proponho a discutir com vocês sobre o
+- **30:43.40** Brasil é uma questão, no fundo, de
+- **30:45.48** identidade,
+- **30:47.40** entende?
+- **30:48.92** É uma questão de identidade. É uma
+- **30:50.48** questão de identidade.
+- **30:53.44** Hã, o Brasil ele vive hoje uma sombra
+- **30:58.12** brasileira que ainda não foi integrada,
+- **31:01.16** né? A gente colocou isso no texto e eu
+- **31:02.84** acho que essa parte do texto é super
+- **31:04.28** interessante sobre isso que eu tô
+- **31:05.40** dizendo, né? Todo processo de
+- **31:07.08** individuação exige um confronto, já que
+- **31:08.92** nenhuma identidade amadurece sem olhar
+- **31:10.64** para aquilo que evita enxergar. Deixa eu
+- **31:12.84** botar mais centralizado para vocês verem
+- **31:14.44** aqui.
+- **31:16.00** Aqui, ó.
+- **31:18.28** Acho que agora vocês conseguem me ver
+- **31:19.60** melhor.
+- **31:22.44** Ah, pera aí,
+- **31:26.36** fazer uma parada
+- **31:31.40** para que vocês consigam assistir melhor.
+- **31:34.12** Pronto. Aqui, ó.
+- **31:36.52** Show.
+- **31:38.52** Eh, aqui, ó, sem olhar para aquilo que
+- **31:41.56** evite enxergar. O Brasil gosta de falar
+- **31:43.60** da própria alegria, da criatividade, da
+- **31:45.88** leveza e da capacidade de de adaptação.
+- **31:49.68** Tudo isso é real, mas existe uma
+- **31:52.52** tendência nacional em transformar
+- **31:54.68** virtudes em mecanismos de fuga, como se
+- **31:57.92** o otimismo constante pudesse substituir
+- **32:00.76** a profundidade, que é o que eu critico
+- **32:03.08** dessa desse espírito sfrego
+- **32:05.92** latino-americano, né? essa coisa de ai
+- **32:08.04** nós sofremos tanto, mas pelo menos nós
+- **32:09.80** somos dançantes e olha como nós somos
+- **32:11.92** alegres em meio à pobreza. É uma virtude
+- **32:14.28** conseguir se manter alegre em situações
+- **32:16.68** difíceis. É óbvio que é uma virtude. É
+- **32:18.64** óbvio, mas essa não pode ser a única
+- **32:20.56** virtude, Essa não pode ser a
+- **32:22.20** definição da virtude nacional, senão
+- **32:24.12** nunca é superada essa fase, nunca há o
+- **32:26.08** enfrentamento, entende?
+- **32:28.60** Eh, essa ideia de alegria na pobreza,
+- **32:30.96** ela ela impede o enfrentamento, ela
+- **32:33.44** impede a a o aprofundamento das ideias.
+- **32:36.08** O Darc Ribeiro já dizia, por exemplo,
+- **32:37.56** que a o Brasil é uma nova Roma tropical,
+- **32:40.68** né, formado por uma mistura cultural
+- **32:42.96** única, mas ele também conhecia as
+- **32:45.08** feridas profundas deixadas pela
+- **32:46.76** desigualdade, pela violência histórica e
+- **32:49.08** pela fragmentação social. E talvez uma
+- **32:52.04** das dificuldades principais do Brasil
+- **32:54.80** seja justamente
+- **32:57.00** essa coisa de não conseguir sustentar a
+- **32:59.68** continuidade coletiva, que foi o que a
+- **33:01.52** gente falou. A gente não tem muita visão
+- **33:03.24** de longo prazo, muito sonho de longo
+- **33:05.36** prazo. A gente tem uma cultura de
+- **33:07.32** improviso que em alguns momentos vai
+- **33:09.08** produzir adaptabilidade, vai produzir
+- **33:12.28** capacidade de de de inovação, mas que
+- **33:15.48** também deixa a gente intelectualizado,
+- **33:18.28** e desintelectualizado, desorganizado,
+- **33:21.24** imediatista, sem planejamento de longo
+- **33:23.32** prazo. Temos uma eh eh valorização da
+- **33:27.88** identidade individual e da liberdade
+- **33:30.04** individual, mas pouca confiança
+- **33:31.44** institucional e uma enorme riqueza
+- **33:33.56** cultural do lado de uma precariedade
+- **33:35.52** estrutural. Quer dizer, o Brasil não
+- **33:36.80** resolveu as próprias contradições
+- **33:38.52** internas
+- **33:40.76** e não são contradições econômicas, não
+- **33:42.68** são contradições políticas, é uma
+- **33:44.24** questão da identidade,
+- **33:47.04** não é uma questão de identidade.
+- **33:51.64** Já existe essa sensação crescente de que
+- **33:54.04** copiar não basta. já existe essa
+- **33:55.84** sensação crescente de que é necessária
+- **33:58.72** uma uma um renascimento cultural
+- **34:01.80** brasileiro.
+- **34:04.00** Mas meu grande papo com vocês aqui é no
+- **34:08.48** fundo também dizer o seguinte: "Olha,
+- **34:10.96** isso não tem que ser uma um um movimento
+- **34:12.92** que existe, isso não tem que ser uma
+- **34:14.48** tendência legalzinha de internet, isso
+- **34:17.04** deveria ser a principal discussão do
+- **34:19.04** debate público brasileiro." Você
+- **34:20.80** entende? Porque senão, cara, é o que eu
+- **34:22.40** falei, eh, no fundo, a aula de hoje é
+- **34:25.48** sobre o quê? assistindo os lançamentos
+- **34:27.92** dos candidatos à presidência da
+- **34:29.88** República.
+- **34:32.12** Eu quis ler esse artigo para vocês
+- **34:34.40** porque eu percebo que na leitura desse
+- **34:36.28** artigo, que é um artigo rápido da
+- **34:38.60** revista Éter, que é a nossa revista
+- **34:40.56** digital, escrito em coautoria com a
+- **34:42.32** Lídia, que é uma grande membro da nossa
+- **34:44.52** comunidade, eu acho que a partir dessa
+- **34:46.72** perspectiva de enxergar o Brasil como um
+- **34:48.96** sujeito que não completa o seu caminho
+- **34:51.68** de individuação porque tem contradições
+- **34:53.88** de identidade interna que ainda não
+- **34:55.56** foram integradas, porque toda vez tá
+- **34:57.68** havendo a negação das sombras e na na
+- **34:59.80** medida que se nega as sombras, não se
+- **35:01.68** tem capacidade de individuação. Você não
+- **35:04.08** vai se tornar um indivíduo completo
+- **35:05.72** negando as suas sombras. Você vai se
+- **35:07.28** tornar um indivíduo completo lidando com
+- **35:09.44** essas sombras.
+- **35:11.24** E o Brasil hoje vive a negação de
+- **35:12.76** sombras. Qualquer terceira via que
+- **35:14.44** aparece entra também como negação. E aí
+- **35:16.80** vai ter mais uma segunda e mais uma
+- **35:18.68** terceira e mais uma quarta e mais uma
+- **35:19.92** quinta. e uma cultura de sempre ter que
+- **35:22.68** ter o grande a grande ponto de ruptura
+- **35:25.36** que vai finalmente negar o passado
+- **35:27.76** inteiro e construir um grande futuro.
+- **35:29.48** Mas pera aí, e se o problema tiver na
+- **35:32.28** negação do passado?
+- **35:35.40** E se o problema tiver, porque hoje as
+- **35:37.20** narrativas elas estão, se o problema for
+- **35:39.40** que hoje as narrativas estão disputando,
+- **35:41.60** qual parte da história elas decidem
+- **35:44.08** negar?
+- **35:45.60** Hã,
+- **35:47.92** é isso no fundo. É isso no fundo. Não é
+- **35:50.56** isso. Vai assistir o ICL, vai assistir o
+- **35:52.84** Brasil paralelo,
+- **35:55.08** compara as narrativas.
+- **35:57.68** Ah, eles estão brigando para ver quem
+- **35:59.68** nega qual parte da história.
+- **36:02.36** É isso.
+- **36:04.44** Qual é a minha tese? Renascentista
+- **36:07.04** brasileira. Vamos parar de negar as
+- **36:08.76** partes da história. Vamos olhar pra
+- **36:11.20** história brasileira de um ponto de vista
+- **36:12.80** mais concreto,
+- **36:14.92** entender o que ela foi até aqui,
+- **36:16.72** entender quem somos, entender a nossa
+- **36:18.76** origem e conscientes dela,
+- **36:22.28** integrar as nossas sombras, resolver as
+- **36:25.36** nossas contradições fundamentais
+- **36:28.44** sem alterar as partes, que é o que eu
+- **36:31.16** chamo dentro da minha teoria filosófica
+- **36:33.60** de sintropismo, né, imitando como a
+- **36:36.20** natureza funciona, né? Quer dizer, eu
+- **36:38.20** não preciso que você morra e eu morra
+- **36:41.24** pra gente formar uma coisa nova, nem eu
+- **36:43.12** preciso matar você e ficar só eu. Nós
+- **36:45.04** podemos juntos,
+- **36:47.44** sem reduzir as individualidades, formará
+- **36:50.20** o que existe entre nós, um senso
+- **36:52.00** coletivo de identidade nacional partido
+- **36:54.36** da unidade na multiplicidade, partido em
+- **36:57.56** encontrar a unidade que rege a
+- **36:59.36** multiplicidade e não brigar para ver
+- **37:01.44** qual unidade vai sobreviver, porque isso
+- **37:04.00** é um processo entrópico que
+- **37:06.04** biologicamente tende ao caos, entendeu?
+- **37:08.84** É contra a formação da própria natureza.
+- **37:11.48** É uma coisa o que acontece
+- **37:13.04** hoje. Então, esse é o meu comentário
+- **37:15.36** sobre eh os candidatos à presidência da
+- **37:17.88** República e o que isso impacta para o
+- **37:21.44** Brasil. Vocês entenderam onde eu quero
+- **37:23.16** chegar, meu povo? Falem aí através dos
+- **37:25.52** comentários que que vocês acharam do
+- **37:27.88** tema.
+- **37:30.56** Vocês têm perguntas?
+- **37:34.48** Ficou bastante claro o que eu quis
+- **37:35.84** dizer, né? A conclusão é, cara, o buraco
+- **37:39.80** é mais embaixo.
+- **37:41.76** O buraco é mais embaixo. Enquanto
+- **37:44.16** estiver procurando-se
+- **37:46.80** eh os buracos rasos, né? Enquanto
+- **37:50.60** estiver brigando-se pelos buracos rasos,
+- **37:52.92** há uma grande chance de ninguém sair do
+- **37:54.84** lugar, sacou? Cuidado com essas
+- **37:58.64** Cuidado com essas
+- **38:01.20** eh
+- **38:07.64** cuidado com essas promessas de mudanças
+- **38:12.36** repentinas, imediatas,
+- **38:15.16** elas na maioria das vezes são eh
+- **38:20.56** mentiras, tá? e rupturas com passado que
+- **38:25.12** no fundo dificultam o processo da nossa
+- **38:29.60** integração. Beleza, meu povo, até
+- **38:32.84** quarta-feira que amanhã eu vou fazer uma
+- **38:34.28** viagem, vou dar uma palestra em São
+- **38:35.56** Paulo. Não conseguirei estar ao
+- **38:37.42** [roncando] vivo com vocês ao meio-dia,
+- **38:39.20** mas na quarta-feira nós estamos juntos,
+- **38:41.96** beleza? Beijo para vocês.
+<!-- TRANSCRIPT-END -->

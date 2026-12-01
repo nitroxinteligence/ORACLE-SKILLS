@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-ywWfCF7-RUg",
+  "video_id": "ywWfCF7-RUg",
+  "url": "https://www.youtube.com/watch?v=ywWfCF7-RUg",
+  "title": "As 3 Melhores Formas De Usar Ps No Seu Email",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 191,
+  "priority": 30,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160516",
+  "caption_files": [
+    "ywWfCF7-RUg.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:18Z",
+  "platform": "YouTube",
+  "caption_sha256": "e7fd9f99e4cad0791d2e47cd2be907b4a25acbb65b91879cfdf160de2632a93d",
+  "transcript_word_count": 591,
+  "raw_path": "brutos/fontes/yt-ywwfcf7-rug.md",
+  "treated_path": "tratados/fontes/yt-ywwfcf7-rug.md",
+  "metadata_path": "brutos/metadados/yt-ywwfcf7-rug.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

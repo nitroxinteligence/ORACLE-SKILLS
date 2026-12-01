@@ -1,0 +1,19 @@
+{
+  "source_id": "yt-qkkiOQsLBKg",
+  "video_id": "qkkiOQsLBKg",
+  "url": "https://www.youtube.com/watch?v=qkkiOQsLBKg",
+  "title": "Copy pra que? #copywriting",
+  "channel": "André Cia",
+  "channel_id": "UCnz_Ii_zBRZGbZYyKozLc0A",
+  "duration_seconds": 66,
+  "priority": 82,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20221129",
+  "caption_files": [
+    "qkkiOQsLBKg.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:36:12Z"
+}

@@ -1,0 +1,1405 @@
+---
+id: "dr-tratados-transcricoes-yt-uihoongdxeu"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/uIhoonGdXEU.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=uIhoonGdXEU"
+source_path: "brutos/davi/youtube_native/uIhoonGdXEU.json"
+captured_at: "2026-10-21T18:59:33-03:00"
+sha256: "42d30e07474a029263ba3999dae64b9657e303ba19fdb90a1a55d90aa07b1041"
+trust_status: "unreviewed"
+source_id: "yt:uIhoonGdXEU"
+source_date: "2024-09-13"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3820
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #6: Pitch de vendas de alta conversão em 3 passos (O pitch de R$10M)
+
+Fonte: [Hora Idealista #6: Pitch de vendas de alta conversão em 3 passos (O pitch de R$10M)](https://www.youtube.com/watch?v=uIhoonGdXEU). Publicação: 2024-09-13. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/uIhoonGdXEU.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/vendas-e-confianca|Vendas e confiança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/ofertas-e-monetizacao|Ofertas e monetização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:03.92** Fala meu povo como é que vocês estão
+- **00:06.68** mais uma live obviamente ao vivo mais
+- **00:10.04** uma live Eita [ __ ] obviamente diária E
+- **00:13.84** hoje nós vamos falar sobre um assunto
+- **00:15.72** muito especial cara o roteiro validado
+- **00:18.32** do Pit ideológico Cara isso aqui foi o
+- **00:21.28** negócio que vocês engajaram que vocês
+- **00:25.16** [ __ ] meu Deus do céu cara a postagem no
+- **00:27.48** Instagram Deixa eu ver se eu consigo
+- **00:28.80** abrir ela aqui bateu mais de 2000
+- **00:32.16** comentários cara mais de 2.000
+- **00:35.12** comentários no Instagram pedindo para eu
+- **00:37.28** liberar o raio do roteiro
+- **00:41.28** validado do Pit ideológico Deixa eu ver
+- **00:44.04** se eu consigo abrir aqui para mostrar
+- **00:45.28** para vocês olha isso aqui olha isso aqui
+- **00:47.72** cara olha isso aqui vocês estão me vendo
+- **00:49.92** bem estão me ouvindo bem me digam aí
+- **00:51.88** através dos comentários estão me vendo
+- **00:54.08** bem estão me ouvindo bem áudio Tá bom
+- **00:56.48** olha só caraa olha que que tr assistir
+- **01:00.24** isso aqui gente que coisa maravilhosa eu
+- **01:02.84** ontem falei assim ó cara eu quero
+- **01:04.48** ensinar Pit quero falar sobre Pit vamos
+- **01:07.24** criar uma postagem diferente para falar
+- **01:10.40** sobre Pit aí eu venho e faço essa
+- **01:13.28** belezura aqui né YouTube não me dei
+- **01:16.00** Strike por favor né faço essa belezura
+- **01:19.64** aqui vocês devem ter visto lá no meu
+- **01:22.20** Instagram né onde eu conectei tamanho de
+- **01:26.68** jeba com Aristóteles né E terminei
+- **01:32.24** soltando uma isca gratuita que é o
+- **01:34.48** roteiro validado do Pit ideológico cara
+- **01:38.12** bateu
+- **01:40.44** 21 comentários Eu acho que eu só tive
+- **01:44.28** tanto comentário assim numa postagem num
+- **01:46.12** lançamento uma
+- **01:48.64** vez mas assim um negócio diferente cara
+- **01:51.48** Um negócio diferente Aí eu disse vamos
+- **01:53.56** fazer o seguinte vou dar uma aula no
+- **01:55.60** YouTube amanhã sobre isso e hoje esse é
+- **01:58.12** o tema da aula então eu vou Literalmente
+- **02:00.32** com vocês eu vou Literalmente com vocês
+- **02:02.84** aqui abrir o roteiro abrir o roteiro
+- **02:05.76** validado do Pit ó ele tá aqui eu vou
+- **02:08.92** literalmente abrir o roteiro e vou dar
+- **02:10.76** uma aula para vocês detalhada de como
+- **02:13.12** fazer um pit de vendas ideológico um pit
+- **02:15.96** de vendas baseado na retórica
+- **02:17.40** aristotélica para que vocês possam ter
+- **02:19.52** uma taxa de conversão muito muito muito
+- **02:22.64** muito muito maior beleza Esse vai ser o
+- **02:25.68** tema da nossa aula de hoje o pit de
+- **02:27.64** vendas de R 10 milhões Dea e aquilo que
+- **02:29.64** eu escrevi no Carrossel ontem é verdade
+- **02:31.80** cara a maior parte das pessoas a maior
+- **02:33.72** parte dos experts do mercado digital
+- **02:35.72** começam a fazer um pit de vendas sempre
+- **02:38.64** pela descrição lógica dos entregáveis né
+- **02:42.12** então eles começam a fazer o PIT de
+- **02:43.48** vendas assim olha tudo bem vou aqui
+- **02:45.04** abrir a minha mentoria ela tem 18
+- **02:47.96** encontros ao vivo ao longo de se meses
+- **02:50.36** uma plataforma e acompanhamento que que
+- **02:52.80** eu tô fazendo quando eu faço isso cara
+- **02:54.16** tô literalmente chegando para uma dama e
+- **02:56.08** dizendo assim oi tudo bem Eu tenho 15 cm
+- **02:58.44** de pau você quer transar comigo
+- **03:00.48** vamos fazer amor ou seja uma coisa
+- **03:01.88** horrorosa né Eu nunca começo um pit
+- **03:04.12** descrevendo os entregáveis existe uma
+- **03:07.04** outra forma de construir um discurso
+- **03:09.52** persuasivo que vem de um sujeito da
+- **03:11.24** Grécia Antiga mais antigo que Cristo
+- **03:14.12** chamado
+- **03:15.12** Aristóteles
+- **03:18.24** Aristóteles na Ágora grega né
+- **03:21.48** antigamente a Grécia era uma democracia
+- **03:23.48** correto Por ser uma democracia eram
+- **03:26.52** necessárias muitas discussões e muitas
+- **03:29.08** discussões inclusive filosóficas acerca
+- **03:31.40** da sociedade acerca daquilo que era a
+- **03:34.28** sociedade de para onde a sociedade ia E
+- **03:36.32** por aí vai e aí Aristóteles ele
+- **03:38.44** desenvolve uma estrutura de comunicação
+- **03:41.20** uma estrutura de discurso persuasivo que
+- **03:43.76** ele chama de retórica que até hoje é
+- **03:46.48** muito utilizada por políticos por
+- **03:48.52** grandes players do mercado digital por
+- **03:50.88** pessoas que querem influenciar Multidões
+- **03:53.60** e Aristóteles na retórica Ele
+- **03:55.76** desenvolveu uma estrutura uma estrutura
+- **03:59.76** de persuasão que era pautada em três
+- **04:01.88** grandes princípios tá ela éa pautada em
+- **04:05.08** três grandes
+- **04:06.80** princípios um princípio chamado
+- **04:10.12** etos um princípio chamado
+- **04:13.24** Patos e um princípio chamado
+- **04:16.68** Logos e esses três princípios que
+- **04:19.64** formavam essa estrutura de três
+- **04:24.68** atos era justamente o que quem queria
+- **04:28.52** persuadir o outro
+- **04:30.44** precisava Para que a persuasão se
+- **04:32.56** tornasse funcional então na prática etos
+- **04:36.08** nós estamos falando sobre tomar o espaço
+- **04:40.48** moral Patos nós estamos falando sobre
+- **04:43.36** tomar o espaço
+- **04:45.60** emocional e Logos sobre o espaço lógico
+- **04:50.12** e moral emocional e lógico são as três
+- **04:54.04** grandes motivações
+- **04:55.88** são as três grandes razões de motivação
+- **04:58.88** do ser humano Então isso é importante
+- **05:00.64** vocês entenderem antes de eu abrir aqui
+- **05:02.72** a estrutura do Pit e ensinar para vocês
+- **05:05.44** a fazer na prática com alguns exemplos
+- **05:07.32** mesmo é vocês entenderem isso o ser
+- **05:10.04** humano ele não tem uma motivação de
+- **05:13.00** compra
+- **05:14.76** né única e exclusivamente lógica e a
+- **05:18.68** lista dos entregáveis o showroom dos
+- **05:20.88** entregáveis o dizer o que o seu produto
+- **05:23.00** faz quantas aulas tem lá dentro o que
+- **05:25.12** que tá acontecendo dentro do produto
+- **05:27.08** Quantos meses são de mentoria quantos
+- **05:28.92** entregáveis tem acompanhamento E por aí
+- **05:30.68** vai nada mais é do que Logos um
+- **05:33.08** argumento lógico ou seja óbvio que isso
+- **05:36.84** precisa est
+- **05:38.84** presente mas não é a primeira coisa que
+- **05:41.48** eu vou dizer pro sujeito não é a
+- **05:44.04** primeira coisa que eu vou dizer pro
+- **05:45.28** sujeito antes de eu enfiar um
+- **05:48.08** argumento Lógico eu preciso começar com
+- **05:52.08** argumento moral chamado de etos ou e um
+- **05:56.24** argumento emocional chamado de Patos de
+- **05:59.08** uma forma aqui o argumento moral chamado
+- **06:01.56** de éos vai gerar uma coisa chamada
+- **06:04.88** congruência vai gerar
+- **06:07.80** autoridade vai gerar
+- **06:11.76** rapor para que depois eu venha para o
+- **06:16.72** Patos onde eu vou fazer um conteúdo
+- **06:21.76** emocional vou gerar sonho vou gerar
+- **06:27.84** indignação vou mexer com as emoções
+- **06:30.48** desse sujeito para só no terceiro
+- **06:32.80** momento eu vir com argumento Lógico
+- **06:35.52** entregáveis
+- **06:40.04** né tempo de
+- **06:44.56** curso
+- **06:46.28** preço e por aí vai beleza então hoje a
+- **06:50.92** gente vai explorar essa lógica desses
+- **06:52.80** três argumentos de Aristóteles né o
+- **06:55.24** argumento moral o argumento emocional em
+- **06:58.76** seguida o argumento lógico como é que
+- **07:01.52** isso fica na prática num Pit de vendas a
+- **07:03.80** gente tem que entender que essa ordem de
+- **07:05.80** etos Patos e Logos ela faz um caminho
+- **07:10.04** ela faz um caminho então se eu quero
+- **07:12.68** convencer alguém de alguma cois a
+- **07:14.72** primeira coisa que eu preciso que essa
+- **07:16.36** pessoa tenha na cabeça primeira coisa
+- **07:18.36** que eu preciso que o meu que o meu
+- **07:19.64** cliente tenha na cabeça beleza é uma
+- **07:23.64** conexão de um território moral é uma
+- **07:26.12** identificação
+- **07:30.64** é preciso que ele saiba que eu tô
+- **07:32.16** falando com
+- **07:33.36** ele eu preciso gerar uma coisa chamada
+- **07:37.96** concordância mesmo que uma concordância
+- **07:40.48** inconsciente então por exemplo ao invés
+- **07:43.28** de eu começar um discurso persuasivo vou
+- **07:45.96** dar um exemplo para vocês bem prático
+- **07:47.48** aqui ao invés de eu começar um discurso
+- **07:49.44** persuasivo assim olha eu acredito que o
+- **07:52.52** Brasil deveria deixar de ser uma
+- **07:55.36** democracia e passar a ser uma monarquia
+- **07:58.44** absolutista
+- **08:01.96** porque isso nos traria mais paz e nos
+- **08:04.64** traria mais ordem S um argumento Ok é um
+- **08:08.40** argumento que eu quero colocar na sua
+- **08:10.44** cabeça comear com Logos seria comear
+- **08:13.40** direto com esse argumento dizendo Olha
+- **08:15.08** eu acredito que o Brasil deve ser uma
+- **08:17.68** democracia como é que seria um argumento
+- **08:20.52** retórico como é que seria um argumento
+- **08:22.80** retórico eu começaria assim ó
+- **08:25.28** concorda que ninguém cuida melhor de uma
+- **08:27.80** casa do que uma família
+- **08:30.20** concorda que ninguém cuida melhor de uma
+- **08:31.76** casa do que uma família você vai dizer o
+- **08:33.16** qu para mim sim concorda que o seu pai e
+- **08:36.36** a sua mãe deram o melhor que eles
+- **08:39.28** puderam e assim como você também vai dar
+- **08:41.92** o melhor que você puder para cuidar da
+- **08:44.20** sua casa do seu lar e dos seus
+- **08:48.52** filhos mas imagina se a sua casa mudasse
+- **08:52.24** de dono a cada 4 anos imagina se a sua
+- **08:55.64** casa mudasse de pai e de mãe a cada 4
+- **08:58.84** anos
+- **09:00.48** você seria uma criança boa você seria
+- **09:02.96** alguém que ia evoluir como é que você ia
+- **09:05.00** conseguir evoluir se a todo momento a
+- **09:07.60** cada 4 anos você mudasse de pai e de
+- **09:10.44** mãe como é que a moral dessa criança
+- **09:13.04** poderia ser
+- **09:14.60** formada você não se sentiria
+- **09:16.64** extremamente triste você não se sentiria
+- **09:19.00** extremamente
+- **09:22.56** frustrada percebe
+- **09:25.08** imagina senti o abandono dentro do seu
+- **09:27.88** coração
+- **09:31.20** é por isso que assim como uma
+- **09:33.20** família cuida melhor da sua casa por ser
+- **09:37.40** a casa daquela família uma família
+- **09:39.76** também deve cuidar melhor de um
+- **09:42.12** país se o país tiver o nome de uma
+- **09:45.04** família ele então tem uma tendência
+- **09:47.52** muito maior a prosperar por isso o
+- **09:48.96** Brasil deveria voltar a ser uma
+- **09:54.00** monarquia que que é mais
+- **09:56.24** persuasivo porque o que que eu fiz aqui
+- **09:58.40** ó primeira coisa eu comecei com
+- **10:01.96** etos eu comecei com
+- **10:04.88** etos concorda comigo
+- **10:10.52** que concorda comigo o qu coisa do senso
+- **10:15.32** comum então eu pego uma coisa do senso
+- **10:18.64** comum e Gero uma concordância com esse
+- **10:20.76** senso comum concorda comigo que ninguém
+- **10:23.64** vai cuidar melhor de uma casa do que uma
+- **10:26.08** família você vai dizer para mim é claro
+- **10:28.60** para eu já tô preparando moralmente
+- **10:32.68** seu cérebro su mente para receber o
+- **10:35.52** argumento eu gerei uma primeira
+- **10:38.12** concordância eu gerei um primeiro sim
+- **10:40.04** depois eu vou lá e apelo pro emocional
+- **10:42.48** imaginao o sentimento de abandono da sua
+- **10:45.04** casa mudar de dono a cada 4 anos pensa
+- **10:48.28** você viveu 20 anos da sua vida imagina
+- **10:51.28** viver a cada 5 anos da sua vida com uma
+- **10:53.52** família
+- **10:55.52** diferente que não queria a sua
+- **10:57.60** Prosperidade que não queria o seu que
+- **10:59.76** não queria ser amadurecimento que queria
+- **11:02.36** só mandar em você queria só ter poder
+- **11:04.20** sobre você é isso que acontece com a
+- **11:06.60** República ou seja eu vim para Patos que
+- **11:09.64** é um argumento
+- **11:12.40** emocional tão entendendo ou não eu vim
+- **11:14.80** para Patos que é um argumento emocional
+- **11:17.08** eu comparei a
+- **11:20.04** república com uma criança abandonada que
+- **11:23.40** muda de pai a cada 4 anos um órfão que
+- **11:26.60** muda de Lara a cada 4 anos dizendo que
+- **11:28.56** ela vai ficar de funcional e eu termino
+- **11:30.84** trazendo Logos o Brasil deveria ser uma
+- **11:37.36** monarquia isso é um exemplo isso é um
+- **11:40.24** exemplo isso é um exemplo mas faz
+- **11:42.92** sentido ou não escreve
+- **11:44.68** aí com isso a gente chega ao nosso
+- **11:47.76** roteiro com isso a gente chega ao nosso
+- **11:50.72** roteiro do Pit de vendas que todos vocês
+- **11:53.48** que ativaram lá a automação dentro
+- **11:56.64** daqueles 2000 comentários lá receberam
+- **11:59.60** esse roteiro PR vocês conseguirem
+- **12:02.20** utilizar junto comigo e acompanhar aqui
+- **12:04.12** junto comigo então acompanha aqui junto
+- **12:06.28** comigo ó estrutura de pit de vendas
+- **12:10.24** beleza estrutura de pit de vendas
+- **12:13.12** ideológico vamos dar uma olhada aqui
+- **12:14.88** nele deixa eu diminuir o meu tamanhinho
+- **12:16.44** aqui vocês continuam me vendo bem né mas
+- **12:18.72** eu quero que vocês vejam mais o roteiro
+- **12:20.56** do que qualquer outra coisa tão vendo
+- **12:22.08** aqui então qual é que é a primeira coisa
+- **12:24.60** que eu faço nessa estrutura de Pit eu
+- **12:26.44** vou começar o meu Pit Então imagina eu t
+- **12:28.36** lá no meu Lan
+- **12:30.12** eu tô lá no meu
+- **12:31.76** webinário eu tô lá entregando meu
+- **12:33.84** conteúdo dizendo olha vai por aqui vai
+- **12:35.52** por aqui faz isso faz aquilo faz assado
+- **12:37.48** imagina que eu tô por exemplo no nicho
+- **12:39.48** de investimento tá tô dizendo Olha é
+- **12:41.92** melhor alugar do que comprar você tem
+- **12:44.44** que você não precisa viver escravo do
+- **12:46.92** dinheiro é o dinheiro que tem que ser
+- **12:48.44** seu escravo você tem que fazer o
+- **12:50.20** dinheiro trabalhar para você beleza essa
+- **12:52.28** é a conclusão da Live Essa é a conclusão
+- **12:54.88** da minha Live de lançamento preciso
+- **12:56.84** fazer o dinheiro trabalhar para mim
+- **12:59.20** correto beleza essa é a conclusão faça o
+- **13:02.08** dinheiro trabalhar para você aí eu vou
+- **13:05.08** começar o pit primeira coisa que eu faço
+- **13:07.92** no Pit levantada de
+- **13:10.84** muro o pit Não começa quando você faz a
+- **13:13.84** oferta o pit começa muito antes da
+- **13:15.56** oferta o pit ele é um storytelling ele é
+- **13:18.16** uma narrativa que conecta o conteúdo com
+- **13:20.68** a oferta o Pit não é a oferta a oferta é
+- **13:23.68** uma parte do Pit Ok guardem isso a
+- **13:27.28** oferta fazer um pit Pit de vendas bom
+- **13:30.32** Pit de vendas como esse roteiro aqui que
+- **13:32.40** dobrou a taxa de conversão de todo mundo
+- **13:34.32** que eu ensinei e usou não é sobre fazer
+- **13:38.00** oferta fazer a oferta é uma das últimas
+- **13:40.80** partes do Pit é uma das últimas partes
+- **13:43.16** do Pit aqui a gente começa com quê com
+- **13:46.44** uma levantada de muro que que é
+- **13:49.36** levantada de muro imagina que eu tô numa
+- **13:51.68** Live e essa Live tá com sei lá 1000
+- **13:54.56** pessoas na Live Beleza tem 1000 pessoas
+- **13:58.20** ao vivo na Live
+- **14:00.28** que que eu quero tirar da Live eu quero
+- **14:03.84** excluir da Live quem não vai
+- **14:06.64** comprar e manter na Live só quem vai
+- **14:10.12** comprar só com quem eu tô falando e é
+- **14:12.88** por isso que a gente entra nesse
+- **14:14.84** primeiro momento que é levantada de
+- **14:17.04** muros de etos tá onde eu Gero uma
+- **14:20.40** concordância e uma identificação com o
+- **14:23.08** meu cliente ideal o objetivo aqui é
+- **14:26.12** segmentar claramente
+- **14:29.16** para quem eu quero e vou
+- **14:31.20** vender podem ter 1000 pessoas na Live
+- **14:33.72** podem ter 900 pessoas na Live não tem
+- **14:36.04** problema eu quero segmentar claramente
+- **14:38.24** para quem eu vou
+- **14:40.88** vender percebe então eu começo dizendo
+- **14:43.96** por exemplo agora eu quero falar
+- **14:45.48** especificamente com você que é um pai de
+- **14:48.24** família
+- **14:49.76** Brasileiro que trabalha todos os dias e
+- **14:54.04** tudo que quer é ver a felicidade e a
+- **14:56.28** tranquilidade nos olhos dos seus filhos
+- **14:58.00** sim ou não escreve aqui quem é um pai de
+- **15:01.20** família e se importa mais
+- **15:04.44** com o bem-estar da própria família do
+- **15:07.68** que até com bem-estar do país inteiro
+- **15:09.56** porque o país não vai te ajudar mas você
+- **15:11.68** pode que que eu fiz aqui eu
+- **15:14.76** segmente aí eles vão ir lá nos
+- **15:17.20** comentários e vão escrever o quê
+- **15:19.68** eu eu
+- **15:22.84** né Escreve aí eu quem é que é um pai de
+- **15:25.88** família que quer ver sua mulher e seus
+- **15:28.04** filhos bem
+- **15:29.84** Mais até do que qualquer político
+- **15:31.64** qualquer governo porque ninguém vai te
+- **15:32.88** ajudar mas você vai escreve aqui quem é
+- **15:35.80** aí ele vai escrever eu quando ele
+- **15:38.36** escreve eu o que que ele gerou ele gerou
+- **15:40.36** uma
+- **15:42.08** concordância ele gerou um
+- **15:44.92** raport ele gerou uma coisa chamada
+- **15:47.60** identificação ele falou eita ele tá
+- **15:50.12** falando comigo ó ele tá falando comigo
+- **15:52.24** ele vai parar para prestar atenção sacou
+- **15:54.64** el vai parar para prestar atenção porque
+- **15:56.24** bom tá falando comigo falando com os
+- **15:58.76** meus meus anseios tá falando com com com
+- **16:00.68** aquilo que eu sou ele tá me descrevendo
+- **16:02.60** então eu levanto o muro eu tiro da Live
+- **16:05.80** todo mundo que não é o meu cliente todo
+- **16:07.96** mundo que eu não quero vender e eu falo
+- **16:10.12** por exemplo nesse curso de investimento
+- **16:12.40** só para esse pai de família ou nesse
+- **16:14.52** caso aqui Como tá o exemplo no próprio
+- **16:16.16** roteiro ó quero falar especificamente
+- **16:18.00** com você que é um empreendedor digital e
+- **16:20.00** tá lutando para se destacar no mercado
+- **16:21.76** saturado você sente que tá fazendo de
+- **16:23.68** tudo mas ainda não tá vendo o resultado
+- **16:25.60** que deseja isso aqui é para
+- **16:27.92** você Opa tá falando comigo gerei raport
+- **16:31.08** isso é para
+- **16:32.56** você vai sair aí então eu tinha lá por
+- **16:35.76** exemplo aqui 1000 pessoas na Live né eu
+- **16:38.56** tinha 1000
+- **16:39.96** pessoas ao vivo nesse
+- **16:44.52** momento eu vou ter agora 600 pessoas ao
+- **16:47.80** vivo 400 não eram esse cliente e aí eu
+- **16:52.40** não preciso pensar o meu Pit em todo
+- **16:54.24** mundo eu já faço o pit só para quem tá
+- **16:57.56** ali e para qu eu realmente vou
+- **17:00.80** vender é a primeira coisa aí a segunda
+- **17:03.68** coisa é etos que é mais identificação
+- **17:06.20** com o cliente ideal então eu comeo
+- **17:08.28** levantando um muro para ti da liveo
+- **17:11.00** mundo que não vai
+- **17:12.88** compr descrevo claramente com quem eu
+- **17:16.00** falando e trum El de senso comum
+- **17:19.68** concordância identificação escreve aí
+- **17:22.84** senso comum então aqui para fazer o etos
+- **17:25.56** Tá eu vou usar senso comum
+- **17:30.40** barra inconsciente coletivo
+- **17:33.52** né coisas que todo mundo sabe que todo
+- **17:36.12** mundo pensa que todo mundo obviamente
+- **17:37.64** concorda tipo concorda comigo que uma
+- **17:39.80** mãe vai querer o bem-estar dos próprios
+- **17:41.36** filhos ou seja lógico [ __ ] né eu vou
+- **17:43.80** usar senso comum eu vou usar
+- **17:48.20** concordância ou vou usar
+- **17:51.88** identificação n vou usar identificação
+- **17:55.20** algo com que esse cliente se identifique
+- **17:58.32** se primeiraa do Pit de vendas então eu
+- **18:01.64** levanto o
+- **18:03.04** muro ti da Live quem não é o meu cliente
+- **18:06.56** separ o joio do trigo Essa é primeir eu
+- **18:08.76** ch num segundo moment queos com o
+- **18:11.56** cliente ideal euer um elemento forte de
+- **18:15.36** identificação para esse Lead sinta que
+- **18:19.72** eu sei mais sobre ele do que ele mesmo
+- **18:21.48** então vou dizer assim ó eu já tive Onde
+- **18:23.64** você tá agora eu sei como é frustrante
+- **18:25.84** se dedicar ao seu negócio e não ver o
+- **18:27.48** retorno
+- **18:29.92** a gente que é empreendedor digital
+- **18:32.04** trabalha todo dia para caramba né dá
+- **18:34.96** nosso sangue pelos nossos
+- **18:37.24** negócios Escuta gente dizendo que
+- **18:39.40** Empresário é vagabundo Escuta gente
+- **18:41.12** dizendo que Empresário é do mal que
+- **18:43.96** Empresário é explorador mas é você que é
+- **18:46.88** o mais
+- **18:47.92** explorado que sai todo dia de casa
+- **18:51.00** querendo dar uma vida melhor pra sua
+- **18:52.44** família querendo crescer o seu
+- **18:54.52** negócio e não encontra uma saída é ou
+- **18:58.12** não
+- **19:00.16** Opa sim outro sim então já ganhei um
+- **19:02.96** segundo sim aqui eu ganhei o primeiro
+- **19:05.48** sim que é o Sim sou eu e eu ganho o
+- **19:07.76** segundo
+- **19:09.72** sim e isso já faz uma transição pro
+- **19:14.76** Patos então aqui eu Gero
+- **19:20.08** identificação e já
+- **19:22.48** conecto diretamente com uma conexão
+- **19:25.68** emocional que é o segundo nível que é
+- **19:27.72** Patos onde a primeira coisa que eu faço
+- **19:30.00** é tocar na
+- **19:32.40** ferida Quantas vezes você já não ficou
+- **19:35.00** desmotivado Quantas vezes você já não
+- **19:37.28** pensou em desistir Quantas vezes você já
+- **19:39.68** não trabalhou o dia
+- **19:41.36** inteiro não botou dinheiro no
+- **19:45.52** bolso e no final das contas ainda correr
+- **19:48.56** o risco de tomar um trabalhista dos seus
+- **19:50.56** colaboradores ninguém luta pelo
+- **19:52.40** empresário nesse país só o empresário
+- **19:56.40** luta por si mesmo no Brasil e e vocês
+- **19:59.12** sabem muito bem disso você sabe que
+- **20:01.24** somos nós que carregamos esse país nas
+- **20:03.28** costas que somos nós que viramos noite
+- **20:05.44** sem dormir e somos nós que sustentamos a
+- **20:08.60** economia alimentamos nossos filhos
+- **20:11.12** alimentamos nossos
+- **20:15.80** colaboradores e no final das contas
+- **20:18.08** temos que ter medo da próxima fatura
+- **20:19.88** temos que ter medo do
+- **20:21.72** governo e ainda temos que ter medo de
+- **20:23.96** processo trabalhista de colaborador
+- **20:29.12** ou seja o que que eu tô fazendo eu tô
+- **20:31.96** listando de uma maneira muito detalhada
+- **20:35.28** as feridas
+- **20:39.80** emocionais né eu tô enfiando a faca com
+- **20:43.24** álcool dentro da ferida do sujeito ele
+- **20:46.44** ele já tava identificado comigo né ele
+- **20:48.36** já me deu dois SS percebe aqui em cima
+- **20:51.20** ele já me deu dois
+- **20:53.48** SS ele já me disse sim é eu sou esse
+- **20:56.80** empresário e ele já disse sim é É eu tô
+- **20:58.96** frustrado mesmo eu já gerei etos e
+- **21:01.28** raport com
+- **21:04.08** ele já passei pela fase de tomar o Moral
+- **21:07.12** de mexer com as crenças dele então agora
+- **21:09.16** eu posso ir lá pegar uma faca flamejante
+- **21:11.60** passar no no joelho ralado do sujeito
+- **21:14.00** para ele caramba É verdade cara é
+- **21:16.16** verdade é verdade a gente luta por esse
+- **21:17.96** país ainda é chamado de empresário
+- **21:19.72** capitalista malvadão cansei
+- **21:23.84** disso E aí eu vou fazer tipo un Spin
+- **21:26.36** selling eu vou eu vou tocar nas ferida
+- **21:29.52** nas dores emocionais do sujeito não nas
+- **21:32.04** dores Racionais porque ninguém compra
+- **21:33.48** por do racional o motivo de compra nunca
+- **21:36.00** é racional é sempre moral ou emocional
+- **21:38.68** tá e eu vou direto pras implicações vou
+- **21:42.40** direto pras implicações
+- **21:44.56** dessas
+- **21:48.12** dores você fica com medo do
+- **21:50.84** boleto você tem que ficar correndo atrás
+- **21:53.52** do prejuízo para pagar as contas dia 5
+- **21:56.52** sai sua folha de pagamento e você fica
+- **21:58.88** como é que vai pagar as
+- **22:01.96** contas você não tá
+- **22:04.28** cansado você empreendeu para ter
+- **22:06.64** liberdade você empreendeu para dar uma
+- **22:08.16** vida melhor pra sua família mas o tempo
+- **22:10.20** que você menos passa na vida é com a sua
+- **22:12.28** família tô
+- **22:14.88** errado a energia tem que tá alta eu vou
+- **22:17.08** falar sobre isso no final tô errado não
+- **22:19.72** tô
+- **22:22.44** errado tá estragando a tua saúde mental
+- **22:25.52** te deixa ansioso com medo
+- **22:30.80** Cadê a vida de liberdade que você buscou
+- **22:32.76** quando começou a
+- **22:34.72** empreender Ou seja eu tô falando como as
+- **22:37.36** dores impactam a vida do cliente e aí
+- **22:40.84** depois que eu falo dessas implicações
+- **22:43.96** ou seja voltando toca na ferida eu Listo
+- **22:48.52** as principais
+- **22:52.20** dores toco na
+- **22:54.68** ferida alimento a indignação e o
+- **22:57.76** sofrimento do sujeito Depois eu
+- **23:03.96** tangibilização que ele sabe que tão no
+- **23:07.08** cotidiano dele né aqui é
+- **23:10.40** citar
+- **23:13.48** situações do
+- **23:15.60** cotidiano cito situações do cotidiano do
+- **23:18.68** Lead para ele falar caramba É verdade eu
+- **23:21.44** vivo isso todos os dias e aí eu cito o
+- **23:26.16** problema o Real problema que eu vou
+- **23:28.76** combater até agora eu só falei de Dores
+- **23:30.48** eu não falei de problema dores são as
+- **23:32.88** coisas que ele sente problema é a causa
+- **23:35.96** dessas dores que ele
+- **23:37.96** sente aí eu vou citar o problema tudo
+- **23:41.64** isso
+- **23:42.44** acontece porque você não sabe construir
+- **23:45.92** uma
+- **23:47.44** equipe autogerenciável
+- **23:51.80** Então seu problema não é de vendas seu
+- **23:54.40** problema é de gestão
+- **23:58.96** porque com esse problema de gestão
+- **24:00.88** parece que você é a pessoa que mais
+- **24:02.52** trabalha na sua empresa parece que você
+- **24:04.96** contrata um monte de gente paga um
+- **24:06.84** dinheirão para essas pessoas corre risco
+- **24:09.00** de tomar processo trabalhista férias 13º
+- **24:11.88** mas é você que nunca tira férias com a
+- **24:13.84** sua família porque você não consegue
+- **24:16.24** gerir bem os seus
+- **24:17.96** colaboradores porque a sua empresa não
+- **24:20.44** funciona sem
+- **24:26.64** você que a sua empresa não funciona sem
+- **24:30.68** você então o problema eu eu mostrei para
+- **24:34.40** ele que esse é um problema de
+- **24:37.68** gestão E aí tem um segredo tá primeiro
+- **24:41.08** segredo do
+- **24:42.28** Pit isso acontece porque a sua empresa
+- **24:45.04** não funciona sem você mas isso não é
+- **24:47.48** culpa
+- **24:49.60** sua isso não é culpa
+- **24:55.04** sua aí eu vou aqui citar o inimigo em
+- **25:00.42** [Música]
+- **25:01.68** comum ainda dentro do patos tá ainda
+- **25:05.44** dentro do
+- **25:07.08** emocional mas nada disso é culpa
+- **25:12.08** sua a culpa é do gestores tradicionais
+- **25:15.96** que não viram o digital
+- **25:17.88** chegar e que te ensinam a tratar sua
+- **25:21.80** empresa igual você aprendeu na faculdade
+- **25:25.08** a culpa é do sistema educacional que te
+- **25:27.52** ensinou tudo menos a empreender tudo
+- **25:30.72** menos a lidar com dinheiro tudo menos a
+- **25:33.36** criar fluxo de
+- **25:35.84** caixa a faculdade falhou com você a
+- **25:39.08** educação brasileira falhou com você
+- **25:41.20** porque eles te ensinaram tudo menos a
+- **25:43.44** ficar rico e ainda colocaram na cabeça
+- **25:45.48** dos seus colaboradores que Empresário é
+- **25:47.40** do mal essa doutrinação que acontece nas
+- **25:50.60** escolas e faculdades do
+- **25:52.96** Brasil ninguém nunca te ensinou a
+- **25:55.60** empreender ninguém nunca teou escer te
+- **25:59.04** ensinaram a ser
+- **26:00.68** pobre ou seja que que eu fui aqui eu eu
+- **26:03.64** coloquei um inimigo em
+- **26:05.84** comum coloquei um inimigo
+- **26:09.28** ameaçador não é culpa sua te ensinaram
+- **26:16.52** assim que que eu faço nessa hora né eu
+- **26:19.84** libero o meu cliente ideal eu libero o
+- **26:22.68** meu Lead ele já se identificou com tudo
+- **26:26.64** ele já olhou para as dores e disse
+- **26:29.32** caramba são as minhas dores ele já olhou
+- **26:31.52** pra situação etos né ele já olhou pra
+- **26:34.04** situação de identificação e viu
+- **26:36.44** congruência Portanto ele me deu
+- **26:38.00** autoridade porque ele né viu ali
+- **26:40.44** congruência disse caramba tá falando
+- **26:42.60** comigo mesmo caramba tenho essas dores
+- **26:45.24** mesmo né o tocar na ferida tenho essas
+- **26:47.56** dores mesmo É isso
+- **26:50.00** aí isso realmente acontece na minha vida
+- **26:54.08** ah entendi é um problema de gestão nossa
+- **26:57.44** como eu nunca vi isso não é culpa minha
+- **27:00.40** Ah é culpa do sistema educacional É
+- **27:03.16** verdade eu nunca fui ensinado mesmo essa
+- **27:05.24** faculdade babaca
+- **27:07.16** nãoé e
+- **27:09.20** aí eu faço aqui um senoide
+- **27:12.40** emocional eu tava no negativo né eu tava
+- **27:15.52** 100% aqui no
+- **27:20.08** negativo aí eu vou vir aqui e vou puxar
+- **27:23.28** pro positivo tava até agora no negativo
+- **27:26.80** nãoé
+- **27:29.08** tudo até aqui foi falando de Dores
+- **27:31.80** ó Foi tocando no no
+- **27:34.52** mal no sentido negativo da coisa em
+- **27:37.72** sentimentos negativos eu vou
+- **27:39.60** transicionar eu tava no negativo eu vou
+- **27:42.20** puxar pro positivo fazer uma coisa que a
+- **27:44.56** gente chama de senoide emocional que é
+- **27:47.16** essa variação de Emoções tipo o bip do
+- **27:49.80** médico a faculdade nunca te ensinou a
+- **27:54.24** empreender mas agora imagina se você
+- **27:57.32** pudesse em apenas 12 semanas saber tudo
+- **28:01.32** sobre dinheiro enriquecimento
+- **28:03.36** empreendedorismo e gestão de pessoas que
+- **28:05.40** a faculdade nunca te
+- **28:09.12** ensinou que não existe faculdade para
+- **28:11.80** empreendedor no Brasil e o MBA de Gestão
+- **28:15.52** que você fez funcionava há 300 anos
+- **28:18.16** atrás porque o sistema educacional é
+- **28:21.92** desatualizado Imagina você acordar numa
+- **28:24.80** segunda-feira com a sua família
+- **28:28.92** e saber que a sua empresa tá rodando que
+- **28:31.76** os negócios estão crescendo que os novos
+- **28:33.96** Clientes estão entrando que as coisas
+- **28:35.76** estão vendendo e que você finalmente Vai
+- **28:37.96** conquistar a liberdade que você começou
+- **28:40.56** a empreender para
+- **28:42.52** ter né É Uma Super promessa aspiracional
+- **28:46.24** e
+- **28:47.12** inspiracional que toca no sonho não no
+- **28:49.80** meio não no método entendeu eu não tô
+- **28:52.36** falando de método aqui não é imagine ter
+- **28:54.96** aulas práticas é imagina acordar no num
+- **28:58.32** segunda-feira e escolher não ir pro seu
+- **29:01.40** escritório imagina acordar levantar numa
+- **29:04.96** segunda-feira e escolher não ir pro seu
+- **29:06.80** escritório escolher dormir um pouco mais
+- **29:09.04** com a sua mulher escolher dar um beijo
+- **29:10.92** nos seus
+- **29:12.52** filhos escolher tomar um café da manhã
+- **29:15.24** com calma com as pessoas que você mais
+- **29:16.92** ama sabendo que nos negócios tudo tá
+- **29:22.44** acontecendo sem medo de falir sem medo
+- **29:24.92** de ter gente te roubando sem medo de
+- **29:26.60** estar perdendo dinheiro porque lá no
+- **29:28.24** fundo você sabe que tudo tá acontecendo
+- **29:30.44** da melhor forma possível e a gestão da
+- **29:32.88** sua empresa funciona sem
+- **29:36.44** você aí eu vou apresentar a solução que
+- **29:39.92** é o método só aqui eu vou falar do
+- **29:42.04** método É por isso que você tem que
+- **29:44.60** aprender a ter uma
+- **29:49.88** equipe TR P sei lá que é
+- **29:55.20** pessoas processos
+- **29:59.04** e tô inventando agora tá gente pessoas
+- **30:02.04** processos e propósito tô inventando
+- **30:05.04** agora é por isso que você precisa
+- **30:07.08** aprender o que eu chamo de equipe 3P que
+- **30:09.48** foi o que eu te ensinei nessa aula até
+- **30:13.72** agora uma equipe 3P é uma equipe com as
+- **30:17.32** pessoas certas os processos certos e o
+- **30:20.16** propósito certo para que a sua empresa
+- **30:22.12** cresça sem você precisar tá presente o
+- **30:24.24** tempo todo e puder ter a liberdade que
+- **30:26.20** você sempre sonhou
+- **30:29.96** né
+- **30:32.64** percebe aí eu apresento aqui a
+- **30:35.52** ferramenta né a solução que é a
+- **30:38.68** ferramenta para alcançar o sonho você
+- **30:41.36** percebe que lá em cima no
+- **30:43.72** etos eu gerei identificação e
+- **30:46.64** pertencimento então o objetivo do etos é
+- **30:49.36** gerar identificação e pertencimento é o
+- **30:52.00** cara sentir que você tá falando com ele
+- **30:53.60** entendeu Nossa ele tá falando comigo é
+- **30:56.48** para mim isso aí é comigo isso aqui já
+- **30:58.88** quebra a maior parte das objeções
+- **31:01.20** identificação e
+- **31:09.04** pertencimento
+- **31:12.16** percebe logo depois na tocada da ferida
+- **31:16.20** eu Gero indignação eu faço o cara ficar
+- **31:18.96** indignado puto irritado com a situação
+- **31:22.32** dele irritado porque o inimigo fez isso
+- **31:24.68** com ele irritado porque ele não consegue
+- **31:27.36** sozinho aí eu vou lá e vou botar a culpa
+- **31:29.24** no inimigo comum externo eu vou mostrar
+- **31:31.52** para ele que não é culpa dele el vai
+- **31:32.88** ficar indignado e agora no Son eu trago
+- **31:38.68** Esperança partir do Son aqui eu V trazer
+- **31:42.16** Son eu vou trazer
+- **31:46.48** esperanç para que só depois eu apresente
+- **31:50.32** a Fera que vai levar ele em direção a
+- **31:53.80** esse sonho e vai tirar ele dessa
+- **31:56.32** indignação
+- **32:01.96** até aqui tá fazendo sentido ou
+- **32:04.88** não então eu projeto ele no sonho né
+- **32:08.04** como quem diz bota o pirulito na boca da
+- **32:10.40** criança né eu vou lá e boto o pirulito
+- **32:12.84** na boca da criança projeto ele no
+- **32:15.76** sonho aí ele cara ele imaginou fodeu ele
+- **32:19.24** imaginou ele com a mulher em casa ele
+- **32:21.28** imaginou acordando numa segunda-feira
+- **32:23.52** igual aquele cantou hoje eu levantei da
+- **32:26.36** cama tomei meu C fé de beijinho nas
+- **32:29.20** crianças fodir com a mulher não tem um
+- **32:31.36** negócio assim então aí ele vai lá ele
+- **32:34.92** aca ele me Imagina ele acordando dando
+- **32:36.76** um beijo de língua na mulher
+- **32:39.08** dele tomando um café com as crianças
+- **32:41.80** ficando feliz de manhã e a empresa dele
+- **32:43.88** tá rodando segunda-feira de manhã ele tá
+- **32:45.52** ganhando dinheiro as coisas estão
+- **32:46.56** crescendo nenhum colaborador vai roubar
+- **32:49.20** ele ele não vai tomar um trabalhista a
+- **32:51.24** gestão funciona sem ele ele finalmente
+- **32:53.20** consegue ter liberdade você apresenta um
+- **32:55.36** método é isso que eu preciso gestão 3P
+- **32:59.12** né gestão 3P equipe 3P tudo que eu
+- **33:01.68** preciso caramba Pode crer faz todo
+- **33:03.64** sentido eu volto ele pra
+- **33:07.20** realidade Mas vamos ser sincero comigo
+- **33:09.96** hoje não é
+- **33:12.00** assim Pode parecer difícil visualizar
+- **33:14.60** essa
+- **33:15.52** realidade se você acordar hoje numa
+- **33:17.72** segunda-feira o teu WhatsApp vai est
+- **33:19.92** lotado de problemas vai tá todo mundo
+- **33:23.56** vindo atrás de você porque parece que só
+- **33:25.80** você trabalha na sua empresa
+- **33:29.64** aí eu relembro a
+- **33:32.04** indignação não tá fácil assim hoje Pode
+- **33:34.76** parecer difícil de acreditar eu sei e
+- **33:38.52** também era difícil de acreditar para mim
+- **33:40.40** no começo até eu desenvolver esse método
+- **33:42.16** e construir empresa grande de tal jeito
+- **33:44.68** e os meus mentorados que também
+- **33:47.04** construíram E aí sim eu falo do
+- **33:52.80** produto ô meu Deus Cala a boca
+- **34:00.48** ué aí aqui sim eu vou falar do
+- **34:04.32** produto então quando eu falo do produto
+- **34:07.36** num Pit de vendas vamos lá quando num
+- **34:09.76** Pit de vendas eu falo do
+- **34:12.76** produto eu primeiro tenho que gerar
+- **34:19.72** identificação depois eu tenho que gerar
+- **34:22.12** concordância
+- **34:27.92** depois eu tenho que gerar
+- **34:35.16** indignação depois eu tenho que gerar
+- **34:38.34** [Música]
+- **34:42.16** esperança depois eu preciso voltar à
+- **34:50.80** realidade para só depois apresentar o
+- **34:53.88** produto
+- **34:59.72** Então antes de você falar dos
+- **35:02.08** entregáveis antes de você explicar o que
+- **35:05.08** que é o seu produto tem um processo aqui
+- **35:08.96** tem um processo
+- **35:12.80** aqui de 1 2 3 4 C
+- **35:20.04** fases para que eu Me
+- **35:22.64** conecte moralmente
+- **35:25.20** né que é etos
+- **35:28.40** Me conecte emocionalmente que é
+- **35:33.88** Patos para só depois eu entrar com o
+- **35:37.52** argumento Lógico que é
+- **35:40.96** Logos Vocês estão
+- **35:43.52** entendendo vocês estão
+- **35:48.52** entendendo ou tá complexo bem simples né
+- **35:59.88** bem simples
+- **36:03.68** né
+- **36:05.92** ótimo ô meu Deus Cala a boca de bo aí
+- **36:10.48** depois disso aqui o que que eu vou fazer
+- **36:14.92** vou apresentar o produto aí eu apresento
+- **36:18.48** o
+- **36:19.28** produto apresento o
+- **36:24.12** produto né E foi pensando nisso que eu
+- **36:30.16** criei
+- **36:31.76** n e foi pensando nisso que eu criei a o
+- **36:36.76** produto a masterclass a mentoria a
+- **36:39.72** imersão a xpto comunidade [ __ ] eu vou
+- **36:43.24** apresentar o
+- **36:46.28** produto foi pensando nisso que eu criei
+- **36:48.96** a imersão gestão
+- **36:50.64** 3P que é uma imersão completa e prática
+- **36:53.68** onde você vai finalmente ter a certeza
+- **36:56.52** absoluta
+- **36:58.76** de que a sua empresa vai estar rodando
+- **37:00.36** sem você e você vai poder realizar
+- **37:03.08** aquele sonho de acordar de manhã numa
+- **37:05.72** segunda-feira sem um monte de incêndio
+- **37:08.32** para apagar no seu
+- **37:11.88** negócio é uma imersão de gestão para
+- **37:15.48** empresários que querem que o negócio
+- **37:17.32** Rode sozinho porque quem trabalha demais
+- **37:20.00** não tem tempo para crescer P Agora sim
+- **37:23.52** eu apresentei o produto eu apresentei o
+- **37:26.16** produto Mas eu ainda não revelei é a
+- **37:28.36** oferta aí só depois de apresentar o
+- **37:33.32** produto eu entro na oferta que que é a
+- **37:38.36** imersão tô contextualizando o produto
+- **37:40.96** ainda a agora já tô em logos ó já é o
+- **37:44.00** argumento Eu Já mexi com o cara
+- **37:46.24** moralmente já gerei conexão já gerei
+- **37:48.92** identificação já gerei raport quando eu
+- **37:51.48** Gero conexão identificação e raport que
+- **37:53.36** que acontece né lá em etos que que
+- **37:56.20** acontece aqui em etos quando eu faço
+- **37:58.28** isso eu abro eu faço o cara abrir a
+- **38:01.36** concordância dele para
+- **38:04.04** mim percebe eu faço ele abrir a
+- **38:07.72** concordância dele para mim ele concorda
+- **38:09.64** comigo ele fala nossa verdade ou seja
+- **38:12.44** ele tende a ter uma concordância o viés
+- **38:14.72** cognitivo da concordância faz ele
+- **38:16.92** concordar depois existe uma congruência
+- **38:19.00** uma percepção de autoridade uma
+- **38:20.84** percepção de rapor depois eu toco nele
+- **38:23.48** emocionalmente faço emocionalmente ele
+- **38:26.40** ficar indignado e depois ficar
+- **38:28.28** esperançoso o que desliga o fator
+- **38:30.60** crítico do
+- **38:31.76** sujeito faz ele ficar menos cético
+- **38:34.32** quando ele tá emocionado ele fica menos
+- **38:36.96** cético E aí é que eu de fato venho pro
+- **38:41.04** discurso lógico onde eu apresento minha
+- **38:43.28** solução apresento o meu produto e aí vou
+- **38:45.60** lá o que que é a imersão gestão
+- **38:49.44** 3P é uma imersão prática onde você vai
+- **38:52.84** entender tudo sobre pessoas processos e
+- **38:55.20** propósito e eu vou criar junto com com
+- **38:57.60** você seus processos seu sistema de
+- **38:59.76** gestão e a cultura da sua empresa para
+- **39:02.72** que a sua empresa trabalhe para você e
+- **39:04.48** não você trabalhe pra sua empresa pronto
+- **39:07.72** gerou proposta de
+- **39:10.48** valor para quem que é isso aqui gente
+- **39:12.72** isso aqui é para
+- **39:14.48** empresários empresários que em especial
+- **39:16.80** tão cansados de trabalhar demais e ter
+- **39:19.36** menos resultado é para empresários que
+- **39:21.68** já vendem bem mas tem empresas
+- **39:24.04** desorganizadas passam o dia inteiro
+- **39:26.28** apagando em 100
+- **39:29.68** tem dificuldade para conseguir
+- **39:34.68** crescer e olhar pro futuro porque tão o
+- **39:37.68** tempo todo olhando para problemas do
+- **39:43.76** presente
+- **39:46.92** não Ou seja eu expliquei que que é o
+- **39:51.48** produto O que é para quem é E aí sim eu
+- **39:56.44** entro nos
+- **39:57.96** eu faço que a gente chama de showroom
+- **39:59.92** dos entregáveis que que é showroom é
+- **40:03.44** passar
+- **40:05.16** rápido não é para ficando cada entreg
+- **40:09.60** com maior tempo do mundo porque esse não
+- **40:11.76** é o motivo de compr aqui é momento a
+- **40:14.68** gente entra no
+- **40:16.04** utilitário os entregáveis servem para
+- **40:18.88** dar segurança e tangibilizar o caminho
+- **40:21.40** mas o cara na hora que você começar a
+- **40:23.20** explicar os entregáveis você já tem que
+- **40:25.20** ter vendido entendeu
+- **40:27.76** nessa hora o pessoal tem que já tá
+- **40:29.24** pedindo o link não é para Nessa hora
+- **40:32.08** você começar a conscientizar sobre o
+- **40:33.80** produto eu já gerei identificação já
+- **40:36.68** gerei concordância já gerei congruência
+- **40:39.24** já gerei indignação já gerei
+- **40:42.48** esperança a hora que eu começo a
+- **40:44.96** explicar os entregáveis no Pit a
+- **40:48.08** audiência já tem que estar
+- **40:50.48** comprada o pessoal tem que est pedindo o
+- **40:53.20** pessoal tem que est pedindo pedindo
+- **40:56.24** pedindo por exemplo olha aqui deixa eu
+- **40:58.72** ver se vocês conseguem ver aqui a gente
+- **41:01.16** fez
+- **41:02.36** é essa semana um mentorado individual O
+- **41:07.16** Guilherme catani é um mentorado
+- **41:09.48** individual nosso ele abriu o carrinho
+- **41:12.96** ó ele abriu o carrinho deixa eu mostrar
+- **41:15.80** para
+- **41:17.68** vocês Cadê aqui
+- **41:20.84** ó na hora que ele começou a explicar os
+- **41:23.76** entregáveis Deixa eu ver se eu consigo
+- **41:25.44** enviar aqui pro meu iPad para vocês
+- **41:26.88** verem he Olha
+- **41:32.56** só na hora que ele
+- **41:34.96** começou
+- **41:38.72** Cadê não veio pelo
+- **41:47.48** airdrop calma aí tem um print aqui
+- **41:53.08** ó na hora que ele foi falar de
+- **41:55.32** entregáveis foi falar de preço olha só a
+- **41:58.88** galera já tava pedindo ó tinham
+- **42:01.52** 7 61 pessoas na Live na hora do Pit
+- **42:06.56** tinham 1000 antes dele começar o pit a
+- **42:09.00** ele segmentou ficaram 700 e olha o
+- **42:11.80** pessoal eu quero eu já faço parte onde
+- **42:15.00** faz a inscrição manda o link manda o
+- **42:18.16** link Cadê o link manda o link O pessoal
+- **42:20.68** já tava pedindo a hora que ele começou
+- **42:22.88** ele falou o preço o pessoal tava pedindo
+- **42:25.12** entendeu
+- **42:29.04** é isso aqui que tem que acontecer quando
+- **42:31.32** você faz o pit ideológico da forma
+- **42:33.40** correta é isso aqui que acontece cara é
+- **42:37.04** isso aqui que acontece quando você chega
+- **42:38.88** no showroom dos entregáveis
+- **42:41.52** e você vai falar quantas aulas são
+- **42:44.76** quantos módulos são quantos ebooks são
+- **42:47.80** que que tem lá dentro como é que é o
+- **42:49.24** acompanhamento Aí você faz a ancoragem
+- **42:51.24** de
+- **42:52.52** valor isso tudo junto custaria r 25.000
+- **42:57.56** mas hoje só
+- **43:01.92** hoje vai custar
+- **43:05.76** apenas sei lá
+- **43:08.68** 10.000
+- **43:10.60** 5.000 na hora que eu falo 5000 eu já
+- **43:14.52** vendi eu não vou começar a vender agora
+- **43:17.48** eu já fiz todo o pit eu já construí todo
+- **43:20.48** o caminho neural para você tomar a
+- **43:25.04** decisão agora eu só preciso falar o
+- **43:28.52** preço então eu faço um showroom rápido
+- **43:31.60** dos entregáveis que que tem lá dentro
+- **43:33.76** ancoro o valor em um valor
+- **43:36.40** maior que seria o valor separado dos
+- **43:39.08** entregáveis
+- **43:45.48** comparo
+- **43:47.04** beleza comparo com uma coisa comum
+- **43:50.60** comparo com coisas comuns do mercado com
+- **43:52.92** outros produtos do mercado as outras
+- **43:54.72** imersões de gestão custam 50 30.000
+- **43:58.00** quanto é que custa um MBA quanto é que
+- **44:00.04** custa uma pós--graduação
+- **44:01.80** Mas agora você tem a oportunidade de
+- **44:04.44** receber a faculdade da gestão
+- **44:06.36** empresarial por apenas 12 vezes você
+- **44:09.92** sempre começa pelo preço parcelado tá
+- **44:12.76** sempre falar primeiro o preço parcelado
+- **44:15.08** por apenas 12 vezes de R
+- **44:20.32** 497 onde já se viu o Brasil uma
+- **44:23.56** pós-graduação em gestão por qu R 400 por
+- **44:29.68** mês aí vem o CTA imperativo entra agora
+- **44:34.00** clica aqui pega o seu cartão de crédito
+- **44:36.56** preenche a sua inscrição porque essa
+- **44:38.68** vaga com esses bônus não vai est
+- **44:41.04** disponível por muito
+- **44:43.44** tempo o CTA tem que ser imperativo não
+- **44:47.40** pode ser uma coisa Ah quem quiser clica
+- **44:50.36** aí é clique agora é comando postura de
+- **44:52.92** comando sacou clica agora garante a tua
+- **44:55.64** inscrição e eu te vejo lá lá dentro não
+- **44:57.56** perde essa oportunidade porque vai ser a
+- **44:59.32** pior decisão da sua vida até aqui não
+- **45:02.36** foi culpa
+- **45:04.24** sua até aqui não foi culpa sua mas se
+- **45:08.20** você ver essa
+- **45:10.08** oferta e não tomar a decisão vai ser e
+- **45:13.96** você vai ser responsável pela reclamação
+- **45:16.08** da sua mulher de que você não fique em
+- **45:17.96** casa e a sua empresa pode est indo à
+- **45:19.96** ruína e a culpa vai ser sua porque até
+- **45:23.72** aqui não foi culpa sua você não aprendeu
+- **45:25.72** mas agora você tá tendo oportunidade de
+- **45:27.56** aprender e tá de novo deixando para trás
+- **45:29.72** essa
+- **45:34.36** oportunidade aí entra quebra de objeções
+- **45:39.20** então fiz o pit o pit aqui o CTA
+- **45:42.44** Normalmente quando é uma live de
+- **45:44.08** lançamento ou quando é um webinário ele
+- **45:46.76** acontece no TRS quartos Tá ele não é no
+- **45:49.92** final da Live Não façam um pit final de
+- **45:52.96** Live normalmente você faz a abertura o
+- **45:57.00** desenvolvimento do conteúdo você começa
+- **45:59.76** o
+- **46:01.24** pit faz a
+- **46:05.24** oferta e continua o
+- **46:11.96** conteúdo aí você vai entrar em quebra de
+- **46:14.72** objeções
+- **46:17.64** né quebra de objeções e aqui tem um
+- **46:21.56** negócio que não tá escrito no roteiro
+- **46:23.20** mas que eu vou entregar de presente para
+- **46:25.00** vocês vocês querem escreve aí sim se
+- **46:28.60** tiver uma chuva de sim eu entrego de
+- **46:31.44** presente aqui o ideal é você quebrar as
+- **46:34.68** objeções clássicas né Ou seja é para
+- **46:37.28** [Música]
+- **46:38.52** mim tem
+- **46:43.12** cases não tenho
+- **46:49.08** dinheiro não tenho
+- **46:54.04** tempo e garantia né
+- **46:59.84** só que o que que eu preciso fazer aqui
+- **47:02.20** que que eu preciso fazer aqui alternar
+- **47:04.96** isso aqui com 3 X3 três ciclos de
+- **47:09.72** três que que é três
+- **47:14.48** conteúdo quebra de
+- **47:19.40** objeção
+- **47:22.12** repite e eu vou repetir isso aqui três
+- **47:25.16** vezes depois que eu fiz a oferta eu vou
+- **47:29.04** fazer a oferta e depois da oferta eu vou
+- **47:31.88** lá e beleza vocês acham que acabou não
+- **47:34.56** acabou aí eu volto a entregar conteúdo a
+- **47:36.60** eu entrego conteúdo entrego conteúdo
+- **47:38.12** ensino ensino ensino ensino uso do
+- **47:41.00** conteúdo para quebrar objeção faço o
+- **47:44.24** repit lembrando agora você tem a
+- **47:46.72** oportunidade de entrar na imersão gestão
+- **47:49.24** 3P e ó como é que funciona a cultura
+- **47:52.40** aula aula aula aula aula volta quebra de
+- **47:55.72** objeção mais um Pit então depois depois
+- **47:59.08** normalmente o que que eu vou fazer aqui
+- **48:00.40** não é eu fiz essa
+- **48:04.32** estrutura levanta muro né que é
+- **48:07.76** identificação identificação é levanta
+- **48:10.08** muro aí concordância com o cliente ideal
+- **48:14.08** gera
+- **48:16.00** indignação posiciona o cara no futuro
+- **48:18.52** gerando
+- **48:19.80** Esperança faz ele voltar ao
+- **48:24.92** presente apresenta o produto e a
+- **48:29.16** solução para quem é não o que
+- **48:34.96** é o que
+- **48:38.44** é para quem
+- **48:43.40** é entregáveis
+- **48:54.48** ancoragem Aí eu entro com oferta
+- **48:57.12** Irresistível
+- **49:06.44** E aí
+- **49:08.72** CTA que é o passo 12 depois o passo 13
+- **49:13.08** ele se torna
+- **49:16.40** repetitivo Beleza o passo 13 ele se
+- **49:19.76** torna
+- **49:20.92** repetitivo é conteúdo
+- **49:27.04** quebra de
+- **49:31.00** objeção
+- **49:32.60** repite E aí normalmente que que eu vou
+- **49:35.20** fazer aqui 3 X3 três ciclos de três
+- **49:39.80** então é três ciclos de conteúdo que abão
+- **49:42.88** repite conteúdo que Verão repite cada um
+- **49:46.32** desses ciclos numa Live de lançamento
+- **49:48.36** por exemplo vai demorar mais uns 10 a 20
+- **49:51.92** minutos
+- **49:57.04** tudo até aqui Demorou 40 minutos 50
+- **49:59.80** minutos aí Aqui são mais uns 30 minutos
+- **50:03.60** 30 a 50 minutos só disso aqui conteúdo
+- **50:07.68** queb de objeção repite ou compra ou sai
+- **50:09.76** da Live ou compra ou sai da Live ou
+- **50:11.20** compra ou sai da Live o catani que eu
+- **50:14.40** mostrei para vocês que tava ali com esse
+- **50:17.28** Pit aqui fez ali 250.000 em um dia
+- **50:22.56** tinham 800 pessoas na Live ele vendeu um
+- **50:24.96** produto de 1497 fez ali cento e poucas
+- **50:27.92** vendas converteu tipo sei lá 20% da Live
+- **50:32.52** ao vivo com essa estrutura
+- **50:34.92** aqui no lançamento que eu fiz na metade
+- **50:37.68** desse ano eu converti 40% de uma live
+- **50:40.36** com essa estrutura de Pit
+- **50:42.80** aqui tá Então esse é o roteiro resumido
+- **50:46.32** Quem foi lá e comentou Pit né quem foi
+- **50:49.24** lá e comentou Pit nessa minha postagem
+- **50:51.96** aqui ó que já
+- **50:53.40** teve que já teve
+- **50:57.24** mais de 2000 comentários né quem veio
+- **50:59.32** aqui e comentou Pit recebeu no Direct o
+- **51:01.84** roteiro tá então você que foi lá e
+- **51:04.16** comentou Pit você recebeu aqui no Direct
+- **51:06.88** esse roteiro
+- **51:08.56** aqui
+- **51:10.12** beleza mas aqui também na tela do meu
+- **51:13.00** iPad tá ele resumido para vocês tá ele
+- **51:17.20** resumido então recapitulando vamos
+- **51:18.80** recapitular aqui para vocês entenderem
+- **51:22.40** beleza recapitulando a brincadeira Eita
+- **51:26.04** que agora fiquei pequenininho aqui
+- **51:28.36** recapitulando a brincadeira tá vamos lá
+- **51:31.68** identificação concordância
+- **51:35.32** Esperança identificação concordância
+- **51:38.24** indignação Esperança volta à realidade
+- **51:40.72** apresenta o produto O que é para quem é
+- **51:43.04** entregáveis ancoragem oferta
+- **51:44.92** Irresistível
+- **51:46.24** CTA conteúdo
+- **51:48.40** quão repite conteúdo que deção
+- **51:53.08** repite repete isso três vezes então vou
+- **51:56.04** fazer uma aqui fala um nicho aí fala um
+- **51:58.28** nicho
+- **51:59.76** aí diz aí o
+- **52:03.80** nicho diz aí o nicho fala
+- **52:14.36** aí escreve aí nos comentários o nicho
+- **52:17.24** Fitness legal Fernanda Cavalcante vamos
+- **52:20.32** F fazer nicho Fitness aqui identificação
+- **52:23.32** mesma estrutura agora eu quero falar com
+- **52:25.84** você
+- **52:27.76** mul que se olha no espelho todos os dias
+- **52:30.56** e sente que poderia est mais magra sente
+- **52:32.88** que as roupas poderiam caber
+- **52:35.44** mais você se olha no espelho todos os
+- **52:38.20** dias e Definitivamente não é o corpo dos
+- **52:40.96** seus sonhos se você já tem o corpo dos
+- **52:43.88** sonhos não precisa tá aqui eu tô falando
+- **52:47.00** agora para quem ainda não
+- **52:49.88** conseguiu esse
+- **52:52.20** corpo levantei o muro
+- **52:56.96** con Você já tentou né várias vezes fez
+- **53:00.56** dieta fez treino cortou carboidrato aí
+- **53:05.00** falaram que você tinha que fazer dieta
+- **53:06.52** carnívora você foi lá e fez a carnívora
+- **53:08.64** continuou gordinha aí falaram que você
+- **53:10.72** tinha que comer salada você comeu salada
+- **53:12.48** e o que que aconteceu continuou
+- **53:15.12** gordinha aí tomou suco detox aí fez a
+- **53:18.80** dieta da roça aí fez a dieta indiana e
+- **53:20.92** fez a dieta australiana e nada funcionou
+- **53:23.96** PR você
+- **53:26.80** quem aqui tá exatamente nessa situação
+- **53:29.00** que eu
+- **53:32.52** descrevi
+- **53:34.80** aí né vai eu eu eu eu eu eu
+- **53:39.32** eu e é [ __ ] eu sei você sai com uma
+- **53:43.80** amiga você sai com um namorado não pode
+- **53:45.52** tomar uma cerveja não pode comer um
+- **53:47.12** bolinho você vê um pão quase morre você
+- **53:49.88** vê açúcar quase morre e o nutricionista
+- **53:52.32** vira para você e fala tem que cortar
+- **53:54.12** caloria uma vilão da sua vida viraram as
+- **53:58.20** calorias você não tá
+- **54:01.80** cansada de lá no fundo comer um monte de
+- **54:05.16** coisa que você não gosta e continuar se
+- **54:07.12** sentindo feia e mesmo que o seu marido
+- **54:09.40** vire para você e dia que você tá gata
+- **54:12.04** pior de tudo é que você não
+- **54:14.08** acredita você não
+- **54:16.84** acredita sua amiga diz tá linda amiga e
+- **54:19.68** você não acredita o seu marido fala você
+- **54:21.68** tá bonita amor e você não acredita
+- **54:23.76** porque lá no fundo você sabe que mesmo
+- **54:26.40** pass fome Essa barriguinha não sai de
+- **54:32.84** você só que não precisava ser
+- **54:36.68** assim eu já tive exatamente nesse lugar
+- **54:39.84** eu posso te afirmar com toda a clareza
+- **54:43.16** do mundo existe uma
+- **54:46.64** solução dá para emagrecer comendo o que
+- **54:49.36** você
+- **54:50.28** quiser Imagina aí não ter medo mais da
+- **54:52.88** caloria poder comer uma pizza poder
+- **54:54.36** comer um bolo poder comer um chocolate
+- **54:57.04** poder comer um pão sem medo do Quanto
+- **54:59.12** isso vai te engordar Porque deixa eu te
+- **55:01.00** contar uma coisa o que te engorda não é
+- **55:02.92** a
+- **55:04.92** comida a indústria alimentícia te fez
+- **55:09.04** acreditar que a
+- **55:10.48** comida ela é o que te engorda a
+- **55:13.04** indústria alimentícia te fez
+- **55:16.28** acreditar que é a caloria que vai te
+- **55:19.64** engordar mas não é a
+- **55:22.76** caloria é a sua mente Sei lá eu tô
+- **55:25.56** inventando agora tá gente eu não sei
+- **55:27.28** qual que é o produto da menina
+- **55:29.28** aqui eu tô inventando agora para tentar
+- **55:32.04** mostrar para vocês mas não é a caloria é
+- **55:34.40** a sua mente que te engorda é a sua
+- **55:36.48** autoimagem a sua autoimagem ela
+- **55:39.16** influencia diretamente nas suas células
+- **55:41.80** e fazem suas células produzirem gordura
+- **55:44.48** o emagrecimento começa na cabeça não é
+- **55:46.92** na
+- **55:48.04** comida ou sei lá é o balé funcional ó é
+- **55:52.64** o é atividade física você pode comer o
+- **55:55.12** que você quiser se você movimentar o seu
+- **55:57.56** corpo da forma correta você pode comer o
+- **56:00.24** que você quiser e você pode fazer isso
+- **56:02.36** se divertindo imagina emagrecer dançando
+- **56:05.60** imag emagrecer se divertindo emagrecer
+- **56:08.52** fazendo o que você faz feliz por que que
+- **56:10.32** você acha que as bailarinas são todas
+- **56:11.84** magras Vocês já viram bailarina gorda
+- **56:14.00** quase que Voltei pro etos eu usaria isso
+- **56:15.72** no etos lá em cima se eu soubesse que
+- **56:17.16** era balé funcional eu usaria isso aqui
+- **56:19.28** lá em cima no etos Vocês já viram
+- **56:21.60** bailarina gorda não tem bailarina gorda
+- **56:23.96** porque o balé é comprovada
+- **56:27.76** ente né o
+- **56:31.68** balé ele é
+- **56:34.16** comprovadamente a forma mais simples e
+- **56:37.32** mais
+- **56:39.36** fácil de você
+- **56:42.36** conseguir
+- **56:43.88** né a forma mais simples e mais fácil de
+- **56:47.00** você emagrecer e eu quero te mostrar
+- **56:49.76** como fazer isso já cheguei aqui
+- **56:54.00** né só que para isso você tem que tem que
+- **56:56.44** parar de acreditar em nutricionista você
+- **56:58.08** tem que parar de acreditar em Coca Zero
+- **57:00.40** você tem que parar de acreditar que é a
+- **57:01.76** comida que te engorda você pode comer o
+- **57:03.72** que você quiser se você movimentar o seu
+- **57:05.56** corpo da forma correta e é por isso que
+- **57:07.80** eu criei a academia do Balé
+- **57:10.68** funcional que que é a academia do Balé
+- **57:13.36** funcional é um plano completo onde você
+- **57:15.52** vai emagrecer dançando todos os dias
+- **57:17.72** ainda vai ser muito mais
+- **57:19.40** feliz é para mulheres que não querem
+- **57:21.84** passar fome é para mulheres que querem
+- **57:23.44** caber no biquíni é para mulheres que não
+- **57:25.24** querem passar horas fazendo musculação
+- **57:27.36** que querem emagrecer sem sofrer de uma
+- **57:29.28** maneira
+- **57:30.16** divertida que que tem lá dentro aí sei
+- **57:32.48** lá tem aulas módulos tá trá ebooks e
+- **57:36.24** aulas ao
+- **57:37.52** vivo tudo isso junto poderia custar R
+- **57:41.00** 9.000 mas só hoje só
+- **57:44.04** agora
+- **57:46.36** n
+- **57:48.00** 997 clica agora e se inscreve
+- **57:51.08** na academia do Balé funcional é sempre
+- **57:54.36** isso cara Pit de vendas bom é sempre
+- **57:56.40** isso aqui Pit de vendas bom é sempre
+- **57:59.00** isso aqui dá para adaptar essa mesma
+- **58:01.64** lógica que eu trouxe para vocês aqui
+- **58:03.44** para qualquer nicho qualquer mercado
+- **58:07.84** qualquer nicho independente do que você
+- **58:10.52** esteja
+- **58:12.04** vendendo isso aqui é adaptável
+- **58:18.08** Tá Davi gostaria que você fizesse isso
+- **58:21.96** para
+- **58:23.52** mim né muito bom que você que você fez
+- **58:27.84** pra menina que pediu ali eu quero saber
+- **58:30.56** como você pode me
+- **58:32.48** ajudar aqui no na descrição nos
+- **58:35.56** comentários tem um link para cinco
+- **58:39.24** horários gratuitos que o meu time vai
+- **58:41.28** liberar eu pedi pro meu time liberar
+- **58:43.64** cinco horários gratuitos para um
+- **58:45.40** diagnóstico de comunicação Pit é só um
+- **58:48.28** pedaço o pit ideológico ele é só um
+- **58:50.76** pedaço da nossa metodologia que se chama
+- **58:52.68** marketing ideológico e provavelmente se
+- **58:55.24** hoje você não tá entendendo o quanto
+- **58:56.72** você gostaria é porque você em algum
+- **59:00.12** nível tá com o tipo errado de
+- **59:02.20** comunicação você talvez esteja numa
+- **59:04.32** comunicação Ah muito utilitária muito
+- **59:08.32** lógica ainda você precisa vir para uma
+- **59:09.96** comunicação mais emocional e ideológica
+- **59:11.88** eu posso te ajudar com isso Marília
+- **59:14.44** Martins como faz para entrar na tua
+- **59:16.04** agência eu não tenho agência a gente tem
+- **59:18.40** mentorias e consultorias tá que que você
+- **59:20.80** vai fazer você vai clicar no link da
+- **59:22.24** descrição aqui e você vai agendar um
+- **59:25.04** diagnóstico avançado de comunicação vão
+- **59:27.60** ser cinco horários só tem sei lá 100
+- **59:29.84** pessoas na Live agora cinco daqui vão
+- **59:32.04** ser selecionados Você vai clicar no link
+- **59:33.80** aqui embaixo vai preencher o formulário
+- **59:36.08** até o
+- **59:36.96** final beleza cinco daqui serão
+- **59:40.12** selecionados para uma análise avançada
+- **59:42.32** de comunicação onde o meu time ele vai
+- **59:44.92** entrar individualmente com
+- **59:47.84** você beleza meu time vai entrar
+- **59:51.28** individualmente com você em uma reunião
+- **59:53.72** vai te ajudar a enxergar todas as
+- **59:56.32** dissonâncias de comunicação todos os
+- **59:58.20** ruídos de posicionamento que estão te
+- **01:00:00.28** impedindo de escalar que estão te
+- **01:00:02.36** impedindo de vender para quem você quer
+- **01:00:04.16** vender beleza e ao final se a gente
+- **01:00:08.20** entender que a gente realmente pode te
+- **01:00:09.80** ajudar você vai ter a oportunidade de
+- **01:00:12.04** entrar em um dos nossos Programas ou no
+- **01:00:14.32** programa de implementação mais avançado
+- **01:00:16.64** ou no programa de implementação mais
+- **01:00:18.32** Inicial mas nós temos dois programas de
+- **01:00:21.24** implementação para todos os momentos que
+- **01:00:23.60** vocês estão aqui na live a gente vai ter
+- **01:00:27.12** programas para vocês só que para isso eu
+- **01:00:29.04** preciso entender se eu realmente posso
+- **01:00:30.56** te ajudar então clica aqui embaixo
+- **01:00:33.20** preenche a aplicação passa pela análise
+- **01:00:35.88** com o meu time E caso a gente entenda
+- **01:00:40.04** nessa análise essa análise não é uma
+- **01:00:41.64** conversa vazia para te vender tá não é
+- **01:00:44.04** conversa vazia para te vender
+- **01:00:46.04** não meu time vai realmente te dar Total
+- **01:00:48.76** clareza de aonde você tá errando onde
+- **01:00:51.56** estão as dissonâncias de comunicação do
+- **01:00:53.44** teu negócio beleza
+- **01:00:56.84** E aí entendendo essas dissonâncias
+- **01:00:58.44** entendendo que a gente realmente pode te
+- **01:01:00.08** ajudar ao final do diagnóstico você vai
+- **01:01:02.44** ter a oportunidade de investindo em um
+- **01:01:04.56** dos meus programas Beleza então clica
+- **01:01:06.44** aqui no link da descrição preenche o
+- **01:01:07.96** formulário que cinco pessoas daqui vão
+- **01:01:10.28** ser
+- **01:01:11.04** selecionadas E aí gente curtiram a Live
+- **01:01:13.64** ou
+- **01:01:15.48** não curtiram a Live ou
+- **01:01:18.04** não make sense tão boas essas lives
+- **01:01:20.92** diárias no YouTube né tão boas tão boas
+- **01:01:24.28** tão boas demais faz o seguinte
+- **01:01:26.96** faz seguinte como é que você me agradece
+- **01:01:29.64** por essa Live tá Como é que você me
+- **01:01:32.76** agradece por essa
+- **01:01:34.36** Live muito simples muito
+- **01:01:37.88** simples você vai ativar o Sininho do meu
+- **01:01:42.24** canal se inscreve no canal ativa o
+- **01:01:44.64** Sininho É assim que você me agradece
+- **01:01:45.96** pelas lives diárias que eu tô fazendo
+- **01:01:48.04** todos os dias lives com esse nível de
+- **01:01:49.88** aula com esse nível de conteúdo aqui no
+- **01:01:52.60** YouTube beleza
+- **01:01:56.24** beijo para vocês estamos junto
+- **01:01:58.00** segunda-feira estamos juntos novamente
+- **01:02:01.12** para mais uma live obviamente ao vivo
+- **01:02:03.08** mais uma vez [ __ ] errei tudo mais uma
+- **01:02:05.88** live obviamente ao vivo gente eu não uso
+- **01:02:08.52** roteiro não tá vocês acham que meus
+- **01:02:10.88** conteúdos eu uso roteiro que tem
+- **01:02:12.28** copywriters escrevendo os bagulho tudo
+- **01:02:14.16** eu faço mesmo aquele post lá de 2000
+- **01:02:16.32** comentários eu escrevi esse speit agora
+- **01:02:18.08** não tem teleprom aqui na frente tem nada
+- **01:02:19.96** entendeu Ó vou mostrar deixa eu mostrar
+- **01:02:22.20** para vocês bastidor aqui ó deixa eu ver
+- **01:02:25.00** se eu consigo
+- **01:02:26.60** mostrar para vocês bastidor se
+- **01:02:30.32** liga Olha
+- **01:02:36.04** só captura de
+- **01:02:38.48** tela do
+- **01:02:40.88** macos e não consigo não né isso aqui não
+- **01:02:43.84** eita [ __ ] fodeu
+- **01:02:46.08** tudo fiz
+- **01:02:51.64** caquinha Bom enfim pois eu vejo direito
+- **01:02:55.28** como é que me nisso aqui que eu fiz
+- **01:02:58.08** besteira Tá mas eu ia mostrar para vocês
+- **01:03:01.60** aqui o o Mostra teu teleprompter tem
+- **01:03:04.64** teleprompter nenhum [ __ ] é isso que eu
+- **01:03:06.60** queria mostrar eu queria filmar o
+- **01:03:07.76** estúdio aqui mas não tem não tem não tem
+- **01:03:10.12** como fiz besteira não sei mexer no obs
+- **01:03:11.96** ainda não depois eu aprendo e mostro
+- **01:03:13.24** para vocês beleza minha gente ó
+- **01:03:15.24** segunda-feira estamos junto sempre um
+- **01:03:17.20** prazer obrigado pela atenção de vocês
+- **01:03:19.08** clica aqui agenda o diagnóstico pra
+- **01:03:20.88** gente entender como a gente pode te
+- **01:03:22.48** ajudar na prática muito mais do que uma
+- **01:03:24.12** aula ao vivo realmente um uma
+- **01:03:26.12** implementação pro teu negócio fechou
+- **01:03:28.56** tamo junto minha gente contem comigo até
+- **01:03:31.04** a próxima ó deixa eu botar eu o grande
+- **01:03:33.64** aqui para falar com vocês tamos junto
+- **01:03:35.44** minha gente contem comigo até a próxima
+- **01:03:37.40** Serv ser visto e ser lembrado beijo
+- **01:03:39.96** tchau
+<!-- TRANSCRIPT-END -->

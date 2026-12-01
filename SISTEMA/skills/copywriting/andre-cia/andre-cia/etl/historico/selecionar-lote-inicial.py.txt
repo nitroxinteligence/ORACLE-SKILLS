@@ -1,0 +1,31 @@
+import json
+from pathlib import Path
+
+root = Path(__file__).parent
+all_entries = {}
+for name in ['youtube-busca-inicial', 'youtube-busca-nome', 'youtube-canal-copyhacks']:
+    data = json.loads((root / f'{name}.json').read_text())
+    for item in data.get('entries', []):
+        if len(item.get('id', '')) == 11:
+            previous = all_entries.get(item['id'], {})
+            all_entries[item['id']] = {**previous, **{k:v for k,v in item.items() if v is not None}}
+
+long_ids = ['Jbp5wm_SkA4','mlBES0qXUJY','6ZJD0fXnLiI','g6Y7XeZGY6k','8mQiqf2FcdY','bJbl0837Pk0','F_Iue-JCI4g','n3vywamZ2tM','UefRmr8LYGg','OcA_s6b77rc','0B0RXXsr5r4','JoF8tzAitfA','4XNB5Kir7eA','LaTPHc2mqCs','y8ghK2W1-KQ','kKP0g9v7kIE']
+exclude = {'x-KmRkefY4o','hoKHgW5q_Ds','qqH0-l_ct-k','_ESeRUc9qxQ','j4oL5PFbC5U','AuYDrd6_wyo','JBxXU8eUGCs','zdbdDu46YeQ','Losn7oBIGIg','6oFh5aWGSrs','bqVCyDPteCY','5yCFQ0l3J4U','gL41ea-tZWQ','VQfPHCixukk','Qv2NfZtb4vc','NHqKEJTXcCI','ma0IF-dcV40','okTzHZSIUs4','fyAxwLHK7sI'}
+selected = []
+for video_id in long_ids:
+    if video_id in all_entries:
+        selected.append(video_id)
+for item in json.loads((root/'youtube-canal-copyhacks.json').read_text())['entries']:
+    if item['id'] not in exclude and item['id'] not in selected:
+        selected.append(item['id'])
+for video_id in ['2fsclGYp-Bk','ah_gw89v4GM','TlC0xk8OD_8','lA0Dcc89FhY','qkkiOQsLBKg','dHplwXaRlwQ']:
+    if video_id in all_entries and video_id not in selected:
+        selected.append(video_id)
+records = []
+for i, video_id in enumerate(selected, 1):
+    e = all_entries[video_id]
+    records.append({'source_id': 'yt-'+video_id, 'video_id':video_id, 'url': 'https://www.youtube.com/watch?v='+video_id, 'title':e.get('title'), 'channel':e.get('channel') or 'André Cia - CopyHacks', 'channel_id':e.get('channel_id') or 'UCeHM_qtzASeU84lc7mf3Y6Q', 'duration_seconds':e.get('duration'), 'priority':i, 'format':'podcast-ou-palestra' if video_id in long_ids else 'aula-ou-video-autoral', 'status':'selecionado', 'discovery_backend':'Agent Reach / yt-dlp'})
+(root/'acervo/etl/selecionados-youtube.json').write_text(json.dumps(records, ensure_ascii=False, indent=2)+'\n')
+(root/'acervo/brutos/pesquisas/candidatos-youtube.json').write_text(json.dumps(list(all_entries.values()), ensure_ascii=False, indent=2)+'\n')
+print(json.dumps({'unique_candidates':len(all_entries), 'selected':len(records), 'long_videos':sum(r['format']=='podcast-ou-palestra' for r in records), 'hours_selected':round(sum(r['duration_seconds'] or 0 for r in records)/3600,2)}, ensure_ascii=False))

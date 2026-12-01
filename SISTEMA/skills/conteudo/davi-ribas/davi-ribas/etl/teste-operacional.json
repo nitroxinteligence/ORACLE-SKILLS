@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "installed_path": "~/.agents/skills/davi-ribas",
+  "canonical_root": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas",
+  "queries": [
+    {
+      "query": "CNP",
+      "layer": "todas",
+      "results": 8,
+      "expected_note_found": "Q&A/funil-cnp.md",
+      "canonical_root": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas",
+      "passed": true
+    },
+    {
+      "query": "mito rito doutrina",
+      "layer": "todas",
+      "results": 8,
+      "expected_note_found": "Q&A/mito-rito-doutrina.md",
+      "canonical_root": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas",
+      "passed": true
+    },
+    {
+      "query": "líder jornada herói",
+      "layer": "qa",
+      "results": 8,
+      "expected_note_found": "Q&A/lideranca.md",
+      "canonical_root": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas",
+      "passed": true
+    },
+    {
+      "query": "RAG memória avaliação",
+      "layer": "pesquisa",
+      "results": 8,
+      "expected_note_found": null,
+      "canonical_root": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas",
+      "passed": true
+    }
+  ],
+  "indexed_documents_by_kind": {
+    "bibliography": 14,
+    "qa": 36,
+    "qa_source": 144,
+    "research": 3,
+    "research_raw": 108,
+    "transcript": 284
+  },
+  "unusable_sources_excluded": 6,
+  "external_qa_attribution_checked": true,
+  "refresh_fixture": {
+    "path": "~/Documents/Codex/2026-10-21/eu/work/etl-davi/fixture-atualizacao",
+    "changed_note_reindexed": true,
+    "unchanged_note_reused_cache": true,
+    "vault_notes_modified": false
+  },
+  "missing_vault_fails_explicitly": true,
+  "human_audio_review": false,
+  "fidelity_to_person_evaluated": false,
+  "ui_skill_discovery_evaluated": false
+}

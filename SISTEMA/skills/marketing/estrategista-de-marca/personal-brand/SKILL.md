@@ -1,5 +1,5 @@
 ---
-name: oracle-skill-9e88a2d681d68d97f76c
+name: personal-brand
 description: Build a personal brand strategy for founders, executives, creators, and
   consultants. Use when the user says "personal brand", "personal branding", "build
   my brand", "founder brand", "executive brand", "thought leadership", "I want to
@@ -12,12 +12,11 @@ metadata:
   departamento: marketing
   especialista: estrategista-de-marca
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 # personal-brand
 
 Especialista digital: Estrategista de marca.
 
-Leia e aplique o [procedimento completo](../../../../recursos-skills/brand-building/skills/personal-brand/SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/brand-building/skills/personal-brand`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
+Leia e aplique o [procedimento completo](../../../../recursos-skills/brand-building/skills/personal-brand/UPSTREAM-SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/brand-building/skills/personal-brand`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
 
 [[SISTEMA/skills/marketing/estrategista-de-marca/indice|Especialista]] · [[SISTEMA/skills/marketing/indice|Departamento]]

@@ -1,4 +1,4 @@
 interface:
-  display_name: "Oracle Frederick Vallaeys Fv Mensuracao"
+  display_name: "Fv Mensuracao"
   short_description: "Tráfego conectado com contexto e revisão humana"
   default_prompt: "Use $fv-mensuracao no contexto autorizado deste projeto."

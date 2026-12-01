@@ -1,0 +1,658 @@
+---
+id: "dr-tratados-transcricoes-yt-wqxd7vk3ehc"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Wqxd7vk3eHc.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=Wqxd7vk3eHc"
+source_path: "brutos/davi/youtube_native/Wqxd7vk3eHc.json"
+captured_at: "2026-10-21T18:59:31-03:00"
+sha256: "65923e55a73e56d127b30c9129e8757a94a7620bb3df64969821997592efff28"
+trust_status: "unreviewed"
+source_id: "yt:Wqxd7vk3eHc"
+source_date: "2024-01-19"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 1358
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# COMO VIRALIZAR EM 2024 (revelei meus bastidores!)
+
+Fonte: [COMO VIRALIZAR EM 2024 (revelei meus bastidores!)](https://www.youtube.com/watch?v=Wqxd7vk3eHc). Publicação: 2024-01-19. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Wqxd7vk3eHc.json`)
+
+Notas de revisão textual: `{"reading_mode": {"type": "entire_available_captions", "selection_rule": "segment.start in [start,end)", "windows_seconds": [[0, 1358.001]], "segments_read": 615, "available_segments": 615}}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao|Atenção e viralização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/evolucao-e-contradicoes-do-metodo|Evolução e contradições do método]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/conteudo-de-captacao-e-conversao|Conteúdo de captação e conversão]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.04** e se com um único vídeo você tivesse o
+- **00:01.88** poder de atrair milhares de seguidores
+- **00:03.76** qualificados e faturar centenas de
+- **00:05.88** milhares de reais foi basicamente o que
+- **00:07.76** aconteceu comigo depois de entender uma
+- **00:09.96** simples estratégia de viralização são
+- **00:12.08** simples cinco elementos cinco princípios
+- **00:14.80** do que eu chamo de contagio social que
+- **00:17.20** quando colocados no início de qualquer
+- **00:18.96** vídeo fazem que o teu vídeo viralize
+- **00:20.92** chame a atenção de um monte de gente e
+- **00:22.76** faça você de fato atrair pessoas
+- **00:24.44** qualificadas tem um monte de gente que
+- **00:26.56** confunde viralização com termo muitas
+- **00:30.36** views ou con ter muitos comentários ou
+- **00:32.36** vídeos ser visto por muitas pessoas e
+- **00:34.60** pode até parecer meio contraintuitivo
+- **00:36.56** você vai dizer assim ó Davi Como assim
+- **00:38.36** viralização não é de fato o meu vídeo
+- **00:40.88** ser visto por muita gente mas ele ser
+- **00:42.96** visto pelas pessoas certas de nada
+- **00:46.40** adianta você atrair gente desqualificada
+- **00:49.36** gente que não tá nem a pro teu negócio
+- **00:51.00** não tá nem pra tua mensagem não vai de
+- **00:52.68** fato comprar o que você tem a vender
+- **00:54.80** Isso é só acumular vio à toa a verdade é
+- **00:57.84** que sim a audiência éigual de dinheiro
+- **01:00.24** tá a audiência é sim igual a dinheiro e
+- **01:02.00** essa história de que viu e seguidor não
+- **01:04.88** paga conta é uma mentira paga conta sim
+- **01:07.88** se você souber atrair os seguidores
+- **01:09.56** certos e da maneira correta esses aqui
+- **01:12.40** são alguns dos resultados dessa
+- **01:15.16** estratégia que eu te falei se você não
+- **01:17.52** me conhece eu sou David Ribas número um
+- **01:19.44** em criação de movimentos do Brasil e
+- **01:21.16** criador do marketing ideológico que
+- **01:23.52** ajuda líderes de movimento empresárias a
+- **01:26.16** escalarem seus negócios com mais lucro
+- **01:28.36** previsibilidade faturamento alto sem
+- **01:31.04** precisar investir rios de dinheiro e
+- **01:32.88** publicidade usando daquilo que faz as
+- **01:35.68** pessoas comprarem a nível mais profundo
+- **01:37.40** vou te explicar um pouco mais daqui a
+- **01:38.92** pouco por que que eu decidi de fato
+- **01:40.56** fazer um vídeo sobre viralização
+- **01:42.36** basicamente viralização foi o que me
+- **01:44.28** salvou no momento que o meu negócio mais
+- **01:46.36** tava passando dificuldade no início do
+- **01:48.76** ano passado 2022 eu tava com faturamento
+- **01:52.72** baixo com as vendas caindo com caixa da
+- **01:55.76** empresa derretendo e sem base para
+- **01:58.76** conseguir oferecer o que eu eu tinha
+- **02:00.12** para vender eu não tinha nem autoridade
+- **02:02.16** nem base para oferecer aquilo que eu
+- **02:04.16** tinha para vender e eu também não tinha
+- **02:06.12** muito dinheiro para colocar em tráfego
+- **02:08.00** pago e competir com os grandes players
+- **02:10.08** do mercado no leilão pela atenção das
+- **02:13.12** pessoas e aí eu pensei o seguinte cara
+- **02:15.84** marketing é uma ciência humana não uma
+- **02:18.80** ciência exata Então em vez de eu querer
+- **02:20.96** colocar milhões de ris em tráfego pago e
+- **02:23.16** brigar no leilão de preço por que não
+- **02:27.16** simplesmente usar dos vieses e
+- **02:30.04** princípios da psicologia humana para
+- **02:32.68** fazer com que as pessoas tivessem
+- **02:35.08** atenção chamada afinal se eu não chamo
+- **02:37.40** atenção eu não existo só é lembrado quem
+- **02:39.88** é visto só quem ocupa espaço cognitivo
+- **02:42.60** comportamental na atenção das pessoas de
+- **02:44.88** fato é capaz de crescer Então por que eu
+- **02:46.68** entendi eu preciso chamar atenção e
+- **02:48.80** quanto mais gente eu chamar atenção mais
+- **02:50.76** gente vai me ver e por aí mais gente vai
+- **02:53.12** me conhecer e como meu produto é bom
+- **02:54.92** minha oferta é boa eu de fato ajuda as
+- **02:56.60** pessoas eu vou conseguir atrair o máximo
+- **02:59.04** de gente possível para comprar meu
+- **03:00.80** produto ou serviço e foi aí que eu
+- **03:02.64** entendi a arte de viralizar do jeito
+- **03:05.28** certo usando os cinco princípios do
+- **03:07.92** contágio social que eu vou te explicar
+- **03:10.36** daqui a pouquinho ainda nesse vídeo fica
+- **03:12.20** aqui porque tem um contexto antes e se
+- **03:14.24** você não entender esse contexto antes
+- **03:16.36** esse conteúdo dos cinco princípios ele
+- **03:18.68** não vai fazer sentido para você não é
+- **03:20.32** uma cópia para você ficar no vídeo não é
+- **03:22.04** sincero mesmo eu podia te entregar agora
+- **03:23.52** se não entender basicamente o princípio
+- **03:25.60** da viralização é o seguinte eu vou
+- **03:27.36** tentar usar dos vieses com cognitivos do
+- **03:30.44** cérebro humano para que essas pessoas
+- **03:32.40** tenham atenção prendida pelos meus
+- **03:34.56** conteúdos e isso Gere ou muito
+- **03:36.76** comentário ou muito compartilhamento que
+- **03:39.12** se gera muito comentário ou muito
+- **03:40.60** compartilhamento mesmo que o comentário
+- **03:42.24** seja todo mundo me xingando e o
+- **03:44.04** compartilhamento seja as pessoas dizendo
+- **03:45.76** Olha esse filha da [ __ ] aqui em algum
+- **03:47.84** nível os algoritmos das redes sociais
+- **03:50.44** entendem que aquele conteúdo é relevante
+- **03:53.32** e por isso mostram para mais pessoas e
+- **03:55.76** dessas pessoas que vão ver algumas delas
+- **03:58.52** vão ser o meu cliente ideal é natural
+- **04:00.52** então assim eu vou conseguir escalar meu
+- **04:02.48** negócio vendendo mais usando dos
+- **04:05.24** algoritmos e dos mecanismos sociais das
+- **04:08.56** próprias redes para isso acontecer eu
+- **04:10.60** uso os algoritmos a meu favor e não
+- **04:12.40** contra mim então entendendo esse
+- **04:14.36** princípio de usar os algoritmos da rede
+- **04:18.16** social e também do cérebro humano a
+- **04:20.52** favor da sua mensagem dá para eu te
+- **04:23.32** explicar os cinco princípios do contagio
+- **04:25.88** Social basicamente todo vídeo que tem um
+- **04:28.72** desses cinco nos primeiros 2 segundos
+- **04:31.64** naturalmente viralize esses cinco
+- **04:33.48** princípios são anota aí ó vai pega Papel
+- **04:35.72** Caneta 3 2 1 polêmica crença forte
+- **04:39.80** afirmação
+- **04:41.36** contraintuitiva recompensa rápida ou
+- **04:44.28** curiosidade vamos a cada uma para você
+- **04:46.84** entender o que que é um vídeo de
+- **04:48.52** polêmica basicamente teve um vídeo que
+- **04:50.88** eu fiz no ano passado que foi o primeiro
+- **04:52.88** vídeo que me estourou na internet teve
+- **04:55.20** mais de 10 milhões de visualizações na
+- **04:57.68** época antes do meu Instagram antigo cair
+- **05:00.12** porque tomou bloque por causa de
+- **05:01.52** polêmica inclusive polêmica demais tem
+- **05:03.52** que tomar cuidado com isso mas você para
+- **05:04.96** para outro dia eu cheguei a ganhar mais
+- **05:06.76** de 10.000 seguidores num dia e
+- **05:09.08** seguidores qualificados tá não era gente
+- **05:10.72** desqualificada não porque eu falei isso
+- **05:12.24** aqui ó sabe que que o brasileiro
+- **05:13.84** continua pobre e corno porque ele só
+- **05:16.00** escuta música de pobre corno mano a
+- **05:18.36** música da balada é sertanejo cara você
+- **05:20.56** me traiu e eu fui beber e eu Estou
+- **05:23.12** falido E aí tá entrando no subconsciente
+- **05:25.88** cara eu entendo de Psicologia eu entendo
+- **05:27.24** de psicanálise Pô eu acho que é o
+- **05:28.76** contrário na real ah na nina não eu acho
+- **05:30.64** que a música Só reflete a condição das
+- **05:32.24** pessoas tá todo mundo sendo E aí você é
+- **05:34.12** um ciclo porque você mantém essa
+- **05:35.36** condição mas tu acha mesmo que tipo a
+- **05:37.00** pessoa Ouvindo muita música de tal coisa
+- **05:39.28** vai influenciar ela tomar essas atitudes
+- **05:41.64** o auditivo influencia 15% da tua
+- **05:44.60** frequência o que você escuta influencia
+- **05:47.24** 15% de tudo que você vive isso não sou
+- **05:49.16** que tô dizendo ciência tanto que você
+- **05:51.28** sabia que a música Ela influencia as
+- **05:53.12** moléculas da água ah tem essas pira até
+- **05:55.48** nas plantas não isso é científico não é
+- **05:57.32** pira Tô ligado ti Total mas assim tipo
+- **06:00.80** você vai lá e a e a música influencia as
+- **06:02.92** moléculas da água e o teu corpo é 70% o
+- **06:05.36** quê ladrão água a música clássica ela
+- **06:08.52** reorganiza as moléculas da água e não só
+- **06:10.60** a clássica toda música que tem uma
+- **06:12.00** Harmonia ordenada é eu fui num podcast e
+- **06:14.84** falei que o brasileiro continua pobre
+- **06:16.84** corno porque ele escuta música sertaneja
+- **06:18.84** O que é uma verdade você sabe disso você
+- **06:21.08** concorda com o que eu tô falando e esse
+- **06:23.08** é o ponto você como meu cliente ideal
+- **06:25.92** como empresário empreendedor em ascensão
+- **06:28.04** pessoa que tá buscando levar sua
+- **06:29.72** mensagem sua transformação seu negócio
+- **06:31.80** para mais pessoas você sabe que a gente
+- **06:34.00** é fruto do que a gente consome você sabe
+- **06:36.48** que no fundo se eu fico escutando música
+- **06:38.28** de você me traiu de eu sou alcoólatra de
+- **06:40.60** a minha vida é uma merda e eu tô triste
+- **06:42.20** é isso que vai moldar o teu inconsciente
+- **06:44.40** é isso que vai moldar o teu Imaginário
+- **06:46.16** vai fazer você de fato viver no dia a
+- **06:47.80** dia né certo então quando eu digo isso
+- **06:49.96** quando eu falo que certanejo é música de
+- **06:51.88** pobre corno um monte de pobre corno vai
+- **06:54.60** lá e briga comigo Diz Ah mentira mas e o
+- **06:57.52** Lua Santana Mas e o Gustavo Lima mas eu
+- **06:59.88** não sei o qu mas no final das contas
+- **07:01.80** todas as pessoas que eu de fato quero
+- **07:03.32** atrair pessoas como você que valorizam a
+- **07:06.08** boa arte que valorizam a boa cultura que
+- **07:08.72** valorizam aquilo que é belo de fato no
+- **07:11.80** mundo e que querem mensagens Poderosas
+- **07:14.88** verdadeiras Profundas essas pessoas
+- **07:17.72** olham para mim e concordam falou
+- **07:19.48** realmente Platão já dizia na República
+- **07:22.40** né se você quer controlar a população
+- **07:25.28** controle a música Se eu Controlo a
+- **07:27.28** música Eu Controlo a trilha sonora da
+- **07:29.52** vida das pessoas se eu Controlo a trilha
+- **07:31.80** sonora eu controlo o Imaginário então se
+- **07:34.52** você entende isso você sabe que um dos
+- **07:36.48** grandes problemas do Imaginário humano é
+- **07:39.24** o tipo de música que esse país decidiu
+- **07:42.08** escutar isso me fez atrair alguns dos
+- **07:44.68** meus clientes que pagaram 50 70 80 120
+- **07:49.24** até R
+- **07:50.12** 180.000 pelos meus programas de mentoria
+- **07:52.76** E Consultoria no último ano isso é dado
+- **07:55.44** de pesquisa tá a gente foi perguntar
+- **07:57.48** para esses clientes de fato por onde
+- **07:59.72** eles tinham me conhecido e muitos deles
+- **08:01.64** me conheceram exatamente por esse vídeo
+- **08:04.68** então uma polêmica ela tem um poder
+- **08:06.92** muito grande de te levar para todo mundo
+- **08:09.88** que precisa ouvir sua mensagem se você
+- **08:11.92** tiver o jeito certo de usar ela e qual
+- **08:14.20** que é o jeito certo você tem que
+- **08:15.52** aprender a incomodar o que dentro da
+- **08:17.96** criação de movimento a gente chama de
+- **08:19.56** descrente e ao mesmo tempo atrair os
+- **08:22.28** seus crentes digamos assim então eu vou
+- **08:24.36** incomodar aqueles que não são o meu
+- **08:26.48** cliente para que aqueles que não são o
+- **08:28.56** meu cliente briguem comigo me xinguem
+- **08:30.88** nos comentários falem de mim me
+- **08:32.68** compartilhem até minha mensagem chegar
+- **08:34.76** em quem de fato precisa da minha
+- **08:37.00** mensagem é um mecanismo de engenharia
+- **08:39.08** social você fala pô Davi mas eu não sei
+- **08:41.20** lidar com Hater bom se você não sabe
+- **08:42.72** lidar com Hater é porque talvez em algum
+- **08:44.80** nível você não sai lidar com você porque
+- **08:47.36** o Hater Ele é aquele que revela e toca
+- **08:49.88** numa ferida se a ferida tá fechada E
+- **08:51.84** você tá de boa com você tá com a tua
+- **08:53.88** Auto imagem resolvida de fato acredita
+- **08:56.28** na sua verdade o Hater Não incomoda o
+- **08:58.68** Hater Só incomoda quando a cara pula
+- **09:00.60** serve sem contar que vamos lá tá quem
+- **09:02.56** não incomoda ninguém não incomoda
+- **09:04.12** ninguém porque não é relevante você tem
+- **09:06.44** que entender isso aqui tá você não
+- **09:08.16** entende isso aqui você não entendeu nada
+- **09:09.48** de digital então no fundo se você tiver
+- **09:11.80** inteligência emocional e a estratégia
+- **09:13.92** correta uma polêmica pode ser muito
+- **09:15.72** poderosa para você aí vamos lá Davi você
+- **09:17.68** falou polêmica crença forte afirmação
+- **09:20.36** contraintuitiva recompensa rápida e
+- **09:23.08** curiosidade que que seria uma crença
+- **09:25.32** forte por exemplo quando eu vou lá né no
+- **09:28.12** meu nicho marketing digital
+- **09:29.76** empreendedorismo e digo não adianta você
+- **09:32.16** ter um produto você precisa construir
+- **09:34.36** uma comunidade engajada só uma
+- **09:36.64** comunidade engajada vai te fazer crescer
+- **09:38.80** nos próximos anos Isso é uma crença
+- **09:40.40** forte né quando eu digo quem fica
+- **09:43.08** tentando vender demais não vende porque
+- **09:45.20** as pessoas amam comprar produtos mas
+- **09:47.08** odeiam pessoas oferecendo esses produtos
+- **09:49.52** um vídeo meu que bateu milhões e milhões
+- **09:51.88** de visualizações quando eu fui lá e
+- **09:53.36** disse não existe concorrência porque
+- **09:56.08** quem faz com o coração faz diferente
+- **09:58.36** olha esse vídeo aqui para você dar uma
+- **10:00.04** olhada ó então não existe concorrência
+- **10:01.64** porque se todo mundo faz a partir da
+- **10:03.52** cópia de alguém quem faz com o coração
+- **10:06.52** faz diferente e aí não existe alguém que
+- **10:09.76** consiga concorrer com algo que é tão teu
+- **10:12.96** quanto a tua história quanto as tuas
+- **10:14.88** emoções quanto as tuas virtudes aquilo
+- **10:17.16** que você realmente acredita na forma que
+- **10:20.00** deveria ser o mundo a maneira que você
+- **10:21.48** vê as coisas n então trazer essa coisa
+- **10:25.36** essa coragem a nível de voz do coração
+- **10:28.24** essa teus princípios e Valores para a
+- **10:32.28** mensagem do teu negócio traduzidos no
+- **10:35.32** seu posicionamento na sua narrativa na
+- **10:37.24** tua esteira de vendas é fazer com que
+- **10:39.64** absolutamente ninguém consiga copiar
+- **10:41.44** Porque toda a história é totalmente
+- **10:43.16** individual entende e eu tava mais
+- **10:44.76** calminho nesse dia até Né tava nesse
+- **10:46.92** mesmo cenário aqui né mas tava mais
+- **10:49.08** calminho falei desse jeitinho n coração
+- **10:52.20** e aí você vê viralizou por quê Porque é
+- **10:54.16** uma crença forte ou a crença forte Ela
+- **10:57.20** tem o poder de gerar repres Tent
+- **10:59.28** atividade uma identificação ideológica
+- **11:02.12** então quando as pessoas olham para você
+- **11:03.84** e vem a sua crença forte elas vão dizer
+- **11:06.48** concordo ou vão dizer discordo e isso
+- **11:09.40** faz elas compartilharem umas com as
+- **11:11.60** outras comentarem salvarem e assim o seu
+- **11:14.36** vídeo viraliza que que é uma afirmação
+- **11:16.96** contraintuitiva Davi basicamente o
+- **11:19.00** seguinte eu vou dizer uma coisa que
+- **11:20.76** inicialmente não faz sentido mas que com
+- **11:23.84** toda a explicação passa a fazer por
+- **11:26.28** exemplo se eu começasse esse vídeo aqui
+- **11:27.96** dizendo se você quer viralizar você tem
+- **11:30.16** que parar de produzir conteúdo aí você
+- **11:32.28** vai dizer pera aí Davi eu tenho que
+- **11:34.36** parar de produzir conteúdo se eu quiser
+- **11:35.88** viralizar Como assim esse Como assim
+- **11:37.60** esse efeito que [ __ ] é essa isso te
+- **11:39.72** chama atenção e você fica ali eu fiz um
+- **11:42.00** por exemplo que era você tem que parar
+- **11:43.56** de tentar vender se você quiser vender
+- **11:45.72** eu fiz outro por exemplo explicando que
+- **11:48.04** PLR não existe eu disse que o modelo de
+- **11:50.32** negócio que a galera diz que é modelo de
+- **11:52.00** negócio não existia as pessoas como
+- **11:53.60** assim não existe e elas param para ouvir
+- **11:55.76** isso é uma afirmação contraintuitiva o
+- **11:58.40** cérebro humano ele é movido naturalmente
+- **12:01.40** por padrões então se eu sou capaz de
+- **12:03.80** quebrar esses padrões em alguns segundos
+- **12:06.20** e gerar uma coisa que gera um certo
+- **12:08.48** ruído em algum nível você olha para
+- **12:10.92** aquilo e fala hum pera aí como assim Hum
+- **12:12.76** isso prende a tua atenção em no mundo em
+- **12:15.20** que os estímulos de atenção são muitos
+- **12:17.68** tudo que é contraintuitivo prende
+- **12:19.48** atenção e gera retenção pra pessoa ouvir
+- **12:22.04** a explicação se gerou retenção o
+- **12:25.00** algoritmo na rede social entende o quê é
+- **12:27.36** relevante porque o que que a rede social
+- **12:29.56** quer né entenda Esse princípio aqui eu
+- **12:31.52** sou o cara que tá aqui para te ensinar
+- **12:32.96** princípios não técnicas porque a técnica
+- **12:35.08** ela se adapta dependendo da época o
+- **12:37.52** mercado evolui todo dia e a técnica ela
+- **12:39.92** vai se adaptar mas se você entende o
+- **12:41.56** princípio você é capaz de criar a
+- **12:43.56** própria técnica a técnica ela é uma
+- **12:45.80** semente o princípio é o chão se a terra
+- **12:48.16** tá fértil a semente entra e você explode
+- **12:50.20** é exponencial a parada Então tudo aquilo
+- **12:52.20** que chama atenção das pessoas com tantos
+- **12:54.64** estímulos no mercado faz com queem algum
+- **12:57.00** nível a pessoa pare para te ouvir a rede
+- **12:59.52** social em princípio ela quer que você
+- **13:02.60** passe o máximo de tempo possível dentro
+- **13:04.84** da plataforma então conteúdos que geram
+- **13:07.00** retenção tendem a viralizar mais sacou
+- **13:10.00** depois a gente tem o estímulo de
+- **13:12.24** recompensa rápida né se eu começasse um
+- **13:15.00** vídeo dizendo essa xícara de chá pode
+- **13:17.80** fazer você emagrecer 30 kg nos próximos
+- **13:20.28** ano você vai olhar e vai dizer como
+- **13:21.48** assim essa xícara de chá eu vou dizer
+- **13:24.04** até o final desse vídeo eu vou te
+- **13:25.28** mostrar como aumentar o seu faturamento
+- **13:26.92** eu vou dizer três passos para Isso é uma
+- **13:29.36** recompensa rápida isso dá uma ideia de
+- **13:31.92** que aquilo é dopaminérgico a dopamina
+- **13:34.12** ela é o neurotransmissor do seu cérebro
+- **13:36.96** que é responsável pela motivação pela
+- **13:39.68** motivação de fazer algo pela motivação
+- **13:41.28** de aprender algo por aquilo que é novo
+- **13:43.40** para você então sempre que eu te dou
+- **13:45.36** três passos para um segredo para faça
+- **13:48.00** isso e consiga tal coisa vou te mostrar
+- **13:50.00** agora como conseguir tal coisa nos
+- **13:51.84** primeiros dois segundos o que que
+- **13:53.72** acontece naturalmente teu cérebro
+- **13:55.88** dispara a dopamina como se você fosse
+- **13:57.88** ganhar alguma coisa e esse disparo de
+- **13:59.92** dopaminas te faz parar ali então todo o
+- **14:02.32** conteúdo que tem recompensa rápida ele
+- **14:03.88** tende a viralizar também eu fiz um por
+- **14:06.00** exemplo que era assim ó você quer ganhar
+- **14:07.60** mais dinheiro vai no restaurante mais
+- **14:09.28** caro da tua cidade dá uma olhada aí esse
+- **14:10.88** aqui bateu milhões de views também se
+- **14:12.36** você quer ganhar mais dinheiro vai no
+- **14:14.16** restaurante mais caro da sua cidade pega
+- **14:16.00** uma alga e fica lá só para se acostumar
+- **14:19.00** eu fui agora no AD charuto fui no caruzo
+- **14:22.52** ali do Itaí trocar a ideia ali Car T
+- **14:24.76** ficar ali na ambiência você fica ali
+- **14:25.92** parado uma duas horas fumando um xuto
+- **14:27.60** ali passam grandes empres ários
+- **14:29.12** políticos gente influente magnata tando
+- **14:31.40** ideia ali e você vai se acostumando com
+- **14:32.88** aquele ambiente aquele ambiente vai
+- **14:34.20** mudar o teu padrão de pensamento Então
+- **14:35.84** na verdade é base sobre ambiente como é
+- **14:37.84** que tá tua casa como é que tá a tua cama
+- **14:39.92** Como é que tá a tua gaveta de cueca de
+- **14:41.80** calcinha como é que tá teu vaso
+- **14:43.56** sanitário teu banheiro tá arrumado tem
+- **14:46.12** um amigo meu o Marcos STR ele fala assim
+- **14:47.92** ó tudo que não prospera é porque tá nota
+- **14:50.12** sete a escassez mora onde tá nota 7ete
+- **14:52.56** se o teu quarto tá nota 7 como é que tá
+- **14:54.48** tua cabeça tá nota 10 se a tua cama tá
+- **14:56.44** nota 7 3 2 como é que tá nota 10 Outro
+- **14:58.92** dia eu entrei na minha casa depois de
+- **15:00.00** uma semana que eu viajei a semana
+- **15:01.00** inteira falei com o Luiz entrei na minha
+- **15:02.60** casa tava um nojo tudo fora do lugar
+- **15:05.16** minha desculpa para mim não fiquei muito
+- **15:06.84** em casa só que minha casa apesar de ser
+- **15:08.48** um [ __ ] pé é uma casa pequena eu olhei e
+- **15:10.40** falei quanto tempo vou demorar para
+- **15:11.60** arrumar isso aqui 15 minutos Por que que
+- **15:13.28** não fiz até agora entendi o bloqueio o
+- **15:15.20** Davi do próximo nível o Davi que bota
+- **15:17.16** 100 200.000 em tráfego esse Davi tem a
+- **15:19.48** casa arrumadinha né rapidinho deixei
+- **15:21.20** tudo por quê Porque eu percebi a nota 7
+- **15:24.16** eu percebi que o meu ambiente externo
+- **15:26.92** tava desorganizado aí sabe qual dor da
+- **15:29.04** semana tô pouco criativo essa semana
+- **15:30.64** [ __ ] é óbvio a minha casa tá zoneada
+- **15:33.12** Como é que vai est minha cabeça [ __ ]
+- **15:35.00** e aí depois dos conteúdos de recompensa
+- **15:37.44** rápida o último princípio né do contágio
+- **15:40.24** social é a curiosidade Ou seja eu digo
+- **15:42.88** essa Tapeçaria persa esconde um segredo
+- **15:45.28** que ou digo Sabe aquela história do
+- **15:47.68** Vittor Hugo de que existe uma parada
+- **15:49.72** assim assim assado ó esse vídeo aqui por
+- **15:51.76** exemplo Sabe aquela história do Vitor
+- **15:53.44** Hugo de que nada é mais forte que uma
+- **15:54.68** ideia cujo tempo já chegou imagina que
+- **15:57.20** existem ideias pairando do plano
+- **15:59.16** espiritual esperando fogueirinhas que já
+- **16:01.84** vê acesas no DNA para que elas possam
+- **16:04.48** acender a Faísca ali e ali criar uma
+- **16:06.24** chama que cria um líder todo mundo no
+- **16:08.40** momento de Aim normalmente recebe essa
+- **16:11.00** ideia só que assim como na jornada do
+- **16:13.00** Herói Você aceita o chamado ou não Então
+- **16:14.96** na verdade Qual que é a conexão da causa
+- **16:16.60** com dinheiro imagina que quando você tá
+- **16:18.36** na sua zona de genialidade se abre um
+- **16:20.96** campo na tua frente de possibilidade tu
+- **16:23.64** começa a ter [ __ ] Dejavu para caramba e
+- **16:26.00** coincidência para caramba e
+- **16:27.12** sincronicidade para caramba parece que
+- **16:28.72** mundo tá se abrindo para você todo mundo
+- **16:30.40** te quer por quê Porque você abriu um
+- **16:32.20** campo de uma ideia que estava no plano
+- **16:34.44** espiritual seja ele qual você acredite e
+- **16:36.44** que como você já tem o conjunto de
+- **16:38.40** habilidades e princípios que vem de
+- **16:40.04** ancestralidade para lidar com aquela
+- **16:41.88** ideia ela acende em você quando ela
+- **16:44.08** acende em você você entra numa zona onde
+- **16:46.68** você não tem concorrência Então por mais
+- **16:49.32** que você se ache Medíocre se ache
+- **16:51.68** pequeno tem aquela sindrome Zinha do
+- **16:53.76** impostor Você tem uma vantagem desleal
+- **16:56.72** sobre as outras pessoas no que você faz
+- **16:58.72** e quem tá de fora mesmo que você se veja
+- **17:01.60** pequeno reconhece o quão grande você é E
+- **17:03.56** aí te querem por perto esse Por exemplo
+- **17:05.92** essa semana no meu perfil no Instagram é
+- **17:08.00** o que tá mais Estourado no tiktok no
+- **17:09.92** Instagram a galera tá compartilhando pra
+- **17:11.44** caramba por quê Porque ele começa com
+- **17:13.16** uma curiosidade Sabe aquela história do
+- **17:15.08** Victor Hugo de que nada é mais forte que
+- **17:17.40** uma ideia cujo tempo já chegou o que
+- **17:18.96** acontece a pessoa olha fala que história
+- **17:20.52** do Victor Hugo né ou por exemplo as
+- **17:21.88** pirâmides do Egito escondem um segredo
+- **17:23.68** que aí você fala hum né o ser humano ele
+- **17:26.56** gosta dessa curiosidade dessa tigad ao
+- **17:29.60** proibido dessa coisa diferente e essa
+- **17:31.72** coisa diferente ela vai gerar muito mais
+- **17:34.32** retenção para você então resumindo usa
+- **17:37.16** esses cinco princípios do contágio
+- **17:39.24** social nos primeiros 2 segundos do seu
+- **17:41.80** vídeo então sempre nos primeiros 2
+- **17:43.56** segundos tem que ter polêmica crença
+- **17:45.72** forte afirmação
+- **17:47.32** contraintuitiva recompensa rápida ou
+- **17:49.84** curiosidade se tiver um desses cinco
+- **17:52.04** estímulos a chance de viralizar
+- **17:54.44** neurologicamente falando é pelo menos de
+- **17:56.64** 80% mais é assusta esse negócio
+- **17:59.36** Lembrando que você precisa ter
+- **18:00.92** equilíbrio com outros tipos de conteúdo
+- **18:02.48** tá então por exemplo lá no meu Instagram
+- **18:04.28** o meu time de direção de comunicação ele
+- **18:07.08** divide da seguinte forma captação
+- **18:09.44** conversão captação conversão Isso é o
+- **18:11.92** que a gente ensina na nossa metodologia
+- **18:13.88** também o que que é um conteúdo de
+- **18:15.96** captação conteúdo de captação é aquele
+- **18:18.88** que chama pessoas novas então ele é de
+- **18:20.80** polêmica crença forte afirmação contra
+- **18:22.80** intuitiva recompensa rápida ou
+- **18:24.84** curiosidade já o conteúdo de conversão
+- **18:27.36** ele é de autoridade
+- **18:28.92** quebra de paradigma substituição de
+- **18:30.92** sistema de crenças elevação de
+- **18:32.44** consciência ou CTA direto argumento para
+- **18:35.52** C Action vai explicar isso hoje Davi não
+- **18:37.64** vou explicar isso hoje ele é mais
+- **18:39.32** profundo vai ficar para um outro vídeo
+- **18:41.24** continuando então o conteúdo com algumas
+- **18:43.44** dicas práticas tá primeira coisa Davi
+- **18:45.80** onde é que eu pego ideia para tudo isso
+- **18:47.56** faz o seguinte você vai pegar um caderno
+- **18:49.04** pega um caderno aí ó você vai dividir
+- **18:50.48** esse caderno ao meio de um lado você vai
+- **18:51.92** botar assim ó mundo do outro lado você
+- **18:53.76** vai botar assim ó mercado então de um
+- **18:55.60** lado mundo do outro mercado mundo você
+- **18:58.80** vai listar pensamentos seus crenças suas
+- **19:01.72** sobre o mundo crenças gerais sobre
+- **19:04.00** família Liberdade dinheiro coisas que
+- **19:06.04** você pensa sobre a vida né Isso vai
+- **19:07.76** atrair pessoas parecidas com você
+- **19:09.44** percebe e do outro lado mercado você vai
+- **19:11.68** pegar o teu nicho de mercado nicho do
+- **19:13.80** teu negócio e você vai dizer crenças
+- **19:15.64** tuas valores seus sobre esse nicho
+- **19:18.52** especificamente né No meu caso marketing
+- **19:20.68** digital no seu caso pode ser
+- **19:22.12** emagrecimento
+- **19:23.72** empreendedorismo Finanças terapia
+- **19:26.84** psicologia por aí vai você vai pegar e
+- **19:28.96** você vai listar 10 de cada um E aí
+- **19:31.76** desses 10 eles viram temas de vídeo
+- **19:33.92** Então você tem 10 crenças de mundo e 10
+- **19:36.36** crenças de mercado é só você incluir um
+- **19:38.92** gancho de atenção nos primeiros 2
+- **19:40.76** segundos que tenha um dos cinco
+- **19:42.56** princípios do contagio Social e pronto
+- **19:44.96** você tem 20 vídeos virais aí Davi como é
+- **19:47.96** que eu gravo isso eu gravo em lugares
+- **19:49.60** diferentes prisa ter uma [ __ ] equipe
+- **19:51.40** bicho mete um microfone na frente Fala
+- **19:53.52** aí bota a cara testa e vê SAC você não
+- **19:56.80** precisa começar pensando meu Deus do céu
+- **19:58.84** prisa a super produção porque o Davi tem
+- **20:00.64** a super produção eu tô mais tempo que
+- **20:02.36** você nessa e você provavelmente que tá
+- **20:04.96** aí Me assistindo você também tem time Pô
+- **20:06.88** você também tem videomaker você também
+- **20:08.64** tem tua galera eu não sei o nível de
+- **20:11.44** empresário que você é mas cara bota a
+- **20:13.64** câmera na frente sacou e grava essa é a
+- **20:15.80** parada bota a câmera na frente e grava
+- **20:17.72** porque o mais importante do que o
+- **20:20.12** audiovisual em si nesse caso da
+- **20:22.72** viralização em si é o roteiro então por
+- **20:25.08** exemplo eu quando comecei lá no começo e
+- **20:27.84** não tinha a estrutura que eu tenho hoje
+- **20:29.48** eu fiz isso com quê com [ __ ] com corte
+- **20:31.28** de Podcast fake fakezin lá meu grande
+- **20:34.60** amigo penoni ensina pô botei um
+- **20:36.56** microfone falso na frente olhei pra
+- **20:38.48** parede e pau pau pau pau pau pau pau pau
+- **20:40.96** pau começou a viralizar fui num podcast
+- **20:43.44** ou outro e comecei a fazer então não há
+- **20:46.36** desculpa para você não atrair as pessoas
+- **20:48.48** certas se o teu negócio tá com a trava
+- **20:50.60** de scal ou a trava de faturamento hoje é
+- **20:52.92** porque em algum nível você toca uma
+- **20:54.32** trava de visibilidade toda trava de
+- **20:56.64** faturamento anota isso aqui ela é uma
+- **20:58.52** trava de demanda Você só não fatura o
+- **21:00.88** suficiente porque você não tem demanda o
+- **21:02.48** suficiente e para gerar demanda Você
+- **21:04.48** Precisa do quê você precisa ser visto
+- **21:06.16** você precisa de audiência e como é que
+- **21:08.12** você constrói audiência polêmica crença
+- **21:10.44** forte afirmação contra intuitiva
+- **21:12.68** recompensa rápida e por último a
+- **21:16.04** curiosidade bom a verdade é a seguinte
+- **21:18.72** tem muito empresário tem muito
+- **21:20.36** empreendedor aí do outro lado e eu sei
+- **21:22.16** que você pode ser um desses que tem uma
+- **21:24.04** mensagem muito boa pro mundo que tem um
+- **21:25.64** produto muito bom mas que tá perdendo
+- **21:27.36** espaço para muito mentiroso para muito
+- **21:29.08** safado nesse mercado porque não tem a
+- **21:31.12** visibilidade que poderia ter bom te dei
+- **21:33.68** aqui a ferramenta para você ter a
+- **21:35.12** visibilidade que você poderia at aplica
+- **21:38.12** esse negócio chama aí teu videomaker
+- **21:40.20** bota aí teu celular faz aí como você
+- **21:42.52** quiser o importante é que você faça
+- **21:44.68** Porque de fato existem milhares de
+- **21:46.76** pessoas esperando por você esperando
+- **21:49.56** pela sua mensagem esperando pelo seu
+- **21:51.40** produto e aquilo que para você é o
+- **21:53.52** normal é o que você já faz na tua
+- **21:55.00** empresa no dia a dia pode ser a cura da
+- **21:56.92** vida de muita gente Então vai aí se
+- **21:59.76** inscreve no canal dá o like esses
+- **22:01.52** negócios que youtuber pede PR você fazer
+- **22:03.60** comenta aqui qual foi
+- **22:05.56** a parte mais [ __ ] do vídeo dav isso aqui
+- **22:09.04** mim fez toda diferença coloca aqui que a
+- **22:11.60** gente quer saber você o que que fez mais
+- **22:13.40** diferença nesse vídeo aqui fechou junto
+- **22:16.68** servir para ser visto fazer para ser
+- **22:18.32** lembrado tá É nisso que a gente acredita
+- **22:20.56** líder de movimento vanguardista segue no
+- **22:22.80** Instagram clica em todos os links aqui e
+- **22:25.52** faz tudo que a descrição tiver mandando
+- **22:27.12** você fazer
+- **22:36.80** n
+<!-- TRANSCRIPT-END -->

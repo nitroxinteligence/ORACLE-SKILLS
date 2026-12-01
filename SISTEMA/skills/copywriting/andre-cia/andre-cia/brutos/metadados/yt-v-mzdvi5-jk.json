@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-v_mzdVI5_jk",
+  "video_id": "v_mzdVI5_jk",
+  "url": "https://www.youtube.com/watch?v=v_mzdVI5_jk",
+  "title": "Derrapadas de Copywriting - 5: DQD - Depoimentos Que Desvendem!",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 299,
+  "priority": 51,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160427",
+  "caption_files": [
+    "v_mzdVI5_jk.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:40Z",
+  "platform": "YouTube",
+  "caption_sha256": "70b9436c20c3c9c284178c339f417d501e84506ea16ea90eed2e8c470568576d",
+  "transcript_word_count": 833,
+  "raw_path": "brutos/fontes/yt-v-mzdvi5-jk.md",
+  "treated_path": "tratados/fontes/yt-v-mzdvi5-jk.md",
+  "metadata_path": "brutos/metadados/yt-v-mzdvi5-jk.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

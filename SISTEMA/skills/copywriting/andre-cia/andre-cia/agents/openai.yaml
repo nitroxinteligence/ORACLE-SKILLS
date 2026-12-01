@@ -1,0 +1,4 @@
+interface:
+  display_name: "Andre Cia"
+  short_description: "Copy com consulta ao Q&A e às fontes do Obsidian"
+  default_prompt: "Use $andre-cia para consultar o acervo e criar uma copy adequada ao meu público, oferta e canal."

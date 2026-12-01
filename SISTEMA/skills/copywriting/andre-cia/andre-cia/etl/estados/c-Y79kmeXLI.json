@@ -1,0 +1,19 @@
+{
+  "source_id": "yt-c-Y79kmeXLI",
+  "video_id": "c-Y79kmeXLI",
+  "url": "https://www.youtube.com/watch?v=c-Y79kmeXLI",
+  "title": "3 RISCOS:  Bastidores de Grandes Lançamentos",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 202,
+  "priority": 64,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160413",
+  "caption_files": [
+    "c-Y79kmeXLI.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:54Z"
+}

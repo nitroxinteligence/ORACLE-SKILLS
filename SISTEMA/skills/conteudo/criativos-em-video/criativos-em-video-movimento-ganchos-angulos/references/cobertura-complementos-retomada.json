@@ -1,0 +1,168 @@
+{
+  "unique_documents": 8,
+  "original_exports": 13,
+  "pdf_texts": 5,
+  "workbooks": 3,
+  "sheets": 18,
+  "documents": [
+    {
+      "source_document_id": "1cdw14M3WMztKtNnPOme1bBK942WrsM2goufalvJ-zD0",
+      "studied_text": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-02/complementos/1cdw14M3WMztKtNnPOme1bBK942WrsM2goufalvJ-zD0-pdf-extraido.txt",
+      "studied_text_sha256": "a6cc373309082303f87f322f39d9f6540609cd84830b59e1c28c0795b5a8717f",
+      "semantic_status": "conteudo-textual-coberto",
+      "visual_original_review": false,
+      "alternative_exports": [
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-02/complementos/1cdw14M3WMztKtNnPOme1bBK942WrsM2goufalvJ-zD0.txt",
+          "format": "txt",
+          "availability": "icloud-dataless"
+        },
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-02/complementos/1cdw14M3WMztKtNnPOme1bBK942WrsM2goufalvJ-zD0.pdf",
+          "format": "pdf",
+          "availability": "icloud-dataless"
+        }
+      ],
+      "alternative_formats_independently_read": false,
+      "note": "PDF/TXT são exportações da mesma origem. Conteúdo coberto pela extração textual PDF; paridade de todas as exportações não revalidada agora."
+    },
+    {
+      "source_document_id": "10EMiAWiblCtzf989OcF8OnJOPwy0UFRAj7Kx5AqWR24",
+      "studied_text": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/10EMiAWiblCtzf989OcF8OnJOPwy0UFRAj7Kx5AqWR24-pdf-extraido.txt",
+      "studied_text_sha256": "154051c9ce5f520e212f652b5c5e0e583a1e6ea309608fcc04e6489b5decda37",
+      "semantic_status": "conteudo-textual-coberto",
+      "visual_original_review": false,
+      "alternative_exports": [
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/10EMiAWiblCtzf989OcF8OnJOPwy0UFRAj7Kx5AqWR24.txt",
+          "format": "txt",
+          "availability": "icloud-dataless"
+        },
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/10EMiAWiblCtzf989OcF8OnJOPwy0UFRAj7Kx5AqWR24.pdf",
+          "format": "pdf",
+          "availability": "icloud-dataless"
+        }
+      ],
+      "alternative_formats_independently_read": false,
+      "note": "PDF/TXT são exportações da mesma origem. Conteúdo coberto pela extração textual PDF; paridade de todas as exportações não revalidada agora."
+    },
+    {
+      "source_document_id": "1nOYA8CKfoYOZO26kbim8DU48BvB2gmd2Le-mfVmGqPU",
+      "studied_text": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1nOYA8CKfoYOZO26kbim8DU48BvB2gmd2Le-mfVmGqPU-pdf-extraido.txt",
+      "studied_text_sha256": "3ade0f93b3e5569f02648681a001e4f5587700ce127b4491d477b3158a677f1c",
+      "semantic_status": "conteudo-textual-coberto",
+      "visual_original_review": false,
+      "alternative_exports": [
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1nOYA8CKfoYOZO26kbim8DU48BvB2gmd2Le-mfVmGqPU.txt",
+          "format": "txt",
+          "availability": "icloud-dataless"
+        },
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1nOYA8CKfoYOZO26kbim8DU48BvB2gmd2Le-mfVmGqPU.pdf",
+          "format": "pdf",
+          "availability": "icloud-dataless"
+        }
+      ],
+      "alternative_formats_independently_read": false,
+      "note": "PDF/TXT são exportações da mesma origem. Conteúdo coberto pela extração textual PDF; paridade de todas as exportações não revalidada agora."
+    },
+    {
+      "source_document_id": "1L3Ls3pFB06oiN8PWURQBtnjiLrAR0XQcJdGM6WzdcZw",
+      "studied_text": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/complementos/1L3Ls3pFB06oiN8PWURQBtnjiLrAR0XQcJdGM6WzdcZw-pdf-extraido.txt",
+      "studied_text_sha256": "91c73df73da72c8e8cc0a7e982f32b9fb22cbc5a12294b6673299416ab43d5dd",
+      "semantic_status": "conteudo-textual-coberto",
+      "visual_original_review": false,
+      "alternative_exports": [
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/complementos/1L3Ls3pFB06oiN8PWURQBtnjiLrAR0XQcJdGM6WzdcZw.txt",
+          "format": "txt",
+          "availability": "icloud-dataless"
+        },
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/complementos/1L3Ls3pFB06oiN8PWURQBtnjiLrAR0XQcJdGM6WzdcZw.pdf",
+          "format": "pdf",
+          "availability": "icloud-dataless"
+        }
+      ],
+      "alternative_formats_independently_read": false,
+      "note": "PDF/TXT são exportações da mesma origem. Conteúdo coberto pela extração textual PDF; paridade de todas as exportações não revalidada agora."
+    },
+    {
+      "source_document_id": "1lWpTwtcSbC2_ItHOokxqF72RUQQSq55ml-0IdaCEAuo",
+      "studied_text": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/complementos/1lWpTwtcSbC2_ItHOokxqF72RUQQSq55ml-0IdaCEAuo-pdf-extraido.txt",
+      "studied_text_sha256": "f46c7f55562dae1ac24240695b15983be75f7739b45ed0c43b65714ec35d3184",
+      "semantic_status": "conteudo-textual-coberto",
+      "visual_original_review": false,
+      "alternative_exports": [
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/complementos/1lWpTwtcSbC2_ItHOokxqF72RUQQSq55ml-0IdaCEAuo.txt",
+          "format": "txt",
+          "availability": "icloud-dataless"
+        },
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/complementos/1lWpTwtcSbC2_ItHOokxqF72RUQQSq55ml-0IdaCEAuo.pdf",
+          "format": "pdf",
+          "availability": "icloud-dataless"
+        }
+      ],
+      "alternative_formats_independently_read": false,
+      "note": "PDF/TXT são exportações da mesma origem. Conteúdo coberto pela extração textual PDF; paridade de todas as exportações não revalidada agora."
+    },
+    {
+      "source_document_id": "1gZAp1nDWxS_2Cs6jueYL4OemXi9fz-lu_uNoQC57QXw",
+      "studied_text": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-01/complementos/1gZAp1nDWxS_2Cs6jueYL4OemXi9fz-lu_uNoQC57QXw-extraido.json",
+      "studied_text_sha256": "35976f94da90cdba4ec988381dc6d393f1c66fb6c7a6a5b418ffd0d1db2df019",
+      "semantic_status": "conteudo-textual-coberto",
+      "visual_original_review": false,
+      "alternative_exports": [
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-01/complementos/1gZAp1nDWxS_2Cs6jueYL4OemXi9fz-lu_uNoQC57QXw.xlsx",
+          "format": "xlsx",
+          "availability": "icloud-dataless"
+        }
+      ],
+      "alternative_formats_independently_read": false,
+      "note": "Células não vazias lidas nas bibliotecas de provas e objeções; ângulos reaproveitados após conferência 78x4 sem diferenças. Linhas vazias não são conteúdo.",
+      "sheets": 6,
+      "nonempty_rows": 99
+    },
+    {
+      "source_document_id": "1IwHyiZYzyaLaO85kB8NyoE2KSxc1w5UIIwC5syjVtPQ",
+      "studied_text": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1IwHyiZYzyaLaO85kB8NyoE2KSxc1w5UIIwC5syjVtPQ-extraido.json",
+      "studied_text_sha256": "37552386bd4ce4d763c15fb9cad45d9f62830bbe8066eca380530f4a4d072fe7",
+      "semantic_status": "conteudo-textual-coberto",
+      "visual_original_review": false,
+      "alternative_exports": [
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1IwHyiZYzyaLaO85kB8NyoE2KSxc1w5UIIwC5syjVtPQ.xlsx",
+          "format": "xlsx",
+          "availability": "icloud-dataless"
+        }
+      ],
+      "alternative_formats_independently_read": false,
+      "note": "Células não vazias lidas nas bibliotecas de provas e objeções; ângulos reaproveitados após conferência 78x4 sem diferenças. Linhas vazias não são conteúdo.",
+      "sheets": 6,
+      "nonempty_rows": 63
+    },
+    {
+      "source_document_id": "1cyKbcl49_FiemPBqHbVCXSq7tGO5pZ7Eyg0TTxRKimU",
+      "studied_text": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1cyKbcl49_FiemPBqHbVCXSq7tGO5pZ7Eyg0TTxRKimU-extraido.json",
+      "studied_text_sha256": "89863d88be2f28626e6a01ee02bfc2ca02fd18245c19cef25ad4caddf0aa0693",
+      "semantic_status": "conteudo-textual-coberto",
+      "visual_original_review": false,
+      "alternative_exports": [
+        {
+          "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/complementos/1cyKbcl49_FiemPBqHbVCXSq7tGO5pZ7Eyg0TTxRKimU.xlsx",
+          "format": "xlsx",
+          "availability": "icloud-dataless"
+        }
+      ],
+      "alternative_formats_independently_read": false,
+      "note": "Células não vazias lidas nas bibliotecas de provas e objeções; ângulos reaproveitados após conferência 78x4 sem diferenças. Linhas vazias não são conteúdo.",
+      "sheets": 6,
+      "nonempty_rows": 53
+    }
+  ]
+}

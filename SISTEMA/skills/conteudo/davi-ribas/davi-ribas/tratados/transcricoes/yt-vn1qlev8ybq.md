@@ -1,0 +1,476 @@
+---
+id: "dr-tratados-transcricoes-yt-vn1qlev8ybq"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_local_asr/vN1qlEv8yBQ.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=vN1qlEv8yBQ"
+source_path: "brutos/davi/youtube_local_asr/vN1qlEv8yBQ.json"
+captured_at: "2026-10-21T18:59:33-03:00"
+sha256: "bce1317166ed5a68a9575084e945fc9d1e393b803a2a1763a7202c3a315da67f"
+trust_status: "unreviewed"
+source_id: "yt:vN1qlEv8yBQ"
+source_date: "2025-02-26"
+capture_method: "local_mlx_whisper_small"
+search_status: "indexed_with_caveats"
+duration_seconds: 1887
+quality_flags: ["repeated_consecutive_segments_excluded_from_search", "repetitive_asr_segment_excluded_from_search"]
+normalization_changes: ["consecutive_asr_repeat_removed", "dominant_repeated_token_segment_removed"]
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# A verdade sombria da morte do Duolingo | Hora Idealista #51
+
+Fonte: [A verdade sombria da morte do Duolingo | Hora Idealista #51](https://www.youtube.com/watch?v=vN1qlEv8yBQ). Publicação: 2025-02-26. Método: local_mlx_whisper_small. Estado de busca: indexed_with_caveats.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_local_asr/vN1qlEv8yBQ.json`)
+
+Ressalvas automáticas/editoriais: repeated_consecutive_segments_excluded_from_search, repetitive_asr_segment_excluded_from_search.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/jornada-do-heroi|Jornada do herói]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/estudos-de-caso|Estudos de caso]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/narrativa-e-storytelling|Narrativa e storytelling]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/planejamento-editorial|Planejamento editorial]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.00** Será que tá ali pelo B.S.? Agora foi, acho. Não sei, vê se eu tô vivo aí.
+- **00:12.96** Vê se eu estou vivo. Tô vivo, tô vivo. Agora apareceu. Que coisa mais esquisita.
+- **00:20.82** E aí, minha gente, como é que vocês estão? Tudo bem? Sejam muito bem-vindos a mais uma
+- **00:27.60** mais uma live obviamente ao vivo, mais uma live obviamente diária aqui nesse nosso
+- **00:32.46** Youtube de meu Deus, nesse Youtube maravilhoso. Hoje a gente vai fazer uma análise, hoje a
+- **00:37.00** gente vai fazer um react, hoje a gente vai falar do querido, do grande, do saudoso,
+- **00:43.52** do famoso, da maior celebridade do Brasil. Quem é a maior celebridade do Brasil, Davi?
+- **00:52.24** na sua opinião. Na minha opinião, a maior celebridade do Brasil é o doolingo.
+- **00:57.84** É a curuginha verde do doolingo, uma das empresas mais legais desse país.
+- **01:04.22** Para mim, o doolingo é uma das empresas mais legais desse país,
+- **01:06.96** é uma das empresas de tech mais legais desse país.
+- **01:09.16** Tem um dos movimentos mais legais desse país e fizeram uma campanha que foi incrível.
+- **01:14.48** A gente hoje vai reagir a esta campanha do doolingo.
+- **01:18.36** Galera do Instagram, se vocês quiserem ver minha tela e me ver reagindo ao Duolingo vem pro YouTube tá?
+- **01:24.04** Eu vou tá oficialmente fazendo react no YouTube, fechou?
+- **01:28.80** Vou colocar aqui ó ao vivo no YouTube.
+- **01:33.72** Aí vem pro YouTube.
+- **01:36.12** Beleza minha gente, vamos ver aqui o que que o Duolingo tem para nos mostrar, o que que o Duolingo tem para nos oferecer.
+- **01:44.84** Não tá aparecendo a minha tela né?
+- **01:48.36** tá com aquela porra de tá travada a tela. É por isso, é porque eu vou ter que fazer aquele esquema de tirar o dispositivo.
+- **02:00.36** Aí vira aqui de novo. Aí colocar um dispositivo de captura de tela do macOS.
+- **02:11.36** E aí ocultar a BS.
+- **02:16.76** Agora sim, agora apareceu.
+- **02:19.64** Agora apareceu, agora apareceu doolingo.
+- **02:22.64** Só que aí eu tô na frente, né?
+- **02:24.12** Tá na minha frente.
+- **02:25.12** Eu tenho que jogar a câmera pra cima.
+- **02:26.12** Nossa!
+- **02:27.12** Agora sim, agora sim, agora sim.
+- **02:29.92** Vamos analisar aqui o doolingo bonito, doolingo querido de meu Deus.
+- **02:34.60** Cara, esse...
+- **02:35.60** Essa empresa é muito massa, né cara?
+- **02:37.60** Eu gosto muito do doolingo.
+- **02:38.60** Eu acho que eles num negócio muito legal.
+- **02:41.00** E eles construíram uma campanha que foi muito incrível, que foi a campanha da morte do Duolingo, cara.
+- **02:47.72** Vocês acreditam que eles mataram o mascote deles?
+- **02:51.88** Vamos dar uma olhada. Eu não vi nada, tá?
+- **02:54.12** Não vi nada, vamos reagir aqui junto a isso.
+- **02:58.12** Isso aqui é o Instagram do Duolingo, cara. 1.3 milhões de seguidores.
+- **03:03.96** Ensino idioma gratuito pra todo mundo.
+- **03:06.76** Ó, já é um discurso ideológico, percebe?
+- **03:09.32** A gente já tem aqui uma bandeira sendo levantada pelo Duolingo ensino de idiomas gratuitos
+- **03:15.20** para o mundo todo.
+- **03:16.20** Isso é o que o Duolingo acredita, é o propósito da empresa.
+- **03:20.36** Eles acreditam em um ensino de línguas gratuitas para o mundo todo.
+- **03:24.92** Eles já declaram na bio do Instagram esse discurso da marca.
+- **03:30.40** Nossa, o Instagram do Duolingo é legal, eles são engajados pra caramba.
+- **03:35.64** Olha só, polêmica na revista Caras.
+- **03:38.20** A polêmica que chocou a internet chega ao fim.
+- **03:41.00** Influenciador digital, mascote do aplicativo.
+- **03:44.44** Reaparece nas redes sociais.
+- **03:48.28** Fizeram um colab com McDonald's, fizeram McFish & Cheeps.
+- **03:53.44** Fizeram um negócio do Minecraft.
+- **03:55.08** Eles são engraçados.
+- **03:57.24** Mas vamos ver a campanha em si.
+- **03:59.16** Vamos ver o que aconteceu, cara.
+- **04:02.04** O Duolingo conseguiu criar uma das marcas mais valiosas do Brasil.
+- **04:07.92** Eles estão com equite enorme.
+- **04:09.92** E principalmente, o que aconteceu?
+- **04:12.92** Vamos dar uma olhada aqui.
+- **04:16.92** Ele morreu, né?
+- **04:18.92** Quando ele morreu?
+- **04:20.92** Vamos tentar achar a morte do doolingo. Aqui, ó.
+- **04:22.92** Comunicado de falecimento do doolingo.
+- **04:25.92** Começou aqui, né?
+- **04:28.92** Então começa nesse comunicado de falecimento.
+- **04:31.92** Eu vou usar você como um rosto e você morra
+- **04:41.16** Eu vou usar você como um rosto e você morra
+- **04:49.16** Eu vou usar você como um rosto e você morra
+- **04:55.16** Tá, aí beleza, eles fizeram esse tiro de alerta da campanha aqui, né?
+- **05:01.28** O Duolingo Morreu.
+- **05:02.80** Isso que eles estão fazendo, galera, é uma narrativa clássica de morte e ressurreição.
+- **05:07.40** Eu trouxe isso ontem, né?
+- **05:08.76** Eu expliquei pra vocês essa narrativa.
+- **05:10.48** Isso é um recurso narrativo, é um recurso linguístico muito famoso, né?
+- **05:15.96** Esse recurso da morte do herói e a ressurreição do herói.
+- **05:19.16** Vocês conhecem um cara chamado Jesus Cristo, né?
+- **05:22.36** JC, famoso JC, Jesus Christ, Yeshua.
+- **05:27.38** Então, esse sujeito, maneiro demais, foi um cara que passou por essa narrativa e é hoje
+- **05:32.74** a contada do mundo inteiro nessa história de Jesus, da morte de Jesus e a ressurreição
+- **05:38.44** de Jesus.
+- **05:39.44** A própria santa igreja católica, ela é montada, ela é formada em cima da ideia da
+- **05:44.16** ressurreição de Cristo.
+- **05:45.88** Se você assistiu o filme da Liga da Justiça, você também vai perceber no filme da Liga
+- **05:50.52** da justiça, essa mesma estrutura, esse mesmo contexto narrativo em que o super homem morre
+- **05:56.88** e dois filmes depois ou um filme depois ele aparece, ressurge das cinzas e ressurge como
+- **06:02.80** herói. Se você olhar, por exemplo, quem mais que morre e ressurge como herói, hein?
+- **06:09.88** No cinema, na Cató América teve uma coisa meio parecida também. A galera do Vingadores
+- **06:18.48** ultimato, os Vingadores também morreram e ressurgiram como heróis. Agora o homem de
+- **06:25.76** ferro, Robert Downey Jr., também morreu e ressurgirá como herói. Ou como vilão,
+- **06:32.08** quem sabe, mas ressurgirá também. Então percebam essa história, essa narrativa de
+- **06:38.40** morte e ressurreição, ela é muito famosa, não só de morte e ressurreição, mas também
+- **06:43.44** é uma morte simbólica, por exemplo, o herói que perde os poderes e depois de um tempo
+- **06:48.06** ele recupera os poderes e ressurge como herói.
+- **06:50.60** Sansão que perdeu o cabelo, perdeu a força e depois recuperou a sua força e o seu cabelo.
+- **06:56.62** Então, percebem, é uma história já muito famosa e já muito conhecida dentro do inconsciente
+- **07:02.96** coletivo, essa história da morte e ressurreição do herói.
+- **07:06.32** Então por ela ser uma história conhecida no inconsciente coletivo, o que que o Duolingo
+- **07:10.90** ele faz, né? O que que o Duolingo faz? O Duolingo usa desse recurso narrativo, cara.
+- **07:17.30** O Duolingo usa dessa ferramenta para conseguir chamar a atenção das pessoas e por que que
+- **07:23.26** engage a tanto? Engage justamente porque é uma narrativa ideológica que é conhecida
+- **07:29.86** há muito tempo e que gera um sentimento simbólico dentro da gente e já pega esse herói de,
+- **07:36.82** de conexão com esse herói.
+- **07:39.28** Aí você fala, porra, Davi, mas o herói é a coruja do Duolingo.
+- **07:42.56** Como assim?
+- **07:43.44** Resurreição de um herói.
+- **07:44.88** Não é nem um herói, porra, é só a coruja do Duolingo.
+- **07:47.20** Só que entendam a atmosfera simbólica
+- **07:50.54** que existe em volta dessa narrativa,
+- **07:53.44** quer dizer, a atmosfera simbólica que existe em volta desse acontecimento,
+- **07:58.32** cria uma expectativa de uma ressurreição,
+- **08:01.68** cria uma expectativa de uma volta.
+- **08:03.96** Quando um herói morre, quando uma figura famosa morre,
+- **08:07.36** você cria a expectativa de um retorno triunfal.
+- **08:11.20** Você cria a expectativa de um retorno heróico.
+- **08:14.86** Então, é exatamente isso que eles fazem aqui.
+- **08:17.08** Eles plantam muito bem a semente, conseguem perceber?
+- **08:20.12** Eles criam um vídeo engraçadinho de que o Duolingo morreu.
+- **08:24.94** Nessa coisa, meio como se fosse a família dele
+- **08:27.32** e os influenciadores e os colaboradores do Duolingo chorando.
+- **08:31.28** E aí olha lá, aqui já aparecem várias marcas.
+- **08:34.94** Magazine Luiza aparece, Deco Colors aparece,
+- **08:41.04** iFood aparece, McDonald's aparece,
+- **08:45.88** porra, Dark Side Books.
+- **08:47.34** Olha como várias, várias marcas muito conhecidas.
+- **08:52.08** Cheetos, Deezer, Canva, Azul, Minuano,
+- **09:00.32** Estevan Pelo Mundo, Smart Fit, SBT, Zé Gotinha da Vacina.
+- **09:07.32** Percebem?
+- **09:08.32** Eles já iniciam aqui uma colébi absurda com diversas grandes marcas do Brasil e é
+- **09:14.16** muita marca grande, aí, biz.
+- **09:16.64** Frontirol, papelito, popais, Ubisoft.
+- **09:22.48** Olha só, cara.
+- **09:23.48** Ubisoft.
+- **09:24.48** Então, assim, o que que acontece, cara?
+- **09:27.16** O que acontece aqui?
+- **09:29.00** eles desenvolvem e soltam esse tiro de alerta de morte e ressurreição, eles criam a expectativa
+- **09:35.72** automática de um retorno heroico do protagonista.
+- **09:41.16** Aí eles passam um tempo...
+- **09:44.28** MUTIVO DA MORTE!
+- **09:45.28** Aí criam uma narrativa do motivo da morte.
+- **09:47.44** O vilão que se aproveita!
+- **10:00.00** Seu legato viverá em nossos corações por toda a eternidade.
+- **10:08.00** É uma né bateu as botas?
+- **10:13.20** Bem clássico de desenho animado isso né?
+- **10:15.72** Morreu um herói e agora alguém que estava ali esperando para se aproveitar surge um
+- **10:21.24** inimigo invisível que estava escondido esse tempo todo.
+- **10:54.44** sem muita seriedade, uma comunicação mais baseada em meme, por que?
+- **10:57.88** Porque é o público do Dooling.
+- **10:59.38** Mas percebe, existe um inimigo que está brigando contra e agora ele está feliz.
+- **11:05.20** E aqui eles soltam um desafio de engajamento da comunidade.
+- **11:24.24** Porque qual é a parada, gente, pra criar uma comunidade?
+- **11:27.36** Percebem como eles constroem aqui uma narrativa pra criar uma comunidade, né?
+- **11:31.60** Então morre um herói, morre um herói.
+- **11:34.92** E existem vilões tomando o espaço que era dele.
+- **11:40.60** Mas nós juntos. Olha que interessante.
+- **11:44.40** Mesmo que no tom da piada, mesmo que engraçadinho, é a mesma narrativa.
+- **11:50.28** É a mesma linha comunicológica.
+- **11:52.28** Mas nós juntos como tribo conseguimos ressuscitá-lo.
+- **11:57.68** Aí eles lançam uma campanha para as pessoas, fazerem os desafios
+- **12:02.12** E esses desafios ressuscitam o doolingo. Percebe? Então eles lançam um desafio para o tribo.
+- **12:08.80** E esse desafio para o tribo vai ressuscitar o doolingo. Percebe?
+- **12:13.64** O que é isso?
+- **12:15.64** O que é isso?
+- **12:17.64** O que é isso?
+- **12:41.64** acusação eu já vou me defender aqui gente eu estava viajando estava fora do
+- **12:44.72** país eu nunca faria isso com o amigo meu entendeu eu nunca faria isso para
+- **12:47.72** amigo meu dar mais um amigo meu sendo pássaro se fosse gente eu até faria mais
+- **12:50.58** sendo pássaro eu não teria coragem fazer eu sou a pessoa índole eu sei que eu sei
+- **12:53.88** que talvez aquele dia que eu joguei água nele ficou um negócio que me estranha ficou
+- **12:57.40** eu não fiz isso
+- **13:11.64** Eu não sei de nada, eu só vi a porta das veugadas abertas e entrei. Eu gosto de funeral, me prenda!
+- **13:41.64** Não pode não tomar um com 100 quilos de dinamite amarrado
+- **13:46.86** Ele é de agenda maionese pra engajar a comunidade aqui ó
+- **13:51.10** Hum, antecipação da ressurreição
+- **13:54.10** O que é isso?
+- **13:56.10** O que é isso?
+- **13:58.10** A antecipação ele voltará
+- **14:00.10** Pê cara é clássica essa narrativa, é clássica, é clássica essa narrativa
+- **14:11.10** Então é, o herói morre e os vilões tomam conta. Já viram isso, enquanto os filmes
+- **14:16.62** já não viram isso. O herói morre e os vilões tomam conta,
+- **14:20.34** o inimigo toma conta. E agora nós precisamos unir uma tribo, precisamos unir uma comunidade,
+- **14:27.82** precisamos unir um exército para ressuscitar o herói, para cumprir o legado desse herói,
+- **14:35.42** É clássico! E aí, o herói se manifesta.
+- **14:39.42** Mexe uma mão, mexe um olho, tem uma profecia e ele vai voltar!
+- **14:43.42** A notícia chocou a internet.
+- **14:50.42** O influencia do digital que forzou a própria morte enganou todo mundo.
+- **14:54.42** Mas como ele fez isso? E por quê?
+- **14:57.42** Eu conto hoje para vocês as 16 horas toda essa história. Não vai perder, hein?
+- **15:05.42** ó
+- **15:07.10** PAH
+- **15:09.26** Será que ele simulou a própria morte e ai ele volta
+- **15:12.10** Você doa famosa coruja do duor lingo forjou a própria morte
+- **15:16.98** Mas hoje nessa entrevista escorre
+- **15:19.58** Isso aqui quando o herói volta ele volta igual o superman
+- **15:22.86** Ele volta excluído pela sociedade
+- **15:25.88** Ele volta sendo duramente criticado
+- **15:29.02** Ele então forjou a própria morte
+- **15:31.82** Então era culpa dele será que ele está com os inimigos?
+- **15:35.42** de fevereiro o mundo parou. Na verdade, eu diria que eu parei um mundo.
+- **15:40.70** As pessoas criaram um monte de teorias bizarras sobre a minha morte, mas hoje eu vim aqui me
+- **15:45.54** pronunciar e dizer pra vocês que vocês estavam totalmente errados e que tudo isso aqui era
+- **15:51.06** uma grande mentira. Quem me conhece já sabe que eu amo fazer polêmica, mas isso acabou
+- **15:55.90** me deixando com certos status de sub-celebridade. Então eu senti que pra ouvir uma estrela de
+- **16:00.90** de verdade, e para fazer vocês entrar no meu app, eu tinha que criar maior polêmica de todas.
+- **16:06.48** Forjar a minha própria morte.
+- **16:09.18** E eu não quero ver ninguém decepcionado, até porque não é a primeira vez que eu uso o cantar de vocês.
+- **16:13.86** E eu já sabia que com a minha morte os insuficiões de vocês eu veram a bagunça.
+- **16:17.18** Então já deixei um desafio de XP para vocês me trazerem de volta.
+- **16:20.70** E agora eu voltei.
+- **16:22.26** Mas vivo do que nunca premier a nova fase de influenciador e celebridade.
+- **16:26.34** Até porque, quando morre uma coruja, nasce um ícone.
+- **16:30.14** No dia 11 de fevereiro, o mundo parou, não?
+- **16:33.58** É muito bom, é bem feito pra caramba né cara?
+- **16:36.78** A narrativa é muito bem feita, e aí o herói volta e fala pra comunidade,
+- **16:41.42** Ei, estava tudo nos meus planos, eu sabia o tempo todo, tudo estava calculado para salvar vocês,
+- **16:50.30** e aí ele começa, né?
+- **16:55.66** Colébico, Donalds.
+- **16:57.34** Oi, eu quero aquele ali, o de Peixe com batata.
+- **17:01.74** Eix...
+- **17:03.24** Vixe com batata?
+- **17:07.24** O Mac Fish com batata.
+- **17:12.44** Eu vou querer...
+- **17:14.94** Um Mac Fish and Chips.
+- **17:17.44** Chegou o Mac Fish and Chips.
+- **17:18.94** A combinação de peixe com batatas rústicas que é sucesso na Inglaterra.
+- **17:22.24** Agora no Mac por tempo limitado.
+- **17:24.24** Mac Fish and Chips.
+- **17:24.94** Muito bom, coisinha do inglês ali.
+- **17:27.34** Agora que eu virei celebridade, que é uma revista com a minha cara, cara, muito bom, muito bom, muito bom.
+- **17:33.34** Muito bom. Baita campanha. Eu tenho certeza que isso que rendeu milhões de usuários novos pro Duolingo, tá?
+- **17:41.34** E é isso que eles estavam buscando, né? Usuários novos pro Duolingo. Possivelmente o que aconteceu foi que eles queriam levantar o engajamento da plataforma.
+- **17:49.34** Então eles queriam dar algum boom de growth e trazer investidores, eu não sei como é
+- **17:53.56** que foi o baixador, mas possivelmente eles queriam dar um boom de aquisição de clientes
+- **17:57.66** que foi o que aconteceu.
+- **17:59.16** Então a melhor forma de você dar um boom de aquisição de clientes é dando uma má
+- **18:03.48** notícia.
+- **18:04.48** Então a má notícia ela é a melhor forma de acender a atenção das pessoas.
+- **18:10.10** É por isso que o primeiro passo para você criar um movimento não é apresentar uma
+- **18:15.84** grande transformação.
+- **18:18.36** Você nunca vai conseguir criar uma comunidade engajada se você começar a fazer isso apresentando
+- **18:24.12** uma grande transformação, apresentando um grande propósito.
+- **18:28.36** A primeira coisa que você pode e deve fazer é apresentar uma grande má notícia.
+- **18:34.52** Porque quando eu trago uma grande má notícia, eu paro as pessoas.
+- **18:38.88** Eu gero uma coisa que na sociologia a gente chama de pânico moral.
+- **18:43.48** Aqui eles fizeram na brincadeira, né?
+- **18:45.92** foi uma campanha mais bem humorada, foi uma campanha mais de decalhona.
+- **18:49.26** Mas se a gente olhar o princípio fundamental de comunicação que existe por trás,
+- **18:54.36** o que ele está gerando aqui? Pânico moral.
+- **18:56.76** O que é o pânico moral? É essa coisa.
+- **18:59.20** Olha, tem uma má notícia, morreu um herói, morreu um ícone,
+- **19:03.32** temos um grande problema.
+- **19:05.52** E agora estamos ameaçados e precisamos nos unir para combater aqueles que querem nos atrapalhar,
+- **19:12.12** para combater aqueles que supostamente mataram o herói,
+- **19:15.00** porque eles estão atrás de nós,
+- **19:16.84** então você cria um nois contra eles.
+- **19:18.74** Então eu preciso que sempre o movimento comece
+- **19:22.56** com uma grande má notícia,
+- **19:23.92** a apresentação de uma grande frustração,
+- **19:26.08** de um grande problema.
+- **19:28.82** E aí, sim, eu apresento o mundo ideal
+- **19:32.96** e apareço, ou reapareço,
+- **19:35.78** ou apareço como herói
+- **19:37.48** para surgir das cinzas e resolver esse problema.
+- **19:41.20** E aí, uno uma comunidade para fazer isso comigo.
+- **19:43.98** Então, qual é o fundamento do pânico moral?
+- **19:46.48** Eu dou uma grande má notícia,
+- **19:48.40** faço as pessoas se sentirem em perigo ou ameaçadas de alguma forma,
+- **19:52.72** e aí, logo em seguida,
+- **19:54.70** eu apresento a única forma de salvarmos o mundo.
+- **19:58.84** A única forma de...
+- **20:00.00** salvarmos o dia. Então, por exemplo, quando Hitler toma o poder na Alemanha nazista, o
+- **20:07.62** que ele faz? A mesma coisa, a mesma coisa do doolingo.
+- **20:10.32** Ele fala, não, pela porra dele. Então, que Hitler e o doolingo são iguais.
+- **20:13.20** Então, calma, olha só, o princípio é o mesmo. O que eles fazem?
+- **20:16.92** Eles usam a narrativa lá do Tratado de Versálias, de que a Alemanha ficou bem
+- **20:21.56** fudida depois do Tratado de Versálias, para culpar o povo judeu pela crise
+- **20:26.80** econômica na Alemanha, depois eles incendeiam o palácio da chancelaria, se eu não me engano,
+- **20:33.10** eles incendeiam o palácio do governo, botam a culpa nos comunistas, isso cria uma revolta
+- **20:39.24** na população, cria um sentimento de medo e insegurança na população e esse sentimento
+- **20:44.72** de medo e insegurança, ele é exatamente o tempero que a gente precisa para fazer com
+- **20:51.36** que as pessoas se permitam ser controladas e se permitam ser guiadas. Então as pessoas
+- **20:57.72** começam a ter uma necessidade de solução imediata do problema e aí aparece um herói
+- **21:02.88** salvador para solucionar esse problema. Esse cara infelizmente era Hitler, era um tremendo
+- **21:08.56** de um cara diabólico, mas a estrutura narrativa é essa, percebe? Eu gera uma grande frustração
+- **21:14.08** na comunidade, essa comunidade se sente ameaçada, é gerado um princípio sociológico que a
+- **21:20.64** que a gente chama de pânico moral.
+- **21:22.30** Quando eu gera o pânico moral, as pessoas se sentem ameaçadas.
+- **21:25.30** Elas querem porque querem de qualquer forma que alguém vá lá
+- **21:28.84** e acolhe as frustrações delas.
+- **21:30.48** Elas querem ter voz.
+- **21:31.80** Elas querem ser protegidas.
+- **21:33.64** E aí renasse das cinzas um herói pra protegê-las.
+- **21:36.64** Aconteceu isso com a Alemanha Nazista.
+- **21:38.64** Aconteceu isso com a ditadura militar no Brasil.
+- **21:41.30** Como que a ditadura militar no Brasil começou, né?
+- **21:44.50** O Jango fala que vai fazer a reforma agrária,
+- **21:48.20** é criada uma narrativa em volta da reforma agrária de que o Django estava tentando implantar
+- **21:54.20** o comunismo no Brasil, o jongular, e aí cria-se essa ideia de que o comunismo vai ser implantado,
+- **22:00.28** o Brasil vai virar uma Cuba, estamos em perigo, militares tomem o poder.
+- **22:04.60** Então, é o mesmo princípio, é a mesma lógica, é a mesma ordem dos fatores.
+- **22:10.24** Isso funciona igual em eleições.
+- **22:12.44** Lembra quando os patriotas foram para a rua para não deixar o Lula ser eleito para o
+- **22:16.92** Brasil não virar Venezuela, os maiores lançamentos também são feitos assim.
+- **22:23.12** As maiores campanhas também são feitas assim.
+- **22:25.32** Apresentando uma grande má notícia, essa notícia deixa a comunidade insegura ou com
+- **22:30.72** medo ou frustrada de alguma forma e aí surge um herói com a solução para esse problema
+- **22:38.40** e para solucionar o problema a comunidade precisa se unir e junta e em direção a
+- **22:43.00** uma grande batalha em direção a grande propósito. Foi o que aconteceu com o Duolingo, ou seja,
+- **22:47.60** pra salvar o Duolingo só há uma forma. Entrar no aplicativo e completar os desafios. Aí
+- **22:54.32** eles fizeram todo mundo se cadastrar no aplicativo, todo mundo assinar e todo mundo
+- **22:57.86** ir lá completar os desafios. Por quê? Porque assim é a única forma de salvar o nosso
+- **23:02.20** herói. Assim como votar no Bolsonaro era a única forma de salvar o Brasil. Assim como
+- **23:07.72** ou votar no Lula era a única forma de salvar o Brasil do Bolsonaro,
+- **23:12.44** implantar a ditadura era a única forma de salvar o comunismo,
+- **23:15.02** implantar o nazismo era a única forma de salvar do judi...
+- **23:18.12** Implantar o socialismo era a única forma de salvar dos quizares.
+- **23:22.32** Então, é uma estrutura narrativa que está profundamente enraizada no cinema,
+- **23:29.22** que está profundamente enraizada na cultura,
+- **23:33.22** e que está profundamente raizada em todos os movimentos sociais que moldaram a humanidade.
+- **23:37.82** Nessa narrativa, existe a morte de um herói ou uma grande má notícia.
+- **23:44.82** E agora as pessoas estão inseguras e para resolver essa insegurança elas precisam se unir
+- **23:49.22** em uma grande jornada, se unir em um grande movimento e fazer alguma coisa juntas.
+- **23:54.22** E nada é mais importante do que isso porque resolver o problema do Brasil,
+- **23:58.52** resolver ou salvar o Duolingo, ou seja, atingir esse grande propósito, cumprir essa missão,
+- **24:04.16** é muito mais importante do que os desejos individuais dessas pessoas. Então se unem
+- **24:08.72** numa comunidade por isso. E você que está aqui me assistindo, pode aprender a fazer
+- **24:13.12** isso na prática. Para quê? Para que você se torne de fato o nome mais valioso do seu
+- **24:18.80** mercado e construa uma comunidade engajada que compra tudo que você vende, assim como
+- **24:23.92** do olínguo construiu. Aí você me pergunta, Davi, como o do olínguo construiu? Aí vai
+- **24:28.84** a aula para você. Qual que é o grande problema? É que hoje, possivelmente você que está
+- **24:33.48** me assistindo aqui, você já produz muito conteúdo para sua marca, você já produz
+- **24:38.36** conteúdo, você já quer gerar faturamento, você já apresenta suas ideias na internet,
+- **24:44.00** só que de duas uma, ou você atrai pessoas desqualificadas e curiosas que não querem
+- **24:48.98** comprar, ou você faz muita força para vender, mesmo atraindo as pessoas certas, vender para
+- **24:53.76** você é um pato. É difícil fazer as pessoas valorizarem e comprarem o seu produto. Isso
+- **24:58.00** acontece por um motivo muito simples. Você está querendo convencer as pessoas com
+- **25:01.76** lógica, só que as pessoas não compram pela lógica. Esquece, as pessoas compram por
+- **25:06.52** medo de ficar de fora. Esse é o principal motivo de compra. Esse é o principal motivo
+- **25:12.32** de compra. E é por isso que o Duolingo colocou milhões de assinantes novos de uma vez só
+- **25:16.68** pelo medo de ficar de fora, que a gente pode chamar também no inglês de fomo. Ó, seu
+- **25:21.68** cliente do elingo, ó, fear of missing out. Fear of missing out, que é um medo de não pertencer,
+- **25:28.80** é o medo de estar sendo excluído. Davi, por que que o medo de estar sendo excluído é
+- **25:32.84** o principal fator pra alguém comprar alguma coisa? Porque o ser humano evoluiu desde
+- **25:37.32** o primórdio da humanidade em grupos. O ser humano evoluiu em grupos desde que a humanidade
+- **25:42.80** é humanidade. Isso criou com a evolução do nosso cérebro, um mecanismo que faz a gente
+- **25:49.04** associar o não pertencimento a não sobrevivência, porque eu precisava
+- **25:53.78** pertencer para sobreviver. Então o próprio mecanismo evolutivo do ser
+- **25:58.38** humano, a própria evolução da espécie, fez a gente ter uma espécie de
+- **26:02.10** radar no nosso cérebro que faz com que todas as vezes que a gente se sente
+- **26:06.10** excluído de uma tribo, a gente sinta inconscientemente que está tendo a
+- **26:11.10** nossa sobrevivência ameaçada. E nós seres humanos buscamos sobreviver.
+- **26:15.30** Então, qualquer coisa é mais importante e qualquer coisa é mais, né, é menos valiosa
+- **26:21.88** do que a nossa vida.
+- **26:22.88** Ou seja, a gente está disposto até mesmo a pagar para pertencer, porque pagando para
+- **26:28.24** pertencer a gente não tem a nossa sobrevivência ameaçada.
+- **26:31.92** Esse é, por exemplo, o segredo das marcas de luxo.
+- **26:34.32** Como é que Goot, Louis Vuitton, Rolex, Porsche, essas marcas, elas vendem tanto mesmo tendo
+- **26:39.92** produtos tão caros?
+- **26:41.32** é justamente porque as pessoas querem fazer parte daquela tribo
+- **26:44.48** e elas se sentem tão excluídas se não fizerem
+- **26:46.90** que elas preferem pagar muito caro no produto
+- **26:49.48** do que ficar de fora daqueles status, do que ficar de fora daquela tribo.
+- **26:53.24** Então o ser humano compra para pertencer.
+- **26:56.32** Quando você cria o movimento e constrói uma narrativa,
+- **26:59.54** tipo essa que a doolingo construiu,
+- **27:02.32** que a gente chama na linguagem técnica de narrativa de pânico moral,
+- **27:09.04** né, narrativa de pânico moral, o que acontece? As pessoas se sentem pertencentes e elas sentem
+- **27:15.48** a necessidade de estar juntas nisso. Quando elas se juntam nisso, uma vez que elas se
+- **27:20.16** sentem pertencentes à comunidade, uma única vez, elas nunca mais conseguem sair, porque
+- **27:25.36** se elas saem dessa comunidade, elas se sentem excluídas e isso inconscientemente vai estar
+- **27:31.92** ameaçando o quê? A sobrevivência delas. Então o próprio cérebro dela não deixa
+- **27:36.44** ela sair e qualquer decisão de comprar qualquer produto sempre vai ser extremamente, extremamente,
+- **27:44.92** extremamente, extremamente mais fácil do que a decisão inconsciente de morrer.
+- **27:49.12** Os Santos fez a mesma coisa com o Neymar, então é um padrão prático das empresas
+- **27:54.04** que estão crescendo muito.
+- **27:55.72** Os Santos está com milhões de sócios agora, novos, milhares de gente comprando do Santos,
+- **28:00.60** os Santos ficando muito mais famosos justamente por causa dessa estrutura.
+- **28:05.24** E essa é uma das estruturas para você criar um movimento.
+- **28:08.76** Quando você cria um movimento, ao invés de você tentar convencer sua audiência como
+- **28:12.92** lógica, você faz a audiência pensar do seu jeito.
+- **28:16.00** O que quer fazer a audiência pensar do seu jeito?
+- **28:17.96** É que tem duas formas de você se comunicar na internet.
+- **28:20.60** Uma é a errada, que é que vocês comunicam.
+- **28:23.16** Vocês ouviram a vida toda, que vocês precisam contar uma história para a audiência.
+- **28:28.00** Você precisa contar uma história para a audiência.
+- **28:30.56** Só que você não precisa contar uma história.
+- **28:32.76** E a pessoa não tem que entender a história de forma lógica.
+- **28:35.94** O cliente tem que se sentir dentro da história.
+- **28:38.16** Para ele se sentir dentro da história, você precisa criar uma atmosfera que faça ele
+- **28:42.04** se sentir dentro dessa comunidade, dessa tribo.
+- **28:46.32** E é para isso que existem os pilares de criação de movimento.
+- **28:49.72** Davi, eu quero aprender esses pilares.
+- **28:52.28** Como é que eu faço?
+- **28:53.28** Hoje à noite, às 19 horas, eu vou fazer uma aula ao vivo fechada, mostrando na prática
+- **28:59.64** como fazer.
+- **29:00.64** Vou te mostrar como se tornar o nome mais valioso do seu mercado, o nome mais desejado do seu
+- **29:05.44** mercado e construir uma tribo fiel, engajada, que compra tudo que você vende e paga mais
+- **29:11.92** caro, mesmo que você cobre mais caro que seus concorrentes, você vai vender mais do que
+- **29:16.16** eles.
+- **29:17.16** O link para quem quer se inscrever aqui no YouTube está nos comentários e se você está
+- **29:21.64** aqui no Instagram pode digitar a palavra Imerção aqui embaixo.
+- **29:25.24** Aí você vai dizer assim, Davi, mas não faz sentido.
+- **29:27.96** Como é que eu vou vender mais mesmo cobrando mais caro que o meu concorrente?
+- **29:32.04** Lembra que eu falei que as pessoas compram para pertencer?
+- **29:36.66** Como existe esse mecanismo no cérebro delas?
+- **29:39.10** Se você for capaz de criar uma comunidade forte e fazer as pessoas se sentirem pertencentes,
+- **29:44.84** o que acontece?
+- **29:45.84** Ela vai olhar para o seu produto e vai ver que o produto do seu concorrente é só o
+- **29:50.16** produto.
+- **29:51.16** Então o seu concorrente vende só um produto, mesmo que mais barato do que o seu.
+- **29:54.96** Você não.
+- **29:55.96** pertencimento a uma comunidade e o ser humano ele precisa pertencer
+- **30:00.00** para sobreviver. Então ele olha para o seu produto e escolhe pagar mais caro só para
+- **30:05.08** fazer parte da sua tribo. É assim que funciona. Isso aqui que eu estou falando para vocês
+- **30:08.80** é neurociência, uma coisa comprovada com evidências científicas. Não é a chismo
+- **30:12.76** da minha cabeça. Então se você quiser aprender quais são os elementos de posicionamento,
+- **30:17.92** de conteúdo, de construção de narrativa, de engajamento para criar essa tribo, escreve
+- **30:24.04** inerção aqui embaixo, você que está no Instagram, escreve inerção nos comentários que você
+- **30:27.88** ela vai receber no Direct, beleza?
+- **30:29.36** Digita a palavra imersão.
+- **30:32.08** Essa imersão vai ser hoje às 19 horas, ela custa R$ 47, valor simbólico pra tu não
+- **30:37.28** perder tempo, pra você não ter desculpa pra estar ao vivo comigo, entendendo a prática
+- **30:42.66** como fazer isso, beleza?
+- **30:44.16** Você que tá aqui no YouTube, clica no link que tá aí nos comentários, compra teu ingresso
+- **30:49.88** e a gente se vê hoje às 19, beleza?
+- **30:52.56** Minha gente, a olhinha é foda, hein?
+- **30:54.56** Olha, é foda, hein? Se você reassistir, se você prestou atenção nesse conteúdo,
+- **30:58.32** você viu que eu entreguei uns ouro, que eu entreguei uns golds.
+- **31:01.56** Amanhã e depois de amanhã não vai ter live, tá? Porque eu vou estar em inmersão fechada.
+- **31:06.44** Talvez o meu time abra live na hora ali do almoço, só no Instagram,
+- **31:11.52** enquanto eu estiver ali entregando conteúdo pros nossos mentorados que estarão aqui presentes com a gente.
+- **31:17.80** Fechou, meu povo, tamo junto, beijo pra vocês. Amanhã no mesmo bate-horado, no mesmo bate-canal,
+- **31:22.36** estamos aqui novamente, tchau de seis, é nóis, conta comigo!
+<!-- TRANSCRIPT-END -->

@@ -1,0 +1,1242 @@
+---
+id: "dr-tratados-transcricoes-yt-hxkytjlgkoa"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/HXkYTJLgkOA.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=HXkYTJLgkOA"
+source_path: "brutos/davi/youtube_native/HXkYTJLgkOA.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "097eafff2b12637267974770e9b0031551e4e4c6b0c3fd117372cadbf9a8399a"
+trust_status: "unreviewed"
+source_id: "yt:HXkYTJLgkOA"
+source_date: "2025-02-22"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2804
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Reagindo a Golpista dos Joguinhos | Hora Idealista #49
+
+Fonte: [Reagindo a Golpista dos Joguinhos | Hora Idealista #49](https://www.youtube.com/watch?v=HXkYTJLgkOA). Publicação: 2025-02-22. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/HXkYTJLgkOA.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/ia-e-soberania-cognitiva|IA e soberania cognitiva]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao|Atenção e viralização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/vendas-e-confianca|Vendas e confiança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:01.28** E aí meu pu vocês estão me ouvindo bem
+- **00:03.92** Vocês estão me vendo bem me digam aí
+- **00:06.92** sejam muito bem-vindos a mais uma live
+- **00:08.84** obviamente ao vivo e obviamente diária
+- **00:10.92** aqui no nosso Instagram de meu Deus no
+- **00:14.80** nosso YouTube querido hoje a gente vai
+- **00:18.60** sexta-feira né então sexta-feira é dia
+- **00:20.72** do quê sexta-feira é dia de maldade
+- **00:23.12** sexta-feira é dia de eu xingar os outros
+- **00:25.12** agora parece que o que o meu time de
+- **00:27.00** conteúdo aqui definiu isso sexta-feira é
+- **00:29.48** o dia do dav xingar os outros deu time
+- **00:31.44** de conteúdo
+- **00:33.24** aqui sexta-feira é o dia do Davi xingar
+- **00:36.16** os outros sexta-feira é o dia do Davi
+- **00:38.76** reagir a besteira sexta-feira é o dia do
+- **00:41.52** Davi jogar suas opiniões ao vento e ter
+- **00:44.48** a sua paz tirada né É isso que vocês
+- **00:47.84** querem tirar minha paz sexta-feira é o
+- **00:49.96** dia que o meu time tira minha paz e me
+- **00:52.12** manda reagir a coisas que são
+- **00:54.92** desgraçadas H coisas que são
+- **00:58.92** escrapalia faz sentido mas a gente vai
+- **01:01.16** reagir a isso hoje a gente vai falar
+- **01:02.80** hoje sobre o golpista dos joguinhos
+- **01:06.24** sobre o cara que se diz empresário que
+- **01:08.56** lê o livro trabalho 4 horas por semana
+- **01:10.56** esse é o público alvo Esse cara é
+- **01:12.84** público alvo do trabalho 4 horas por
+- **01:14.68** semana esse cara é o cara que se diz
+- **01:17.20** empresário né E a gente vai entender Por
+- **01:21.96** que o mercado digital tá tá tão sujo do
+- **01:24.48** jeito que tá E vai entender que ele tá
+- **01:26.60** sujo do jeito que tá por causa de gente
+- **01:28.36** desse tipo então sem mais delongas eu
+- **01:30.64** não vi nada tá quando é react é
+- **01:32.56** diferente da análise quando é análise né
+- **01:35.44** de segunda e quarta que a gente tem
+- **01:36.96** análise normalmente o que que eu faço eu
+- **01:38.52** analiso antes um pouquinho vejo antes
+- **01:40.72** alguns conteúdos meu time me manda um
+- **01:42.32** briefing e eu entendo um pouco antes de
+- **01:44.68** vir da aula para vocês react galera é
+- **01:47.24** react Ou seja eu não vi nada eu não sei
+- **01:50.28** nem De quem é a única coisa que eu ouvi
+- **01:52.44** do meu time foi tu vai reagir ao
+- **01:54.20** golpista dos joguinhos foi assim que o
+- **01:56.24** Cristiano meu querido aqui chamou esse
+- **01:59.28** sujeito Então vamos entender Quem É Esta
+- **02:02.84** criatura anúncios no Facebook vamos
+- **02:07.08** ver puxou o cara na biblioteca de
+- **02:09.40** anúncio renda em
+- **02:11.32** casa hoje eu vim acompanhar meu esposo
+- **02:14.20** aqui na academia mas é claro que eu tô
+- **02:16.44** aqui coladinha no meu App Favorito gente
+- **02:18.84** de ganhar muito dinheiro em casa sem
+- **02:21.48** aparecer gente sem vender nada olha o
+- **02:23.64** tanto de marcas e todas valendo grana
+- **02:26.16** vou mostrar para vocês e gente já
+- **02:28.04** cheguei em casa e ó já tô aqui no home
+- **02:30.12** fazendo dinheiro olha o tanto de marcas
+- **02:31.64** para avaliar e todas valendo grana como
+- **02:33.60** eu falei PR vocês que aqui eu só ensino
+- **02:35.32** vocês a ganhar dinheiro Ó esse daqui é
+- **02:36.96** meu saldo avaliando enquanto eu tava lá
+- **02:38.32** esperando o meu esposo e Olha vou
+- **02:39.92** avaliar mais algunas aqui ó para tirar
+- **02:42.04** mais uma graninha Extra aí né gente ó
+- **02:43.84** aqui eu dou minha opinião dou um ok aqui
+- **02:45.60** ó e já tô ganhando ó o homepay esse
+- **02:48.16** daqui gente é o verdadeiro porque tá
+- **02:49.60** tendo muitos golpes e só nesse daqui
+- **02:51.56** Vocês conseguem muitos golpes inclusive
+- **02:54.28** o meu e olha só acabei de avaliar uma
+- **02:56.52** marca aqui já que maravilha que
+- **02:57.92** maravilha esse que o brasileiro médio
+- **02:59.60** quer né cara é isso que o brasileiro
+- **03:02.96** médio gosta é isso que o brasileiro
+- **03:05.56** médio quer ganhe dinheiro avaliando
+- **03:08.56** marcas ner mostrar como fazer de 5 e
+- **03:12.28** assim e obviamente obviamente
+- **03:14.40** obviamente vamos lá vamos vamos analisar
+- **03:16.60** umas coisas aqui o público alvo desse
+- **03:19.24** rolê deve ser homem né
+- **03:23.40** frustrado de meia idade aí que que eles
+- **03:27.52** fazem mulher de biquíni ou mulher de
+- **03:30.68** roupa de academia por quê Porque vai
+- **03:32.16** chamar a atenção desse tipo de público
+- **03:33.92** né é um monte de cara que comprou only
+- **03:35.92** fans é um monte de cara que que v pornô
+- **03:38.36** é um monte de cara que se gosta dessa
+- **03:40.28** coisa dinheiro mulher mulher dinheiro
+- **03:42.12** dinheiro mulher mulher dinheiro né
+- **03:44.16** dinheiro mulher mulher dinheiro essa
+- **03:45.68** cultura aí então assim né claramente é
+- **03:48.32** por isso que tá essa moça aqui Bom dia
+- **03:50.08** vamos lá que eu vou mostrar PR vocês
+- **03:51.96** falei PR vocês gente estô fazendo muita
+- **03:53.60** grana esse daqui ó é o meu saldo apenas
+- **03:56.32** trabalhando em casa e olha ó apenas
+- **03:58.52** avaliando aqui ó o hom pay É com certeza
+- **04:01.12** você ganha 8.000 por mês avaliando
+- **04:03.84** marcas R 8.000 R 8.000 por ô querida
+- **04:06.60** você sabe qual que é a média salarial
+- **04:08.40** brasileiro Você sabia que o brasileiro
+- **04:10.56** médio ele ganha R 2.000 por mês nem isso
+- **04:12.44** é r4.00 por mês R 1.500 por mês Isso é o
+- **04:16.16** que o brasileiro médio ganha Isso é o
+- **04:19.08** que o brasileiro médio ganha R 15.500
+- **04:20.72** por mês você R 8.000 por mês avaliando
+- **04:22.52** marcas Com certeza é verdade esse
+- **04:25.36** bilhete olha o tanto de marcas que tem
+- **04:28.00** todas valendo do dinheiro para você
+- **04:29.92** avaliarem e Olha somente nesse app aqui
+- **04:32.12** ó Vocês recebem até um PX test tá vou
+- **04:34.32** avaliar aqui a Chevrolet mostrar PR
+- **04:35.92** vocês como é super simples eu reservo aí
+- **04:38.16** apenas duas horinhas do meu dia e ó já
+- **04:39.96** tô lucrando ó assistindo o filme e
+- **04:41.80** avaliando o home pay vou avaliar aqui a
+- **04:43.56** dias para vocês verem como é super
+- **04:44.92** rápido coloca aqui a minha opinião dou
+- **04:46.52** um ok em enviar a resposta e olha aí ó
+- **04:48.20** tem coisa melhor do céu cara esse
+- **04:51.16** aplicativo tá pagando esse valor aqui a
+- **04:53.20** cada é esse cara aqui esse é o Malvado
+- **04:55.96** aquele ali não é nem tão malvado ali é
+- **04:57.92** só influencer Zinho que cont Esse é o
+- **05:00.32** Malvado Esse é o Malvado use esse App no
+- **05:04.04** seu celular e receba R 570 em apenas 30
+- **05:07.72** minutos eu quero vamos ver se funciona
+- **05:10.48** eu quero ganhar R 570 agora se eu eu vou
+- **05:14.04** seguir eu vou seguir o negócio aqui vou
+- **05:15.80** descobrir o que que é se eu não ganhar R
+- **05:18.08** 500 agora é golpe hein vamos querido aí
+- **05:20.96** a gente almoça aí aí eu aí eu levo todo
+- **05:23.56** mundo da empresa para almoçar para
+- **05:24.80** gastar esses R 500 no almoço na conta do
+- **05:27.16** Tigrinho
+- **05:31.32** esse aplicativo tá pagando esse valor
+- **05:33.32** aqui A cada 30 minutos apenas para você
+- **05:35.48** fazer avaliações para empresas uma hora
+- **05:38.16** por dia a empresa desse app vai te pagar
+- **05:40.64** esse valor aqui duas horas por dia você
+- **05:42.68** pode receber esse valor funciona assim
+- **05:44.40** gente presta atenção você vai instalar o
+- **05:46.00** aplicativo que eu vou te mostrar dentro
+- **05:47.72** desse app você vai escolher alguma
+- **05:49.40** empresa para você fazer uma avaliação
+- **05:51.40** por exemplo Google Netflix e tudo mais
+- **05:53.40** você vai fazer uma avaliação como se
+- **05:55.04** fosse uma avaliação de cinco estrelas
+- **05:56.56** igual você pede um Uber ou um iFood e
+- **05:58.92** toda vez que você fizer uma avaliação as
+- **06:01.16** empresas vão te pagar esse valor aqui 30
+- **06:03.16** minutos no seu dia você pode fazer isso
+- **06:04.92** daqui tá bom uma hora por dia isso daqui
+- **06:06.64** tá na sua conta Às vezes você tá
+- **06:08.04** precisando pagar uma conta de aluguel
+- **06:09.96** que tá atrasado ou até mesmo ir
+- **06:11.76** abastecer o seu carro hoje mesmo então é
+- **06:13.84** simples instala esse App usa ele por 30
+- **06:16.08** minutos meu Deus do céu se você não
+- **06:19.16** pular esse vídeo eu vou mandar esse
+- **06:21.04** valor aqui na sua conta agora Olha onde
+- **06:23.96** ele roda página né Luciana Silva Sabe
+- **06:27.80** por que o nome da página tá Luciana
+- **06:29.64** Silva eu vou contar um segredo para
+- **06:31.12** vocês sobre nicho Black né Possivelmente
+- **06:33.80** o nome da página é Luciana Silva porque
+- **06:35.68** ele gerou essa mulher aqui então tem uns
+- **06:38.32** robozinhos que você gera CPF aí você
+- **06:40.76** cria umas pessoas que não
+- **06:42.68** existem bota elas no Facebook bota um
+- **06:45.32** robozinho para ficar curtindo post aí
+- **06:47.56** para aquecer a página e poder rodar
+- **06:49.12** anúncio O que que você faz você bota lá
+- **06:51.08** uma foto de Jesus e aí bota assim se
+- **06:53.92** você ama ele curte aí começa a dar um
+- **06:56.88** monte de Senhorinha curtindo isso dá
+- **06:58.56** engajamento para no Facebook deixa rodar
+- **07:02.32** anúncio tá ligado próximos minutos eu tô
+- **07:05.32** mandando esse valor aqui para todo mundo
+- **07:07.60** que assistir esse vídeo até o final eu
+- **07:09.24** descobri um aplicativo de celular onde
+- **07:11.12** você vai instalar ele e 10 minutos que
+- **07:13.68** você usa no seu dia ele você pode
+- **07:15.64** receber esse valor aqui se você usar
+- **07:17.56** esse aplicativo por 30 minutos você pode
+- **07:20.20** fazer isso daqui de renda e por uma hora
+- **07:22.88** você pode fazer isso daqui direto são
+- **07:25.52** todos iguais os anúncios né isso daqui
+- **07:27.64** fazer isso daqui
+- **07:29.96** meu Deus do céu cara meu deus do céu
+- **07:32.64** cara meu deus do céu cara meu deus do
+- **07:35.80** céu vamos ver a a vsl dessa criatura
+- **07:39.68** vamos ver o vídeo de vendas vamos ah
+- **07:42.48** obviamente ele começa com um carro de
+- **07:44.28** luxo vamos ver vamos ver que você faria
+- **07:46.00** se você chegasse na sua casa e
+- **07:47.28** encontrasse uma cara isso aqui ó eu não
+- **07:49.80** posso nem pausar É sério que você vai
+- **07:52.12** pausar na melhor parte você está um
+- **07:54.76** pequeno passo da sua
+- **07:57.56** liberdade Copie isso e faça R 200 ainda
+- **08:01.20** hoje ela com mais de 5 milhões aí é
+- **08:03.44** óbvio que ele bota uma ferrar você faria
+- **08:05.32** ia comprar uma Ferrari ia comprar uma
+- **08:07.00** BMW ia comprar uma Lamborghini tudo
+- **08:09.00** alugado tudo alugado ele não tem uma
+- **08:11.40** Ferrari nem uma BMW nem uma Lamborghini
+- **08:13.68** eu consigo garantir isso aqui para vocês
+- **08:15.96** esse cara não tem uma Ferrari nem uma
+- **08:18.04** BMW nem uma lambor ou você ia viver a
+- **08:20.32** vida que você tanto sonhou viajar para
+- **08:22.08** vários países curtir a vida festar fala
+- **08:24.88** para mim o que que você faria nesse
+- **08:26.64** vídeo eu vou te mostrar como que você
+- **08:28.40** pode ganhar mais de patc Felipe falso tá
+- **08:31.68** R por mês apenas quem olhou ali Quem viu
+- **08:35.12** ali na no relógio dele patc Felipe falso
+- **08:38.20** tá copiando e colando mensagens de um
+- **08:39.68** grupo e isso daqui não tem nada a ver
+- **08:41.48** com pirâmide jogo do
+- **08:43.56** Tigrinho não tem nada a ver vou mostar
+- **08:46.04** agora uma profissão real que pode te dar
+- **08:47.80** a oportunidade de viver a vida que você
+- **08:50.04** sempre sonhou com dinheiro na sua conta
+- **08:51.88** uma liberdade financeira vem comigo esse
+- **08:54.72** simples método de copiar e colar
+- **08:56.16** mensagem me fez sair da pobreza para
+- **08:57.72** hoje viver uma vida que eu nunca
+- **08:58.92** imaginei É com certeza foi isso que te
+- **09:00.68** fez sair da pobreza irmão com certeza
+- **09:02.52** irmão foi isso que te fez sair da
+- **09:04.72** pobreza o que te fez sair da pobreza foi
+- **09:06.56** copiar e colar mensagem cara a vergonha
+- **09:09.04** que esse filha da [ __ ] tinha que ter de
+- **09:10.60** falar isso mas a vergonha tu não tem mãe
+- **09:13.04** não irmão tu não tem mãe não tu não tem
+- **09:16.80** pai não mano ele aa ele deu uma poss se
+- **09:20.20** viver gente é sério eu não tô
+- **09:21.24** acreditando eu nunca pensei que isso
+- **09:22.92** seria possível como você pode ver aqui
+- **09:24.24** atrás de mim eu tenho Ferrari
+- **09:25.40** Lamborghini BMW e eu tenho certeza que
+- **09:27.64** você deve estar pensando que eu sou mais
+- **09:28.84** um desses que alugou tudo isso daqui só
+- **09:30.84** PR te vender um curso né olha só vender
+- **09:33.12** nada nisso aqui você acha mesmo que eu
+- **09:34.56** ia perder o meu tempo alugando tudo isso
+- **09:36.28** daqui só PR te vender um curso de sei lá
+- **09:37.68** R 30 R 100 olha só eu não preciso do seu
+- **09:40.28** dinheiro Afinal já ten acesso a esse
+- **09:41.68** método o que eu quero mesmo é te mostrar
+- **09:43.20** como que eu saí dessa vida PR hoje viver
+- **09:45.92** essa vida aqui hoje eu vivo a vida dos
+- **09:48.28** meus sonhos eu viajo para onde eu quero
+- **09:50.00** quando eu quero é sempre em Dubai né É
+- **09:52.96** sempre Dubai ou baero Camboriu é
+- **09:55.28** impressionante é você nunca viu uns
+- **09:57.80** filha da [ __ ] desses na França Você
+- **09:59.52** nunca viu os filho da [ __ ] desse em
+- **10:01.28** Portugal Você nunca viu um filho da [ __ ]
+- **10:03.40** desse
+- **10:07.16** sabe é sempre Dubai mano sempre tem
+- **10:09.92** Dubai uma Lamborghini aquele mesma foto
+- **10:12.04** no bus de Califa você percebe que a foto
+- **10:14.16** do bu de Califa dos gurus é sempre igual
+- **10:18.04** ó pera aí ó foto burge
+- **10:22.72** Khalifa piscina marketing digital cara
+- **10:27.60** eu vou jogar aleatoriamente isso aqui
+- **10:29.40** pronto ó cara é sempre a mesma foto
+- **10:32.96** irmão é sempre a mesma foto com o Burg
+- **10:36.16** Califa de fundo e ele assim na
+- **10:38.56** piscina clássico isso é clássico isso
+- **10:41.12** aqui é clássico clássico clássico
+- **10:43.08** clássico os carros que eu sempre sonhei
+- **10:45.44** e o melhor de tudo eu não preciso mais
+- **10:46.84** me preocupar com dinheiro e o mais
+- **10:48.32** incrível é que eu conquistei tudo isso
+- **10:50.20** apenas copiando e colando mensagens de
+- **10:52.04** um grupo e qualquer pessoa pode entrar
+- **10:54.20** nesse grupo e começar a lucrar
+- **10:56.00** imediatamente e pode ficar tranquilo que
+- **10:58.08** isso daqui não tem nada a ver com
+- **10:59.32** pirâmide jogo do Tigrinho nada Dessas
+- **11:00.80** palhaçadas aí não tá gente eu quero que
+- **11:02.28** você entenda que eu não tô aqui para
+- **11:03.44** pegar seu dinheiro tá não preciso Afinal
+- **11:05.32** já tenho acesso a esse método não tô
+- **11:06.68** aqui para te vender cursinho não tá eu
+- **11:08.24** quero te mostrar uma forma honesta de
+- **11:09.40** ganhar dinheiro de então nos próximos 5
+- **11:11.64** minutos vou te mostrar como que você
+- **11:13.28** pode fazer mais de R 5.000 Próximo fim
+- **11:15.76** de semana apenas copiando e colando
+- **11:17.32** mensagens de um grupo Parece loucura mas
+- **11:19.08** Exige uma inteligência artificial que
+- **11:20.72** gera algumas mensagens e cada vez que
+- **11:22.32** você copia e cola essas mensagens você
+- **11:24.08** ganha mais dinheiro é simples assim se
+- **11:25.92** você copiar 50 mensagens você vai ganhar
+- **11:27.80** R 500 se você copiar 100 mensagens o
+- **11:30.00** valor sobe PR 1.000 podendo chegar até
+- **11:31.56** r00 agora se você copiar R 150 mensagens
+- **11:34.36** pode fazer até R 5.000 em menos de uma
+- **11:36.20** semana é isso mesmo que você ouviu 5.000
+- **11:39.24** apenas copiando e colando mensagens vem
+- **11:41.68** comigo vou entrar agora na minha casa
+- **11:42.92** que eu vou te explicar como que funciona
+- **11:44.52** esse método mas antes de eu te mostrar
+- **11:46.08** esse método dá só uma olhada no tanto de
+- **11:48.60** pessoas que estão ganhando dinheiro
+- **11:49.96** depois de ter descoberto esse método eu
+- **11:51.64** queria agradecer o André por ter me
+- **11:52.96** apresentado ele comprou esses
+- **11:54.20** depoimentos no 20 pila tá todos todos
+- **11:57.08** todos todos todos todos se você
+- **11:59.76** que vende um produto quiser depoimentos
+- **12:02.40** falsos tem um site chamado 20 pila você
+- **12:05.28** vai lá paga r$ 2 e a pessoa Grava um
+- **12:07.76** depoimento falando o seu nome que o seu
+- **12:09.52** método mudou a vida del método de ganhar
+- **12:11.04** dinheiro copiando e colando mensagem eu
+- **12:12.52** já ganhei mais de
+- **12:14.52** 23 não isso é o seu salário querido Isso
+- **12:17.20** é o que você tem na sua conta do dobank
+- **12:19.00** não foi o m r só fazendo isso em C
+- **12:24.52** dias você viu você viu Você viu que ela
+- **12:26.96** levantou em Esqueci a C máximo copiando
+- **12:30.64** colando mensagem muito obrigado André
+- **12:32.60** você tá mudando a minha vida André eu tô
+- **12:34.88** passando aqui para te agradecer porque
+- **12:35.88** eu tenho realmente muito que te
+- **12:37.16** agradecer esse método que você me
+- **12:38.84** mostrou é incrível Olha isso aqui só
+- **12:41.20** essa semana eu já fiz mais de R
+- **12:43.04** 3840 só copiando e colando mensagens e
+- **12:45.72** olha que a semana nem acabou André sério
+- **12:48.20** eu tô assim realizada tô vivendo uma
+- **12:49.92** vida que eu nunca imaginei que eu ia
+- **12:51.24** viver muito obrigada mesmo tô aqui para
+- **12:53.64** te agradecer André por ter me
+- **12:55.04** apresentado esse método de ganhar
+- **12:56.28** dinheiro copiando e colando mensagens eu
+- **12:58.32** já ganhei mais de 2000 em 10 dias apenas
+- **13:01.44** copiando e colando mensagens Obrigadão
+- **13:03.28** andr tá mudando minha vida vamos lá vou
+- **13:05.04** te explicar como é que funciona esse
+- **13:06.08** método eu sei que tem muita gente que
+- **13:07.16** acha que é Golf né ou algo do tipo Então
+- **13:08.52** vou te explicar para você entender tá
+- **13:10.08** bom gente chegar aqui na minha casa é
+- **13:11.64** não sou profissional em vídeo esse vídeo
+- **13:13.20** já vai ter cheio de erro aqui de
+- **13:14.44** português mas eu quero que você para
+- **13:16.32** gerar conexão com pobre tá esse cara tem
+- **13:19.60** uma equipe de 10 pessoas ali mas ele faz
+- **13:22.60** questão de gravar com iPhone dar esse
+- **13:24.76** jeitinho meio bobo vídeo com erro de
+- **13:27.52** português para justamente gerar conexão
+- **13:30.52** com Pessoas Mais Burras mais pobres mais
+- **13:32.72** ignorantes que não tiveram acesso à
+- **13:34.80** informação porque elas são o público
+- **13:37.36** alvo desse vídeo aqui né Qualquer pessoa
+- **13:39.84** que tem o mínimo de acesso à informação
+- **13:41.92** não cai numa merda dessa Então é ele faz
+- **13:45.08** questão de colocar sistematicamente
+- **13:47.80** jargões é bem feito o negócio eu fico
+- **13:50.16** triste porque é bem feito o negócio ele
+- **13:52.08** faz questão de colocar sistematicamente
+- **13:54.92** jargões que conectam com o povo pobre
+- **13:58.08** nordestino que não teve acesso à
+- **14:00.32** informação que acredita em dinheiro
+- **14:02.92** fácil que precisa de uma Última
+- **14:05.32** Esperança Entenda como é que funciona
+- **14:07.28** esse método aqui tá antes de eu te
+- **14:08.60** explicar esse método eu preciso te
+- **14:10.36** explicar como que eu descobri ele para
+- **14:12.12** você entender jornada do Herói tá então
+- **14:15.28** ele não vai conseguir convencer a pessoa
+- **14:17.52** sem uma jornadinha do herói ele não vai
+- **14:19.52** conseguir convencer a pessoa sem uma
+- **14:21.68** historinha triste porque ele precisa que
+- **14:24.28** a história dele esteja no mesmo patamar
+- **14:26.80** que a história da audiência porque se
+- **14:28.68** ele
+- **14:29.60** mostra que foi um pouquinho mais fácil
+- **14:31.40** para ele a audiência fala mas não é para
+- **14:33.52** mim eu tô [ __ ] então o que que ele
+- **14:35.08** pensa cara deixa eu criar a história
+- **14:37.40** mais horrorosa
+- **14:40.20** possível para criar aquela ideia de Se
+- **14:42.96** eu conseguir você também consegue o
+- **14:45.16** lance aqui é mentira né porque ele não
+- **14:46.88** ganhou dinheiro com isso esse cara ele é
+- **14:49.04** conhecido há muito tempo no mercado
+- **14:50.52** digital esse cara ganhou dinheiro com
+- **14:52.08** casa de aposta melhor como é que
+- **14:53.84** funciona ele olha só eu já fui muito
+- **14:56.04** pobre eu não tenho medo de admitir isso
+- **14:57.84** meu pai trabalhava em obra minha mãe era
+- **14:59.64** diarista e a gente sempre assim viveu
+- **15:02.12** com o básico né a gente nunca passou
+- **15:03.56** fome mas sempre viveu com o básico mas
+- **15:04.96** nunca viveu uma vida de luxo bom nunca
+- **15:07.28** até o ano passado que foi o dia que eu
+- **15:09.24** descobri esse método Hoje eu tô morando
+- **15:11.00** aqui numa mega casa na praia coisa mais
+- **15:13.28** linda tá tô desfrutando do melhor da
+- **15:15.16** vida graças a isso eu sempre fui muito
+- **15:16.92** curioso eu vivia vasc olhando sites
+- **15:18.60** estrangeiros na internet sabe é blogs de
+- **15:20.92** programadores fóruns online várias
+- **15:23.04** coisas só que eu vou ser sincero com
+- **15:24.64** você eu nunca pensei que eu ia encontrar
+- **15:26.36** aquilo na internet e um desses fóruns
+- **15:28.24** online eu encontrei um grupo de
+- **15:29.88** desenvolvedores Russos que estavam
+- **15:31.48** ganhando dinheiro de forma russ é sempre
+- **15:33.64** é sempre um Russo um japonês é sempre um
+- **15:36.56** médico americano secreto que ninguém te
+- **15:40.28** contou e só eu estou te contando num
+- **15:43.12** vídeo da internet é tão previsível Car
+- **15:45.56** que nem nos meus melhores sonhos eu
+- **15:47.00** imaginava que era possível eu vou te
+- **15:48.44** explicar para você entender tá presta
+- **15:49.96** atenção aqui você já deve ter ouvido
+- **15:51.40** falar sobre Bitcoin alguma vez né calma
+- **15:53.48** aí calma aí eu não vou falar para você
+- **15:55.16** comprar Bitcoin e fazer você perder todo
+- **15:57.56** o seu dinheiro tá nada diso presta
+- **15:59.40** atenção eu não sei se você sabe mas o
+- **16:01.44** Bitcoin é uma criptomoeda ou seja uma
+- **16:03.64** moeda virtual a mais poderosa do mundo
+- **16:06.00** para você ter uma noção o único Bitcoin
+- **16:08.28** já chegou a valer
+- **16:09.60** 9.000 há um tempo atrás para você ganhar
+- **16:11.84** dinheiro com Bitcoin você precisava
+- **16:13.60** saber quando comprar e vender no momento
+- **16:15.60** certo para lucrar bom pelo menos era
+- **16:17.52** assim porque agora você consegue ganhar
+- **16:19.20** dinheiro tanto na subida quanto na
+- **16:21.00** descida da moeda mas André o que que
+- **16:23.40** isso tem a ver com ganhar dinheiro
+- **16:24.96** copiando e colando mensagens Calma que
+- **16:26.88** você já vai entender vou te explicar
+- **16:28.44** tudo tá Fica tranquilo você não vai ter
+- **16:30.80** que gastar nenhum centavo comprando
+- **16:32.48** Bitcoin beleza eu não sei se você sabe
+- **16:34.56** mas existe um mercado pouco conhecido no
+- **16:36.56** mundo onde você consegue ganhar dinheiro
+- **16:38.36** com a queda ou subida do Bitcoin sem
+- **16:40.88** precisar comprar Bitcoin Ou seja você
+- **16:43.00** não precisa gastar é é sempre é sempre
+- **16:45.20** assim ó olha como é que essas promessas
+- **16:48.20** desses ah desses sujeitos deploráveis
+- **16:52.92** são sempre iguais perceba é sempre
+- **16:57.28** conseguir alguma coisa
+- **17:00.24** sem precisar fazer o que você precisa
+- **17:03.16** fazer para conseguir alguma coisa
+- **17:05.52** percebe nisso percebe Isso é só
+- **17:08.80** conseguir x sem precisar fazer o que
+- **17:11.88** você precisa fazer para conseguir x
+- **17:14.00** Então é assim como ganhar dinheiro sem
+- **17:16.08** vender nada e sem aparecer e sem
+- **17:18.08** trabalhar ou seja que que você precisa
+- **17:19.84** para ganhar dinheiro cara ou vender
+- **17:21.88** alguma coisa ou trabalhar para alguém
+- **17:23.76** que vende alguma coisa e normalmente
+- **17:25.80** você faz isso com a sua cara normalmente
+- **17:27.68** você faz isso trabalhando indo atrás
+- **17:30.24** sendo à frente do seu negócio aí que ele
+- **17:32.88** faz não ganhar dinheiro sem aparecer sem
+- **17:35.48** trabalhar e sem vender nada não existe
+- **17:38.16** enriquecimento sem vender nada essa é a
+- **17:40.44** primeira coisa se você não vende um
+- **17:43.80** produto você tá vendendo a sua hora para
+- **17:45.68** alguém que vende um produto você tá
+- **17:47.08** vendendo seu serviço para alguém que
+- **17:48.76** vende um produto Mas é uma
+- **17:52.88** venda aí sempre ganhar em dólar sem
+- **17:55.60** falar inglês né Ganhar em dólar sem
+- **17:58.16** falar inglês ganhar dinheiro sem
+- **18:00.24** aparecer copiando e colando mensagens
+- **18:03.56** dinheiro comprando Bitcoin e mesmo se o
+- **18:05.44** Bitcoin cair Você não perde dinheiro
+- **18:07.52** muito pelo contrário você também ganha
+- **18:09.48** então Independente se o mercado subir ou
+- **18:11.60** descer você sempre vai ganhar dinheiro e
+- **18:14.16** para isso existem corretoras específicas
+- **18:16.12** para essas operações tudo que você
+- **18:17.56** precisa saber é se nos próximos minutos
+- **18:19.60** o preço da moeda vai subir ou descer eu
+- **18:21.60** vou te mostrar bem rapidinho no meu
+- **18:22.92** computador como que funciona mas espera
+- **18:24.88** que você vai entender o que que isso tem
+- **18:26.76** a ver com copiar e colar mensagem é mais
+- **18:28.40** s do que você imagina até uma criança de
+- **18:30.36** 12 anos consegue ganhar dinheiro vou te
+- **18:31.92** mostrar vem comigo então vamos lá
+- **18:33.16** pessoal diretamente Olha a vista do meu
+- **18:35.52** apartamento aqui família ó eu vou
+- **18:36.88** mostrar aqui para vocês como que
+- **18:38.36** funciona esse mercado simples e fácil
+- **18:40.68** você não tem que é comprar Bitcoin você
+- **18:43.56** não tem que é saber de bolsa de
+- **18:45.76** valorizações gente literalmente é muito
+- **18:48.72** simples Você só tem que prever se esse
+- **18:50.72** gráfico vai subir ou descer e ganhar
+- **18:52.80** dinheiro tá você consegue ganhar
+- **18:53.96** dinheiro com a queda do Bitcoin por
+- **18:55.44** exemplo eu vou vir aqui e vou selecionar
+- **18:57.80** Bitcoin ó TC tá vendo ó moeda Bitcoin
+- **19:00.72** certo e aí agora se eu clicar no verde
+- **19:03.48** eu tô falando que o gráfico vai subir se
+- **19:05.32** eu clicar no vermelho que o gráfico vai
+- **19:06.68** deser se eu acertar eu ganho dinheiro ó
+- **19:08.08** por exemplo vou colocar que em 10
+- **19:09.84** segundos esse gráfico vai subir ó Isso é
+- **19:12.20** uma conta teste tá cliquei Agora se ele
+- **19:15.00** subir eu vou ganhar dinheiro se ele
+- **19:16.56** descer eu não ganho dinheiro simples e
+- **19:18.76** fácil qualquer pessoa pode fazer isso
+- **19:20.44** Olha isso aqui galera Ó não tem segredo
+- **19:23.44** tá Não tem segredo beleza é muito
+- **19:25.48** simples e fácil Olha só presta atenção
+- **19:27.76** para você ver ó é só você colocar se o
+- **19:30.36** gráfico vai subir ou descer e ganhar
+- **19:31.68** dinheiro ó vamos ver ó lá tá subindo tá
+- **19:34.28** subindo ó ó lá galera Acabei de ganhar R
+- **19:37.96** 14.000 gente é isso daí pessoal você
+- **19:40.76** poder trabalhar de qualquer lugar do
+- **19:42.28** mundo com essa vista
+- **19:45.28** maravilhos o que que isso tem a ver com
+- **19:47.28** copiar e colar mensagens e ganhar
+- **19:48.68** dinheiro eu não entendi você não ia me
+- **19:49.96** mostrar como ganhar dinheiro copiando e
+- **19:51.32** colando mensagem Sim e eu vou Espera que
+- **19:53.76** você vai entender tá gente é muito
+- **19:56.16** simples fica comigo calma aí espera aí
+- **19:58.04** que você vai ent como você viu é muito
+- **20:00.12** simples até uma criança de 12 anos
+- **20:01.88** consegue fazer uma entrada prevendo se o
+- **20:03.76** mercado vai subir ou descer o único
+- **20:05.48** problema é que você precisa saber se a
+- **20:07.24** moeda vai subir ou descer e eu vou ser
+- **20:09.04** sincero com você não é qualquer um que
+- **20:10.76** consegue fazer essas previsões
+- **20:12.04** normalmente a pessoa precisa estudar
+- **20:13.84** anos para entender os padrões do gráfico
+- **20:15.88** só que eu vou te vender uma sala de
+- **20:17.36** sinais Onde você consegue saber onde eu
+- **20:19.52** vou te dizer se a moeda vai subir ou
+- **20:21.24** descer e você vai ganhar dinheiro tá
+- **20:23.04** esse vai ser o pit Ok Esse vai ser o pit
+- **20:26.16** mercado mas André eu ainda não entendi o
+- **20:28.68** que que isso tem a ver com ganhar
+- **20:30.08** dinheiro copiando colando mensagens você
+- **20:31.92** não ia me ensinar a ganhar dinheiro
+- **20:33.24** copiando colando mensagem de um grupo
+- **20:34.84** vamos lá é agora que você vai descobrir
+- **20:36.72** o segredo que me faz ganhar mais de R
+- **20:38.24** 100.000 por mês e que pode fazer você
+- **20:40.76** ganhar no mínimo R 5000 por semana isso
+- **20:43.32** mesmo olha s Lembra que eu te contei que
+- **20:46.04** eu descobri esse método em um fórum
+- **20:47.48** Russo prepara o advogado você acha que
+- **20:49.52** um filha da [ __ ] desse vai me processar
+- **20:51.68** irmão que uma merda desse vai me
+- **20:53.48** processar irmão cara tá vendendo golpe
+- **20:56.40** na internet um filha da [ __ ] que tem
+- **20:58.16** Adon honra de vender uma merda dessa na
+- **21:00.96** internet vai me processar vai me
+- **21:03.68** processar por quê Porque eu falei que
+- **21:05.08** ele tá mentindo pras pessoas ele tá Ah
+- **21:08.08** Inclusive eu acho que se ele me
+- **21:09.80** processar por isso a meta processa ele
+- **21:11.64** porque Possivelmente tem cloer nessa
+- **21:13.44** página aqui ou seja a meta não tá nem
+- **21:16.88** vendo isso aqui porque é proibido vender
+- **21:18.80** isso aqui dentro do Facebook então acho
+- **21:20.96** que isso o cara me processa ele é quem
+- **21:23.16** toma a ré do próprio Facebook vai
+- **21:25.88** processar [ __ ] você acha que golpista
+- **21:27.60** processa alguém [ __ ] né é igual é igual
+- **21:32.32** traficante levar o outro traficante no
+- **21:34.84** fórum né imagina Ah tu roubou a maconha
+- **21:37.76** da minha boca vou te processar [ __ ]
+- **21:40.28** Band já vi o bandido processar alguém
+- **21:42.28** irmão [ __ ] então esses desenvolvedores
+- **21:45.60** Russos estavam dizendo que existia uma
+- **21:47.80** brecha no mercado que tava enchendo o
+- **21:49.88** bolso deles de dinheiro e isso me deixou
+- **21:51.76** curioso então eu continuei lendo como eu
+- **21:53.28** te expliquei Para você ganhar dinheiro
+- **21:54.60** nesse mercado você só precisa prever se
+- **21:56.28** o mercado vai subir ou descer e então
+- **21:57.96** fazer su entrada certo Agora imagina se
+- **22:00.88** fosse possível você saber exatamente o
+- **22:03.60** horário exato que a moeda Ou seja que o
+- **22:06.08** gráfico vai subir ou descer bom se você
+- **22:08.40** soubesse disso você poderia ganhar muito
+- **22:10.16** dinheiro né Pois é isso é possível esses
+- **22:13.04** programadores Russos que eu encontrei
+- **22:14.84** analisaram durante meses linha por linha
+- **22:17.48** desses gráficos e descobriram que o
+- **22:19.32** gráfico segue um padrão que se repete
+- **22:21.56** várias vezes durante o dia e por isso em
+- **22:24.04** determinados horários você consegue
+- **22:25.68** saber quando o gráfico vai subir ou
+- **22:27.28** descer o pior é que a ela é boa e é isso
+- **22:30.28** que me deixa triste porque um filha da
+- **22:31.96** [ __ ] que que que escreveu essa merda o
+- **22:34.92** copywriter que escreveu essa essa peça
+- **22:37.12** Demoníaca ele é um sujeito
+- **22:40.36** inteligente que se tivesse usando a
+- **22:42.80** [ __ ] da Inteligência dele para fazer
+- **22:44.48** alguma coisa de um pouquinho melhor pro
+- **22:46.08** mundo ele seria menos um pedaço de merda
+- **22:49.68** e agora eu vou te mostrar como aqueles
+- **22:51.40** programadores Russos desenvolveram uma
+- **22:53.12** inteligência artificial que Analisa os
+- **22:54.84** gráficos diariamente e consegue
+- **22:56.44** identificar o padrão e gera o que
+- **22:57.76** chamamos de ais vencedores basicamente
+- **22:59.96** esses programadores eles criaram um
+- **23:01.64** grupo Tá aonde dentro desse grupo eles
+- **23:04.48** programaram uma inteligência artificial
+- **23:06.08** que fica 24 horas por dia analisando o
+- **23:08.84** gráfico e enviando para você exatamente
+- **23:11.72** a hora que você deve operar exatamente a
+- **23:14.24** hora que o gráfico vai subir ou descer
+- **23:16.24** tudo que você precisa fazer é entrar
+- **23:17.80** nesse grupo seguir as mensagens que a
+- **23:19.64** inteligência artificial te mandar e
+- **23:21.48** colocar dinheiro no seu bolso você só
+- **23:23.80** vai copiar e colar o que a inteligência
+- **23:25.52** artificial vai te mandar ela vai mandar
+- **23:26.80** para você agora o gráfico vai subir você
+- **23:28.84** vai colocar que vai subir e vai ganhar
+- **23:29.84** dinheiro agora o gráfico vai descer vai
+- **23:31.12** colocar que vai descer e vai ganhar
+- **23:32.40** dinheiro eu vou te mostrar agora na
+- **23:33.64** prática eu utilizando essa inteligência
+- **23:35.76** artificial é praticamente impossível de
+- **23:37.72** você não ganhar dinheiro com isso porque
+- **23:39.40** eu literalmente sigo a inteligência
+- **23:41.08** artificial E no momento exato eu ganho
+- **23:42.80** dinheiro é basicamente isso não tem
+- **23:44.12** segredo vou te mostrar agora Como que
+- **23:45.68** funciona vamos lá então galera porque é
+- **23:47.24** agora que você vai entender como que
+- **23:48.32** você vai ganhar dinheiro copiando e
+- **23:49.56** colando as mensagens tá essa
+- **23:51.00** inteligência artificial ela lê gráf 24
+- **23:53.96** horas por dia e manda dentro de um grupo
+- **23:55.76** exatamente os horários que a gente tem
+- **23:57.28** que fazer as entradas
+- **23:59.72** des Então é só copiar e colar as mensag
+- **24:02.92** que essa inteligência artificial manda
+- **24:04.24** no
+- **24:04.96** grupo por exemp ele mandou aqui ó a
+- **24:07.48** gente entrar em USD BRL ó Então vou
+- **24:09.68** colocar aqui USD BRL tá vendo ó já tô
+- **24:12.56** aqui no gráfico atualizou 15 segundos
+- **24:14.76** coloquei 15 segundos entrar no verde ó
+- **24:16.32** cliquei no
+- **24:18.40** verde B pessoal essa é uma inteligência
+- **24:21.24** artificial que ela analiza 24 horas por
+- **24:23.56** dia o grfico vendo se ele vai sub o DC
+- **24:25.92** tá ele meio que lê os padrões e aí ele
+- **24:27.72** manda dentro de no grupo as mensagens é
+- **24:29.76** só a gente copiar e colar essas
+- **24:31.32** mensagens aqui no gráfico e aí a gente
+- **24:32.96** consegue colocar dinheiro na sua conta
+- **24:34.76** olha isso ganhei
+- **24:36.80** 7700 galera ganhei r$ 7000 copiando e
+- **24:40.40** colando essa mensagem aqui do grupo se
+- **24:42.12** eu quiser ganhar mais eu venho aqui e
+- **24:44.00** copio outra mensagem tá por exemplo eu
+- **24:45.96** venho aqui ó copio essa outra mensagem
+- **24:47.48** também ganho dinheiro então essa
+- **24:48.80** inteligência artificial lê os gráficos e
+- **24:51.92** passa para nós exatamente quando a gente
+- **24:53.56** tem que fazer a operação não precisa ser
+- **24:55.04** especialista em nada não precisa comprar
+- **24:56.40** Bitcoin nada do tipo ela é sincroniz
+- **24:58.68** dentro desse grupo aonde vai ficar
+- **25:00.00** enviando as mensagens e é só a gente
+- **25:01.72** copiar e colar e lucrar tá gente simples
+- **25:03.72** e fácil André isso aqui é muito bom cara
+- **25:06.16** eu tô ganhando uma grana só cando
+- **25:08.92** mensagens dá uma olhadinha aqui eu tô
+- **25:11.16** copiando as mensagens que chegam aqui
+- **25:12.80** Conforme você passou lá nas aulas no
+- **25:14.28** grupo do telegram e Tô operando aqui no
+- **25:16.24** mercado financeiro eu até coloquei esse
+- **25:17.80** papel de parede para dar um pouquinho
+- **25:19.04** mais de sorte e olha só o quanto que eu
+- **25:21.16** fiz em seis dias aqui ó tô até
+- **25:22.64** atualizando o no Bank aqui para mostrar
+- **25:24.68** que é verdade cara é verdadeiro mesmo
+- **25:26.32** muito obrigado André e olha eu fiz isso
+- **25:28.80** daqui em seis dias tá me ajudando muito
+- **25:31.36** muito obrigado viu abraço fala André meu
+- **25:34.56** querido beleza passando aqui para falar
+- **25:36.40** várias pessoas diferentes percebe duas
+- **25:39.16** mulheres uma mais bonitinha uma mais
+- **25:40.96** feia um dois homens um mais gordinho um
+- **25:43.88** mais magro porque ele tem que gerar
+- **25:46.32** identificação com a massa ele tem que
+- **25:49.20** gerar identificação com a massa quando
+- **25:50.72** eu adquiri o seu produto Cara eu achei
+- **25:52.04** que era só mais um golpe na internet
+- **25:53.44** mais um desses gurus aí é mais um golpe
+- **25:55.68** na internet totalmente alguém avisar
+- **25:58.44** minha opinião vou te mostrar o quanto
+- **26:00.28** que eu tô conseguindo fazer cara ó André
+- **26:02.04** como eu tinha te falado só pegando aqui
+- **26:05.28** copiando colando as mensagens passando
+- **26:07.88** para cá isso aí é o que tem agora na
+- **26:10.48** conta que eu já saquei um pouquinho vou
+- **26:11.96** te mostrar aqui
+- **26:14.76** ó saudinha aqui da conta beleza só
+- **26:18.64** Agradecer André gente recomendo esse
+- **26:21.08** grupo a todo mundo pode ir sem medo 100%
+- **26:23.72** confiável graças a ele eu vou conseguir
+- **26:25.64** fazer o valezin do final de semana André
+- **26:28.80** do final de semana cara tô impressionado
+- **26:31.24** consegui fazer três só essa semana só
+- **26:33.68** copiando e colando as mensagens que você
+- **26:35.00** enviado lá no grupo cara mostrar aqui
+- **26:36.60** para você Saquei hoje R
+- **26:38.72** 15.00 ainda tem ali R 1.700 na minha
+- **26:41.64** conta esse cara é da equipe dele
+- **26:43.16** Possivelmente fazend muito dinheiro cara
+- **26:45.20** muito obrigado realmente funciona mesmo
+- **26:47.28** eu consegui trazer uma licença exclusiva
+- **26:48.88** pro Brasil dessa Inteligência Artificial
+- **26:50.96** revolucionária que é totalmente
+- **26:52.88** integrada dentro de um chat no telegram
+- **26:54.84** tá gente você você vai entrar dentro do
+- **26:57.08** grupo beleza grupo do telegram dentro do
+- **26:59.00** grupo você vai ativar essa inteligência
+- **27:00.52** artificial e lá no grupo ele vai ficar
+- **27:02.04** te enviando exatamente a hora exata que
+- **27:04.12** você deve operar tudo que você precisa
+- **27:05.80** fazer é copiar e colar os sinais e
+- **27:08.12** ganhar dinheiro basicamente isso não tem
+- **27:09.92** segredo então primeiro passo acessar o
+- **27:11.64** grupo segundo passo ativar a
+- **27:13.00** inteligência artificial terceiro passo
+- **27:14.68** começar a operar e colocar muito
+- **27:16.12** dinheiro no seu bolso Olha só vou ser
+- **27:18.04** sincero eu tava me sentindo um lixo por
+- **27:19.44** não compartilhar essa inteligência
+- **27:20.60** artificial comas pessoas de verdade eu
+- **27:22.40** tô ganhando dinheiro já faz muito tempo
+- **27:24.40** sozinho e eu queria que no início alguém
+- **27:26.04** tivesse feito por mim isso que eu tô
+- **27:27.44** fazendo por você você é umi entregar n
+- **27:30.64** você tem que ficar testando e perdendo
+- **27:31.96** tempo gastando dinheiro o único esforço
+- **27:33.64** que você vai ter é de entrar no grupo do
+- **27:35.32** telegram e ativar inteligência
+- **27:36.80** artificial no seu celular caso você não
+- **27:39.08** saiba não tem problema eu já deixei no
+- **27:40.76** jeito um vídeo com passo a passo de como
+- **27:42.32** ativar e utilizar essa inteligência
+- **27:43.76** artificial Além disso eu também fiz um
+- **27:45.72** outro vídeo onde eu mostro exatamente
+- **27:47.64** onde você deve apertar para ativar o
+- **27:49.32** sistema e começar a lucrar de forma
+- **27:51.00** automática tá E aí você quer começar a
+- **27:52.96** usar essa inteligência artificial ainda
+- **27:54.40** hoje eu vou te mostrar agora Como que
+- **27:55.72** você pode fazer isso tá porém eu tenho
+- **27:57.36** uma notícia ruim para te dar olha só
+- **27:59.88** presta atenção as corretoras de
+- **28:01.20** investimento conhecem e odeiam ess Ah o
+- **28:03.44** inimigo em comum Olha o inimigo em comum
+- **28:06.32** as corretoras de investimento odeiam
+- **28:09.16** isso e não querem que você saiba
+- **28:11.52** inteligência C Ah eles usam a [ __ ] das
+- **28:15.36** mesmas ferramentas mano são os mesmos
+- **28:18.12** Pilares são as mesmas coisas são os
+- **28:20.56** mesmos elementos com razão né Afinal
+- **28:22.80** quanto mais você ganha menos Dinheiro
+- **28:24.60** Fica no bolso deles então quando as
+- **28:26.36** corretoras identificam alguns usando
+- **28:28.84** essa inteligência artificial elas
+- **28:30.36** bloqueiam a conta imediatamente sem nem
+- **28:32.88** perguntar né e se isso acontecer todo o
+- **28:34.64** dinheiro investido vai pro ralo junto
+- **28:36.08** para evitar esse problema a gente usa um
+- **28:38.08** proxy para se camuflar não sabe o que
+- **28:40.04** que é isso eu vou te explicar agora como
+- **28:41.52** é que funciona tá olha só um proxy ele é
+- **28:44.16** uma ferramenta que funciona como se
+- **28:45.52** fosse um disfarce virtual ele esconde o
+- **28:47.56** seu IP enquanto você usa a inteligência
+- **28:49.88** artificial para operar Se você usar um
+- **28:51.56** prox a corretora não consegue
+- **28:53.16** identificar que você tá utilizando a
+- **28:54.84** inteligência artificial isso impede que
+- **28:56.64** a sua conta seja rastreada e bloqueada o
+- **28:58.72** que significa muito dinheiro no seu
+- **29:00.76** bolso o lado ruim de usar um proxy é que
+- **29:02.92** ele tem um custo de ó por ano que dá
+- **29:05.20** aproximadamente 2 por mês ou r$ 9 à
+- **29:08.64** vista Mas isso não é nada tá pessoal
+- **29:10.40** porque olha só em menos de 10 minutos
+- **29:12.12** você já recupera facilmente esse valor
+- **29:13.64** operando r$ 9 Cara infelizmente eu só
+- **29:15.92** tenho 100 proxies disponíveis para essa
+- **29:17.88** inteligência artificial no momento então
+- **29:19.52** para garantir o seu basta clicar no
+- **29:20.96** botão abaixo agora para você conseguir
+- **29:22.68** usar essa inteligência artificial que
+- **29:24.20** vai analisar os gráficos 24 hor no
+- **29:26.60** Facebook porque tem uma um robozinho que
+- **29:28.72** faz isso não são pessoas
+- **29:31.36** reais mente é necessário pagar por esse
+- **29:33.72** proxy que custa menos de r$ 9 entendeu
+- **29:36.28** se você não usar o proxy a corretora vai
+- **29:38.24** identificar e vai acabar bloqueando o
+- **29:40.16** seu acesso é só clicar no botão abaixo
+- **29:41.88** agora desse vídeo e ativar no seu o PR
+- **29:45.20** já vem instalado kvan mano é a
+- **29:47.24** plataforma do
+- **29:48.76** rter que quem conhece sabe que é um cara
+- **29:52.56** do bem dono das maiores Casas de aposta
+- **29:56.32** do
+- **29:57.04** Brasil e azinha que vai falar comigo
+- **29:59.80** normalmente mulher e bonitinha Ah é a
+- **30:02.64** Juliana pul essa essa menina olha só ele
+- **30:06.08** diz jula né mas é a jullia puzol puzol é
+- **30:13.52** essa menina aqui ó ela é uma
+- **30:17.16** influenciadora ela é essas
+- **30:19.72** influenciadoras
+- **30:21.32** sabe dancinha e mostra bunda e essas
+- **30:24.36** merd então é uma influenciadora mostrad
+- **30:27.56** de bu aí ele pegou a foto da da
+- **30:29.68** influenciadora mostrad de bunda sem a
+- **30:32.44** autorização dela e botou ela aqui ó
+- **30:34.96** Júlia
+- **30:35.88** Rodrigues ai ai ai ai ai essa pessoa é
+- **30:40.96** inventada tá é fácil conseguir foto
+- **30:43.28** assim é só você jogar assim ó
+- **30:46.64** e
+- **30:50.36** pessoas russas
+- **30:53.36** desaparecidas sei lá
+- **30:59.56** aí de vez em quando aparece assim
+- **31:01.52** pessoas russas mortas entendeu ali ou
+- **31:05.04** pessoas russas sei
+- **31:07.44** lá ó aí aparece assim sabe umas pessoas
+- **31:11.80** aleatórias do Google eles pegam essas
+- **31:14.04** fotos aleatórias do Google e colocam
+- **31:18.56** ali Davi Como é que você sabe de tudo
+- **31:21.28** isso é preciso conhecer o
+- **31:26.04** inimigo eu sei todos os métodos de de
+- **31:28.84** rodar coisa mentirosa não rodo porque eu
+- **31:30.56** sou do bem cara isso aqui é triste mano
+- **31:33.84** Isso aqui é triste mano Isso aqui é
+- **31:35.52** triste mano ISO que é triste
+- **31:38.36** mano que que tem mais aqui ganhe
+- **31:40.72** dinheiro assistindo vídeos Atenção
+- **31:42.64** atenção isso daqui O que você pode fazer
+- **31:44.44** no mês apenas jogando é o mesmo cara
+- **31:46.40** sobre esse jogo ensino o tutorial para
+- **31:49.20** você jogar e ganhar dinheiro ganhar
+- **31:51.36** dinheiro jogando gente sim é possível
+- **31:53.16** tem muit é ganhar dinheiro respondendo
+- **31:55.28** pergunta é ganhar dinheiro jogando Ah
+- **31:58.84** esse sujeito é um salafrário
+- **32:02.72** irmão ele tem
+- **32:05.56** Instagram tem Ah então é essa criatura
+- **32:09.76** então é ah ah clássico né que clássico
+- **32:13.52** né Dubai foto do burd Califa não é
+- **32:18.44** comentários desativados comentários
+- **32:20.28** desativados ou limitados né ó
+- **32:23.80** comentários foram limitados
+- **32:25.48** Possivelmente essa galera que ele fez
+- **32:27.40** aqui ele pagou algum robozinho para
+- **32:29.68** comentar E os comentários de verdade ele
+- **32:32.08** desativa gente qualquer pessoa que vocês
+- **32:34.36** encontrarem no Instagram que tem os
+- **32:36.12** comentários desativados vocês já sabem
+- **32:38.56** Cara vocês já sabem ó comentários
+- **32:44.96** desativados
+- **32:49.00** cara cara ó Dubai Dubai Dubai Você sabe
+- **32:54.44** por que todos eles vão para Dubai né vou
+- **32:57.00** contar para vocês Por que que as pessoas
+- **32:59.00** vão para
+- **33:00.68** Dubai na lei de Dubai não tem extradição
+- **33:04.20** né então se ele for acusado por crimes
+- **33:09.32** no Brasil e ele tiver em Dubai o estado
+- **33:12.72** de Dubai né dos Emirados Árabes não tem
+- **33:15.16** a menor obrigação de mandá-lo para ser
+- **33:18.24** preso aqui Portanto ele pode ser
+- **33:21.32** condenado no Brasil e mesmo assim
+- **33:24.32** continuar Vivo e continuar solto sem
+- **33:27.28** contar que Possivelmente eh airvan Tem
+- **33:31.00** algum tipo de esquema onde os pagamentos
+- **33:33.16** eh não passam pelo Brasil então o
+- **33:36.28** pagamento ele é convertido para Mônaco o
+- **33:39.08** pagamento ele é convertido para Dubai
+- **33:41.56** abrir empresa em Dubai possívelmente a
+- **33:44.08** empresa dele é em Dubai também porque
+- **33:46.28** ele tem o CNPJ em Dubai ele cobre em
+- **33:49.00** real deve ter alguma parada onde ele
+- **33:50.80** converte da kvan para dinheiro de Dubai
+- **33:54.16** E aí ele Lava esse dinheiro aí cara isso
+- **33:56.96** aqui é triste cara isso aqui é triste
+- **33:58.84** isso aqui é triste por três motivos
+- **34:01.52** primeiro porque quem escreveu isso aqui
+- **34:04.40** é um bom
+- **34:05.88** copywriter sabe acho que isso é é a
+- **34:08.72** primeira coisa que me deixa triste cara
+- **34:10.32** quem escreveu isso aqui é um bom
+- **34:11.84** copywriter a pessoa que construiu essa
+- **34:14.44** cópia a pessoa que construiu essa
+- **34:16.00** narrativa a pessoa que teve essa ideia é
+- **34:19.16** uma pessoa que manja de marketing é uma
+- **34:20.96** pessoa que sabe você viu que eles
+- **34:22.16** utilizaram inimigo incomum elemento de
+- **34:24.76** identificação ele sabe o que ele tá
+- **34:26.80** fazendo e É isso que me assusta porque o
+- **34:29.04** mal sabe o que tá fazendo isso aqui é é
+- **34:32.00** de um nível de crapul muito escroto
+- **34:34.12** assim é é do nível muito escroto Como é
+- **34:36.44** que é o nome dele Andrei André André
+- **34:39.44** Rian André mano é honra tua mãe
+- **34:43.72** André honra tua mãe honra teu pai mano e
+- **34:48.12** aí o André Talvez venha com a narrativa
+- **34:49.92** assim mas eu dei uma casa PR minha mãe
+- **34:52.32** mas eu dei uma casa pro meu pai é Mas
+- **34:54.48** você contou para ele de onde veio o
+- **34:55.88** dinheiro não contou não contou mano teu
+- **34:59.88** pai mestre de obra tua mãe faxineira
+- **35:02.76** cara [ __ ] Honra teus pais
+- **35:06.12** sacou eu tenho certeza que teus pais não
+- **35:08.76** sabem Da onde veio esse dinheiro e que
+- **35:11.28** se eles soubessem eles não tariam com
+- **35:14.00** sorriso no rosto se é que são pessoas
+- **35:16.08** boas mas eu eu eu eu quero acreditar que
+- **35:19.48** são pessoas
+- **35:21.60** boas honra teu pai honra a tua mãe pensa
+- **35:25.40** no pai de família que você tá vendendo
+- **35:27.20** isso aqui aqui sabe pensa na pessoa que
+- **35:29.80** você tá vendendo cara tem uma pessoa do
+- **35:31.40** outro lado que tá acreditando nisso aqui
+- **35:34.36** e que vai pegar o dinheiro dela vai
+- **35:36.28** ficar viciada na tua casa de aposta vai
+- **35:38.28** ficar viciada no seu no seu opções
+- **35:41.16** binárias no seu Day trade sei lá que
+- **35:43.00** [ __ ] seja essa merda e vai perder o
+- **35:45.04** dinheiro dela cara vai perder o dinheiro
+- **35:47.32** que ela sua para
+- **35:50.76** conseguir vai perder o dinheiro que ela
+- **35:52.88** que ela sofre para
+- **35:55.16** conseguir vai deixar de comprar coisas e
+- **35:58.16** vai deixar de ter coisas que são
+- **36:00.08** importantes para que essa pessoa tenha
+- **36:01.56** uma vida minimamente digna
+- **36:04.84** velho é feio isso aqui André e lá no
+- **36:09.08** fundo da sua consciência você sabe você
+- **36:12.32** sabe que o que você tá fazendo não é
+- **36:14.88** legal eu não tô falando de legal em
+- **36:17.28** termos de
+- **36:19.04** lei tu não é contra o sistema irmão tu é
+- **36:23.36** um pedaço do sistema tu é o pedaço mais
+- **36:25.44** nojento do sistema
+- **36:28.20** porque eu respeito gente todo mundo que
+- **36:30.96** não tem capacidade de influenciar
+- **36:32.64** positivamente as pessoas eu respeito
+- **36:34.96** toda pessoa que ela não tem capacidade
+- **36:37.20** Sabe aquela pessoa que ela é ignorante
+- **36:40.20** aquela pessoa que ela não tem capacidade
+- **36:42.28** de influenciar positivamente as pessoas
+- **36:45.40** eu respeito ela porque ela realmente não
+- **36:47.16** tem capacidade mas com o poder de Copy
+- **36:49.60** que tem nesse vídeo com o poder de c que
+- **36:51.88** tem nos seus anúncios você podia estar
+- **36:53.32** fazendo bem para muita gente
+- **36:55.84** V Mas você escolhe ser um cúmplice da
+- **36:59.84** maldade mas você escolhe enganar pessoas
+- **37:03.04** em nome do seu dinheiro que é o dinheiro
+- **37:05.92** mais amaldiçoado do mundo irmão é o
+- **37:09.60** dinheiro mais amaldiçoado que
+- **37:12.00** existe não existe honra nenhuma em
+- **37:14.96** enriquecer as custas de mentira não
+- **37:18.84** existe honra nenhuma em enriquecer as
+- **37:20.88** custas de falar mentira PR as pessoas
+- **37:23.44** lembra que essa [ __ ] desse cara que
+- **37:25.40** comprou de você também é um pai de
+- **37:28.92** família a [ __ ] da pessoa que acreditou
+- **37:32.20** na tua mentira precisava do
+- **37:35.16** dinheiro precisava do
+- **37:37.60** dinheiro e você usou de ferramentas de
+- **37:40.48** persuasão para ter a confiança
+- **37:43.84** dela você usou de ferramenta de
+- **37:46.12** construção de movimento para ter a
+- **37:47.76** confiança dela você usou de ferrament de
+- **37:50.64** influência para ter a a confiança dela e
+- **37:54.08** eu vou falar irmão se tu não parar com
+- **37:55.76** isso tu vai pagar V
+- **37:58.04** e você não vai pagar na justiça
+- **37:59.60** brasileira você não vai pagar na justiça
+- **38:02.64** na justiça da terra você vai pagar na
+- **38:04.84** lei espiritual
+- **38:06.24** Vel você vai pagar na lei espiritual Eu
+- **38:09.24** já vi vários caras
+- **38:11.48** velho eu já vi vários caras que vendiam
+- **38:15.16** esse tipo de coisa e perderam filho e
+- **38:18.00** tiveram câncer e ficaram doentes e
+- **38:20.04** tiveram mulher
+- **38:23.40** doente porque lá no fundo por mais que
+- **38:25.72** você minta para você mesmo dizendo Eu
+- **38:28.16** Estou trazendo uma vida boa pra minha
+- **38:30.16** família eu tô só cuidando dos
+- **38:33.20** meus Eu também era pobre Isso aqui é uma
+- **38:37.72** realidade irmão era melhor que você
+- **38:38.96** tivesse continuado
+- **38:40.72** pobre porque eu garanto que teu pai e a
+- **38:43.16** tua mãe er eram pobres mas lutaram para
+- **38:45.44** te dar o melhor mas trabalharam dia e
+- **38:48.28** noite para te para te entregar o melhor
+- **38:50.48** para fazer você crescer um jovem
+- **38:52.12** inteligente você mesmo disse no vídeo
+- **38:54.80** que não faltou comida na mesa cara se
+- **38:57.04** não fal faltou comida da mesa agradece
+- **38:58.68** teus pais e Honra eles
+- **39:01.36** velho que preferiram não ficar
+- **39:05.80** ricos ou que não souberam como ficar
+- **39:08.48** ricos ou que não tinham conteúdo para
+- **39:10.40** isso mas foram pessoas
+- **39:13.36** honestas imagino eu e espero eu pelo
+- **39:15.96** menos
+- **39:17.56** né então eu acho que essa é a mensagem
+- **39:21.00** que fica cara Luther King já falava pra
+- **39:23.36** gente o que me incomoda não é o barulho
+- **39:25.64** dos maus mas é O Silêncio dos bons
+- **39:28.36** porque as mesmas ferramentas que esse
+- **39:30.84** André aí esse cara que
+- **39:32.80** [ __ ] que faz parte de uma das coisas
+- **39:35.60** mais nojentas que existem na internet
+- **39:37.68** mais nojentas que existem na sociedade
+- **39:40.84** esse mesmo cara ele tem poder para
+- **39:43.12** influenciar positivamente muita gente e
+- **39:45.64** ele não faz isso por escolha
+- **39:47.68** própria ele não faz isso por escolha
+- **39:52.92** própria escolha própria a mesma cópia
+- **39:56.80** que você tem podia estar vendendo uma
+- **39:58.36** coisa boa que realmente ajudava as
+- **39:59.88** pessoas a meio o mesmo marketing que
+- **40:03.28** você tem você podia estar vendendo
+- **40:04.52** alguma coisa que melhora a vida das
+- **40:06.84** pessoas e aí você enriqueceria com a
+- **40:09.12** maior leveza na consciência possível e
+- **40:11.32** os bons os bons estão com medo de usar
+- **40:13.08** ferramenta de persuasão os bons estão
+- **40:15.68** com medo do julgamento os bons estão com
+- **40:18.40** medo de de de se posicionar de
+- **40:20.92** influenciar as pessoas boas Elas são tão
+- **40:23.44** boas que elas têm medo de de de de de
+- **40:25.84** persuadir
+- **40:27.88** mas quando os bons se Calam e ficam com
+- **40:29.72** medo de persuadir acontece esse tipo
+- **40:31.60** deisa esse tipo de
+- **40:34.32** gente toma
+- **40:36.88** conta André de verdade mano eu não acho
+- **40:40.48** eu não acho de verdade que você seja uma
+- **40:43.88** pessoa
+- **40:45.16** má eu não acho que o André seja uma
+- **40:47.64** pessoa
+- **40:48.80** má acho que ele só tá iludido entendeu
+- **40:52.44** Eu acho que ele só tá enganado eu acho
+- **40:54.52** que ele só tá tá tá
+- **40:58.76** tá indo pelo caminho errado tá vendo as
+- **41:02.20** coisas do jeito
+- **41:04.36** errado talvez você seja Jovem Demais
+- **41:07.20** para
+- **41:08.72** perceber talvez você seja Jovem Demais
+- **41:11.12** para perceber escuta do cara jovem
+- **41:13.64** escuta de um cara jovem que você talvez
+- **41:16.36** seja Jovem Demais para perceber mas isso
+- **41:19.12** que você tá fazendo vai destruir tua
+- **41:20.48** alma
+- **41:21.28** mano isso que você tem não é uma
+- **41:24.28** empresa isso que você tem não é um
+- **41:26.52** negócio
+- **41:27.92** isso que você tem é uma ferramenta de
+- **41:30.80** mentira e de manipulação que estraga a
+- **41:33.60** vida de muita
+- **41:37.84** gente
+- **41:39.84** tá Vê vê com consciência ISO que você tá
+- **41:43.00** criando porque não é
+- **41:45.96** legal e aqui vai uma mensagem para todo
+- **41:51.40** mundo que vende mentira na internet tá
+- **41:55.56** aqui vai uma mensagem para todo mundo
+- **41:58.28** que enriquece as custas de fazer o
+- **42:03.48** mal aqui vai uma mensagem para todos
+- **42:06.80** aqueles que enganam para todos aqueles
+- **42:10.16** que iludem vendendo Cassino vendendo
+- **42:13.16** mentoria de como vender mentoria
+- **42:14.80** vendendo pirâmide fazendo o que seja
+- **42:18.48** tá todos vocês os famosos e os não
+- **42:23.80** famosos os beautiful peop e os não
+- **42:26.64** beautiful peop Se depender de mim vocês
+- **42:29.60** todos vão ser expurgados do mercado
+- **42:31.72** digital Não por mim mas pelos meus pelos
+- **42:35.28** bons por aqueles que de fato tem por
+- **42:38.80** trás dos seus negócios um propósito
+- **42:41.20** verdadeiro a gente vai fazer um barulho
+- **42:43.84** dos bons tão grandes que todos vocês vão
+- **42:46.88** ser desintegrados desse
+- **42:50.16** mercado é é quase como uma declaração de
+- **42:52.96** guerra mas é a guerra necessária porque
+- **42:57.76** esse tipo de gente tá fazendo muito
+- **42:59.32** dinheiro tá tendo muito
+- **43:00.92** recurso e é por causa desse tipo de
+- **43:03.20** filha da [ __ ] que o Brasil tá desse
+- **43:05.16** jeito é por causa desse tipo de ato que
+- **43:07.64** as pessoas continuam pobres que as
+- **43:09.36** pessoas continuam falidas que as pessoas
+- **43:11.76** continuam perdendo dinheiro ah Davi mas
+- **43:13.60** as pessoas compram porque querem não é
+- **43:15.20** porque elas querem são pessoas
+- **43:16.40** ignorantes que não tiveram acesso à
+- **43:18.28** informação são pessoas que não foram
+- **43:20.44** como você privilegiadas de conseguirem
+- **43:23.48** ter livros ter escola ter conteúdo ter
+- **43:27.68** seja como for o suficiente para que você
+- **43:29.68** consiga ter discernimento essas pessoas
+- **43:32.00** que compram esse tipo de coisa não
+- **43:33.56** tiveram essa
+- **43:36.08** possibilidade e a ignorância delas é
+- **43:38.56** usada por pessoas S mal
+- **43:40.72** intencionadas e que sabem muito bem o
+- **43:43.60** que elas estão fazendo então isso aqui
+- **43:46.80** fica de alerta para todo mundo que tem
+- **43:48.48** uma mensagem positiva para entregar por
+- **43:50.72** trás do seu produto fica de alerta para
+- **43:53.84** todo mundo que tem um propósito
+- **43:56.04** verdadeiro porás da sua empresa uma
+- **43:58.08** finalidade justa uma finalidade moral
+- **44:01.28** uma finalidade
+- **44:02.88** concreta cresçam
+- **44:04.88** apareçam furem se
+- **44:09.08** posicionem mostrem pro mundo que vocês
+- **44:11.64** têm a entregar gritem ao mundo que vocês
+- **44:14.72** acreditam Torn Quem vocês
+- **44:18.20** são porque existem pessoas esperando por
+- **44:26.04** vocês existem pessoas esperando por
+- **44:28.64** vocês existem pessoas precisando de
+- **44:32.04** ajuda o Brasil tá precisando de gente
+- **44:34.72** boa e vocês T que sair da escuridão sair
+- **44:38.00** do Medo sair desse monte de merda da
+- **44:40.08** cabeça de vocês e começar a aparecer
+- **44:42.36** começar a enriquecer porque o dinheiro
+- **44:44.48** tem que est na mão dos inteligentes o
+- **44:47.16** dinheiro tem que tá na mão dos sábios o
+- **44:49.56** dinheiro tem que tá na mão daqueles que
+- **44:51.28** vão fazer com que a sociedade evolua
+- **44:54.08** culturalmente intelectualmente
+- **44:57.12** espiritualmente
+- **45:01.32** eu acredito fielmente
+- **45:04.00** que ficar rico é uma obrigação de todo
+- **45:06.76** aquele que é bem
+- **45:08.72** intencionado de verdade mesmo de verdade
+- **45:13.88** mesmo vocês T que ter recurso velho
+- **45:16.72** vocês T que ter
+- **45:18.64** recurso porque se vocês não tiverem
+- **45:21.20** recurso velho eles
+- **45:24.76** têm eles TM
+- **45:30.48** Beleza tem um recurso porque eles tem
+- **45:35.08** aprendam a manipular as massas pro bem
+- **45:38.48** porque eles sabem fazer isso pro
+- **45:42.08** mal tá
+- **45:50.64** bom não vai acontecer mano os maus eles
+- **45:53.72** TM eles são poderosos
+- **45:57.44** entendeu precisa de muita gente De
+- **45:59.72** verdade se levantando para acabar com
+- **46:02.16** isso mas eu me candidato a ajudar tá
+- **46:06.24** bom bom final de semana gente até
+- **46:10.84** segunda-feira reflete sobre isso aí E
+- **46:14.68** lembra que tem muita gente esperando por
+- **46:18.00** vocês tem muita gente precisando de
+- **46:19.76** gente
+- **46:20.76** boa adquiram recurso vendam seus
+- **46:23.64** produtos aprendam a se comunicar pra
+- **46:26.24** gente tomar esse esse espaço aí que os
+- **46:30.72** maus estão tomando e fazer o barulho dos
+- **46:33.44** bons
+- **46:34.56** reverberar beleza beijo para vocês tamo
+- **46:37.84** junto É nós até segunda-feira no mesmo
+- **46:41.08** bate horá no mesmo bate canal para mais
+- **46:42.56** uma live diária valeu
+<!-- TRANSCRIPT-END -->

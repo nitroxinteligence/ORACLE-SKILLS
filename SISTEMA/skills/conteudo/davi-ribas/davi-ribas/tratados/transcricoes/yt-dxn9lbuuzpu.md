@@ -1,0 +1,838 @@
+---
+id: "dr-tratados-transcricoes-yt-dxn9lbuuzpu"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/dxn9lBuuzPU.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=dxn9lBuuzPU"
+source_path: "brutos/davi/youtube_native/dxn9lBuuzPU.json"
+captured_at: "2026-10-21T18:59:32-03:00"
+sha256: "88db8ef05ebecacbb32d71420e632c622ec0161e5be598115adc7ee7d1d4d367"
+trust_status: "unreviewed"
+source_id: "yt:dxn9lBuuzPU"
+source_date: "2022-09-30"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 1905
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# COMO GANHAR UMA ELEIÇÃO
+
+Fonte: [COMO GANHAR UMA ELEIÇÃO](https://www.youtube.com/watch?v=dxn9lBuuzPU). Publicação: 2022-09-30. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/dxn9lBuuzPU.json`)
+
+Notas de revisão textual: `{"speaker_attribution": "Apresentador identifica-se como Davi no início. Narração principal atribuível a ele; arquivos de campanha e vozes inseridas não foram tratados como falas autobiográficas.", "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio", "reading_ranges_seconds": [[0, 150], [870, 975], [1340, 1480], [1760, 1890]]}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/grande-ideal|Grande ideal]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/inimigo-em-comum|Inimigo em comum]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:07.70** esse não é um vídeo sobre política
+- **00:10.75** [Música]
+- **00:12.18** Alguns podem até dizer que ele é sobre
+- **00:14.22** marketing publicidade
+- **00:15.98** mas o buraco é muito mais embaixo
+- **00:23.10** se eu puder resumir diria que é sobre
+- **00:25.74** três coisas
+- **00:26.78** poder
+- **00:29.00** doutrinação e o princípio de tudo
+- **00:33.66** o movimento
+- **00:38.79** [Música]
+- **00:47.72** nesse vídeo eu não vou te mostrar só a
+- **00:50.40** metodologia que promete prever o
+- **00:52.14** resultado das eleições desse ano mas
+- **00:54.06** também um padrão existente na história
+- **00:56.40** que fez erguer grandes impérios começou
+- **00:59.04** grande revoluções e fez marcas faturarem
+- **01:02.10** milhões as custas de Multidões eu vou te
+- **01:04.68** mostrar muito mais do que uma análise
+- **01:06.48** política ou um vídeo sobre marketing
+- **01:08.82** digital eu vou te mostrar um padrão
+- **01:10.38** absoluto para mover Multidões a partir
+- **01:12.84** de uma causa As definições pétreas que
+- **01:15.42** toda grande ideologia tem que fazer para
+- **01:18.00** doutrinar as massas gerar poder
+- **01:20.06** autoridade e acima de tudo uma legião de
+- **01:23.52** fiéis e evangelizadores de uma ideia
+- **01:25.81** [Música]
+- **01:35.76** Meu nome é Davi Ribas e eu sou conhecido
+- **01:38.52** como maior especialista em criação de
+- **01:40.74** movimentos digitais do Brasil eu ajudo
+- **01:43.02** grandes empresários grandes marcas
+- **01:44.70** infoprodutores a transformar em seus
+- **01:46.92** produtos tuas marcas tuas ideias em
+- **01:49.20** verdadeiras revoluções ideologias com
+- **01:51.78** fiéis e não apenas clientes mas por
+- **01:54.06** muito tempo eu tive nos Bastidores
+- **01:55.80** justamente da política e lá eu aprendi
+- **01:57.84** os padrões que fazem as massas se
+- **02:00.06** movimentarem para idolatrar um líder o
+- **02:02.16** que fez bolsonaro vencer em 2018 Lula
+- **02:04.92** venceu duas vezes seguidas e o que vai
+- **02:06.60** definir as eleições desse ano a data em
+- **02:09.42** que esse vídeo tá sendo colocado no ar
+- **02:11.64** não é por acaso eu sei que a gente vive
+- **02:13.74** um momento decisivo do país e eu tô aqui
+- **02:15.72** para abrir teus olhos e mostrar que a
+- **02:18.48** Revolução Francesa o nazismo a Revolução
+- **02:21.42** Russa as eleições brasileiras e os
+- **02:23.82** maiores lançamentos digitais do Brasil
+- **02:25.68** tem um padrão um padrão conhecido como a
+- **02:28.98** maior estratégia de marketing de
+- **02:30.90** dominação que existe a maior estratégia
+- **02:32.64** de doutrinação de massas usadas desde
+- **02:35.10** sempre cabeças marqueteiras desse país e
+- **02:38.28** de todo mundo mas nunca democratizada na
+- **02:40.56** internet como eu vou fazer agora nesse
+- **02:42.54** vídeo eu vou te mostrar cinco Pilares
+- **02:44.28** cinco definições pétreas responsáveis
+- **02:47.04** por transformar qualquer ideia em uma
+- **02:49.56** grande revolução em um movimento que
+- **02:51.90** arrasta Multidões por um objetivo comum
+- **02:54.48** e como entender isso pode te fazer
+- **02:56.40** replicar qualquer uma dessas revoluções
+- **02:58.32** colocar milhões no bolso ou até mesmo
+- **03:00.48** entender quem vai ser o próximo
+- **03:02.04** presidente desse país aos 15 anos na
+- **03:04.44** minha época de escola no início do
+- **03:05.82** ensino médio eu já eram jovem
+- **03:06.90** revolucionário fazia parte de
+- **03:08.58** manifestações era extremamente
+- **03:09.96** esquerdista acreditava que o mundo ia se
+- **03:12.78** resolver se o comunismo fosse implantado
+- **03:14.70** toda adolescente de 14 anos tem que
+- **03:16.50** passar por essa fase de ilusão Em algum
+- **03:18.42** momento da vida mas aquele momento me
+- **03:20.16** ensinou muito tá nos bastidores da
+- **03:22.14** política desde ali me fez entender como
+- **03:24.06** é que funciona um sistemas internos que
+- **03:25.98** movem em qualquer campanha e fazem as
+- **03:28.32** pessoas correrem poderosa e Multidões
+- **03:30.48** para a rua para defender político x ou
+- **03:32.70** políticos na época eu tinha um amigo o
+- **03:34.86** Breno breninho chamava e ele também era
+- **03:37.44** desse esquema comunista a gente tinha
+- **03:39.54** junto a ideia de um dia ser presidente e
+- **03:41.94** vice e tomar o país com uma grande
+- **03:44.28** revolução onde a gente ia tomar o
+- **03:45.96** governo e tudo mais é interessante isso
+- **03:47.82** eram dois garotos na sala de aula
+- **03:49.02** matando aula de matemática e pensando
+- **03:50.70** como é que a gente ia dominar o mundo
+- **03:51.84** muitos anos depois como marqueteiro eu
+- **03:55.02** nem sabia que esse conhecimento ia me
+- **03:56.52** ser tão útil esse infantil sofisticado e
+- **03:59.28** despretensioso plano de dominação do
+- **04:01.56** país que eu fiz naquela época com Breno
+- **04:03.36** veio a se tornar depois de muito tempo e
+- **04:05.88** muitos conhecimento e muitos resultados
+- **04:07.62** em marketing digital uma metodologia
+- **04:09.84** definitiva para ideologizar qualquer
+- **04:12.84** projeto e para transformar lançamentos
+- **04:15.18** perpétuos e marcas em verdadeiros
+- **04:17.34** movimentos que movem Multidões e criam
+- **04:19.62** uma legião de fiéis e evangelizadores da
+- **04:21.84** sua marca professor
+- **04:23.45** [Música]
+- **04:59.18** Depois dessa aula se te convém recria o
+- **05:02.94** nazismo crie bombas nucleares ganhei
+- **05:05.46** para Presidente ou faça múltiplos oito
+- **05:07.68** dígitos o padrão sempre foi o mesmo
+- **05:09.72** desde o jacobinos e girondinos na
+- **05:12.18** Revolução Francesa desde a direita e a
+- **05:14.82** esquerda desde Hitler Mussolini Lula
+- **05:17.10** bolsonaro Haddad e até mesmo o Ciro
+- **05:19.98** Gomes fazer uma gracinha todos eles
+- **05:22.14** tentam replicar esse mesmo padrão cinco
+- **05:25.44** Pilares que fazem as pessoas saírem as
+- **05:28.50** ruas atrás de uma causa cinco Pilares
+- **05:31.14** que transformam qualquer ideia em uma
+- **05:33.96** verdadeira revolução
+- **05:44.48** para pensar desde o início das era das
+- **05:46.92** pessoas queriam seguir suas paixões ela
+- **05:48.72** sempre buscaram Utopia as coisas
+- **05:50.28** diferentes coisas maiores que elas
+- **05:52.02** pudessem seguir para sair desse mundo
+- **05:53.76** Medíocre comum onde se come se caga se
+- **05:56.88** dorme se transa e não se vê sentido na
+- **05:58.92** vida as pessoas vivem a vida inteira
+- **06:00.54** buscando Deus e procura um cada vez mais
+- **06:02.94** um propósito para viver entender que a
+- **06:05.34** maioria da humanidade é movida pelo
+- **06:07.02** efeito manada é entender como a massa é
+- **06:09.36** fácil de ser conduzida e a condução das
+- **06:11.70** massas em momento nenhum deve ser vista
+- **06:13.20** de uma maneira negativa a condução das
+- **06:15.42** massas é necessária para se alcançar o
+- **06:17.82** objetivo de maiores as pessoas nasceram
+- **06:19.62** para ser liderada e o mundo precisa de
+- **06:21.78** mais líderes esse vídeo certo e não
+- **06:23.88** simplesmente pra expor esses Pilares ao
+- **06:26.16** mundo mas para formar esses líderes eu
+- **06:28.14** quero despertar aqueles que vêm
+- **06:29.94** oportunidades em meio às crises aqueles
+- **06:32.40** que são os primeiros a se diferenciar
+- **06:34.02** Afinal autoridade vem do latim
+- **06:36.60** aoctóricas Artes o primeiro que faz o
+- **06:39.12** primeiro que executa aquele que vai na
+- **06:40.92** frente eu quero falar com você que
+- **06:43.32** planta ideais e colhe transformações que
+- **06:46.02** segue tuas paixões acima de todas as
+- **06:48.24** coisas porque a partir dessas paixões
+- **06:50.34** nasce o primeiro dos pilares que moveu
+- **06:52.44** Multidões ao longo da história o grande
+- **06:54.66** dela
+- **06:55.12** [Música]
+- **07:02.54** Deus Pátria e família Brasil acima de
+- **07:05.88** tudo Deus acima de todos ideias não
+- **07:08.58** podem ser aprisionadas sim diferente da
+- **07:11.70** Apple trabalhadores do mundo Unidos se a
+- **07:15.06** classe trabalhadora produz tudo ela
+- **07:16.44** pertence tudo isso são visões utópicas
+- **07:19.08** do mundo grandes ideais a serem buscados
+- **07:21.78** pela vida inteira pessoas morrem por
+- **07:25.08** grandes ideais enquanto uma marca um
+- **07:27.54** produto um lançamento na empresa se fixa
+- **07:30.54** em vender funcionalidades nunca vai ter
+- **07:34.14** nunca vai existir ali um verdadeiro
+- **07:36.18** engajamento de Multidões Porque as
+- **07:38.10** pessoas não compram produtos Elas
+- **07:40.20** compram seus desejos mais profundos
+- **07:42.18** embalados em vitrines simbólicas e
+- **07:45.08** ideológicas as pessoas querem seguir
+- **07:48.12** paixões elas querem ter alguma coisa
+- **07:50.16** pelo que lutar não é à toa que Adolf
+- **07:53.16** Hitler um dos maiores gênios do mal que
+- **07:55.14** já existia nesse mundo um demônio encar
+- **07:57.72** em forma de gente conseguiu convencer um
+- **08:00.48** país inteiro a exterminar uma raça
+- **08:07.32** conseguiu iniciar uma guerra contra o
+- **08:09.60** resto do mundo não é à toa que um
+- **08:11.94** político sobe um palanque e faz as
+- **08:14.22** pessoas o ovacionarem como se fosse um
+- **08:16.38** Deus não é à toa que dou latão os deuses
+- **08:18.90** deuses nada mais são do que a
+- **08:21.30** personificação de um grande ideal a
+- **08:23.52** sociedade desde que existe Deus vem
+- **08:25.92** buscando o paraíso a gente nasce
+- **08:27.90** buscando o paraíso e morre buscando o
+- **08:30.60** paraíso o paraíso o pensar diferente o
+- **08:33.54** ser maior o faturar milhões de reais ou
+- **08:36.24** ter liberdade acima de tudo o Deus
+- **08:38.22** Pátria e família nada mais é do que um
+- **08:40.32** grande ideal o primeiro Pilar de um
+- **08:42.90** grande movimento dos cinco das cinco
+- **08:45.00** definições pedras é o grande ideal
+- **08:47.52** percebe que todo discurso que move
+- **08:49.74** Multidões nunca fala de funcionalidade
+- **08:51.54** de técnicas e de coisas práticas
+- **08:53.04** discursos que movem Multidões falam de
+- **08:56.76** ideias de ideias de pensamentos
+- **08:59.34** diferentes
+- **09:10.10** um pensamento visionário uma grande
+- **09:12.78** ideia vale muito mais do que qualquer
+- **09:14.52** argumento David Óbvio os melhores
+- **09:17.04** copyrighters que já existiu dizia que
+- **09:19.14** toda campanha de marketing focada em uma
+- **09:20.94** grande ideia construída na base de uma
+- **09:22.98** grande ideia não precisava de grandes
+- **09:24.84** argumentações e se uma campanha não
+- **09:26.88** fosse construída em cima de uma grande
+- **09:28.50** ideia ela podia ser completamente
+- **09:30.48** esquecida como um navio à noite mensagem
+- **09:33.78** sem grandes ideais são esquecidas porque
+- **09:35.88** são medíocres e a multidão não quer uma
+- **09:37.80** vida Medíocre percebe as pessoas não
+- **09:39.60** querem lutar por uma coisa que ela já
+- **09:41.82** tem elas não querem perder tempo e dá a
+- **09:44.82** vida delas por uma coisa que é cotidiana
+- **09:46.44** a gente gosta de assistir filme a gente
+- **09:48.66** gosta de ir à igreja a gente gosta mais
+- **09:50.70** dos nossos sonhos do que na nossa vida
+- **09:52.44** porque os grandes ideais movem a nossa
+- **09:55.02** libido e um que dizia que é libido ela é
+- **09:57.60** o ponto mais profundo de força humana e
+- **10:00.42** que a gente se move pela libido essa
+- **10:02.58** energia humana essa energia que emana da
+- **10:04.80** gente e que faz a gente existir a libido
+- **10:07.26** nada mais é do que uma por satisfação e
+- **10:10.20** existe satisfação maior do que o paraíso
+- **10:11.76** é do inconsciente coletivo buscar o
+- **10:14.16** paraíso por isso um grande ideal móvel
+- **10:16.20** Multidões um grande ideal é tudo que
+- **10:18.36** você precisa para apontar uma direção
+- **10:19.62** ele é a direção ele é o momento que você
+- **10:22.02** diz vamos para lá vamos para cá lá é o
+- **10:25.02** lugar certo não existe uma empresa
+- **10:26.64** extremamente engajada sem um grande
+- **10:28.68** ideal não existem funcionários que lutam
+- **10:31.62** por um propósito sem um grande ideal não
+- **10:34.26** existe revolução sai um grande ideal não
+- **10:36.06** existe guerra assim um grande ideal nada
+- **10:37.62** se movimenta sem uma ideia maior mas
+- **10:40.74** nada adianta uma ideia maior se não
+- **10:42.72** houver alguém para representar essa
+- **10:44.58** ideia o movimento nasce quando um
+- **10:46.62** primeiro se diferencia quando aquele
+- **10:48.54** cara olha pro status quo e pensa assim
+- **10:50.22** vou fazer diferente liberar um
+- **10:53.34** movimento é ou usar ser diferente é ter
+- **10:55.98** ousadia determinação é ser destemido e
+- **10:59.34** ter acima de tudo coragem por isso o
+- **11:01.56** segundo Pilar nasce daí um líder
+- **11:03.84** corajoso
+- **11:08.19** [Aplausos]
+- **11:08.26** [Música]
+- **11:14.18** Martin Luther King Lula bolsonaro Gandhi
+- **11:18.30** Adolf Hitler o padrão é sempre o mesmo
+- **11:20.40** sendo para o bem ou para o mal sendo
+- **11:22.68** para um lado ou para o outro desde o
+- **11:25.08** imperador que grita Independência ou
+- **11:26.82** Morte até um presidente que
+- **11:28.58** desengroxavel em cima de um palanque
+- **11:31.26** todos esses são líderes Corajosos são
+- **11:33.60** aqueles que se permitiram fazer
+- **11:34.68** diferente acima de tudo por aqueles que
+- **11:36.84** olharam para o status quo atual e
+- **11:38.34** pensaram assim que tal subverter que tal
+- **11:40.98** fazer diferente que tal ir na frente
+- **11:42.72** para uma paixão maior Joseph Campbell
+- **11:45.24** dizia que aqueles que seguem em suas
+- **11:46.74** paixões são extremamente atraentes e eu
+- **11:49.38** concordo 100%. uma pessoa que segue sua
+- **11:51.78** paixão uma pessoa que vai atrás daquilo
+- **11:53.46** que acredita alguém Idealista e
+- **11:55.50** visionário é sexy aos olhos de um
+- **11:57.48** público Medíocre é sexo aos olhos de uma
+- **11:59.52** nada que simplesmente Olha a vida e
+- **12:01.80** pensa vou comer cagar olhar dormir vou
+- **12:03.72** viver minha vida como se nada tivesse
+- **12:05.04** acontecendo um líder corajoso é aquele
+- **12:07.20** que manifesta autoridade autoritas
+- **12:09.72** aquele que faz o autor de um ato aquele
+- **12:12.60** na frente um líder corajoso não só vai
+- **12:14.82** na frente mas é aquele que aponta a
+- **12:16.80** direção se o grande ideal é a direção o
+- **12:19.26** líder é quem aponta é quem vai na frente
+- **12:21.12** não vai na frente como um grande tirando
+- **12:23.22** mas vai na frente junto vai na frente
+- **12:25.44** mostrando o caminho vai na frente
+- **12:27.18** desbravando e derrotando quaisquer
+- **12:29.76** obstáculos que impeçam aquele ideal de
+- **12:32.04** ser concretizado e falando impediu o
+- **12:34.44** ideal de ser concretizado um dos pontos
+- **12:36.24** mais profundos de todos os movimentos ao
+- **12:38.58** longo do mundo é justamente o inimigo
+- **12:40.98** ameaçador
+- **12:45.57** [Música]
+- **12:50.88** imagina a seguinte situação tem um
+- **12:53.04** grande ideal essa concretizado e um
+- **12:55.08** líder tá apontando naquela direção mas
+- **12:56.94** aparece uma força maior fácil de odiar e
+- **12:59.88** que impede aquela comunidade de chegar
+- **13:02.34** naquele grande ideal que que
+- **13:03.96** automaticamente o líder faz enfrenta
+- **13:05.58** quer que a comunidade faz ajuda o
+- **13:07.56** inimigo comum é a melhor estratégia para
+- **13:09.48** se unir pessoas diferentes que existe
+- **13:11.34** Lembra no impeachment da semana Dilma
+- **13:13.92** Como é que os conservadores e os
+- **13:15.60** liberais ao mesmo tempo se uniram por
+- **13:18.30** uma mesma causa se eles eram
+- **13:19.92** completamente diferentes nos costumes na
+- **13:21.90** economia em tudo que acreditavam um
+- **13:23.82** inimigo maior o inimigo comum uma busca
+- **13:27.24** por derrotar alguém que tá atrapalhando
+- **13:29.52** os dois lados
+- **13:31.58** girondinos e jacobinos direita esquerda
+- **13:34.22** ambos colocaram os reis na guilhotina um
+- **13:37.50** inimigo comum une pessoas diferentes
+- **13:40.80** porque o inimigo é comum e a comunicação
+- **13:44.04** a comunicação é tornar algo como um
+- **13:48.00** Entre todos igual entre partes um grande
+- **13:50.70** ideal um líder corajoso e um inimigo
+- **13:53.46** ameaçador o próximo passo só poderia ser
+- **13:56.22** doutrinar uma comunidade uma comunidade
+- **13:58.46** identificada com suas crenças seus
+- **14:01.32** rituais sua linguagem Sagrada seu
+- **14:04.08** dialeto seu símbolos e seus ícones
+- **14:17.90** uma suástica ordem e progresso uma cruz
+- **14:21.66** em Yang Buda símbolos e ícones que
+- **14:25.98** identificam essas comunidades e fazem
+- **14:27.84** ela ser um que as pessoas compram iPhone
+- **14:30.42** e não Android
+- **14:33.68** porque quando eu uso um fone branco e
+- **14:36.12** alguém me vê de um fone Branco ela sabe
+- **14:37.38** que eu sou um comprador da Apple e ela
+- **14:38.88** quer fazer parte de alguma forma da
+- **14:40.44** minha vida ela entende se essa pessoa
+- **14:42.06** comprou um produto ela comprou o mesmo
+- **14:43.74** produto que eu ela deve ser parecida
+- **14:45.96** comigo
+- **14:46.94** comunidades formam feudos que formam
+- **14:49.32** revoluções um grande ideal um líder
+- **14:51.60** corajoso um inimigo ameaçador uma
+- **14:53.58** comunidade identificada e por fim o nome
+- **14:56.10** impactante são as cinco definições
+- **14:57.96** pétalas que todos os movimentos do mundo
+- **15:00.68** repetem ao longo das eras percebe a
+- **15:03.96** Revolução Francesa iluminismo jacobinos
+- **15:07.16** tem um grande ideal um líder corajoso um
+- **15:10.14** inimigo ameaçador uma comunidade
+- **15:11.64** identificada em um nome forte impactante
+- **15:14.34** para esse movimento mas no final Davi
+- **15:16.02** que tudo isso tem a ver com as eleições
+- **15:17.52** e ao mesmo tempo com marketing digital
+- **15:19.50** depois de validar essa estratégia em
+- **15:21.60** diversos lançamentos e processos de
+- **15:24.12** marketing depois de validar essa
+- **15:26.04** estratégia nos bastidores do mercado
+- **15:27.60** digital eu percebi que ela também podia
+- **15:29.76** ser facilmente explicada nas eleições
+- **15:31.80** desse ano mas para isso a gente precisa
+- **15:33.72** voltar 4 anos atrás
+- **15:36.62** 2018 Brasil acima de tudo
+- **15:42.14** precisa realmente romper com essa
+- **15:44.94** tradição da grande corrupção as redes
+- **15:48.24** sociais escrevendo a história
+- **15:52.46** o Brasil escolhe seu trigésimo oitavo
+- **15:55.62** Presidente da República que a promessa
+- **15:57.72** de pôr o país nos trilhos
+- **16:01.28** o líder das pesquisas é condenado e
+- **16:04.50** desfere uma facada contra o abdômen do
+- **16:07.20** candidato à presidência da república
+- **16:16.27** [Música]
+- **16:18.62** 2018 a direita e a esquerda os
+- **16:22.20** conservadores e os progressistas os
+- **16:24.66** liberais e os estatistas uma disputa que
+- **16:27.66** sempre foi marcada no Brasil mas com
+- **16:29.94** algumas peculiaridades dessa vez na
+- **16:32.46** esquerda o líder corajoso tava preso ele
+- **16:35.28** mesmo se entregou a polícia Lula não
+- **16:37.32** tava no jogo e assim a esquerda apertei
+- **16:39.30** um dos pilares o líder corajoso o grande
+- **16:41.40** ideal ao mesmo tempo também estava
+- **16:43.02** confuso porque afinal alguns queriam a
+- **16:45.18** legalização das drogas outros queriam
+- **16:47.16** Liberdade sexual outros queriam uma
+- **16:49.32** questão interna de gênero e outros um
+- **16:51.24** estado forte que democratizasse a renda
+- **16:53.28** para todo mundo não tinha uma ideologia
+- **16:55.02** única um slogan único uma forma única de
+- **16:58.50** ver toda aquela situação a comunidade
+- **17:00.44** defasada vários partidos concorrendo
+- **17:02.94** entre si e discordando de uma forma tão
+- **17:04.68** chula que fazia o movimento parecer
+- **17:06.60** completamente desprendibilizado e o nome
+- **17:09.30** esquerda desmoralizado não tinha a
+- **17:12.18** melhor graça pensar em esquerda tiveram
+- **17:14.64** que colocar a dádya Lula Lula e Haddad
+- **17:16.92** para tentar remeter o líder corajoso mas
+- **17:19.02** como líder corajoso estava preso as
+- **17:20.46** pessoas ficaram confusas elas não
+- **17:22.20** conseguiam identificar a comunidade o
+- **17:24.84** grande ideal defasado um líder corajoso
+- **17:27.54** preso um inimigo ameaçador poderoso e
+- **17:30.36** era só esse Pilar que restava na
+- **17:32.04** esquerda uma comunidade identificada que
+- **17:34.68** não tinha identificação o cenário
+- **17:36.54** perfeito para outra ideologia do outro
+- **17:39.84** lado nascer a direita tinha seu inimigo
+- **17:43.56** ameaçador e muito mais ameaçador do que
+- **17:46.02** a esquerda enquanto a esquerda tinha
+- **17:47.76** vários inimigos ou é o fascismo ou
+- **17:49.98** conservadorismo é o patriarcado do outro
+- **17:52.32** lado um inimigo só o comunismo Nossa a
+- **17:54.48** bandeira jamais será vermelha percebe
+- **17:56.10** como você identificar o teu inimigo de
+- **17:58.20** uma maneira clara faz com que as pessoas
+- **17:59.76** não precisam pensar muito pra odiar
+- **18:01.86** alguma coisa o inimigo ameaçador precisa
+- **18:03.72** ser facilmente o viável mas a gente ia
+- **18:05.58** chegar lá vamos falar primeiro do grande
+- **18:07.14** ideal o inimigo ameaçador precisa ser
+- **18:09.36** facilmente odiar então enquanto a
+- **18:11.64** direita tinha um inimigo muito claro do
+- **18:13.98** do Brasil vai ver a Venezuela Ficava
+- **18:16.68** muito simples de unir a comunidade do
+- **18:18.36** lado de lá a comunidade assertivamente
+- **18:20.82** identificada se apropriaram dos símbolos
+- **18:22.92** da própria nação a camisa da CBF a
+- **18:25.32** bandeira do Brasil agora verde de
+- **18:26.76** amarelo era sempre de direita o cenário
+- **18:28.44** perfeito para um grande ideal Brasil
+- **18:30.90** acima de tudo Deus acima de todos então
+- **18:33.24** percebe como nasce daí Um cenário
+- **18:35.34** perfeito para se criar um movimento um
+- **18:37.62** grande ideal bem definido um líder
+- **18:40.14** corajoso que se diferencia que era um
+- **18:42.18** meme antigamente mas que agora saiu a
+- **18:43.74** frente se diferenciou e se colocou como
+- **18:45.78** grande salvador da pátria um inimigo
+- **18:47.88** ameaçador e muito ameaçador nossa
+- **18:49.86** bandeira vai ser vermelha vai virar
+- **18:51.48** Venezuela crise na Venezuela ajudou a
+- **18:53.64** contextualizar esse inimigo e uma
+- **18:55.26** comunidade identificada bandeira do
+- **18:57.36** Brasil camisa CBF pacto da FIPE
+- **18:59.52** naturalmente a comunidade se torna muito
+- **19:01.80** mais unida Nativa você torna muito mais
+- **19:04.14** Conexa e a coisa fica simples de dar
+- **19:06.72** certo Enquanto o outro lado
+- **19:08.04** completamente desconexo não consegue
+- **19:10.50** acompanhar e se Ancora completamente no
+- **19:12.90** passado e não novo grande ideal mas na
+- **19:15.24** lembrança de alguma coisa que deu certo
+- **19:16.68** antigamente então percebe como esses
+- **19:18.96** cinco Pilares facilmente conseguem
+- **19:20.58** explicar a eleição um grande ideal um
+- **19:22.86** líder corajoso um inimigo ameaçador uma
+- **19:24.78** comunidade identificada e por fim um
+- **19:26.76** nome impactante né um nome para esse
+- **19:29.16** movimento vem para rua ou somos todos
+- **19:31.26** bolsonaro meu partido é o Brasil percebe
+- **19:33.48** como essas cinco coisas identificam
+- **19:35.40** facilmente o movimento e arrastam
+- **19:37.80** Multidões a partir de uma causa e
+- **19:39.18** voltando esses cinco Pilares explicam
+- **19:41.28** todas as revoluções e movimentos do
+- **19:43.20** mundo inclusive aqueles que a gente vai
+- **19:44.94** chegar lá que fazem ter o produto tua
+- **19:47.52** marca ter o serviço faturar múltiplos
+- **19:50.22** milhões e criar uma legião de fiéis da
+- **19:52.50** tua marca que compra incomplem de novo
+- **19:54.00** compra e a terceira vez e evangelizam
+- **19:55.80** para todo mundo como verdadeiros
+- **19:57.06** religiosos e olha que eu ainda nem falei
+- **19:58.38** de religião mas a Igreja Católica
+- **20:00.36** gabarita essa história aqui há milhares
+- **20:02.82** e milhares de anos e momento em que a
+- **20:04.50** gente olha pra eleição desse ano a gente
+- **20:06.60** percebe o mesmo padrão mas agora uma
+- **20:09.06** disputa e uma polarização muito maior o
+- **20:11.64** líder corajoso de um lado e não sentado
+- **20:13.92** e o líder corajoso do outro embrochável
+- **20:16.32** dos dois lados os líderes existem mas um
+- **20:19.50** tá mais desprendibilizado que o outro
+- **20:21.96** Afinal era ele que tava no governo e
+- **20:24.36** apesar de bolsonaro ser uma grande
+- **20:25.86** promessa em 2018 para muitos se tornou
+- **20:28.74** esse ano uma grande decepção O que faz o
+- **20:30.66** rancor de ter sido enganado por esse
+- **20:32.46** movimento fazer a pessoa acabar mudando
+- **20:33.84** de lado então percebe um paralelo com um
+- **20:35.82** negócio com marca com produtos quando
+- **20:37.62** você traz a pessoa para um movimento e
+- **20:40.20** não consegue fidelizar com o ideal
+- **20:41.76** verdadeiro você Pisa Na Bola Ela compra
+- **20:44.10** do concorrente na esquerda o líder não
+- **20:46.56** deve nada a justiça agora é um homem
+- **20:49.62** livre e cada vez mais forte a cada dia
+- **20:52.26** mais potente para voltar no Brasil é o
+- **20:54.54** que era antes porque nunca retorna esse
+- **20:56.40** país ou seja aquele mesmo discurso
+- **20:58.32** inflamado que fez ganhar por dois
+- **21:00.06** mandatos agora volta a cena despertando
+- **21:03.06** as mesmas emoções no público daquela
+- **21:05.22** época quero ver Lula lá de novo o Lula
+- **21:07.74** lá brilha uma estrela cresce a esperança
+- **21:09.36** aquela mesma narrativa se fortalece de
+- **21:12.30** uma maneira muito mais potente a
+- **21:14.52** comunidade Apesar de que nunca foi unida
+- **21:16.86** a esquerda não consegue se unir nesse
+- **21:18.42** país nem por um agora tá um
+- **21:20.34** pouco mais unida a galera que é
+- **21:22.20** pequenininha da esquerda tá entendendo
+- **21:23.70** que o bolsonaro é uma ameaça muito maior
+- **21:26.04** e por isso se une ao Lula e resolve
+- **21:28.62** apoiar finalmente esse grande ideal que
+- **21:31.74** grande ideal o Brasil feliz de novo de
+- **21:34.62** volta a esperança aquele sentimento
+- **21:36.68** nostálgico que faz quem votou no Lula em
+- **21:39.30** 2002 em 2006 querer votar de novo e
+- **21:42.36** resgatar esse sentimento Idealista que o
+- **21:46.44** movimento tinha naquela época Lembrando
+- **21:48.60** que aqui eu não tô trazendo viagem
+- **21:49.86** político e assim analisando as
+- **21:51.48** narrativas os fatos os métodos que fazem
+- **21:53.40** qualquer ideia se transformar em um
+- **21:55.74** movimento como esse o entre aspas
+- **21:57.60** branding da esquerda esse ano tá muito
+- **22:00.54** mais potente consistente O que faz a
+- **22:03.36** direita tem que tomar medidas drásticas
+- **22:05.70** não é tão aquele Sete de Setembro que a
+- **22:08.16** gente teve semanas atrás em que pegar um
+- **22:10.50** feriado e transformar em comício
+- **22:11.88** político se tornou uma tacada mestre do
+- **22:14.64** outro lado para finalmente identificar
+- **22:16.32** toda a comunidade como brasileiros
+- **22:18.00** Patriotas e Deus Pátria e família de
+- **22:20.16** forma que o outro lado parece 60
+- **22:21.96** antagonista não ao próprio movimento mas
+- **22:24.00** ao Brasil isso é inclusive uma
+- **22:25.62** estratégia de monopolização de ideal
+- **22:27.12** quando você pega uma coisa que é da
+- **22:28.98** consciência coletiva como um grande
+- **22:30.30** feriado e você coloca como símbolo como
+- **22:33.00** ritual do teu movimento você monopoliza
+- **22:35.52** todo o mercado ele faz qualquer coisa a
+- **22:37.50** lei aquilo ali parece ser de esquerda e
+- **22:39.36** administralizado descrente ou até o
+- **22:40.74** próprio inimigo e toda essa construção
+- **22:42.48** do sistema de crenças a partir de
+- **22:44.58** símbolos nasce de novos três pilares que
+- **22:46.98** agora não servem só para construir um
+- **22:48.78** movimento mais central doutrinar a
+- **22:50.46** comunidade o mito o mito e a doutrina
+- **22:53.04** Afinal é uma comunidade é doutrinada por
+- **22:55.38** histórias por rituais por práticas
+- **22:57.60** sagradas e também por conjunto de regras
+- **22:59.58** de crenças de descrentes de tudo aquilo
+- **23:01.98** que faz você se sentir pertencente a
+- **23:04.68** identidade e o pertencimento são as
+- **23:07.20** coisas mais profundas que existem no ser
+- **23:09.06** humano então Toda vez que você faz
+- **23:10.20** alguém sentir eu sou ou eu faço parte
+- **23:12.90** que você tem você tem as paixão e você
+- **23:15.24** tem a vida dessa pessoa a serviço da sua
+- **23:17.46** causa esse ano a brincadeira vai ser
+- **23:19.38** interessante dois movimentos muito mais
+- **23:21.30** bem construídos se erguem e entram num
+- **23:24.00** impasse um contra o outro é bem possível
+- **23:26.40** que Lula ganha assim no primeiro turno
+- **23:28.32** por causa de todo o sentimento
+- **23:29.52** nostálgico de toda a doutrina criada em
+- **23:32.16** volta do público e também da grande
+- **23:33.90** postura midiática e a oratória
+- **23:36.18** extremamente bem preparada do
+- **23:37.62** ex-presidente mas ao mesmo tempo
+- **23:38.88** bolsonaro não broxa não perde a firmeza
+- **23:42.14** sequestra o Sete de Setembro transforma
+- **23:44.64** em comício e reafirma aquilo que veio
+- **23:47.46** fazer é interessante observar esses
+- **23:49.26** padrões e ver com os padrões são sempre
+- **23:51.06** os mesmos um grande ideal um líder
+- **23:53.04** corajoso um inimigo ameaçador uma
+- **23:54.96** comunidade identificada em um nome
+- **23:56.34** impactante para o movimento fazem a
+- **23:58.32** coisa acontecer arrastam Multidões a
+- **24:00.30** partir de uma causa e se você tá puto da
+- **24:02.16** vida isso por algum motivo você tá puto
+- **24:04.38** da vida com esse vídeo dizendo que eu
+- **24:05.76** estou defendendo ou desfendendo um lado
+- **24:07.50** você é um completo idiota manipulado
+- **24:09.78** tanto um lado quanto o outro usa de
+- **24:11.88** narrativas pra te convencer e se se diz
+- **24:14.40** lulista ou bolsonarista você nada mais é
+- **24:16.68** do que Refém de uma narrativa um país
+- **24:19.02** muda de verdade quando houver um
+- **24:20.76** movimento para não se eleger políticos
+- **24:22.50** por doutrinações baratas mas sim pela
+- **24:24.78** real preparação então é real perspectiva
+- **24:27.42** de resultados baseado em fatos político
+- **24:29.82** é gestor político é empregado não é para
+- **24:33.30** ser grande líder de nenhuma e é
+- **24:35.40** por isso que Justamente eu tô no mercado
+- **24:36.54** digital porque eu quero democratizar a
+- **24:38.64** liderança fazer com que você fazer com
+- **24:40.80** que nós fazer com que aqueles que
+- **24:42.24** realmente tem mensagens positivas para
+- **24:43.98** passar para o mundo possam ter poder de
+- **24:45.84** fogo para transformar tuas ideias suas
+- **24:48.12** empresas suas visões em movimentos
+- **24:50.22** altamente lucrativos impactantes que
+- **24:52.32** tirem esse poder de manipulação do
+- **24:54.12** governo e traga pra mão das pessoas
+- **24:55.98** acima de tudo eu defendo liberdade e é
+- **24:58.68** por isso que eu faço questão de ajudar
+- **25:00.30** empresários ajudar a empreendedores
+- **25:02.04** ajudar a grande visionários a
+- **25:03.78** construírem em seus movimentos e
+- **25:05.52** movimentar em Multidões a partir de suas
+- **25:07.98** causas positivas a partir de suas causas
+- **25:10.44** boas de suas mensagens maiores o que vai
+- **25:13.38** mudar no Brasil é quando o movimento não
+- **25:15.66** for criado de maneira marqueteira para
+- **25:17.40** manipular o povo e ganhar voto mas sim
+- **25:19.56** nascer da Essência nascer de um momento
+- **25:21.24** de Flow interno em que você com a sua
+- **25:23.58** visão que permite deixar de ser refém
+- **25:25.56** dessas grandes narrativas e criar você
+- **25:27.66** tua própria jornada Batman grande dizia
+- **25:29.94** represente você a mudança que quer ser
+- **25:32.94** no mundo e liderar um movimento é
+- **25:34.68** justamente sobre isso é você parar de
+- **25:37.14** uma vez por todas de se fazer Refém de
+- **25:39.90** uma comunidade de se fazer parte de uma
+- **25:41.82** narrativa ou de outra e criar você a sua
+- **25:43.86** própria e criar você seu próprio
+- **25:45.42** movimento e defender você aquilo que
+- **25:48.00** você acredita criar teus grandes ideais
+- **25:50.40** lutar contra o teu inimigo ser você um
+- **25:52.86** líder uma Líder corajosa e também acima
+- **25:55.32** de tudo doutrinar no sentido positivo
+- **25:57.86** identificar no sentido mais profundo e
+- **26:00.54** verdadeiro a sua comunidade para que ela
+- **26:02.64** seja arrastada pra esse ideal e o campo
+- **26:04.86** fértil para tudo isso acontecer é
+- **26:07.14** justamente o digital o marketing digital
+- **26:09.84** mal Vista pelos ignorantes mas uma
+- **26:12.06** ferramenta extremamente poderosa de
+- **26:14.40** escala das mensagens pensa só imagina
+- **26:16.26** aquilo que tá a tua volta você pisa no
+- **26:18.24** chão se sente litosfera se respiro ar se
+- **26:20.64** sente a atmosfera você vê a natureza
+- **26:22.32** você vê a biosfera e a hidrosfera tá em
+- **26:25.32** todo o campo mas quando a internet
+- **26:26.64** passou a existir o digital começou a
+- **26:29.04** ficar na stream algo novo aconteceu uma
+- **26:31.32** nova esfera passou a existir que eu
+- **26:33.06** chamo de internetsfera pela primeira vez
+- **26:35.04** a existência de uma esfera simbólica
+- **26:37.08** Onde você consegue estar sem estar
+- **26:39.12** existir sem existir e se antes gritar
+- **26:41.58** num palanque numa praça era um trabalho
+- **26:43.20** muito difícil agora uma live no
+- **26:45.06** Instagram resolve esse problema o
+- **26:47.04** digital é o maior campo fértil possível
+- **26:49.32** para grandes líderes ser irem para
+- **26:51.30** grandes ideais se tornarem cada vez mais
+- **26:53.10** fortes e as pessoas realmente serem
+- **26:55.26** conduzidas pela mensagem positivas a
+- **26:57.60** mesma estratégia que faz uma eleição ser
+- **26:59.76** vencida faz também um negócio uma marca
+- **27:02.16** que tem uma mensagem positiva para o
+- **27:03.78** mundo não só faturar múltiplos milhões
+- **27:05.82** de reais mas também impactar
+- **27:07.86** verdadeiramente as pessoas seus mitos e
+- **27:10.56** seus mitos e suas doutrinas vão servir
+- **27:12.60** para identificar oportunidade entender
+- **27:14.58** quem é o teu cliente ideal aquela pessoa
+- **27:17.04** que é o insider do teu feudo aquela que
+- **27:19.26** faz parte daquilo que você acredita você
+- **27:21.96** não vai conseguir chamar todo mundo para
+- **27:23.52** tua ideia mas assim como você acredita
+- **27:25.50** em uma causa outras pessoas também podem
+- **27:27.18** acreditar e o que vai fazer essas
+- **27:29.22** pessoas acreditarem é justamente tu como
+- **27:31.98** líder ser gay e aparecer frente as
+- **27:34.44** multidões defendendo esse grande ideal
+- **27:36.14** combatendo esse inimigo sendo esse Líder
+- **27:38.76** corajoso e acima de tudo identificando
+- **27:40.56** essa comunidade unindo essa comunidade
+- **27:42.36** fazendo essas pessoas juntas defenderem
+- **27:44.88** essa causa maior um grande ideal um
+- **27:47.52** líder corajoso um inimigo ameaçador uma
+- **27:49.74** comunidade identificada em um nome
+- **27:51.30** impactante esses cinco Pilares não só
+- **27:53.58** explicam mas são capazes de criar
+- **27:55.64** movimentos a partir de quaisquer ideias
+- **27:58.38** eu te convido a colocar aqui embaixo nos
+- **28:00.00** comentários desse vídeo que outros
+- **28:01.92** movimentos você observa esse padrões em
+- **28:04.32** quais outras revoluções você observa as
+- **28:07.02** mesmas definições as mesmas cinco regras
+- **28:09.42** que transformam ideias em verdadeiras
+- **28:11.52** religiões como ganhar uma eleição a
+- **28:14.52** resposta é simples movimento o venceu
+- **28:17.04** uma eleição nada mais é do que uma
+- **28:19.80** característica do gabarito desses cinco
+- **28:21.84** Pilares eu sou um cara que hoje trabalho
+- **28:23.34** ajudando empresários visionários líderes
+- **28:26.28** a criarem seus movimentos impactarem
+- **28:28.44** mais pessoas e eu usei na verdade toda
+- **28:30.42** essa premissa da eleição para nada mais
+- **28:31.98** do que chamar a tua atenção e te mostrar
+- **28:33.54** que os padrões que fazem o marketing ter
+- **28:36.06** realmente impactante não são padrões
+- **28:37.92** técnicos estruturais ou pragmáticos o
+- **28:40.62** princípio vale mais do que a técnica
+- **28:42.00** aquilo que é mais antropológico do ser
+- **28:44.16** humano sempre vai sobreviver a quaisquer
+- **28:47.18** métodozinhos novos e formam linhas
+- **28:49.38** Mágicas o movimento acima de tudo
+- **28:51.54** constrói o que existe de profundo ou que
+- **28:54.48** existe de Perpétuo o movimento é a coisa
+- **28:56.40** mais natural que existe no mundo tudo o
+- **28:58.56** que acontece de diferente Toda grande
+- **29:00.36** transformação começa em um movimento Um
+- **29:03.36** movimento não vai fazer só a tua empresa
+- **29:05.34** faturar mais tem o lançamento faturar
+- **29:07.32** milhões sua marca ser conhecida as
+- **29:09.42** pessoas serem fiéis do teu produto e
+- **29:11.46** evangelizar em para todas as outras o
+- **29:13.92** movimento não só serve para diminuir
+- **29:15.36** custo em marketing para aumentar o
+- **29:17.70** Lifetime valor ele serve para gerar a
+- **29:19.80** verdadeiras transformações eu acredito
+- **29:21.48** que o marketing que é publicidade que
+- **29:23.46** tudo aquilo que impacta as emoções das
+- **29:25.44** pessoas para chegar em um objetivo final
+- **29:27.06** seja ele uma venda seja ele um vídeo
+- **29:29.22** seja ele você chegar a qualquer ponto
+- **29:30.42** serve para uma mensagem maior Afinal
+- **29:32.76** mensagem maiores são as coisas que ficam
+- **29:35.10** O Legado fica depois da morte e nada
+- **29:37.68** pode atingir mais a imortalidade do que
+- **29:40.26** o movimento do que uma coisa que fica
+- **29:42.12** para sempre nos corações das pessoas que
+- **29:45.54** acreditam naquela casa Esse vídeo é o
+- **29:47.76** primeiro de uma série extremamente
+- **29:48.90** impactante onde eu vou mostrar como
+- **29:51.24** criação de movimentos os pilares o ideal
+- **29:54.00** Líder inimigo comunidade mito rito
+- **29:55.86** doutrina Manifesto conseguem fazer
+- **29:57.60** qualquer ideia se perpetuar fazer
+- **29:59.88** milhões ficar conhecida e como qualquer
+- **30:02.52** pequena visão pode se tornar um
+- **30:04.74** movimento uma ideologia extremamente
+- **30:06.12** lucrativa e através do digital
+- **30:08.04** transformar isso não só em um negócio
+- **30:10.40** sustentável e que realmente transforma
+- **30:12.78** em seus mas também em um legado para o
+- **30:15.84** mundo muito mais poderoso acima de tudo
+- **30:17.70** Nossa máxima é o movimento constrói o
+- **30:20.46** lucro não só lucro nos negócios mais
+- **30:22.38** lucro na família uma empresa com
+- **30:24.06** movimento interno faz o chefe tem mais
+- **30:26.04** tempo para os filhos faz o dono ter mais
+- **30:27.84** Liberdade o movimento constrói lucro na
+- **30:30.24** sociedade com pessoas mais Livres mais
+- **30:32.04** felizes mais poderosas o movimento
+- **30:33.72** constrói lucro na mente porque é o
+- **30:35.64** movimentar ideias você fica mais
+- **30:37.56** inteligente você fica mais visionário e
+- **30:39.66** as pessoas da sua volta são magnetizadas
+- **30:41.52** por você movimento é o princípio da vida
+- **30:43.86** os átomos que se esfregam entre si para
+- **30:46.38** fazer tudo existir e ao mesmo tempo é a
+- **30:48.54** maior manifestação de humanidade que
+- **30:50.58** existe Afinal eu nunca vi uma multidão
+- **30:52.38** de macacos defendendo uma causa o que
+- **30:54.66** nos diferencia dos outros animais o que
+- **30:56.76** faz ser diferente porque não faz ser
+- **30:58.68** maiores é justamente a busca pelo
+- **31:00.96** movimento e a capacidade da criação do
+- **31:03.12** movimento ela é o Início o Fim e o meio
+- **31:05.58** o movimento é o sentido de todas as
+- **31:08.16** coisas sobre o Brasil a história vai
+- **31:11.10** dizer
+- **31:11.88** mas apesar de qualquer guerra qualquer
+- **31:14.34** revolução qualquer causa e qualquer
+- **31:16.68** transformação permanecem acima de tudo
+- **31:19.32** os grandes ideais o movimento construído
+- **31:22.74** [Música]
+<!-- TRANSCRIPT-END -->

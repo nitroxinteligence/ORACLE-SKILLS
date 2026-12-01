@@ -1,0 +1,106 @@
+{
+  "lessons": [
+    {
+      "aula": 1,
+      "title": "Como usar a biblioteca de ângulos",
+      "duration_seconds": 666.784333,
+      "size": 240213575,
+      "sha256": "c9e2063a9a332bb0b5d4bdb2e6476707157e6ce880397e4ce6656701f7eec99f",
+      "height": 720,
+      "audio": "aac",
+      "verified": "ffmpeg exit 0, ffprobe áudio/vídeo, duração comparada ao player, hash do arquivo"
+    },
+    {
+      "aula": 2,
+      "title": "Como criar roteiros poderosos",
+      "duration_seconds": 1244.034333,
+      "size": 318093418,
+      "sha256": "14fc02c68b9c473bee859aa502fb077985f5b2664dd4a63f2cee91b0760b1e2a",
+      "height": 720,
+      "audio": "aac",
+      "verified": "ffmpeg exit 0, ffprobe áudio/vídeo, duração comparada ao player, hash do arquivo"
+    },
+    {
+      "aula": 3,
+      "title": "Como criar infinitos anúncios sem precisar de criatividade",
+      "duration_seconds": 290.484333,
+      "size": 79787246,
+      "sha256": "e84f61506dc5228e9828cf0ba9ae4097098072d35f4d4fe579e66f4a9b95e256",
+      "height": 720,
+      "audio": "aac",
+      "verified": "ffmpeg exit 0, ffprobe áudio/vídeo, duração comparada ao player, hash do arquivo"
+    },
+    {
+      "aula": 4,
+      "title": "Outras bibliotecas pra te ajudar a ter resultado mais rápido e com menos esforço",
+      "duration_seconds": 193.651,
+      "size": 63430376,
+      "sha256": "f9639344bc48d8f39638d93600155ddd173ae9a951e04e3a7bbcb0bb398fcc62",
+      "height": 720,
+      "audio": "aac",
+      "verified": "ffmpeg exit 0, ffprobe áudio/vídeo, duração comparada ao player, hash do arquivo"
+    },
+    {
+      "aula": 5,
+      "title": "Bônus: Mecanismos, provas e objeções + Clube de Anúncios de Alto Nível",
+      "duration_seconds": 6590.491333,
+      "size": 1660603169,
+      "sha256": "d40eab0f72b63d97f29d49389633aee1b14a975bd1378c01764eb6a002caa167",
+      "height": 720,
+      "audio": "aac",
+      "verified": "ffmpeg exit 0, ffprobe áudio/vídeo, duração comparada ao player, hash do arquivo"
+    },
+    {
+      "aula": 6,
+      "title": "Super aulão: Processo de 6 etapas para 100 anúncios em 1 dia",
+      "duration_seconds": 7359.199667,
+      "size": 1266293332,
+      "sha256": "38d7ec834a90495b7a84fb685f048a2b7b296fb82339f2d6ef48120bb6f480b3",
+      "height": 720,
+      "audio": "aac",
+      "verified": "ffmpeg exit 0, ffprobe áudio/vídeo, duração comparada ao player, hash do arquivo"
+    },
+    {
+      "aula": 7,
+      "title": "Essas 3 ALAVANCAS SECRETAS vão te dar uma vantagem praticamente injusta",
+      "duration_seconds": 6065.033,
+      "size": 1364622252,
+      "sha256": "74bd41f91db5b224c47195a50cd0a783a2a803a4126a91e098009f0ac1b09adf",
+      "height": 720,
+      "audio": "aac",
+      "verified": "ffmpeg exit 0, ffprobe áudio/vídeo, duração comparada ao player, hash do arquivo"
+    }
+  ],
+  "attached_pdfs": [
+    {
+      "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/anexos/Reunia_o--iniciada--a_s--2026_08_28--13_53--GMT-03_00-----Anotac_o_es--do--Gemini.pdf",
+      "bytes": 127043
+    },
+    {
+      "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-05/anexos/Aula--05-----Bo_nus-----Mecanismos_--provas--e--objec_o_es--_resumo_.pdf",
+      "bytes": 1073943
+    },
+    {
+      "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-02/anexos/Aula--02-----Como--criar--roteiros--poderosos--_resumo_.pdf",
+      "bytes": 905894
+    },
+    {
+      "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-03/anexos/Aula--03-----Como--criar--infinitos--anu_ncios--sem--precisar--de--criatividade--_resumo_.pdf",
+      "bytes": 648322
+    },
+    {
+      "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-04/anexos/Aula--04-----Outras--bibliotecas--pra--ter--resultado--mais--ra_pido--_resumo_.pdf",
+      "bytes": 578436
+    },
+    {
+      "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-01/anexos/Aula--01-----Como--usar--a--biblioteca--de--a_ngulos--_resumo_.pdf",
+      "bytes": 808690
+    },
+    {
+      "path": "SISTEMA/skills/conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos/acervo/curso-kiwify/aula-06/anexos/Aula--06-----Super--aula_o-----O--processo--de--6--etapas--para--100--anu_ncios--em--1--dia--_resumo_.pdf",
+      "bytes": 1188343
+    }
+  ],
+  "caption_cues": 6616,
+  "audio_human_review": false
+}

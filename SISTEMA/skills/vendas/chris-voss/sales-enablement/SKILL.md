@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-e0391119965598032d4d
+name: sales-enablement-vendas
 description: "Criar deck, one-pager, demo e matriz de objeções. Use em Vendas / Negociação."
 metadata:
   departamento: vendas
   especialista: chris-voss
   skill-id: VEN-NEG-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # sales-enablement
 
 ## Especialista e contexto

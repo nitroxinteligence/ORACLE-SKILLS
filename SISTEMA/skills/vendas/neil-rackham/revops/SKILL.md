@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-265781e787e3139832ff
+name: revops-vendas
 description: "Definir lifecycle, scoring, routing, pipeline e handoff. Use em Vendas / Fechamento."
 metadata:
   departamento: vendas
   especialista: neil-rackham
   skill-id: VEN-FEC-03
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # revops
 
 ## Especialista e contexto

@@ -1,0 +1,3629 @@
+---
+id: "dr-tratados-transcricoes-yt-y2bqsvmej80"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Y2BQSvMeJ80.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=Y2BQSvMeJ80"
+source_path: "brutos/davi/youtube_native/Y2BQSvMeJ80.json"
+captured_at: "2026-10-21T18:59:31-03:00"
+sha256: "6b3cb3fac2227e486a52d4a77f15f8b47d498e828e935168d6b068b249d14793"
+trust_status: "unreviewed"
+source_id: "yt:Y2BQSvMeJ80"
+source_date: "2022-10-07"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 8409
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# DAVI RIBAS: O segredo dos movimentos que constroem milhões em lucro - Papito Talks #061
+
+Fonte: [DAVI RIBAS: O segredo dos movimentos que constroem milhões em lucro - Papito Talks #061](https://www.youtube.com/watch?v=Y2BQSvMeJ80). Publicação: 2022-10-07. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Y2BQSvMeJ80.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/grande-ideal|Grande ideal]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/jornada-do-heroi|Jornada do herói]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.18** Boa noite estamos ao vivo com mais mais
+- **00:03.66** um cambori Play e mais um Camboriú Play
+- **00:05.52** sem o vídeo de introdução desde que deu
+- **00:09.36** Paulo computador a gente perdeu o vídeo
+- **00:10.92** ali a gente não refez o vídeo a gente
+- **00:13.56** tem que refazer o vídeo enfim vamos
+- **00:15.48** começar assim mesmo na lata seja muito
+- **00:18.12** bem vindo ao cambori eu sou o Pedro
+- **00:19.98** também conhecido como Papito e nós
+- **00:23.16** estamos ao vivo nesse momento através do
+- **00:24.96** YouTube no nosso canal oficial do câmbio
+- **00:27.60** Play e no Facebook através das páginas
+- **00:30.74** Click Camboriú News que são parceiros
+- **00:34.32** desse projeto e câmbio Play Então seja
+- **00:37.50** por onde você estiver nos assistindo eu
+- **00:40.14** peço desde já sua interação sua curtida
+- **00:42.12** seu comentário seu compartilhamento sua
+- **00:44.76** pergunta para o nosso convidado que a
+- **00:47.04** sua interação que faz a mágica do ao
+- **00:49.56** vivo né ao vivo ele é interessante
+- **00:52.08** justamente porque você pode interagir em
+- **00:55.14** tempo real com a gente e é por isso que
+- **00:57.18** a gente faz ao vivo enfim hoje eu tô
+- **00:59.46** aqui com uma pessoa
+- **01:00.66** que eu julgo ser inteligente e Acima da
+- **01:03.42** Média porque eu assisti os podcasts que
+- **01:05.34** ele participou e eu falei pô esse cara
+- **01:07.44** aqui é acima da média e hoje eu tenho a
+- **01:09.72** honra aí de trazer essa mesa de Podcast
+- **01:12.24** aqui Davi Ribas E aí como é que você tá
+- **01:15.18** tudo certo Tudo certo e nada combinado
+- **01:16.98** nada combinado e é para ser assim mesmo
+- **01:19.08** combinado tá né combinado
+- **01:21.26** a gente combinou esse podcast E aí Davi
+- **01:24.72** eu na verdade eu vou eu vou
+- **01:27.44** eu vou ser sincero em dizer que eu não
+- **01:30.60** sei muito sobre ti mas eu assisti um
+- **01:33.78** vídeo que foi o suficiente para me
+- **01:36.00** convencer arrancada inteligente cara que
+- **01:38.22** foi o vídeo do que tu gravou sobre
+- **01:40.20** movimento esse último que Tu publicou no
+- **01:41.94** YouTube Eu como eu como
+- **01:45.56** eu comecei consumindo foi o primeiro
+- **01:49.20** conteúdo que eu assisti foi aquele ali
+- **01:51.08** e eu falei pô esse cara aqui ele tem uma
+- **01:54.78** coisa diferente ele ele entende o game
+- **01:56.64** ele sabe como é que as coisas funcionam
+- **01:58.92** então
+- **02:01.52** sei lá você me perdi perdi no raciocínio
+- **02:05.52** Mas enfim
+- **02:06.38** esse foi o primeiro vídeo que é sobre
+- **02:09.18** como ganhar uma eleição e tudo fala
+- **02:10.98** muito sobre movimento né então como
+- **02:13.86** ganhar uma eleição então eu sou Davi
+- **02:16.56** Ribas mas especialista em criação de
+- **02:18.30** movimentos digitais do Brasil já foi
+- **02:20.16** marqueteira político eu já tive um
+- **02:21.60** bastidor de política sou copyrighter de
+- **02:23.76** Formação ou já tendo consultoria grandes
+- **02:25.62** empresários é isso sócio de alguns faça
+- **02:27.66** o lançamento são também um vendedor de
+- **02:29.64** curso online mas um vendedor diferente
+- **02:31.68** que acredita no Marketing com uma
+- **02:33.42** ciência humana e não como uma ciência
+- **02:35.40** exata eu acredito que o marketing é uma
+- **02:37.32** conquista também Consciente e a gente
+- **02:39.00** não tem que pensar em copizinha
+- **02:40.50** funilzinho nada de pensar nos padrões
+- **02:42.48** mas antropológicos e profundas do ser
+- **02:44.94** humano assim como eu explico naquele
+- **02:46.68** vídeo lá como ganhar eleição na verdade
+- **02:48.18** é uma quase uma carta né Ela é uma uma
+- **02:52.26** Manifesto ao Brasil mas ele é também uma
+- **02:55.28** um cartão de visitas esse nome foi mais
+- **02:58.02** para chamar a atenção do outra coisa
+- **02:59.40** porque eu falo muito mais sobre o ser
+- **03:01.50** humano do que sua política naquele vídeo
+- **03:02.88** inclusive que é para pegar o Hype aí né
+- **03:05.28** do segundo turno na verdade Tu publicou
+- **03:07.32** antes né Antes eu publiquei no dia do
+- **03:09.06** debate da Globo eu queria pegar aquele
+- **03:10.80** Hype ali que todo mundo tá pesquisando
+- **03:12.48** eleições eleições eleições e aparecer
+- **03:14.88** meu vídeo lá como ganhar a eleição esse
+- **03:17.22** negócio de movimento eu vi que mistura
+- **03:19.02** muito a questão do assunto do movimento
+- **03:21.48** e arquétipos porque quem cria o
+- **03:24.90** movimento ele quem quem lidera o
+- **03:26.94** movimento ele precisa ter um arquétipo
+- **03:28.56** né exatamente o líder de movimento
+- **03:30.18** precisa ter um posicionamento
+- **03:31.08** arquetípico justamente para conquistar
+- **03:32.94** pelo inconsciente audiência você pensa o
+- **03:35.40** seguinte ela tá ali mexendo no
+- **03:36.90** computador né eu dou esse exemplo sempre
+- **03:38.10** que ele é muito legal ela tá mexendo no
+- **03:39.78** computador e dentro do computador você
+- **03:41.10** tem o código fonte do computador o
+- **03:43.08** inconsciente coletivo do ser humano é
+- **03:44.64** como se fosse esse mesmo código fonte do
+- **03:46.50** computador padrões antropológicos
+- **03:48.62** inconsciente se você não controla mas
+- **03:50.82** que estão aí se eu faço um marketing
+- **03:53.18** baseado no teu neocortax no teu racional
+- **03:55.98** na tua parte racional o que eu tô
+- **03:57.84** fazendo eu tô deixando para o teu
+- **03:59.46** julgamento agora se eu te conquisto
+- **04:01.38** conquisto o teu top of mind pelo
+- **04:03.60** inconsciente eu tô mexendo com aquilo
+- **04:05.88** que existe de mais profundo não só do
+- **04:08.52** inconsciente coletivo Mas também de
+- **04:09.84** padrões antropológicos como identidade
+- **04:11.66** pertencimento medo da morte fearsing out
+- **04:15.00** né que eles tinham medo de ficar de fora
+- **04:16.38** então tudo isso e eu acredito em fazer
+- **04:19.02** marketing assim marketing a partir de
+- **04:21.42** criar causas vender causas vender
+- **04:24.00** movimentos e não produtos
+- **04:25.76** no caso da eleição especificamente esse
+- **04:29.70** game ele existe né
+- **04:32.72** tu precisa entender como o jogo funciona
+- **04:36.14** de repente tu sabe Conhece essas regras
+- **04:39.66** do movimento Como faz ganhar uma eleição
+- **04:42.98** provavelmente os candidatos os
+- **04:45.42** marqueteiros eles devem usar esse tipo
+- **04:47.82** de estratégia ou na verdade isso é uma
+- **04:50.94** coisa é um conceito novo ou
+- **04:54.30** antropológico como tu disse não ele é um
+- **04:56.70** conceito antropológico o que eu fiz tá e
+- **04:59.10** hoje tô sendo reconhecido por isso foi
+- **05:00.78** organizar isso em uma metodologia
+- **05:02.52** replicável e aplicável antes sempre
+- **05:05.28** assistindo esses padrões eu não tô eu
+- **05:06.66** não criei os padrões que existem no ser
+- **05:08.10** humano o que eu fiz foi organizar esses
+- **05:10.14** padrões de uma maneira replicavel e
+- **05:11.70** aplicada para qualquer negócio para
+- **05:13.50** qualquer projeto é interessante porque
+- **05:15.48** se você ver né
+- **05:17.36** as eleições você perceber as grandes
+- **05:20.64** marcas você perceber as revoluções que
+- **05:22.98** aconteceram ao longo da história você
+- **05:24.66** percebe também que esse padrão ele
+- **05:26.04** sempre existiu ali mas ele não havia
+- **05:28.08** sido mapeado de uma maneira replicável o
+- **05:30.66** que que eu fiz eu estudei todos os
+- **05:31.98** padrões e entendi que no meio de tudo
+- **05:34.50** isso existia sempre um padrão de quatro
+- **05:37.08** pilares essenciais que estão em todo o
+- **05:39.00** movimento do mundo quais são um grande
+- **05:40.44** ideal um líder corajoso um inimigo
+- **05:42.90** ameaçador e uma comunidade identificada
+- **05:44.64** quando você tem essas quatro coisas você
+- **05:46.68** ganha uma eleição você faz um lançamento
+- **05:48.48** de milhões de reais e você consegue
+- **05:50.46** levar uma marca ao topo a referência
+- **05:52.56** máxima de mercado Afinal você mexe com
+- **05:55.20** aquilo que existe de mais profundo no
+- **05:56.76** ser humano que é identidade perte medo
+- **05:59.34** da morte vontade de ser conquistada por
+- **06:01.50** um líder as pessoas anseiam por ser
+- **06:03.84** lideradas esses quatro pilares aí
+- **06:06.08** trazendo para nossa realidade atual Lula
+- **06:08.82** e bolsonaro eles possuem essas quatro
+- **06:10.44** esses quatro pilares sabe o que eles são
+- **06:12.42** tão polarizada justamente porque os dois
+- **06:14.82** gabaritos pensa comigo em 2018 Por que
+- **06:18.06** que o bolsonaro venceu o Haddad Porque
+- **06:20.22** pensa do lado da direita você tinha um
+- **06:22.08** grande ideal o Brasil acima de tudo Deus
+- **06:23.76** acima de tudo você tinha um líder
+- **06:24.90** corajoso aquele cara que era meio
+- **06:26.16** Rebelde que era meio Ah cala a boca todo
+- **06:27.90** mundo e se tornou Líder você tinha um
+- **06:30.42** inimigo ameaçador comunismo a Venezuela
+- **06:32.04** nossa bandeira jamais será vermelha e
+- **06:33.96** você tinha uma comunidade identificada a
+- **06:36.24** bandeira do Brasil camisa da CBF né
+- **06:38.96** bolsomito você tinha todos esses padrões
+- **06:40.98** ali já na esquerda não na esquerda o
+- **06:44.10** Haddad é um substituto do líder corajoso
+- **06:46.62** que tava preso o grande dela estava meio
+- **06:49.02** confuso onde queria uma coisa os outros
+- **06:50.34** queriam uma outra e ninguém tinha um
+- **06:51.60** ideal Unificado ali a comunidade não se
+- **06:53.88** identificava muito bem como não tinha um
+- **06:55.44** líder para unir ficava uma coisa meio
+- **06:57.24** mais ou menos meio lá meio cara ninguém
+- **06:58.62** muito para lugar nenhum só sobrou o
+- **07:00.60** inimigo ameaçador que era o fascismo
+- **07:02.40** bolsonaro então assim O Grande Lance é
+- **07:05.28** hoje a eleição tá tão polarizada gerando
+- **07:07.80** treta tão forte porque ambos têm um
+- **07:10.14** grande ideal um líder corajoso um
+- **07:12.00** inimigo ameaçador e uma comunidade
+- **07:13.20** identificada E aí tem que ver quem vem
+- **07:15.30** semana narrativa eleição não é uma
+- **07:17.76** guerra de projetos é uma guerra de
+- **07:19.26** narrativas Qual a do Lula os quatro
+- **07:22.20** pilares tu falou dos quatro do bolsonaro
+- **07:23.58** qual que seria os quatro do Lula por
+- **07:25.44** exemplo o Lula o Brasil da Esperança o
+- **07:27.96** Brasil da esperança é o grande ideal ele
+- **07:30.00** decorajoso o Lula arquétipo do
+- **07:31.38** governante ahn e se você olhar o inimigo
+- **07:34.32** ameaçador o bolsonaro o fascismo
+- **07:36.56** negacionismo e a comunidade identificada
+- **07:39.44** os brasileiros esperançosos os
+- **07:42.78** brasileiros do Amor o povo do amor como
+- **07:45.72** ele chama então ele também tem esse
+- **07:47.94** lance de ter uma comunidade indicada ter
+- **07:50.16** um ideal claro que a causa seguida
+- **07:52.74** tem um inimigo muito poderoso que deve
+- **07:54.96** ser combatido e ter esse posicionamento
+- **07:56.94** desse Líder que arrasta essas Multidões
+- **07:58.92** a partir de uma causa em 2018 o Haddad
+- **08:02.34** ele não gabaritou isso porque nessa
+- **08:05.58** ocasião aí o marqueteiro deles foi preso
+- **08:08.94** né antes das eleições não só por isso
+- **08:11.46** mas porque já existia uma conexão
+- **08:13.32** inconsciente com o líder o movimento com
+- **08:15.24** ele é criado ele sofre Perpétuo Esse é o
+- **08:17.70** problema a partir do momento que eu crio
+- **08:19.38** uma causa
+- **08:20.48** uma causa forte é muito difícil reverter
+- **08:23.82** essa causa forte na cabeça do cliente
+- **08:25.26** tem que trabalhar bastante então você
+- **08:27.60** reverter uma criança criada Então não
+- **08:30.18** teve tempo suficiente todo mundo tava
+- **08:32.46** achando que ia ser o Lula e do nada Lula
+- **08:34.56** preso marqueteiro bom toda aquela
+- **08:36.42** rasteira que o PT tomou ou seja não dava
+- **08:40.20** eles tiveram que fazer uma coisa meio
+- **08:41.88** improvisada no meio do caminho o Haddad
+- **08:44.10** não tinha um carinho bem construído ele
+- **08:45.96** é um cara mais técnico mais professor
+- **08:47.70** que fala assim ele não tem aquela coisa
+- **08:50.58** inflamada companheiro que fala México
+- **08:53.82** até emoção então assim não teve graça já
+- **08:57.00** o bolsonaro ou não
+- **09:00.74** mas fala que o povo que eu vi né come
+- **09:03.84** pão com leite condensado em cima de uma
+- **09:05.64** mesa suja usa Aquela camisa do Brasil
+- **09:07.62** amassada aquele reloginho da Cássio ou
+- **09:09.78** seja se conecta com o povão e as pessoas
+- **09:12.30** acham que isso não é intencional mas na
+- **09:14.94** verdade é o arquétipo do bolsonaro nada
+- **09:17.70** mais é do que o Homem Comum o órfão o
+- **09:20.76** cara comum que socializa que a solidário
+- **09:23.04** ao mesmo tempo que ele vem com a energia
+- **09:24.96** do Rebelde que essa energia de acabar
+- **09:27.06** com tudo isso esquenta aê ô quebrar tudo
+- **09:29.94** aí [ __ ] [ __ ] acabar com a mamata né
+- **09:31.98** isso Engage o povo Porque o povo gosta
+- **09:34.56** de rebeldia o povo gosta de ver um homem
+- **09:37.62** comum uma pessoa normal que ele se
+- **09:39.60** conecta
+- **09:40.68** mas que ao mesmo tempo é meio falo que o
+- **09:43.08** povo gostaria de falar nem teu povo Ele
+- **09:45.42** gostaria de dizer bandido bom é bandido
+- **09:47.52** morto tá ok o povo gostaria de dizer e
+- **09:50.46** daí é só uma gripezinha aí tá ok o povo
+- **09:52.92** gostaria de dar essas né só que reprime
+- **09:56.48** então o que que o bolsonaro faz muito
+- **09:58.74** bem que que o marketing do bolsonaro fez
+- **10:00.48** muito bem tocar na sombra
+- **10:03.30** tocar naquilo que as pessoas reprimem
+- **10:05.46** dentro delas e aí quando apareceu alguém
+- **10:08.04** falando que eles queriam ouvir Pronto ah
+- **10:10.02** nossa aquele idolatria já o Lula vem com
+- **10:12.30** uma estratégia diferente ele vem com uma
+- **10:14.22** estratégia de ser o governante de seu
+- **10:16.50** bom moço ou que já fez dá certo porque
+- **10:19.32** nunca na história desse país Ele já vem
+- **10:22.14** com essa posição mas intelectual que
+- **10:25.02** enquanto o bolsonaro quer pegar o povão
+- **10:26.90** ignorante o Lula quer pegar classe média
+- **10:30.06** burguesa os banqueiros ele precisa
+- **10:33.36** conciliar com essa galera para conseguir
+- **10:34.80** governar
+- **10:36.14** então ele precisa ter essa comunicação
+- **10:38.22** um pouco mais
+- **10:40.76** intelectual o que impressiona o povão
+- **10:43.44** mas ao mesmo tempo conecta com a galera
+- **10:45.78** de cima ao mesmo tempo que o bolsonaro
+- **10:47.28** tem essa dificuldade a galera de cima
+- **10:49.26** vota no bolsonaro por ódio a esquerda
+- **10:51.48** mas não porque acha ele muito
+- **10:53.22** inteligente é muito difícil você
+- **10:54.90** conversar com alguém um pouco mais curto
+- **10:57.12** que goste do bolsonaro antes o cara vota
+- **10:59.64** no bolsonaro para não votar no PT mas
+- **11:01.32** gostar do bolsonaro ele acha meio
+- **11:02.94** difícil conecta muito com ele o Lula já
+- **11:05.40** traz essa posturinha mais coisa aquela
+- **11:08.22** imagemzinha bonitinha segurando aqui né
+- **11:10.32** aquela imagem dele segurando a
+- **11:11.70** gravatinha tudo isso é para passar uma
+- **11:13.80** imagem mais leve uma imagem ordenada
+- **11:16.20** percebe um detalhe interessante e até no
+- **11:19.08** corte e até vou pedir para o editor
+- **11:20.52** colocar depois disso percebe que o
+- **11:22.14** bolsonaro ele sempre usa roupas sem
+- **11:25.62** caimento é sempre um terno muito mais
+- **11:27.72** largo que ele é sempre a camisa meio
+- **11:29.94** amassada gravar também torta é de
+- **11:32.34** propósito e se conectar com para se
+- **11:35.82** conectar com um povão que não compra
+- **11:37.50** Terra no cara vai ali na loja de noiva e
+- **11:39.90** compra um terno qualquer porque não tem
+- **11:41.16** muito dinheiro já alugou não o caimento
+- **11:43.98** é sempre perfeito a gravatinha vermelho
+- **11:46.08** cabelinho sempre para trás é uma imagem
+- **11:48.30** muito mais bem construída muito mais
+- **11:50.76** intencional entendeu enquanto ela do
+- **11:52.98** bolsonaro também é intencional é isso
+- **11:54.12** que você não entendem é intencionalidade
+- **11:55.32** no desleixo sacou tu acha que é tudo
+- **11:58.68** proposital tudo pensado o Brasil é meu
+- **12:02.04** partido
+- **12:03.20** tudo tudo que ele fez foi planejado nada
+- **12:06.90** é autêntico então ou tem um pouco de
+- **12:08.76** autenticidade na vida nada autêntico
+- **12:11.94** você traz da autenticidade e transforma
+- **12:14.88** em intencional não quer dizer que por
+- **12:16.80** cento intencional não seja autêntico só
+- **12:19.32** que é um autêntico arquiteiro é feito
+- **12:21.00** para vender e ponto final tá você não ia
+- **12:23.46** fazer sem intencionalidade uma coisa que
+- **12:26.10** vai te fazer presidente de um país
+- **12:28.80** o Lula a gente percebe que o dele é o
+- **12:32.16** dele é muito ele atua bastante dá para
+- **12:34.62** perceber que ele inflama o discurso ele
+- **12:37.80** fala porque ele é bom o bolsonaro ele já
+- **12:41.94** ele é ruim de oratória mas ele poderia
+- **12:43.86** ficar bom você acha que eles não
+- **12:46.38** arrumariam em 5 minutos um treinador de
+- **12:48.30** oratório Melhor do Brasil para treinar
+- **12:49.76** cara que arrumaria Eles estão no governo
+- **12:52.92** eles têm poder para isso
+- **12:54.78** sim mas é para gerar um contraponto já
+- **12:58.62** que o Lula tem aquilo oratória genial
+- **13:01.04** aquela inflamação no discurso aquela
+- **13:04.20** coisa que vem e vai ele é muito bom com
+- **13:06.30** as palavras ele é um cara muito
+- **13:07.44** inteligente essa história do Lula
+- **13:09.42** analfabeto ignorante já caiu por terra
+- **13:11.28** faz tempo o cara sabe o que tá fazendo
+- **13:13.34** se o bolsonaro tenta bater com ele ele
+- **13:16.02** não consegue tu vai vendo debate agora
+- **13:17.70** vai ser muito engraçado ver luta e
+- **13:19.98** bolsonaro debatendo não dá nem para
+- **13:21.90** pedir direito de resposta né porque vai
+- **13:23.64** ser entre os dois mesmo não e assim o
+- **13:25.56** próprio Lula é difícil você responder o
+- **13:28.14** Lula argumentar contra o Lula ele é um
+- **13:29.82** argumentador genial ele é muito bom de
+- **13:32.64** retórica de maiêutica né Ele é muito bom
+- **13:35.46** de fazer a pergunta certa no momento
+- **13:37.14** certo de trocar o bolsonaro
+- **13:39.30** só que o bolsonaro não dê propósito
+- **13:41.58** também porque já que não posso percebe
+- **13:44.52** já que não posso competir gera um
+- **13:47.70** contraponto e me faço de autêntico
+- **13:51.36** o Lula será que ele Estudou tudo isso
+- **13:53.58** também
+- **13:55.10** aquilo ali Acho que ele como ele passou
+- **13:57.90** por muitos muitas eleições Acho que ele
+- **14:00.30** foi ele mesmo foi foi se aperfeiçoando
+- **14:03.30** de passar do tempo né Não mas é estudado
+- **14:05.52** também tem um vídeo engraçado que é do
+- **14:07.26** marqueteiro do Lula dizendo assim para
+- **14:08.46** ele cara olha amansa um pouco mais a voz
+- **14:11.06** deixa a voz um pouco mais tranquila o
+- **14:13.74** povo não quer tanta raiva assim ele já
+- **14:16.08** foi o bolsonaro né no passado ele era o
+- **14:18.30** Rebelde né ele já foi o Rebelde Só que
+- **14:20.94** ele entendeu que pra governar ele ia
+- **14:22.98** precisar conectar com quem com o PMDB
+- **14:25.14** com PSDB com a classe média com os
+- **14:27.06** banqueiros
+- **14:28.20** então ele não podia
+- **14:29.46** [Música]
+- **14:32.64** ele precisava fazer a média Então existe
+- **14:35.70** esse vídeo até ó cara Mansa voz vai mais
+- **14:38.52** de boa e ele entendendo que pera aí se
+- **14:41.64** eu quero conectar com essa galera para
+- **14:42.84** conseguir governar eu preciso
+- **14:44.88** né mudar um pouco a minha personalidade
+- **14:47.48** transicionar que as minhas energias
+- **14:49.56** arquetípicas né precisa usar mais o
+- **14:52.02** curadouros a mais o visionário e não
+- **14:53.64** tanto Guerreiro preciso ser mais leve
+- **14:55.98** porque é uma comunicação mais leve é
+- **14:58.14** mais amorosa você vê que agora por
+- **15:00.18** exemplo tirar uma cor vermelha da imagem
+- **15:01.80** do Lula tudo azul é um azul é um terno é
+- **15:05.16** um blazer azul com uma camisa branca um
+- **15:07.02** sorriso meio pai porque porque ele quer
+- **15:09.60** para passar uma imagem acolhedora
+- **15:11.64** enquanto o bolsonaro quer rejeitar essa
+- **15:14.46** imagem acolhedora porque quer aparecer o
+- **15:16.98** antagonista O perigoso que vem para
+- **15:18.96** quebrar tudo porque porque conecta com o
+- **15:21.72** cliente ideal de cada um deles nada
+- **15:23.10** disso é por acaso tudo é perfeitamente
+- **15:26.10** intencional se você na tua empresa já
+- **15:30.06** faz ter um marketing intencional você
+- **15:31.74** imagina o cara que vai ser eleito para
+- **15:33.60** presidente do Brasil tem um time de
+- **15:35.64** marqueteiros extremamente competente
+- **15:37.32** você que tá aí do outro lado você tem
+- **15:39.30** que entender uma coisa se você se diz
+- **15:41.16** jurista ou bolsonaro está o está o
+- **15:44.46** sufixo está já te coloca como Refém de
+- **15:47.10** uma narrativa porque é uma guerra de
+- **15:49.38** narrativas e não uma guerra de propostas
+- **15:51.12** vence a melhor história exatamente né tu
+- **15:54.48** por exemplo que já caiu a escamas dos
+- **15:55.98** teus olhos conseguem enxergar os
+- **15:56.94** arquétipos esse discurso deles eles
+- **16:00.00** pegam o cidadão médio né O que não
+- **16:02.28** entende desse assunto nós tu que é
+- **16:07.20** especialista entende e eu eu tenho uma
+- **16:10.20** noção Apesar de eu não ser um estudioso
+- **16:12.06** do negócio eu tenho uma noção então eu
+- **16:14.82** sei que que ali é por atuação e tal
+- **16:18.86** é por
+- **16:20.72** não sei se a atuação é a palavra certa
+- **16:22.74** mas acho que acho que cabe né
+- **16:25.94** não é atuação porque ele tá fazendo
+- **16:27.90** aquilo ali de verdade nada ele é mentira
+- **16:30.12** mas é é com o objetivo tem que ser mesmo
+- **16:33.54** marketing tem que ser intencional mas eu
+- **16:36.12** tenho uma opinião interessante eu
+- **16:37.56** acredito que o marketing político Tinha
+- **16:39.36** que acabar
+- **16:40.62** e como é que faz a eleição sem marketing
+- **16:42.96** vai lá ler a [ __ ] do projeto e tira tua
+- **16:45.30** consequência não tem que ter Instagram
+- **16:47.34** de político não tem que ter marketing
+- **16:50.28** videozinho no YouTube divulgaçãozinha o
+- **16:52.98** povo todo para decidir se eu volto tem
+- **16:55.26** que ir lá e ler o plano de governo
+- **16:58.10** seria o ideal né que tu Vote em
+- **17:00.60** propostas e não e não e não não quem faz
+- **17:03.54** o vídeo não na narrativa a narrativa
+- **17:05.76** hoje ela ela acaba corrompendo né porque
+- **17:09.12** porque na verdade aquilo ali o cara pode
+- **17:11.28** estar tá mentindo para ti exato para mim
+- **17:16.08** marketing serve para outra coisa
+- **17:17.04** entendeu
+- **17:19.34** marketing serve para vender marca para
+- **17:21.36** vender produto agora política político
+- **17:23.58** tem que ser gestor cara sim por isso tem
+- **17:26.34** que ser cobrado como se ou como gestor
+- **17:28.38** para mim política Inclusive tem que
+- **17:30.30** ganhar um salário de professores hoje em
+- **17:31.44** dia salário mínimo Sério mesmo eu tenho
+- **17:33.96** um projeto se eu fosse Presidente tá
+- **17:35.48** político ganharia salário mínimo moraria
+- **17:38.94** em flatzinho iria de bicicleta para o
+- **17:41.40** planalto
+- **17:42.30** ser político tem que ser uma coisa de
+- **17:44.34** vocação não pode ter dinheiro envolvido
+- **17:46.76** você vai ser política a profissão mais
+- **17:49.38** [ __ ] igual com os professores Hoje os
+- **17:51.18** professores sofrem dentro das escolas
+- **17:52.86** mas fazem por vocação Porque ninguém
+- **17:54.48** gosta mesmo que aquela porta não ganha
+- **17:56.04** dinheiro você tem uma vida chata
+- **17:58.02** cansativa bebendo café fumando cigarro
+- **18:01.20** cansado tem que dar aula em 350 escolas
+- **18:04.56** para tirar um 3 mil por mês então assim
+- **18:07.26** as pessoas são professores por amor por
+- **18:10.08** vocação
+- **18:11.24** se político fosse assim e professor
+- **18:13.80** fosse o contrário mudava Mas você acha
+- **18:15.66** que eles querem fazer isso é nós que
+- **18:17.04** eles não querem é projeto o povo ser
+- **18:19.56** ignorante é projeto tem muita religião e
+- **18:22.62** pouco espiritualidade é projeto ter
+- **18:25.38** muita doutrina muita regrinha muito
+- **18:26.94** Marketing e pouco conteúdo pouco
+- **18:28.92** educação pouca Cultura
+- **18:32.04** porque um povo mais ignorante cai na
+- **18:34.92** narrativa fácil
+- **18:36.56** falou que o gestor ali o político ele
+- **18:40.20** precisa ser céu se eu gestor
+- **18:43.58** acho que o arquétipo do CEO ganha a
+- **18:46.86** eleição se aparecesse por exemplo uma
+- **18:49.14** terceira via aqui que precisaria essa
+- **18:52.02** terceira via precisaria ter que tipo de
+- **18:53.70** arquétipo que tipo de o Rebelde para
+- **18:56.82** vencer você só vence o status ficou com
+- **18:58.98** Rebelde é interessante porque o Ciro
+- **19:01.68** veio tentando ser o cara das propostas
+- **19:03.78** né
+- **19:04.52** toda aquela preparação com tudo que ele
+- **19:07.62** fala aqui do número de brasileiros
+- **19:09.68** aqueles números dele ele conseguiu
+- **19:11.76** alguma coisa ficou abaixo da tablet cara
+- **19:13.46** porque porque o Ciro tem de preparação
+- **19:16.38** ele tem de pouca inteligência emocional
+- **19:19.68** entendeu então o Amoedo o Amoedo nunca
+- **19:22.20** passou dos quinto lugar por que aquela
+- **19:24.96** coisa gesto ele não sei o que Faria Lima
+- **19:27.62** não vai brother não vai ser não foi
+- **19:30.66** Felipe Ávila outro do novo lá que também
+- **19:33.00** ninguém liga que é o arquétipo do gestor
+- **19:35.34** provavelmente né mas é porque Enquanto
+- **19:37.86** existir marketing político
+- **19:40.38** o cara que é bom gestor não vai nela
+- **19:42.30** eleição
+- **19:43.10** tem que acabar com o marketing político
+- **19:45.42** política tem que ser decidido na base da
+- **19:48.06** proposta tem que todo mundo lê proposta
+- **19:50.04** então na tua opinião não tinha que
+- **19:52.74** existir movimento
+- **19:53.72** mas não para política sim exatamente
+- **19:56.76** para a política para eleição que a gente
+- **19:58.56** tá falando aqui não deveria ter
+- **20:00.12** movimento é decidida em números igual
+- **20:02.82** decisão de empresa tá eu sento lá com o
+- **20:05.34** Luiz que cuida do tráfego da parte né
+- **20:08.16** operacional da coisa fala com ele o Luiz
+- **20:10.50** vamos deixar esse anúncio ou não ele vai
+- **20:12.78** dizer baseado no quê em números
+- **20:15.44** o Davi esse aqui performou esse aqui
+- **20:18.48** vamos porque tá vendendo para caramba
+- **20:19.62** esse aqui não vamos trocar tem que ser
+- **20:22.32** assim
+- **20:23.00** decisões
+- **20:25.82** Enquanto Tiver decisão emocional na
+- **20:28.62** política o Brasil é saco está
+- **20:30.36** acompanhando as eleições estaduais aqui
+- **20:32.46** porque tu não é tu mora em Floripa mas
+- **20:35.28** tu não é daqui né eu sou carioca
+- **20:36.48** acompanhei lá e tô acompanhando aqui
+- **20:37.92** também que eu não sei muito bem quem é
+- **20:39.12** candidato aqui eu tô acompanhando o Rio
+- **20:40.92** São Paulo né que é onde onde o
+- **20:44.10** burburinho acontece né no rio o freixo
+- **20:45.78** perdeu lá o outro cara ganhou no
+- **20:47.04** primeiro turno e São Paulo vai ser
+- **20:48.54** guerra danada né do Fernando do Haddad
+- **20:51.30** contra aquele cara que parece Ele parece
+- **20:54.36** um Chokito Ele parece um Chokito eu não
+- **20:57.36** sei quando a cara dele Cara não sei nada
+- **20:59.28** contra a pessoa e tal não sei mas o cara
+- **21:01.68** parece um Chokito Teve muita espinha na
+- **21:03.42** adolescência
+- **21:04.58** devia ser um cara estressado
+- **21:06.72** em relação aos arquétipos ali Qual tua
+- **21:10.44** opinião essa discussão que a gente teve
+- **21:12.84** de Lula e bolsonaro para São Paulo o
+- **21:15.42** Tarcísio e o e o Haddad Eu acho que o
+- **21:19.80** Tarcísio ele leva pelo Hype do bolsonaro
+- **21:22.52** por e-mail na cola e o Haddad leva pela
+- **21:26.58** intelectualidade né o Paulinho ele acha
+- **21:28.86** que ele é meio intelectualzinho meu é o
+- **21:31.26** paulista se acha muito curto né então
+- **21:33.60** assim se vai com aquela coisa curta
+- **21:36.24** Talvez ele ganha
+- **21:37.46** o Tarcísio eu não achei muito cara tipo
+- **21:40.14** não ele é mais essa altura do campeonato
+- **21:42.84** tu acha que dá para reverter voto
+- **21:44.64** falando aí do segundo turno brasileiro
+- **21:46.38** mesmo o Lula versus bolsonaro tá achando
+- **21:48.36** o Lula consegue roubar a volta do
+- **21:49.92** bolsonaro e vice-versa
+- **21:51.56** em relação digo né mano amanhã o cara
+- **21:57.36** pode lançar uma narrativo lançou a
+- **21:59.10** primeira deu a primeira atacada aquela
+- **22:00.66** história de Lula é cristão se juntou com
+- **22:02.28** os padres não sei o que deu a dele Cadê
+- **22:04.56** o bolsonaro da dona dele tá na hora
+- **22:06.66** aí a narrativa do ataque disse que o
+- **22:10.20** bolsonaro visitou a loja maçônica lá e
+- **22:13.74** aí o outro vai dizer que o Lula é
+- **22:15.66** satanista como foi antes né começou tudo
+- **22:17.94** começou com bolsonaro o Lula é satanista
+- **22:19.68** Olha aí o satanista apoiando o Lula aí
+- **22:21.30** beleza se defendeu Lula é cristão não
+- **22:24.42** sei quem Em Nome de Deus ali com os
+- **22:25.86** padres agora bolsonaro não sei o quê tem
+- **22:27.66** que se defender e vai ganhar melhor
+- **22:29.70** narrativa cara não tem jeito se o
+- **22:32.28** bolsonaro ele mudar o discurso dele
+- **22:33.72** mudar a postura e vice-versa o Lula
+- **22:35.82** mudar e mudando e modelando pode ter um
+- **22:39.54** resultado diferente no dia 30 porque a
+- **22:43.14** maioria dos votos são de indecisos que
+- **22:45.84** define a eleição é que é indeciso como é
+- **22:47.28** que é
+- **22:51.90** não é quem é fã não é quem é indeciso né
+- **22:54.00** e o indeciso cara melhor narrativa
+- **22:56.52** convence entendeu Então se alguém vier
+- **22:58.80** com história melhor Eu Me mudo eu não
+- **23:00.12** sei o que que é ideologia não sei que
+- **23:01.38** [ __ ] nenhuma não li um plano de governo
+- **23:02.52** eu vou com quem mais eu vou com a cara
+- **23:03.68** será mais bonitinho né Tem um monte de
+- **23:06.24** tia que volta assim
+- **23:07.94** as pessoas elas são manipuladas o tempo
+- **23:12.24** inteiro
+- **23:15.12** fácil
+- **23:18.06** o ser humano é manipulado
+- **23:21.42** a gente é manipulado a gente gosta de
+- **23:23.76** historinha e é isso aí o ser humano ele
+- **23:26.46** Existe dois tipos de pessoas no mundo
+- **23:28.02** cara os líderes e os liderados isso não
+- **23:31.80** é líder ser liderado para alguém e esses
+- **23:34.50** liderados só estão esperando quem mexe
+- **23:35.94** mais com as emoções dele
+- **23:37.74** a gente é facilmente manipulado porque a
+- **23:40.26** mente humana ela é um computador
+- **23:41.46** programável se for agora ali no teu
+- **23:44.22** computador e você mudar algum sistema lá
+- **23:45.90** no cmd você consegue mudar o código
+- **23:47.34** desse computador e ele vai tomar
+- **23:48.90** decisões diferentes baseadas nesse
+- **23:50.70** código é a mesma coisa que a mente
+- **23:51.96** humana ela é programável tudo a
+- **23:54.84** hipnótico tudo muda o processo os
+- **23:57.30** processos neurais que você faz então se
+- **23:59.82** eu trago uma narrativa
+- **24:01.22** que mudasses neurais pronto é um exemplo
+- **24:04.92** legal tá teve um cara na Inglaterra que
+- **24:08.04** ele foi top um do TripAdvisor sem ter um
+- **24:10.56** restaurante você fala deve Como assim
+- **24:12.66** ele criou um restaurante fictício com
+- **24:15.24** fotos fictícias colocou lá no
+- **24:17.88** TripAdvisor e começou a receber
+- **24:20.54** ligações e toda a ligação que ele recebi
+- **24:23.88** ele dizia que o restaurante tava lotado
+- **24:25.92** que não tinha mais lugar para ninguém
+- **24:27.60** Isso começou a Gerar demanda reprimida
+- **24:30.24** do lado de fora de pessoas tipo deve ser
+- **24:32.76** muito bom né Deve ser bom né Deve ser
+- **24:34.44** bom né começou adotar
+- **24:37.44** que aconteceu muito energético que
+- **24:40.44** aconteceu
+- **24:41.24** foi que
+- **24:43.38** tanto a demanda reprimida foi forte que
+- **24:46.26** as pessoas começaram a avaliar
+- **24:47.94** positivamente o restaurante
+- **24:50.36** Olha isso e subiu para o top 1 do tipo
+- **24:54.06** daquela cidade só que um dia ele abriu o
+- **24:56.70** restaurante serviu um ovo frito bem mais
+- **25:00.00** ou menos um suco de laranja de fundo de
+- **25:02.16** quintal e a galera gostou dizendo que
+- **25:05.04** foi o melhor eu vou Frito que já comeram
+- **25:06.66** na vida
+- **25:09.68** que a narrativa influencia até nos teus
+- **25:12.78** sentidos no Tato na visão no paladar na
+- **25:16.20** audição no sentimento
+- **25:18.62** eu costumo dizer principalmente
+- **25:21.98** ainda voltando para as eleições
+- **25:24.92** quando eu vejo que existe um movimento
+- **25:27.96** que as pessoas elas estão tendo um
+- **25:30.54** comportamento semelhante com as mesmas
+- **25:32.76** narrativas ou fazendo consumindo pode
+- **25:36.54** ser consumindo o mesmo conteúdo enfim e
+- **25:40.02** eu percebo Eu uso esse termo mas não tem
+- **25:43.02** nada mas eu digo que as pessoas elas
+- **25:45.36** estão enfeitiçadas
+- **25:48.78** que tem de Místico
+- **25:50.96** comunicação nada
+- **25:55.26** mais é eu emito uma frequência que chega
+- **25:57.84** em você e você conecta essa frequência
+- **26:00.00** comigo a energia é atômico é vibracional
+- **26:04.10** o som nada mais é do que uma vibração
+- **26:06.24** sim
+- **26:08.04** então a comunicação ela é manipulação
+- **26:10.38** energética é mexer com energia do teu
+- **26:12.30** corpo é mexer com teu fluxo sanguíneo
+- **26:14.76** abaixo um pouco mais a voz
+- **26:18.56** isso mexe com toda o fluxo energético do
+- **26:21.72** seu corpo então comunicação imagem tudo
+- **26:24.78** isso é manipulação energética e um
+- **26:27.18** feitiço encantamento nada mais é do que
+- **26:29.94** condução de atenção é como mágica mais
+- **26:32.46** que o que condução de atenção é olha
+- **26:34.02** aqui mas na verdade era para você olhar
+- **26:35.40** aqui a moeda aparecendo no seu bolso
+- **26:38.22** é condução de atenção marketing
+- **26:44.30** tá acontecendo tal coisa me parece que
+- **26:47.10** essas pessoas elas são enfeitiçadas elas
+- **26:48.78** estão Encantadas
+- **26:50.30** porque porque elas sei lá elas caíram às
+- **26:55.20** vezes no papo elas foram manipuladas
+- **26:58.08** Então elas foram enfeitiçadas
+- **27:00.38** E é isso que eu essa definição que eu
+- **27:04.14** tenho exatamente que as pessoas elas
+- **27:05.70** estão acabam sendo enfeitiçadas
+- **27:08.24** a tomar certas decisões por exemplo tem
+- **27:11.70** um livro do gay Kawasaki que chama
+- **27:13.32** encantamento em que ele mostra como isso
+- **27:16.08** acontece nas pessoas que no momento em
+- **27:18.12** que eu trago um forte Impacto emocional
+- **27:19.80** e te emociono mesmo seu sistema límbico
+- **27:23.22** mexe com as tuas coisas mais profundas
+- **27:24.90** ou mesmo também inconsciente eu caso
+- **27:27.84** essa retenção de atenção
+- **27:30.48** e o Cérebro humano funciona assim tudo
+- **27:32.82** você coloca foco expande
+- **27:35.16** então se eu te faço colocar foco naquela
+- **27:37.44** emoção aquela emoção expande a gente
+- **27:38.76** toma é um encantamento é como se fosse a
+- **27:41.28** maldição Império do Harry Potter né eu
+- **27:43.38** tomo o controle de você então como é que
+- **27:45.90** eu digo que é o jogo do marketing no
+- **27:47.46** geral é a atenção
+- **27:48.74** reação reset eu preciso chamar a tua
+- **27:52.38** atenção
+- **27:53.94** prender você através de uma história
+- **27:55.50** emocional por tempo suficiente para te
+- **27:57.78** fazer reagir para te mandar para te
+- **28:00.30** comandar uma reação
+- **28:02.10** e depois eu preciso resetar essa atenção
+- **28:04.02** para que eu mude de assunto abra outro
+- **28:06.12** loop e você continue ali retenção é
+- **28:09.12** dinheiro internet é arte de transformar
+- **28:12.30** minutos em segundos minutos
+- **28:14.96** senhoras horas em semanas e quanto mais
+- **28:17.76** eu tento atenção mais eu tenho o teu
+- **28:19.26** dinheiro também é verdade retenção é
+- **28:22.38** dinheiro
+- **28:23.30** falando de internet
+- **28:26.12** e
+- **28:29.24** me perdi na linha agora
+- **28:32.90** mas é mas é isso mesmo cara eu percebo
+- **28:36.36** eu percebo assim encantamento voltando
+- **28:39.72** ali quando as pessoas são convencidas e
+- **28:42.96** às vezes são convencidas não é nem para
+- **28:45.42** uma coisa boa né são sempre o marketing
+- **28:49.32** digital microfone volta aqui
+- **28:52.16** volta o marketing digital usa muito né
+- **28:55.58** esse poder do convencimento
+- **28:58.10** tu tem que usar a pessoa ali
+- **29:02.04** enquanto ela tá empolgada com aquilo teu
+- **29:04.38** discurso e não deixar esfriar então o
+- **29:07.26** próprio marketing digital ele usa muito
+- **29:08.58** isso né Essa manipulação precisa usar
+- **29:10.80** Porque pensa só no digital isso aumentou
+- **29:13.44** né Antigamente você tava aqui com
+- **29:15.54** atenção em mim imagina que a gente
+- **29:17.04** tivesse no Marketing antigo
+- **29:19.38** tinha lá o Outdoor Se conseguiu olhar
+- **29:20.94** para aquele Outdoor por bastante tempo
+- **29:22.32** Afinal só tinha aquele Outdoor na rua
+- **29:23.88** hoje em dia o Outdoor a nova vitrine é o
+- **29:27.30** Instagram só que você tá aí no Instagram
+- **29:28.86** tem o meu Story do Davi Ribas onde eu tô
+- **29:31.02** te vendendo uma mentoria de negócios de
+- **29:32.76** criação de movimentos e tem o Story da
+- **29:34.62** Anitta do Whindersson Nunes da bunda de
+- **29:36.36** não sei quem da treta do político do
+- **29:37.92** bolsonaro eu tô competindo a atenção com
+- **29:40.50** essa galera no edital você não compete
+- **29:42.78** atenção com o teu concorrentezinho você
+- **29:45.60** tá competindo atenção com todo mundo que
+- **29:47.76** tá ali no edital com todo mundo que tá
+- **29:49.86** chamando atenção das pessoas então o que
+- **29:52.14** que você tem que ser bom de retenção e é
+- **29:54.78** por isso que eu falo tanto do líder de
+- **29:56.10** movimento o líder de movimento ele é bom
+- **29:58.56** de orgânico ele é bom de retenção ele é
+- **30:01.32** bom de história ele é bom de mexer com
+- **30:02.82** as emoções das pessoas tem que vem na
+- **30:04.86** internet de verdade não curto médio é
+- **30:07.02** longo prazo não vendedor de curso não
+- **30:09.00** Professor Não aumentou não amigo é o
+- **30:10.80** líder de movimento é o cara que faz as
+- **30:12.72** pessoas seguirem uma causa maior do que
+- **30:14.52** elas é o cara que tem um grande ideal
+- **30:16.20** que é um líder corajoso com esse
+- **30:18.12** posicionamento de líder tem um inimigo
+- **30:20.04** ameaçador e que identifica uma
+- **30:22.20** comunidade através de Mito rito e
+- **30:24.06** doutrina que são suas histórias e suas
+- **30:25.44** práticas e suas regras isso faz o cara
+- **30:27.78** aí do jogo dos seis para os sete dígitos
+- **30:29.64** de 7 pro 8 dígitos de faturamento é o
+- **30:31.92** grande game da nova era digital não é
+- **30:34.20** sobre professores não é sobre vendedores
+- **30:36.54** de cursos sobre líderes de movimento tem
+- **30:39.06** duas pessoas que eu consigo enxergar
+- **30:40.98** nisso muito muito
+- **30:43.10** deve ser se eu deixar para tu adivinhar
+- **30:45.84** quais são as duas pessoas que eu pensei
+- **30:46.86** de repente tu até acerta mas é Pablo
+- **30:49.56** Marçal e Raíssa Santos o Rayan um pouco
+- **30:52.38** menos
+- **30:54.32** ele faz uma zoeiras que perde um pouco a
+- **30:57.00** liderança o Marçal também perde um pouco
+- **30:58.56** de credibilidade né perde ele atrai
+- **31:01.44** muito inimigo né mas isso é estratégico
+- **31:03.42** também por um lado ele perde
+- **31:05.28** credibilidade Mas por outro ele ganha a
+- **31:08.04** confiança de quem tá ali Então nada mais
+- **31:10.74** é do que um grande líder de movimento
+- **31:11.64** também é que ele é disfarçado naquela
+- **31:13.50** figura de bobo da corte mas se você
+- **31:15.48** parar para pensar Qual que é a simbólica
+- **31:17.10** do bobo da corte Ah olha aí oh raiazão
+- **31:19.08** qual que é simbólica do bobo da corte o
+- **31:21.72** bobo da corte era o cara que falava a
+- **31:23.34** verdade para os reis então irônico aí o
+- **31:27.24** rei ria na verdade mas no fundo ele tava
+- **31:29.40** dizendo para o povo toda a verdade no
+- **31:31.62** fundo ele tava jogando na cara dos Reis
+- **31:33.60** o erro dos Reis Não tão bom que fazia o
+- **31:37.56** rei não dá credibilidade mas todo mundo
+- **31:39.00** ouvia todo mundo pescado Sim então ele
+- **31:43.20** ele tem um arquétipo do bobo da corte
+- **31:45.14** Rebelde bobo da corte também comum
+- **31:47.82** toda pessoa tem são são normalmente uma
+- **31:51.54** pessoa ela tem três é um dominante dois
+- **31:54.42** auxiliares é assim a gente tem que
+- **31:56.28** dividir posicionamento narrativa e
+- **31:58.80** energia assim que você dividir um
+- **32:00.36** posicionamento arquivo então o que que é
+- **32:02.40** posicionamento é quem sou meu
+- **32:04.02** posicionamento Davi qual que é o teu
+- **32:06.24** posicionamento narrativa é o papel que
+- **32:08.88** ocupa para com minha comunidade para
+- **32:11.58** como o cliente para com a pessoa que
+- **32:13.26** atrai e energia a energia que utiliza
+- **32:16.98** Então você tem por exemplo eu meu
+- **32:19.08** posicionamento é do Fora da Lei eu me
+- **32:20.88** posiciono como Fora da Lei como o cara
+- **32:22.38** que vai quebrar o status vai
+- **32:23.70** revolucionar o mercado que tá trazendo
+- **32:25.20** uma coisa diferente e quebrando o que já
+- **32:27.84** existe ali mas o minha narrativa é do
+- **32:30.84** Mago que é o cara que ele era
+- **32:32.34** transformação que tem essa profundidade
+- **32:34.08** que tem esses conhecimentos meio
+- **32:36.24** místicos e sábios Segredos por trás dos
+- **32:38.94** Segredos
+- **32:40.22** só que as energias que eu mais uso são
+- **32:43.02** uma do guerreiro a do visionário e a do
+- **32:45.84** mestre que é o mestre é o cara que
+- **32:48.48** ensina Guerreiro cenário e mais seu
+- **32:51.42** mestre pa pa o visionário que essa coisa
+- **32:54.36** Sonhadora de dizer eu vou criar nenhum
+- **32:57.06** movimento no Brasil e a gente vai abrir
+- **32:59.16** a educação para todo mundo através de
+- **33:00.78** liderança de movimento líder de
+- **33:02.16** movimento é o cara de verdade e o
+- **33:04.32** guerreiro que é que eles podcast vocês
+- **33:05.46** devem ter assistido corte não sei o quê
+- **33:08.66** esse é o guerreiro entendeu então eu
+- **33:12.06** entendo clareza dessa intencionalidade
+- **33:13.86** eu paro de fazer isso de forma
+- **33:15.48** inconsciente
+- **33:16.92** que o Jung dizia né Young dizia até que
+- **33:20.82** você se torne consciente você vai ser
+- **33:22.26** governado pelo seu inconsciente vai
+- **33:23.70** chamar ele de destino então no fundo
+- **33:26.22** você tá o tempo inteiro chamando de
+- **33:28.92** destino alguém que está governando tem o
+- **33:31.38** inconsciente o Ícaro de Carvalho tem
+- **33:32.64** outra frase que é muito legal que eles
+- **33:33.72** assim Existem algumas pessoas que são
+- **33:36.18** muito bem pagas para acreditar que os
+- **33:38.40** seus pensamentos são realmente seus para
+- **33:40.20** te fazer acreditar que seus pensamentos
+- **33:41.48** Existem algumas pessoas que são muito
+- **33:43.98** bem pagas para te fazer acreditar que é
+- **33:46.50** dono dos próprios pensamentos Esse é o
+- **33:48.36** marqueteiro
+- **33:49.92** entende sim
+- **33:51.98** e o Pablo Marçal ele
+- **33:56.18** Deputado né senhor doutor Deputado
+- **33:58.44** Marçal mas acho que ainda não sei se foi
+- **34:00.60** julgado lá se ele já entrou se não
+- **34:02.40** entrou mas o Marcelo viu aquilo como uma
+- **34:04.98** oportunidade de furar a bolha eu estava
+- **34:06.90** legal família essa semana passada o
+- **34:08.34** pessoal lá tá falando isso
+- **34:09.62** Alphaville é o reino dele né e ele e a
+- **34:12.60** pessoa dizendo cara ele foi furar a
+- **34:13.68** bolha
+- **34:14.70** ele no digital
+- **34:17.40** e ótimo Ele pensou para onde eu vou e
+- **34:19.92** isso é Arte da Guerra isso é dominei no
+- **34:22.02** território vou para outro dominou o
+- **34:24.06** digital ele tornou uma aula da América
+- **34:25.32** Latina digital não tinha nada para onde
+- **34:26.94** muito fugir ali ele precisava estourar a
+- **34:29.40** bolha foi para a política tanto que a
+- **34:31.98** primeira vez que eu ouvi falar que o que
+- **34:34.38** ganha ela eu vou ensinar para o que
+- **34:36.84** ganhar eleição microfone e volta vou
+- **34:39.84** ensinar para vocês o que ganhei a
+- **34:40.98** eleição eu vou falar para vocês o que é
+- **34:42.18** é movimento quem eu ouvi falar isso
+- **34:44.52** primeiro foi Pablo Marçal a pele x tinha
+- **34:46.38** uma metodologia chamada bml branding em
+- **34:50.10** movimento lançamento entendeu eles
+- **34:52.02** começaram falando sobre movimento Também
+- **34:53.66** quem era o do branding ele era o Júnior
+- **34:56.82** Neves Júnior Neves era Neves aí tinha
+- **34:59.88** também ali naquela mesma pata tinha o
+- **35:01.56** Andrade Bruno Andrade beijo para você o
+- **35:04.08** guerrinha brother não beijo para você
+- **35:06.42** também galera é braba ali pra caramba
+- **35:08.60** mas ele provavelmente Ele estudou a
+- **35:11.46** mesma coisa que tu estudou beberam da
+- **35:13.74** mesma fonte ali é que eu fui um pouco
+- **35:16.26** além né Essa essa coisa de ideal Líder
+- **35:19.14** inimigo comunidade ela é minha de
+- **35:20.34** verdade é criação minha mas onde eu fui
+- **35:23.64** buscar principalmente Foram em duas duas
+- **35:25.80** bases principais tiveram várias mais
+- **35:27.66** duas principais o Primal branding de
+- **35:30.00** Patrick halock é o que eles chamam de
+- **35:31.38** movimento não é o que eles chamam de
+- **35:32.94** movimento nada mas é o Primer branding a
+- **35:34.50** gente está de criação crianças ícones de
+- **35:35.94** palavras sagradas de crentes em líder
+- **35:37.82** e o Durkheim que eu não sei se eles
+- **35:41.28** beberam na fonte mas eu bebi é midor
+- **35:43.20** Cain é um cara que explicava para as
+- **35:44.58** pessoas a estratégia por trás das
+- **35:46.74** religiões né Ou seja a estrutura
+- **35:49.44** sociológica de uma religião
+- **35:51.84** E aí eu fui buscar bastante no Durkheim
+- **35:54.06** para para entender esse tipo de coisa né
+- **35:56.82** essa coisa de Mito rito e doutrina veio
+- **35:58.62** ali do Durkheim agora tu tirou o casaco
+- **36:01.44** para para entrar em outro arquétipo
+- **36:03.54** arquétipo por causa do arquétipo do
+- **36:05.46** calor também né
+- **36:06.56** ver se o verifica se o ar condicionado
+- **36:08.70** tá ligado ali pô se liga essa é uma
+- **36:10.62** delícia
+- **36:17.00** tu começa a perceber essas coisas o
+- **36:19.92** movimento que as pessoas tentam fazer
+- **36:22.14** quando quando elas querem sim sim sim eu
+- **36:24.96** trabalho com isso né cara eu presto
+- **36:26.10** consultoria para grande prédio do
+- **36:27.54** mercado muitos deles inclusive prestei
+- **36:30.48** Consultoria e não posso nem falar porque
+- **36:32.04** tem
+- **36:33.20** contratinho de sigilo de informações em
+- **36:36.06** que eu não posso dizer que fui eu que
+- **36:37.32** construí é a pessoa que fez né eu fiz
+- **36:39.30** tudo na pessoa que fez e tá tudo bem eu
+- **36:41.46** nasci assim eu nasci assim é mas é eu
+- **36:44.30** tenho alguns desses contratos nas costas
+- **36:46.74** né de gente que eu Já ajudei mas que não
+- **36:49.56** posso dizer que ajudei tá tudo certo né
+- **36:51.78** que tem a grana no começo hoje não faço
+- **36:53.64** mais isso é porque agora eu tô me
+- **36:55.26** lançando como especialista nisso mas foi
+- **36:57.60** uma escola para mim também entrar ali
+- **36:59.34** nos Bastidores ter que fazer pra pessoa
+- **37:01.08** ter que construir e poder atribuir a
+- **37:04.08** pessoa a
+- **37:08.52** não sei a
+- **37:10.34** responsabilidade
+- **37:12.14** isso também é muita coisa que a pnl
+- **37:14.58** ensina né Tem pnl nisso né programação
+- **37:18.14** nas contas é puro pura
+- **37:20.64** mente o mundo é psicológico tudo é mexer
+- **37:22.44** com a mente humana a peneira é uma
+- **37:24.06** vertente assim como um neuromarketing
+- **37:25.74** através eu não gosto muito cara de focar
+- **37:28.68** no nomezinho que dão para as coisas
+- **37:29.94** porque cada um vai dar o teu nomezinho
+- **37:32.10** igual eu chamo de movimento Pede que ela
+- **37:33.78** chama de primer branding o outro vai
+- **37:35.76** chamar de criação de comunidade o outro
+- **37:38.34** vai chamar de tribos né do CF God lá
+- **37:40.86** então assim como eu chamo de movimento
+- **37:43.82** tem outras pessoas que chamam de outras
+- **37:46.02** coisas mas no final das contas tudo mexe
+- **37:48.60** com que existe demais profundo o ser
+- **37:50.22** humano que é identidade e pertencimento
+- **37:53.18** voltando ali do Pablo Marçal
+- **37:57.20** ele ali se ele não tivesse todo aquele
+- **38:00.66** problema com a com a candidatura dele tu
+- **38:04.20** acredita que ele com conhecimento que
+- **38:06.60** ele tinha a respeito de movimento
+- **38:08.90** ele teria chance de ser a terceira via
+- **38:12.12** não
+- **38:13.98** e porque talvez ele começasse com uma
+- **38:16.50** terceira via mas ele não ia ganhar força
+- **38:18.42** para se eleger de verdade porque
+- **38:21.54** o jogo político é muito maior do que o
+- **38:23.34** jogo do digital
+- **38:24.60** ele chegou lá ele percebeu quando você
+- **38:26.88** viu que a narrativa mudou bastante né eu
+- **38:28.68** o que eu percebi dele é que ele pensou
+- **38:31.14** que o jogo político fosse igual ao
+- **38:32.46** digital ele é vou usar as estratégias
+- **38:34.20** que eu uso no mercado digital eu vou
+- **38:35.82** para lançar um produto eu vou usar para
+- **38:37.50** me lançar como candidato e a política
+- **38:39.66** não funciona assim ele percebeu que o
+- **38:41.28** jogo era maior e o jogo era outro tanto
+- **38:44.04** que você viu que ele mudou muito na
+- **38:45.42** narrativa no meio do caminho não teve um
+- **38:46.98** arco narrativo perfeito porque e
+- **38:49.26** tranquilo por isso mesmo porque ele foi
+- **38:51.60** jogar um jogo sabendo que ele sabe
+- **38:53.40** genialmente que é lançado online
+- **38:56.34** fazer lançamento de colega
+- **38:58.46** plx é a maior empresa de lançamento
+- **39:01.32** desse país você não tem que falar
+- **39:02.70** ninguém é maior Lx
+- **39:06.44** e a Power do Ítalo
+- **39:09.74** principal concorrente assim né em termos
+- **39:12.06** de grandes que fazem lançamentos
+- **39:14.04** Multidões assim cara a pele X é [ __ ]
+- **39:17.34** nisso só que o jogo da política não é um
+- **39:21.30** jogo só de narrativa no digital é uma
+- **39:24.54** narrativa de networking também é de quem
+- **39:27.42** ser amigo é quem você convence é quem
+- **39:30.12** tem apoio é uma dinâmica de poder muito
+- **39:32.40** mais profundo e poderosa do que do que o
+- **39:36.48** digital
+- **39:37.28** e tem uma narrativa interna muito mais
+- **39:40.14** poderosa eu já tive um bastidores de
+- **39:41.34** política eu já frequentei
+- **39:44.00** secretaria né Já frequentei ali reuniões
+- **39:47.28** de secretaria de partido e cara
+- **39:49.62** as estratégias são outras a conversa é
+- **39:53.28** outra e fui em secretários pequenas
+- **39:54.54** nunca Participei de política grande de
+- **39:57.24** eleição para Governador para Presidente
+- **39:58.92** é sempre deputado estadual um deputado
+- **40:01.14** federal uma coisa pequenininha vereadora
+- **40:02.76** e tal então assim se ali o jogo já era
+- **40:05.28** diferente você imagina
+- **40:08.40** nos grandes centro eu percebi a lei que
+- **40:11.22** ele tentou e foi para que a gente que
+- **40:13.44** fica percebendo isso foi meio forçado
+- **40:15.90** ele tentou criar uma causa o brasileiro
+- **40:17.40** rico ele tentou botar como inimigo Lula
+- **40:20.82** e bolsonaro Chega desses dois Sim então
+- **40:23.40** ele tentou criar exatamente essas
+- **40:25.50** questões agora já não lembro mais dos
+- **40:28.62** quatro é até perguntar pra vocês vocês
+- **40:31.56** estão anotando porque isso aqui é uma
+- **40:33.06** aula né quem tá assistindo aí anota
+- **40:35.58** anota porque aqui tem dicas valiosas
+- **40:37.68** Vale assistir isso aqui com Papel Caneta
+- **40:39.66** na mão eu já esqueci é grande ideal
+- **40:42.26** Líder corajoso inimigo ameaçador
+- **40:44.46** comunidade unida ou identificada cara
+- **40:46.68** uma coisa que eu ensino é o seguinte uma
+- **40:48.42** coisa que eu digo até porque eleitores
+- **40:50.16** sacanagem porque
+- **40:51.80** cliente né É que como que eu sei e com
+- **40:54.60** quem eu ensino você recria o nazismo se
+- **40:56.22** você quiser
+- **40:57.08** uma ditadura você cria uma religião vai
+- **41:00.30** das tuas virtudes vai do amor que você
+- **41:03.36** tem no coração das paixões que você
+- **41:04.86** segue é por isso que quando eu vou
+- **41:06.42** ensinar essas coisas sempre falo de
+- **41:07.68** princípios técnica que só de falar de
+- **41:10.50** técnica meu irmão qualquer psicopata
+- **41:12.00** pega isso aqui cria uma seita o processo
+- **41:13.98** é o mesmo tá de Jesus Cristo que foi o
+- **41:17.16** maior líder de movimento que já existiu
+- **41:18.54** tá Jesus Cristo era tudo ao que ele mais
+- **41:22.86** era líder de movimento desde Jesus
+- **41:25.08** Cristo maior líder de movimento até os
+- **41:27.84** maiores crápulas dessa terra como Adolf
+- **41:29.94** Hitler o padrão é o mesmo porque as
+- **41:32.82** pessoas são as mesmas
+- **41:34.46** outros personagens religiosos digamos
+- **41:37.32** Maomé Maomé grande Martin Luther King
+- **41:41.42** todo mundo cara o padrão é sempre mesmo
+- **41:44.10** é o mesmo padrão só muda o contexto Só
+- **41:46.98** muda a historinha mas o padrão é sempre
+- **41:49.20** o mesmo Uhum eu acho que eu vou fazer um
+- **41:52.62** intervalinho que eu tô precisando
+- **41:55.16** o energético bota bota no intervalinho
+- **41:59.64** aí não tem tem sim bota espera deve ter
+- **42:02.76** um botão ali espera ali embaixo o
+- **42:05.16** botãozinho embaixo
+- **42:06.66** espera aí
+- **42:08.46** já vamos Aguenta aí é você é um ótimo
+- **42:13.98** Vote em mim eu sou seu candidato
+- **42:21.30** Eu prometo educação
+- **42:27.44** voltamos porque a gente precisou é assim
+- **42:30.98** o Davi tava falando que é o único
+- **42:33.18** podcast que tem pausa é quem que faz
+- **42:36.06** intervalo outro já tinha me falado um
+- **42:38.04** outro convidado que agora não me lembro
+- **42:39.24** qual também já tinha falado assim povo
+- **42:40.98** vocês fazem pausa que legal nenhum
+- **42:42.84** podcast que eu fui tentar pausa mas só
+- **42:46.14** que o problema tem um problema na pausa
+- **42:47.82** que é retenção não é muito faz pausa não
+- **42:50.64** adianta o público
+- **42:53.66** é igual ao comercial de tv Mano você tem
+- **42:57.30** que jogar abrir um loop e mijar e fechar
+- **42:59.52** depois mas como isso daqui a pouco vou
+- **43:03.54** mijar daqui a pouco eu vou te mostrar
+- **43:04.86** isso isso isso isso isso isso tem que
+- **43:07.08** ter a promessa tem um conteúdo que vem
+- **43:08.70** exatamente eu fiz isso ontem não
+- **43:10.14** mentoria que eu fui dar uma palestra
+- **43:11.34** online para uma Fraternidade de negócios
+- **43:13.92** eu comecei eu tava com muita vontade de
+- **43:15.72** desistir mas estava na hora de começar
+- **43:16.68** aí eu falei hoje eu vou te mostrar os
+- **43:18.60** outros segredos pra transformar teu
+- **43:20.04** negócio é uma verdadeira religião e
+- **43:21.78** criar não só clientes mas uma legião de
+- **43:24.36** fiéis e evangelizadores da sua marca
+- **43:26.64** assim como grande ditadores e religiões
+- **43:28.74** poderosíssimas ao longo da história
+- **43:30.30** agora espera aí que eu vou no banheiro
+- **43:31.86** aí pessoal aí segura aprende Exatamente
+- **43:34.38** exatamente
+- **43:35.60** isso é um é um grande segredo digamos é
+- **43:38.88** um é um é um é uma skill do do marketing
+- **43:42.54** digital não sei como é que eu posso
+- **43:43.86** definir isso mas é uma estratégia de
+- **43:46.80** sempre antecipar o conteúdo que vem né
+- **43:48.66** que daí tu mantém a retenção
+- **43:51.44** da antecipação é dizer cara daqui 90
+- **43:54.84** segundos eu vou te contar um segredo que
+- **43:57.06** faz os maiores podcasts do Brasil serem
+- **43:59.64** tão ricos você gostaria de descobrir o
+- **44:01.80** que que o flow faz pra faturar tantos
+- **44:03.78** milhões eu vou te falar isso daqui a
+- **44:05.46** pouco mas antes deixa eu me apresentar
+- **44:06.72** eu sou o Davi Ribas e eu sou um cara que
+- **44:09.84** é um cara comum assim como você e que
+- **44:12.18** também queria ter um podcast normal mas
+- **44:14.34** eu vou te dizer que tem segredos lá
+- **44:16.20** dentro que se você dissesse que se eu te
+- **44:19.86** Contasse que um cara lá dentro vazou
+- **44:22.14** essas informações para o mundo está
+- **44:23.52** sendo perseguido por esse podcast você
+- **44:25.56** não é acreditaria A não ser que esse
+- **44:27.72** cara fosse eu então eu trabalhava no
+- **44:30.12** flow e lá dentro descobri o segredos que
+- **44:32.52** e vai vai por acaso tu não fazia não sei
+- **44:36.42** se a ideia é a mesma mas eu eu recebia
+- **44:39.24** uns anúncios de alguém isso é um
+- **44:41.76** copyrighter de era venda de que agora
+- **44:44.82** não lembro é um produto Ah porque eu vou
+- **44:48.78** te mostrar o segredo disso aqui porque é
+- **44:51.06** sempre o segredo eu trabalhava lá dentro
+- **44:52.74** da não sei aonde é sempre o segredo de
+- **44:54.60** alguma coisa sou eu e era um e era um
+- **44:56.52** vídeo de uma pessoa que não parecia a
+- **44:58.50** pessoa era só na rádio
+- **45:00.20** que é uma carta de vendas em vídeo eu
+- **45:02.40** faço muito isso tá eu sou copyrighter
+- **45:04.98** também e como um copyr Toda vez que você
+- **45:07.38** recebe um anúncio Toda vez que você
+- **45:09.30** recebe um vídeo que te vende alguma
+- **45:10.98** coisa eu sou um cara que criou aquilo
+- **45:12.78** ali que escreveu aquilo ali ou que
+- **45:14.70** treinou alguém pra escrever né hoje eu
+- **45:16.32** sou Red cop que é o cara que lidera
+- **45:17.60** copyrus aí tem alguns projeto onde eu
+- **45:19.80** também né Como copia mesmo criando-as
+- **45:23.58** narrativas e tal porcentagem num negócio
+- **45:25.56** por isso eu só tenho aprender a ser
+- **45:27.56** elequente eloquente que nem que nem tu
+- **45:31.04** desenvolve Ah não não gagueja eu gaguejo
+- **45:34.62** muito mas eu fiz teatro eu fiz
+- **45:37.08** campeonato de debate simulação da ONU
+- **45:38.76** tenho muito tempo de comunicação
+- **45:40.20** aleatória para ter que treino cara
+- **45:42.00** oratória treina assim com qualquer coisa
+- **45:43.62** é igual um tanquinho você tem que
+- **45:44.94** treinar tem que sofrer um pouquinho mas
+- **45:46.38** é interessante a habilidade do copyright
+- **45:48.00** porque ela te dá uma capacidade de
+- **45:50.16** entender as estruturas de convencimento
+- **45:51.78** estruturas narrativas de convencimento
+- **45:53.28** então por exemplo se eu começo e digo
+- **45:55.56** assim compre o meu produto porque ele
+- **45:58.20** vai fazer você emagrecer
+- **46:01.08** até o final desse vídeo eu vou te
+- **46:02.64** mostrar uma enzima que existe no seu
+- **46:04.80** corpo e que pode ser facilmente hackeada
+- **46:07.08** com simples 3 compostos sim eu tô te
+- **46:10.14** falando você pode perder de 15 a 20 kg
+- **46:12.54** em apenas 30 dias com apenas um shake
+- **46:15.18** com três compostos e a Indústria
+- **46:17.46** Farmacêutica não quer que você saiba
+- **46:19.02** disso porque eles querem continuar te
+- **46:20.52** vendendo aqueles remédios que mais te
+- **46:22.62** adoecem que qualquer outra coisa eles
+- **46:24.84** não querem que você seja saudável porque
+- **46:27.24** eles precisam da sua doença para te
+- **46:29.10** vender mais mas eu trabalhava lá dentro
+- **46:31.44** da indústria e descobri o que que essas
+- **46:33.54** atrizes famosas e modelos gostosas da
+- **46:36.00** internet usam para serem tão bonitos de
+- **46:38.34** causarem inveja você não se sente triste
+- **46:40.32** de ver naqueles reality shows pessoas
+- **46:42.96** tão bonitas e tão invejáveis você também
+- **46:45.66** poderia ser assim E a única coisa que
+- **46:47.58** você precisa pra isso é conhecimento nos
+- **46:49.80** próximos 90 segundos eu vou te revelar ó
+- **46:51.66** como é que você já ficou aqui quase um
+- **46:52.86** minuto prestar atenção no que eu tô te
+- **46:54.12** falando cara é bravo aí chega no final
+- **46:56.76** de 20 minutos eu digo e por isso eu
+- **46:58.38** criei um produto um e-book online que te
+- **47:00.66** diz técnicas compra aí mas imagino que
+- **47:03.78** já deve ter vendido um produto
+- **47:04.92** exatamente com essa copy
+- **47:07.94** é porque tu fala assim a perder de 15 a
+- **47:10.86** 20 quilos em 30 dias eu queria isso tá
+- **47:13.62** nunca foi usado
+- **47:15.98** seria uma propaganda enganosa né
+- **47:20.84** sensacionalista mesmo eu não vendo
+- **47:22.68** produto sensacionalista inclusive bato
+- **47:24.36** no mercado em quem vende produtos que
+- **47:25.80** não funciona tá eu acredito que o
+- **47:28.20** marketing no Marketing vale tudo se a
+- **47:31.20** transformação for verdadeira se o
+- **47:33.00** produto realmente entrega o que ele
+- **47:34.44** promete Então se o meu produto entrega o
+- **47:36.48** que ele promete eu posso te usar
+- **47:37.56** narrativa do mundo para te vender agora
+- **47:40.32** Eu até vou contra e bate e xingo os cara
+- **47:43.74** do edital que ficaram Milionário e diz
+- **47:45.78** ai eu tenho uma Ferrari eu tenho uma
+- **47:47.16** aposta Eu tenho um Lamborghini você vai
+- **47:48.60** ver o funil do cara ele tá ensinando o
+- **47:49.98** cara a ficar rico em 3 dias com lei da
+- **47:51.66** atração quem é essa pessoa que faz isso
+- **47:54.42** não pode dizer porque já deu muita treta
+- **47:55.86** Eu acho que eu sei quem é
+- **47:57.98** mas já deu já deu muito problema é
+- **48:00.66** melhor
+- **48:05.06** que não precisa engaja aqui me [ __ ]
+- **48:07.74** depois
+- **48:08.54** eu descobri depois da podcast que a
+- **48:11.88** justiça brasileira ela entra na internet
+- **48:13.38** também você pode ser processado para uma
+- **48:15.90** coisa que você falou não podcast Tu já
+- **48:17.16** foi processado Já pensou de professor
+- **48:19.56** algumas e algumas ameaças
+- **48:23.00** Eu também sou constantemente processado
+- **48:25.86** mas não por causa de Podcast Inclusive
+- **48:27.78** essa semana aí eu tive uma vitória
+- **48:30.32** Então quem ri por último ri melhor então
+- **48:33.24** eu descobri que não é terra de ninguém
+- **48:35.52** você não pode falar exatamente o que
+- **48:37.02** você quiser né domingo o cara perdeu a
+- **48:39.36** eleição segunda-feira veio a sentença o
+- **48:41.04** cara perdeu o processo muito bom
+- **48:44.00** ter outro processo é exatamente ela não
+- **48:47.94** precisa ter esse tipo de incomodação Mas
+- **48:49.14** eu sou contra a venda de produto babaca
+- **48:51.54** na internet né não soube copia agressiva
+- **48:53.88** Qual é agressiva eu acho que tem que ter
+- **48:55.08** esse produto for bom mas tem que ter o
+- **48:57.18** limite do produto realmente entregar eu
+- **48:58.68** vejo muita copy sensacionalista até
+- **49:01.50** enganosa né Eu por exemplo que eu sou um
+- **49:03.98** equipamentista eu tô toda hora estudando
+- **49:06.42** equipamentos para melhorar a questão do
+- **49:09.18** estúdio coisa então eu estudo muito a
+- **49:12.78** partir de equipamentos aí quando vem uma
+- **49:14.58** cópia assim uma propaganda um Edge ali
+- **49:17.22** no Facebook dizendo esse equipamento é
+- **49:20.16** profissional e vai deixar as tuas fotos
+- **49:21.96** e teus vídeos mais profissionais com
+- **49:23.82** áudio profissional falo cara esse
+- **49:25.02** equipamento de entrada não vai deixar
+- **49:26.64** profissional revelado o segredo de
+- **49:29.40** edição de Hollywood que aumenta em até
+- **49:31.80** 10 vezes a qualidade do seu vídeo mesmo
+- **49:34.08** que ele seja gravado com um simples
+- **49:35.88** celular a verdade é que existe uma
+- **49:37.86** programação secreta dentro do sistema da
+- **49:40.56** câmera que só os videomakers
+- **49:42.60** profissionais usam E é claro que eles
+- **49:44.10** não vão te contar isso porque é muito
+- **49:45.78** simples se eles contarem você compete
+- **49:47.76** com eles no mercado e eles param de
+- **49:49.14** ganhar tanto dinheiro as suas custas que
+- **49:50.82** comprar no câmerazinhas caras segue que
+- **49:52.80** você poderia fazer o mesmo trabalho com
+- **49:54.18** um simples shioni pronto
+- **49:57.06** Pois é umas promessas assim que sabe que
+- **49:59.46** é furar e tem essas propagandas chegam
+- **50:03.44** em você porque faz milhões mas daí eu
+- **50:06.96** acho Será que essa pessoa bom a pessoa
+- **50:09.90** ganha ganha milhões com isso lá faz um
+- **50:12.72** dropshipping lá ganha milhões muito bom
+- **50:14.90** mas não é é dropshipping PLR esse tipo
+- **50:18.72** de modelo de negócio assim que ganha
+- **50:20.46** muito dinheiro eu fico pensando será que
+- **50:21.90** essa pessoa realmente ela tem paz porque
+- **50:24.12** a pessoa comprou Aquilo é tudo
+- **50:26.16** depressivo
+- **50:27.42** é tudo triste depressivo muita grana
+- **50:29.58** muito rápido sem causar transformação
+- **50:31.02** verdadeira nas pessoas eu tenho essa
+- **50:33.18** habilidade você vê que eu tenho essa
+- **50:34.20** habilidade Mas eu só uso isso para
+- **50:35.64** vender coisas que eu realmente acredito
+- **50:36.90** né eu consigo levar essa habilidade a um
+- **50:39.06** sensacionalismo dizendo que cara O Dom
+- **50:41.34** do convencimento é o dom da convicção
+- **50:42.78** quanto mais convicção eu falo uma coisa
+- **50:44.46** mas você vai se convencendo daquilo
+- **50:46.62** então por exemplo você começa aqui e
+- **50:48.42** digo eu vou te ensinar o segredo de um
+- **50:51.26** neurotransmissor que existe na sua mente
+- **50:53.16** que ativa uma frequência vibracional a
+- **50:56.28** mesma usada pelos faraós egípcios e que
+- **50:58.68** faz você atrair a frequência da
+- **51:00.42** prosperidade quântica de Jesus e Salomão
+- **51:02.64** em apenas 3 segundos com uma respiração
+- **51:05.28** que você faz todo dia 9 horas da manhã
+- **51:08.04** parece até a promessa do Pablo Marçal
+- **51:11.76** vende né Código de Salomão banho gelado
+- **51:15.44** Mas isso é são técnicas né São são é um
+- **51:20.10** processo de venda eu posso usar para ter
+- **51:22.14** uma estratégia assim de convencimento
+- **51:24.00** que é uma estratégia agressiva e até
+- **51:26.16** mentirosa Ou posso usar mesmo estratégia
+- **51:28.44** para te dizer por exemplo olha sabe
+- **51:30.48** porque a Vamos dar um exemplo me diz uma
+- **51:34.44** coisa aí para eu vender agora o
+- **51:36.36** energético
+- **51:40.64** a maioria dos energéticos do mercado
+- **51:43.02** eles têm um problema eles têm dentro
+- **51:45.06** deles um composto chamado taurina que é
+- **51:47.94** tirado dos touros isso gera uma cadeia
+- **51:50.10** no seu corpo extremamente viciante e
+- **51:52.26** você acaba ficando viciado Natal RN por
+- **51:54.06** isso você acha que ele energético mais
+- **51:55.50** gostoso o Toquinho mano ele é um
+- **51:58.56** energético que ele substitui a taurina
+- **52:00.06** com um outro composto que é a
+- **52:03.24** neuropanilha e a neuropanilha ela é um
+- **52:06.90** composto que que era usado para
+- **52:09.48** programar para programar a o treino de
+- **52:13.56** alta performance de soldados da dos
+- **52:16.62** Neves os Neves eles injetavam essa
+- **52:19.34** neuroadrenalina chamada de neurobalília
+- **52:22.08** pelo gosto ser parecido neles o que
+- **52:24.54** ativava uma libido muito forte uma
+- **52:27.06** vontade muito potente de guerrear né
+- **52:31.14** então o token ele tem dentro dele esse
+- **52:34.20** composto que substitui a taurina não te
+- **52:36.78** vicia e ainda te emagrece
+- **52:39.80** no final mas a ideia é qual que é o
+- **52:42.84** contexto base de uma cop tá qualquer
+- **52:44.46** contexto base de uma cop dor problema
+- **52:46.68** mecanismo solução dor problema mecanismo
+- **52:50.04** solução Isso é uma estrutura de cop como
+- **52:52.44** é que eu uso do problema que a solução
+- **52:53.94** dor me diz uma dor que você tem
+- **52:56.76** sei lá
+- **52:58.04** qualquer área
+- **53:00.38** montar uma equipe formar uma equipe você
+- **53:03.06** não consegue montar uma equipe aí eu vou
+- **53:04.80** te apresentar o problema sabe porque
+- **53:05.88** você não consegue montar a equipe porque
+- **53:07.50** você não tem uma estratégia de liderança
+- **53:09.42** que consegue criar um código de Cultura
+- **53:11.04** interna na empresa que faz as pessoas
+- **53:12.60** estarem na sua empresa por causa e não
+- **53:15.54** simplesmente por salário a verdade é que
+- **53:17.94** eu criei uma estratégia chamada
+- **53:19.34** movimento de gestão ou gestão
+- **53:23.10** monumentosa que é uma estratégia de
+- **53:25.02** movimento de gestão ideológica mais
+- **53:26.82** bonita gestão ideológica uma estratégia
+- **53:28.56** de criação de movimento interno na
+- **53:30.42** empresa que faz ter um funcionário ser
+- **53:32.40** um Fiel e evangelizador do teu negócio e
+- **53:34.56** acreditar em você de verdade seguir a
+- **53:37.08** sua causa dor problema mecanismo percebe
+- **53:39.32** mecanismo é o que é eu como a solução
+- **53:42.00** acontece então eu trouxe a todo você não
+- **53:44.10** consegue montar a equipe porque problema
+- **53:45.60** problema porque a sua dor acontece E aí
+- **53:48.06** trouxe o mecanismo aquela estratégia
+- **53:49.62** qualquer estratégia é a gestão
+- **53:51.60** ideológica E com isso você vai ter
+- **53:53.76** funcionários 10 vezes mais engajados que
+- **53:56.40** não querer ganhar salários tão altos
+- **53:58.14** Porque vão acreditar que são sócios da
+- **54:00.66** tua empresa e você vai tratar eles como
+- **54:02.82** sócios como iguais então eles vão
+- **54:04.44** trabalhar para tua empresa como se a
+- **54:06.48** empresa fosse deles solução agora Me
+- **54:09.30** vende o curso exatamente então eu trago
+- **54:10.86** do problema mecanismo solução tem outras
+- **54:14.10** dor problema solução entendeu tem dor
+- **54:17.70** mecanismo problema na solução mecanismo
+- **54:19.20** do problema mecanismo da solução
+- **54:22.04** promessa história prova né Pit que é por
+- **54:27.36** exemplo promessa história
+- **54:29.78** nos próximos 90 segundos eu vou te
+- **54:31.98** mostrar um segredo para crescer barba na
+- **54:34.92** tua cara três vezes mais rápido
+- **54:37.92** a promessa história eu era adolescente
+- **54:41.64** que era extremamente travado
+- **54:44.76** na escola eu era zoado por ter muita
+- **54:46.74** cara de criança e eu queria ter barba
+- **54:49.56** para parecer mais velho e para conseguir
+- **54:52.38** conquistar aquelas meninas que só
+- **54:54.24** queriam os caras mais velhos mas a
+- **54:56.28** verdade é que eu não conseguia fazer
+- **54:57.66** isso porque o meu metabolismo era
+- **54:59.46** desacelerado então eu fui no médico e
+- **55:01.56** ele me mostrou um composto que acelerava
+- **55:04.80** o meu metabolismo e depois de tomar esse
+- **55:07.08** único composto em apenas três meses já
+- **55:09.12** começou a dar resultado e a barba
+- **55:11.04** começou a crescer numa aceleração muito
+- **55:12.48** mais rápida em um ano eu tava assim
+- **55:18.44** então o que que eu fiz eu fiz promessa
+- **55:21.36** história aí prova sabe ele então ele
+- **55:24.66** usou esse composto e Justamente por isso
+- **55:27.18** a barba dele cresceu tão rápido e ele te
+- **55:29.82** prova que se ele cortar a barba hoje em
+- **55:32.04** dois meses ele tá assim de novo prova
+- **55:35.34** entendeu mostrei você provei I Pitt por
+- **55:39.12** isso Compre agora a loção de barba
+- **55:41.40** Tribulus terrestres Eu já ouvi uma cópia
+- **55:44.76** assim para vender essas coisas de sei lá
+- **55:47.82** de acelerar crescimento de barba aí
+- **55:49.64** normalmente essas cópias de um composto
+- **55:52.26** secreto é usada para produto de
+- **55:53.88** crescimento de pau e de tipo esse
+- **55:57.12** negócio que deixa que deixa o cara
+- **55:58.98** fortão né normalmente tem um negócio
+- **56:01.26** assim ah o segredo do composto que
+- **56:03.42** acelera o teu corrente sanguínea e deixa
+- **56:05.82** você 15 vezes mais excitado em apenas 10
+- **56:09.24** dias entendeu e vende para caramba
+- **56:11.10** também sabe esses caras que fazem
+- **56:12.48** dropshipping e usam esse tipo de
+- **56:14.84** convencimento
+- **56:16.82** primeiro eu eu não compro o produto que
+- **56:21.30** aparece propaganda no Facebook de uma
+- **56:23.52** loja
+- **56:24.72** criada ali só para vender o produto sabe
+- **56:27.36** os dropship
+- **56:29.24** porque eu sei que eles provavelmente
+- **56:31.74** devem trazer da China e na China deve
+- **56:33.84** estar mais barato então eu vou lá no
+- **56:34.92** AliExpress e procuro por aquele mesmo
+- **56:36.24** produto é óbvio que eles mudam o nome do
+- **56:38.10** produto para tu não encontrar mas é
+- **56:41.12** barbeador não sei das quantas que tem
+- **56:43.38** outro dia eu vi uma propaganda de um
+- **56:45.96** barbeador muito potente não sei das
+- **56:48.36** quantas e nossa vendendo aquilo como se
+- **56:50.82** fosse melhor barbeador do mundo não é o
+- **56:53.52** produto que eu compraria porque eu não
+- **56:54.78** faço a barba e quando eu preciso
+- **56:56.40** ajeitava no barbeiro
+- **56:57.86** mas eu fiquei curioso ah tava barato né
+- **57:01.74** eu fiquei pensando o quanto que será que
+- **57:03.42** custa então no AliExpress E aí eu
+- **57:05.64** comecei a procurar barbeador já apareceu
+- **57:08.52** ali qualquer um barbeador que eles
+- **57:09.78** estavam vendendo e estava três vezes
+- **57:11.28** mais barato um drop negócio que eu vendo
+- **57:13.86** para você compro do Xperia e te mando do
+- **57:15.84** Aliexpress exatamente
+- **57:18.02** e eu não sei se o consumidor porque
+- **57:20.64** esses caras ganham muito dinheiro e
+- **57:21.96** conseguem vender Então eu não sei se o
+- **57:23.52** consumidor ele ele já ele entende isso
+- **57:25.86** mas isso vai chegar um momento talvez
+- **57:27.60** que todo mundo entenda ou será que não
+- **57:37.74** mas realmente precisando já apareceu eu
+- **57:39.96** procurei no AliExpress e comprei do
+- **57:41.58** Aliexpress você tá tipo mais alto de
+- **57:44.46** consciência da coisa do que a maioria
+- **57:46.14** das pessoas a pessoa vai ver Vai vendo o
+- **57:48.48** site vai ferir a preguiça dela ir
+- **57:50.22** procurar no AliExpress Então ela pensa
+- **57:51.72** vou comprar aqui mesmo e a historinha
+- **57:53.58** vai ser convincente e tal vai mexer com
+- **57:55.20** as emoções dela então ela vai comprar
+- **57:56.10** ali o que faz a venda é a boa
+- **57:58.62** necessidade né ou a criação dessas
+- **58:00.60** necessidades eu posso criar uma dor em
+- **58:02.04** você que não existe entendeu ou criar um
+- **58:04.44** problema que não existe uma dor que você
+- **58:05.82** tem por exemplo eu posso dizer que você
+- **58:08.16** não ganha dinheiro porque a tua empresa
+- **58:09.30** não crescer o suficiente Isso é uma né
+- **58:13.26** uma coisa clara Ah você não tá rico
+- **58:16.50** muito milionário ainda porque você não
+- **58:18.24** cresceu tua empresa quando deveria é
+- **58:19.92** maior verdade é uma coisa óbvia mas eu
+- **58:22.38** também posso dizer que você não tá rico
+- **58:24.48** se a gente quer a frequência vibracional
+- **58:26.22** do teu carro mas não está alinhada
+- **58:28.74** aí dá para vender um produto eu criei um
+- **58:30.96** problema né E isso
+- **58:34.44** é o que a Mariana faz né O cara chega e
+- **58:36.42** diz você não vende porque você não tem o
+- **58:38.64** funil um dois três quatro cinco aí o
+- **58:41.22** outro você não vende porque não tem um
+- **58:42.48** funil e o funil 2 3 4 5 tá mentindo para
+- **58:44.64** você e assim se faz no mercado e eu acho
+- **58:46.86** isso um tesão do [ __ ] Eu acho que o
+- **58:49.08** marketing digital essa discussão Ela é
+- **58:51.78** antiga eu acompanho o mercado digital
+- **58:54.06** desde 2013 e eu nunca vi
+- **58:58.94** detalhe eu sou aquele cara que inchou o
+- **59:02.64** cérebro e nunca praticou eu aprendi
+- **59:05.64** sobre tudo de marketing digital essas
+- **59:08.10** alturas Não era nem para tentar não
+- **59:10.08** podcast que era pelo seu convidado do
+- **59:11.94** podcast era para você ser dono de oito
+- **59:14.52** porque
+- **59:16.22** eu nunca pratiquei porque o meu foco
+- **59:19.38** sempre foi outro eu eu investi minha
+- **59:22.38** energia em outra coisa que eu acreditava
+- **59:24.36** muito então eu nunca tive tempo de fazer
+- **59:26.82** nada dessa coisa do marketing digital de
+- **59:29.46** vender um produto de criar um curso ou
+- **59:31.56** de vender afiliado Seja lá o que for
+- **59:34.38** nunca fiz mas eu acompanho o mercado
+- **59:36.66** digital desde 2013 mais ou menos e desde
+- **59:40.02** 2013 quando o negócio começou a
+- **59:44.24** deslanchar Digamos que as pessoas
+- **59:46.08** começaram a copiar o modelo e daí o
+- **59:49.02** Érico Rocha começou a fazer um monte de
+- **59:50.28** aluno qual que era a primeira percepção
+- **59:52.46** é uma bolha o marketing digital vai
+- **59:55.80** acabar amanhã todo mundo já vai perceber
+- **59:57.96** que que a pessoa tá vendendo produto e
+- **01:00:00.42** aquilo ali não vai mais vender aquele
+- **01:00:02.10** aquela forma de fazer só que está
+- **01:00:04.20** durando até hoje né
+- **01:00:06.02** O fim disso pode chegar não
+- **01:00:09.72** não porque o digital ele já é o presente
+- **01:00:12.24** ele é o futuro as pessoas saíram do
+- **01:00:14.34** físico e foram para o digital o
+- **01:00:16.08** marketing sempre vai ser o marketing as
+- **01:00:18.06** pessoas têm essa mania burra de separar
+- **01:00:20.52** o marketing digital do marketing é tudo
+- **01:00:22.62** marketing A diferença é que a esfera
+- **01:00:24.54** mudou antes era feito em litosfera
+- **01:00:26.94** biosfera né atmosfera agora é feito na
+- **01:00:30.00** internetosfera é feito uma esfera
+- **01:00:31.80** diferente a hora que tiver um meta verso
+- **01:00:34.08** eu já tô envolvido em algumas operações
+- **01:00:35.40** de meta verso vai ter um marketing no
+- **01:00:37.68** meio da Verso a hora que foi no Mundo
+- **01:00:39.84** Paralelo da Inteligência Artificial do
+- **01:00:41.46** multiverso Vai ter um monte de diversos
+- **01:00:42.78** marketing marketing vai existir porque
+- **01:00:45.42** precisa ver pessoas precisando comprar
+- **01:00:47.22** alguma coisa pessoas pensando em vender
+- **01:00:49.08** alguma coisa precisa exigir pessoas
+- **01:00:50.82** precisando ser convencida de pessoas
+- **01:00:52.32** querendo convencer tem pessoas querendo
+- **01:00:54.06** ser lideradas e pessoas querendo liberar
+- **01:00:55.92** então marketing sempre vai existir muda
+- **01:00:58.20** a esfera e sempre é uma coisa que não
+- **01:01:01.38** não acaba nunca né porque sempre existe
+- **01:01:04.80** a necessidade das pessoas de serem
+- **01:01:06.24** lideradas por uma causa identidade
+- **01:01:07.62** porque tem ciumenta a gente volta é por
+- **01:01:09.54** isso o movimento ele é a base de tudo o
+- **01:01:12.06** movimento é mais profundo que o Story
+- **01:01:13.92** tell em que a copy que é funil que o
+- **01:01:15.60** tráfego
+- **01:01:16.46** o movimento ele é o princípio de todas
+- **01:01:19.38** as coisas é o que faz a coisa virar e em
+- **01:01:22.80** mudanças de Marketing e em mudanças de
+- **01:01:25.38** esferas que sobrevive o movimento porque
+- **01:01:28.44** se você tem uma comunidade que é
+- **01:01:30.06** liderado por uma causa se muda do
+- **01:01:31.92** WhatsApp por telegram eles vão para o
+- **01:01:33.18** telegram se muda do telegram através
+- **01:01:35.90** Qual que é a diferença de uma causa com
+- **01:01:39.00** causa e uma
+- **01:01:41.36** e um movimento que acontece por
+- **01:01:45.48** usando um termo um termo popular Maria
+- **01:01:48.78** vai com as outras mas o efeito manada
+- **01:01:50.82** ele é um dos princípios do movimento
+- **01:01:54.42** porque está o ser humano ele associa o
+- **01:01:57.12** abandono à morte porque a gente é um
+- **01:01:59.22** animal que a gente não consegue viver
+- **01:02:00.60** sozinho na infância a gente precisa do
+- **01:02:03.18** nosso país tem Gol Lobo por exemplo que
+- **01:02:04.98** a mãe Lobo Lobo lá e fala se vira então
+- **01:02:07.32** a gente inconscientemente associa o medo
+- **01:02:10.08** de ficar sozinho a morte a solidão a
+- **01:02:12.42** morte por isso criou um gatilho no ser
+- **01:02:14.94** humano que chama Fear of Missing out o
+- **01:02:17.52** medo de não pertencer o medo de ficar de
+- **01:02:19.50** fora né a gente tem medo de não fazer
+- **01:02:21.30** parte do grupinho mexe com a nossa
+- **01:02:23.04** identidade com o nosso pertencimento
+- **01:02:24.24** então o que que o efeito manada é assim
+- **01:02:26.46** você tá todo mundo ainda meio que vou
+- **01:02:28.20** tem um tedex do detox silvers em que ele
+- **01:02:31.98** fala assim como nasce um movimento né e
+- **01:02:34.20** assim tá todo mundo sentado e um cara
+- **01:02:35.58** começa a dançar
+- **01:02:36.90** ele começa a dançar sozinho e um monte
+- **01:02:39.24** de gente em volta começa a ver um outro
+- **01:02:40.92** levanta e vai dançar junto ele acolhe
+- **01:02:42.66** esse segundo como igual aí um terceiro
+- **01:02:44.52** olha pô eles estão dançando não estão
+- **01:02:45.96** sendo julgados eu vou também assim nasce
+- **01:02:48.12** o líder de um movimento né esse primeiro
+- **01:02:50.10** a dançar é o líder de movimento só que
+- **01:02:52.62** aí chega uma hora que todo mundo começa
+- **01:02:55.62** a dançar junto
+- **01:02:57.60** e alguns ficam sentados esse que ficam
+- **01:03:00.00** sentados agora não são mais o status de
+- **01:03:02.46** cor dançar é o status ficou então ir lá
+- **01:03:04.56** e dançar também por medo de não fazer
+- **01:03:06.72** parte então por causa do frio sim out o
+- **01:03:10.08** efeito mais nada é uma coisa
+- **01:03:10.80** antropológica é uma coisa humana
+- **01:03:12.96** entendeu então qualquer diferença de um
+- **01:03:15.42** movimento com causa para um movimento
+- **01:03:16.68** sem causa não existe um movimento sem
+- **01:03:18.36** causa todo movimento tem uma causa a
+- **01:03:20.40** diferença é essa causa profunda e
+- **01:03:21.66** filosófica ou não essa causa é bonita ou
+- **01:03:23.16** não mas causa existe o aniversário do
+- **01:03:25.26** guanabaraça podia dizer uma vez sem
+- **01:03:26.94** causa comprar uma TV mas para eles iam
+- **01:03:28.50** ser uma causa
+- **01:03:29.76** existe a causa comprar uma TV
+- **01:03:33.18** Agora eu preciso achar uma causa para o
+- **01:03:35.82** click Camboriú que é o portal de
+- **01:03:37.26** Balneário Camboriú aí você precisa
+- **01:03:38.82** construir o briefing no movimento que é
+- **01:03:41.00** criar primeiro o grande ideal o grande
+- **01:03:43.26** ideal a primeira coisa que você cria
+- **01:03:44.16** como é que você cria um grande ideal
+- **01:03:45.30** você vai pegar o seu sistema de crenças
+- **01:03:47.52** e tentar Resumindo uma frase que um
+- **01:03:49.62** sistema de crianças é tudo aquilo que
+- **01:03:50.82** você acredita é tudo a regra que a tua
+- **01:03:52.56** marca caga no mundo você acha que
+- **01:03:54.54** deveria ser se eu pegar esse resumir uma
+- **01:03:56.64** frase Então eu peguei tudo que eu
+- **01:03:57.72** acredito e resumir em o movimento
+- **01:03:58.98** constrói o lucro Você é meu grande ideal
+- **01:04:01.02** aí você vai se posicionar como líder
+- **01:04:03.06** pensar quem sou como é que eu quero ser
+- **01:04:04.86** percebido como que minha comunidade tem
+- **01:04:07.20** que me ver pronto posicionou o líder e o
+- **01:04:09.30** líder é o cara que aponta essa causa
+- **01:04:10.62** aponta esse grande ideal só que só ter
+- **01:04:12.96** uma causa e apontar não adianta porque
+- **01:04:14.58** as pessoas precisam ter alguém para
+- **01:04:15.60** odiar Então você vai botar a culpa em
+- **01:04:17.58** todas as mazelas que a tua comunidade
+- **01:04:19.02** vivem em algum fator externo que é o
+- **01:04:21.00** inimigo Como é o inimigo ameaçador pode
+- **01:04:22.86** ser o prefeito por exemplo pode ser o
+- **01:04:24.30** prefeito
+- **01:04:26.48** E olha que legal o inimigo ameaçador tem
+- **01:04:28.92** que ser mais poderoso e mais ameaçador
+- **01:04:31.62** que o líder que a comunidade porque
+- **01:04:33.48** porque se o líder conseguir derrotar o
+- **01:04:36.18** prefeito sozinho precisava da comunidade
+- **01:04:37.68** não então agora a comunidade inteira vai
+- **01:04:40.56** botar no cu do prefeito entendeu E aí
+- **01:04:42.72** olha que legal a cara dela E aí olha que
+- **01:04:45.12** legal aí existe a identidade da
+- **01:04:47.04** comunidade você precisa criar um mito o
+- **01:04:48.84** mito e a doutrina da comunidade eu nem
+- **01:04:51.60** sei quem é o prefeito daqui tá gente os
+- **01:04:53.58** Prefeito estiver assistindo isso aí
+- **01:04:54.54** desculpa eu não sei quem você é e tá
+- **01:04:56.40** tudo bem tamo junto te amo e que
+- **01:04:58.20** acontece cara você vai ter que criar um
+- **01:05:00.60** mito Rita e a doutrina dessa comunidade
+- **01:05:02.10** que é o quê que são as histórias as
+- **01:05:04.20** práticas e as regras histórias de
+- **01:05:05.58** criação jornada do líder necro
+- **01:05:06.96** narrativas crenças e cones rituais
+- **01:05:08.88** práticas sagradas convicções aí dentro
+- **01:05:11.52** entra em mito rito e doutrina quando
+- **01:05:14.04** você cria isso aí você tem o briefing
+- **01:05:15.60** principal da criação do movimento
+- **01:05:17.60** como eu falei se vocês estão lá anotando
+- **01:05:19.86** né É uma aula Falando nisso não sei como
+- **01:05:23.70** é que tá os comentários porque eu não tô
+- **01:05:24.96** acompanhando quem separa os comentários
+- **01:05:26.28** é a redação a redação a
+- **01:05:29.96** produção que vai separar os comentários
+- **01:05:32.52** e depois enviar para mim mas se você não
+- **01:05:35.82** tá deixando o seu comentário ainda não
+- **01:05:37.98** deixou essa dúvida você provavelmente
+- **01:05:39.12** deve ter uma dúvida aproveita deixa aí a
+- **01:05:42.00** sua pergunta sua dúvida que depois o
+- **01:05:43.74** Davi Ribas ele responde agora vamos
+- **01:05:47.94** trazer isso para um vamos usar um
+- **01:05:50.04** exemplo de produto real de
+- **01:05:52.70** efeito manada todo mundo diz que o
+- **01:05:55.92** iPhone é
+- **01:05:58.58** agora vou dizer eu usei Android a minha
+- **01:06:01.08** vida inteira Nunca tinha usado um Iphone
+- **01:06:02.70** é melhor
+- **01:06:04.50** Calma Vamos lá vamos lá eu uso um um
+- **01:06:07.80** Samsung Note 10 Plus tá poderia
+- **01:06:11.40** atualizar ele para um para um s22 plus
+- **01:06:14.10** Mas tudo bem s22 Ultra agora tem tantos
+- **01:06:17.34** S2 Jessé atualizei atualizei para um
+- **01:06:20.46** iPhone 13 pro Max porque
+- **01:06:23.40** ele é o melhor celular do mundo porque
+- **01:06:24.84** todo mundo tem todo mundo quer Objeto de
+- **01:06:26.76** Desejo tá vou experimentar nunca usei
+- **01:06:29.40** meu iPhone na minha vida só usei Samsung
+- **01:06:30.78** a vida inteira Android a vida inteira
+- **01:06:33.42** então Vamos experimentar comprei um
+- **01:06:35.10** iPhone
+- **01:06:36.54** eu tô usando esse aqui no dia a dia e eu
+- **01:06:39.36** descobri que o iPhone pelo menos na no
+- **01:06:43.02** meu entendimento é coisa de efeito
+- **01:06:44.46** manada de um dizer ele é um celular bom
+- **01:06:46.86** é um celular ótimo ele é ele é muito bom
+- **01:06:49.50** ele é um topo de linha ele tem uma tela
+- **01:06:51.24** [ __ ] a câmera dele eu acho que é [ __ ]
+- **01:06:53.52** Ninguém liga para a tela para câmera as
+- **01:06:55.86** pessoas querem saber da historinha é a
+- **01:06:59.16** marca que tem o grande ideal think
+- **01:07:01.38** diferente
+- **01:07:03.86** a Apple é a marca de pessoas criativas
+- **01:07:06.44** inovadoras revolucionárias inconformadas
+- **01:07:09.78** e que acreditam em segurança que querem
+- **01:07:12.96** pai que querem bem-estar querem ser
+- **01:07:15.30** livre para usar em um sistema seguro
+- **01:07:16.86** isso é o grande ideal é ofende a Apple
+- **01:07:19.86** também é liderada por um cara visionário
+- **01:07:22.26** por um cara inconformado por um líder
+- **01:07:24.18** que era o Steve Jobs e o arquétipo do
+- **01:07:26.28** Steve Jobs é desse cara esse cara novo
+- **01:07:28.74** esse cara é diferente é esse cara
+- **01:07:30.60** inovador então a Apple é a marca das
+- **01:07:32.64** pessoas criativas você compra Samsung
+- **01:07:35.22** mas o cara que pode deixar as
+- **01:07:37.68** funcionalidades da Samsung melhores mas
+- **01:07:39.90** ele não liga para funcionalidade é que
+- **01:07:41.70** tu é um equipamentista tu liga para
+- **01:07:43.32** funcionários tem gente que não liga a
+- **01:07:45.12** pessoa quer fazer parte das pessoas
+- **01:07:46.32** criativas e outra
+- **01:07:48.84** coisa interessante o inimigo a Apple ela
+- **01:07:51.42** tem como inimigo a indústria massificada
+- **01:07:53.82** dos celulares ela tem que comer inimigo
+- **01:07:56.04** Android que é tudo igual é tudo mesma
+- **01:07:58.32** coisa puxar eu me pro Motorola é meio
+- **01:08:00.00** genérico então a Apple é original o
+- **01:08:03.00** Android é o genérico e tem uma
+- **01:08:04.62** comunidade identificada que é um exemplo
+- **01:08:06.12** de identificação da comunidade da Apple
+- **01:08:07.80** o fone Branco antigamente tinha só fones
+- **01:08:10.26** pretos a Apple foi lá e criou o fone
+- **01:08:12.12** branco que aconteceu você tava no parque
+- **01:08:14.04** correndo você via alguém com fone Branco
+- **01:08:15.60** Você pensava essa pessoa parece comigo
+- **01:08:17.96** ela comprou mesmo produto que eu somos
+- **01:08:21.30** criativos somos diferentes somos
+- **01:08:24.36** inovadores então a Apple ela nada mais é
+- **01:08:27.54** do que um movimento e o que faz a Apple
+- **01:08:30.54** ser melhor também por exemplo a câmera
+- **01:08:31.86** do iPhone no Instagram é boa e do resto
+- **01:08:34.50** de todo mundo é uma merda ou seja se
+- **01:08:36.54** você quer ser visto no Instagram você
+- **01:08:38.46** pertencer as pessoas criativas e
+- **01:08:40.62** inovadoras empreendedoras a Apple é a
+- **01:08:43.32** marca do Empreendedor ou seja não é
+- **01:08:45.54** sobre a funcionalidade exato É por isso
+- **01:08:48.18** que é essa discussão que eu queria puxar
+- **01:08:51.36** não é sobre a funcionalidade Ele tem ele
+- **01:08:53.88** é um bom equipamento é para a gente que
+- **01:08:56.94** trabalha com criação de conteúdo eu que
+- **01:08:58.98** faço live por aí e tal muito bom não
+- **01:09:01.92** troco mas para o dia a dia onde eu
+- **01:09:04.68** preciso copiar colar a criar uma coisa
+- **01:09:07.56** no canva ou criar uma coisa sabe criar
+- **01:09:10.32** uma arte Cara eu tenho a canetinha aqui
+- **01:09:13.40** eu tenho funções que o iPhone não tem
+- **01:09:16.02** então então nesse sentido eu entendo que
+- **01:09:19.80** um Ele tem muito mais funcionalidade e o
+- **01:09:22.56** outro ele é muito mais por questão de
+- **01:09:25.52** brainly né mas é porque o branding é
+- **01:09:27.72** muito melhor que a funcionalidade quando
+- **01:09:29.70** eu vou comprar um terno
+- **01:09:33.30** eu muito pouco quero saber qual linha
+- **01:09:35.82** foi usada eu quero saber de qual marca
+- **01:09:37.56** ele é
+- **01:09:39.18** quando eu vou comprar Red Bull porque eu
+- **01:09:42.72** compro Red Bull e não Monster ou Monster
+- **01:09:45.12** ele é um Red Bull porque eu compro token
+- **01:09:47.04** e não Red Bull
+- **01:09:49.86** tudo pelo gosto não não é muito pelo que
+- **01:09:52.68** que tem dentro de um ou de outro é pela
+- **01:09:55.38** marca pelo valor da identidade e do
+- **01:09:57.72** pertencimento No fundo todo mundo que
+- **01:09:59.82** compra um produto que é poder dizer eu
+- **01:10:01.56** sou e eu faço parte e a Apple dominou
+- **01:10:04.26** esse jogo é por isso que eles são a
+- **01:10:05.58** maior marca de celular do mundo
+- **01:10:06.80** movimento
+- **01:10:08.90** no caso no caso por exemplo a Samsung
+- **01:10:12.18** não entendeu isso aí é uma Samsung a
+- **01:10:15.60** Samsung ainda faz marketing falando de
+- **01:10:18.36** funcionalidade Olha a nossa tela é uma
+- **01:10:20.82** tela LCD não sei o quê o nosso câmera do
+- **01:10:24.78** polegada a gente tem um processador Red
+- **01:10:27.60** Dragon clore papo chato a Apple fala
+- **01:10:31.20** mostra uma foto linda de um Safari diz
+- **01:10:33.42** chat on iPhone
+- **01:10:36.26** pronto [ __ ] é muito melhor e é
+- **01:10:39.66** minimalista né é minimalista é chique é
+- **01:10:42.12** de pessoas criativas inovadoras
+- **01:10:43.38** empreendedoras as pessoas limpas é mais
+- **01:10:47.04** criança
+- **01:10:49.80** meio troncho aquele Androide verde não é
+- **01:10:52.92** sexy né eu sou brother do André
+- **01:10:54.54** diamantes sexy Canvas tipo nosso podcast
+- **01:10:57.54** mas no nosso estúdio não é sexy entendeu
+- **01:10:59.70** não é sexy não é sexo você não é sexo
+- **01:11:03.54** não vende vende menos do que Apple
+- **01:11:05.58** porque porque
+- **01:11:07.80** não a gente não é não é envolvente não
+- **01:11:09.48** tem uma historinha gostosa por trás é a
+- **01:11:11.46** [ __ ] da tela l
+- **01:11:12.96** CD é [ __ ] até LCD a maioria das pessoas
+- **01:11:15.30** tem que se [ __ ] até ali ceder só liga
+- **01:11:16.98** pra teleceder o cara que é viciado em
+- **01:11:19.38** placa de vídeo entendeu o cara que quer
+- **01:11:20.70** saber do número das coisas e a maioria
+- **01:11:22.68** das pessoas não quer entendeu então o
+- **01:11:24.84** jogo grande jogo do marketing é contar
+- **01:11:26.40** boas histórias e defender uma causa se a
+- **01:11:29.04** sua marca vende um movimento ela vende
+- **01:11:30.42** mais do que o melhor produto o movimento
+- **01:11:32.16** sempre vende mais do que um produto bom
+- **01:11:34.02** o movimento constrói o lucro eu vou
+- **01:11:36.72** dizer a gente precisava de computador
+- **01:11:37.74** novo aqui pro estúdio né aí o primeiro
+- **01:11:40.50** tivesse experiência com o iPhone eu
+- **01:11:41.64** falei cara eu estava muito inclinado a
+- **01:11:45.06** pegar um Macbook Olha aí porque porque
+- **01:11:47.88** até inclusive o áure Souza que teve aqui
+- **01:11:51.26** ele trabalha com lives ele fala cara
+- **01:11:54.18** compra um Macbook
+- **01:11:56.12** é Bom
+- **01:11:57.80** enfim é estável coisa só que depois de
+- **01:12:01.80** ter adquirido o iPhone pensei não
+- **01:12:03.36** Macbook muito status porque as
+- **01:12:06.06** funcionalidades as coisas que eu preciso
+- **01:12:07.20** provavelmente esteja tudo no Windows tem
+- **01:12:09.54** então então
+- **01:12:12.90** é e para a maioria das pessoas que não
+- **01:12:15.90** edita vídeo mexe com programa basta ser
+- **01:12:18.30** chique por exemplo eu quero comprar vou
+- **01:12:22.02** tô comprando agora um iPad pro
+- **01:12:25.32** E por que não o MacBook Pro N1 que é
+- **01:12:29.16** melhor consigo comprar ele agora porque
+- **01:12:31.86** eu quero iPad pro agora o iPad pro É
+- **01:12:36.24** mais chique é mais tarde parece meio
+- **01:12:37.98** Tony Stark você vai
+- **01:12:42.78** muito mais legal que
+- **01:12:45.42** Sim entendeu então eu tô comprando é
+- **01:12:48.30** disso não é nem melhor mas [ __ ] ser
+- **01:12:51.54** melhor ou não o que vale é o que é a
+- **01:12:54.42** marca é a experiência então você vende
+- **01:12:58.04** desejo pela experiência Eu costumo dizer
+- **01:13:01.44** uma frase minha essa as pessoas não
+- **01:13:03.60** compram produtos compram seus desejos
+- **01:13:06.30** mais profundos embalados em vitrine
+- **01:13:09.06** simbólicas e ideológicas no fundo Tu
+- **01:13:12.12** compra tua sombra embalado numa vitrine
+- **01:13:14.76** chique embalado numa historinha
+- **01:13:18.98** ostentação ela vende Então se Ostentar
+- **01:13:22.82** o Felipe titto conta isso não contou
+- **01:13:25.92** isso em algum lugar
+- **01:13:30.36** ostentação
+- **01:13:32.24** só serve para pobre Olha esses vendedor
+- **01:13:34.98** de curso da internet que mostra Ferrari
+- **01:13:37.80** Lamborghini Porsche para que que eles
+- **01:13:39.66** vendem para o cara para o seu Zé que ele
+- **01:13:41.94** tem que falar vendo a sua moto para
+- **01:13:43.26** comprar meu curso porque o cara que tem
+- **01:13:46.02** eu não se importa com isso por que que
+- **01:13:48.48** eu não faço questão de mostrar uma vida
+- **01:13:51.18** incrível que vive
+- **01:13:53.28** porque o meu cliente ideal também tem
+- **01:13:56.22** essa vida eu vendo para empresários para
+- **01:13:59.46** donos para infoprodutores que já tem
+- **01:14:01.56** resultado criação de movimentos faz
+- **01:14:03.42** muito mais sentido quando você já está
+- **01:14:04.68** mais para lá do jogo do que para cá
+- **01:14:06.08** então Na real eu não preciso ficar
+- **01:14:08.34** mostrando essas coisas porque as pessoas
+- **01:14:09.96** que compram de mim pela minha
+- **01:14:11.64** profundidade pelo meu conhecimento pela
+- **01:14:13.98** capacidade que eu tenho de ser técnico
+- **01:14:15.78** profundo analítico e
+- **01:14:17.90** generalista ao mesmo tempo especialista
+- **01:14:19.94** nos assuntos que eu trago é essa
+- **01:14:22.56** profundidade é esse saber o segredo o
+- **01:14:25.08** princípio de todas as coisas né me dizem
+- **01:14:26.58** Davi um grande poder que você tem é
+- **01:14:29.22** trazer o princípio de todas as coisas se
+- **01:14:31.32** é capaz de explicar as coisas eu digo
+- **01:14:32.64** para você você me pergunta Davi como ter
+- **01:14:34.44** autoridade eu vou começar te dizendo
+- **01:14:35.76** autoridade vem do latim autoritas que é
+- **01:14:39.12** o primeiro a fazer é aquele que faz
+- **01:14:40.68** então autoridade é quem lidera pelo
+- **01:14:42.96** exemplo líder de movimento tem muito
+- **01:14:44.46** mais autoridade que o produtor de
+- **01:14:45.72** conteúdo justamente pelo autoritas Artes
+- **01:14:47.94** que algo do inconsciente coletivo
+- **01:14:51.54** Produza conteúdo no Instagram autoridade
+- **01:14:54.00** então como eu sou admirado por esse
+- **01:14:57.18** conhecimento Por trazer o princípio das
+- **01:14:58.80** coisas eu atraio um público que quer
+- **01:15:00.78** saber o princípio das coisas enquanto se
+- **01:15:02.70** eu ficasse só mostrando a [ __ ] do Tag
+- **01:15:04.56** Heuer [ __ ] do Rolex a [ __ ] do
+- **01:15:06.86** inclusive Tag Heuer não vende Rolex
+- **01:15:09.96** vende porque o Rolex é mais conhecido
+- **01:15:11.40** por que tem menos dinheiro Tag Heuer é
+- **01:15:13.86** mais conhecido da galerinha mas
+- **01:15:15.84** patota apesar de ser melhor eu achar o
+- **01:15:18.06** Tag Heuer muito mais legal que o Alex eu
+- **01:15:20.64** falo o carreira é mais bonito que o
+- **01:15:22.20** submarine né
+- **01:15:23.30** marcaram o fundo do seu preço é pela
+- **01:15:25.74** estética
+- **01:15:26.66** só que as pessoas que estão no nível
+- **01:15:29.58** mais de lado aqui de cá se preocupam
+- **01:15:31.68** mais com a estética enquanto quem tá no
+- **01:15:34.86** nível de Kaká que é o preço porque que é
+- **01:15:36.42** o status do preço tanto que eu digo que
+- **01:15:38.34** Rolex Submarino é o relógio mais
+- **01:15:39.78** genérico que tem no mundo velho
+- **01:15:41.36** é do cara que quer mostrar que tem Rolex
+- **01:15:43.86** então ele compra o Rolex de entrada só
+- **01:15:45.66** para ter o Rolex logo
+- **01:15:47.94** entendeu Você não gosta de relógio você
+- **01:15:50.16** só quer mostrar que você é rico é isso
+- **01:15:51.96** que eu vejo voltando para o assunto do
+- **01:15:53.52** iPhone tem gente que tal nem sei se
+- **01:15:54.90** gosta de iPhone ou não talvez nunca usou
+- **01:15:57.12** um Android Só uso iPhone na vida inteira
+- **01:15:58.68** porque ele só quer mostrar que tem um
+- **01:16:01.20** iPhone mas isso é o valor da marca né
+- **01:16:03.60** esse é o poder de uma marca o poder de
+- **01:16:06.72** uma marca tá aí e quando essa marca Vem
+- **01:16:08.82** de um movimento eles poderiam normal
+- **01:16:10.02** porque aí o cara que não troca cara
+- **01:16:11.52** nunca vai trocar porque ele faz parte
+- **01:16:12.84** daquela causa aquela ele toca ele
+- **01:16:15.48** emocionalmente toca ele profundamente
+- **01:16:17.10** então ele vai mudar cara isso é para
+- **01:16:19.38** ostentação e toda essa questão sim mas
+- **01:16:23.94** eu não preciso então deixar porque a
+- **01:16:26.64** vida inteira que eu vejo os gurus e
+- **01:16:29.22** muita gente ensinando é de que tu
+- **01:16:31.14** precisa mostrar que tem para que o outro
+- **01:16:32.82** vê só se ele for pobre pois é se você
+- **01:16:35.40** vende para um público que não tem o que
+- **01:16:37.26** você quer ter quer dizer que não tem o
+- **01:16:38.88** que você tem
+- **01:16:39.72** aí você precisa mostrar
+- **01:16:41.82** agora você vende um público Você tem que
+- **01:16:44.22** sempre vender o que a pessoa não tem
+- **01:16:45.80** necessidade oferta demanda se você vende
+- **01:16:49.32** dinheiro e a pessoa não tem dinheiro
+- **01:16:50.58** você precisa mostrar que tem dinheiro
+- **01:16:51.72** agora você vem de conhecimento tem a
+- **01:16:53.88** pessoa não tem conhecimento você tem que
+- **01:16:55.08** mostrar que tem conhecimento então a
+- **01:16:57.06** pessoa não precisa deixar de ser ela
+- **01:16:58.44** para ser um líder de movimento você
+- **01:17:01.98** precisa ter aquilo que eu tô comunidade
+- **01:17:03.18** quer será aquilo que eu sou comunidade
+- **01:17:05.16** quer ser se liderar pelo exemplo eu
+- **01:17:07.38** costumo dizer sempre que a autoridade
+- **01:17:09.06** percebida é tão poderosa quanto a
+- **01:17:11.88** declarada tem gente que diz ai
+- **01:17:13.20** autoridade percebida é melhor do que a
+- **01:17:16.74** declarada não existe melhor eu preciso
+- **01:17:18.90** ter autoridade percebida e a autoridade
+- **01:17:21.00** declarada que que é autoridade percebida
+- **01:17:22.62** eu entro aqui e se eu tô vestindo de uma
+- **01:17:25.32** maneira x se eu tô com um relógio cheio
+- **01:17:27.30** se eu tô com tnxx eu tô com percepção x
+- **01:17:30.06** cabelo x carro X é uma autoridade
+- **01:17:32.10** percebida por símbolos não é sobre a
+- **01:17:35.04** marcação produto é sobre o símbolo por
+- **01:17:36.60** exemplo sabe porque carro de luxo tem
+- **01:17:38.82** tanto sucesso
+- **01:17:40.38** porque o carro remete ao cavalo
+- **01:17:43.68** e antigamente o cavaleiro com o melhor
+- **01:17:45.78** cavalo era o Cavaleiro mais poderoso com
+- **01:17:48.84** cavalo marrobusto então quanto mais
+- **01:17:51.12** esportivo o seu carro mais robusto seu
+- **01:17:53.34** cavalo é por isso que se mede a potência
+- **01:17:55.44** de um carro em cavalo
+- **01:17:58.92** tudo é para remeter lá na O cavalo é
+- **01:18:02.04** simbólico tá no inconsciente coletivo o
+- **01:18:03.66** carro o carro é o novo cavalo entendeu
+- **01:18:06.30** assim como um relógio
+- **01:18:09.12** ele é um novo medalhão
+- **01:18:11.18** assim como o terno é a nova armadura O
+- **01:18:15.42** Guerreiro ele tinha
+- **01:18:17.64** o meu cavaleiro ele tinha a sua sua
+- **01:18:20.88** armadura e o Lord tinha armadura do
+- **01:18:23.40** Lorde
+- **01:18:24.72** a roupa do rei é uma roupa
+- **01:18:26.88** desconfortável e pozuda enquanto a roupa
+- **01:18:29.64** do homem em comum é uma roupa
+- **01:18:30.90** confortável então quando eu visto uma
+- **01:18:33.60** roupa que ela é menos confortável Talvez
+- **01:18:35.22** um sapato duro uma lapela Grossa eu tô
+- **01:18:38.16** remetendo a roupa dos Reis Enquanto Você
+- **01:18:40.50** usa um moletom uma roupa fácil uma roupa
+- **01:18:42.36** para o trabalho que é uma roupa do que
+- **01:18:44.16** dos plebeus eu já tô de plebeu aqui
+- **01:18:46.68** então a roupa mais confortável ela passa
+- **01:18:48.84** uma visão de pé Plebe e a roupa mais
+- **01:18:51.96** chiquérrima que dizem a roupa mais
+- **01:18:53.88** social passa uma visão de Realeza para o
+- **01:18:56.70** inconsciente então assim eu economizo
+- **01:18:58.68** cop eu economizo com vencimento se eu
+- **01:19:01.14** chego bem vestido eu passo uma mensagem
+- **01:19:03.20** que eu tenho inconsciente capta eu
+- **01:19:06.24** brinquei que isso aqui é o mago é que o
+- **01:19:07.56** mago usa capa do Mago o mago tem a capa
+- **01:19:10.62** numa água então se eu chego com a capa
+- **01:19:11.82** do Mago sem identifica mago eu não
+- **01:19:14.16** preciso explicar o mago eu não preciso
+- **01:19:15.96** explicar o arquétipo do Mago você já me
+- **01:19:17.46** pega como maquete do Mago você vai fazer
+- **01:19:19.14** perguntas direcionadas para o mago
+- **01:19:21.00** porque eu já captei pela inconsciente
+- **01:19:22.20** enquanto se eu chegasse com uma camisa
+- **01:19:23.82** preta básica Homem Comum vou fazer
+- **01:19:26.40** pergunta de homem com um vou perguntar
+- **01:19:28.20** do dia a dia dele da vida dele então
+- **01:19:29.76** assim assim você consegue usar do que
+- **01:19:33.42** existe de código fonte na outra pessoa
+- **01:19:36.66** para gerar mensagens nela é comunicação
+- **01:19:38.82** a comunicação não verbal é muito mais
+- **01:19:40.74** poderosa que é verbal entendeu então com
+- **01:19:43.46** com entendimento de arquétipos símbolos
+- **01:19:46.32** inconsciente coletivo semiótica eu
+- **01:19:48.36** economizo cop o entendimento de criação
+- **01:19:50.40** de movimento eu economizo com vencimento
+- **01:19:52.26** E aí eu te faço pertencer a uma causa
+- **01:19:55.16** que por ser uma causa intencional por
+- **01:19:57.66** ter inconsciente vira top of mind do teu
+- **01:20:00.18** inconsciente e assim eu tenho para
+- **01:20:01.74** sempre a tua atenção a tua paixão o teu
+- **01:20:04.44** amor e a tua fidelidade eu mexo com a
+- **01:20:07.98** tua identidade e com teu pertencimento
+- **01:20:09.86** inconsciente coletivo mexe com a
+- **01:20:11.88** identidade criação de movimento cresce
+- **01:20:13.56** mexe né com o pertencimento é por isso
+- **01:20:16.80** que um dos pilares da criação de
+- **01:20:18.30** movimento é o líder corajoso e dentro de
+- **01:20:20.16** líder corajoso tem um posicionamento
+- **01:20:21.54** arquivo do líder
+- **01:20:23.84** eu como um host de Podcast por exemplo
+- **01:20:26.82** né eu não não
+- **01:20:29.12** eu não sofistico muito a minha
+- **01:20:31.50** vestimenta por exemplo o cliente está aí
+- **01:20:33.48** todo galã eu eu tô todo desleixado né
+- **01:20:37.20** Sempre normalmente eu tô desleixado nos
+- **01:20:39.36** podcast já teve o primeiro
+- **01:20:40.44** principalmente os primeiros podcasts que
+- **01:20:42.12** eu não fase que deixava a barba grandona
+- **01:20:43.74** assim a barba toda hoje ainda nem fui no
+- **01:20:46.26** barbeiro
+- **01:20:47.24** mas enfim eu sempre fui muito desleixado
+- **01:20:50.46** porque eu assisti o flow e eu me
+- **01:20:53.58** conectava com Flow e ali o
+- **01:20:56.40** Igor e o Monark eles eram os cara que
+- **01:20:58.56** estavam de chinelo e botava um pezão em
+- **01:21:00.66** cima da mesa tá ligado e eu me conectava
+- **01:21:02.76** com aquilo Ah então como referência não
+- **01:21:05.64** preciso tá bem vestido Nossa é mas isso
+- **01:21:08.40** aí vai deitar que é o teu público alvo
+- **01:21:10.26** também
+- **01:21:11.82** entendeu o jeito o flow sempre quis
+- **01:21:14.28** falar com a massa com o povão com
+- **01:21:16.62** adolescente então eles conectava com
+- **01:21:19.38** esse público pensa assim tá
+- **01:21:22.20** é legal rosto de Podcast por um lado ser
+- **01:21:25.50** homem comum ter arquétipo do órfão ou do
+- **01:21:28.26** Homem Comum porque o Homem Comum eles
+- **01:21:30.12** conecta ele é neutro
+- **01:21:31.98** Então como host estão no nome em comum
+- **01:21:34.56** você traz neutralidade isso é da foco ao
+- **01:21:37.62** convidado a arquétipo do convidado
+- **01:21:38.90** enquanto se você tivesse um arquétipo
+- **01:21:41.04** muito bem definido talvez você
+- **01:21:42.36** naturalidade acabasse sim e o convidado
+- **01:21:44.40** ficasse meio obsoleto entendeu então é o
+- **01:21:47.34** foco da coisa se fosse um podcast talvez
+- **01:21:49.68** que fosse uma conversa no sentido de
+- **01:21:52.08** tipo você falando e eu falando e eu você
+- **01:21:53.64** falando e eu falando talvez eu tô
+- **01:21:54.72** personalidade mais forte engajar também
+- **01:21:56.10** entendeu então como é que você Define um
+- **01:21:59.16** posicionamento arquivo que eu tenho que
+- **01:22:00.30** entender minha imagem minha narrativa ou
+- **01:22:02.52** seja quem como é que você vai me
+- **01:22:04.14** perceber
+- **01:22:05.46** né E quem eu quero atrair como que é
+- **01:22:08.04** você percebido Qual o público que era
+- **01:22:09.30** trair qual que vai ser minha comunidade
+- **01:22:10.50** assim você entende o posicionamento de
+- **01:22:12.18** um líder sacou Eu normalmente quando é
+- **01:22:15.24** mulher né eu coloco uma camisa mais
+- **01:22:17.52** social e tal Porque eu entendo que a
+- **01:22:20.70** mulher ela vai se sentir mais
+- **01:22:21.60** confortável tá numa mesa conversando com
+- **01:22:23.52** um cara que ela tá aqui numa mesa
+- **01:22:25.38** conversando com alguém abrindo a vida
+- **01:22:27.18** dela então se eu tiver mais melhor
+- **01:22:29.82** vestido na frente de uma mulher é melhor
+- **01:22:32.46** para questão de identificação né para
+- **01:22:35.28** essa questão
+- **01:22:37.56** quando tá melhor vestido você ativa e
+- **01:22:40.38** conscientemente quando você tá
+- **01:22:41.52** pessoalmente social o arquétipo do
+- **01:22:43.38** governante e governante ele é o quê pai
+- **01:22:47.58** e a mulher se sente confortável perto do
+- **01:22:49.98** próprio pai então inconscientemente você
+- **01:22:53.28** acaba ocupando o papel do pai e ela
+- **01:22:55.50** sente confortável para se abrir com você
+- **01:23:00.62** então eu o ideal seria por exemplo eu eu
+- **01:23:05.28** ler cada convidado e meio que aí que tá
+- **01:23:10.08** eu devo eu devo me adaptar ao público
+- **01:23:12.78** que tá me assistindo ou o convidado que
+- **01:23:14.88** eu tô recebendo ao público que está te
+- **01:23:16.50** assistindo porque independente do
+- **01:23:18.60** convidado é sempre você não é porque o
+- **01:23:21.36** flow tem tanta viu porque eles fizeram
+- **01:23:23.40** uma criação de comunidade ali e havia
+- **01:23:25.74** normalmente não é do convidado tenha
+- **01:23:27.30** vindo convidado mas a vida do Flow
+- **01:23:28.98** também tem aquele público fiel que sou
+- **01:23:31.32** convidado foi desconhecido
+- **01:23:34.14** tem gente assistindo sim entendeu Era
+- **01:23:37.32** por isso que assistiu o flower hoje eu
+- **01:23:39.18** não uso acompanha esse convidado ele for
+- **01:23:41.70** relevante exato Porque antes eu assistia
+- **01:23:44.04** pela conexão pela comunidade pela pela
+- **01:23:48.12** dupla de Hostel o Monark ele equilibrava
+- **01:23:51.36** o debate ali com o Igor enquanto o Igor
+- **01:23:53.28** era muito racional Monark era o viajão e
+- **01:23:55.40** ali tinha um equilíbrio entre os dois
+- **01:23:57.78** exatamente então percebe como eles
+- **01:23:59.88** falavam para o público deles que esse
+- **01:24:01.98** adolescente meu Rebelde capitalista e
+- **01:24:04.38** essa galera foi todo Monark talks que
+- **01:24:06.96** agora esse podcast na rua capitalista
+- **01:24:08.52** maconha e [ __ ] a [ __ ] toda eu vou
+- **01:24:10.50** questionar tudo enquanto o Igor Já é
+- **01:24:13.32** mais um perfil entrevistador é Me conta
+- **01:24:15.24** mais vamos ver mas eu não acho isso
+- **01:24:16.88** Então na verdade o que acontece você tem
+- **01:24:19.38** que pensar no teu público que você tem
+- **01:24:21.00** que começar a querer criar um público
+- **01:24:22.14** Fiel
+- **01:24:24.66** entendeu senão você fica muito Refém Da
+- **01:24:26.94** minha audiência se ela resolver vir ou
+- **01:24:28.26** não E como eu vou em um monte de Podcast
+- **01:24:30.30** talvez a minha audiência não queria
+- **01:24:32.04** necessariamente vir ao vivo em mais um
+- **01:24:33.36** vocês vão esperar os cortes até porque
+- **01:24:35.10** eletrifica muito mais a preguiça deles é
+- **01:24:37.08** esperado ele ele sabem que eu vou postar
+- **01:24:38.76** a [ __ ] do corte para virarizar vocês
+- **01:24:40.62** espera um corte e aí o corte faz eles
+- **01:24:42.84** assistiram gravado depois porque eles
+- **01:24:44.28** podem matar dois x poder assistir no
+- **01:24:45.84** banho né de manhã cedo tomando café eu
+- **01:24:49.80** sei o comportamento da minha audiência
+- **01:24:51.06** minha audiência é assim como é que
+- **01:24:52.56** funciona o meu funil eu posto corte eles
+- **01:24:54.48** falam que podcast é esse eu falo tal aí
+- **01:24:56.28** começa as views
+- **01:24:57.72** porque porque nego vai assistindo
+- **01:24:59.10** durante o dia não porque é empresário
+- **01:25:00.96** então aumente ele não para para assistir
+- **01:25:03.00** um podcast Ele tá trabalhando tá fazendo
+- **01:25:04.50** outras coisas dentro da família mas
+- **01:25:06.06** enquanto ele corre enquanto ele malha
+- **01:25:07.44** enquanto ele tá no carro ele tá ouvindo
+- **01:25:09.78** ele tá vendo entendeu Só que você fica
+- **01:25:12.84** refém disso ou se tem um público de
+- **01:25:14.88** alguém que é uma pessoa que ensina
+- **01:25:16.62** meditação de manhã à noite nunca que
+- **01:25:18.90** essa pessoa vai parar para assistir um
+- **01:25:19.86** pão de queijo
+- **01:25:21.12** você fica refém do público da pessoa
+- **01:25:23.34** agora quando você cria um público cativo
+- **01:25:25.56** teu que se identifica contigo com a tua
+- **01:25:27.72** personalidade com teu jeito ele sempre
+- **01:25:29.88** vão estar aqui para ver você e eu
+- **01:25:32.04** necessariamente preciso no caso aqui
+- **01:25:33.84** vamos falando de mim falando podcast
+- **01:25:35.76** enfim eu preciso ter uma causa para
+- **01:25:37.68** engajar ou dá para fazer isso sem causa
+- **01:25:39.72** nenhum tem uma causa muito mais
+- **01:25:43.68** criação de movimento é estratégia de
+- **01:25:45.60** marketing mais poderosa que existe
+- **01:25:47.82** no caso o ideal seria eu repensar tudo
+- **01:25:50.70** que eu tô fazendo e colocar você vai
+- **01:25:53.22** começar essa estratégia Então você vai
+- **01:25:54.66** pensar Qual que é o ideal do Camboriú
+- **01:25:57.66** Qual é o nosso grande ideal a nossa
+- **01:25:59.22** grande causa o que que resume nossas
+- **01:26:00.84** crianças quem é nosso Líder eu como é
+- **01:26:03.18** que eu quero ser percebido eu quero
+- **01:26:04.86** atrair quem é o nosso inimigo quem é
+- **01:26:08.04** Nossa Comunidade Nosso cliente ideal
+- **01:26:09.36** então é muito exercício de
+- **01:26:10.98** autoconhecimento percebe então coisa
+- **01:26:13.38** interessante que é antes de sair de casa
+- **01:26:14.94** olha o quintal tá aí já a resposta tá aí
+- **01:26:17.82** tá plantado no teu quintal que você tá
+- **01:26:19.68** procurando lá fora Só que você tem que
+- **01:26:21.30** intencionalizar Ah entendi deixa eu me
+- **01:26:23.64** questionar talvez você nunca tenha nem
+- **01:26:25.50** se questionado sobre isso nunca vou
+- **01:26:27.84** pensar que o camburão Preto você tem uma
+- **01:26:30.00** causa precisa ter uma mensagem maior a
+- **01:26:32.28** mensagem do Flow era o questionamento
+- **01:26:35.54** não tem também vamos questionar tudo
+- **01:26:38.36** mamãe falei que mamãe foi cancelei mamãe
+- **01:26:43.34** mamãe perdeu o mandato
+- **01:26:46.88** vamos questionar tudo elas são fáceis
+- **01:26:50.46** porque elas
+- **01:26:53.00** e tem coisas
+- **01:26:54.92** tem coisas que derrubam por exemplo ele
+- **01:26:57.66** ele antes de se tornar um candidato a
+- **01:27:00.42** Governador Ele pisou na bola e isso tem
+- **01:27:05.70** que resolver em questão de arquétipo em
+- **01:27:07.50** questão de posicionamento você demora
+- **01:27:09.66** anos para construir uma reputação
+- **01:27:11.16** segundo foi destruir sabe as pessoas
+- **01:27:13.74** lembram muito mais do negativo elas vão
+- **01:27:15.42** odiar muito mais fácil do que amam é
+- **01:27:17.22** muito difícil eu construir um amor por
+- **01:27:19.14** você quanto tempo você demorou para
+- **01:27:20.82** construir amor pela tua esposa e
+- **01:27:22.80** vice-versa vocês tiveram que ter um
+- **01:27:25.38** relacionamento né passar pela paixão
+- **01:27:27.54** conviver e virar amor agora a primeira
+- **01:27:31.14** merda que um faz acabou
+- **01:27:34.64** a primeira merda pesada que não faz
+- **01:27:36.84** Acabou então é muito mais fácil você
+- **01:27:38.82** destruído e construir uma lei natural
+- **01:27:40.76** para construir essa parede e tijolo por
+- **01:27:43.32** tijolo para destruir uma retada o cara
+- **01:27:45.72** vai ter um pouco mais de trabalho vai
+- **01:27:47.58** levar um pouco mais de tempo mas ele ele
+- **01:27:49.52** consegue rever igual o Lula né é
+- **01:27:51.96** reconstruível o Lula que tava com o
+- **01:27:54.24** estereótipo de ladrão um cara ladrão
+- **01:27:56.10** ladrão e ele mesmo assim ele saiu
+- **01:27:57.84** candidato e
+- **01:27:59.24** vai para frente
+- **01:28:01.28** meu palpite aqui é difícil reverter
+- **01:28:03.78** apesar de ser possível é difícil de
+- **01:28:05.82** reverter
+- **01:28:06.98** ele é um exemplo de que deu a volta por
+- **01:28:09.66** cima ou
+- **01:28:11.60** o passado fala o passado de
+- **01:28:15.24** o que que o que que vale mais nessa
+- **01:28:17.28** questão aí qual que tem peso maior o
+- **01:28:19.50** inimigo que é o bolsonaro o passado o
+- **01:28:22.56** inimigo do governo que ele fez um
+- **01:28:23.82** inimigo o inimigo É muita gente tá
+- **01:28:26.10** voltando no Lula não porque gosta do
+- **01:28:28.08** Lula a própria Simone tebeth apoiou ele
+- **01:28:30.90** assim o próprio Ciro agora por ele assim
+- **01:28:32.76** não porque eu gosto dele é porque o
+- **01:28:35.64** bolsonaro do outro lado biruleiro do
+- **01:28:37.86** outro lado é muito pior e depois tá a
+- **01:28:41.04** mesma coisa tem gente que tá voltando
+- **01:28:41.94** porque gosta dele mas por cachorro
+- **01:28:44.04** ladrão Supremo que vai transformar o
+- **01:28:45.72** Brasil na Venezuela então o inimigo
+- **01:28:47.70** comum ele é um ponto muito chave aí
+- **01:28:49.74** talvez o grande ideal e o inimigo sejam
+- **01:28:53.34** a grande dinâmica
+- **01:28:55.28** que tá um tempo inteiro ou Líder o
+- **01:28:57.96** inimigo né que é o herói o vilão o herói
+- **01:28:59.82** e o fora da lei essa infração dinâmica o
+- **01:29:02.22** engraçado que nem eleição passada o
+- **01:29:03.84** inimigo era o PT vamos voltar no
+- **01:29:05.88** bolsonaro contra o PT para não deixar o
+- **01:29:08.22** PT voltar ao poder sim e agora inverteu
+- **01:29:11.22** isso agora vamos voltar no PT para não
+- **01:29:13.86** deixar o bolsonaro é porque você sempre
+- **01:29:16.62** vai contra quem tá lá né o bolsonaro
+- **01:29:18.06** agora é governa ele já foi oposição
+- **01:29:19.56** galera
+- **01:29:20.78** então A ideia é sempre ser do contrato é
+- **01:29:24.60** a ideia é assim o bolsonaro ele era
+- **01:29:26.04** Rebelde até virar governo agora o
+- **01:29:28.44** Rebelde é o cara que tá querendo
+- **01:29:29.46** derrubar o governo né É sempre essa
+- **01:29:31.68** dinâmica de existe alguém que é o status
+- **01:29:33.78** quo existe alguém que destrói status quo
+- **01:29:35.58** só que o sonho do Oprimido é sempre
+- **01:29:37.62** virar o opressor então em Cuba teve a
+- **01:29:40.08** revolução virar o governo e na Rússia
+- **01:29:41.82** teve a revolução Virada do Governo na
+- **01:29:43.98** nos Estados Unidos em todo lugar cara
+- **01:29:45.84** todo lugar do mundo tanto de direita
+- **01:29:47.76** quando de esquerda quanto no centro
+- **01:29:48.72** sempre existe um rebelde que vira herói
+- **01:29:52.62** e vira o governo Porque existe uma
+- **01:29:54.78** jornada padrão do líder que é uma
+- **01:29:56.70** jornada arquetípica que é fora da lei
+- **01:29:59.72** amante herói governante mago sabe
+- **01:30:04.44** percebe todo filme looks Harry Potter
+- **01:30:07.56** ele começa ele começa Rebelde virou
+- **01:30:11.10** amante apaixonado o sonhador vai para o
+- **01:30:14.34** herói o destemido ousado vira governo a
+- **01:30:17.28** ordem e depois vira um Mago um sábio
+- **01:30:19.56** virar a virtude e a sabedoria ouvir a
+- **01:30:22.56** transformação e a profundidade é uma
+- **01:30:24.48** jornada do inconsciente percebe o cinema
+- **01:30:27.68** Hollywood o Netflix eles usam isso para
+- **01:30:31.56** construção dos personagens e das
+- **01:30:33.24** narrativas
+- **01:30:34.76** e constando narrativa
+- **01:30:39.14** é tão gostoso de assistir porque o José
+- **01:30:42.42** ficando meio construiu junto com o Jorge
+- **01:30:44.04** Lucas né então ele trouxe aquela coisa
+- **01:30:46.44** do chamado Aventura recusa do chamado
+- **01:30:48.30** encontro comentou
+- **01:30:50.00** Aliados em inimigos provação provação
+- **01:30:52.50** final é a jornada do Herói é o monomito
+- **01:30:55.64** todas as histórias do mundo são iguais
+- **01:30:57.60** jornada do Herói
+- **01:30:59.64** e essa questão de jornada do Herói é
+- **01:31:03.12** engraçado que uma coisa comum
+- **01:31:04.26** normalmente em mentores né
+- **01:31:07.34** tu diria que eles que rola uma mentira
+- **01:31:10.68** ali porque eu comecei de baixo eu vendia
+- **01:31:12.66** bala no sinal não rola uma mentira eu
+- **01:31:14.64** acho eu acho que rola uma coisa que até
+- **01:31:17.04** eu mesmo faço e assumo para minha
+- **01:31:18.66** audiência Eu só conto o que vende
+- **01:31:22.68** parte da minha história que é
+- **01:31:23.88** desinteressante para que que eu vou
+- **01:31:25.14** contar para perder tempo mas será que
+- **01:31:27.00** todo mundo teve mais ou menos a mesma
+- **01:31:29.64** história teve esse ponto em comum
+- **01:31:34.22** nem pro pão mas é uma outra assim a
+- **01:31:37.02** maioria contanto que limpava o Marçal
+- **01:31:39.06** Que ele para se conectar e vir com a
+- **01:31:41.40** jornada do Herói e ele diz é porque eu
+- **01:31:43.50** estudava no colégio público
+- **01:31:45.24** cara mas a gente tem coisa de público
+- **01:31:46.92** não é grande
+- **01:31:48.98** que exagera que diz assim tipo eu
+- **01:31:51.54** passava fome morava em frente a um lixão
+- **01:31:54.18** E um assassino passando na minha porta
+- **01:31:55.86** todo dia até que eu descobri o marketing
+- **01:31:58.26** digital aí Mudei minha vida e tá tudo
+- **01:32:01.08** bem tá tudo certo isso acontece né é que
+- **01:32:03.66** a jornada do Herói ela é um padrão
+- **01:32:05.22** inconsciente muito forte no ser humano
+- **01:32:08.04** tá não tem inconsciente coletivo muito
+- **01:32:10.02** forte tá no inconsciente coletivo geral
+- **01:32:11.82** né Muito forte Android você olhar a
+- **01:32:14.16** Bíblia se olhar a mitologia grega
+- **01:32:15.90** mitologia nórdica é tudo Sempre jornada
+- **01:32:18.06** não é sempre aquela coisa o cara que era
+- **01:32:20.10** contra o status quo era Rebelde e se
+- **01:32:21.66** apaixonou ficou apaixonada pela sua
+- **01:32:23.64** causa virou um herói e passou por
+- **01:32:25.86** provações se tornou o governo
+- **01:32:28.40** venceu na vida sempre existe essa
+- **01:32:30.84** jornada inconsciente é um padrão do
+- **01:32:32.82** nosso inconsciente é uma busca que a
+- **01:32:34.32** gente faz a gente vive várias jornadas
+- **01:32:36.36** do Herói na nossa vida também né percebe
+- **01:32:38.52** Então na verdade o padrão está aí só usa
+- **01:32:41.04** ele a favor da tua causa eu poderia eu
+- **01:32:44.58** Se for ter alguma história para contar
+- **01:32:47.16** eu tenho a jornada do Herói né que
+- **01:32:49.52** organicamente a minha vida lá na minha
+- **01:32:52.62** infância era difícil não sei o quê se eu
+- **01:32:54.18** fosse contar
+- **01:32:55.56** eu tenho a jornada do Herói e só que o
+- **01:32:59.40** meu o meu a minha consciência me sabota
+- **01:33:01.68** que que é a eu vou parecer um mentiroso
+- **01:33:06.24** igual alguns que são mentirosos
+- **01:33:08.10** mentirosos entendeu você esteja perdendo
+- **01:33:11.34** muito resultado por medo de parecer uma
+- **01:33:13.50** coisa que você não apareceu está
+- **01:33:15.54** antecipando uma merda que ainda nem
+- **01:33:16.80** aconteceu Sabe às vezes a gente só bota
+- **01:33:19.20** nossas próprias ideias por medo da
+- **01:33:21.78** possibilidade de dar errado
+- **01:33:23.84** pena dar errado [ __ ] depois tu vê que
+- **01:33:26.34** que você faz Dá que dá certo entendeu
+- **01:33:28.32** então e muitas vezes a gente só bota as
+- **01:33:31.50** ideias muita gente compra mentoria ou
+- **01:33:33.42** alguma coisa que já sabia só precisava
+- **01:33:35.22** de alguém que você admira mais que você
+- **01:33:36.42** mesmo para te dizer eu vou ler Chegou
+- **01:33:39.72** alguma mensagem aqui diz aí vamos vamos
+- **01:33:41.70** ler aqui o a produção tá separando as
+- **01:33:45.06** mensagens que estão chegando então se
+- **01:33:46.38** você não deixou sua pergunta ainda deixa
+- **01:33:47.88** sua pergunta que vai ser selecionado e a
+- **01:33:50.58** gente vai ler o Romão paterno ele diz
+- **01:33:53.10** boa noite tem que fazer um projeto que
+- **01:33:55.50** diretamente ao povo mais carente como
+- **01:33:58.50** ele vem fazer eu não sei não entendi
+- **01:33:59.94** esse comentário enfim
+- **01:34:01.52** [Música]
+- **01:34:04.46** Ah tá na questão do bolsonaro e do Lula
+- **01:34:07.14** né de que o cara tem que ir para o povo
+- **01:34:08.94** mais carente não só agora por exemplo o
+- **01:34:12.30** Lula já tem o povo mais carente eles
+- **01:34:14.64** devem reformular essa pergunta aqui eles
+- **01:34:17.46** devem se comunicar o tempo inteiro só
+- **01:34:20.34** com o povo mais carente o Lula já foi
+- **01:34:22.86** eleito pelo povo magicamente o Nordeste
+- **01:34:24.66** que é a parte mais pobre do Brasil já
+- **01:34:26.64** votou no Lula quem que o Lula tem que
+- **01:34:28.68** ganhar agora a classe média que ficou
+- **01:34:31.68** dividida entre si o tablet e bolsonaro
+- **01:34:33.68** ele precisa ganhar essa galera enquanto
+- **01:34:35.58** o bolsonaro não o bolsonaro já ganhou na
+- **01:34:38.28** classe média ele precisa agora se
+- **01:34:39.72** comunicar com mais pobres é por isso que
+- **01:34:41.40** cada vez mais o bolsonaro vai mais pra
+- **01:34:43.14** narrativa de homem comum e o Lula vai
+- **01:34:45.36** mais para uma narrativa de governante
+- **01:34:46.44** porque é o público-alvo que eles querem
+- **01:34:48.18** atrair percebe entendi a Kátia Roberta
+- **01:34:51.96** Vidal
+- **01:34:53.28** Ela disse assim porém sempre tem ter em
+- **01:34:56.58** mente que pessoas de má fé aquela deve
+- **01:34:59.64** estar completando algum outro comentário
+- **01:35:01.02** que não chegou aqui porém sempre teve fé
+- **01:35:04.74** sempre vai existir tá igual coração de
+- **01:35:06.18** movimentos você pode usar criação de
+- **01:35:07.98** movimento para recriar o nazismo ou para
+- **01:35:09.78** libertar as pessoas com mensagem muito
+- **01:35:11.22** positiva vai das tuas virtudes o padrão
+- **01:35:13.80** é sempre o mesmo para mim não existe bem
+- **01:35:15.30** mal Inclusive a gente pode chegar lá uma
+- **01:35:16.56** hora
+- **01:35:17.60** a Tânia Maria Mara Santos ela disse que
+- **01:35:21.90** rapaz novo e inteligente 20 anos com 20
+- **01:35:25.32** anos tu já tem todos os conhecimentos
+- **01:35:27.06** imagina
+- **01:35:27.86** quando chegar aos 30 tomar uma velha tu
+- **01:35:30.90** usa esse bigodinho aí para para parecer
+- **01:35:32.46** mais velho bigode a roupa preta assim
+- **01:35:35.78** rapaz novo inteligente
+- **01:35:38.76** Essa é o diferencial das pessoas mais
+- **01:35:40.86** velhas com a nova geração adoro o
+- **01:35:43.50** programa Mas minha mente não consegue
+- **01:35:45.66** acompanhar o convidado Que bom Tu tá
+- **01:35:48.72** numa outra frequência digamos assim
+- **01:35:49.92** parabéns pelo programa e pelos
+- **01:35:51.48** convidados que participa Obrigado Tânia
+- **01:35:54.08** deu para deixar claro aqui que ela
+- **01:35:56.22** entendeu que o convidado que é igual eu
+- **01:35:58.86** te apresentei Nisso porque tu tá acima
+- **01:36:00.24** da média né
+- **01:36:01.70** 0.5 que aí eu vou parecer falando
+- **01:36:04.14** devagar igual aquela gente chata é que
+- **01:36:06.12** Tânia Deixa eu te explicar eu tô aqui
+- **01:36:07.98** focado na galera do edital no edital
+- **01:36:10.92** processo acelerado então você não falar
+- **01:36:12.42** rápido não retém e eu quero vender Então
+- **01:36:14.64** eu preciso reter
+- **01:36:15.80** o povo do digital ele tá acostumado a
+- **01:36:18.30** assistir o vídeo em um e-mail ali 1,25
+- **01:36:20.76** pelo menos na Live e a Live aqui então
+- **01:36:22.92** você tem que você tem que mudar sua vida
+- **01:36:24.42** agora para comprar meu curso amanhã
+- **01:36:25.88** clicar para cima [ __ ] é frequência meio
+- **01:36:29.46** meio evento presencial o nosso público
+- **01:36:31.92** ele é um pouco mais aberto né como é
+- **01:36:34.32** Portal de Notícia tem gente de todo tipo
+- **01:36:36.72** Então esse pessoal que tá fora da bolha
+- **01:36:40.14** digamos é uma outra bolha mas por isso
+- **01:36:42.84** que eu fiz questão de explicar é porque
+- **01:36:44.52** o meu público-alvo ele é o pessoal do
+- **01:36:47.10** digital é quem vende né infoprodutos
+- **01:36:49.86** quem vende coisa de tal empresários
+- **01:36:51.54** digitais que querem criar movimentos
+- **01:36:53.22** altamente lucrativos e crescer então eu
+- **01:36:54.84** tô falando dessa galera né por isso essa
+- **01:36:57.18** comunicação
+- **01:36:58.04** tu atende então pessoas que já trabalham
+- **01:37:00.72** ou pessoas que querem iniciar também eu
+- **01:37:02.70** não iniciando iniciante não só gente a
+- **01:37:05.70** maioria dos meus clientes já fatura 100
+- **01:37:07.32** 200 mil reais por mês e que aí para 1
+- **01:37:09.12** milhão 2 milhões entendeu
+- **01:37:11.24** E a criação de movimento ela faz isso
+- **01:37:13.26** quanto é o projeto
+- **01:37:14.72** é o estrategista exatamente eu tanto
+- **01:37:18.78** atendo consultoria Quanto mentoria
+- **01:37:20.10** quanto tempo com produção né que é a
+- **01:37:21.96** estratégia tem alguns projetos copy hoje
+- **01:37:24.72** eu compartilhei aqui vai ter evento
+- **01:37:26.64** presencial mesmo em São Paulo inclusive
+- **01:37:27.72** semana que vem dia 20 eu compartilhei um
+- **01:37:30.54** vídeo agora não lembro de quem que era o
+- **01:37:31.62** vídeo Você lembra de quem que era o
+- **01:37:32.58** vídeo
+- **01:37:33.48** era era um corte do cara falando sobre
+- **01:37:36.86** sobre ser extrativista ou um apertador
+- **01:37:39.54** de botão
+- **01:37:45.56** de Botão operacional né a cabeça é quem
+- **01:37:48.90** ganha mais dinheiro sim mas o a gente
+- **01:37:51.90** hoje Procura por exemplo é bom que todo
+- **01:37:54.96** funcionário todo todo colaborador ele
+- **01:37:58.02** seja um pouco estrategista né ele compre
+- **01:38:00.12** porque senão ele criou o próprio negócio
+- **01:38:02.76** tem um ponto de inflexão a isso eu quero
+- **01:38:05.04** é estratégia demais ele vai ser a
+- **01:38:06.66** estratégia dele então o mundo precisa de
+- **01:38:09.60** apertador de Botão assim como dos
+- **01:38:11.52** estrategistas Lógico ele tem que ter
+- **01:38:12.84** visão estratégica mas ser estrategista é
+- **01:38:16.86** algo que a pessoa ela vê além ela
+- **01:38:18.36** transcende muito prático entendeu então
+- **01:38:21.42** é um pouco difícil esse cara ser
+- **01:38:22.98** funcionário por exemplo eu nem ensino
+- **01:38:24.48** médio Terminei eu parei no segundo ano
+- **01:38:27.78** não fiz faculdade nem vou fazer acho que
+- **01:38:30.12** o sistema educacional nos problemas do
+- **01:38:31.50** Brasil Entendeu nunca tirei nota alta
+- **01:38:34.14** tem gente que tira sem na escola tem
+- **01:38:36.42** gente tira sem na vida compre meu curso
+- **01:38:38.90** mas como é que tu consegue ao mesmo
+- **01:38:41.46** tempo porque tu não terminou o estudo
+- **01:38:42.84** não tirava nota alta sem uma pessoa
+- **01:38:45.00** inteligente e Acima da Média porque o
+- **01:38:47.58** solto de data Escola Ensina [ __ ]
+- **01:38:48.60** nenhuma uma escola te ensina a tirar
+- **01:38:49.68** nota Alta só te ensina a decorar a
+- **01:38:51.54** matéria eu aprendi a ter conhecimento e
+- **01:38:54.18** não decorar a matéria eu discutia com
+- **01:38:56.22** professor na sala de aula e tirava nota
+- **01:38:58.38** errada nota baixa porque questionava a
+- **01:39:01.14** pergunta por que você tá me perguntando
+- **01:39:02.04** isso
+- **01:39:02.70** Qual seu critério de avaliação fazer
+- **01:39:04.26** essa pergunta
+- **01:39:05.94** se for botar num gráfico
+- **01:39:08.72** meu nível de interesse por conhecimento
+- **01:39:11.82** ou inteligência digamos assim eu diria
+- **01:39:15.00** que a escola me emborreceu porque eu
+- **01:39:17.82** aprendi a ler com cinco anos de idade eu
+- **01:39:20.28** sabia ler e escrever e fazer conta eu
+- **01:39:22.08** entrei na primeira série sendo assim eu
+- **01:39:24.54** entrei adiantado entrei com cinco anos
+- **01:39:26.52** os meus colegas tinham seis sete anos
+- **01:39:29.00** então eu já era Acima da média de todo
+- **01:39:31.68** mundo porque eu já sabia o que eles
+- **01:39:32.82** estavam aprendendo eu já sabia não
+- **01:39:34.14** precisava aprender aquilo e então isso
+- **01:39:36.90** foi até eu sinto assim que eu era Acima
+- **01:39:40.20** da média até a quarta série onde eu
+- **01:39:42.06** tirava boas notas da quinta série até o
+- **01:39:45.48** terceiro ano do ensino médio só foi
+- **01:39:47.10** decaindo a coisa O que foi o que
+- **01:39:49.56** moldando aquele sistema eu diria que
+- **01:39:52.74** esse sistema de ensino de educação enfim
+- **01:39:55.86** a escola ela só me aborreceu Eu não
+- **01:39:58.74** segui uma frequência se eu tivesse do
+- **01:40:00.90** linear por exemplo numa frequência de
+- **01:40:03.84** conhecimento de aprendizado
+- **01:40:05.90** exatamente mas eu me tornei
+- **01:40:08.04** acionadamente que eu questionei esse
+- **01:40:09.24** sistema rápido sair dele rápido eu
+- **01:40:11.52** percebi que o sistema educacional veio
+- **01:40:12.84** me levar a lugar nenhum que a faculdade
+- **01:40:14.34** ia me fazer mais um funcionário que paga
+- **01:40:16.68** imposto no arroz e reclama do do do
+- **01:40:19.80** coisa do governo e acho que o bolsonaro
+- **01:40:22.08** vai resolver dele eu liguei minha vez
+- **01:40:25.32** empreendedor e falei eu vou resolver
+- **01:40:26.64** minha vida entendeu
+- **01:40:28.46** Eu sou jornalista e todo mundo se
+- **01:40:32.28** expanda quando eu digo não nunca fiz
+- **01:40:33.90** faculdade eu até porque a profissão não
+- **01:40:36.48** hoje não exige diploma Mas eu sou
+- **01:40:39.06** jornalista melhor do que muito
+- **01:40:41.04** jornalista de faculdade
+- **01:40:42.36** Pois então as pessoas elas se formam na
+- **01:40:45.72** faculdade para ser funcionário sabe para
+- **01:40:48.42** trabalhar como o repórter funcionário e
+- **01:40:50.82** coisa e eu sempre falei eu vou ser o
+- **01:40:52.38** patrão essas pessoas normalmente a
+- **01:40:54.48** pessoa se forma na faculdade para
+- **01:40:55.98** trabalhar para alguém questionou o
+- **01:40:57.42** sistema educacional eu falei o negócio
+- **01:40:59.70** agora que é polêmico hein você se forma
+- **01:41:02.64** na faculdade para trabalhar para alguém
+- **01:41:04.38** que questionou o sistema Os fora da
+- **01:41:07.08** caixa mandam em quem senta na caixinha é
+- **01:41:09.96** o medo da caverna de Platão né Enquanto
+- **01:41:11.88** uns estão olhando para uma parede vendo
+- **01:41:13.98** sombras na caverna achando que a
+- **01:41:15.48** realidade outros estão do lado de fora
+- **01:41:17.42** aproveitando a verdadeira sabedoria Isso
+- **01:41:20.28** aqui é uma a gente tá meio que
+- **01:41:23.36** meio que
+- **01:41:32.06** a gente está aqui filosofando
+- **01:41:35.78** a gente está filosofando mas é [ __ ]
+- **01:41:38.82** isso é a maior verdade né cara mas tem
+- **01:41:41.34** gente que não concorda aí com isso que a
+- **01:41:42.90** gente está falando
+- **01:41:46.32** É verdade as pessoas elas têm um
+- **01:41:48.54** problema discordar porque assim
+- **01:41:52.68** que vão falar de mim [ __ ] que vão
+- **01:41:54.90** falar de você cara sabe as pessoas
+- **01:41:57.72** precisam aprender a ser um pouquinho
+- **01:41:58.98** mais egoístas pouquinho mais nelas
+- **01:42:01.74** primeiro vocês tem que ter na tua vida a
+- **01:42:04.44** lei da aviação que a lei da aviação
+- **01:42:06.72** primeiro a máscara em você depois
+- **01:42:09.24** Encantado do teu lado a gente criou uma
+- **01:42:11.34** sociedade despreparada que primeiro
+- **01:42:13.14** mostra mágica no outro dá tudo para o
+- **01:42:15.48** outro e é o que me [ __ ] que tem que
+- **01:42:17.10** resolver depois eu não acredito nisso
+- **01:42:18.24** entendeu então eu sempre seguindo na
+- **01:42:20.46** minha vida a seguinte filosofia eu
+- **01:42:22.68** preciso salvar minha vida salve minha
+- **01:42:24.60** vida de quem eu amo mas depois salvar o
+- **01:42:25.98** mundo e eu quero entrar pra história eu
+- **01:42:28.26** sou um cara que eu quero ser ajudado nos
+- **01:42:29.76** livros Esse é meu objetivo final entre
+- **01:42:32.22** as coisas bilhões são só um momento do
+- **01:42:34.14** caminho o bilhão vai vir aí com 40 anos
+- **01:42:37.14** talvez alguns chegar no bem mesmo
+- **01:42:40.20** líquido agora
+- **01:42:42.68** não tô contando com isso hoje em dia as
+- **01:42:45.24** pessoas estão aceitando mais nessa
+- **01:42:46.38** questão de é o cara não não tem estudo
+- **01:42:48.84** não não é formado mas ele ele é o cara
+- **01:42:52.74** que resolve dores né cara as pessoas
+- **01:42:54.90** estão aceitando antes não antes tinham
+- **01:42:56.82** mais preconceito com isso né É porque
+- **01:42:58.38** assim antes eles contratavam por diploma
+- **01:43:01.44** hoje contrato por capacidade de resolver
+- **01:43:03.06** problema rápido e liderança só que
+- **01:43:05.64** aquela coisa que eu digo né Não adianta
+- **01:43:07.62** você ser o phd Supremo seis anos de
+- **01:43:10.80** experiência e MBA e faculdade tem gente
+- **01:43:14.06** que tem diploma e tem gente que tem as
+- **01:43:17.64** manha
+- **01:43:18.66** Em uma sociedade
+- **01:43:20.36** evoluída e rápida do jeito tá quem tem
+- **01:43:23.64** as manha sem para ganhar mais do que
+- **01:43:25.56** quem tem diploma Eu sempre falei porque
+- **01:43:27.72** que eu vou perder 4 5 anos numa
+- **01:43:30.30** faculdade se esses quatro cinco anos eu
+- **01:43:32.16** posso estar desenvolvendo meu negócio
+- **01:43:33.36** usando o dinheiro para investir nele né
+- **01:43:36.38** seria eu se eu pudesse voltar no tempo e
+- **01:43:39.92** vou estudar não eu prefiro então
+- **01:43:42.78** aprender ser autodidata
+- **01:43:45.20** aplicar gastar essa energia no negócio
+- **01:43:48.12** usar dinheiro no negócio Olha que
+- **01:43:50.34** loucura que engraçado vamos falar de
+- **01:43:52.14** marketing digital né que é engraçado a
+- **01:43:54.54** pessoa hoje ela faz uma faculdade de
+- **01:43:55.74** marketing para aprender tudo que vai
+- **01:43:57.30** estar ultrapassado quando você sai da
+- **01:43:58.68** faculdade no dia tal as coisas mudam em
+- **01:44:00.96** três meses não tem tempo para NBA não
+- **01:44:03.36** tem tempo para ficar estudando a
+- **01:44:05.40** estrutura do não sei o que da teoria a
+- **01:44:07.38** teoria tem que andar assim com a prática
+- **01:44:08.70** é entendi o conceito apliquei não deu
+- **01:44:12.30** certo porque porque o mercado mudou
+- **01:44:13.56** entendi porque que mudou anteci a onda
+- **01:44:15.24** você tem que estar à frente do teu tempo
+- **01:44:16.80** não atrás não tem mais tempo ficar
+- **01:44:19.08** estudando princípio do não sei o quê do
+- **01:44:21.54** marketing de 1960 Você estuda isso com
+- **01:44:23.82** base mas tem que ser rápida estudar e se
+- **01:44:25.26** aplicar amanhã se não perdeu três meses
+- **01:44:27.60** são três anos no digital e acontece o
+- **01:44:29.88** mesmo com um jornalismo né porque eu
+- **01:44:31.44** comecei com o jornalismo digital na
+- **01:44:33.84** cidade aqui por exemplo em 2010 e as
+- **01:44:37.56** faculdades começaram a ensinar alguma
+- **01:44:39.12** coisa de jornalismo digital agora pouco
+- **01:44:41.22** tempo e tem umas que nem ensinam ainda
+- **01:44:43.02** enquanto revistas digitais ficaram
+- **01:44:45.00** bilionários no mesmo por que que eu sair
+- **01:44:47.16** à frente porque que eu sempre estive à
+- **01:44:48.60** frente dos outros da concorrência por
+- **01:44:50.22** exemplo eu vou citar
+- **01:44:52.34** concorrente que é parceiro aqui na
+- **01:44:54.48** cidade Ah que virou totalmente digital
+- **01:44:57.72** que largou o jornal impresso e foi pro
+- **01:45:00.24** digital Isso foi em 2016 por aí 2017 que
+- **01:45:05.10** falou Não agora você 100% digital
+- **01:45:07.34** demorou muito tempo veio que foi seis
+- **01:45:09.78** anos pelo menos para
+- **01:45:11.42** o concorrente se ligar que ele precisava
+- **01:45:13.74** largar o impresso e ficar só no digital
+- **01:45:15.72** e nesse meio do caminho tudo já mudou e
+- **01:45:17.76** hoje em dia cara meta verso aí com
+- **01:45:20.82** aceleração de toca cada vez maior em
+- **01:45:22.56** dois meses o mercado do mundo é
+- **01:45:23.58** completamente o que funcionava dois
+- **01:45:25.74** meses atrás não funciona mais só que eu
+- **01:45:28.08** e as pessoas trabalham comigo ele já tá
+- **01:45:29.76** antecipando três anos à frente a gente
+- **01:45:32.10** já tá pegando o que que a Rússia tá
+- **01:45:33.18** fazendo vamos pegar aqui a Rússia tá
+- **01:45:34.44** fazendo aqui
+- **01:45:35.48** vamos esperar chegar a gente vai
+- **01:45:37.44** antecipar a onda e muita muito
+- **01:45:39.72** concorrente sempre usou as minhas
+- **01:45:41.88** estratégias né porque como eu sempre
+- **01:45:43.08** estive à frente eu defini as minhas
+- **01:45:44.82** estratégias que a concorrência fazia
+- **01:45:46.62** copiava as minhas estratégias fazia do
+- **01:45:49.02** jeito que eu fazia porque hoje por
+- **01:45:51.24** exemplo clica Camboriú em questão de
+- **01:45:52.86** audiência de seguidores ali
+- **01:45:55.22** é o maior da não só ele já foi um dos
+- **01:45:58.98** maiores de Santa Catarina
+- **01:46:00.68** atrás do grupo NSC que é o maior grupo
+- **01:46:05.28** de comunicação no estado e do grupo ND
+- **01:46:07.14** que também é o segundo maior grupo de
+- **01:46:09.48** estado um é da Globo e outro é da Record
+- **01:46:12.20** O Clique Camburi tava entre os portais
+- **01:46:15.72** talvez na sequência vinha o Camboriú
+- **01:46:19.08** como portal de notícia em Santa Catarina
+- **01:46:22.46** maior em audiência em público né
+- **01:46:25.52** então esse crescimento obviamente ele
+- **01:46:28.98** foi pensado foi foi desenhar não eu não
+- **01:46:32.76** fui muito assim criar uma estratégia mas
+- **01:46:34.50** eu fazia do jeito que eu acreditava
+- **01:46:37.62** e eu percebi que muitos copiaram a minha
+- **01:46:40.68** fórmula Eu acho que eu nunca matei e
+- **01:46:43.44** nunca vendi isso sabe poderia e poderia
+- **01:46:45.38** e teria feito sempre tem três pessoas no
+- **01:46:48.66** jogo do marketing tem um cara que cria o
+- **01:46:51.72** primeiro que copia
+- **01:46:53.04** e hoje que esse normal então assim o
+- **01:46:55.92** cara que cria não é tão não tem tanto
+- **01:46:57.72** resultado quanto primeiro que copia o
+- **01:47:00.48** cara que queria cria e ele demora tanto
+- **01:47:02.52** tempo criando que ele não tem tempo de
+- **01:47:04.02** aplicar o que ele mesmo criou então
+- **01:47:05.04** alguém vem copia dele primeiro Esse cara
+- **01:47:07.08** é o que estoura E aí todo mundo começa a
+- **01:47:09.66** copiar o que copiou e virar cópia da
+- **01:47:11.46** Cópia que a maioria do mercado que tem
+- **01:47:13.14** resultado Medíocre que é um exemplo
+- **01:47:15.36** Érico Rocha fórmula de lançamento é
+- **01:47:18.12** daquele cara lá dos Estados Unidos
+- **01:47:19.02** esqueci agora o nome dele
+- **01:47:24.80** esqueci o nome dele agora ele pegou a
+- **01:47:28.32** forma de lançamento o Érico Rocha
+- **01:47:29.46** comprou os direitos do Brasil primeira
+- **01:47:31.08** copiar
+- **01:47:32.40** estourou Todo mundo começou lançamento e
+- **01:47:35.64** não tem tanto resultado com Rocha
+- **01:47:37.08** justamente porque ele foi o primeiro a
+- **01:47:38.76** copiar entende essa processo porque a
+- **01:47:42.54** criação ela demora muito tô até eu
+- **01:47:44.64** chegar numa teoria nova não é temporário
+- **01:47:48.06** o que que eu tô fazendo nesse processo
+- **01:47:50.48** Davi a criação de movimento é uma teoria
+- **01:47:52.86** pronta não estamos na versão 2.0 dela
+- **01:47:56.30** essa essa estrutura é a rodinha né Posso
+- **01:47:58.98** até mostrar para você depois ideal líder
+- **01:48:00.96** em meio comunidade mito Rita doutrina
+- **01:48:02.46** Manifesto é a 2.0 Antes era só o ideal
+- **01:48:05.22** tópico líder em mil comunidade era só
+- **01:48:07.56** esses quatro aí depois eu peguei o
+- **01:48:09.12** Primal branding
+- **01:48:10.58** e fiz essa rodinha é a versão 2.0
+- **01:48:13.98** Everson final não é a mais aplicável não
+- **01:48:16.80** é a mais prática não só que eu resolvi
+- **01:48:19.02** aplicar enquanto eu faço para não ter o
+- **01:48:22.14** tempo de chegar alguém e copiar e ser o
+- **01:48:24.30** melhor é copiar e eu não ter tempo de eu
+- **01:48:26.52** mesmo ter resultado na minha própria
+- **01:48:27.78** metodologia entendeu E o segredo é
+- **01:48:29.94** sempre tá um passo à frente né exato
+- **01:48:31.74** então o que que eu tô fazendo eu tô
+- **01:48:32.94** aplicando a 3.0 ensinando dois a hora
+- **01:48:36.90** que eu vá lhe dar três eu ensino a três
+- **01:48:38.94** só que quando o nego tiver copiando a
+- **01:48:40.80** trade eu já tô na cinco e assim eu vou
+- **01:48:43.44** eu vou sempre aplicando um passo à
+- **01:48:45.54** frente do que eu tô ensinando Esse é o
+- **01:48:47.88** segredo eu nunca vou ensinar um passo à
+- **01:48:49.98** frente do que eu tô aplicando sacou só
+- **01:48:52.26** que eu vou validando ela no meio do
+- **01:48:53.64** caminho não faz questão de tela pronto e
+- **01:48:56.40** depois ensinar é a versão 2.0 e eu falo
+- **01:48:59.76** isso para quem não atenda eu falo cara
+- **01:49:00.84** essa é uma versão que talvez ela não
+- **01:49:02.82** tenha tantas ferramentas que possa ter
+- **01:49:05.88** um dia não vou esperar eu vou testar
+- **01:49:08.40** vamos fazer
+- **01:49:09.50** eu sempre penso e vai descobrir nas
+- **01:49:11.88** ferramentas no meio do caminho né Eu
+- **01:49:13.26** sempre procuro tá sempre um passo à
+- **01:49:15.84** frente né não achar que aquilo ali é por
+- **01:49:19.86** exemplo tem uma forma eu tenho um método
+- **01:49:22.14** que eu tô fazendo e não achar que aquilo
+- **01:49:25.44** ali vai ser não quero a versão final
+- **01:49:28.14** exatamente eu tô sempre um passo à
+- **01:49:29.70** frente pensando em outra coisa porque a
+- **01:49:32.10** concorrência os outros vão copiar esse
+- **01:49:33.72** modelo ele Talvez a cópia vai ficar
+- **01:49:36.42** melhor porque porque já tava ligado e
+- **01:49:38.88** existem podem colocar outras estratégias
+- **01:49:41.70** em cima e a potencializar isso então tô
+- **01:49:44.70** sempre um passo à frente pensando em
+- **01:49:46.56** como em como
+- **01:49:48.68** nunca ficar para trás
+- **01:49:51.62** por exemplo podcast
+- **01:49:55.16** na cidade aqui esse formato de Podcast
+- **01:49:59.42** com esses tipos de convidados dentro de
+- **01:50:02.10** um portal de notícia e o modelo de um
+- **01:50:04.86** estúdio que ele também serve para
+- **01:50:06.36** aluguel
+- **01:50:08.28** eu comecei na cidade e hoje outros
+- **01:50:11.34** copiam exatamente que eu tenho feito e o
+- **01:50:13.62** primeiro a copiar se foi o que mais se
+- **01:50:15.12** deu bem até sei mais ou menos Qual é já
+- **01:50:16.80** tem já tem três Já tem três veículos de
+- **01:50:19.80** comunicação na cidade que seguiram
+- **01:50:22.44** exatamente os meus passos percebi então
+- **01:50:25.26** então agora eu tenho que pensar e já e
+- **01:50:28.38** já tem esse plano obviamente eu não vou
+- **01:50:29.70** falar na frente das câmeras mas é o novo
+- **01:50:31.38** eu tenho um modelo novo que eu já tão
+- **01:50:34.50** passa a frente sabe então só que você só
+- **01:50:37.08** lança esse modelo novo quando você
+- **01:50:38.22** validar ele contigo entendeu sim você
+- **01:50:40.80** finge você faz e não fala nada a hora
+- **01:50:43.74** que deu bom você Opa Ah mas isso não vai
+- **01:50:46.44** ser burro né você vai fazer um modelo
+- **01:50:48.36** novo e dizer Olha você tem duas opções
+- **01:50:50.52** tentar fazer engenharia ele reverso do
+- **01:50:52.62** que eu faço e demorar tempo gastar
+- **01:50:54.84** dinheiro e ter testes ou comprar a minha
+- **01:50:57.90** mentoria
+- **01:50:59.64** ia aprender logo essa [ __ ] como é que
+- **01:51:01.80** eu faço bastido esse é lógico da
+- **01:51:03.60** mentoria mostrar os bastidores né
+- **01:51:06.62** eu eu sempre fui um cara que nunca eu
+- **01:51:09.78** não sei se é importante para o mercado
+- **01:51:12.30** digital por exemplo a pessoa colocar o
+- **01:51:14.52** rosto ou se ela pode ser o que fica no
+- **01:51:17.72** black que se fala
+- **01:51:20.06** é que a pessoa não vende sua cara Eu por
+- **01:51:22.50** exemplo no Click Camboriú eu demorei 6
+- **01:51:24.90** anos para botar para alguém descobrir
+- **01:51:28.04** quem bota a cara sempre sai na frente
+- **01:51:30.12** líder de movimento vai ser melhor do que
+- **01:51:32.04** o vendedor de curso foi começou em 2016
+- **01:51:33.96** eu falei eu acho que eu preciso começar
+- **01:51:35.58** a colocar minha cara para as pessoas
+- **01:51:36.66** entenderem quem faz E aí deu começou a
+- **01:51:38.88** dar bom aí eu comecei é eu comecei a
+- **01:51:41.22** aparecer o BUM assim foi ali pelo ano de
+- **01:51:43.98** 2016 mesmo que o negócio começou entrou
+- **01:51:46.62** num numa curva
+- **01:51:48.80** Digamos que de 2010 em 2016 o
+- **01:51:51.36** crescimento ele foi ele foi meio fraco
+- **01:51:53.28** mas depois de 2016 ele deu um bom Total
+- **01:51:58.40** com pessoas só que hoje depois do
+- **01:52:01.08** podcast tudo
+- **01:52:02.58** o veículo por exemplo ele tem muito a
+- **01:52:04.26** minha cara
+- **01:52:05.48** então todo mundo sabe que clique Camburi
+- **01:52:08.70** é Pedro Pedro é aquilo que Camboriú e
+- **01:52:10.68** não sei se isso desvincula
+- **01:52:15.08** até porque em algum momento você vai ter
+- **01:52:17.28** que buscar ecoit sim da empresa Então
+- **01:52:19.80** você tem que crescer a empresa com a tua
+- **01:52:21.96** cara mas em algum momento automatizar a
+- **01:52:24.54** operação com o valor da marca e não ter
+- **01:52:26.64** o valor para que você possa ter um
+- **01:52:28.14** valuation ali um Record para vender para
+- **01:52:29.82** ter investimento fora da tua pessoa não
+- **01:52:32.16** tem ecoit marca tem então você tem que
+- **01:52:33.84** sempre pensar o seguinte o líder cresce
+- **01:52:36.12** um movimento mas a mensagem é sempre
+- **01:52:38.34** maior do que o mensageiro quem ensinou
+- **01:52:39.96** pra gente isso Jesus Jesus na escala de
+- **01:52:43.26** negócio que que ele fez ele era o
+- **01:52:45.36** fundador de uma empresa e que ele fez
+- **01:52:47.22** treinou 12
+- **01:52:48.78** para no momento em que ele não tivesse
+- **01:52:50.76** mais ali eles tocarem a operação para
+- **01:52:53.52** ele poder ir lá se unir com o pai
+- **01:52:55.08** sozinho para ele poder virar o Messias
+- **01:52:57.48** seu fundador da empresa mas a operação
+- **01:53:00.42** até hoje roda no automático no Perpétuo
+- **01:53:03.18** sem ele precisar tá lá ativamente na
+- **01:53:06.18** operação tem pessoas tem uma organização
+- **01:53:08.94** então Jesus não para gente processo de
+- **01:53:11.34** escala você não tem apego a mensagem é
+- **01:53:14.70** sempre maior do que o mensageiro eles
+- **01:53:17.04** tem que começar a pensar isso O valor é
+- **01:53:18.30** da marca o valor é da mensagem o valor
+- **01:53:20.22** do movimento o líder ele só impulsiona
+- **01:53:22.62** ele levanta a bola e corta mas quando
+- **01:53:24.00** ela bate no chão ela já é uma mensagem
+- **01:53:25.98** sozinha ela já é uma mensagem
+- **01:53:28.08** independente quando o movimento se torna
+- **01:53:30.90** grande O líder está pequeno
+- **01:53:33.98** mais uma aí mais mais um corte percebe
+- **01:53:38.40** setup desenvolvimento faz efeito
+- **01:53:42.98** tu ensina só como ensina não
+- **01:53:47.72** mentora sim eu tenho uma aventura em
+- **01:53:50.04** grupo hoje ou Infinity que é o meu Grupo
+- **01:53:52.14** Master mas eu tenho empresário ali
+- **01:53:54.36** dentro esses empresários são só do
+- **01:53:56.82** mercado digital ou essas clientes do
+- **01:54:00.18** Físico está escalando no digital é muito
+- **01:54:02.70** difícil eu atender alguém que é só do
+- **01:54:04.32** mundo físico que a pessoa do mundo
+- **01:54:05.52** físico não entende esse rolê é porque
+- **01:54:07.02** não tem escala né o digital é escalado
+- **01:54:09.66** importante é funcionário certo é
+- **01:54:12.72** contador certo ela não tá entendendo que
+- **01:54:15.00** o jogo é marketing que eu joguei a
+- **01:54:16.80** escala o digital ele só te dá poder de
+- **01:54:18.84** escala pô pensa só quanto tempo
+- **01:54:20.64** demoraria para 100 pessoas passarem na
+- **01:54:22.50** frente do seu estúdio
+- **01:54:24.44** não sei agora quando você precisa
+- **01:54:26.58** trabalhar para 100 pessoas assistindo
+- **01:54:27.84** sua Live
+- **01:54:31.32** o meu negócio eu questiono assim porque
+- **01:54:33.66** o meu negócio ele é ao mesmo tempo que
+- **01:54:36.60** ele é digital ele é muito físico mas
+- **01:54:38.10** esse é o segredo o digital é o futuro
+- **01:54:40.10** não só digital não só físico ambos
+- **01:54:43.08** modelo híbrido tanto físico quanto
+- **01:54:45.36** digital tanto que agora a gente que é
+- **01:54:47.10** digital tá voltando a investir em
+- **01:54:49.08** marketing físico como eu te falei
+- **01:54:50.70** revista física Outdoor placa né comprar
+- **01:54:55.32** placa em jogo de futebol
+- **01:54:56.90** botar uma marca minha aqui imagina Vou
+- **01:55:00.00** te Patrocinar vou dar aqui agora 10 mil
+- **01:55:02.22** por mês para o Cambuí vocês pagarem uma
+- **01:55:05.22** parte da operação e vocês vão botar uma
+- **01:55:07.86** placa minha ali
+- **01:55:09.78** você nem aqui ali porque eu quero vender
+- **01:55:12.96** para os convidados todos convidados vem
+- **01:55:15.06** aqui olha ali Quem é aquele cara aí
+- **01:55:16.62** vocês dorme copinho Ou seja eu invisto
+- **01:55:19.26** em marketing físico em tráfego holístico
+- **01:55:21.30** e outra fonte de tráfego que o marketing
+- **01:55:23.52** mesmo mas você precisa diversificar a
+- **01:55:25.68** fonte de tráfego grave Facebook cara
+- **01:55:28.64** Outdoor Google tabula tem várias fontes
+- **01:55:32.82** de tráfego para o mesmo Ponto específico
+- **01:55:34.68** você precisa dar maior quantidade de
+- **01:55:36.36** atenção do teu cliente ideal possível
+- **01:55:37.86** entendeu então o segredo é o fim digital
+- **01:55:39.96** o segredo é o físico mais o digital o
+- **01:55:42.66** físico para ter autoridade e digital
+- **01:55:45.72** para ter escala
+- **01:55:47.22** exatamente o físico ele gera autoridade
+- **01:55:49.62** porque eu trabalhei
+- **01:55:52.76** 10 11 anos em Home Office o click
+- **01:55:57.96** Camboriú por exemplo ele acontecia todo
+- **01:55:59.40** em Home Office enquanto as outras os
+- **01:56:02.58** outros jornais as outras redações elas
+- **01:56:04.74** tinham escritório a operação custava
+- **01:56:08.40** Muito muitos jornais físicos acabaram
+- **01:56:11.04** fechando porque a operação é custosa e
+- **01:56:13.44** tal e por isso que hoje tudo é muito
+- **01:56:15.48** digital até o consumo o comportamento
+- **01:56:18.30** mudou né mas mas não dava mais para
+- **01:56:22.02** manter operação muita gente então foi
+- **01:56:24.38** para o home office enquanto eu já tava
+- **01:56:27.12** há 10 anos lá entendeu agora a pandemia
+- **01:56:29.10** todo mundo falou [ __ ] tava há 10 anos
+- **01:56:30.96** já não homeoffice só que o Home Office
+- **01:56:33.54** não me dava certa autoridade que eu
+- **01:56:36.18** precisava quero que receber pessoas
+- **01:56:38.96** né trazer as pessoas até o meio ambiente
+- **01:56:41.34** dizer que é o meu lugar onde eu trabalho
+- **01:56:43.02** então um lugar físico um estúdio de
+- **01:56:46.26** Podcast ele as pessoas não sabem mas
+- **01:56:49.08** isso aqui é muito mais do que um mero
+- **01:56:51.54** podcast que está sendo transmitido e
+- **01:56:53.46** depois o conteúdo vai ser compartilhado
+- **01:56:54.90** nas em todas as redes sociais enfim mas
+- **01:56:56.94** é mais do que isso é o Network exato É o
+- **01:57:00.12** teu ambiente você chamar a pessoa aqui
+- **01:57:01.44** você tem acesso a ela se oferecer uma
+- **01:57:03.18** bebida você trocar uma ideia antes eu
+- **01:57:04.68** trocar uma ideia depois você fazer um
+- **01:57:06.42** possível negócio você indicar um outro
+- **01:57:08.16** convidado então assim o ecossistema é
+- **01:57:10.86** físico a escala é digital é tanto que
+- **01:57:13.68** por que que eu tô fazendo agora eu vou
+- **01:57:14.76** fazer eu vou começar a fazer junto em
+- **01:57:16.14** parceria com a Rúbia né plataforma que
+- **01:57:17.58** agora eu me tornei Embaixador numa
+- **01:57:19.62** plataforma digital focada sempre você
+- **01:57:21.00** tem condições de comunidades junto com a
+- **01:57:23.10** rola a gente vai fazer um evento por mês
+- **01:57:24.42** cara
+- **01:57:25.32** e a maioria deles presenciais eu vou
+- **01:57:28.08** agora para São Paulo botar 50 pessoas lá
+- **01:57:30.18** no UP da rua na sede 50 empresários
+- **01:57:33.02** qualificadérrimos e vou dar um
+- **01:57:35.22** treinamento presencial de criação de
+- **01:57:37.14** movimentos para eles porque o físico
+- **01:57:39.42** traz a energia
+- **01:57:41.00** no digital eu ganho escala eu cato do
+- **01:57:43.62** digital trago físico Traktor digital
+- **01:57:45.48** Esse é o jogo tanto que nesse mundo
+- **01:57:48.96** digital de lançamento e tudo você atrás
+- **01:57:51.90** o público ganha os teus ganha não
+- **01:57:55.08** conquista o teu público o teu os alunos
+- **01:57:59.22** os teus mentorados enfim mas sempre
+- **01:58:01.98** precisa ter um evento presencial porque
+- **01:58:03.96** é ali que a energia rola é ali que tal
+- **01:58:09.38** as pessoas pelas podcasts pelas lives
+- **01:58:12.54** vendo a mentoria ou enfim para ela vendo
+- **01:58:15.24** a consultoria para ela mas vai chegar um
+- **01:58:17.58** momento que tem a minha imersão fechada
+- **01:58:19.26** Premium blackmaster onde eu trago a
+- **01:58:22.32** pessoa para o meio ambiente onde eu faço
+- **01:58:24.48** coisas que vamos fazendo a internet tem
+- **01:58:27.36** práticas que não dá para fazer na
+- **01:58:28.74** internet são muito mais transformadoras
+- **01:58:30.18** tem coisas que na prática funcionam
+- **01:58:31.98** melhor então um modelo ele precisa ser
+- **01:58:34.14** híbrido o presencial traz a energia traz
+- **01:58:36.54** a autoridade traz a potência traz
+- **01:58:38.28** transformação digital através da escala
+- **01:58:39.90** da mensagem se você sabe usar os dois ao
+- **01:58:42.24** mesmo tempo junto com criação de
+- **01:58:43.56** comunidade movimento ou narrativa forte
+- **01:58:46.22** esse é o jogo da tua empresa top a
+- **01:58:50.28** Natália Silva ela pediu para perguntar
+- **01:58:51.66** para ti
+- **01:58:52.76** o que tu acha do Ítalo Marcílio gente
+- **01:58:56.76** boa não sei quem é gente
+- **01:59:00.68** eu já ouvi falar
+- **01:59:03.50** ele criou Aquele modelo de resposta de
+- **01:59:06.78** caixinha de pergunta que a gente usa de
+- **01:59:08.40** responder várias caixinhas com textos de
+- **01:59:10.44** ficar conversando com audiência pela
+- **01:59:12.36** caixinha de pergunta não eu acho que é
+- **01:59:15.36** isso aqui ó
+- **01:59:18.18** deixa eu te mostrar é tipo assim o a
+- **01:59:21.24** pessoa vem aqui ela faz a pergunta é que
+- **01:59:23.76** eu tô sempre pergunta respondida agora
+- **01:59:25.02** deixa eu entrar no Instagram dele para
+- **01:59:26.94** você entender
+- **01:59:29.10** esse aqui
+- **01:59:33.44** conversando ele fica conversando pela
+- **01:59:35.64** audiência com a caixinha de pergunta
+- **01:59:37.34** entendeu E o conteúdo dele é só isso é
+- **01:59:39.96** só a resposta de caixinha eu não gosto
+- **01:59:41.76** dessa desse conteúdo o texto na caixinha
+- **01:59:44.34** Eu acho que eu prefiro quando a pessoa
+- **01:59:45.84** responde né Aí tu bota textão tem que
+- **01:59:48.00** ficar lendo textão aquele cara caramba
+- **01:59:51.32** múltiplos oito dígitos assim mas por que
+- **01:59:54.96** que ele é o criador ele começou ele foi
+- **01:59:58.62** o primeiro a trazer esse modelo
+- **02:00:00.72** porque a caixinha de perguntas antes era
+- **02:00:02.64** uma coisa era uma coisa bem uma coisa
+- **02:00:04.86** boa brincadeira
+- **02:00:07.28** Diga aí o que você quer que eu coma Aí
+- **02:00:10.44** ele começou perguntas sobre tal coisa e
+- **02:00:13.26** começou a produzir conteúdo na resposta
+- **02:00:14.76** da caixinha aí depois dele o Ícaro de
+- **02:00:17.58** Carvalho aderiu e hoje O mercado inteiro
+- **02:00:18.84** sabe que caixinha de pergunta melhor de
+- **02:00:21.18** criação de conteúdo porque a caixinha de
+- **02:00:22.86** pergunta te traz um conteúdo
+- **02:00:24.06** multidimensional né O que que é a TV é
+- **02:00:26.76** um conteúdo unidimensional eu falo você
+- **02:00:29.16** escuta que uma conversa é um modelo
+- **02:00:31.26** bidimensional eu falo você interage eu
+- **02:00:33.84** falo você interagem a caixinha é
+- **02:00:35.52** multidimensional porque eu tô falando
+- **02:00:37.98** você tá interagindo outras pessoas estão
+- **02:00:40.44** vendo enquanto outras pessoas vão
+- **02:00:42.30** interagir para também você ver então ela
+- **02:00:44.82** cata todas as esferas engaja muito mais
+- **02:00:47.40** tem um conteúdo interativo é um
+- **02:00:49.20** videogame né eu falo você responde outra
+- **02:00:50.64** pessoa vê aí a minha resposta para outra
+- **02:00:52.56** pessoa gera a tua resposta pra mim é uma
+- **02:00:54.78** conversa entendeu só que nem sempre a
+- **02:00:57.24** pessoa consegue
+- **02:00:58.40** alguma pergunta na caixinha né vários
+- **02:01:01.38** tentam e não não obtem ter pergunta na
+- **02:01:04.26** tua caixinha você quer ter pergunta da
+- **02:01:06.24** sua caixinha gente na tua Live gente
+- **02:01:07.86** comprando você tem que aumentar teu
+- **02:01:09.48** poder de liderança de movimento teu
+- **02:01:11.16** poder de CTA poder de ser interessante
+- **02:01:13.58** você não vai conseguir encaixar na tua
+- **02:01:15.60** pergunta se você não gerar contexto Olha
+- **02:01:17.64** eu sei resolver essa tua dúvida me
+- **02:01:19.98** pergunte aqui que eu vou resolver teu
+- **02:01:21.30** problema manda aqui que eu vou te
+- **02:01:23.46** mostrar o caminho as pessoas querem uma
+- **02:01:25.80** solução elas querem ser lideradas chegue
+- **02:01:28.02** lá Me faça uma pergunta não agora
+- **02:01:31.08** pergunte sobre emagrecimento para mim
+- **02:01:36.24** pergunte sobre como enriquecer pergunte
+- **02:01:38.76** sobre como alguma coisa aí sim que isso
+- **02:01:40.86** gera interesse só que para isso você tem
+- **02:01:42.66** que aumentar a tua capacidade de CTA que
+- **02:01:44.76** é Call to Action líder de movimento é
+- **02:01:47.58** bom de CTA é bom de chamar atenção é bom
+- **02:01:50.34** dizer olha para lá e olha
+- **02:01:52.38** entendeu esse cara fala assim Pergunte
+- **02:01:54.78** para mim sobre emagrecimento aí não tem
+- **02:01:56.52** nenhuma pergunta é então a pessoa o
+- **02:01:59.16** conteúdo dele não gerou valor suficiente
+- **02:02:00.26** ou ele não as pessoas não enxergam ele
+- **02:02:03.00** como uma autoridade nisso não adianta
+- **02:02:05.40** Pergunte para mim foi emagrecimento se
+- **02:02:06.96** você é gordo ou se as pessoas não viram
+- **02:02:09.18** se gerando valor a internet ela funciona
+- **02:02:11.28** por interação mas interação é
+- **02:02:12.96** reciprocidade
+- **02:02:14.06** Então eu preciso gerar o conteúdo
+- **02:02:16.40** mostrar para você que eu posso resolver
+- **02:02:18.60** teu problema e se você entende que eu
+- **02:02:20.34** posso você me pergunta assim você ganha
+- **02:02:22.20** gente na Live interessante é sendo sexy
+- **02:02:24.90** é sendo atraente sendo útil né
+- **02:02:27.08** perigosamente útil quanto mais você se
+- **02:02:29.52** torna útil para as pessoas
+- **02:02:31.56** Mas elas vão ser úteis para você essa
+- **02:02:34.68** coisa de internet mais arquétipos e no
+- **02:02:39.00** mundo digital a gente pode
+- **02:02:42.20** a gente pode exibir para as pessoas um
+- **02:02:45.42** alguém que a gente quer que ela que elas
+- **02:02:48.42** enxerguem como a gente é mesmo não sendo
+- **02:02:50.58** né mas é
+- **02:02:53.40** quem é autêntico
+- **02:02:56.76** você usar de uma identidade arquetípica
+- **02:03:00.66** para intencionalizar aquilo que você é é
+- **02:03:02.88** diferente de fingir um arquétipo fingir
+- **02:03:05.10** arquétipo demora pouco tempo a questão é
+- **02:03:07.80** todo mundo que não é todo mundo já tem
+- **02:03:11.10** os 12 arquétipos dentro de si você já
+- **02:03:14.22** tem explorador Rebelde bobo da corte
+- **02:03:18.26** o inocente o órfão ou cuidador o
+- **02:03:22.32** governante ou sábio o mago herói
+- **02:03:24.66** criativo você já tem esses dois
+- **02:03:26.18** descobriu que se sobre eles são suas
+- **02:03:28.50** Faces você tem que entender quem sou no
+- **02:03:30.90** momento quem estou porque arquétipo de
+- **02:03:32.82** pessoas são dinâmicos e quem é meu
+- **02:03:35.76** público que público é o cara atrai então
+- **02:03:37.50** baseado nisso eu monto uma imagem
+- **02:03:40.50** não quer dizer que isso não sou eu é uma
+- **02:03:42.24** parte de mim é a parte de mim que nós
+- **02:03:44.40** vende a parte do Davi amante que eu sou
+- **02:03:46.56** com a minha mulher a parte Davi bobo da
+- **02:03:49.20** corte que são meus amigos
+- **02:03:51.00** não é a minha parte mais vende
+- **02:03:53.40** eu tenho que entender isso eu tenho que
+- **02:03:55.14** ser intencional no posicionamento e na
+- **02:03:57.18** narrativa para construir um movimento
+- **02:03:58.68** tem gente que no Instagram ele é um
+- **02:04:01.98** empresário Zinho ele é o riquinho e tal
+- **02:04:05.10** né a pessoa bem sucedida aí tu vai ver
+- **02:04:08.52** no dia a dia
+- **02:04:10.52** pegar o ônibus
+- **02:04:13.10** sai de bicicleta
+- **02:04:17.90** Mas normalmente não é uma pessoa que tá
+- **02:04:20.52** querendo vender né normalmente é uma
+- **02:04:21.84** pessoa que só quer se pagar de rico no
+- **02:04:23.76** Instagram uma pessoa comum mas ela não
+- **02:04:25.68** consegue sustentar por muito tempo essa
+- **02:04:27.42** imagem porque as pessoas vão ver ele na
+- **02:04:28.62** rua
+- **02:04:29.70** Cara eu já dividi apartamento com cara
+- **02:04:32.36** isso foi lá em 2014
+- **02:04:36.32** Eu dividi apartamento com uma kitnet
+- **02:04:40.40** com um cara
+- **02:04:43.02** do nada ele tava jantando comendo arroz
+- **02:04:45.84** e feijão Vou postar uma foto da minha
+- **02:04:48.48** pizza aqui que eu comia duas três
+- **02:04:49.98** semanas atrás para as pessoas é
+- **02:04:51.66** segunda-feira né para as pessoas pensar
+- **02:04:52.92** que eu tô comendo pizza
+- **02:04:55.98** mas aí não sustenta cara o cara desce
+- **02:04:58.26** rapidinho some ele não consegue ser
+- **02:05:00.36** ninguém na vida esse cara tá falando o
+- **02:05:01.50** que hoje não sei ele não deve ser nada
+- **02:05:04.26** de relevante a pessoa que ela tá
+- **02:05:06.24** tentando mentir para os outros No fundo
+- **02:05:07.86** ela tá mentindo pela mesma sem saber e
+- **02:05:09.78** ela entra naquela síndrome do impostor
+- **02:05:11.46** aquela égua Trip em que ela acha que tá
+- **02:05:13.62** sendo muito interessante mas no fundo tá
+- **02:05:15.36** todo mundo cagando porque é verdade que
+- **02:05:16.56** tá todo mundo cagando pra vocês se você
+- **02:05:17.88** não for útil de verdade e você mostrar
+- **02:05:20.10** uma pizza numa segunda pra quem tá
+- **02:05:21.60** comendo feijão não é útil ela vai olhar
+- **02:05:24.00** vai falar ah ele tá comendo a pizza e na
+- **02:05:26.88** verdade aquilo ali é pra ele pra ele se
+- **02:05:28.62** provar de uma maneira então eu acho
+- **02:05:30.30** muito difícil você fingir uma vida que
+- **02:05:31.68** você não tem muito difícil
+- **02:05:34.52** eu particularmente eu não sou o tipo da
+- **02:05:38.34** pessoa que posta o que eu não sou eu não
+- **02:05:41.16** consigo fingir uma situação e eu não
+- **02:05:42.72** consigo entender as pessoas que elas
+- **02:05:44.00** realmente
+- **02:05:45.98** dizem é uma coisa muito muito ego dela
+- **02:05:50.78** na viagem do Ego dela mesmo
+- **02:05:53.90** é a naquela ligação de apego com ela
+- **02:05:58.44** mesma de mostrar uma vida que não tem
+- **02:06:00.00** para pessoas que não estão ligando para
+- **02:06:01.20** ela mas ela acha que estão ligando Então
+- **02:06:02.58** ela mostra E aí ela tem que fingir que
+- **02:06:04.44** ela não é e ela encontra alguém para sua
+- **02:06:06.18** pessoalmente ela tem que estar sempre
+- **02:06:08.04** fazendo aquele samba mamão aquele
+- **02:06:09.54** joguinho que ela não consegue
+- **02:06:10.98** simplesmente ser autêntica é assim não
+- **02:06:12.72** sustenta líder de movimento é autêntico
+- **02:06:14.64** bom de orgânico tem um arquétipo de
+- **02:06:16.68** egocêntrico o herói normalmente é
+- **02:06:19.20** egocêntrico na verdade todo o arquétipo
+- **02:06:21.06** ele tem uma sombra
+- **02:06:22.10** todo o arquétipo tem uma sombra então
+- **02:06:24.42** por exemplo Qual que é a sombra do Mago
+- **02:06:26.04** é a ego tipo espiritual né ele se achar
+- **02:06:29.52** profundo se achar espiritualizado se
+- **02:06:31.98** achar o dono Das Magias mas no fundo ele
+- **02:06:33.72** não tem mais nenhuma Ele só tá se
+- **02:06:35.64** colocando dentro de uma mensagem de que
+- **02:06:37.62** tem uma magia e colocando dentro dessa
+- **02:06:39.12** narrativa que ele nos colocou o mago ele
+- **02:06:41.40** é capaz de o mago positivo o mago luz
+- **02:06:43.92** ele envolve as pessoas em uma atmosfera
+- **02:06:46.34** o mago sombra se envolve na própria
+- **02:06:48.96** atmosfera e se perde lá dentro
+- **02:06:50.22** enlouquece igual Doutor estranho no
+- **02:06:51.84** segundo filme aquele doutores que
+- **02:06:54.42** naquele mesmo lute a sombra do mago
+- **02:06:56.52** entendeu a sombra do Herói é o
+- **02:06:58.38** egocentrismo é o autoritarismo é esse
+- **02:07:01.86** ele se achar tão fodão e ousado que ele
+- **02:07:04.98** acaba ficando arrogante que ele acaba
+- **02:07:07.26** ficando
+- **02:07:08.24** Narizinho empinado
+- **02:07:15.26** tinha um milhão de votos na eleição de
+- **02:07:18.42** 2018 e nessa eleição ela fez 13 mil
+- **02:07:20.40** votos Então mas aquela se perdeu dentro
+- **02:07:22.86** do próprio nariz Esse é a sombra do
+- **02:07:24.84** Herói eu quero é tão ousado tão
+- **02:07:27.24** diferente tão conquistador que tomara
+- **02:07:29.94** que ele é conquistado pela própria
+- **02:07:30.96** conquista é a sombra do Herói a sombra
+- **02:07:33.12** do Rebelde é morrendo no próprio ódio é
+- **02:07:34.98** ser um Rebelde Sem Causa a sombra do
+- **02:07:36.90** amante é virar uma pegado um carente a
+- **02:07:40.38** sombra do bobo da corte é ser a piada e
+- **02:07:43.14** não fazer a piada a sombra do órfão é a
+- **02:07:46.08** mediunidade e não há conexão é
+- **02:07:49.86** mediunidade porque o órfão ele pode ser
+- **02:07:52.38** o órfão no caso é o Homem Comum é a
+- **02:07:54.30** mesma coisa ele pode ser o cara se
+- **02:07:56.94** conecta o solidário mas também pode ser
+- **02:07:59.70** O Medíocre o contentado o conformado
+- **02:08:02.60** a sombra do criativo é o perfeccionismo
+- **02:08:05.12** ele é tão criador de coisa que ele não
+- **02:08:07.80** consegue criar [ __ ] nenhuma por medo de
+- **02:08:09.12** dar errado a sombra do governante o
+- **02:08:11.16** autoritarismo
+- **02:08:12.84** então todo arquétipo tem seu lado sombra
+- **02:08:15.24** e quando a gente mexe com isso é uma
+- **02:08:17.04** coisa muito profunda porque é muito
+- **02:08:18.00** fácil tu cair na sombra é muito fácil Se
+- **02:08:20.76** achar o Magão e ficar se achando Cheio
+- **02:08:23.04** da magia mas no fundo você não tem
+- **02:08:24.42** princípio de [ __ ] nenhuma você só tá
+- **02:08:26.58** não égua tipo espiritual como dizer
+- **02:08:28.68** galera né o herói também é muito fácil
+- **02:08:31.02** ele entrar na sombra e se achar o herói
+- **02:08:33.36** sendo que ele tá perdendo para ele mesmo
+- **02:08:35.78** ele tá se perdendo a própria Conquista
+- **02:08:38.04** Tá se achando mais do que ele é Rebelde
+- **02:08:40.74** que se perde para caramba amante [ __ ]
+- **02:08:42.36** que pariu Aquele monte de relacionamento
+- **02:08:43.50** né que você tá relacionamento é tóxico
+- **02:08:47.18** dependência emocional que a sombra do
+- **02:08:49.56** amante
+- **02:08:50.52** essa se colocar tanto naquele papel de
+- **02:08:52.68** amor que você entra no papel de carência
+- **02:08:56.04** o ar que essa questão dos arquétipos ela
+- **02:08:59.40** também é usada além de mundo dos
+- **02:09:02.70** negócios além de qualquer usada por
+- **02:09:05.04** exemplo para sedução cara pouco é meio
+- **02:09:09.42** complicado isso assim o amante ele é um
+- **02:09:11.88** arquétipo muito sedutor quando você usa
+- **02:09:13.14** aquele tom de voz da mãe que aquela
+- **02:09:14.88** coisa que se conecta naturalmente você
+- **02:09:16.92** vai ser sedutor mas é também porque
+- **02:09:20.10** sedução também é psicologia para mim
+- **02:09:21.66** sedução e venda é a mesma coisa mesmo
+- **02:09:23.22** processo é condição de atenção e
+- **02:09:24.72** convencimento conexão pertencimento para
+- **02:09:28.32** uma pessoa em vez da pessoa passar o
+- **02:09:31.20** cartão sexual exatamente em vez de ela
+- **02:09:32.88** passar o cartão ela abre as pernas para
+- **02:09:34.08** você mesmo é a mesma ideia é ela fazendo
+- **02:09:36.78** uma coisa que você pediu e tem muita é
+- **02:09:38.82** muito incomum né O
+- **02:09:40.82** que é usado para seduzir os argumentos
+- **02:09:43.92** ou
+- **02:09:45.20** as estratégias da sedução elas podem ser
+- **02:09:48.96** usadas para os negócios para vender
+- **02:09:51.72** também né porque marketing vender outra
+- **02:09:54.54** coisa é tudo comunicação é tudo condução
+- **02:09:56.46** de atenção é persuasão convencimento
+- **02:09:58.64** Caraca seduzia Market Olha eu sempre
+- **02:10:01.26** usei técnica de sedução técnica de
+- **02:10:03.30** copyright para sedução e eu comecei a
+- **02:10:05.28** aprender copyright porque eu queria
+- **02:10:06.36** pegar mulher
+- **02:10:07.80** eu comecei a aprender pessoas usando
+- **02:10:09.18** técnicas enlatados rotinas Como assim
+- **02:10:13.34** porque os sedutores Os Pika partes eles
+- **02:10:17.52** usam pelo menos quando menos
+- **02:10:22.16** pegam enlatados É que na verdade é tudo
+- **02:10:24.60** copyright sim exato mas é tratado as
+- **02:10:27.36** rotinas exato o que eu fiz foi o
+- **02:10:29.70** seguinte eu eu como era magrelo feio que
+- **02:10:33.06** é feio perdão eu sou gato para [ __ ]
+- **02:10:34.74** mas assim eu feio em relação a mulher né
+- **02:10:37.74** então assim eu era magrelo baixinho para
+- **02:10:39.54** ela não era um cara eu só tinha um
+- **02:10:41.58** olhinho Azul maxilar definidinho mas eu
+- **02:10:43.44** tinha muita cara de criança e eu queria
+- **02:10:45.36** pegar as gostosona no terceiro ano né
+- **02:10:46.86** não queria me contentar com a novinha da
+- **02:10:48.48** minha sala então eu comecei a transar
+- **02:10:52.02** quando eu aprendi persuasão eu era o
+- **02:10:54.96** cara da Laden sentado Espera aí vamos
+- **02:10:56.52** começar aqui não sei o quê como é que tu
+- **02:10:59.10** era antes disso
+- **02:11:03.26** nunca fui sempre fui muito extrovertido
+- **02:11:05.34** mas eu não conseguia desenvol conversa
+- **02:11:08.34** que levasse a um ponto final é sempre
+- **02:11:09.96** aquela coisa super tal e ela acaba rindo
+- **02:11:11.82** de mim rato é meu amigo tu é legalzinho
+- **02:11:13.98** até que eu desenvolvi habilidade de até
+- **02:11:16.50** o final desse vídeo eu vou te mostrar
+- **02:11:17.46** como é que eu vou te deixar de perna
+- **02:11:18.72** aberta na minha cama sabe até aí já era
+- **02:11:20.10** entendeu Mas tu aprendeu primeiro foi
+- **02:11:23.76** atrás eu comecei a aprender persuasão eu
+- **02:11:26.16** não fui atrás de conteúdo de dcdução em
+- **02:11:27.96** CG eu fui ler como fazer amigos
+- **02:11:29.82** Influenciar Pessoas fui ler
+- **02:11:32.66** gatilhos mentais fui entender 48 leis do
+- **02:11:35.58** Poder entendeu ler sobre persuasão
+- **02:11:38.04** depois que eu conheci o conteúdo de
+- **02:11:39.42** paquera até já produzir conteúdo sobre
+- **02:11:40.80** paquera já vendi com os paquera minha
+- **02:11:42.54** namorada hoje vende treinamento de
+- **02:11:44.40** relacionamentos e sexualidade e tudo
+- **02:11:46.14** mais queremos ela aqui Letícia
+- **02:11:49.50** vem amor massa demais ela tem uma
+- **02:11:53.10** pergunta da Tânia Mara Santos Tânia Mara
+- **02:11:55.86** Santos já vou começar a seguir o Davi eu
+- **02:11:58.80** já ganhei uma seguidora Opa já vou
+- **02:12:00.66** começar a seguir o Davi esse menino tem
+- **02:12:03.30** a idade do meu neto tem mais tenho 57
+- **02:12:06.78** anos não sou da era digital mas o
+- **02:12:09.78** assunto Me interessou que legal
+- **02:12:12.50** interessante né porque
+- **02:12:14.66** esse é um assunto sobre sobre
+- **02:12:17.72** basicamente persuasão
+- **02:12:20.04** é na verdade vai além eu eu falo o que
+- **02:12:22.56** eu falo de marketing eu falo de
+- **02:12:24.12** movimento né o movimento ele acima de
+- **02:12:26.70** todas as coisas o movimento ele é o
+- **02:12:28.14** maior princípio do ser humano né O que
+- **02:12:30.48** diferencia o ser humano do animal é a
+- **02:12:32.28** capacidade de ter um propósito E a
+- **02:12:34.56** criação de movimento nada mais é do que
+- **02:12:36.14** a percepção nada mais é do que o
+- **02:12:39.12** Manifesto da máxima mais Trio humana que
+- **02:12:41.88** que diferencia a gente do macaco a
+- **02:12:43.38** capacidade de um propósito sua criação
+- **02:12:45.18** de movimento é capacidade de transferir
+- **02:12:46.98** proposta de fazer os outros terem
+- **02:12:49.38** propósito a partir de você então ele é
+- **02:12:51.54** um Florescer de símbolos ele é a máxima
+- **02:12:53.58** mais estrela é o ser humano mostrando
+- **02:12:55.02** seu máximo potencial entendeu então eu
+- **02:12:57.78** falo sobre o máximo potencial humano que
+- **02:12:59.46** é o movimento dá para ser usado por
+- **02:13:01.38** marketing para política para a vida para
+- **02:13:03.72** os negócios para cultura para tua
+- **02:13:05.82** própria cultura para tua própria empresa
+- **02:13:07.50** e também para criar na empresa dos
+- **02:13:09.48** outros o movimento ele constrói o lucro
+- **02:13:11.58** em tudo na família do negócio na vida na
+- **02:13:13.44** sociedade né o movimento ele é a coisa
+- **02:13:15.18** mais bonita que existe a capacidade de
+- **02:13:16.92** mover uma multidão a partir de uma causa
+- **02:13:18.42** maior
+- **02:13:20.04** movimento constrói o lucro o movimento
+- **02:13:22.26** constrói o lucro já tem tratado que
+- **02:13:24.72** decisões determinam destinos
+- **02:13:35.90** pessoal da minha marca pessoal
+- **02:13:39.14** e como é que tu
+- **02:13:41.54** usaria agora fazer um pit de vendas
+- **02:13:45.42** digamos para um encerramento de podcast
+- **02:13:48.66** para as pessoas passar a te seguir que
+- **02:13:51.66** nem fez a Tânia Mara passar a te
+- **02:13:55.20** acompanhar ou até mesmo se tornar um
+- **02:13:57.84** mentorado seu Vote em mim
+- **02:14:00.62** por uma educação desleixada uma cultura
+- **02:14:04.56** abandonada uma saúde precária uma
+- **02:14:08.64** economia destruída e valores
+- **02:14:10.92** completamente corrompidos Vote em mim eu
+- **02:14:14.04** vou transformar o Brasil num verdadeiro
+- **02:14:16.32** [ __ ] num país completamente
+- **02:14:18.92** desmoralizado no cenário Nacional eu
+- **02:14:21.66** quero fazer do teu país o meu parque de
+- **02:14:23.94** diversões com dinheiro do teu imposto
+- **02:14:26.66** Vote em mim agora Davi Ribas número
+- **02:14:31.74** 00
+- **02:14:32.42** arrasta para cima sacanagem ó me segue
+- **02:14:36.06** no Instagram mentor de negócios criação
+- **02:14:38.28** de movimentos em movimento constrói o
+- **02:14:39.54** lucro Davi Ribas em todas as redes
+- **02:14:40.98** sociais vai no YouTube assistir o vídeo
+- **02:14:42.72** como ganhar uma eleição e também a aula
+- **02:14:45.30** como criar um movimento e doutrinar
+- **02:14:47.34** minha tribo né para você entender o
+- **02:14:49.68** princípio da minha metodologia e já
+- **02:14:51.24** chegar ali na minha caixinha de pergunta
+- **02:14:52.68** já com a consciência aberta já com nível
+- **02:14:55.62** de consciência elevado para poder
+- **02:14:57.00** entender o que te leva para o próximo
+- **02:14:58.20** nível o movimento ele cresce o teu
+- **02:14:59.82** negócio te faz lucrar mais e transforma
+- **02:15:01.80** teus clientes numa legião de fiéis e
+- **02:15:04.02** evangelizadores do teu negócio do teu
+- **02:15:06.54** produto o movimento constrói o lucro o
+- **02:15:09.18** movimento é sexo essa daí todo mundo
+- **02:15:11.70** deve falar isso então eu tô construindo
+- **02:15:13.02** ajudando a construir um movimento do
+- **02:15:14.76** André demanda né do sexy Canvas e a
+- **02:15:16.86** gente o nome do grupo é o movimento é
+- **02:15:18.48** sexy é que não tem como não
+- **02:15:20.90** o movimento
+- **02:15:27.80** desse podcast que tem muita coisa que dá
+- **02:15:30.24** para fazer fora do contexto
+- **02:15:49.80** e eu vendo o produto aqui em casa compra
+- **02:15:52.98** de mim eu sou bonitinho
+- **02:15:57.38** ai ai ai olha a tretando A treta foi
+- **02:16:00.72** plantada com sucesso
+- **02:16:02.54** acho que é isso aí ainda tem mais alguma
+- **02:16:04.86** participação não tem né pessoal tá
+- **02:16:08.22** tímido hoje lá tem a produção
+- **02:16:14.12** vocês não estão aproveitando que essa
+- **02:16:16.92** lenda do como é que como é que eu
+- **02:16:21.66** poderia fazer uma coisa persuasiva essa
+- **02:16:24.06** lenda do
+- **02:16:25.52** roubarei o vosso imposto imposto é roubo
+- **02:16:28.86** inclusive
+- **02:16:33.14** a Ana Lígia Fernandes ela ela disse
+- **02:16:35.58** estarei no dia 20 em São Paulo para
+- **02:16:38.16** aprender mais sobre o movimento brava
+- **02:16:41.10** demais em São Paulo vai ser um evento né
+- **02:16:44.00** dia 20 de outubro em São Paulo prende
+- **02:16:46.62** formulário que está no meu Instagram e
+- **02:16:49.44** esse evento é aberto ou por um público
+- **02:16:53.28** que já atende não não você tem que ir lá
+- **02:16:56.22** e comprar
+- **02:17:05.60** Eita entendeu tem que ser selecionado se
+- **02:17:08.16** eu fosse lançado você vai pagar e você
+- **02:17:09.42** vai lá no dia vai ser bom demais
+- **02:17:11.47** [Música]
+- **02:17:13.58** pode dizer quanto custa 497 é meu único
+- **02:17:17.40** evento barato tá o próximo vai ser 35
+- **02:17:19.44** mil próximo evento presencial é que esse
+- **02:17:21.72** é um esse é um mdp ele é tipo assim eu
+- **02:17:24.30** ia fazer de graça mas eu acredito que de
+- **02:17:25.98** graça ninguém valoriza nada então eu
+- **02:17:27.24** botei o preço mínimo ali só para só para
+- **02:17:29.28** ter um precinho mesmo mas o próximo vai
+- **02:17:31.02** ser doido dele vai ser em Floripa ah
+- **02:17:33.54** massa Ilha da Magia isso aí gente vamos
+- **02:17:37.32** finalizar vamos ficar por aqui então eu
+- **02:17:39.30** espero que vocês tenham gostado desse
+- **02:17:40.56** bate-papo que tenha agregado a vocês que
+- **02:17:43.14** você tem um né aprendido algo novo aqui
+- **02:17:45.78** porque é massa quando o papo além de
+- **02:17:48.42** entreter ele também serve para motivar
+- **02:17:52.14** ensinar inspirar e entreter esse
+- **02:17:54.72** objetivo da comunicação eu preciso eu
+- **02:17:56.76** preciso conversar mais com ele para
+- **02:17:59.52** pegar essas nessas esses gatilhos é
+- **02:18:03.24** porque eu sou muito pra eleição porque
+- **02:18:05.46** que deveriam votar em você para para
+- **02:18:07.56** Presidente eu sou muito ruim 30 segundos
+- **02:18:09.90** aquela câmera ali Por que que
+- **02:18:20.60** Por que que deve votar em mim é para
+- **02:18:22.74** presidente
+- **02:18:29.82** Vote em mim porque ninguém sabe
+- **02:18:37.32** Vote em mim eu prometo que até ano que
+- **02:18:40.56** vem eu vou tá sabendo fazer um pit até a
+- **02:18:43.50** próxima eleição
+- **02:18:44.54** a eleição de
+- **02:18:47.84** 20206 eu vou tá sabendo é muito tarde né
+- **02:18:51.12** dá para aprender mais rápido isso eu vou
+- **02:18:53.46** legalizar a maconha e vou deixar a
+- **02:18:56.16** internet de graça para todo mundo
+- **02:19:01.28** É isso aí Valeu então Davi querida é nós
+- **02:19:07.70** gostei muito do papo aí e é isso aí
+- **02:19:11.76** próximo podcast na próxima terça-feira
+- **02:19:13.74** né ao vivo
+- **02:19:16.44** Rodrigo apresentador que uma vez foi
+- **02:19:19.62** Xuxa e agora não é mais Xuxa mas é o
+- **02:19:22.20** Rodrigo que era Xuxa Rodrigo Xuxa
+- **02:19:28.16** Rodrigo é apresentador estará aqui na
+- **02:19:30.66** próxima terça-feira 19:30 ao vivo Então
+- **02:19:34.50** já se inscreve aí na [ __ ] toda se
+- **02:19:36.90** inscreve no canal curta a página segue a
+- **02:19:39.78** gente lá no Instagram e acompanhe o
+- **02:19:42.42** Camburiu Play porque o Cambuí é legal é
+- **02:19:45.48** isso aí foi meu Pit viu
+- **02:19:47.06** garoto convencimento
+- **02:19:50.42** convencimento altamente como é isso aí
+- **02:19:53.52** valeu
+<!-- TRANSCRIPT-END -->

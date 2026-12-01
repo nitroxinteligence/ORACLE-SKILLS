@@ -1,0 +1,975 @@
+---
+id: "dr-tratados-transcricoes-yt-q-mzfvb78yk"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Q-MZFvB78yk.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=Q-MZFvB78yk"
+source_path: "brutos/davi/youtube_native/Q-MZFvB78yk.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "95a9dd65a851745fa75d6e591af3b898a277a8aff5a649a0bc043af731da5660"
+trust_status: "unreviewed"
+source_id: "yt:Q-MZFvB78yk"
+source_date: "2025-02-19"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2432
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Como criar uma Grande Revolução | Hora Idealista #46
+
+Fonte: [Como criar uma Grande Revolução | Hora Idealista #46](https://www.youtube.com/watch?v=Q-MZFvB78yk). Publicação: 2025-02-19. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/Q-MZFvB78yk.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/conteudo-de-captacao-e-conversao|Conteúdo de captação e conversão]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.12** entrar ao vivo avisa todo mundo que
+- **00:01.96** estamos Ao Vivo Avisa o Brasil inteiro e
+- **00:05.28** aí minha gente como é que vocês estão
+- **00:08.16** tudo acima do
+- **00:10.04** excelente tranquilo demais e aí vocês
+- **00:13.84** querem aprender a vender mais ou não
+- **00:15.28** hoje é o dia que eu vou mostrar como é
+- **00:17.40** que vocês vão vender mais e sabe como é
+- **00:20.00** que você faz para vender mais vendendo
+- **00:21.76** menos aí você fala contra intuitivo mas
+- **00:24.44** a verdade é que não é a verdade é que a
+- **00:26.40** gente aprendeu a apresentar o nosso
+- **00:30.00** produto do jeito errado você aprendeu a
+- **00:32.56** apresentar o teu produto do jeito errado
+- **00:34.60** e é por isso que muitas vezes você tem
+- **00:36.36** dificuldade de vender você tem
+- **00:37.64** dificuldade de escalar faturamento você
+- **00:39.48** tem dificuldade de atingir mais pessoas
+- **00:43.12** porque a sua estratégia de conteúdo ela
+- **00:46.44** tá pensada da maneira errada a sua forma
+- **00:49.60** de apresentar o seu produto tá pensada
+- **00:52.00** da maneira errada e a gente
+- **00:55.04** vai mudar isso aqui ontem eu falei uma
+- **00:58.28** coisa na Live diária que é importante
+- **01:00.20** que esteja na cabeça de vocês eu disse
+- **01:01.84** olha pare de vender o seu
+- **01:05.00** produto e comece a convidar o seu
+- **01:08.12** cliente para uma
+- **01:09.52** revolução vou repetir pra gente discutir
+- **01:12.16** esse tema tá pare de simplesmente
+- **01:16.60** apresentar o seu produto e comece a
+- **01:20.28** convidar o seu cliente para uma
+- **01:22.00** revolução que que é isso e qual que é a
+- **01:24.48** diferença entre apresentar o meu produto
+- **01:26.60** e convidar o meu cliente para uma
+- **01:28.00** revolução o que acontece As pessoas
+- **01:31.84** sempre compram os motivos
+- **01:36.64** existenciais emocionais e
+- **01:40.44** filosóficos que existem por trás de um
+- **01:44.28** produto ou serviço que elas estão
+- **01:46.52** comprando que que isso
+- **01:50.24** significa que no momento por exemplo que
+- **01:53.40** eu vou um dentista e esse dentista faz o
+- **01:56.56** meu minha faceta né
+- **01:59.96** o que eu tô comprando não é a faceta a
+- **02:03.08** faceta ela é só uma forma ela é só um
+- **02:06.88** meio para que eu consiga alguma
+- **02:10.68** coisa filosófica alguma coisa
+- **02:13.60** existencial Não alguma coisa prática a
+- **02:17.12** faceta no dente ela não serve para ter
+- **02:21.68** uma faceta no dente a faceta no dente
+- **02:24.24** ela serve para quê para me deixar mais
+- **02:26.48** bonito para eu ter mais poder para eu
+- **02:29.44** passar mais autoridade para eu me tornar
+- **02:31.84** mais atraente para eu fazer mais sexo
+- **02:34.28** para eu ser uma mulher mais bonita para
+- **02:36.48** eu ter cara de rica para eu corrigir um
+- **02:39.00** dente amarelo que abaixava a Minha
+- **02:43.52** autoestima percebem e várias dessas
+- **02:46.56** coisas quer dizer o que que eu tô
+- **02:48.44** dizendo que a faceta no dente ela não
+- **02:50.24** tem função em si mesma ela não tem uma
+- **02:52.08** finalidade própria a faceta ela não sepa
+- **02:54.36** nada e se eu caio nesse lugar de vender
+- **02:57.24** a faceta do dente eu vou sempre ter que
+- **03:00.28** me acomodar em seu mais barato porque o
+- **03:03.16** que eu tô vendendo é ou uma necessidade
+- **03:05.32** o que não é bom tá não é bom a venda de
+- **03:09.36** necessidade ela nunca é boa para quem
+- **03:11.56** vende porque você sempre vai est
+- **03:14.36** literalmente acomodado a vender o mais
+- **03:16.60** barato e a ter o mais barato porque é o
+- **03:18.80** mais barato que vende através da
+- **03:20.36** Necessidade ou se eu simplesmente
+- **03:22.64** apresento o meu produto e foco a minha
+- **03:24.88** linha editorial na apresentação do meu
+- **03:27.48** produto o que que eu acabo fazendo eu
+- **03:30.08** acabo gerando nas pessoas uma sensação
+- **03:33.04** de que eu sou mais um por que que eu
+- **03:34.68** Gero essa sensação de que eu sou mais um
+- **03:36.32** porque o que eu tô vendendo para essas
+- **03:37.84** pessoas é uma coisa caneta é um bom
+- **03:40.44** exemplo disso essa caneta aqui é uma
+- **03:42.60** momblan e a momblan é uma caneta de R
+- **03:46.64** 5.000 essa aqui eu ganhei de presente né
+- **03:50.16** e é uma caneta de r$ 5.000 Beleza cara
+- **03:53.76** por que que alguém compra uma caneta de
+- **03:55.40** r$ 5000 Me responde aí é por necessidade
+- **04:02.64** Alguém tem a necessidade de comprar a
+- **04:04.52** caneta de R 5000 não né Ninguém tem a
+- **04:08.00** necessidade de comprar a caneta de R
+- **04:09.68** 5000 essa mesma caneta aqui
+- **04:17.52** ó Bic
+- **04:20.92** quebrada cumpre a mesma função as duas
+- **04:24.92** escrevem Então a partir do momento que
+- **04:27.32** eu escolho entre essas duas canetas
+- **04:30.44** a escolha que eu tenho não é mais uma
+- **04:32.00** escolha prática isso é uma coisa
+- **04:34.84** importante de você entender a escolha do
+- **04:37.92** seu concorrente entre a escolha do seu
+- **04:40.08** cliente entre você o seu concorrente não
+- **04:42.64** é uma escolha
+- **04:44.92** prática não é uma escolha
+- **04:48.08** prática a escolha que ele tá fazendo não
+- **04:50.60** é qual escreve melhor porque ambas
+- **04:52.80** escrevem igual deve ter uma diferença
+- **04:55.52** muito pequena entre a tinta nessas duas
+- **04:57.36** canetas aqui
+- **04:59.84** A diferença é que a momblan ela pode
+- **05:02.04** custar mais caro porque existem fatores
+- **05:05.72** existenciais fatores narrativos fatores
+- **05:09.92** culturais e fatores
+- **05:12.72** emocionais relacionados a ela por isso
+- **05:15.68** ela vale mais o nome disso eu quero que
+- **05:18.04** vocês tomem nota por favor valor
+- **05:19.60** intrínseco escreve assim valor
+- **05:23.44** intrínseco ou valor
+- **05:26.76** existencial que que é algo que tem valor
+- **05:28.88** existencial é algo que tem um
+- **05:31.72** significado de valor é algo que produz
+- **05:35.52** na minha cabeça um conjunto de ideias
+- **05:37.88** capazes de gerar um conjunto de
+- **05:39.92** significados e associações que me levam
+- **05:42.56** No final a uma única conclusão
+- **05:44.68** intencional a de que no caso da momblan
+- **05:47.76** eu tenho mais poder eu tenho mais
+- **05:49.88** segurança eu tenho mais autoridade no
+- **05:52.40** caso da faceta do dente poderia ser
+- **05:54.56** autoestima no caso de uma mulher ou
+- **05:56.60** poderia ser poder no caso de um homem
+- **05:58.32** que quer fechar mais negócio o que eu tô
+- **06:00.48** comprando é o conceito filosófico de
+- **06:02.92** poder e esse conceito filosófico de
+- **06:05.36** poder ele é uma embalagem invisível para
+- **06:08.60** esse produto e aí esse produto ele se
+- **06:11.20** torna mais sexy mais atraente mais caro
+- **06:14.84** mais valorizado e mais desejado a partir
+- **06:17.84** do momento que existe essa embalagem
+- **06:20.28** Invisível em volta faz sentido sen ou
+- **06:24.08** não Então qual é o princípio de pare de
+- **06:27.80** vender o seu produto comece a convidar
+- **06:29.72** sua audiência para uma revolução o que
+- **06:31.68** eu vou fazer é convidar essa pessoa para
+- **06:34.36** uma grande jornada Épica em busca desse
+- **06:37.20** conceito filosófico e o produto que eu
+- **06:40.20** vou vender para ela no meio do caminho
+- **06:42.04** nada mais é do que simplesmente um meio
+- **06:45.36** para essa merda
+- **06:46.84** acontecer se o que eu tô vendendo com a
+- **06:49.20** m Blan é o poder a minha comunicação ela
+- **06:52.28** é uma comunicação abal the power é
+- **06:54.48** comunicação sobre o poder e o conceito
+- **06:57.00** que eu vou est vendendo para as pessoas
+- **06:58.64** é o conceito de
+- **07:00.44** poder o meu movimento ele não é um
+- **07:03.08** movimento sobre caneta ele é um
+- **07:04.68** movimento sobre poder porque poder é a
+- **07:08.72** finalidade existencial desse
+- **07:12.96** objeto poder é essa é a aura invisível
+- **07:16.32** que existe em volta dele que faz ele ter
+- **07:18.80** mais valor por isso que eu falo que
+- **07:21.44** quando você quer criar um movimento você
+- **07:23.56** precisa Desconectar do seu produto o seu
+- **07:27.20** produto ele entra só como a cereja do do
+- **07:29.68** bolo mas eu não posso criar o movimento
+- **07:31.32** Com base no produto pelo contrário eu
+- **07:33.92** devo ajustar o produto Com base no
+- **07:35.68** movimento porque é o movimento que vai
+- **07:37.88** tornar esse produto
+- **07:39.80** desejável eu ontem mesmo contei a
+- **07:42.20** história num Carrossel que eu postei que
+- **07:44.84** é uma história muito interessante de
+- **07:46.80** como as mulheres começaram a fumar nos
+- **07:48.64** Estados Unidos vocês conhecem essa
+- **07:50.00** história história é incrível cara
+- **07:52.16** pensem 50% da população do mundo não
+- **07:56.20** fumava beleza e a indústria do cigarro
+- **07:59.76** ela era vista como uma indústria unica
+- **08:01.36** exclusivamente masculina quer dizer quem
+- **08:03.36** comprava cigarro quem fumava homens n
+- **08:06.76** homens aí vem um cara sobrinho do Freud
+- **08:10.24** chamado Edward
+- **08:13.28** berne e o berne pensa Cara preciso fazer
+- **08:16.52** as mulheres fumarem como é que eu vou
+- **08:18.32** fazer as mulheres
+- **08:19.92** fumarem ele pensou [ __ ] vou fazer o
+- **08:22.68** seguinte ao invés de vender o cigarro
+- **08:25.00** pras mulheres eu vou vender para elas
+- **08:26.56** uma
+- **08:27.72** ideologia eu vou lá
+- **08:30.40** vou primeiro dizer que cigarro é coisa
+- **08:32.28** de homem e pagar a mídia para dizer que
+- **08:34.32** cigarro é coisa de homem e ele fez
+- **08:37.60** várias propagandas dizendo que cigarro
+- **08:39.28** era coisa de homem cigarro era coisa de
+- **08:40.84** homem cigarro era coisa de
+- **08:43.28** homem esperou uma certa passeata
+- **08:46.84** feminista acontecer e nessa passeata
+- **08:49.56** feminista que aconteceu ele foi lá e
+- **08:51.80** pagou algumas feministas para fumarem em
+- **08:55.80** público automaticamente ele manda uma
+- **08:58.16** mensagem ideológica qual mensagem
+- **09:00.20** ideológica a de que mulheres Livres
+- **09:02.92** fumam a de que feministas fumam eu posso
+- **09:05.92** fumar eu posso ter o mesmo poder que um
+- **09:07.96** homem o feminismo tava na moda na
+- **09:10.76** época então ele se aproveita dessa
+- **09:13.12** frustração da comunidade e coloca em
+- **09:15.12** volta do cigarro essa aura invisível de
+- **09:18.12** liberdade então o cigarro Deixa de ser
+- **09:20.88** um papel enrolado com tabaco dentro e
+- **09:25.56** começa a ser um símbolo de liberdade
+- **09:30.04** então o que você quer não é vender o
+- **09:31.72** cigarro o que você quer vender é a
+- **09:33.68** ideologia de liberdade e simplesmente
+- **09:36.52** colocar o cigarro como um símbolo disso
+- **09:39.36** pessoas mulheres Livres
+- **09:42.76** fumam faz sentido aí vamos lá Funciona
+- **09:50.40** igual pro seu produto ele pode ser um
+- **09:54.04** produto Educacional no caso de um curso
+- **09:55.84** uma mentoria uma consultoria ele pode
+- **09:57.76** ser uma prestação de serviço ele pode
+- **09:59.76** ser um produto físico que seja o seu
+- **10:02.56** produto ele tem que ser só um símbolo de
+- **10:04.76** pessoas que vivem um ideal filosófico
+- **10:08.20** específico e não se assustem com a
+- **10:10.76** palavra filosófico não se assustem com a
+- **10:14.08** palavra existencial existencial é aquilo
+- **10:17.00** que dá motivo para a existência que
+- **10:19.12** investiga os princípios primordiais da
+- **10:22.08** existência humana é o estudo dos
+- **10:26.72** significados então é necessário um certo
+- **10:29.32** estruturalismo para entender que as
+- **10:31.28** ideias elas coexistem de forma holística
+- **10:35.08** no cérebro das pessoas que que isso quer
+- **10:36.72** dizer que são conjuntos de ideias e
+- **10:39.20** esses conjuntos de ideias geram
+- **10:41.00** conjuntos de significados que por
+- **10:43.20** consequência geram conjuntos de
+- **10:44.96** associações e esses conjuntos formam uma
+- **10:48.24** visão de mundo na cabeça dessa audiência
+- **10:50.44** no momento que essa visão de mundo ela é
+- **10:52.24** formada o que que acontece o meu produto
+- **10:55.44** ele deve entrar e ser inserido na
+- **10:57.44** narrativa como um símbolo dessa visão de
+- **10:59.92** mundo como um meio para viver essa visão
+- **11:03.20** de
+- **11:04.48** mundo então se cigarro é coisa de homem
+- **11:07.88** e eu quero ser uma mulher livre mulheres
+- **11:10.28** Livres fumam então cigarro vira um
+- **11:12.88** símbolo da Liberdade feminina assim a
+- **11:15.96** indústria do cigarro dobrou o seu
+- **11:18.08** faturamento nos Estados Unidos da época
+- **11:20.60** simplesmente porque o Edward berneis
+- **11:22.96** criou essa narrativa criou essa esse
+- **11:25.92** discurso que é um discurso ideológico no
+- **11:27.92** fundo o que ele fez foi criar um movim
+- **11:29.84** Ele criou um movimento das mulheres
+- **11:31.44** livres e essas mulheres Livres passaram
+- **11:33.16** a comprar cigarro por quê Porque elas
+- **11:34.88** eram mulheres livres e mulheres Livres
+- **11:36.36** fumam ou seja houve ali um produto
+- **11:39.20** colocado no ambiente certo o ambiente de
+- **11:41.60** reforço de uma narrativa
+- **11:43.68** ideológica E é isso que eu preciso que
+- **11:46.16** vocês entendam por isso a frase pare de
+- **11:48.64** apresentar o seu produto ou serviço e
+- **11:50.84** comece a convidar a sua audiência para
+- **11:52.52** uma
+- **11:55.96** revolução entendeu
+- **12:00.28** de
+- **12:02.56** novo pare de apresentar um produto ou
+- **12:07.40** serviço a indústria do cigarro ela ia
+- **12:09.32** vender
+- **12:10.60** menos se ela simplesmente falasse compre
+- **12:13.84** cigarros mulheres comprem cigarros fumem
+- **12:17.16** cigarros cigarros são bons porque ela
+- **12:19.88** estaria apresentando um produto ou
+- **12:21.56** serviço mas a partir do momento que ela
+- **12:23.40** cria em volta desse cigarro uma
+- **12:25.32** ideologia de
+- **12:27.12** liberdade ela faz com que esse produto
+- **12:29.88** passe a ter um valor intrínseco ou um
+- **12:32.40** valor existencial que é a mesma coisa no
+- **12:35.00** final do dia na cabeça do Lead na cabeça
+- **12:37.28** da audiência e aí quando algo tem um
+- **12:39.48** valor intrínseco ou existencial na minha
+- **12:41.56** cabeça isso tem um valor maior comparado
+- **12:44.16** a outras soluções do mercado então eu
+- **12:46.68** pago mais caro por isso simplesmente
+- **12:49.28** porque isso desperta em mim significados
+- **12:51.92** mais emocionais porque eu me identifico
+- **12:54.16** mais porque eu me sinto mais
+- **12:56.12** representado por essa comunicação
+- **13:02.52** entendeu super entendo a narrativa
+- **13:04.68** ideológica o problema é criar para dois
+- **13:06.56** públicos é que você tem que escolher um
+- **13:08.12** público se eu falar mulheres e cachorros
+- **13:10.16** fumam fodeu né então ou é mulheres ou é
+- **13:13.20** cachorros e a comunicação para homens
+- **13:15.28** vai ser uma uma comunicação para
+- **13:16.52** mulheres vai ser outra você tem que ter
+- **13:18.20** uma tribo muito clara você nunca vai
+- **13:20.40** conseguir criar um movimento se você não
+- **13:21.72** tiver uma tribo muito clara porque eu
+- **13:23.68** preciso me comunicar especificamente com
+- **13:26.16** as dores com as frustrações e com os
+- **13:28.40** sonhos e com os anseios mais viscerais
+- **13:30.96** dessas pessoas para que essas pessoas
+- **13:32.92** olhem pra minha comunicação e pensem
+- **13:34.60** assim caramba esse cara me
+- **13:37.00** entende essa é a sensação que você quer
+- **13:39.52** gerar na sua audiência sacou É uma
+- **13:41.32** sensação de Cara essa marca me entende
+- **13:44.32** eles me entendem eles sabem como eu
+- **13:46.44** penso Ele eles sabem exatamente o que eu
+- **13:49.08** tô sentindo eles podem me ajudar é essa
+- **13:51.60** a sensação que você quer gerar mas para
+- **13:53.72** gerar essa sensação a sua comunicação
+- **13:55.48** ela tem que ter um nível de
+- **13:56.96** especificidade que você não consegue
+- **13:59.32** tendo uma comunicação muito aberta para
+- **14:01.80** profissionais da saúde e mulheres e
+- **14:04.24** cachorros e crianças e periquitos e
+- **14:06.40** papagaios eu preciso definir claramente
+- **14:08.44** quem é a minha tribo porque assim eu
+- **14:10.36** consigo falar só para essas pessoas e aí
+- **14:13.36** só essas pessoas vão se sentir
+- **14:15.24** extremamente representadas pelo que eu
+- **14:17.32** falo no nível delas se sentirem
+- **14:19.28** engajando em uma revolução junto comigo
+- **14:21.64** e aí quando eu faço elas se sentirem
+- **14:23.40** engajando numa revolução junto comigo e
+- **14:25.56** coloca o meu produto como meio para essa
+- **14:27.76** revolução meu produto ganha um valor
+- **14:30.08** diferente na cabeça dela uma prioridade
+- **14:33.04** diferente também eu passo a ser
+- **14:35.00** prioridade na mente do meu cliente não
+- **14:36.72** porque o meu produto é melhor mas porque
+- **14:38.96** essa aura invisível esse cenário
+- **14:41.80** invisível esse conjunto de ideias
+- **14:44.12** significados e associações que existem
+- **14:46.60** em volta desse produto torna ele mais
+- **14:49.00** valioso então vocês precisam se focar no
+- **14:52.52** que existe em volta do produto e não o
+- **14:54.56** produto em si é o que eu chamo de
+- **14:56.32** embalagem invisível a sua embalagem
+- **14:59.32** invisív ela tem que ter cara de
+- **15:00.92** revolução é a famosa
+- **15:03.16** Vibe todo produto todo movimento tem uma
+- **15:07.40** Vibe que é revolucionária não Davi mas
+- **15:10.04** eu não tenho arquétipo do Rebelde então
+- **15:12.04** não tenho uma Vibe revolucionária não
+- **15:14.00** tem nada a
+- **15:15.12** ver Vibe revolucionária com arquétipo do
+- **15:18.00** Rebelde revolução é aquilo que gera uma
+- **15:19.72** transformação rápida você pode não ter
+- **15:22.68** uma Vibe rebelde mas mesmo assim ser
+- **15:25.56** revolucionário revolucionário é aquilo
+- **15:27.60** que muda como as cois
+- **15:29.96** funcionam o maior mercado que existe no
+- **15:33.04** mundo é o mercado da mudança Esse é o
+- **15:36.36** mercado com maior público endereçável
+- **15:39.16** não existe público endereçável maior do
+- **15:42.28** que o público endereçável do mercado da
+- **15:44.40** mudança do que o público ável do mercado
+- **15:47.16** da
+- **15:48.08** transformação então pouco importa o que
+- **15:51.12** você esteja vendendo o convite que você
+- **15:53.48** tem que fazer pra sua audiência é um
+- **15:55.44** convite para uma grande transformação um
+- **15:57.32** convite para uma grande revolução é um
+- **15:59.40** convite para uma grande mudança na vida
+- **16:01.12** dessas pessoas que tem como um produto o
+- **16:03.36** meio para isso então eu desenho a minha
+- **16:06.36** linha editorial sempre pensada nisso eu
+- **16:08.84** desenho o meu conteúdo sempre pensado
+- **16:10.88** nisso eu desenho a minha copy sempre
+- **16:12.88** pensada nisso isso é um conceito é Um
+- **16:15.04** fundamento que ele não vai mudar nunca
+- **16:17.40** entendeu Eu nunca mudo esse fundamento e
+- **16:20.40** nada que eu faço seja na minha cópia
+- **16:22.16** seja no meu conteúdo seja no meu
+- **16:23.76** posicionamento se eu não tô conseguindo
+- **16:25.80** vender da forma correta se eu não tô
+- **16:27.28** conseguindo atrair as pessoas certas Se
+- **16:29.08** tá
+- **16:30.32** difícil atrair clientes Ultra
+- **16:32.64** qualificados se destacar no seu mercado
+- **16:34.96** é porque Possivelmente a sua comunicação
+- **16:37.32** foca simplesmente em apresentar uma
+- **16:39.28** solução apresentar um produto apresentar
+- **16:41.68** um serviço e aí não tem o que você faça
+- **16:43.60** você dificilmente vai conseguir se
+- **16:45.84** diferenciar Por uma questão ontológica
+- **16:48.32** por uma questão fundamental que é o ser
+- **16:51.56** humano ele não quer comprar coisas ou
+- **16:53.68** soluções ele quer comprar ideologias o
+- **16:56.52** ser humano ele quer se identificar o ser
+- **16:58.92** humano ele quer se sentir aceito
+- **17:00.44** reconhecido Amado representado pelos
+- **17:03.16** seus somos seres sociais baseados em
+- **17:06.32** pertencimento e em referências
+- **17:09.08** simbólicas Quanto tempo vocês vão
+- **17:11.08** demorar a entender isso cara eu vou
+- **17:13.40** fazer quantas lives forem necessárias
+- **17:15.52** para voltar nesse mesmo fundamento nós
+- **17:19.20** compramos pertencimento embalado em
+- **17:22.24** vitrines invisíveis que são
+- **17:24.12** profundamente simbólicas e se conectam
+- **17:26.56** com os nossos vieses mais existenciais e
+- **17:31.28** profundos tem que ser viceral quanto
+- **17:34.00** mais viceral quanto mais épico Quanto
+- **17:36.60** mais transformacional inspiracional
+- **17:39.40** melhor
+- **17:41.84** entendeu quanto mais inspiracional
+- **17:44.72** melhor Quanto mais inspiracional melhor
+- **17:47.40** porque as pessoas elas precisam disso
+- **17:49.56** elas precisam ter algo em que acreditar
+- **17:52.12** e se você vende para elas algo em que
+- **17:55.16** acreditar algo a que comprar vira vira
+- **17:59.08** simplesmente uma consequência direta
+- **18:01.12** Vocês conseguem compreender essa ideia
+- **18:02.92** essa ideia é clara para vocês isso aqui
+- **18:04.72** é um fundamento imutável do marketing
+- **18:06.48** ideológico não muda nunca esse sempre
+- **18:08.88** vai ser o fundamento do marketing
+- **18:10.28** ideológico que é colocar a ideologia
+- **18:12.12** como centro da estratégia de marketing
+- **18:14.36** colocar ideologia como centro da
+- **18:16.20** estratégia de comunicação Por que que
+- **18:18.20** essa estratégia do Edward berneis de
+- **18:20.36** fazer as mulheres fumarem nos Estados
+- **18:22.20** Unidos foi tão bem sucedida ela foi
+- **18:24.60** bem-sucedida porque ela colocou a
+- **18:26.20** ideologia como centro Por que que a
+- **18:28.32** campanha da Dove for real Beauty pela
+- **18:31.56** beleza real que mostrou que na a as
+- **18:36.24** mulheres nas publicidades normais né ele
+- **18:39.40** mostrou que as mulheres na como que
+- **18:41.32** [ __ ] nos outdoors elas não eram
+- **18:43.56** mulheres de verdade que tinha muitos
+- **18:45.12** Photoshop que tinha muita mentira
+- **18:47.20** colocou a ideologia como centro a Apple
+- **18:49.52** explodiu quando colocou a ideologia como
+- **18:51.56** centro olha para todos os grandes cases
+- **18:54.08** sejam do mercado digital olha para todos
+- **18:56.00** os grandes cases de branding olha para
+- **18:57.44** todos os grandes cases de mar olha pros
+- **18:59.60** grandes cases de comunidade os grandes
+- **19:01.36** cases de receita eles sempre tinham um
+- **19:03.76** conjunto central de ideias que estava
+- **19:05.96** sendo implantado na mente da audiência e
+- **19:08.04** os produtos dessas empresas só nasceram
+- **19:10.68** como forma de
+- **19:12.20** monetização dessas ideias Mas o foco
+- **19:15.48** Central tava na construção da ideia não
+- **19:17.80** do
+- **19:19.40** produto o foco Central sempre teve na
+- **19:22.36** construção dessas ideias certas na
+- **19:24.28** cabeça da audiência e o produto vem como
+- **19:26.52** só uma forma de monetização o o problema
+- **19:29.12** de vocês é que vocês querem colocar o
+- **19:31.00** produto
+- **19:32.08** como
+- **19:33.68** centro vocês querem colocar o objetivo
+- **19:36.36** do marketing é vender o produto Ah o
+- **19:38.72** objetivo do Instagram é vender o meu
+- **19:40.12** produto eu eu quero vender minha
+- **19:41.40** mentoria Quero vender meu curso calma
+- **19:43.80** Qual é a ideia Central que você quer
+- **19:45.44** construir na cabeça da sua audiência
+- **19:47.96** qual ideia Central você tá construindo
+- **19:50.00** qual ideologia você tá
+- **19:52.32** defendendo para qual revolução você tá
+- **19:54.68** convidando a sua audiência eu não tenho
+- **19:56.08** clareza disso então você não vai
+- **19:57.20** conseguir vender o tanto que você você
+- **19:58.88** gostaria você não vai escalar Você
+- **20:00.68** sempree vai bater no mesmo teto de
+- **20:02.24** faturamento você sempre vai bater no
+- **20:03.64** mesmo teto de resultado você sempre vai
+- **20:05.40** ficar com essa dificuldade de conseguir
+- **20:06.88** se destacar e o seu cliente ele não vai
+- **20:10.16** conseguir diferenciar você de qualquer
+- **20:13.24** outra solução qualquer outra
+- **20:18.68** solução
+- **20:22.44** entendeu Essa é a
+- **20:24.64** parada Essa é a parada vocês compreendem
+- **20:28.68** n isso escreve aí escreve aí nos
+- **20:31.56** comentários do do Instagram escreve aí
+- **20:34.12** nos comentários do
+- **20:39.12** YouTube escreve sim aí se você tá
+- **20:41.52** entendendo isso está fazendo sentido
+- **20:44.04** para você esse é o principal ajuste que
+- **20:46.24** você precisa fazer para vender mais
+- **20:49.00** parar de apresentar o seu produto como
+- **20:52.60** centro como fim e colocar o seu produto
+- **20:57.04** como meio para uma revolu
+- **20:59.40** como meio para uma grande transformação
+- **21:02.04** como meio para viver na minha vida uma
+- **21:04.44** ideologia específica que é sempre um
+- **21:07.60** conceito existencial nunca é um uma
+- **21:11.04** solução prática então sempre é a
+- **21:13.20** liberdade o amor a felicidade a coragem
+- **21:18.40** a
+- **21:19.28** resistência né O Poder o
+- **21:24.16** reconhecimento nunca é o 100.000 por mês
+- **21:31.28** nunca é a barriga
+- **21:33.88** tanquinho nunca é a
+- **21:37.52** gominha
+- **21:39.36** de creatina nunca é o produto e nunca é
+- **21:43.28** o benefício que o produto entrega também
+- **21:45.24** nunca é a necessidade que ele
+- **21:49.08** resolve sempre
+- **21:51.76** é a
+- **21:54.56** construção né a construção
+- **21:58.84** existencial por
+- **22:00.64** trás do que o benefício
+- **22:04.44** resolve mestre e quando mas quando o
+- **22:07.12** pessoal quer números o pessoal tá muito
+- **22:09.60** domesticado em números em quanto tempo
+- **22:12.48** como lidar com isso não cara as pessoas
+- **22:15.60** OK Elas podem estar domesticadas com
+- **22:17.40** números Mas uma coisa e a outra não são
+- **22:20.56** desconectadas é isso que vocês T que
+- **22:22.24** entender tudo que eu tô ensinando para
+- **22:24.64** vocês aqui é profundamente
+- **22:28.80** eu tenho uma fórmula dentro dos meus
+- **22:30.36** programas de mentoria que
+- **22:39.12** metrificação taxa de retenção taxa de
+- **22:44.16** engajamento taxa de conversão Nossa me
+- **22:46.92** deu um
+- **22:48.60** soluo
+- **22:53.36** tá temos uma fórmula para
+- **22:57.44** metrificar então não tem nada a ver
+- **23:01.48** entender os os fatores existenciais por
+- **23:04.32** trás de uma compra com não ter
+- **23:07.88** números é óbvio que tem números todo
+- **23:10.20** marketing tem número mas é que isso que
+- **23:11.88** você tem que entender galera o número a
+- **23:15.08** métrica o indicador o kpi o okr ou chame
+- **23:20.04** como você quiser ele é uma coisa só o
+- **23:23.40** indicador só indica numericamente um
+- **23:26.44** comportamento humano que aconteceu
+- **23:30.00** Vocês conseguem entender isso ou ou a
+- **23:31.80** cabeça de vocês é limitada e vocês não
+- **23:34.40** têm essa
+- **23:35.52** capacidade a métrica taxa de conversão
+- **23:39.72** taxa de clique taxa de engajamento a
+- **23:44.48** autoridade tudo isso são o quê são taxas
+- **23:47.92** são
+- **23:48.72** números
+- **23:50.52** que vem de comportamentos humanos que
+- **23:54.84** foram gerados tudo aquilo que Eu
+- **23:57.60** comunico gera um comportamento e um ser
+- **24:00.84** humano então se eu quero controlar uma
+- **24:03.44** taxa Você concorda comigo que as taxas
+- **24:05.88** elas são consequências de
+- **24:07.96** comportamentos sim ou não uma taxa ela é
+- **24:11.00** um consequência de um comportamento eu
+- **24:13.08** só consigo avaliar uma taxa de conversão
+- **24:15.60** se eu sei Quantas pessoas entraram no
+- **24:17.84** meu funil quantas pessoas compraram no
+- **24:20.60** final quantas compareceram ao meu
+- **24:23.08** lançamento e quantas viraram clientes Eu
+- **24:26.08** só consigo entender uma taa de convers
+- **24:28.52** Se eu entender isso ou seja foi um
+- **24:31.16** comportamento humano que aconteceu foi
+- **24:33.64** um comportamento social que aconteceu e
+- **24:36.36** esse comportamento social ele foi gerado
+- **24:39.08** por alguma
+- **24:41.32** comunicação porque não se não se é
+- **24:44.04** possível gerar comportamento social sem
+- **24:47.28** comunicação como gera-se um
+- **24:49.24** comportamento social comunicando né
+- **24:52.08** comportamentos sociais são construídos
+- **24:55.52** tô com su Lu todo eh todo comportamento
+- **24:59.48** social ele é construo pelo qu né Ele é
+- **25:03.12** construo por uma linguagem gerada em um
+- **25:06.64** grupo esse grupo segue essa linguagem e
+- **25:09.04** porar essa linguagem esse grupo tem um
+- **25:11.00** compo específico assim que funciona
+- **25:13.56** então todo comportamento social nasce da
+- **25:16.64** comunicação se todo comportamento social
+- **25:19.08** nasce da comunicação se eu quero
+- **25:21.36** melhorar a taa o indicador lá no final
+- **25:25.64** que que eu preciso mudar o comportamento
+- **25:27.16** das pessoas porque se eu mudo o
+- **25:29.52** comportamento das pessoas o indicador
+- **25:31.84** muda sim ou não só que vamos lá como é
+- **25:35.12** que eu mudo o comportamento das pessoas
+- **25:37.40** através da
+- **25:39.16** comunicação então é a única coisa que no
+- **25:41.84** fundo você como empresário você como
+- **25:44.04** dono de marca você como Expert controla
+- **25:46.52** da tua audiência a única coisa que você
+- **25:48.76** controla da tua
+- **25:50.60** audiência é a comunicação você só
+- **25:53.68** controla [ __ ] obrigado eu tô até
+- **25:55.40** tomando água aqui mas não sei lá que que
+- **25:57.72** deu
+- **26:01.32** depois eu faço um Breath work a
+- **26:03.04** respiração Zinha que passa isso vocês
+- **26:06.32** entendem Então isso é a única coisa que
+- **26:07.80** você controla no final do dia eu não
+- **26:09.48** consigo controlar o comportamento do
+- **26:11.44** outro e a métrica ela é gerada pelo
+- **26:14.52** comportamento do outro então eu preciso
+- **26:16.48** o quê controlar a comunicação controlar
+- **26:18.92** aquilo que Eu comunico se eu controlo
+- **26:21.48** aquilo que Eu comunico Eu também consigo
+- **26:24.00** controlar e Influenciar o comportamento
+- **26:26.00** que eu Gero na pessoa se eu influencia o
+- **26:29.00** comportamento que eu Gero na pessoa
+- **26:30.56** automaticamente a métrica muda entende
+- **26:33.92** não são coisas desconectadas o negócio é
+- **26:36.36** que eu tenho uma [ __ ] de um cérebro
+- **26:38.32** principiológico então não fico olhando a
+- **26:40.36** métrica isoladamente eu penso em quais
+- **26:42.72** comportamentos sociais existem por trás
+- **26:45.20** dessa métrica e desenvolvo ferramentas
+- **26:47.84** que
+- **26:49.60** manipulam para o bem ou para o
+- **26:53.28** mal no meu caso para o bem os
+- **26:56.40** comportamentos sociais
+- **26:59.60** automaticamente os números
+- **27:02.56** mudam entendeu então essa ideia de ai
+- **27:06.52** mas as pessoas são muito apegadas aos
+- **27:09.12** números
+- **27:11.16** [ __ ] os números eles são consequência
+- **27:14.00** direta de comportamentos sociais
+- **27:17.44** portanto sejam elas apegadas ou não aos
+- **27:20.28** números os números só mudam quando eu
+- **27:21.80** mudo comportamento social e é por isso
+- **27:23.24** que as pessoas são apegadas a números
+- **27:24.92** Vocês ficam querendo a a planilha o
+- **27:27.16** funil a estrutura o número x p só que
+- **27:29.52** você não entende que isso tudo é
+- **27:31.68** gerado por um comportamento
+- **27:35.16** social ontem vendi minha primeira
+- **27:37.44** mentoria usando narrativa
+- **27:39.32** ideológica conteúdo de
+- **27:41.52** atração conheço você há menos de um mês
+- **27:43.84** Tamo junto
+- **27:50.08** irmão exatamente Duda exatamente a Duda
+- **27:53.60** lerda escreveu aqui perfeitamente ó
+- **27:56.40** métrica é só consequência de um
+- **27:58.44** comportamento da audiência o número é
+- **28:00.60** Reflexo se você não gera comportamento
+- **28:03.00** você não gera número e como é que eu
+- **28:04.76** Gero comportamento comunicando porque
+- **28:06.96** através do que Eu comunico eu controlo o
+- **28:09.76** comportamento que eu Gero [ __ ] é noo
+- **28:11.44** óbvio né Óbvio é óbvio não precisa
+- **28:13.96** pensar 3 segundos para você entender
+- **28:16.52** isso é uma coisa óbvia no final do dia o
+- **28:20.56** que que eu controlo eu controlo o que Eu
+- **28:21.96** comunico se eu Gero um comportamento
+- **28:23.64** específico a partir do que Eu comunico
+- **28:25.40** então eu vou analisar a métrica
+- **28:28.68** que que é analisar métrica gente é
+- **28:30.28** analisar
+- **28:32.48** comportamento o que que isso
+- **28:35.28** gerou gerou esse comportamento portanto
+- **28:38.64** esse comportamento converte mais do que
+- **28:40.72** esse comportamento Davi Como você
+- **28:43.36** consegue me provar que criação de
+- **28:46.00** movimento converte mais do que as outras
+- **28:48.36** estratégias de comunicação por números
+- **28:51.44** por avaliando uma comunicação comum de
+- **28:55.20** venda de produto e a criação de um
+- **28:57.12** movimento
+- **28:58.76** a comunicação comum de um lançamento e a
+- **29:01.88** comunicação com movimento a comunicação
+- **29:04.28** comum de uma marca e a comunicação com
+- **29:06.24** movimento os números apontam
+- **29:08.84** que quando há criação de um movimento os
+- **29:12.88** comportamentos gerados favorecem maior
+- **29:16.52** conversão menor custo por
+- **29:20.32** Lead maior LTV maior geração de
+- **29:24.48** confiança com audiência e no final do
+- **29:27.16** dia mais mais faturamento mais lucro
+- **29:30.92** então sim movimento é igual a lucro
+- **29:34.40** criação de movimento é igual a mais
+- **29:36.56** faturamento é igual a mais
+- **29:38.36** lucro por
+- **29:40.28** quê é o tipo de comportamento social que
+- **29:44.76** gera a
+- **29:47.56** conversão quando as pessoas se sentem
+- **29:50.52** dentro de um movimento quando as pessoas
+- **29:52.56** se sentem dentro de uma tribo elas
+- **29:54.36** tendem Aé mais confiança
+- **29:59.20** elas tendem a ter maior identificação
+- **30:03.04** emocional elas tendem a se sentir mais
+- **30:05.56** pertencentes
+- **30:06.72** elas tendem a se sentir mais
+- **30:11.80** seguras e tudo isso favorece a compra
+- **30:16.28** tudo isso favorece o processo de venda
+- **30:18.44** tudo isso favorece o processo de
+- **30:19.80** persuasão o processo de
+- **30:24.48** convencimento entende
+- **30:31.48** essa é a
+- **30:33.60** coisa então eu sei que se eu Gero na
+- **30:36.96** cabeça da minha
+- **30:40.24** audiência Gero na minha audiência
+- **30:43.12** comportamentos de pertencimento
+- **30:45.68** comportamentos de esperança
+- **30:47.48** comportamentos de Ira comportamentos de
+- **30:50.88** de
+- **30:52.56** desejo comportamentos Associados à
+- **30:55.96** construção de um movimento ou seja Gero
+- **30:58.56** comportamento de tribo na minha
+- **31:00.28** audiência no final do dia porque para
+- **31:03.48** que que serve movimento para gerar
+- **31:04.76** comportamento de tribo e por a mais b
+- **31:09.08** numericamente e matematicamente eu
+- **31:11.44** consigo te
+- **31:13.32** comprovar que comportamento de tribo
+- **31:16.12** converte mais do que comportamento de
+- **31:18.24** cliente
+- **31:19.64** comum logo uma comunicação focada em
+- **31:22.76** criar comunidade uma comunicação focada
+- **31:24.88** em criar movimento em criar idolatria em
+- **31:28.04** construir ideologia vende mais do que
+- **31:30.40** uma comunicação tradicional de
+- **31:32.92** posicionamento que só apresenta um
+- **31:35.00** produto ou um serviço na internet por
+- **31:37.84** isso a
+- **31:39.80** frase não apresente o seu produto ou
+- **31:43.28** serviço convide a sua audiência para uma
+- **31:46.80** revolução porque eu sei que quando eu
+- **31:49.16** convido a minha audiência para uma
+- **31:50.76** revolução eu Gero na cabeça dela um tipo
+- **31:54.00** de
+- **31:54.92** comportamento que é mais favorável
+- **31:58.96** a conversão que é mais favorável à venda
+- **32:02.52** que é mais
+- **32:04.88** favorável
+- **32:06.84** a a fidelização também do cliente e por
+- **32:10.32** aí
+- **32:11.52** vai então não fiquem achando que criar
+- **32:14.60** movimento não tem nada a ver com números
+- **32:18.32** tem tudo a ver com números é numérico
+- **32:20.80** porque número é
+- **32:23.00** comportamento mestre e com isso sabe-se
+- **32:26.52** um padrão tipo uma bo versão é 1% Existe
+- **32:29.24** algum número para ter uma noção se é bom
+- **32:30.76** ou ruim então normalmente o que que
+- **32:33.52** criação de movimento vai fazer vai
+- **32:35.12** dobrar sua taxa de conversão
+- **32:38.20** atual dobrar sua taxa de conversão
+- **32:41.56** atual no mínimo então se a sua conversão
+- **32:45.28** atual é 1 é 1% das pessoas que entram em
+- **32:48.36** contato com o seu negócio você vai
+- **32:49.84** passar a converter no mínimo
+- **32:52.60** dois se você implementar a criação de
+- **32:55.96** movimento a ah Davi em relação ao custo
+- **32:59.32** em marketing normalmente a média que a
+- **33:02.52** gente tem aqui é cortar pela
+- **33:05.16** metade então normalmente o que acontece
+- **33:08.16** é a gente passa a ter metade do Cac pro
+- **33:11.00** Dobo de
+- **33:12.04** conversão do Cac não do custo por liad
+- **33:15.84** né O que significa quatro vezes
+- **33:19.68** receita Então essa minha conta que eu
+- **33:22.16** prometo que vocês vão faturar três a
+- **33:23.92** quatro vezes de mais ela é fundamentada
+- **33:25.56** nisso entendeu sabe que vocês veem nos
+- **33:28.48** meus anúncios fature três vezes mais
+- **33:30.84** fature quatro vezes mais é uma conta
+- **33:32.76** numérica quando eu crio um movimento e
+- **33:35.80** convido a minha audiência para uma
+- **33:37.64** revolução eu Gero na cabeça dessas
+- **33:40.24** pessoas eu Gero na minha audiência
+- **33:43.32** comportamentos que favorecem a conversão
+- **33:46.44** comportamento de confiança comportamento
+- **33:48.20** de tribo comportamento de pertencimento
+- **33:50.64** comportamento de idolatria e todos esses
+- **33:53.40** comportamentos
+- **33:55.24** favorecem que a pessoa clique no meu
+- **33:57.40** anúncio
+- **33:58.84** favorecem que a pessoa entre na minha
+- **34:00.64** Live e compareça então meu
+- **34:02.08** comparecimento aumenta ah [ __ ] Davi mas
+- **34:04.60** a taxa de comparecimento a taxa de
+- **34:06.72** comparecimento é o quanto as pessoas
+- **34:08.92** viram valor no seu evento e por isso
+- **34:11.84** decidiram ir é muito mais simples
+- **34:14.28** entendeu ou seja ou seja olha que coisa
+- **34:18.84** básica se eu Gero esse tipo de
+- **34:21.40** comportamento Na audiência a tendência é
+- **34:24.64** que eu corte pela metade o meu custo por
+- **34:29.60** Lead meu custo em marketing que é parte
+- **34:32.16** do
+- **34:32.88** Cac e dobre a minha taxa de conversão em
+- **34:36.60** média metade dobro
+- **34:40.44** 4x e é por isso que você fatura quatro
+- **34:43.68** vezes
+- **34:44.84** mais
+- **34:46.68** entendeu É totalmente matemático não tem
+- **34:49.40** nada de holístico não tem nada
+- **34:51.76** de de viagem da maionese
+- **34:54.76** entendeu às você acham que tem não tem a
+- **34:58.52** realidade é que não tem a realidade é
+- **35:00.08** que é algo prático é algo concreto é
+- **35:02.60** algo
+- **35:03.52** real é algo previsível quando você
+- **35:07.16** implementa a criação de movimento eu
+- **35:08.84** consigo prever duas vezes taxa de
+- **35:11.64** conversão em qualquer campanha que você
+- **35:13.32** faça então se você faz um lançamento e
+- **35:15.44** nos seus lançamentos normalmente a
+- **35:16.88** conversão é 1% se você aplicar a criação
+- **35:19.56** de movimento direitinho by thebook
+- **35:21.56** normal é que vá para 2
+- **35:23.44** 3 é normal É normal o normal é que vá
+- **35:27.12** para 2
+- **35:28.84** TR se o teu custo por Lead é r$ 5 o
+- **35:33.20** normal é que você chegue em
+- **35:37.40** três se você implementar da forma
+- **35:40.16** correta entendeu Ronan faz sentido
+- **35:43.84** galera Então essa é a reflexão de hoje
+- **35:46.44** esse é o conteúdo de hoje isso é o que
+- **35:48.68** vocês T que botar na cabeça
+- **35:51.20** hoje
+- **35:53.00** tá com lives interações nos grupos não
+- **35:56.12** tem tem várias ações
+- **35:58.28** e kauani não é uma ação só criação de
+- **36:01.60** movimento é um conjunto de
+- **36:03.80** ações você precisa criar você precisa
+- **36:06.52** extrair o movimento conceber o movimento
+- **36:09.32** ativar o movimento são cinco fases para
+- **36:11.84** criação de movimento extração concepção
+- **36:16.00** ativação expansão e
+- **36:22.80** e e
+- **36:25.60** lapidação E aí dentro essas fases tem
+- **36:28.40** atração consciência aquecimento
+- **36:33.96** conversão Olha só Marcelo perfeito
+- **36:37.72** Marcelo perfeito Marcelo nosso mentorado
+- **36:40.76** fez um baita comentário Davi além desses
+- **36:43.36** fatores que se multiplicam existe a
+- **36:45.20** aceleração da jornada de compra
+- **36:47.04** reduzindo o tempo os dois fatores
+- **36:48.92** anteriores são divididos pelo tempo da
+- **36:50.56** venda
+- **36:52.56** perfeito então além de aumentar a minha
+- **36:55.44** taa de conversão
+- **36:58.12** Além de eu diminuir o meu custo por
+- **37:00.80** Lead eu ainda reduzo a jornada de compra
+- **37:04.72** o meu cliente ele compra mais rápido
+- **37:07.60** então no curto Médio prazo eu consigo
+- **37:09.68** ter uma ascensão ainda maior de
+- **37:11.36** faturamento e um follow up muito
+- **37:15.28** menor e uma recuperação de venda muito
+- **37:18.64** menor porque o l já chega de perna
+- **37:20.12** aberta quando eu crio o movimento ó eu
+- **37:23.60** faço lanamento há 6 anos mas não
+- **37:25.08** trabalhei criação de movimento com a
+- **37:26.52** expert mas já vi outros fazendo trabalha
+- **37:29.16** bicho trabalha que vai fazer muito
+- **37:31.28** sentido cauani Se você quiser a minha
+- **37:33.16** ajuda só aplicar pro meu programa de
+- **37:35.12** mentoria para eu poder te ajudar tá bom
+- **37:37.24** a gente tem dois programas um mais
+- **37:39.84** iniciante e um mais avançado Em ambos a
+- **37:42.80** gente te ajuda entende a fazer isso a
+- **37:46.56** criar movimento e a trabalhar criação de
+- **37:48.60** movimento de forma prática para diminuir
+- **37:50.80** jornada de compra para baixar custo por
+- **37:53.76** Lead para aumentar a taxa de conversão
+- **37:56.24** tudo que a gente quer para ser feliz do
+- **37:58.20** que a gente quer para vender mais
+- **38:01.64** percebe então quando eu falo sobre essas
+- **38:04.08** coisas Ah embalagem invisível não Ache
+- **38:07.68** que eu tô falando uma coisa holística
+- **38:09.40** espiritual viajada eu tô falando sobre
+- **38:11.64** comportamento
+- **38:13.08** humano entendeu falando comportamento
+- **38:16.40** humano é que no digital as pessoas
+- **38:19.00** aprenderam um monte de técnica e se
+- **38:20.60** esqueceram que lide é gente né esse é o
+- **38:22.80** grande problema do mercado digital que
+- **38:24.96** eu pretendo resolver eu tô aqui para faz
+- **38:27.72** essa revolução para mostrar que liad são
+- **38:30.96** pessoas que audiência é pessoa e que os
+- **38:35.56** seguidores que você tem no Instagram
+- **38:37.04** funcionam exatamente igual a uma
+- **38:38.84** manifestação no meio de uma praça para
+- **38:40.48** derrubar um
+- **38:42.92** político Funciona igual uma eleição
+- **38:45.16** Funciona igual uma religião tudo
+- **38:46.76** Funciona igual tudo que move Multidões
+- **38:48.48** no mundo Funciona igual gente os mesmos
+- **38:51.36** padrões os mesmos padrões que ganham
+- **38:53.92** elei
+- **38:55.52** eleições também
+- **38:58.28** formam religiões também derrubam
+- **39:02.20** governos e também fazem lançamentos
+- **39:06.36** multimilionários o que eu fiz o que eu
+- **39:08.36** fiz foi só entender esses padrões e
+- **39:10.04** sistematizar eles numa metodologia que
+- **39:12.08** você pode aplicar no seu negócio foi
+- **39:14.44** isso que eu fiz percebe foi isso que eu
+- **39:17.60** fiz então se você quiser me ajuda para
+- **39:20.52** isso basta você clicar aí no link da
+- **39:24.24** descrição tem dois links aí na des se
+- **39:27.44** engano
+- **39:30.52** né deste vídeo tem link na descrição tem
+- **39:34.72** que é tem que é o do grupo exclusivo
+- **39:36.68** então entra no grupo aí para receber o
+- **39:38.64** aviso das lives diárias todo dia eu faço
+- **39:42.32** lives aqui meio meio-dia no mesmo bate
+- **39:45.12** horário no mesmo bate canal no Instagram
+- **39:47.56** e no YouTube
+- **39:50.36** simultaneamente e vou continuar fazendo
+- **39:53.12** ensinando vocês a criarem seus
+- **39:54.96** movimentos a construirem comportamento
+- **39:57.08** de tribo Na audiência de vocês para que
+- **39:59.40** Davi para que que isso serve isso
+- **40:01.88** aumenta taxa de conversão isso abaixa
+- **40:03.68** custo por Lead isso diminui jornada de
+- **40:05.72** compra isso aumenta LTV aumenta
+- **40:09.40** diferenciação de mercado é tudo de bom
+- **40:11.24** cara é tudo de bom é tudo de bom se
+- **40:13.48** quiser me ajuda com isso você pode
+- **40:16.36** entrar no grupo você você pode aplicar
+- **40:18.68** pro nosso programa de mentoria você pode
+- **40:20.40** me mandar um Direct contem comigo para
+- **40:22.52** vocês aplicarem isso porque de fato dá
+- **40:24.56** muito resultado beijo para vocês estamos
+- **40:27.00** junto
+- **40:27.84** contem comigo É nós até amanhã meio-dia
+- **40:30.84** em mais uma live
+<!-- TRANSCRIPT-END -->

@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-4e4e12e52632612cd08d
+name: prospecting-leads
 description: "Definir ICP, pesquisar e qualificar lista de prospects. Use em Leads / Captação."
 metadata:
   departamento: leads
   especialista: aaron-ross
   skill-id: LEA-CAP-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # prospecting
 
 ## Especialista e contexto

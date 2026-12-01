@@ -1,0 +1,19 @@
+{
+  "source_id": "yt-HTNYeS02muM",
+  "video_id": "HTNYeS02muM",
+  "url": "https://www.youtube.com/watch?v=HTNYeS02muM",
+  "title": "Dúvidas dos Snappers: Palavras Para Usar Na Copy",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 69,
+  "priority": 42,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160506",
+  "caption_files": [
+    "HTNYeS02muM.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:31Z"
+}

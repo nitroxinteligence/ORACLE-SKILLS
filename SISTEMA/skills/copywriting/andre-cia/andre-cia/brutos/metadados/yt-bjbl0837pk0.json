@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-bJbl0837Pk0",
+  "video_id": "bJbl0837Pk0",
+  "url": "https://www.youtube.com/watch?v=bJbl0837Pk0",
+  "title": "IA vai QUEBRAR Copywriters: Como Sobreviver com André Cia",
+  "channel": "Por Trás do Sucesso",
+  "channel_id": "UC8BP4NlAt0e5QMASwAyaK0g",
+  "duration_seconds": 5973,
+  "priority": 6,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20250613",
+  "caption_files": [
+    "bJbl0837Pk0.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:34:54Z",
+  "platform": "YouTube",
+  "caption_sha256": "89c028faeec11801309214b27636bf4bbaedcaaf18cae1efe82485dca2c4b23c",
+  "transcript_word_count": 18184,
+  "raw_path": "brutos/fontes/yt-bjbl0837pk0.md",
+  "treated_path": "tratados/fontes/yt-bjbl0837pk0.md",
+  "metadata_path": "brutos/metadados/yt-bjbl0837pk0.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

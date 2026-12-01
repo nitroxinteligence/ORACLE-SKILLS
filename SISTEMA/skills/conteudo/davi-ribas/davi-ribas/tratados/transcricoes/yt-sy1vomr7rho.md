@@ -1,0 +1,2679 @@
+---
+id: "dr-tratados-transcricoes-yt-sy1vomr7rho"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_local_asr/SY1vOmR7RHo.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=SY1vOmR7RHo"
+source_path: "brutos/davi/youtube_local_asr/SY1vOmR7RHo.json"
+captured_at: "2026-10-21T18:59:31-03:00"
+sha256: "8900d96ed74dc4618e4c734b3e50b85e24e5c685eb7586e7dd91987aa84dab92"
+trust_status: "unreviewed"
+source_id: "yt:SY1vOmR7RHo"
+source_date: "2024-07-15"
+capture_method: "local_mlx_whisper_small"
+search_status: "indexed_with_caveats"
+duration_seconds: 10159
+quality_flags: ["repeated_consecutive_segments_excluded_from_search", "repetitive_asr_segment_excluded_from_search", "repetitive_asr_suffix_excluded_from_search"]
+normalization_changes: ["consecutive_asr_repeat_removed", "dominant_repeated_token_segment_removed", "obvious_asr_loop_suffix_removed"]
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Replay: O Fim do Conteúdo
+
+Fonte: [Replay: O Fim do Conteúdo](https://www.youtube.com/watch?v=SY1vOmR7RHo). Publicação: 2024-07-15. Método: local_mlx_whisper_small. Estado de busca: indexed_with_caveats.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_local_asr/SY1vOmR7RHo.json`)
+
+Ressalvas automáticas/editoriais: repeated_consecutive_segments_excluded_from_search, repetitive_asr_segment_excluded_from_search, repetitive_asr_suffix_excluded_from_search.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao|Atenção e viralização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.00** ....
+- **00:05.20** O que é isso?
+- **00:07.20** O que é isso?
+- **00:09.20** O que é isso?
+- **01:57.20** Ainda não tem mais
+- **02:57.20** O th th
+- **03:57.20** No what you see, see a bad muh
+- **04:05.20** Made the cars to be the boss
+- **04:10.20** Made the cars to be the boss
+- **04:15.20** Look at me, no what you see
+- **04:20.20** See a bad muh
+- **04:27.20** O th th
+- **05:57.20** O que é isso?
+- **05:59.20** O que é isso?
+- **06:01.20** O que é isso?
+- **07:23.20** E aí, é o fim do conteúdo! Como é que vocês estão? Bem demais! Olha só, não sei que tá aqui ao vivo comigo,
+- **07:31.20** o pessoal ainda tá entrando, ainda vão disparar nos grupos, ainda vão disparar no privado, mas eu quero falar uma coisa com você,
+- **07:37.20** que entrou no antecipado aqui, que chegou cedo, tá? Hoje vai ser um marco na tua história no digital.
+- **07:43.20** Hoje vai ser um marco na tua história no digital, preparamos toda essa estrutura aqui, pra ser literalmente o fim do conteúdo.
+- **07:50.20** do Instagram aí, tá sem áudio pra vocês, vem pro zoom, entra no zoom que vai ser uma
+- **07:55.80** aula sinistra.
+- **07:56.80** Ó, quero começar falando com vocês aqui através dos comentários.
+- **08:02.00** Vocês estão me vendo bem?
+- **08:03.00** Vocês estão me ouvindo bem?
+- **08:04.00** Como é que vocês estão?
+- **08:05.00** Fala assim, tô ouvindo.
+- **08:08.00** Fala assim ó, tô ouvindo.
+- **08:10.28** Você tá me ouvindo bem?
+- **08:11.28** Você tá me vendo bem?
+- **08:12.28** Escreve tô ouvindo.
+- **08:13.68** Desce o chat aí pra mim, por favor.
+- **08:15.68** Pra eu ver todo mundo aqui, pra eu ouvir todo mundo.
+- **08:18.20** Ó, bora, bora, bora.
+- **08:20.12** mundo me ouvindo, que coisa boa, vambora. Eu quero entender uma coisa, gente. Hoje vai
+- **08:25.16** ser o dia onde você vai resolver os três maiores problemas de todo o expert, de todo
+- **08:30.56** o mentor aqui do mercado digital. Os três maiores problemas são 1, não atrair cliente
+- **08:36.32** certo, não atrair gente qualificada, 2, não conseguir engajar e criar comunidade para
+- **08:43.20** não depender de investir milhões em tráfego pago, para não depender de ficar implorando
+- **08:47.48** pra audiência, esse é o verdadeiro 3, ter que vender implorando demais, ter que vender
+- **08:52.64** na do desconto, ter que vender explicando o tempo todo, todos os entregáveis do seu
+- **08:56.48** produto hoje e você vai resolver esses três problemas e eu vou entregar algo que eu nunca
+- **09:00.72** entreguei abertamente antes, que é a minha estratégia, a minha estrutura, o meu método
+- **09:04.92** de criação de conteúdo.
+- **09:06.44** Como é que você faz pra se posicionar como líder de movimento, construir uma comunidade
+- **09:10.24** engajada e vender todo dia sem precisar implorar?
+- **09:13.68** Eu quero começar dizendo pra vocês, que é uma coisa que eu quero fazer.
+- **09:17.48** Eu tenho que dar uma entrega que eu já fiz nos últimos 3 anos.
+- **09:23.38** Então você que está ao vivo aqui agora comigo tem mais de 500 pessoas aqui presentes comigo,
+- **09:28.68** o pessoal vai começar a entrar e olha só, você vai ter a minha melhor entrega gratuita
+- **09:33.28** dos últimos 3 anos.
+- **09:34.28** Isso eu me comprometo com você logo aqui no começo dessa live.
+- **09:38.56** Só que para que essa seja a minha melhor entrega gratuita dos últimos 3 anos, eu preciso
+- **09:44.60** personalizar esse conteúdo para você que está aí do outro lado.
+- **09:47.64** Então escreve assim, ó, qual o teu nicho? Qual o teu nicho aqui no mercado digital?
+- **09:52.52** Qual o teu nicho? Você trabalha com o que? Você vende o que? Você ensina o que aqui no mercado digital?
+- **09:56.24** Se eu souber os nichos de vocês, algo que eu posso dizer para você é muito sim...
+- **10:00.00** E se você quiser dizer o seguinte, a Mérida funciona para o que é nicho?
+- **10:02.00** A gente já validou isso aqui com mais de 65 milhões de reais,
+- **10:06.00** faturados só nos últimos 3 anos.
+- **10:08.50** E isso funciona em qualquer nicho,
+- **10:10.80** tráfego pago, desenvolvimento,
+- **10:13.10** hotelaria, organização de rotina.
+- **10:15.60** Vai descendo chat aí, deixa o chat automaticamente descendo
+- **10:18.40** para poder ver a galera em tempo real, tá?
+- **10:20.80** Qualquer nicho que você tenha,
+- **10:22.70** você tem que entender uma coisa, você está falando com pessoas.
+- **10:25.50** E se você está falando com pessoas,
+- **10:27.30** isso que eu vou te ensinar que hoje vai funcionar.
+- **10:30.30** Ok?
+- **10:31.30** Isso que eu estou falando para você é que hoje vai funcionar.
+- **10:35.06** O que eu preciso é dar total atenção.
+- **10:37.18** Então você que está aqui presente comigo, deixa eu te pedir uma coisa.
+- **10:40.34** Do fundo meu coração.
+- **10:41.54** Do fundo meu coração.
+- **10:43.38** Se você está pelo celular, desliga todos os aparelhos em volta.
+- **10:46.26** Se você está pelo computador, na TV da sala, desliga o celular.
+- **10:50.54** Bota no silencioso, pega papel caneto, aqui vai ser uma verdadeira aula.
+- **10:54.18** Eu vou abrir pra vocês um bastidor que eu nunca abri gratuitamente antes.
+- **10:57.82** Só que eu preciso da tua total atenção.
+- **11:00.52** Quem é que assiste as minhas lives diárias?
+- **11:02.38** Escreve assim, Idealista aqui.
+- **11:04.82** Idealista aqui.
+- **11:06.08** Quem é que assiste a minha hora Idealista todo dia?
+- **11:08.62** Minha live diária.
+- **11:09.82** Escreve assim, Idealista.
+- **11:12.52** Sócrates disse que não.
+- **11:14.42** E aí, pera aí. Sócrates?
+- **11:16.12** Um dos maiores filósofos de todos os tempos disse que ele não conseguiria transformar
+- **11:21.70** um tirano em um virtuoso, é isso mesmo Davi, é exatamente isso.
+- **11:25.30** E sabe por que é que Sócrates não conseguia transformar um tirano em um virtuoso? Você vai entender.
+- **11:30.30** Sócrates falou assim, a minha mãe se chamava Maia,
+- **11:34.70** daí que nasceu a Maia Íltica inclusive, mas você é pau para outra hora,
+- **11:37.90** a minha mãe chamava Maia e ela era uma parteira.
+- **11:41.30** E como uma parteira, foi obviamente em tirar bebês de ventris de mulheres.
+- **11:49.00** apesar de ser uma incrível parteira
+- **11:51.58** ela não conseguia tirar um bebê do ventre de uma mulher que não estava grávida
+- **11:56.58** a mãe de Sócrates mesmo sendo uma incrível parteira não ia conseguir
+- **12:01.14** nunca tirar um bebê do ventre de uma mulher que não estava grávida, isso quer dizer o seguinte cara
+- **12:06.96** que se você não tiver ávido
+- **12:09.10** que se você não tiver disposto
+- **12:12.14** eu não vou conseguir te entregar nada, então vão ter dois tipos de pessoas aqui ao vivo comigo
+- **12:16.38** vão ter algumas pessoas
+- **12:18.08** que vão receber a minha melhor entrega dos últimos 3 anos.
+- **12:21.14** A minha melhor entrega é gratuita dos últimos 3 anos,
+- **12:23.68** porque esse é o meu compromisso com você.
+- **12:25.48** Mas vão ter pessoas aqui que vão receber a minha pior entrega.
+- **12:30.48** Agora, fala assim, você quer a melhor ou a pior?
+- **12:32.68** Escreve a melhor.
+- **12:33.98** E se você escrever melhor, a embaixo, você vai estar dizendo o seguinte,
+- **12:37.58** que você está comprometido comigo.
+- **12:40.58** Que você está comprometido comigo.
+- **12:43.08** Que você está comprometido a prestar atenção.
+- **12:45.58** que você está comprometido a aplicar o que eu vou te falar.
+- **12:49.18** Se você estiver comprometido com isso, é impossível você não ter resultado.
+- **12:53.48** Porque isso aqui é matematicamente comprovado.
+- **12:55.92** Diferente da maior parte do mercado,
+- **12:58.94** diferente da maior parte dos gushu-shu,
+- **13:01.62** igual a gente gosta de brincar no Instagram,
+- **13:04.06** isso que eu vou ensinar para você aqui hoje não funcionou só para mim.
+- **13:07.80** O grande problema é que as pessoas ensinam coisas que funcionam só para elas.
+- **13:13.36** E por ensinar em coisas que funcionam só para elas, o Alá, a Tenta, na sorte ele acerta
+- **13:18.72** uma vez e no dia seguinte ele te vende um curso.
+- **13:22.32** Eu fui o último ao usar o meu próprio método.
+- **13:25.64** Porque eu fiz isso com centenas de empresas, em centenas de nichos diferentes, com mais
+- **13:31.32** de 65 milhões faturados, para eu finalmente agora, depois de três anos, abrir isso aqui
+- **13:38.12** ao vivo com você.
+- **13:40.12** Tá bom?
+- **13:42.88** E aí, finalmente, te entregar.
+- **13:44.48** Então, é algo estranhamente validado.
+- **13:46.32** Olha só, irmão do audio visual, puxa o Zoom um pouquinho pra cá.
+- **13:52.64** Puxa o Zoom um pouquinho pra cá pra eu poder ver minha
+- **13:54.32** comunicação com o meu time.
+- **13:55.44** Não chate o Zoom mesmo.
+- **13:57.28** Isso, beleza?
+- **13:59.48** Então, vamos lá.
+- **14:00.48** Então, vamos lá.
+- **14:00.96** Pra gente começar e não enrolar.
+- **14:03.60** Pra gente começar e não enrolar, que eu não gosto de enrolar.
+- **14:05.96** Eu não gosto de ficar enrolando.
+- **14:07.36** Eu gosto de ser bem prático com você.
+- **14:09.68** Sabe por quê?
+- **14:11.16** que provavelmente você que está aqui ao vivo já comprou vários cursos, várias mentorias.
+- **14:15.36** Quem é que já comprou vários cursos, várias mentorias?
+- **14:20.56** Entendeu?
+- **14:21.56** Você que já comprou vários cursos, já comprou várias mentorias, já comprou vários treinamentos,
+- **14:26.16** já investiu a tua grana suada em ter resultado, só que o cara foi lá e te entregou um método
+- **14:31.06** que só funciona para ele?
+- **14:32.56** Um negócio água de chuchu, fraco pra caramba, ainda descobrou dois, três, quatro, cinco,
+- **14:38.16** dez mil reais por isso.
+- **14:39.16** Hoje eu vou te entregar um negócio que eu só entreguei em inmersões fechadas de 20
+- **14:43.30** mil reais até hoje, só que eu vou te entregar gratuitamente, algo que vale mais que a maior
+- **14:47.08** parte dos masterminds do Brasil.
+- **14:49.16** Quem é o guru-água de chuchu?
+- **14:50.66** O guru-água de chuchu é esse cara, que ele aprende um negócio num curso de final de
+- **14:54.44** semana e na semana seguinte está ensinando.
+- **14:56.52** É um cara que não valia do próprio método, que não tem metodologia, que não tem estrutura,
+- **15:01.16** que não tem algo validado, matematicamente comprovado e auditável, onde é impossível
+- **15:06.12** dar errado.
+- **15:07.12** fazer uma promessa mentirosa para vocês aqui, vocês querem que eu minta para vocês, eu vou mentir para vocês.
+- **15:12.12** É impossível não dar certo.
+- **15:14.12** O que é da vida? Não é impossível você fazer esse tipo de promessa? É impossível não dar certo.
+- **15:18.12** É impossível não dar certo.
+- **15:21.12** Se você aplicar mesmo os efeitos.
+- **15:25.12** Então, o gurô água de chuchu é uma água de chuchu que não serve para nada.
+- **15:30.12** Tem gosto nenhum, tem graça nenhuma, não tem personalidade nenhuma de pessoa.
+- **15:35.12** Inclusive, eu falei uma coisa hoje na live que é para ficar muito claro para vocês.
+- **15:39.12** Eu falei da minha esteira de produtos.
+- **15:41.12** Eu falei que eu tenho o Ether Academy para você faturar 100 mil reais em 10 semanas ou menos, 100 mil reais por mês.
+- **15:49.12** Eu tenho o Ethernet, para quem já está acima de 100 mil reais e que é para 10 milhões por ano.
+- **15:54.12** E eu tenho o Ether Select, que é para a galera que está 5 milhões a mais por ano.
+- **15:59.12** Ou seja, o meu modelo de negócio é baseado em você ter resultado.
+- **16:04.12** Eu só ganho dinheiro de verdade, eu só cresço de verdade se você tiver resultado.
+- **16:07.44** E esse é o meu objetivo aqui hoje com você.
+- **16:09.80** Tá bom?
+- **16:10.80** Desce o chat aí pra mim, por favor.
+- **16:11.80** Olha só.
+- **16:12.80** Vamos começar sem mais delongas.
+- **16:14.40** A maior parte de vocês tem uma grande treta.
+- **16:18.48** Tem um grande problema quando tá no digital.
+- **16:21.60** Vocês são muito bons no que vocês fazem.
+- **16:23.20** Isso eu não vou negar.
+- **16:24.20** Eu não vou vir aqui dizer que você tem que ser melhor no que você faz.
+- **16:27.68** Você já é uma porra de um especialista.
+- **16:31.76** Você já é um especialista.
+- **16:33.08** é muito bom no que você faz, você já tem um puta conteúdo, só que tem um grande problema.
+- **16:37.72** Você continua perdendo para correntes menos capacitados que você, com menos conteúdo
+- **16:42.24** que você, com muito menos personalidade do que você, porque você ainda não entendeu
+- **16:46.92** o real motivo de você não estar atraindo os clientes certos. Existe um motivo para
+- **16:52.32** você não estar atraindo o cliente certo.
+- **16:54.20** Cadê o meu passador de slide?
+- **16:56.20** Eu preciso dele, por favor, que a pouco que vocês me dão o passador aqui, para eu poder
+- **17:01.04** passar os slides. Dá pra cá. Deixa eu pegar ali. Segura um segundo. Você que tá no Instagram vem pro Zoom. Ó!
+- **17:08.04** Existe um motivo pelo qual você não atrai o cliente certo. E esse motivo é um motivo muito mais idiota do que você imagina.
+- **17:13.04** Mas a gente faz isso daqui a pouco. A crença que eu quero que você quebre, a cabeça que eu quero que você tenha é a seguinte.
+- **17:19.04** Existem três tipos de posicionamento aqui no digital. E a culpa não é sua, por só ter aprendido dois.
+- **17:24.04** Porque vocês só aprenderam dois tipos de posicionamento. Então escreve assim ó, três tipos.
+- **17:29.04** Escreve assim, três tipos. Existem três tipos de posicionamento aqui no digital.
+- **17:34.80** Quais são esses três tipos? Existe o professor, o vendedor, o posicionamento do vendedor
+- **17:42.34** e existe o posicionamento do líder. Professor, vendedor, líder.
+- **17:48.76** Professor, vendedor, líder. Quem tem o professor? O professor ele é um cara que ele é um puto
+- **17:53.92** especialista no que ele faz. O professor ele é um cara que ele domina completamente o
+- **17:57.76** conteúdo dele, só que ele não consegue se vender. Quando ele fala ele não tem
+- **18:01.98** personalidade, ele posta o vídeo e ninguém gage, ele posta o vídeo e ninguém assiste.
+- **18:05.98** E fica muito difícil desse cara converter, apesar dele ser muito bom no que ele faz,
+- **18:12.22** ele não consegue gerar emoção na audiência, ele não consegue gerar desejo na audiência.
+- **18:16.70** E aí vamos ser sincero aqui, se ser professor, desce dinheiro, todo cara que fez
+- **18:21.34** mestrado, doutorado e os caralho, estaria multimilionário. Então por que que todo
+- **18:24.50** professor brasileiro não está andando de Ferrari.
+- **18:27.78** Me responde.
+- **18:28.50** Por que que todo professor brasileiro não está andando de Ferrari?
+- **18:32.00** É porque tem uma coisa a mais do que só ser professor.
+- **18:34.50** E eu vou te mostrar o que é.
+- **18:35.50** Só que tem um segundo tipo de posicionamento.
+- **18:38.00** Que é o posicionamento na idiota do mundo.
+- **18:40.00** Que é o posicionamento do Ferante.
+- **18:41.50** É o vendedor ou o Ferante.
+- **18:43.50** Ele é o cara que ele está no Instagram assim, ó.
+- **18:45.50** Gente!
+- **18:46.50** O mesmo amarrado conto gente!
+- **18:48.50** Agenda aberta!
+- **18:50.00** Gente, agenda aberta!
+- **18:51.00** Gente, por favor!
+- **18:52.00** Olha, presta atenção em mim.
+- **18:53.00** Gente, a minha agenda está aberta.
+- **18:54.60** Gente, por favor, olha, a agenda aberta.
+- **18:56.52** 50% de desconto.
+- **18:58.04** 78 bônus, cúdulos, o cara não consegue gerar valor.
+- **19:02.60** E aí esses dois tipos de pessoas atraem só cliente desqualificado.
+- **19:07.00** Então talvez hoje você tenha que já traindo clientes desqualificados, senão não, escreve
+- **19:12.52** sim.
+- **19:13.52** Se você está atraindo clientes desqualificados, gente que não chega para você valorizando
+- **19:19.16** o que você vende.
+- **19:20.16** Gente que não chega pra você vendo o valor, querendo pagar, sempre de desconto.
+- **19:24.84** Passe o cartão, bota dinheiro no seu bolso e vai ser feliz.
+- **19:28.24** Porque provavelmente
+- **19:30.66** você tá nos dois tipos de
+- **19:33.96** posicionamento
+- **19:36.16** que não vendem aqui na internet.
+- **19:38.44** Joga no slide pra mim, por favor, porque eu vou falar um negócio muito doido pra vocês aqui.
+- **19:43.28** O verdadeiro motivo.
+- **19:48.28** do lado do que ligado
+- **19:50.28** foi
+- **19:52.28** o verdadeiro motivo
+- **19:54.28** de você não estar explodindo na internet
+- **19:56.28** é muito mais idiota do que você imagina
+- **19:58.28** o verdadeiro motivo de você
+- **20:00.00** ainda não tem explodido na internet é muito mais idiota que você imagina.
+- **20:02.90** Talvez você tenha um dos três problemas.
+- **20:05.04** Então time, joga em catch ali por favor.
+- **20:07.16** Qual é a sua maior dificuldade aqui no digital?
+- **20:11.52** Sua maior dificuldade é atrair pessoas qualificadas e engajar ou vender.
+- **20:19.00** Escreve aí.
+- **20:20.00** Atrair pessoas qualificadas e engajar ou vender.
+- **20:26.28** Tem gente dizendo que o Audi está com retorno.
+- **20:28.08** vocês puderem ver por favor?
+- **20:30.08** Se não tiver, a gente continua.
+- **20:32.08** Atrai gente qualificada e engajar ao vender.
+- **20:34.08** Porque olha só,
+- **20:36.08** o motivo pelo qual você não atrai gente qualificada,
+- **20:38.08** o motivo pelo qual você não consegue atrai gente certa
+- **20:43.08** e disposta a pagar todos os dias,
+- **20:45.08** é muito mais idiota do que você salvar.
+- **20:47.08** Olha só, quando eu chego no seu Instagram,
+- **20:49.08** tem dois tipos de pessoas,
+- **20:51.08** tem dois tipos de percepção que eu posso ter.
+- **20:53.08** Outra é a percepção que você está tentando me vender,
+- **20:57.08** entender ou você só está me ensinando. E aí quando eu chego no seu instagrador, você
+- **21:03.80** é só um professor, você está dando aula lá. Sabe o que acontece? É como se você
+- **21:08.86** estivesse entregando perolas aos porcos. Porque é um monte de gente que foi lá só receber
+- **21:14.26** o seu conteúdo técnico. É um monte de gente que foi lá só receber o seu conteúdo ensinante.
+- **21:20.78** E aí sabe o que você está fazendo se você só ensina gratuitamente? Então vamos lá.
+- **21:24.50** Qual que é a forma errada de produzir conteúdo da via, ficar ensinando na internet?
+- **21:27.82** Porra, pera aí.
+- **21:30.26** Mas o guru me falou a coisa errada, então.
+- **21:36.38** O cara não me falou, o cara me falou o seguinte.
+- **21:39.50** Eu preciso gerar conteúdo de valor, isso é uma mentira.
+- **21:42.62** Você não precisa gerar conteúdo de valor.
+- **21:44.78** Eu fiz mais de 65 milhões de reais nesse mercado sem gerar conteúdo de valor.
+- **21:50.30** Mas por quê?
+- **21:51.30** Porque eu entendi que o objetivo do Instagram não é ensinar.
+- **21:53.50** As pessoas não entram no Instagram para aprender.
+- **21:56.14** Elas entram no Instagram para uma outra coisa.
+- **21:57.86** Eu vou te explicar o que é.
+- **21:59.10** Então olha só, olha só.
+- **22:01.34** Você não atrai pessoas qualificadas porque quando eu chego no seu Instagram você está
+- **22:04.90** tentando me vender.
+- **22:06.42** Você está tentando me ensinar.
+- **22:08.46** Você está tentando falar do seu produto.
+- **22:10.58** Só que, olha só.
+- **22:13.70** Imagina que o processo de venda.
+- **22:16.66** Começa a aula, presta atenção aqui.
+- **22:18.62** Imagina que o processo de venda.
+- **22:21.18** que o processo de venda, dá um zoom aqui, por favor. Imagina que o processo de venda
+- **22:27.42** funciona como se fosse sedução. O processo de venda funciona como se fosse um processo
+- **22:32.86** de sedução, de conquista, mesmo, a transar, vamos dizer, bem prático aqui, para transar.
+- **22:39.90** E esse processo de venda baseado em sedução não funciona se eu chegar para a pessoa
+- **22:46.74** e disser assim, tira a roupa, estou com pressa. Imagina, se eu chegar para a pessoa e falar
+- **22:50.78** Tira a roupa que eu estou com pressa.
+- **22:52.78** Cara, não vai funcionar.
+- **22:54.78** Quer dizer, pode até funcionar.
+- **22:56.78** Mas o tipo de pessoa que você vai atrair com essa merda
+- **22:58.78** não é o tipo de pessoa que você quer.
+- **23:00.78** Não é o tipo de pessoa mais qualificado que você pode atrair.
+- **23:03.78** Não é o tipo de pessoa que realmente vai mudar o teu jogo.
+- **23:06.78** Não é o tipo de pessoa que realmente vai comprar de você.
+- **23:12.78** É um lid que não é para casar.
+- **23:15.78** Esse lid que não é para casar, ele aceita e tira a roupa.
+- **23:18.78** Então sedução é relacionamento.
+- **23:22.98** Eu preciso gerar uma conexão genuína com você antes de fazer uma proposta indecente.
+- **23:28.74** Antes de dizer, vamos lá pra casa, eu preciso gerar um nível de conexão, quebrar crenças
+- **23:33.82** erradas sobre mim, pra depois te vender.
+- **23:38.58** Se eu chego pra você e digo, tira a roupa que eu tô com pressa, quem que eu vou atrair?
+- **23:43.26** Gente, descomprometida.
+- **23:44.86** Só quer saber do produto e normalmente não vai comprar.
+- **23:48.02** pede desconto, pergunta preço e por aí vai.
+- **23:51.52** É um tipo desqualificado de cliente.
+- **23:53.36** Só que vamos lá, só que tem um segundo tipo aqui.
+- **23:58.02** Tem um segundo tipo aqui, que é o tipo de pessoa que só vem para aprender.
+- **24:05.60** E essa pessoa que só vem para aprender, ela é pior do que o líder que não é para
+- **24:09.58** casar, do líder que tira a roupa.
+- **24:11.90** É pior.
+- **24:12.90** Sabe por que é pior?
+- **24:13.90** A pessoa que só vem e não tem Instagram para aprender, eu vou te falar.
+- **24:16.42** Porque essa pessoa vai sugar você, ela vai aprender tudo que você ensina, ela vai dar
+- **24:21.44** like, comentar palminha em todos os seus posts, mas na hora de vender ela vai correndo
+- **24:26.08** comprar do teu concorrente.
+- **24:28.84** Na hora de vender ela vai correndo comprar do seu concorrente, porque é como se você
+- **24:33.32** tivesse elevando o nível de consciência dela, preparando ela, educando ela, entregando
+- **24:38.92** conteúdo de valor, só que ela não vai botar um real no seu bolso.
+- **24:42.96** Ela vai comprar de alguém que gerou mais conexão emocional com você.
+- **24:46.96** Então para deixar muito claro aqui para vocês, para que eu possa começar o conteúdo
+- **24:50.08** prático, tá?
+- **24:52.68** Eu vou te vender no final dessa live.
+- **24:55.24** Eu vou te vender no final dessa live.
+- **24:59.84** Vocês não são idiotas.
+- **25:01.20** Eu não vou tratar vocês assim.
+- **25:03.68** Só que antes de te vender, eu vou te entregar a minha melhor entrega dos últimos três anos.
+- **25:07.84** E eu me comprometo de coração com você para isso.
+- **25:10.28** eu vou te vender.
+- **25:11.28** Ok?
+- **25:12.28** Para já tirar o elefante da sala, você sabe que isso aqui é um lançamento, você sabe
+- **25:18.84** como funciona, não deixa ninguém te fazer de idiota.
+- **25:22.76** Só que quem assiste as minhas lives diárias sabe que elas são melhores que muito conteúdo
+- **25:26.06** pago de muita gente.
+- **25:27.56** Porque aí já comprou curso mentoria de 30 mil e assiste minhas lives diárias, sabe o
+- **25:31.96** que eu estou falando.
+- **25:32.96** E hoje eu vou entregar algo mais prático e mais organizado do que as lives diárias.
+- **25:36.52** Então eu te preparo.
+- **25:37.52** Olha só, o motivo é completamente idiota.
+- **25:40.20** O motivo de você não atrair os clientes certos é, quando eu entro no seu Instagram,
+- **25:43.86** você claramente está tentando me vender.
+- **25:45.72** E aí é como se você dissesse, tira a roupa que eu estou com pressa.
+- **25:49.60** Você claramente está tentando me oferecer o seu produto.
+- **25:51.96** Só que essa não é a função do Instagram, eu vou te explicar qual é a função do Instagram.
+- **25:55.96** Vamos lá.
+- **25:56.96** Vamos lá.
+- **25:57.96** A primeira coisa que eu preciso que você entenda, eu sei que muita gente aqui me conhece
+- **26:01.28** há pouco tempo.
+- **26:02.28** A quanto tempo vocês me conhecem?
+- **26:03.28** Escreve aí, a quanto tempo vocês me conhecem?
+- **26:05.44** Um mês, dois meses, um ano.
+- **26:08.40** Desce o chat aí para eu ver o pessoal.
+- **26:10.36** A quanto tempo vocês me conhecem?
+- **26:12.12** Um mês, dois meses, 15 dias.
+- **26:13.72** Eu não sou um marqueteiro digital, água de chuchu, como esse que você vê por aí.
+- **26:17.28** Não sou, não sou.
+- **26:18.92** Não sou.
+- **26:19.92** Marqueteiro digital.
+- **26:20.92** A minha história no digital, ela começa quando eu tinha 14 anos de idade.
+- **26:24.48** E eu era esse molequinho aqui.
+- **26:27.60** Esse molequinho aqui.
+- **26:28.60** Está vendo esse molequinho de terno?
+- **26:30.52** Com essa caneta bique na mão?
+- **26:32.68** Com esse crachazinho?
+- **26:34.48** Esse moleque estava nos bastidores da política com 14 anos de idade.
+- **26:38.08** Eu, por ser muito engajado politicamente, aos 14 anos de idade, fui para os bastidores
+- **26:42.58** da política.
+- **26:44.08** E lá eu aprendi a fazer marketing de verdade.
+- **26:47.92** Lá eu entendi como lotar manifestações.
+- **26:50.80** Lá eu entendi como eleger candidatos.
+- **26:53.72** Ajudei em construção de campanha na política com 14 anos de idade.
+- **26:58.76** Pra só 4 anos depois, quando eu tinha 18 anos, engajar no mercado digital, entrar no
+- **27:04.64** mercado digital e de fato perceber que aquilo que eu já fazia na política era o que faltava
+- **27:11.92** para todo mundo no mercado digital.
+- **27:13.88** Hoje eu postei nos meus stories um monte de grandes players, colegas meus, falando de
+- **27:18.28** movimento.
+- **27:19.28** Ah, você tem que ter um movimento.
+- **27:20.28** Ah, tenha um movimento, movimento de marca, seja um líder da sua comunidade.
+- **27:25.04** É que isso é a tendência do mercado.
+- **27:28.00** Todo político tem um movimento.
+- **27:29.68** O que elege Lula Bolsonaro é um movimento.
+- **27:31.96** O que faz o Pablo Marçal vender um produto de 6 mil reais pro povão enquanto você que
+- **27:38.88** tem um produto foda não consegue tirar mil reais do teu cliente.
+- **27:43.68** E esse é o cliente.
+- **27:44.68** É mentira quando o seu cliente fala que não tem dinheiro.
+- **27:47.44** Você sabia disso?
+- **27:48.44** É mentira?
+- **27:49.44** Quando as pessoas viram pra você e falam não tem o dinheiro é mentira.
+- **27:53.04** É mentira.
+- **27:54.04** É mentira.
+- **27:55.04** Não é verdade.
+- **27:56.84** É que ele não viu valor o suficiente.
+- **27:58.72** E ele não viu o valor o suficiente porque você fez marketing da forma errada.
+- **28:02.36** Você fez marketing da forma que ensinam aqui no mercado digital, que é um marketing que
+- **28:06.24** vê pessoas como números.
+- **28:07.44** Por que eu tive tanto resultado tão rápido?
+- **28:11.36** Por que eu me tornei quem eu me tornei?
+- **28:13.24** Porque eu aprendi marketing na política.
+- **28:15.40** E quando eu aprendi marketing na política eu entendi que marketing é sobre pessoas,
+- **28:19.24** é sobre sociologia.
+- **28:20.24** E aí quando eu vi essa matéria aqui eu fiquei assustado.
+- **28:24.68** Eu fiquei assustado.
+- **28:27.04** matéria, ela é de uma pesquisa científica que fizeram na Universidade de Oxford.
+- **28:36.80** E essa pesquisa da Universidade de Oxford diz o seguinte, é oficial, o famboísmo da
+- **28:43.64** Apple é uma religião, os neurocientistas encontraram os mesmos gatilhos mentais e as
+- **28:52.00** mesmo reações neuroemocionais na mente de pessoas que comprava um iPhone e na mente
+- **28:58.16** de pessoas que seguia um Jesus Cristo.
+- **29:01.50** É doideira, esses neurocientistas lá da Universidade de Oxford, eles fizeram um teste,
+- **29:07.78** onde eles usaram um aparelho de ressonância magnética funcional e nesse aparelho, esse
+- **29:13.06** aparelho de ressonância magnética funcional, o que eles fizeram, tá?
+- **29:16.58** Eles pegaram e colocaram algo para ler as sinapses neurais das pessoas, enquanto elas
+- **29:22.34** viam na frente delas imagens relacionadas à Apple, empresa mais valiosa no mundo na
+- **29:28.72** época.
+- **29:29.72** Hoje já é NVIDIA, mas na época era Apple, tá?
+- **29:32.26** E aí, se liga, eles pegaram, testaram, testaram isso, pegaram essas mesmas pessoas, colocaram
+- **29:43.18** para ver imagens relacionadas ao cristianismo.
+- **29:49.54** Colocaram imagens relacionadas ao cristianismo e perceberam que as reações neuroemocionais,
+- **30:00.00** Religiões no cérebro eram as mesmas.
+- **30:03.40** As áreas do cérebro que eram ativadas eram as mesmas.
+- **30:07.48** Essa pesquisa foi feita em 2011.
+- **30:10.20** Olha aí.
+- **30:11.20** A pesquisa foi feita em 2011.
+- **30:17.68** Lá em 2011 Oxford comprovou isso.
+- **30:19.96** E essa é a base da minha tese.
+- **30:22.56** Religiões, partidos políticos, grandes players do mercado digital, Apple, Nike, Pablo
+- **30:27.96** e todo mundo que você vê com 2 milhões de seguidores na internet
+- **30:34.96** tem uma coisa em comum
+- **30:36.96** e essa coisa em comum chama-se movimento
+- **30:39.96** então começa a olhar essa pirâmide aqui
+- **30:41.96** olha pra essa pirâmide aqui
+- **30:43.96** é uma pirâmide com 4 níveis de posicionamento no mercado
+- **30:47.96** então lembra que eu falei que existem 3 tipos de posicionamento
+- **30:50.96** o posicionamento do professor
+- **30:52.96** o posicionamento do feirante
+- **30:55.96** e o posicionamento do líder.
+- **30:57.96** É mais ou menos assim.
+- **30:59.46** Esse nível de baixo,
+- **31:01.12** esses dois níveis de baixo,
+- **31:03.16** o professório e o ferante é empresa e marca.
+- **31:05.72** Então, empresa que está na base da pirâmide, que está lá embaixo,
+- **31:08.96** onde a concorrência é muito alta,
+- **31:11.20** onde é muito difícil de vender.
+- **31:13.60** Essa empresa, ela tem uma comunicação que a gente chama,
+- **31:17.40** escreve aí no chat,
+- **31:18.72** de comunicação utilitária.
+- **31:21.08** O que é que é uma comunicação utilitária?
+- **31:23.28** é uma comunicação que pauta só na utilidade do produto. Então, por exemplo, eu vou pegar
+- **31:28.40** esse copinho de água aqui, esse copinho de plástico, eu vou beber água porque eu estou
+- **31:31.84** com sede. Bebo água porque eu estou com sede, isso é pautado no que? Na utilidade do produto.
+- **31:41.36** E esse é o tipo de pessoa que menos vende. Então, esse cara é o cara que eu entro lá
+- **31:45.56** no Instagram e porque ele não atrai as pessoas certas, trai cliente dos dias. Porque eu
+- **31:50.58** Eu chego no Instagram desse cara, eu vejo os postos deles e eu vejo ele falando do produto
+- **31:55.46** dele.
+- **31:56.46** Eu vejo esse cara ensinando o produto dele, explicando como o produto dele funciona.
+- **32:03.94** Percebe?
+- **32:04.94** Verifique o áudio pra mim, por favor, mano, na câmera aberta.
+- **32:10.66** Tem um pessoal reclamando aqui.
+- **32:11.66** Pode ser essa sacanagem deles também, mas de qualquer maneira verifica.
+- **32:14.82** Se for sacanagem, cala a boca aí pra extensão da aula, porra.
+- **32:17.58** Então, olha só.
+- **32:19.38** Utilitária.
+- **32:20.38** Como empresa, é o nível de comunicação onde eu falo só da utilidade do produto.
+- **32:25.96** E esse nível de comunicação não tem concorrência.
+- **32:30.62** Não tem concorrência.
+- **32:31.62** Quer dizer, tem concorrência.
+- **32:35.38** Perdão, esse tipo de comunicação tem concorrência infinita.
+- **32:39.02** Você chega no Instagram do cara, você olha para esse cara e esse cara ele está falando
+- **32:43.30** do produto dele.
+- **32:44.30** Você olha para esse cara e está dizendo quantos módulos tem meu curso, quantos bônus
+- **32:48.14** tem?
+- **32:49.14** aprender lá dentro, ele fala só do produto. É a era de comunicação de
+- **32:53.76** produto ou serviço. E aí tem um segundo nível. Esse segundo nível é marca. O que
+- **32:59.34** que é o nível marca? É quando eu paro de falar de um produto e eu começo a
+- **33:04.52** contar uma história. Eu começo a gerar um desejo emocional pelo produto. Então
+- **33:11.12** essa é a diferença da pessoa que compra um tênis de corrida qualquer. Percebe um
+- **33:17.36** em tênis de corrida qualquer e a pessoa que compra adidas e a pessoa que compra puma.
+- **33:25.32** É uma marca.
+- **33:27.20** Só que marca também tem muita concorrência.
+- **33:30.00** Quantas pessoas não estão no Instagram construindo marca pessoal?
+- **33:33.48** E aí vem um água de chuchu para você e fala assim, Davi, para você construir um posicionamento
+- **33:38.68** que atrás pessoas certas você precisa ser um arquétipo X.
+- **33:43.08** E aí falam para você, olha, para atrair clientes high ticket.
+- **33:46.44** Você tem que ser o arquétipo do mago para atrair o cliente high ticket.
+- **33:50.44** Você tem que ser o arquétipo do governante, o sábio, o não sei o que.
+- **33:55.24** Finge uma coisa que você não é.
+- **33:57.24** Bote um perno, tire uma foto assim com uma cara de peido mesmo que essa não seja a sua cara,
+- **34:04.64** que você vai atrair cliente high ticket, porque é a sua foto de perfil que mais importa.
+- **34:07.74** É mentira, é mentira.
+- **34:10.44** Isso é marca, só que marca tem que ter a ver com uma comunidade.
+- **34:14.94** As marcas que mais vendem e as marcas que mais explodem, elas não são marcas apenas
+- **34:20.30** emocionais, que apenas contam histórias, mas elas têm uma tribo, elas têm uma tribo,
+- **34:29.70** a construção de uma comunidade.
+- **34:31.62** Então a pessoa que ela compra Nike, ela não compra Nike porque ela quer o tennis, ela
+- **34:36.22** compra Nike porque ela sente que ela faz parte de uma comunidade.
+- **34:40.50** Só que tem um nível acima de comunidade.
+- **34:42.42** Que é o nível movimento.
+- **34:44.86** O que é o nível movimento?
+- **34:46.08** É quando essa comunidade deixa de ser um grupo de pessoas e ela se torna uma causa.
+- **34:51.02** Então quem que vem demais na internet, da V, quem explode mais, quem tem uma causa.
+- **34:55.34** Não só um produto, não só uma marca, não só uma tribo.
+- **34:58.46** É uma tribo que tem uma causa.
+- **35:01.30** Qual é a diferença entre comunidade e movimento?
+- **35:03.26** Para vocês, tem isso muito claro na mente de vocês.
+- **35:07.94** Comunidade é sobre as pessoas.
+- **35:09.90** Movimento é sobre um sonho compartilhado.
+- **35:12.58** é sobre um grupo, movimento é sobre uma causa. As pessoas compram de pessoas e são atraídas
+- **35:22.02** por pessoas que têm os mesmos princípios e valores. Então entende uma coisa aqui, eu
+- **35:27.62** vou resolver o problema de você e já atraí as pessoas certas agora, tá? Tem 30 minutos
+- **35:32.58** de live, 20 minutos de live que eu comecei 10 minutos atrasado, a sala vai ter 2 horas
+- **35:36.62** e pouco e nesses 20 minutos eu já resolvi teu problema, deixa eu passar os live, olha
+- **35:39.82** Olha só.
+- **35:40.82** Olha só.
+- **35:41.82** Cadê?
+- **35:42.82** Acho que acabou a bateria aqui.
+- **35:46.82** E aí rapaz?
+- **35:49.82** Hoje o...
+- **35:50.82** Hoje o...
+- **35:53.82** Como é que é o nome?
+- **35:56.82** Hoje a tropessada de fio tá maravilhosa.
+- **35:58.82** Mas olha, presta atenção em isso aqui.
+- **36:00.82** Vou explicar pra vocês, fique em paz.
+- **36:02.82** Isso aí não atrapalha não.
+- **36:04.82** Dá uma olhada.
+- **36:05.82** Presta atenção em mim aqui.
+- **36:06.82** Jogue em mim aqui, por favor.
+- **36:07.82** Olha só.
+- **36:08.82** O posicionamento que atras pessoas certas e o cliente qualificado de verdade, ele não
+- **36:16.74** é aquele que deseja o seu produto.
+- **36:20.42** O cliente qualificado de verdade não é aquele que deseja o seu produto, não é aquele
+- **36:28.26** que deseja o seu serviço, não é aquele que quer um resultado.
+- **36:33.14** A gente tem um erro de achar que o cliente qualificado é aquele que quer um resultado
+- **36:37.42** rápido.
+- **36:38.42** Gente qualificada que é resultado rápido, não é?
+- **36:41.72** Gente qualificada que é uma coisa chamada identificação ideológica.
+- **36:50.26** Identificação ideológica.
+- **36:54.02** E essa é justamente a ordem dos quatro níveis do mercado digital brasileiro.
+- **37:00.12** O mercado digital brasileiro teve quatro fases.
+- **37:02.52** Lá em 2014 o que explodiu foram os lançamentos.
+- **37:05.52** As pessoas vendiam muito facilmente com o lançamento.
+- **37:09.24** Depois veio o perpétuo, agora veio o hi-ticket.
+- **37:12.76** E tá todo mundo falando de hi-ticket, só que a próxima onda, ela é a onda dos movimentos.
+- **37:18.24** A próxima onda é a onda dos movimentos, de pessoas que são líderes de movimento.
+- **37:25.72** Porque o cliente qualificado de verdade para vender hi-ticket, ou para vender o ticket
+- **37:29.92** que você quiser, porque você também não é obrigado a vender hi-ticket, ele não
+- **37:33.40** se atrai só por uma solução.
+- **37:35.52** E com o lead ficando cada vez mais caro,
+- **37:38.68** em 2020 o lead era R$ 2,00.
+- **37:40.84** Agora em 2024 o lead está R$ 10,00.
+- **37:43.88** Então a pessoa que eu comprava por R$ 1,00, R$ 2,00,
+- **37:46.52** agora custa R$ 10,00.
+- **37:48.88** Está muito mais caro vendendo na internet.
+- **37:50.56** E é aí que eu chego na grande diferença
+- **37:53.16** do posicionamento que atrai as pessoas certas
+- **37:55.64** para o posicionamento que não atrai as pessoas certas.
+- **37:59.36** O professor contra o líder de movimento.
+- **38:01.80** Quem é o professor?
+- **38:03.46** Professor, atenção nisso aqui, que isso é a parte mais importante da aula.
+- **38:07.30** O professor é o cara que vende algo prático.
+- **38:13.64** Ele é o cara que está falando de um produto, que está tentando ensinar alguma coisa.
+- **38:17.68** Só que dá uma olhada aqui, dá uma olhada aqui.
+- **38:23.04** O cara que, apenas quer ensinar alguma coisa.
+- **38:28.64** O cara que usa a rede social só para ensinar, o cara que apenas vende um produto, que ele
+- **38:36.56** atrai gente sem compromisso, ele atrai gente fraca, ele atrai gente que só quer o teu
+- **38:43.26** produto e acabou.
+- **38:44.88** O líder de movimento ele vende sem vender.
+- **38:47.32** O líder de movimento ele não precisa fazer esforço, ele usa a rede social para criar
+- **38:52.48** uma comunidade vem de uma causa atrai seguidores e clientes fieis.
+- **38:59.50** Então eu vou te explicar a diferença muito prática aqui entre as duas coisas.
+- **39:03.46** Volte em mim aqui, por favor.
+- **39:04.94** Eu vou te explicar a diferença muito prática entre essas duas coisas.
+- **39:09.66** Professor Atrai pelo Conteudo, líder de movimento Atrai pela Ideologia.
+- **39:14.66** Escreve assim, todo mundo que está aqui ao vivo comigo, escreve aqui embaixo, ideologia.
+- **39:19.00** Essa é a palavra mais importante da noite.
+- **39:20.74** que a ideologia, você é bem prático, bem claro, para uma criança de 8 anos entender.
+- **39:25.68** Gente qualificada compra de quem se conecta.
+- **39:30.12** Método chat e ept tem.
+- **39:32.96** Que que você tem de diferente de uma inteligência artificial se você só tem método?
+- **39:38.66** Se você só tem serviço?
+- **39:42.16** Se você só tem produto?
+- **39:46.76** as pessoas mais qualificadas compram porque se identificam com você. Então elas compram
+- **39:53.60** você antes de comprar o seu produto. Só que vamos lá, comprar você não...
+- **40:00.00** Não tem nada a ver, não tem absolutamente nada a ver com comprar a tua foto com cara
+- **40:06.04** de peido, comprar a tua foto com cara de mau, engajar no arquétipo do governante, arquétipo
+- **40:15.40** do que ela tem que ser quem você é irmão.
+- **40:18.00** Você não precisa ficar moldando a sua personalidade a algo que você não é para atrair pessoas
+- **40:24.44** certas.
+- **40:25.44** As pessoas mais qualificadas que você vai atrair na vida são aquelas que são atrapalhadas
+- **40:29.98** atraídas literalmente por quem você é.
+- **40:33.58** Sendo o 100% você.
+- **40:35.58** É essa a parada do líder de movimento.
+- **40:37.46** O líder de movimento cria uma coisa, escreve aí, estilo próprio.
+- **40:40.90** Estilo próprio.
+- **40:43.98** Ele é ele.
+- **40:45.54** Ele não precisa fingir um personagem.
+- **40:47.50** Eu só virei a minha chave no digital e só saí do absoluto zero para faturar 100 mil
+- **40:52.30** por mês.
+- **40:53.30** Esse ano a gente vai bater mais de 10 milhões de reais nesse ano, nesse único ano.
+- **40:56.98** Só quando eu entendi uma coisa, cara.
+- **40:59.94** As pessoas mais qualificadas são aquelas que se identificam com o que eu acredito.
+- **41:05.38** Só que para ser você, você precisa parar de ouvir o guruzinho que fala que, porra,
+- **41:09.94** que para você atrair as pessoas certas, você precisa fingir uma coisa que você não é.
+- **41:13.86** Você deve ser você, você, por inteiro.
+- **41:17.10** Sem fingir.
+- **41:18.66** Da forma certa e intencional.
+- **41:21.02** O líder de movimento, ele se permite ser ele.
+- **41:24.62** ele entrega as coisas com a própria personalidade.
+- **41:27.62** Ele não tem medo de gritar pro mundo que ele acredita
+- **41:29.90** e ele cria uma coisa chamada identificação ideológica.
+- **41:32.62** Agora, vou explodir a cabeça de vocês.
+- **41:35.42** Vou explodir a cabeça de vocês.
+- **41:37.02** Lembra daquele da Apple, que eu mostrei daquela manchete da Apple,
+- **41:42.92** onde as mesmas reações neuroemocionais
+- **41:45.32** geradas pela religião também eram,
+- **41:49.22** geradas pela Apple,
+- **41:51.22** essas reações neuroemocionais
+- **41:54.42** são reações neuroemocionais relacionadas ao pertencimento.
+- **41:59.56** Então, para ficar bem prático para você, o que é pertencimento?
+- **42:03.46** É a função da rede social.
+- **42:05.58** Davi, qual é a minha função no Instagram?
+- **42:08.26** Qual é o verdadeiro objetivo do Instagram?
+- **42:10.30** Gerar pertencimento.
+- **42:14.42** Pertencimento.
+- **42:15.18** Desce o chat para mim, por favor.
+- **42:17.42** Nunca deixe ele subir demais.
+- **42:20.02** O objetivo é gerar pertencimento.
+- **42:22.92** Então vamos lá, falar de pertencimento. O que é pertencimento?
+- **42:25.76** Rede social, ela é uma rede social.
+- **42:29.16** Porra da vida, já posso ir embora. Você falou que rede social é rede social?
+- **42:32.44** É óbvio, não é óbvio não.
+- **42:34.02** E esse é óbvio, mas você não entendeu o significado verdadeiro de rede social.
+- **42:37.68** Rede social, ela é regida pela sociologia.
+- **42:43.94** Sociologia. E sociologia, o que é a sociologia?
+- **42:48.88** Sociologia
+- **42:53.88** Significa estudar a relação da sociedade, as relações
+- **43:00.88** Humanas, isso é Sociologia.
+- **43:03.88** Uma rede social, ela é uma rede de relações humanas.
+- **43:08.88** Se ela é uma rede de relações humanas, o objetivo de uma rede social, qual é?
+- **43:14.88** Não é vender porra.
+- **43:16.88** O objetivo de uma rede social não é vender.
+- **43:19.18** O objetivo de uma rede social não é ensinar.
+- **43:21.98** Ninguém entra no Instagram e fala,
+- **43:23.58** nossa, hoje eu vou aprender.
+- **43:24.98** Nossa, hoje eu vou assistir um curso.
+- **43:26.78** Ninguém entra no digital para aprender.
+- **43:28.58** Na rede social para aprender.
+- **43:29.78** As pessoas entram na rede social.
+- **43:31.58** Por causa disso aqui, ó.
+- **43:32.78** Você vai ver agora o significado de sociologia.
+- **43:35.48** Sociologia, deixa eu dar uma aula de latim para vocês.
+- **43:38.38** Vende sociologos.
+- **43:43.18** Sociologos do latim, tá?
+- **43:46.28** E socio-logos é basicamente o seguinte, socio significa coletivo.
+- **43:52.56** Então, socio significa coletivo.
+- **43:57.20** Logos significa discurso.
+- **44:02.08** Vocês têm que ter essa premissa muito clara na cabeça de vocês
+- **44:04.66** para vocês entenderem todo o resto das coisas que eu vou falar aqui na live.
+- **44:08.70** Socio coletivo.
+- **44:13.28** Logos discurso.
+- **44:15.78** Então, sociologia é o estudo dos discursos coletivos.
+- **44:21.54** O que é um discurso coletivo, gente?
+- **44:24.38** O que é um discurso coletivo?
+- **44:26.72** Quem que tem discurso coletivo?
+- **44:28.74** Uma comunidade.
+- **44:30.62** Então, criar discurso coletivo quer dizer criar comunidade.
+- **44:35.70** Qual é o objetivo do Instagram?
+- **44:39.06** Qual é o objetivo do Instagram?
+- **44:43.22** comunidade. O objetivo do Instagram, de comunidade, as pessoas estão no Instagram para pertencer.
+- **44:54.86** Pertencer. Escreve assim ó, pertencer. Então o que que eu preciso gerar no meu público,
+- **45:04.46** Davi? É valor. Eu preciso ensinar gratuitamente tudo que eu tenho para gerar reciprocidade.
+- **45:09.50** Eu sei que o guru te falou isso aqui.
+- **45:11.10** Você precisa ensinar tudo o que você tem gratuitamente para gerar reciprocidade e de
+- **45:15.54** tanto que você entrega o seu cliente vai agradecer e vai ajulhar assim, ó.
+- **45:19.82** Nossa, obrigado pela sua entrega.
+- **45:22.74** Oh meu Deus, por favor, me vende agora, não é assim que funciona, porra.
+- **45:28.62** Você entrega tudo o que você tem dando pérolas aos porcos como um ferante.
+- **45:34.14** Na verdade o que você está fazendo é elevando o nível de consciência para o seu concorrente
+- **45:38.30** que soube gerar pertencimento vender.
+- **45:42.94** E por que o ser humano quer pertencimento?
+- **45:45.18** Davi, me explica.
+- **45:47.10** Me explica neurocientificamente
+- **45:49.10** por que o ser humano quer pertencimento.
+- **45:51.50** O ser humano quer pertencimento.
+- **45:54.40** Por quê?
+- **45:56.40** Porque existe um mecanismo no nosso cérebro
+- **45:59.60** que cria uma associação da falta de amor com a morte.
+- **46:03.20** Então, por exemplo, quem é que já se sentiu sozinho
+- **46:05.30** alguma vez na infância? Escreve eu.
+- **46:06.80** Quem já se sentiu sozinho alguma vez?
+- **46:10.12** A sensação de se sentir sozinho, a sensação de se sentir abandonada, é foda, né?
+- **46:17.20** E um bebê não sobrevive no mundo sozinho, um bebê precisa de uma família.
+- **46:24.08** Como ele precisa de uma família, se a família desse bebê julga ele, é como se no cérebro
+- **46:30.76** dele ele morresse, porque ele não vai conseguir sobreviver.
+- **46:33.80** Então existe um mecanismo fisiológico que faz você querer ser aceito, reconhecido e amado.
+- **46:43.18** Só que essa merda é uma faca de dois gumes.
+- **46:47.96** Essa porra aqui é uma faca de dois gumes, cara.
+- **46:50.08** Sabe o que é uma faca de dois gumes?
+- **46:51.72** Eu vou te explicar.
+- **46:52.72** Porque, ao mesmo tempo que o seu cliente e a sua audiência quer ser aceita, reconhecida
+- **46:58.24** e amada na sua...
+- **46:59.24** E essa é a sua função no instão, na prática.
+- **47:02.12** função no Instagram é fazer a sua audiência ser, aceita reconhecida e amada por uma comunidade,
+- **47:07.80** que ele pertence a essa comunidade que tem um sonho compartilhado. Esse sonho compartilhado
+- **47:12.36** chama-se movimento. Então, comunidade é o grupo de pessoas, movimento é o sonho. Só
+- **47:18.76** que sabe qual que é o grande problema? Agora me fala assim, ó, quem é que já se sentiu julgado?
+- **47:23.04** Quem é que já postou um story alguma vez e apagou logo depois? Quem é que já postou
+- **47:29.84** real sentiu vergonha e apagou. Quem falou caramba, quem que as pessoas vão pensar se
+- **47:34.56** eu falar isso? Eu tenho tantas opiniões tão fortes, eu tenho tantas coisas tão fornas
+- **47:39.12** pra dizer pro mundo, mas parece que no final das contas o que que as pessoas vão pensar
+- **47:45.72** de mim é porque você continua com esse mesmo mecanismo aqui. Vocês estão entendendo?
+- **47:53.12** Da mesma forma que a sua audiência quer pertencer, você também quer pertencer. E se você também
+- **47:57.96** que é pertencer é como se fosse assim, você quer se aceitar e reconhecer o diamado.
+- **48:03.10** Porque ainda existe um pabeça que é o padrão da criança.
+- **48:08.94** Então uma criança, ela precisa se aceitar e reconhecer o diamado pelo meio.
+- **48:13.16** Ela não pode ser, ela não pode ser julgada pelas pessoas, porque ela sente que ela vai
+- **48:18.66** morrer.
+- **48:19.66** Assim como pertencimento, assim como pertencimento é o medo da morte, o medo de não pertencer,
+- **48:27.94** Você é o medo da morte?
+- **48:29.48** Chama-se Fear of missing out.
+- **48:31.48** É o medo de não pertencer.
+- **48:32.98** Fala assim, fomo.
+- **48:34.48** Que que é fomo?
+- **48:35.98** Fomo é o medo de não pertencer.
+- **48:38.28** Então, se você se sente julgada, porque você não se sente acerto, reconhecido e amado,
+- **48:42.98** e sente que não pertence.
+- **48:44.48** Você é um adulto, cara.
+- **48:46.72** Você é um adulto.
+- **48:47.88** Se você é um adulto, você não precisa de ninguém para sobreviver.
+- **48:52.12** Então, você pode expor o que você realmente acredita sem medo.
+- **48:55.28** que é a tua audiência, inconscientemente, que é pertencer.
+- **48:58.38** Então, se eu sou capaz de gerar pertencimento na audiência, se eu sou capaz de fazer com
+- **49:03.02** que as pessoas que estão ali ao vivo comigo, essas pessoas, elas sintam que pertencem a
+- **49:07.72** uma comunidade que tem o mesmo sonho, que tem o mesmo sonho, ela compra por causa desse
+- **49:16.62** sonho, ela compra por causa de um porquê.
+- **49:19.82** Então, vamos lá, que eu ainda estou na introdução, tá?
+- **49:23.64** Anota o seguinte, por que, ou que, como?
+- **49:35.64** Esse é o segredo para vender.
+- **49:40.04** Essa é a ordem da conversão.
+- **49:44.84** Quem está falando aí para parar de ligar, se você já está aqui é só não atender
+- **49:48.36** a ligação, mas quem ainda não está aqui a gente vai ligar.
+- **49:51.64** eu só entrei porque ligou. Então tem gente que esqueceu da live, eu não vou deixar
+- **49:56.08** ninguém ficar de fora, ninguém que tiver realmente comprometido.
+- **50:00.00** que está tomando mensagem, se você ainda está recebendo ligação, é porque tem várias
+- **50:05.64** pessoas que ainda não entraram e que assim como você podem ser muito beneficiadas por
+- **50:09.56** esse conteúdo.
+- **50:11.28** Então presta atenção nessa porra, o que é porque ou o que como, tá?
+- **50:15.08** Isso é a ordem para converter as pessoas.
+- **50:18.28** A maior parte das pessoas, a maior parte de vocês, começa falando pelo como e pelo
+- **50:25.28** o que.
+- **50:27.04** normalmente vocês só se comunicam nessas duas camadas. A camada do ok e a camada do
+- **50:32.16** como. A camada do ok é a camada do produto. A camada do como é a camada do método.
+- **50:38.88** Então eu entro no seu Instagram, eu vejo o nome do seu produto e eu vejo seu método.
+- **50:46.04** Eu vejo o nome do seu produto e o nome do seu método. Você falando do seu método,
+- **50:51.28** seu método, seu método. Quando eu estou na internet, só falando do meu método, quando
+- **50:57.62** eu produzo conteúdo só para ensinar, eu estou falando do OK e eu estou falando do como,
+- **51:04.28** mas falta falar do porque, que é o motivo. E é esse motivo que vai fazer as pessoas
+- **51:14.04** compras de você. Se a Apple gera as mesmas reações neuroemocionais na cabeça das pessoas,
+- **51:33.56** do que a religião, por que uma pessoa fica fiel a uma religião? Por que uma pessoa fica
+- **51:42.32** fiel a uma religião, porque ela tem um motivo, ela tem um propósito, ela tem uma causa
+- **51:52.44** para ser fiel àquela religião, uma esperança maior.
+- **51:57.16** Assim como uma pessoa fica fiel a Apple não é por causa do iPhone, porque se você entende
+- **52:02.68** um pouquinho de tecnologia você vai saber que existem celulares muito melhores do que
+- **52:06.80** o iPhone, em termos de tecnologia.
+- **52:10.22** Mas as pessoas ficam na Apple por causa do Just Do Do Think Different.
+- **52:15.34** Ou seja, a causa.
+- **52:16.84** A causa de pensar diferente.
+- **52:18.54** A causa de ser empreendedor.
+- **52:20.14** Os status de fazer parte daquela comunidade.
+- **52:22.38** Tanto que quando você vai trocar de iPhone, deixa eu ver se eu acerto.
+- **52:25.74** Você não pensa qual celular você vai comprar.
+- **52:28.62** Você não para e pensa, qual celular eu vou comprar?
+- **52:31.90** Não, você compra o iPhone, você fala, vou trocar de iPhone.
+- **52:34.54** Eu não vou trocar de celular.
+- **52:36.90** Você não chama o iPhone de telefone.
+- **52:38.90** Você não chama o iPhone de smartphone, você fala meu iPhone.
+- **52:43.68** Porque existe o quê?
+- **52:44.68** Uma causa.
+- **52:45.68** Porque existe o quê?
+- **52:46.68** Um sonho compartilhado.
+- **52:49.98** Um sonho compartilhado.
+- **52:52.98** A iPad não é tablet.
+- **52:55.34** Macbook não é notebook.
+- **52:56.54** Você fala pega meu Mac.
+- **53:00.42** Percebe?
+- **53:01.42** Então é uma tribo.
+- **53:02.42** Isso é uma tribo.
+- **53:03.42** Vocês estão entendendo ou não?
+- **53:04.42** Está fazendo sentido?
+- **53:05.42** Escreve tá.
+- **53:06.42** Estou só começando, estou só começando.
+- **53:10.18** Foi uma arinha de live até agora, nem isso.
+- **53:12.86** Só para te introduzir o assunto, porque eu vou te explodir tanto a tua cabeça, que
+- **53:16.32** se você não entender isso aqui, você vai bugar, que é muito avançado para muita gente.
+- **53:21.98** Tá fazendo sentido?
+- **53:22.98** Então o negócio é, o seu objetivo no Instagram não deve ser ensinar, deve ser criar uma
+- **53:27.56** tribo, correto?
+- **53:30.74** Ensinar menos, criar uma tribo, mais, doutrinar mais.
+- **53:35.38** Qual é a diferença entre ensinar e doutrinar?
+- **53:37.38** Steve Jobs, ele não ensinava para as pessoas.
+- **53:40.66** O Steve Jobs, ele doutrinava as pessoas.
+- **53:43.70** Steve Jobs dando aula sobre tecnologia.
+- **53:48.70** Você não via o Steve Jobs dando aula sobre tecnologia.
+- **53:51.10** Você viu Steve Jobs falando sobre pensar diferente.
+- **53:54.10** Falando sobre ser uma pessoa inovadora.
+- **53:56.90** Falando sobre fazer parte dos Apple Overs.
+- **54:02.38** Então, essa é a camada do porquê.
+- **54:04.38** Então, sempre que eu quiser vender para uma pessoa, eu preciso primeiro falar do porquê,
+- **54:08.78** depois do oquê e depois do como.
+- **54:11.98** Eu vou dar um exemplo prático para vocês entenderem.
+- **54:14.46** Fala assim, ó.
+- **54:15.46** Fala assim, ó.
+- **54:16.46** Fala assim, ó.
+- **54:17.46** Qual seu nicho?
+- **54:18.46** Escreve um nicho aqui, que eu vou dar um exemplo prático com uma pessoa aqui do chat.
+- **54:21.54** Eu estou olhando aqui o chat.
+- **54:23.14** Ó, nicho de autoestima, tá?
+- **54:26.94** Nicho de autoestima.
+- **54:27.94** Viu os três aqui.
+- **54:30.14** Nicho de autoestima.
+- **54:31.14** O que seria o como?
+- **54:34.90** Seria falar, olha, eu tenho uma metodogramação emocional.
+- **54:40.00** Eu tenho um método de reprogramação emocional.
+- **54:44.54** Isso seria fazer o que?
+- **54:45.54** Isso seria falar do como?
+- **54:47.50** E o que?
+- **54:48.50** Seria falar o que?
+- **54:49.66** Ter mais autoestima.
+- **54:50.66** Só que a pessoa não compra ter mais autoestima.
+- **54:56.38** Se você atrai pessoas pro seu Instagram que só querem ter mais autoestima, você está
+- **55:00.82** Atraindo pessoas disqualificadas, como assim Davi, eu não entendi?
+- **55:03.92** É que a pessoa só quer o resultado.
+- **55:07.42** Esse tipo de pessoa não vai valorizar o seu produto, ela vai comprar algo útil.
+- **55:11.00** Se eu quero comprar algo útil, eu não compro um Rolex, eu compro qualquer relógio.
+- **55:15.10** Vocês entendem isso?
+- **55:16.10** Se eu quero só a utilidade, se eu quero ser só o resultado, qualquer relógio cácio
+- **55:21.90** dá para ver a hora.
+- **55:22.90** Não preciso comprar um relógio de, porra, 30 mil reais para ver a hora.
+- **55:28.30** Eu não preciso comprar um relógio de 30 mil reais só para ver a hora, assim como você
+- **55:36.86** não vai vender um produto só porque ele é útil para a pessoa ter autoestima.
+- **55:42.78** Falado por quê?
+- **55:43.94** É falar do motivo pelo qual a pessoa quer ter autoestima.
+- **55:50.62** Qual é o motivo da pessoa querer ter autoestima?
+- **55:54.74** Você quer ter autoestima porque você quer se olhar nos pelos sentiores orgulhos?
+- **55:58.10** Você quer ser autoestima porque você quer ser uma daquelas mulheres que nunca mais
+- **56:01.82** tem vergonha do próprio corpo.
+- **56:04.10** Você quer ter autoestima porque você quer ter uma promoção no trabalho e sentir que
+- **56:08.26** você merece.
+- **56:11.62** Ou seja, eu estou falando de um porquê.
+- **56:15.18** Na hora de vender, eu vou atrair pelo porquê.
+- **56:18.86** Gerar como?
+- **56:20.74** Onde a maior parte das pessoas erram na hora de produzir conteúdo nas redes sociais?
+- **56:24.98** a maior parte das pessoas, fala primeiro do como.
+- **56:28.74** Olha, eu tenho métodos de reprogramação emocional,
+- **56:31.28** o que é a reprogramação emocional?
+- **56:33.28** Como funciona a reprogramação emocional?
+- **56:35.44** Quantos módulos tem na mentoria a reprogramação emocional?
+- **56:38.98** Deixa eu falar um negócio com você.
+- **56:40.44** Foda-se!
+- **56:41.22** A quantidade de módulos que tem no teu produto.
+- **56:44.28** Saber do que é feito a porra do Rolex.
+- **56:46.98** Eu não quero saber.
+- **56:49.48** Eu não quero saber do que é feito o Rolex.
+- **56:51.84** Eu quero botar aquele relógio no pulso
+- **56:53.82** e me sentir parte de uma comunidade.
+- **56:57.26** Eu quero botar aquele relógio no p...
+- **56:59.36** ...pulso e sentir posso ter que minha hora é cara.
+- **57:06.24** Isso é o porquê fazer parte de um grupo de pessoas que são elite da sociedade.
+- **57:11.42** Ninguém paga um milhão de reais num Patek Felipe por causa de ver a hora.
+- **57:17.10** Vê a hora eu vejo em qualquer Samsung, eu vejo em qualquer relógio da Cássio.
+- **57:21.58** Então, Davibo, como criar uma comunidade?
+- **57:23.58** Que é o assunto que a gente está falando aqui.
+- **57:25.34** Para criar uma comunidade, eu preciso ter um porquê forte.
+- **57:30.38** E esse porquê em outras partes, ele chama de discurso.
+- **57:34.78** Então, o porquê, ele é um dos elementos do discurso.
+- **57:39.74** O cliente qualificado, ele não é atraído pelo produto.
+- **57:46.46** O cliente qualificado, ele não é atraído pelo método.
+- **57:53.10** O cliente qualificado é atraído pelo discurso.
+- **57:56.54** Então, qual é a primeira coisa que eu preciso fazer se eu quero atrair as certas?
+- **58:06.70** Qual é a primeira coisa que eu preciso se eu quero vender mais?
+- **58:13.02** Eu preciso, eu preciso criar um discurso forte.
+- **58:21.72** Quem tá reclamando o palavrão, leve teu bloqueio pra casa, tá?
+- **58:25.80** Leve teu bloqueio pra casa.
+- **58:26.80** Tenho nada a ver com teu bloqueio.
+- **58:29.96** Talvez você quisesse ser autêntico assim e tá com medo.
+- **58:33.16** E aí você desconta em mim, eu tô aqui pra ajudar vocês, eu tô aqui pra servir vocês.
+- **58:36.36** Foda-se o meu palavrão.
+- **58:37.68** Presta atenção no conteúdo e tenha resultado.
+- **58:39.44** impossível você não explodir se você ouvir isso aqui. Então olha aqui discurso. Como eu construo
+- **58:48.16** meu discurso? O discurso ele é o primeiro elemento do posicionamento. Eu só consigo me posicionar
+- **58:53.68** como líder se eu tenho um discurso forte. Eu só consigo me posicionar como líder se eu tenho
+- **59:04.40** um discurso que gera conexão emocional.
+- **59:06.62** Como é que eu crio um discurso forte?
+- **59:09.80** Dá uma olhada aqui.
+- **59:10.80** Vocês vão fazer um exercício prático comigo.
+- **59:13.00** Vocês querem ou não?
+- **59:15.50** Vocês querem fazer um exercício prático comigo?
+- **59:18.68** Prático, prático!
+- **59:21.20** Coisa que eu entrego na minha mentoria de 20 mil, vou entregar para vocês aqui, esse
+- **59:24.20** exercício.
+- **59:25.20** Vocês podem fazer junto comigo.
+- **59:29.20** Já deu horário para quem não gostou.
+- **59:30.72** Pode ir embora.
+- **59:31.72** São 9 horas da noite.
+- **59:32.72** quarta-feira, porra, aqui é quem quer aprender quem está comprometido comigo,
+- **59:37.84** cara, quem não tem pode ir embora. Olha só, quanto mais conteúdo você produzir, menos
+- **59:43.32** você vai vender, a não ser que você aprenda a criar um discurso forte. E um
+- **59:48.28** discurso forte, ele é feito de três coisas, uma causa, uma luta e um legado.
+- **59:57.64** Joga grande na tela para o pessoal ver.
+- **01:00:00.00** Uma causa, uma luta e um legado.
+- **01:00:03.32** E a causa, a luta e o legado formam um discurso.
+- **01:00:11.88** O que é causa, Davi?
+- **01:00:13.72** Causa é o porquê.
+- **01:00:16.22** O que é luta, Davi?
+- **01:00:18.80** Luta é o problema.
+- **01:00:19.80** Tá ali o porquê também, não sei porquê.
+- **01:00:21.40** Deve ter errado no design, mas é o problema.
+- **01:00:25.04** Beleza?
+- **01:00:26.04** E o que é legado?
+- **01:00:28.08** é a promessa. Então é o porquê, o problema e a promessa. Escreve assim, porquê é a
+- **01:00:34.54** problema ou a promessa? Porquê, problema ou a promessa? O que é o porquê? É a sua
+- **01:00:38.82** causa. É o porquê você faz o que você faz. É o motivo verdadeiro das pessoas te seguirem.
+- **01:00:45.18** As pessoas não te seguem porque você tem um método de reprogramar, elas te seguem
+- **01:00:49.90** porque você vai fazer com que elas nunca mais se olham no espelho e não se entam orgulho.
+- **01:00:55.42** e faça um parte desse grupo de pessoas.
+- **01:00:58.42** As pessoas vão te seguir, as pessoas certas, tá?
+- **01:01:01.42** Quando eu falo as pessoas, eu não estou falando qualquer pessoa,
+- **01:01:03.42** eu estou falando gente qualificada,
+- **01:01:05.42** porque o cliente qualificado compra propósito, não compra promessa,
+- **01:01:09.42** não compra método, não compra produto.
+- **01:01:11.42** Propósito vem de mais que produto, guarda aí, escreve aí.
+- **01:01:15.42** Propósito vem de mais que produto.
+- **01:01:18.42** Como assim, propósito vem de mais que produto, Davi?
+- **01:01:21.42** Gente qualificada, cliente certo, que paga caro.
+- **01:01:25.42** que não dá, que não chora para comprar, que engaja com você, que se conecta com você,
+- **01:01:33.74** que não vai parar de te seguir se você for você e falar o que você pensa, se você
+- **01:01:37.50** for autêntico, esse cara se atrai por propósito, não por produto e discurso é justamente
+- **01:01:44.42** propósito.
+- **01:01:45.42** Então é, eu vou fazer um exercício prático, qual é o exercício prático?
+- **01:01:49.42** Eu vou escrever um parágrafo para o porquê.
+- **01:01:53.06** Porquê eu faço o que eu faço?
+- **01:01:54.70** motivo do meu negócio existir. Esse é o porquê. Aí outro parágrafo para o problema. Contra
+- **01:02:02.76** o que que eu luto, qual problema filosófico eu resolvo, qual é a diferença de problema
+- **01:02:08.28** prático para problema filosófico. O problema prático é cara, tô com sede, vou beber água.
+- **01:02:13.88** Isso é prático. Mas por que que eu beberia uma água voz e não uma água qualquer do
+- **01:02:22.92** filtro ali da cozinha do estúdio. Por que comprar uma voz? Por que comprar uma
+- **01:02:28.24** sã peregrino?
+- **01:02:30.94** Por que pagar tríngua?
+- **01:02:34.76** É para o motivo filosófico. Por que comprar um como a Ferrari? O motivo não é
+- **01:02:40.50** prático, ele é filosófico. Então tem que ter um problema filosófico também. O que
+- **01:02:44.18** é um problema filosófico? Me sinto inseguro. Não é togorda.
+- **01:02:48.78** problema prático é, tô gorda. Só que a pessoa que ela vai comprar você ou
+- **01:02:52.74** o teu método de emagrecimento ela não vai comprar porque ela tá gorda.
+- **01:02:57.62** Ela não vai comprar porque ela tá gorda. Ela vai comprar porque ela se olha
+- **01:03:02.22** e se olha no espelho e ela vai morar do dela, vira pra ela e fala, você tá linda, acredita.
+- **01:03:11.26** Ela não acredita. Entendeu? Então não é porque ela tá gorda.
+- **01:03:17.94** Mas é o motivo filosófico e o problema filosófico por trás da Atagorda.
+- **01:03:25.54** É a percepção dela sobre marketing não é um jogo de produto ou serviço, marketing
+- **01:03:30.06** é um jogo de percepção.
+- **01:03:31.90** As pessoas não compram produtos, elas compram desejos profundos, embalados, em vitrine e
+- **01:03:37.54** simbólicas.
+- **01:03:38.54** Beleza?
+- **01:03:39.54** Então olha só, olha só.
+- **01:03:46.10** como é que eu vou criar o meu discurso?
+- **01:03:48.10** exercício prático pra vocês
+- **01:03:50.10** porque?
+- **01:03:52.10** porque eu existo no mercado
+- **01:03:54.10** porque eu existo no mercado
+- **01:03:56.10** problema
+- **01:03:58.10** o que eu vim combater
+- **01:04:00.10** promessas
+- **01:04:02.10** quem as pessoas se tornam se me ouvirem
+- **01:04:04.10** eu vou unir essas três coisas
+- **01:04:06.10** e quando eu unir
+- **01:04:08.10** essas três coisas eu tenho meu discurso
+- **01:04:10.10** lembra no slide anterior
+- **01:04:12.10** que a união da causa da
+- **01:04:14.10** do legado, formam o discurso, percebe?
+- **01:04:19.10** E isso é o porquê, o problema e a promessa.
+- **01:04:22.10** Então o que é o discurso, Davi?
+- **01:04:24.10** O discurso é a união dessas três coisas, pô.
+- **01:04:26.10** É muito simples, galera.
+- **01:04:27.10** É a união do problema, do porquê e da promessa.
+- **01:04:31.10** Se eu tenho um porquê claro, um problema claro e uma promessa clara,
+- **01:04:35.10** o que eu tenho que fazer? Juntar os três.
+- **01:04:37.10** E quando eu juntar os três, eu vou ter o meu discurso filosófico,
+- **01:04:40.10** o meu discurso ideológico,
+- **01:04:42.10** que é diferente de um discurso utilitário.
+- **01:04:44.88** O que é um discurso utilitário?
+- **01:04:46.76** É quando eu falo da utilidade do produto.
+- **01:04:48.64** Eu falo para que serve o meu método.
+- **01:04:50.16** O que é um discurso ideológico?
+- **01:04:53.40** É quando eu falo da solução filosófica.
+- **01:04:58.08** É quando eu falo do motivo emocional.
+- **01:05:00.72** É isso que eu falo durante 200 páginas do meu livro, que vai lançar no dia 10 de agosto
+- **01:05:06.96** oficialmente no mercado.
+- **01:05:09.08** O livro Marketing Ideológico.
+- **01:05:11.92** Nesse livro eu justamente mostro a grande diferença entre discurso prático e discurso
+- **01:05:17.48** filosófico.
+- **01:05:19.84** A PoliShop quebrou porque era utilitário.
+- **01:05:22.36** Vê um cara no digital, me fala um grande player que tem discurso utilitário.
+- **01:05:27.32** Me fala um grande player.
+- **01:05:28.68** Se você conseguir me falar um grande player que tem discurso 100% utilitário.
+- **01:05:32.88** Um cara que fatura 10 milhões por ano, mais de 10 milhões por ano, com discurso 100%
+- **01:05:37.40** utilitário, encerra live para o de aula agora.
+- **01:05:39.20** Quenta, vai?
+- **01:05:44.20** Eu paro de dar aula agora, véi.
+- **01:05:48.04** Não tem nenhum Big Player que não tenha um discurso realmente emocional.
+- **01:05:53.20** E o sobral é o subido.
+- **01:05:59.40** E o sobral é o subido.
+- **01:06:01.12** É a mudança de vida.
+- **01:06:02.68** É a transformação financeira, o discurso.
+- **01:06:05.76** O maior mercado do mundo é o mercado da transformação.
+- **01:06:10.52** O maior mercado do mundo é o mercado da transformação.
+- **01:06:13.92** Não tem um cara que tenha discurso utilitário.
+- **01:06:16.48** Todos os caras que faturam 10 milhões por ano,
+- **01:06:18.60** os caras têm um discurso emocional.
+- **01:06:23.00** Tem uma comunidade forte.
+- **01:06:24.68** Porque eu só consigo criar uma comunidade forte se eu tenho um discurso emocional.
+- **01:06:28.32** Se eu tenho um discurso ideológico,
+- **01:06:30.08** são os subidos do Pedro Sobral,
+- **01:06:32.40** é minha pátria, minha família, do Ícaro de Carvalho,
+- **01:06:35.48** são os generais do reino do Pablo Marçal,
+- **01:06:38.08** são os hunters lá do Strider.
+- **01:06:40.48** Cara, pode falar qualquer um que vocês estão botando aí,
+- **01:06:42.48** todos eles têm comunidade forte.
+- **01:06:44.28** Porque se eu tenho uma comunidade forte,
+- **01:06:46.78** se eu tenho uma comunidade forte,
+- **01:06:49.58** a comunidade segue a causa do movimento,
+- **01:06:53.18** não o que tem dentro do produto.
+- **01:06:58.28** Descurso utilitário é sobre falar só do método.
+- **01:07:03.28** Falar só do método do método.
+- **01:07:05.38** discurso emocional é a causa.
+- **01:07:09.42** Beleza?
+- **01:07:10.22** Ninguém que exploda sem ser líder de movimento.
+- **01:07:13.52** Os maiores do mercado não são experts, são líderes de movimento.
+- **01:07:16.32** E eles entenderam esse jogo aqui, ó.
+- **01:07:20.32** Que o nome do jogo e o nome do dinheiro de verdade
+- **01:07:23.82** chama-se audiência.
+- **01:07:27.32** Então, Davi, qual é a primeira coisa que eu preciso fazer
+- **01:07:30.02** depois que eu tenho um discurso forte?
+- **01:07:31.82** Sobre o discurso, foi?
+- **01:07:33.72** Volta na câmera aqui pra mim, por favor, depois você joga um slide.
+- **01:07:37.28** Sobre o discurso foi, causa, luta e legado.
+- **01:07:40.36** Causa, luta e legado, juntos vão formar discurso.
+- **01:07:44.40** Discurso cria movimento.
+- **01:07:46.12** Discurso forte e movimento forte.
+- **01:07:47.64** Discurso fraco, comunidade fraca.
+- **01:07:51.02** Discurso forte, vendo sem vender.
+- **01:07:53.84** Discurso fraco, preciso implorar pra vender.
+- **01:07:56.00** Discurso forte, atraia as pessoas certas.
+- **01:07:58.48** Discurso fraco, atraia o gente, descomprometir da gente que pede desconto, gente que não
+- **01:08:02.32** é qualificada para comprar o meu produto. Se você atraiu o público errado é porque
+- **01:08:06.88** o seu discurso é fraco. Então, pera aí, você acabou de entender por que você continua
+- **01:08:12.90** atraindo pessoas disqualificadas, é porque você tem um discurso fraco. E para atrair
+- **01:08:17.34** gente qualificada eu preciso de um discurso forte. Quem lembra do Gabriel Góff, botaram
+- **01:08:21.98** Então aí, high stakes. Percebe? Então isso é discurso forte. Isso é discurso forte.
+- **01:08:33.58** Discurso demora mais para dar resultado do que oferta. Gente, vocês não entenderam ainda,
+- **01:08:37.22** velho. Vocês não entenderam ainda. Olha só. O discurso é o que vai gerar desejo para
+- **01:08:41.70** oferta, lembra que eu escrevei assim, porque, o que, vou desenhar pra vocês, como, eu atraio
+- **01:08:53.66** pelo porque, eu gera o desejo pelo o que, e eu vendo o como.
+- **01:09:07.58** Eu não ensino como gratuitamente.
+- **01:09:10.58** Eu não ensino como gratuitamente.
+- **01:09:12.58** A oferta está aqui, ó.
+- **01:09:14.58** Aqui está a oferta.
+- **01:09:17.58** A oferta é no momento em que eu vendo o como.
+- **01:09:21.58** Só que, se o cliente tem muita objeção,
+- **01:09:25.58** se é muito difícil vender para esse cara,
+- **01:09:27.58** é porque provavelmente você construiu audiência da forma errada.
+- **01:09:31.58** Então, joga aí, por favor, os slides para mim, para a Agra,
+- **01:09:33.58** para a Agra entender uma coisa.
+- **01:09:35.58** Como é que eu faço para explodir no digital?
+- **01:09:39.10** Eu preciso entender que a audiência é igual a dinheiro.
+- **01:09:43.62** E a audiência é igual a dinheiro porque a atenção é igual a dinheiro.
+- **01:09:46.90** Se a atenção é igual a dinheiro, quanto mais eu tenho a atenção das pessoas, mais
+- **01:09:51.74** eu crio audiência.
+- **01:09:53.82** Quanto mais eu crio audiência, mais dinheiro eu tenho.
+- **01:09:56.82** E quanto mais audiência eu crio, mais eu consigo criar...
+- **01:10:00.00** comunidade. Vocês estão entendendo? Tá fazendo sentido ou não? Tá pago o teu tempo aqui?
+- **01:10:08.42** Escreve assim, tá pago. O que que eu tô querendo entregar pra vocês aqui, gente? Método.
+- **01:10:14.40** Porque talvez você fale assim, Davi, você tá me entregando um monte de informação, só que eu
+- **01:10:18.20** tô com um pouco de medo disso não funcionar. É que você tem que pegar o método, o método
+- **01:10:21.52** Elimino Medo. Escreve assim, o método Elimino Medo. Já guarda isso aí na tua cabeça. O método
+- **01:10:27.20** Elimina o medo.
+- **01:10:29.20** Então dá uma olhada aqui.
+- **01:10:31.20** Dá uma olhada aqui.
+- **01:10:33.20** Dá uma olhada aqui.
+- **01:10:35.20** Olha só.
+- **01:10:37.20** Essa aula não vai ficar gravada, tá?
+- **01:10:39.20** A audiência é igual a dinheiro.
+- **01:10:41.20** A audiência é igual a dinheiro.
+- **01:10:43.20** Porque a atenção é igual a dinheiro.
+- **01:10:45.20** E a atenção, ela funciona como se fosse uma bolsa de valores.
+- **01:10:49.20** Então dá uma olhada aqui.
+- **01:10:51.20** Dá uma olhada aqui.
+- **01:10:53.20** O que é a Bolsa de Valores do Mercado?
+- **01:10:57.68** O A chama-se Aquecimento e o T é Tempo.
+- **01:11:04.40** Então valor é igual a Atenção Aquecida Vezes Tempo.
+- **01:11:11.32** Atenção Aquecida Vezes Tempo.
+- **01:11:15.00** É uma equação.
+- **01:11:17.00** Ou seja, eu preciso chamar sua atenção e comprar barato a sua atenção.
+- **01:11:22.24** Quanto mais barato eu compro a sua atenção, e mais eu aqueço ela com o tempo, mais qualificado você se torna.
+- **01:11:30.56** Então eu preciso te atrair pelos meus princípios e valores.
+- **01:11:37.24** Eu preciso te atrair pela identificação ideológica que você gera comigo. O que é ideologia?
+- **01:11:43.92** Ideologia do latim, de novo, tá?
+- **01:11:46.20** E tem logos.
+- **01:11:48.20** E tem logos.
+- **01:11:49.94** Ou seja, é um discurso sobre uma visão de mundo.
+- **01:11:53.50** Então, para ficar prático para vocês,
+- **01:11:55.44** o que eu tenho que vender, Davi?
+- **01:11:56.50** O meu produto não é a sua visão de mundo.
+- **01:11:58.64** Se eu vendo a minha visão de mundo,
+- **01:12:00.20** fica fácil vender o meu produto.
+- **01:12:02.94** Se eu vendo a minha visão de mundo,
+- **01:12:05.04** fica fácil vender o meu produto.
+- **01:12:07.54** Porque a pessoa que compra a minha visão de mundo,
+- **01:12:09.24** ela compra qualquer coisa que eu vender.
+- **01:12:10.74** Então, volta aqui para o gráfico, por favor.
+- **01:12:13.34** Quando eu estou olhando para esse gráfico,
+- **01:12:14.94** o que eu tenho que entender?
+- **01:12:16.14** que aquele dinheirinho aqui, ó,
+- **01:12:18.14** ele é o momento da venda, ok?
+- **01:12:19.82** O dinheirinho é o momento da venda.
+- **01:12:22.32** E aqui é o momento onde eu chamo a sua atenção.
+- **01:12:24.82** Então, quando eu chamo a sua atenção,
+- **01:12:26.82** você está desqualificado.
+- **01:12:30.58** E o que eu preciso é aquecer
+- **01:12:33.08** a sua atenção com o tempo.
+- **01:12:35.32** E quanto mais eu aqueço a sua atenção com o tempo,
+- **01:12:38.62** mais você é conscientizado,
+- **01:12:42.12** gera conexão comigo,
+- **01:12:44.62** passa a fazer parte da minha comunidade e fica mais fácil vender para você.
+- **01:12:49.90** Então, quanto mais fácil eu consigo reter a sua atenção,
+- **01:12:55.78** e quanto mais fácil eu consigo fazer você pertencer,
+- **01:12:59.34** mais fácil fica de te vender.
+- **01:13:01.62** Porque o que prende as pessoas de verdade não é dopamina,
+- **01:13:06.14** não é promessa, o que prende as pessoas de verdade é pertencimento.
+- **01:13:10.14** Como assim não é promessa e é pertencimento?
+- **01:13:12.26** David, está um pouco confuso, dá uma olhada.
+- **01:13:14.26** Existem duas formas de você prender a atenção de uma pessoa e de você gerar desígio.
+- **01:13:18.38** A primeira forma é através da dopamina, do neurotransmissor da dopamina.
+- **01:13:23.56** E a segunda forma é através do neurotransmissor da ocitocina.
+- **01:13:29.98** Ok? Dopamina e ocitocina.
+- **01:13:33.78** Então, para você entender um negócio muito simples aqui.
+- **01:13:37.90** Dopamina é quando eu trago uma promessa nova.
+- **01:13:40.86** É quando eu falo uma coisa nova.
+- **01:13:42.40** É quando eu explico algo que você ainda não viu.
+- **01:13:46.90** Percebe?
+- **01:13:48.40** Eu vou lá
+- **01:13:50.40** e eu digo, novo método, o segredo oculto, três passos para, isso é doplamínio, isso é muito bom para chamar atenção.
+- **01:13:56.40** Só que se valor é igual a aquecimento vezes tempo, não adianta eu só chamar sua atenção.
+- **01:14:04.40** Se eu só chamo a sua atenção, eu vou ter que gastar muita energia para chamar a sua atenção de novo
+- **01:14:09.40** E você se torna um cliente menos qualificado. Na hora que eu vou te vender, você vai ter muita objeção.
+- **01:14:14.40** Você vai ter muita objeção na hora que eu for te vender, se eu não for capaz de reter sua atenção da forma correta.
+- **01:14:20.40** E reter a atenção da forma correta é o quê?
+- **01:14:23.40** É o separar o meu processo de ganho de audiência em três fases.
+- **01:14:29.40** Então, Davi, como é que eu faço para fazer na prática o que você está falando?
+- **01:14:33.40** A primeira coisa que eu tenho que fazer é parar de olhar a métrica secundária.
+- **01:14:36.40** Tem dois tipos de métrica na internet. A métrica primária e a métrica secundária.
+- **01:14:40.56** Métrica secundária é o que vocês acham que é métrica primária.
+- **01:14:44.68** Que é like, comentário, view, e é isso que vocês ficam olhando.
+- **01:14:49.80** Vocês querem vídeo que gere muito comentário.
+- **01:14:52.68** Vocês querem vídeo que gere muito like.
+- **01:14:55.00** Vocês querem conteúdo que gere muita view.
+- **01:14:58.24** Só que isso tudo é métrica de vaidade, nada disso importa para você vender.
+- **01:15:02.76** Davi, eu preciso de um diferencial.
+- **01:15:04.76** Seu discurso é seu diferencial.
+- **01:15:06.76** O diferencial não está no produto.
+- **01:15:08.76** O diferencial está no discurso.
+- **01:15:10.76** Vocês estão entendendo? Escreve assim.
+- **01:15:12.76** O que diferencia é discurso.
+- **01:15:14.76** Não é produto.
+- **01:15:16.76** Se duas pessoas têm um produto igual.
+- **01:15:18.76** Se duas pessoas são especialistas na mesma coisa.
+- **01:15:21.76** Você concorda comigo o que vai diferenciar essa pessoa?
+- **01:15:24.76** É o discurso?
+- **01:15:26.76** É o porquê? É a história que ela conta?
+- **01:15:29.76** Por isso que eu estou ensinando vocês a criar discurso, eu mostrei para vocês a prática
+- **01:15:34.70** aqui de como criar discurso.
+- **01:15:37.66** É só você fazer o exercício que você vai conseguir.
+- **01:15:39.78** Então, Davi, qual é a métrica que eu realmente tenho que olhar?
+- **01:15:43.34** Poder de call to action, comparecimento e taxa de conversão.
+- **01:15:46.66** O que é isso aqui, tá?
+- **01:15:48.26** Poder de call to action é quando eu falo escreve, vocês escrevem.
+- **01:15:52.66** Quando eu falo, vem na live, vocês vêm na live.
+- **01:15:56.74** Eu digo compra, vocês compram.
+- **01:16:00.68** Isso é poder de CTA.
+- **01:16:04.10** Que é comparecimento?
+- **01:16:06.74** Quantas pessoas comparecem as minhas lives?
+- **01:16:09.66** Quantas pessoas comparecem aos meus vídeos?
+- **01:16:14.38** Não com visualização, mas com retenção.
+- **01:16:18.82** O quanto eu tenho poder de conversão?
+- **01:16:22.38** Quando eu faço um CTA, tenho um monte de gente ao vivo.
+- **01:16:25.26** pessoas compram, isso é, isso é a métrica que realmente importa, isso é a métrica
+- **01:16:33.42** que bota dinheiro no bolso, conversão, comparecimento e conversão.
+- **01:16:38.68** Então é mais ou menos assim, eu preciso ficar bom em converter as pessoas, não
+- **01:16:43.54** buch, eu preciso ficar bom em converter as pessoas, não só em atrair as pessoas,
+- **01:16:48.18** Vocês estão entendendo ou não?
+- **01:16:52.60** Vocês estão entendendo ou não?
+- **01:16:55.94** E converter é sobreger a pertencimento o suficiente
+- **01:16:59.26** para você ficar mais tempo comigo na ocitocina.
+- **01:17:04.02** Para você ficar mais tempo comigo pela ocitocina
+- **01:17:06.98** e não pela dopamina.
+- **01:17:08.48** O que é ocitocina?
+- **01:17:09.78** É o hormônio liberado no amor.
+- **01:17:14.14** Ocitocina é o hormônio liberado no amor.
+- **01:17:17.68** Quando você ama uma pessoa, quando você tem compromisso com uma pessoa,
+- **01:17:22.18** e quando uma pessoa está em uma igreja, ela gera isso.
+- **01:17:26.28** Quando uma pessoa está comprando um iPhone, ela gera isso.
+- **01:17:30.48** Ou se torcina no cérebro.
+- **01:17:32.38** É uma relação quase de amizade, é uma relação quase de irmandade.
+- **01:17:36.78** Então, é sobre um especialista, sobre um professor,
+- **01:17:39.38** é sobre um líder de movimento que consegue gerar um sentimento de amor.
+- **01:17:47.68** Amor. Percebe?
+- **01:17:53.68** Essa é a parada.
+- **01:17:57.68** Então, a coisa não é...
+- **01:18:00.68** A coisa não é você gerar desejo pelo método ou pela solução,
+- **01:18:07.68** mas gerar desejo por pertenciar a esse sonho compartilhado,
+- **01:18:11.68** que tem a ver com a sua causa,
+- **01:18:12.68** que tem a ver com motivo emocional das pessoas comprando em de você.
+- **01:18:19.68** Todo dia eu faço a minha vida de área.
+- **01:18:22.68** Qual o meu objetivo com a live de área? Gerar mais pertencimento.
+- **01:18:26.68** Aí sabe qual que é o problema de você só se preocupar com a sua imagem?
+- **01:18:30.68** Porque tem um ano de gente que fala assim, para atrair os clientes certos
+- **01:18:33.68** você precisa ter uma imagem de alto valor.
+- **01:18:36.68** Para atrair os clientes certos você precisa ter uma imagem de alto valor.
+- **01:18:41.68** valor. Só que a imagem é a primeira percepção, a imagem pode gerar dopamina. Só que depois
+- **01:18:47.92** que a pessoa entra e depois que a pessoa te conhece, depois que a pessoa entra, depois
+- **01:18:51.40** que a pessoa te conhece, se você não for capaz de manter essa pessoa pertencente
+- **01:18:58.36** a sua tribo, de nada adiantou. Você vai cair na friendzone com ela. Você vai ser
+- **01:19:03.04** aquele amigo que ensina, ensina, ensina, entrega, entrega, entrega conteúdo e não
+- **01:19:06.62** gera esse vinculo emocional.
+- **01:19:08.62** Ó, a Carol, Carol, nossa mentorada.
+- **01:19:11.62** Eu vendo de mentoria de 50 mil gravando reels de pijama,
+- **01:19:14.62** porque eu tenho movimento.
+- **01:19:16.62** Ué, mas cadê o terno e a taça de água, Carol?
+- **01:19:19.62** Como é que você vende mentoria de 50 mil
+- **01:19:22.62** sem terno e taça de água, sem blazer vermelho?
+- **01:19:24.62** Eu não sei como é que você consegue fazer isso,
+- **01:19:26.62** eu nunca vi. É claro que funciona.
+- **01:19:30.62** Eu explico movimento.
+- **01:19:34.62** Só que pra gerar movimento eu preciso dividir a minha linha editorial de conteúdo em três
+- **01:19:38.98** fases, em quatro fases na verdade, só que são três de conteúdo e uma de venda.
+- **01:19:43.60** Dá uma olhada aqui.
+- **01:19:44.60** Joga aí do lado, por favor.
+- **01:19:46.60** Vocês estão conseguindo ler?
+- **01:19:47.60** Isso aqui é o ponto alto, galera.
+- **01:19:52.16** Essa é a estrutura de conteúdo que você tem que usar.
+- **01:19:54.56** Esse é o funil de conversão.
+- **01:19:55.72** Então para de falar merda no chat aí, presta atenção aqui.
+- **01:19:58.76** Não sejam crianças.
+- **01:20:00.00** Olha só.
+- **01:20:02.00** Primeiro eu preciso atrair a atenção das pessoas.
+- **01:20:06.00** Depois eu preciso conscientizar as pessoas.
+- **01:20:10.00** Depois eu preciso aquecer as pessoas.
+- **01:20:14.00** Para depois converter.
+- **01:20:17.00** E provavelmente você que está aqui ao vivo comigo, erre em um desses momentos.
+- **01:20:25.00** Em um desses, uma dessas quatro fases.
+- **01:20:27.00** e normalmente não é da conversão, tá?
+- **01:20:29.00** Normalmente vocês não estão errando na conversão, porque se você faz todo o resto certo, a conversão fica fácil.
+- **01:20:36.00** Se você faz todo o resto certo, a conversão fica fácil.
+- **01:20:40.00** Então, vamos lá, existem três linhas de conteúdo.
+- **01:20:43.00** A linha de atração, a linha de consciência e a linha de aquecimento.
+- **01:20:47.00** O que que é a linha de atração?
+- **01:20:50.00** O que que é a linha de atração? É quando eu ganho audiência.
+- **01:20:53.00** Então escreve assim, atração, ganhar audiência, atração, trazer mais desconhecidos.
+- **01:20:59.36** O conteúdo que vai fazer você ganhar audiência não é o conteúdo que vai fazer você aquecer
+- **01:21:05.60** e gerar comunidade e nem é o conteúdo que vai fazer você vender.
+- **01:21:10.72** São três tipos de, são três tipos de conteúdo.
+- **01:21:14.96** É a mesma coisa para marcas, negócios físicos, é a mesma coisa para experts aqui do digital.
+- **01:21:19.56** Eu estou falando para quem quer escalar o próprio negócio.
+- **01:21:21.80** Ok?
+- **01:21:22.80** Então olha só.
+- **01:21:27.84** Atração é ganhar audiência.
+- **01:21:30.16** Escreve assim, atração é conteúdo para fora.
+- **01:21:33.12** Atração é igual a conteúdo para fora.
+- **01:21:36.28** O que é conteúdo para fora?
+- **01:21:38.00** Conteudo para fora é aquele feito para pessoas que ainda não me conhecem.
+- **01:21:40.72** Atração é conteúdo para fora, feito para pessoas que ainda não me conhecem.
+- **01:21:49.32** O que é consciência? Consciência é conteúdo para dentro.
+- **01:21:55.32** Feito para pessoas que já me conhecem, onde eu vou gerar pertencimento, quebrar crenças erradas e colocar crenças certas no lugar.
+- **01:22:04.32** Então, Davi, qual é a diferença de ensinar para doutrinar?
+- **01:22:08.32** Existe uma diferença muito prática entre ensinar e doutrinar.
+- **01:22:11.32** ensinar é você entregar o como do trinar é tirar crenças erradas sobre o porquê e
+- **01:22:19.72** colocar crenças certas no lugar.
+- **01:22:21.92** Um exemplo daquela mulher que está gorda lá e quer emagrecer.
+- **01:22:25.64** Tá?
+- **01:22:26.64** Ensinar seria, olha só, a dieta que você precisa para emagrecer.
+- **01:22:30.76** Só que se eu entregar gratuitamente uma dieta para ele emagrecer, ela não vai conseguir
+- **01:22:35.08** emagrecer.
+- **01:22:36.32** Eu estou deixando de ajudar a minha audiência.
+- **01:22:38.24** Eu estou deixando de ajudar essa mulher da forma correta, porque eu estou entregando para ela uma dieta de como emagrecer.
+- **01:22:44.38** Dá para ver se não faz sentido, faz todo sentido.
+- **01:22:46.38** Ela não sente que ela é capaz?
+- **01:22:48.88** Ela não sente que ela é capaz.
+- **01:22:50.38** Ela não sente que ela pode.
+- **01:22:51.88** Então eu posso entregar a dieta que eu quiser, ela não vai conseguir emagrecer.
+- **01:22:56.68** Ela não vai conseguir emagrecer.
+- **01:23:00.18** Porque eu estou entregando como emagrecer.
+- **01:23:02.18** Mas eu não falei por que emagrecer.
+- **01:23:04.18** Atração e consciência são conteúdos pautados no porquê.
+- **01:23:09.68** Aquecimento fala do oquê e a conversão vende o como.
+- **01:23:14.98** Então gratuitamente eu nunca ensino o como.
+- **01:23:18.58** Davi, você vai ensinar o como hoje? Não.
+- **01:23:20.88** Eu vou te vender o como no final.
+- **01:23:22.88** Você vai me agradecer por ter feito um negócio muito louco que eu vou fazer aqui.
+- **01:23:26.98** O pitch que eu vou fazer para vocês vai ser doido.
+- **01:23:29.08** Quem já está querendo comprar?
+- **01:23:31.88** Eu vou terminar de entregar metade do conteúdo, até agora foi metade do conteúdo.
+- **01:23:35.40** Eu vou terminar de entregar metade do conteúdo e no final vou fazer um pitch, que vocês vão rir e me agradecer.
+- **01:23:41.14** E aí depois eu entrego a outra metade. Pode ser o que vocês acham?
+- **01:23:44.30** Pode ser assim, escreve assim, combinado.
+- **01:23:46.92** Então eu vou terminar de explicar a linha editorial de conteúdo.
+- **01:23:52.70** E aí eu vou fazer o pitch.
+- **01:23:55.72** Aí depois do pitch,
+- **01:23:57.20** Eu vou fazer mais meia live, porque tá só na metade da live, são 9 e meia, eu devo
+- **01:24:02.76** ir até umas 11 horas da noite.
+- **01:24:04.80** Quero a vida é possível, fica aí se você quiser, eu vou entregar de graça aqui a
+- **01:24:07.76** porra toda.
+- **01:24:08.76** Isso aqui já tá melhor que muito curso de 5 mil reais, só que já tá melhor que muita
+- **01:24:13.56** mentoria.
+- **01:24:14.56** Eu quero de fato entregar a minha melhor entrega organizada dos últimos 3 anos aqui
+- **01:24:19.64** pra você.
+- **01:24:20.64** Então atenção, olha só, volta aqui pra ser prático com vocês.
+- **01:24:24.88** Atração é conteúdo para ganhar audiência.
+- **01:24:30.20** Consciência é conteúdo para criar comunidade.
+- **01:24:34.24** Aquecimento é conteúdo para gerar desejo.
+- **01:24:37.88** E a conversão é só fazer a oferta.
+- **01:24:40.04** Se eu não consigo vender, se eu faço força para vender,
+- **01:24:44.44** ou se eu atraio pessoas erradas, é por causa de um motivo simples.
+- **01:24:48.40** Se eu atraio gente errado, o problema está na atração.
+- **01:24:51.76** Então, Davi, eu só atraio pessoas desqualificadas.
+- **01:24:54.88** Eu só atraio pessoas disqualificadas, seu problema está na atração.
+- **01:25:01.08** Agora eu vou te falar os seis formatos de conteúdo da atração.
+- **01:25:07.32** Os seis formatos de conteúdo da atração.
+- **01:25:12.88** Escreve assim, polêmica, crença forte, afirmação contra a intuitiva, recompensa rápida,
+- **01:25:24.80** curiosidade ou identificação ideológica, polêmica, crença forte, afirmação contra
+- **01:25:36.12** intuitiva, recompensa rápida ou identificação ideológica. Qual é o objetivo da atração?
+- **01:25:43.64** É você atrair as pessoas com base no que você acredita e não com base no seu produto.
+- **01:25:50.52** polêmica, crença forte, afirmação contraintuitiva, recompensa rápida curiosidade ou identificação.
+- **01:25:59.72** Para quê?
+- **01:26:01.32** Atrair as pessoas baseado no que você acredita.
+- **01:26:05.72** O cliente que é atraído pelo que eu acredito, ele é qualificado.
+- **01:26:10.80** Ele vai pagar mais caro e com mais facilidade.
+- **01:26:15.32** Ele vai ter muito mais chance de comprar de mim.
+- **01:26:18.12** Vou dar exemplo.
+- **01:26:19.12** porque é polêmica dizendo assim o nome LGBT é uma merda se eu fosse o diretor de marketing da
+- **01:26:26.80** comunidade LGBT eu não mudava essa porra desse nome porque LGBTQIA mais um dois três quatro cinco
+- **01:26:32.72** x bolinha quadrado é muito difícil de falar e se é complexo nos calos se é polêmica que
+- **01:26:39.04** que é crença forte é eu dizer eu jamais teria um sócio que traia mulher isso é crença forte
+- **01:26:45.40** A verdade, eu vou te falar o segredo da maior parte dos grandes players do digital.
+- **01:26:52.40** Afirmação contra a intuitiva, quanto mais conteúdo você produzir menos você vai vender.
+- **01:26:58.56** Identificação.
+- **01:26:59.56** Quem é que já fez muita força para vender alguma vez na vida?
+- **01:27:04.68** Quem é que não aceita viver um pessoal e quer vender baseado em quem é?
+- **01:27:11.04** E recompensa rápida.
+- **01:27:12.40** Nesse vídeo eu vou te mostrar como produzir conteúdo para atras pessoas certas nos próximos
+- **01:27:15.94** 30 segundos.
+- **01:27:16.94** Porra, Davi, o que você está falando?
+- **01:27:20.28** Estou falando como eu faço.
+- **01:27:21.44** Eu não preciso esconder para você que eu aplique isso aqui.
+- **01:27:23.80** Eu estou te falando exatamente o que eu faço, se eu tenho o resultado que eu tenho é porque
+- **01:27:26.56** eu aplique isso aqui.
+- **01:27:27.56** Entendeu?
+- **01:27:28.56** Então é polêmica, crença forte, afirmação contra a intuitiva, recompensa rápida, curiosidade,
+- **01:27:36.88** identificação ideológica.
+- **01:27:38.28** Confia em mim, quem entrar aqui a pouco vai receber exercício prático para escrever
+- **01:27:43.68** isso aqui tá?
+- **01:27:45.08** Tá bom?
+- **01:27:46.58** Quem comprar daqui a pouquinho vai receber um material prático com exercício para aplicar
+- **01:27:52.04** isso aqui.
+- **01:27:53.04** Eu tenho que ir a pouco que eu faço pitch, deixa eu terminar de entregar o conteúdo.
+- **01:27:55.68** Tá bom?
+- **01:27:56.68** E aí olha só, aí olha só.
+- **01:28:01.36** Normalmente o que eu vou fazer no Instagram?
+- **01:28:04.20** Vou fazer isso aqui ó.
+- **01:28:05.72** Dá um zoom aqui, por favor, mano, que agora eu vou soltar um gold.
+- **01:28:08.82** Está aqui minha fotinha de perfil.
+- **01:28:10.32** Eu vou fazer assim, ó.
+- **01:28:13.80** Tem três postes no Instagram, correto?
+- **01:28:16.36** Normalmente eu vou fazer assim, ó.
+- **01:28:18.32** Atração, consciência, aquecimento.
+- **01:28:25.32** E vou repetir.
+- **01:28:26.48** Atração, consciência, aquecimento.
+- **01:28:30.24** Atração, consciência, aquecimento.
+- **01:28:34.04** Atração, consciência, aquecimento.
+- **01:28:37.04** E eu vou seguir essa estrutura aqui, sempre.
+- **01:28:40.54** Se você olhar o meu feed do Instagram, ele é exatamente assim.
+- **01:28:44.54** Eu atraio as pessoas pelo que eu acredito.
+- **01:28:47.54** Eu capto pela crença.
+- **01:28:52.54** E aí, quando eu capto pela crença, eu atraio gente qualificada.
+- **01:28:56.04** Eu atraio uma maioria qualificada.
+- **01:28:58.04** Depois, eu gera o pertencimento.
+- **01:29:01.04** E eleva o nível de consciência.
+- **01:29:04.04** Alarga o horizonte de consciência das pessoas, para elas perceberem que precisam do meu
+- **01:29:11.04** como.
+- **01:29:12.04** As pessoas não compram o seu como, não porque o seu como, seu método, não come de duas
+- **01:29:17.60** uma.
+- **01:29:18.60** Ou elas não entenderam que precisam, ou elas não acham que são capazes.
+- **01:29:21.28** E o conteúdo de consciência, ele vai servir justamente para resolver isso aqui.
+- **01:29:26.16** E aí existe um terceiro, que é o aquecimento, que é para gerar o desejo.
+- **01:29:33.04** Beleza?
+- **01:29:34.04** Do caralho isso aqui, né?
+- **01:29:35.04** Isso aqui eu só entreguei em imersão dessa forma até hoje.
+- **01:29:45.12** Isso aqui é um dos slides de uma imersão que eu cobro R$ 20 mil.
+- **01:29:48.32** Então eu vou postar atração, consciência e aquecimento.
+- **01:29:51.68** Se eu posto uma vez por dia, um dia eu vou postar atração, no outro dia eu vou postar
+- **01:29:56.40** consciência, no outro dia aquecimento.
+- **01:30:00.00** No meu caso, eu posto três vezes por dia.
+- **01:30:04.00** Eu posto um de atração, um de consciência, um de aquecimento.
+- **01:30:08.00** Vamos lá, eu falei de atração, então recapitulando.
+- **01:30:10.00** A atração é sobre construir audiência.
+- **01:30:14.00** O objetivo da atração não é vender.
+- **01:30:17.00** O objetivo da atração é ir pessoas qualificadas pela crença.
+- **01:30:22.00** Que qualificado não é quem tem dinheiro para comprar o meu produto.
+- **01:30:27.00** Qualificado não é quem tem dinheiro para comprar o meu produto.
+- **01:30:32.90** Qualificado é quem é acrito.
+- **01:30:34.60** Teu cliente tem dinheiro.
+- **01:30:36.00** O mesmo cara que vira para você e fala, não vou comprar porque eu não tenho dinheiro,
+- **01:30:40.52** paga uma geladeira parcelada de 50 mil reais.
+- **01:30:44.36** Foda-se, uma moto, um carro.
+- **01:30:46.80** Um carro popular custa 80 mil.
+- **01:30:48.56** É óbvio que as pessoas têm dinheiro, porra.
+- **01:30:51.28** É óbvio que as pessoas têm dinheiro.
+- **01:30:53.20** Não existe, não tem o dinheiro.
+- **01:30:54.56** existe, não é prioridade.
+- **01:30:57.68** Quando a pessoa fala, não tem o dinheiro, ela está falando que aquilo não é o quê?
+- **01:31:00.92** Prioridade para ela.
+- **01:31:02.74** Mas não é prioridade porque eu não fiz ser.
+- **01:31:05.14** E onde eu faço ser prioridade na consciência?
+- **01:31:11.54** Onde eu faço?
+- **01:31:13.28** Onde eu crio prioridade? Na consciência.
+- **01:31:16.86** Na atração, eu atraio as pessoas certas.
+- **01:31:20.04** Na consciência, eu faço aquilo ser prioridade.
+- **01:31:23.96** Então, vamos lá, recapitulando. Atração polêmica, crença forte, afirmação contraintuitiva,
+- **01:31:31.16** recompensa rápida, curiosidade ou identificação ideológica. São os seis pontos da atração.
+- **01:31:39.36** Davi, Reels, Carrossel, Stories, não importa o formato.
+- **01:31:43.76** Formato, você testa o que está entregando mais para você.
+- **01:31:46.76** Eu, por exemplo, faço atração em Reels e faço atração em Carrossel.
+- **01:31:50.16** E os meus carroçéis de atração, inclusive, tendem a trazer mais gente do que rills.
+- **01:31:54.36** No meu caso, para você pode ser de novo, pode ser diferente.
+- **01:31:57.36** Então é polêmica, crença forte, afirmação contra a intuitiva,
+- **01:32:01.60** recompensa rápida e curiosidade.
+- **01:32:04.16** Beleza? Isso é atração.
+- **01:32:07.26** Agora vamos à consciência.
+- **01:32:09.76** Consciência.
+- **01:32:12.16** O que é consciência?
+- **01:32:14.36** Consciência é...
+- **01:32:17.06** quebra de paradigma.
+- **01:32:19.36** Vou explicar cada um, tá?
+- **01:32:21.36** Quebra de paradigma, que é sobre tirar crenças erradas e colocar crenças certas.
+- **01:32:26.26** Você pensa que x mais na verdade y.
+- **01:32:29.08** Você pensa que p... de tal coisa, mas na verdade tal coisa.
+- **01:32:32.56** Você acha que o seu problema é tal, mas na verdade é tal.
+- **01:32:35.96** Isso é quebra de paradigma.
+- **01:32:38.36** Aí bota assim, estudo de caso.
+- **01:32:40.76** Então é quebra de paradigma, estudo de caso, teórico-técnico.
+- **01:32:49.26** Prático técnico, beleza?
+- **01:32:56.06** Então, quebra de paradigma, teórico técnico,
+- **01:32:59.40** prático técnico, estudo de caso,
+- **01:33:03.12** e aí tem um conteúdo que é violento, tá?
+- **01:33:05.54** Violento de consciência,
+- **01:33:08.86** que ele é o conteúdo de necessidade de solução,
+- **01:33:13.26** que fala sobre a necessidade da solução.
+- **01:33:15.84** Então, é teórico técnico, teórico prático,
+- **01:33:17.70** necessidade de solução, quebra de paradigma e estudo de caso. São cinco.
+- **01:33:21.70** Davi, eu queria um dox, eu vou fazer um pit daqui a pouco, você vai ter o dox.
+- **01:33:28.70** Davi, eu queria o exercício daqui a pouco, eu te vendo como, segura aí.
+- **01:33:32.70** Não preciso fingir que eu não vou vender pra vocês, vocês não são idiotas, cara,
+- **01:33:37.70** eu tô aqui pra ajudar vocês. Então, olha só, isso é consciência. Aqui eu
+- **01:33:42.70** que eu gero desejo e pertencimento.
+- **01:33:48.20** E no terceiro, Davi,
+- **01:33:51.00** aquecimento, fala assim, sequência de vendas.
+- **01:33:54.70** Aquecimento é sobre sequência de vendas.
+- **01:34:02.20** Aquecimento é sobre
+- **01:34:05.20** anúncio orgânico.
+- **01:34:08.70** Aquecimento é sobre autoridade,
+- **01:34:11.20** depoimento e bastidores.
+- **01:34:14.20** Sequência de vendas, anúncio orgânico, autoridade, depoimento e bastidores.
+- **01:34:21.20** Existe uma forma específica de fazer cada um.
+- **01:34:23.20** Óbvio que para isso você vai comprar de mim.
+- **01:34:26.20** Mas, existe, ok?
+- **01:34:29.20** Então é atração, consciência e aquecimento.
+- **01:34:32.20** Se eu atraio as pessoas erradas, o problema está na atração.
+- **01:34:36.20** Se eu não consigo criar comunidade, engajar as pessoas, gerar educacional de problema,
+- **01:34:45.76** gerar educacional de solução, o problema está na consciência.
+- **01:34:51.12** Se eu não consigo gerar desejo, o problema está no aquecimento.
+- **01:34:55.98** Davi, mas eu estou começando do zero.
+- **01:34:58.60** Davi, mas eu estou no começo.
+- **01:35:00.00** Vocês têm um vídeo do Catânia aí ou não?
+- **01:35:03.24** Vocês têm um vídeo dele aí?
+- **01:35:05.24** Vou pegar o vídeo aí que eu vou mostrar um sujeito para vocês daqui a pouco, que começou
+- **01:35:09.78** do zero comigo e fez 350 mil e um dia.
+- **01:35:14.48** A pouco o time passa o vídeo dele aí.
+- **01:35:17.12** Mas olha só, Davi, como eu vou fazer isso aqui na prática com você?
+- **01:35:22.14** Como eu vou atrair as pessoas certas e construir audiência?
+- **01:35:26.52** Como eu vou gerar comunidade em nível de consciência?
+- **01:35:31.28** como eu vou criar desejo e vou vender?
+- **01:35:36.08** Eu decidi criar algo que eu nunca fiz na minha vida, uma imersão de três dias online,
+- **01:35:42.44** e vai ser a primeira imersão de três dias online que eu fiz.
+- **01:35:46.16** Hoje quem me conhece sabe, sabe que eu, sabe que eu, sou um cara que critica,
+- **01:36:01.00** O normal mostra algo que o mercado conhece pouco, que é criação de movimento.
+- **01:36:08.78** Entrega algo que explode qualquer negócio e eu faço uma imersão dentro do meu programa
+- **01:36:18.36** de mentoria que custa 20 mil reais.
+- **01:36:22.36** Eu faço uma imersão dentro do meu programa de mentoria que custa 20 mil reais, que é
+- **01:36:26.44** uma imersão presencial de três dias.
+- **01:36:29.16** Só que eu criei um outro tipo de imersão de três dias.
+- **01:36:32.92** E vai ser a primeira imersão de três dias online que eu vou fazer.
+- **01:36:37.24** Vai chamar o ato final.
+- **01:36:38.44** Joga os slides, por favor, na tela para o pessoal conseguir ler.
+- **01:36:41.76** Pode jogar grande.
+- **01:36:42.76** O que é o ato final?
+- **01:36:44.16** O ato final é um mapa prático para vocês posicionar como líder de movimento, construir
+- **01:36:49.20** audiência e faturar 100 mil por mês.
+- **01:36:52.48** Para quem é Davi, para quem ainda não fatura 100 mil por mês.
+- **01:36:56.48** que eu dividi essa imersão em um programa de três atos. Três atos. O que são esses
+- **01:37:03.12** três atos? São exatamente essas três fases que eu mostrei para vocês. Então lembra que
+- **01:37:08.16** tem aqui a fase de atração, consciência, aquecimento e conversão? Essas são as fases
+- **01:37:15.04** de um movimento. Eu preciso atrair as pessoas certas, criar uma comunidade forte, aquecer
+- **01:37:20.40** engajar emocionalmente aquelas pessoas e depois eu preciso convertê-las. Beleza? Então,
+- **01:37:31.92** olha só, o que que é o ato final? O ato final é uma imersão de três dias, que diferente
+- **01:37:41.36** da minha imersão presencial que custa 20 mil reais, vocês vão rir do preço. E é parrido
+- **01:37:45.48** o preço mesmo. O objetivo é que todo mundo aqui entre. No primeiro dia 19 do 7 eu vou te
+- **01:37:52.12** mostrar como construir um movimento que atrai os clientes certos. Então no primeiro dia eu
+- **01:37:55.88** vou dominar junto com você a atração. Pode jogar grande na tela por favor? Pro pessoal
+- **01:38:01.28** conseguir ler. No primeiro dia vocês vão dominar a atração. Atração. No segundo dia vocês
+- **01:38:12.48** vão construir uma comunidade fiel e gerar pertencimento.
+- **01:38:16.00** E no terceiro dia, vocês vão vender sem implorar o da desconto.
+- **01:38:19.12** E eu vou entregar exatamente a prática de como fazer isso.
+- **01:38:23.52** Davi, você falou que você ia entregar o quê e vender o como, exatamente.
+- **01:38:26.64** Nessa live aqui, eu te entreguei o quê?
+- **01:38:28.88** O Aguiar dormiu na aula.
+- **01:38:30.36** É, dormiu na aula, galera, não presta atenção.
+- **01:38:32.36** Escreve assim, dormiu na aula.
+- **01:38:34.40** Escreve aí, dormiu na aula.
+- **01:38:35.80** Então, como é que vai funcionar?
+- **01:38:37.00** Como é que vai funcionar?
+- **01:38:38.50** Olha só.
+- **01:38:40.30** Atum, dia 19 do set, eu vou te mostrar como construir conteúdo e posicionamento de líder
+- **01:38:44.88** de movimento para atrair as pessoas certas sem precisar fingir uma coisa que você não
+- **01:38:50.58** é.
+- **01:38:51.58** Sem precisar fingir uma coisa que você não é.
+- **01:38:57.42** Sem precisar ser um personagem.
+- **01:38:58.94** Sendo 100% você, você vai atrair pessoas qualificadas e se posicionando como líder
+- **01:39:03.10** de movimento.
+- **01:39:04.10** Beleza?
+- **01:39:05.10** Beleza?
+- **01:39:07.10** Isso vai ser o primeiro dia, vai ser o que eu vou te ensinar numa aula do tamanho dessa no primeiro dia.
+- **01:39:11.10** No segundo dia, eu vou te mostrar os sete pilares para construir uma comunidade fiel.
+- **01:39:18.10** Grande ideal, líder inimigo, comunidade, história de criação, jornada do líder, argumentos da causa,
+- **01:39:24.10** rituales, símbolos, culto, crenças, descrentes, as ferramentas para construir uma comunidade engajada.
+- **01:39:31.10** engajada, a gente vai falar de cada uma delas ao vivo, no dia 20. E no dia 21 nós vamos
+- **01:39:42.86** falar sobre conversão, sobre pitch de vendas. Como fazer um pitch de vendas de alta conversão?
+- **01:39:52.46** Um piste de vendas que converte as pessoas fortemente.
+- **01:39:56.98** Então, olha só, volta aqui pra mim.
+- **01:40:00.00** Volta aqui pra mim, por favor, joga aqui na câmera.
+- **01:40:03.80** Dá uma olhada aqui no que eu vou te falar.
+- **01:40:06.20** Dá uma olhada aqui no que eu vou te falar.
+- **01:40:09.00** Eu tô falando com você
+- **01:40:11.52** que vende ou quer vender o seu curso de mentoria aqui no digital.
+- **01:40:15.40** Eu tô falando com você que já comprou vários cursos e mentoriás.
+- **01:40:18.92** Eu tô falando com você que já gastou grana
+- **01:40:21.68** de verdade, mas percebeu que a maior parte dos produtos desse mercado são água de chuchu.
+- **01:40:27.64** E eu quero te falar que esses gurus,
+- **01:40:31.04** eles não podem te entregar, não é culpa deles nem sua.
+- **01:40:34.44** Eles não podem te entregar a melhor coisa do mundo,
+- **01:40:36.64** porque senão você para de comprar deles.
+- **01:40:39.64** Então o ato final, ele vai ser o seu último ato.
+- **01:40:43.84** Ele vai ser o seu último ato, vai ser o último,
+- **01:40:46.34** último curso de marketing digital,
+- **01:40:48.34** que você vai precisar comprar para faturar 100 mil por mês,
+- **01:40:50.94** se você aplicar o que eu vou te falar.
+- **01:40:54.34** Então vai ser o teu último ato,
+- **01:40:55.64** só a última vez você vai precisar de fato se preocupar com isso aqui.
+- **01:40:58.72** Se você não tem um produto funciona para você também.
+- **01:41:02.24** Eu vou te mostrar como criar.
+- **01:41:05.48** É simples para caramba criar produto, tá?
+- **01:41:08.76** Então olha só.
+- **01:41:10.88** Olha só.
+- **01:41:13.72** Eu sei que você foi engarnado a vida toda, que te falaram um monte de besteira e que
+- **01:41:16.64** você fica confuso pensando quem que eu escuto, só que você vai me escutar.
+- **01:41:20.00** Você vai me escutar.
+- **01:41:22.44** Porque essa porra é comprovada por milhares de pessoas.
+- **01:41:26.20** Porque isso aqui não funcionou só comigo,
+- **01:41:27.88** funcionou com várias outras pessoas.
+- **01:41:30.44** São mais de 65 milhões de reais
+- **01:41:32.54** de gerados nos últimos três dias, três anos.
+- **01:41:36.64** E eu vou te entregar isso em três dias.
+- **01:41:40.14** 21, 22 e 23.
+- **01:41:41.84** Dia 21, você vai dominar a fase de atração
+- **01:41:44.24** e construir a audiência.
+- **01:41:46.24** Dia 22, quer dizer, dia 19, dia 20,
+- **01:41:49.94** você vai construir uma comunidade engajada.
+- **01:41:52.44** em pertencimento. E dia 21 você vai vender sem precisar fazer esforço. Davi, eu ganho
+- **01:42:01.44** algum bônus, você ganha dois bônus só, não vai ter uma porrada de bônus não. Vai falar
+- **01:42:05.76** de linha editorial, vou, daqui a pouco eu tiro dúvidas de vocês, eu quero continuar
+- **01:42:08.92** a aula, tá? Então eu vou fazer o pit rapidamente quem quiser que compre a compra. Olha só,
+- **01:42:14.92** joga aí, você vai ganhar dois bônus se você comprar hoje e tem um que é só para os 100
+- **01:42:19.76** Primeiro bônus, se você comprar, todo mundo que comprar vai receber um mapa completo de
+- **01:42:25.22** implementação.
+- **01:42:26.72** Todas as coisas vão ter exercício.
+- **01:42:30.88** Cada uma das coisas que eu vou te entregar nesses três dias terá exercício, terá exercício
+- **01:42:38.80** para você fazer.
+- **01:42:39.80** E você vai receber todos os exercícios para ir fazendo os exercícios junto comigo durante
+- **01:42:45.08** os três dias.
+- **01:42:46.08** É uma imersão 100% prática.
+- **01:42:47.08** E para os 100 primeiros que comprarem, vocês vão receber isso aqui.
+- **01:42:54.74** Jogue aqui na câmera.
+- **01:42:55.74** Jogue aqui na câmera.
+- **01:42:58.66** Os 100 primeiros que comprarem vão receber o meu livro, Marketing Ideológico, que vai
+- **01:43:02.86** para todas as bancas do Brasil, dia 10 de agosto, só que você vai receber a edição
+- **01:43:07.94** de pré-venda autografado na sua casa.
+- **01:43:11.38** Mas é para os 100 primeiros que comprarem apenas.
+- **01:43:13.26** pessoalmente vou escrever e autografar o seu livro.
+- **01:43:18.22** Então resumindo, três dias de imersão.
+- **01:43:21.86** Primeiro dia, construir a audiência qualificada na prática, sem teoria, com exercício.
+- **01:43:26.06** Segundo dia, criar comunidade de forte na prática, com exercício.
+- **01:43:30.60** Terceiro dia, fazer pite de venda de alta conversão.
+- **01:43:33.56** Davi, quanto vai custar essa porra, R$ 97?
+- **01:43:37.16** Joga aí por favor na tela, joga o que a gente colocou no Zoom, compra essa porra aí para
+- **01:43:42.42** a gente poder continuar a aula. Vou dar dois minutos para vocês comprarem.
+- **01:43:47.30** 100 primeiros ganham o livro, tá?
+- **01:43:52.90** 100 primeiros ganham o livro. 97 reais.
+- **01:43:54.80** Davi, por que 97 reais? Porque eu vou te vender outra coisa lá dentro.
+- **01:43:58.58** Quê?
+- **01:43:59.62** Não é possível, porra! Não é possível, Davi!
+- **01:44:01.72** Se é sincerão, é exatamente.
+- **01:44:03.58** Lá dentro eu te vou te vender outra coisa para você faturar 100 mil nas próximas dez semanas.
+- **01:44:08.02** Mas compra aí, compra aí, compra aí.
+- **01:44:10.06** Diz que o link está dando erro aí, ó.
+- **01:44:12.42** E arrutar no QR Code.
+- **01:44:14.42** Foda-se, manda o link aí nos comentários.
+- **01:44:17.42** Vê se o QR Code está funcionando, de qualquer forma o link está nos comentários.
+- **01:44:22.42** Clica aí e compra, 97 reais.
+- **01:44:27.42** Está funcionando o QR Code? Sim, galera. 97 reais.
+- **01:44:30.42** Você vai vender o que lá dentro? Minha comunidade.
+- **01:44:35.42** Minha comunidade.
+- **01:44:38.42** Que aí é um ano de mentoria comigo.
+- **01:44:42.42** É um ano de mentoria comigo.
+- **01:44:45.42** 100 mil por mês em 10 semanas, aí é doideira.
+- **01:44:50.42** Beleza?
+- **01:44:52.42** Mas então clica aí, compra, fixe o link aí nos comentários e a gente continua a aula.
+- **01:44:56.42** Eu vou pedir, se o QR Code está funcionando, fique sendo na tela aqui,
+- **01:45:00.42** que eu posso sair do slide e continuar a aula.
+- **01:45:03.42** Tá bom?
+- **01:45:05.42** Tá abrindo sim, galera.
+- **01:45:07.42** Tá abrindo sim.
+- **01:45:09.42** Tá abrindo sim.
+- **01:45:10.42** Comunidade é o próximo pitch, é o pitch que eu vou fazer dia 21.
+- **01:45:15.42** Sua ferta especial para a comunidade, você tem que comprar esse aqui.
+- **01:45:20.42** Foi um dos 100 primeiros, talvez, a gente vai ver os 100 primeiros depois.
+- **01:45:23.42** Mas os 100 primeiros recebem meu livro autografado em casa, físico, tá?
+- **01:45:27.42** Físico, tá?
+- **01:45:29.42** Vai ficar gravado, diferente dessa live aqui, vai ficar gravado.
+- **01:45:33.42** Diferente dessa live aqui, vai ficar gravado.
+- **01:45:36.42** Vai ser divulgado a lista de 100 primeiros, você vai receber uma mensagem se você for um dos 100 primeiros.
+- **01:45:41.12** Meu time vai te chamar do privado.
+- **01:45:43.02** Manda aí, fixe o link no chat, por favor, de 97 reais, pra galera comprar.
+- **01:45:47.62** Tá bom? Então é!
+- **01:45:50.02** Olha, o pessoal tá pedindo o link aí, se despa, fica espamando essa porra aí!
+- **01:45:54.52** Vê se o que a Arcô está funcionando, sei lá, dá um jeito do pessoal comprar. Fechou?
+- **01:46:00.32** Comprei, porra! Isso aí, salva de palmas! Tamos junto!
+- **01:46:03.62** Estamos junto!
+- **01:46:05.62** Estamos junto!
+- **01:46:07.62** Quem já comprou, escreve todo dentro!
+- **01:46:09.62** Quem já comprou, escreve todo dentro!
+- **01:46:11.62** Davi, o que você vai ensinar lá dentro?
+- **01:46:13.62** Na prática, o que eu estou falando hoje!
+- **01:46:15.62** A prática, o passo a passo do que eu estou falando hoje!
+- **01:46:19.62** Isabela, Araújo,
+- **01:46:23.62** Carina,
+- **01:46:25.62** uma galera dentro, é isso aí!
+- **01:46:27.62** Iva,
+- **01:46:29.62** Gabi,
+- **01:46:31.62** Então, deixa o QR Code aí na tela e eu vou continuar dando aula, tá bom?
+- **01:46:38.62** Davi, o que eu vou receber?
+- **01:46:42.86** Três dias de imersão no Zoom, eu nunca fiz imersão online no Zoom, é a primeira vez
+- **01:46:46.46** que eu faço uma imersão de três dias online, até hoje eu só fiz imersão no Zoom presencial
+- **01:46:51.26** e essa imersão custa 18 mil reais por pessoa, tá?
+- **01:46:55.42** Então vai ser um negócio automatico e democrático que eu estou fazendo, justamente para vocês
+- **01:46:58.50** poderem todo mundo ter resultado de uma vez só, porque a minha escada de valor, a minha
+- **01:47:02.02** estere de produto, ela só funciona se você estiverem resultado.
+- **01:47:05.58** Então eu decidi acelerar o resultado de vocês.
+- **01:47:07.98** Tá bom?
+- **01:47:08.98** E aí você vai receber um mapa de implementação com exercícios, a porrada de página de exercício
+- **01:47:17.26** prático para você fazer junto comigo e os 100 primeiros, meu livro autografado na sua
+- **01:47:22.66** casa.
+- **01:47:23.66** 3 coisas.
+- **01:47:25.66** Meu livro autografado para os 100 primeiros que com certeza já foram embora.
+- **01:47:30.66** Quantas pessoas tem na live agora?
+- **01:47:32.66** Mil pessoas na live, então com certeza os 100 primeiros já foram para casa do caralho.
+- **01:47:36.66** Mas,
+- **01:47:38.66** mesmo assim, você pode receber não autografado, a gente vai disparar mil livros.
+- **01:47:43.66** 100 primeiros recebem autografado,
+- **01:47:45.66** mas talvez tenham uns 500 ainda mais que eu dê de presente,
+- **01:47:48.66** mil que eu dê de presente.
+- **01:47:50.66** O livro vai ser best seller, eu vou ter que comprar a porrada de gente, qualquer jeito, mas os 100 primeiros vão receber com dedicatória autografada.
+- **01:47:56.96** E aí, olha só, vamos lá, vamos lá.
+- **01:47:59.46** E além disso, né?
+- **01:48:01.86** Você vai receber estudo e passar 3 dias no Zoom comigo.
+- **01:48:05.56** Vamos continuar a aula, então?
+- **01:48:07.96** Vamos continuar a aula, então?
+- **01:48:09.36** Para de esparmar a QR Code com problema na live, o caralho!
+- **01:48:13.46** Clica aí no link, dá até o jeito para comprar, porra!
+- **01:48:16.36** O amor de Deus, o cara não consegue passar um cartão num check out e ele ainda fica
+- **01:48:21.94** enchendo o saco na live pelo amor de Deus.
+- **01:48:24.16** Ah, meu Deus do céu, compra aí, estamos juntos.
+- **01:48:28.56** Olha só.
+- **01:48:29.56** Até aqui, vocês entendem.
+- **01:48:32.44** Essa live aqui valeu R$5.000.
+- **01:48:35.48** 97 é irrisório, mas é porque?
+- **01:48:37.52** Eu vou vender outra coisa lá dentro.
+- **01:48:39.52** Óbvio.
+- **01:48:40.52** Só que antes de te vender eu vou te entregar por 97 reais uma mentoria de 30 mil.
+- **01:48:47.52** Agora vamos lá, vamos prestar atenção no negócio aqui.
+- **01:48:52.52** Eu tenho três fases.
+- **01:48:54.52** Atração.
+- **01:48:56.52** Consciência.
+- **01:49:00.52** Aquecimento.
+- **01:49:04.52** E depois do aquecimento, eu tenho uma fase de conversão.
+- **01:49:10.60** Então é atração, atração, consciência e aquecimento.
+- **01:49:23.52** Essas três fases são a fase pré-venda.
+- **01:49:26.12** Então, se eu quero vender qualquer coisa na internet, eu preciso atrair as pessoas
+- **01:49:33.68** certas, conscientes e vocês erram aqui, vocês ou atrás as pessoas erradas?
+- **01:49:42.48** E se você atrás as pessoas erradas é porque você está se posicionando como um professor
+- **01:49:46.96** ou como um vendedor, não como um líder.
+- **01:49:50.28** Nós falamos disso no começo da live de hoje, correto ou não?
+- **01:49:54.28** Correto ou não?
+- **01:49:55.28** No começo da live de hoje eu falei isso, correto ou não?
+- **01:50:00.00** Só qual é o terceiro tipo de posicionamento?
+- **01:50:02.60** Se posicionar como líder de movimento.
+- **01:50:04.84** Que é alguém que tem uma causa.
+- **01:50:06.72** É um líder que tem uma causa e ele tem uma causa que é apontada por uma comunidade.
+- **01:50:11.88** E essa comunidade segue essa causa.
+- **01:50:16.84** E o produto, ele é só um meio.
+- **01:50:19.18** Davi, eu preciso ter muitos seguidores para ser líder.
+- **01:50:21.96** Não!
+- **01:50:22.96** Existe uma teoria chamada teoria dos mil fiéis.
+- **01:50:26.48** O que é a teoria dos mil fiéis?
+- **01:50:28.96** O que vocês preferem? Eu quero que você responda aqui.
+- **01:50:31.96** Você prefere ter mil fãs fiéis
+- **01:50:37.76** ou você prefere ter 10 mil pessoas aleatórias no seu perfil no Instagram?
+- **01:50:41.46** Mil fãs fiéis ou 10 mil pessoas com completamente de mil fãs aleatórias?
+- **01:50:47.96** Eu prefiro mil fãs fiéis.
+- **01:50:49.96** Eu prefiro mil pessoas realmente conectadas com os meus valores.
+- **01:50:53.46** Eu prefiro mil pessoas realmente conectadas com os meus princípios.
+- **01:50:56.96** pessoas que eu vou gostar de atender.
+- **01:50:59.26** Porque o melhor cliente não é aquele que paga caro.
+- **01:51:01.56** O melhor cliente é aquele que paga caro,
+- **01:51:03.56** não enche o seco e eu posso virar amigo.
+- **01:51:06.16** Eu gosto de virar amigo dos meus clientes.
+- **01:51:07.76** Você que comprou, eu posso virar teu amigo, velho.
+- **01:51:10.36** É só você merecer, você subir no jogo,
+- **01:51:12.16** você andar junto.
+- **01:51:12.86** Mas, de fato, para mim faz muito sentido
+- **01:51:16.26** estar perto de pessoas que estão com os mesmos
+- **01:51:18.86** princípios e valores.
+- **01:51:19.86** E essa é a essência de uma comunidade.
+- **01:51:22.86** Essa é a essência de uma tribo.
+- **01:51:25.76** E uma tribo é o que eu vou formar para quem entrar no ato final.
+- **01:51:28.50** A gente vai literalmente nos três dias de ajudar a construir audiência,
+- **01:51:32.78** criar uma comunidade forte e fazer o pitch de venda de alta conversão.
+- **01:51:36.06** São as únicas coisas que você precisa para faturar 300 mil por mês.
+- **01:51:39.02** E talvez você fale assim, Davi, agora eu estou começando.
+- **01:51:42.22** Só que se você está começando, deixa eu te contar um negócio.
+- **01:51:45.26** Quando eu comecei, eu gravava com o Samsung V8.
+- **01:51:55.42** que eu paguei lá, tive um A7 lá, fraquinho, meus vídeos não passavam de 100 e 150 views
+- **01:52:06.22** e eu, cara, tive que continuar, tive que ter coragem.
+- **01:52:10.10** Só que o meu jogo no digital ele realmente virou quando eu entendi que eu não deveria
+- **01:52:19.10** me posicionar como um professor, mas como um líder de movimento, que é alguém que
+- **01:52:25.42** coloca o produto como meio.
+- **01:52:27.30** Então deixa eu colocar isso aqui bem perto de vocês.
+- **01:52:31.30** Comprei mas não recebi nenhum tipo de confirmação.
+- **01:52:33.74** Você vai receber o link do grupo, tá?
+- **01:52:35.38** Fique em paz.
+- **01:52:36.38** Todo mundo que comprou vai entrar num grupo.
+- **01:52:38.54** Dá uma olhada nisso aqui, galera.
+- **01:52:40.02** Dá uma olhada nisso aqui.
+- **01:52:42.62** Dá uma olhada nisso aqui.
+- **01:52:43.62** Olha só.
+- **01:52:44.62** Dá uma olhada nisso aqui.
+- **01:52:47.58** O movimento, ele é o fim.
+- **01:52:54.46** Como é que eu criei um movimento?
+- **01:52:55.96** Eu tenho que entender que a minha comunidade tem um sonho.
+- **01:53:00.86** Minha comunidade tem um sonho.
+- **01:53:02.76** Aqui a gente tem a comunidade.
+- **01:53:06.50** Movimento é uma comunidade que sai em direção a um sonhou.
+- **01:53:12.04** O movimento é uma tribo que sai em direção a um sonho.
+- **01:53:19.04** Davi, onde entra o meu produto nessa história toda?
+- **01:53:22.60** Você me falou muito de método, você me falou muito de causa, de movimento, de criar
+- **01:53:30.26** tribo, você entendeu o que é isso que você tem que fazer?
+- **01:53:33.00** Alguém aqui não entendeu que para explodir no digital você precisa criar um movimento.
+- **01:53:38.60** Eu falo assim, eu não entendi.
+- **01:53:40.22** E me falo exatamente o que você não entendeu.
+- **01:53:42.72** Porque é aqui que entra o teu produto.
+- **01:53:45.56** O teu método, o teu produto, ele é um meio para um fim.
+- **01:53:52.64** O problema que vocês não atrasem as pessoas certas e vocês não vendem é porque vocês
+- **01:53:57.00** estão colocando o método como fim.
+- **01:53:59.76** Então, você chega para a sua audiência e você diz assim, gente, eu tenho um método.
+- **01:54:04.04** Gente, deixa eu te apresentar o meu método.
+- **01:54:06.56** Você quer saber o método?
+- **01:54:07.96** Você quer saber o meu serviço, você quer saber o meu produto,
+- **01:54:10.96** só que o que você vende,
+- **01:54:14.66** que é o como,
+- **01:54:17.66** só vai vender de fato se a pessoa tiver um porque muito claro.
+- **01:54:23.66** É como se eu tivesse indo para São Paulo.
+- **01:54:26.66** Então imagina assim, eu estou saindo e eu estou indo para São Paulo.
+- **01:54:31.06** A primeira coisa que eu tenho que saber,
+- **01:54:33.06** não é como ir para São Paulo,
+- **01:54:35.56** se eu vou de avião,
+- **01:54:37.96** Se eu vou de carro, se eu vou à pé, tem maluco pra tudo.
+- **01:54:43.96** A primeira coisa que eu tenho que saber é porque ir pra São Paulo.
+- **01:54:51.96** Se eu tenho muito claro um motivo pelo qual eu vou pra São Paulo,
+- **01:54:56.96** então o que eu quero chegar em São Paulo?
+- **01:54:58.96** Por que eu vou pra São Paulo?
+- **01:55:00.96** Porque eu estou indo trabalhar.
+- **01:55:02.96** Eu estou indo trabalhar em São Paulo, eu tenho um motivo forte para ir para São Paulo.
+- **01:55:10.36** E aí os co...
+- **01:55:12.40** Olha, vai ficar gravado, gente.
+- **01:55:14.80** O ato final, se você comprar, vai ficar gravado, tá?
+- **01:55:18.36** A de hoje não vai ficar gravada.
+- **01:55:21.84** Mas o ato final, o ato final vai ficar gravado.
+- **01:55:28.40** O ato final vai ficar gravado.
+- **01:55:30.00** Não recebi nenhuma confirmação de compra.
+- **01:55:32.00** em paz, meu time vai disparar. No seu privado, inclusive, todo mundo que comprar vai receber
+- **01:55:39.48** no privado uma confirmação. E quem for dos 100 primeiros vai dizer assim, ó, você esteve
+- **01:55:45.96** entre os 100 primeiros. Por que que a gente não disparou a confirmação de compra? Porque
+- **01:55:51.72** a gente, porque a gente vai auditar quem foram os 100 primeiros pelo autografar 100 livros.
+- **01:56:01.84** entendeu? Por isso que vocês não receberam. Mas calma, depois da inerção, vai chegar
+- **01:56:10.88** o e-mail pra vocês, vai chegar tudo. É que provavelmente aconteceu. Na hora que eu abri
+- **01:56:15.76** o carrer, tinha um mil pessoas aqui na live. Teve alguém aí que não comprou, escreve,
+- **01:56:20.52** comprou. Eu não comprei. Uma porrada de gente comprou. E essa galera provavelmente travou
+- **01:56:34.12** o check out, então dá um tempo para as vendas serem processadas, mas fique em paz, se você
+- **01:56:38.68** comprou e a confirmação apareceu você comprou. Eu não comprei, por que você não comprou?
+- **01:56:47.20** Eu quero saber por que você não comprou.
+- **01:56:49.52** Falta de dinheiro, mentira, você tem 97 reais.
+- **01:56:53.68** Mentira.
+- **01:56:54.68** Você não comprou porque você não se sente capaz.
+- **01:56:56.96** É por isso que você não comprou.
+- **01:57:01.68** Não é prioridade agora, beleza?
+- **01:57:04.40** Fica em paz.
+- **01:57:05.40** Seu aluno, tamo junto.
+- **01:57:09.04** Não comprei porque você travou.
+- **01:57:10.88** Se travou, relaxa que você vai receber o link de novo.
+- **01:57:13.08** Fica em paz.
+- **01:57:15.08** Se você não comprou é por dois motivos.
+- **01:57:18.08** Ou você não se sente capaz ou não é prioridade para você.
+- **01:57:23.08** Se não é prioridade para você, está tudo bem.
+- **01:57:26.08** Fique em paz.
+- **01:57:28.08** Também não ia ser prioridade para mim te ajudar.
+- **01:57:30.08** Para quem comprava vai ser prioridade para mim te ajudar.
+- **01:57:33.08** Beleza?
+- **01:57:35.08** O que você vai receber?
+- **01:57:36.08** Vocês não prestem atenção em Pete não, né?
+- **01:57:38.08** Eu vou voltar.
+- **01:57:39.08** Lidia é um bicho muito engraçado.
+- **01:57:40.08** Eu expliquei cinco vezes o que vocês vão receber.
+- **01:57:42.08** Vocês vão receber.
+- **01:57:43.08** Deixa eu voltar lá.
+- **01:57:44.08** Deixa eu voltar aqui, galera.
+- **01:57:45.08** Ó, ó, ó.
+- **01:57:46.08** Volta no slide aí, rapidão.
+- **01:57:49.08** Volta no slide aí, ó.
+- **01:57:50.56** Volta no slide aí, ó.
+- **01:57:51.56** Rapidão.
+- **01:57:52.56** O que você vai receber?
+- **01:57:56.44** Três dias de imersão.
+- **01:57:57.44** Ato 1, ato 2 e ato 3.
+- **01:58:00.00** Dia 1, como construir audiência.
+- **01:58:03.80** Qualificada.
+- **01:58:04.80** Dia 2, como construir uma comunidade fiel.
+- **01:58:09.88** que é a fase de consciência.
+- **01:58:15.00** Dia 3, como vender sem implorar ou dar desconto.
+- **01:58:22.80** São 3 dias de imersão.
+- **01:58:26.28** E depois de bônus, mapa de implementação com exercícios práticos.
+- **01:58:32.20** E, por sempre, meus livros autografados.
+- **01:58:39.88** O bônus de implementação vocês vão receber, relax.
+- **01:58:47.52** Essas três coisas por 97 reais.
+- **01:58:49.64** Minha dúvida, você vai analisar nosso movimento ou passar a teoria geral?
+- **01:58:53.16** Analisar teu movimento eu não vou, minha mentoria individual custa 120 mil reais, mas eu vou
+- **01:58:57.20** te entregar a prática geral.
+- **01:58:58.60** E aí, no final, eu vou te vender outra coisa.
+- **01:59:02.44** Antes de eu continuar a aula, porque eu ia falar um bagulho pica agora, passa aí os
+- **01:59:06.32** depoimentos de alguns dos nossos alunos, para vocês entenderem aí um pouquinho do resultado
+- **01:59:12.56** que vocês podem ter com isso aqui.
+- **01:59:14.48** Tive um resultado muito bom para primeiro lançamento, a gente investiu R$9 mil de tráfego
+- **01:59:19.24** e faturou R$350 mil em um dia.
+- **01:59:21.52** Trocar.
+- **01:59:22.52** Nem teve os upsells ainda.
+- **01:59:23.52** Esse último lançamento, a gente investiu R$4 mil de tráfego e voltou em 10 minutos
+- **01:59:32.52** 300 mil reais e um pouco mais de 600 mil reais em 48 horas.
+- **01:59:40.44** Tenderam?
+- **01:59:41.76** 350 mil reais em um dia, 600 mil reais em um dia, alunos meus bichos, alunos meus.
+- **01:59:48.88** Tá bom?
+- **01:59:50.16** Aí assim, funcionar funciona, tudo depende de você.
+- **01:59:55.96** Funcionar funciona, tudo depende de você.
+- **01:59:58.72** Academia da Independência.
+- **02:00:00.00** Se eu ajudei o Catania a lançar a Academia da Independência.
+- **02:00:03.24** Minha ex-nada, minha mulher, já fez mais de 10 milhões junto, só com ela.
+- **02:00:09.04** Imagino você, tua mulher, você e teu marido sabendo o que a gente sabe.
+- **02:00:13.76** É a minha namorada, a gente, é minha mulher, mora comigo.
+- **02:00:17.68** O ato final vai ficar gravado, tá?
+- **02:00:19.92** Vai ficar gravado pra todo mundo que comprar dentro da nossa área de membros, beleza?
+- **02:00:23.40** Então você vai clicar no QR Code aqui e vai comprar, escreve assim, comprei.
+- **02:00:26.92** E o que é e comprou? Escreve assim, comprei.
+- **02:00:30.26** Dá vi e que ainda não tem capital para investir em tráfego.
+- **02:00:33.26** E se eu te falar, primeiro 100 mil reais, 100% no orgânico.
+- **02:00:36.76** Eu fiz os meus primeiros 100 mil reais na internet 100% no orgânico.
+- **02:00:40.92** 100% no orgânico.
+- **02:00:43.92** 100% no orgânico.
+- **02:00:45.92** O dinheiro que eu ia botar em tráfego, eu botei em conhecimento.
+- **02:00:48.92** Eu botei para aprender método.
+- **02:00:50.92** Aí eu aprendi método e fiz no orgânico, porque dá para fazer no orgânico.
+- **02:00:52.92** E eu vou te falar, é mais fácil de fazer no orgânico do que fazer com o tráfego.
+- **02:00:56.92** Tá bom?
+- **02:01:01.34** É mais fácil fazer no orgânico.
+- **02:01:02.98** O tráfego, sabe o que ele é?
+- **02:01:04.78** Ele é tipo um microfone.
+- **02:01:05.78** Ele só aumenta o volume da minha voz.
+- **02:01:07.26** Mas o que eu estou falando é importante.
+- **02:01:10.74** O que eu estou falando é importante.
+- **02:01:13.22** Da ver o trabalho esses dias, posso participar?
+- **02:01:14.90** Fica em paz, vai ficar gravado.
+- **02:01:17.82** Então olha só, presta atenção aqui.
+- **02:01:21.02** O movimento é criado por uma comunidade que segue um porquê e a maior parte do seu
+- **02:01:29.18** conteúdo vai ser sobre esse porquê.
+- **02:01:33.02** A maior parte do conteúdo vai ser sobre esse porquê.
+- **02:01:38.94** Beleza?
+- **02:01:39.94** A maior parte do conteúdo vai ser sobre o porquê.
+- **02:01:43.90** O método, você vai entender que é o como.
+- **02:01:52.82** Vocês entenderam?
+- **02:01:53.82** É o como.
+- **02:01:56.46** Então qual é a estrutura que você tem que entender?
+- **02:01:58.46** O movimento é feito de um discurso.
+- **02:02:01.42** O movimento é feito de um discurso.
+- **02:02:06.26** E um discurso forte de movimento tem quatro pilares.
+- **02:02:12.62** Um grande ideal, vou falar disso aqui, vou explicar cada um no ato final, tá?
+- **02:02:18.64** Um inimigo, um líder e uma comunidade.
+- **02:02:26.94** Então, a comunidade, a tribo, ela é um dos elementos de um movimento.
+- **02:02:33.94** Esses são os quatro elementos de um movimento.
+- **02:02:37.42** Davi, onde você vai explicar cada um desses lá no ato final?
+- **02:02:40.90** Qual que é a code aqui em cima, pequenininhos, puder?
+- **02:02:43.90** Tá bom?
+- **02:02:45.54** Lá no ato final, que é esse zoom de três dias,
+- **02:02:47.98** eu vou ensinar detalhado cada um desses.
+- **02:02:50.14** E aí, uma comunidade, para ela engajar,
+- **02:02:51.98** ela precisa de três coisas.
+- **02:02:54.94** Mito, rito e doutrina.
+- **02:03:02.42** E aí, cada um desses três pilares,
+- **02:03:04.38** que são as histórias do movimento,
+- **02:03:06.62** as práticas e rituais e as crenças,
+- **02:03:09.86** Cada um desses pilares tem mais três dentro de cada um desses aqui.
+- **02:03:15.86** Quando eu aprendo isso aqui na prática, Davi,
+- **02:03:17.82** no segundo dia do ato final,
+- **02:03:24.70** no primeiro dia eu vou falar sobre isso aqui,
+- **02:03:27.10** grande ideal líder inimigo comunidade, a narrativa,
+- **02:03:31.50** a narrativa
+- **02:03:34.66** e o posicionamento
+- **02:03:36.26** que você precisa para construir um discurso forte que atraia as pessoas
+- **02:03:42.48** certas, ok? No segundo dia eu vou falar sobre comunidade, é isso aqui vai para
+- **02:03:48.96** seus postes de Instagram, isso aqui vai para fase de atração, isso aqui vai fazer
+- **02:03:54.48** você ganhar audiência, então Davi eu tenho pouca audiência, lá no ato final eu vou
+- **02:03:58.76** te mostrar como ganhar audiência, eu vou te mostrar como ganhar audiência, como
+- **02:04:05.38** conquistar audiência qualificada.
+- **02:04:07.38** E aí, no segundo dia, nós vamos falar disso aqui, mito, hit e doutrina, aplicados à linha
+- **02:04:12.14** editorial de conteúdo para que você possa engajar as pessoas, fortalecer a conexão
+- **02:04:19.22** com as pessoas e nesse fortalecimento de conexão, nesse fortalecimento de conexão, você vai
+- **02:04:27.58** literalmente conseguir transformar as pessoas em uma máquina de desejo pelo seu produto,
+- **02:04:34.02** que, num terceiro momento, você domine um negócio chamado PIT, ideológico, que vai
+- **02:04:44.02** ser o termo do terceiro dia.
+- **02:04:47.34** No terceiro dia, eu vou te mostrar como criar um ambiente de conversão e fazer um PIT de
+- **02:04:52.78** alta conversão.
+- **02:04:53.78** Dessa ali o chat, porque eu vejo o que a galera está falando.
+- **02:04:57.78** Isso a gente vai falar no terceiro dia.
+- **02:05:03.10** que vocês estão entendendo?
+- **02:05:07.10** Berta até quando? Primeiro dia.
+- **02:05:09.10** Até o dia 19.
+- **02:05:13.10** Já estou no Ether e na comunidade.
+- **02:05:15.10** Não, se você já comprou a comunidade, o que eu vou te vender no final do alto final é a comunidade.
+- **02:05:19.10** Fica em paz.
+- **02:05:21.10** Até alguém que já é da comunidade,
+- **02:05:23.10** é da comunidade, escreve eu.
+- **02:05:25.10** Se você já é da comunidade,
+- **02:05:27.10** desce o chat aí, por favor.
+- **02:05:29.10** Já sou da comunidade.
+- **02:05:31.10** ó que massa uma porrada de gente que já é da comunidade e vocês gostam de lá ou não
+- **02:05:35.70** gente é bom comprar de mim ou é ruim comprar de mim só tenho vinte e seis só
+- **02:05:41.90** tenho vinte e três reais cala a boca sai da minha live a trabalhar caralho o que
+- **02:05:45.90** que você tá fazendo numa live com vinte e três reais na conta meu Deus do céu
+- **02:05:49.58** né pra você isso aqui não bicho é ruim a comunidade escreve aí se é ruim a
+- **02:05:57.38** comunidade. Desce aí, desce aí, pra eu ver se o pessoal tá xingando o meu produto.
+- **02:06:02.02** É horrível, é horrível, horrível, o conteúdo de lá é péssimo.
+- **02:06:06.50** Davi não tem o produto. O ato final, ele é pra mim que não tem o produto, eu vou te
+- **02:06:12.90** mostrar no primeiro dia a minha lógica de construção de produto. O que é que eu
+- **02:06:17.86** ensino vocês a criar produto agora? Eu vou ensinar vocês a criar produto agora.
+- **02:06:23.30** E até quem já tem produto vai estourar e vai rir disso aqui.
+- **02:06:26.94** Vai rir disso aqui.
+- **02:06:27.94** Sabe como é que você cria produto?
+- **02:06:30.94** Tá lá a sua audiência, correto?
+- **02:06:33.66** Tá lá a sua audiência.
+- **02:06:36.42** Tá lá a sua audiência.
+- **02:06:39.42** Aí você engajou essa audiência.
+- **02:06:40.62** Aí você criou uma tribo.
+- **02:06:41.62** Sabe o que você vai fazer?
+- **02:06:44.38** Uma oferta.
+- **02:06:45.38** Aí o que você vai fazer depois da oferta?
+- **02:06:50.82** Entregar o que você vendeu.
+- **02:06:51.82** Pronto.
+- **02:06:52.82** você criou um produto. Pronto, ensinei vocês a criar produto. Vende alguma coisa e entrego
+- **02:06:58.08** o que você vendeu. Produto. Pô, Davi, pera aí, não faz nenhum sentido isso. Mas o
+- **02:07:03.70** modelo de entregue, irmão, até tu fazer 100 mil reais por mês. Abra a porra do Zoom.
+- **02:07:10.26** Eu fiz os meus... Meu primeiro milhão assim, tá? Eu fiz o meu primeiro milhão exatamente
+- **02:07:15.58** assim. Eu fiz o meu primeiro milhão exatamente assim. Meu primeiro milhão exatamente assim.
+- **02:07:21.82** Eu criei a audiência, construí uma comunidade, abriu uma mentoria de quatro encontros no Zoom,
+- **02:07:28.94** que custava R$ 2.500, fiz uns três, quatro lançamentos dela, em um ano e fiz um milhão
+- **02:07:39.86** de reais.
+- **02:07:40.86** Aí você fala, pera aí, que difícil, como assim, é só isso?
+- **02:07:46.02** É só isso.
+- **02:07:47.02** O livro também vai para quem comprou agora, mesmo que não seja autografado, sim, para
+- **02:07:51.06** os primeiros mil aí. Até mil pessoas comprorem e o livro vai. Aí mais de mil não vou entregar
+- **02:07:56.74** não. Porque a gente vai receber da editora mil cópias e eu vou dar essas mil cópias
+- **02:08:00.24** de presente para quem compra o ato final. Beleza? Sou fisioterapeuta, serve para lotar
+- **02:08:07.14** agendas ou apenas para info produto. Você que é um prestador de serviço, atenção. Você
+- **02:08:12.50** que é um prestador de serviço. Quem é que é prestador de serviço? Escreve eu. Você
+- **02:08:18.86** Você precisa criar uma comunidade ou mentorin grupo como produto mesmo, porque você não
+- **02:08:29.26** vai enriquecer enquanto você ficar atendendo num A1.
+- **02:08:34.20** Você precisa ter um produto educacional, que é uma comunidade, aulas gravadas e ambientes
+- **02:08:39.46** para as pessoas trocaram ideia, ou uma mentorin grupo que você entrega nos um.
+- **02:08:46.34** É aí que você escala.
+- **02:08:49.98** É aí que você escala.
+- **02:08:52.70** Se não, é muito difícil escalar.
+- **02:08:55.44** Você tem que pensar a cabeça de escala.
+- **02:08:59.30** O que é cabeça de escala? É criar uma comunidade ou uma metade em grupo.
+- **02:09:03.02** Cara, o que é uma comunidade?
+- **02:09:04.52** Eu vou pegar uma área de membros, vou colocar o meu método gravado lá dentro,
+- **02:09:08.14** vai ter um grupo para as pessoas conversarem,
+- **02:09:10.30** e eu vou vender isso para as pessoas até R$ 5 mil.
+- **02:09:14.44** com um preço até 5 mil reais.
+- **02:09:17.68** Davi, isso foi uma mentoria em grupa, eu posso cobrar 5, 10, 15, 20 mil reais.
+- **02:09:23.24** Eu vou te ensinar a fazer isso no ato final.
+- **02:09:27.68** E aí eu boto as pessoas no Zoom e vendo.
+- **02:09:30.60** Aí como é que eu crio o meu primeiro produto, Davi?
+- **02:09:33.12** Você oferece uma coisa para as pessoas, e depois você entrega.
+- **02:09:40.44** Pronto, você criou o produto.
+- **02:09:41.88** eles ficam complicando o que é fácil.
+- **02:09:49.02** Por quanto tempo tem acesso ao ato final gravado,
+- **02:09:51.82** enquanto você estiver dentro da área de membro,
+- **02:09:53.36** você vai ter acesso.
+- **02:09:55.86** Se eu não me engano, é 12 meses.
+- **02:09:58.86** Mas para que você vai querer ver...
+- **02:10:00.00** Seja a vação porra, assiste ao vivo.
+- **02:10:04.00** Sei se apega a coisas muito pequenas. Quantas horas vai ter cada aula?
+- **02:10:07.00** Foda-se bicho! Pega a porra do conteúdo, aplica e tem resultado.
+- **02:10:10.00** O que importa quantas horas vai ter cada aula?
+- **02:10:15.00** E quem tem loja? Cria uma mentoria ou um produto?
+- **02:10:17.00** Isso aqui é para quem quer vender produto digital.
+- **02:10:19.00** Produto físico não tem escala.
+- **02:10:25.00** Entendeu?
+- **02:10:26.00** Como faz para entrar na comunidade?
+- **02:10:29.72** Vou falar dia 21.
+- **02:10:32.00** Mentoria individual você tem?
+- **02:10:33.20** Tem, custa R$120 mil.
+- **02:10:38.56** Entendeu?
+- **02:10:39.56** Olha, o que importa é conteúdo, bicho.
+- **02:10:46.40** Conteúdo.
+- **02:10:47.40** Sempre que eu vou assistir uma aula eu separo pelo menos três horas.
+- **02:10:50.36** Davi, mas porra, três tuas vai ter três horas.
+- **02:10:53.16** A aula tiver uma hora, você passa as outras duas horas aplicando o que você aprendeu.
+- **02:10:57.16** Então eu sempre libero três horas da minha agenda para qualquer aula que eu vou assistir.
+- **02:11:02.84** Tipo essa aula de hoje.
+- **02:11:04.34** Que ela vai ter mais ou menos umas três horas.
+- **02:11:07.30** Eu vou terminar ela umas onze horas da noite.
+- **02:11:09.94** Ainda tem conteúdo, tá?
+- **02:11:10.94** Quantas pessoas tem ao vivo até agora?
+- **02:11:15.58** Quantas pessoas tem aí?
+- **02:11:18.74** Vamos ser os 700 finais.
+- **02:11:20.34** Quem aí vai ficar até o final?
+- **02:11:22.86** assim inimigo do fim inimigo do fim tem mais conteúdo hoje eu estou quebrando
+- **02:11:29.16** objeção vocês estão fazendo pergunta que eu continue a aula é só comprar
+- **02:11:33.30** se vocês pararem de fazer pergunta idiota entra no check out compra sacou
+- **02:11:39.70** entra no check out compra e aí eu paro de responder dúvida de
+- **02:11:47.30** produtos e aí eu volto da...
+- **02:11:51.30** fechou? Olha só, então vamos entender uma coisa aqui,
+- **02:11:56.80** o que nós falamos hoje? Nós falamos sobre, tenho que me posicionar como líder de movimento,
+- **02:12:01.80** nós falamos sobre como construir uma comunidade engajada, nós falamos sobre
+- **02:12:07.80** como construir conteúdo da forma correta, em atração, consciência e aquecimento.
+- **02:12:15.30** percebe? nós falamos sobre a forma errada de produzir conteúdo, que é produzir
+- **02:12:21.46** conteúdo ensinando e a forma certa de produzir conteúdo, que é conteúdo
+- **02:12:26.54** doutrinando. agora eu vou estalhar da mente a diferença entre ensinar e doutrinar
+- **02:12:32.74** Que que é ensinar, da vi?
+- **02:12:35.74** E o que que é doutrinar, da vi?
+- **02:12:42.74** Ensinar é falar.
+- **02:12:48.74** Do...
+- **02:12:53.74** Doutrinar é o que?
+- **02:12:59.74** Só que tem uma pegadinha aqui, como assim falado por quê?
+- **02:13:05.18** Qual é a forma correta de construir conteúdo?
+- **02:13:08.78** Ensinar qualquer inteligência artificial ensina, qualquer chat repetei ensina.
+- **02:13:13.86** Conteudo de doutrinação é assim, ó.
+- **02:13:18.26** Crença errada.
+- **02:13:20.70** Versos crenças certas.
+- **02:13:25.70** O que é uma crença errada? O que é uma crença certa? A pessoa demora comprar de você, a
+- **02:13:31.34** pessoa não vê valor, a pessoa é disqualificada, por quê? Por quê? Porque ela tem crenças
+- **02:13:38.54** erradas que impedem ela de sentir que ela é capaz. Percebe? Então as pessoas, elas não
+- **02:13:46.94** compram de você, elas não são atraídas qualificadamente pelo teu perfil, normalmente,
+- **02:13:54.26** Não porque elas não viram valor, ou porque elas não acharam você um bom professor, ou
+- **02:14:01.50** porque elas não acharam que o que você ensina faz sentido, mas é porque elas não se sentem
+- **02:14:06.06** capazes.
+- **02:14:07.06** A doutrinação, eu vou falar uma coisa triste aqui para vocês, uma coisa triste, mas vocês
+- **02:14:14.34** vão e assim, e assim, levem isso aqui com a maior, boa vontade do mundo, porque é sobre
+- **02:14:18.94** estratégia.
+- **02:14:21.44** Não é sobre moral.
+- **02:14:23.94** Um dos maiores gênios da propaganda da história da humanidade, que ele, infelizmente, ajudou
+- **02:14:29.22** a matar seis milhões de judeus.
+- **02:14:31.14** O nome dele era Goebbels.
+- **02:14:34.62** O Goebbels era o ministro da propaganda do nazismo.
+- **02:14:40.22** Percebe?
+- **02:14:41.94** Ministro da propaganda do nazismo.
+- **02:14:47.98** E o nazismo, apesar de ser uma das ideologias mais nojentas da face da terra, era um movimento.
+- **02:14:55.78** E Hitler só conseguiu transformar tantas pessoas em malucos porque ele sabia criar um movimento.
+- **02:15:03.22** Então se tantas pessoas usaram isso para o mal, o que que te impede?
+- **02:15:06.78** Aprender a mesma estrutura e usar isso para o bem.
+- **02:15:09.30** Assim como o Luther King dizia, o que me incomoda não é o barulho dos maus, o que me incomoda
+- **02:15:14.46** é o silêncio dos bons.
+- **02:15:16.14** E o ato final, por que ele é tão barato?
+- **02:15:18.14** O ato final é tão barato porque eu quero começar um barulho dos bons.
+- **02:15:23.14** Porque eu quero dar um mecanismo para os bons fazendo em barulho.
+- **02:15:27.14** No final, eu vou vender um negócio de R$4.000, que é minha comunidade,
+- **02:15:30.14** você tem um ano de mentoria comigo.
+- **02:15:32.14** Só que o objetivo é você de fato ser um bom que faz barulho.
+- **02:15:38.14** Eu vou te dar método para você fazer isso,
+- **02:15:40.14** aí você só vai precisar da tua coragem.
+- **02:15:42.14** E o Gubbels, o ministro da propaganda nazista, ele dizia que a propaganda, que a publicidade,
+- **02:15:48.68** ela deve como dose, meopáticas, de um mesmo veneno que te mata aos poucos.
+- **02:15:54.44** Então eu quero que você pense assim.
+- **02:15:56.40** Muitos de vocês talvez tenham o seguinte medo.
+- **02:15:58.60** Davi, mas e se eu ficar falando a mesma coisa?
+- **02:16:01.84** A minha audiência não vai cansar?
+- **02:16:05.32** Agora vocês vão rir comigo.
+- **02:16:06.96** Quantas vezes eu não repeti as mesmas coisas aqui e demorou para as pessoas entenderem?
+- **02:16:10.72** Porque quando você fala para milhares de pessoas,
+- **02:16:14.72** quando você fala para milhares de pessoas,
+- **02:16:16.72** é muito difícil que todo mundo entenda ao mesmo tempo.
+- **02:16:20.72** Então você vai precisar repetir.
+- **02:16:22.72** E como está chegando a gente no novo tempo todo,
+- **02:16:24.72** doutrinação é sobre tirar as mesmas crenças erradas,
+- **02:16:28.72** as mesmas crenças certas no lugar.
+- **02:16:32.72** Percebe?
+- **02:16:35.72** E quando você fala para poucas pessoas, é melhor ainda,
+- **02:16:38.72** porque eu tenho uma audiência pequena e é muito melhor eu criar movimento tendo uma
+- **02:16:42.68** audiência pequena.
+- **02:16:43.68** É muito melhor criar movimento com a audiência pequena, porque você tem tempo de testar,
+- **02:16:52.20** você tem tempo de olhar para essas pessoas e você tem tempo de testar o discurso funcionando.
+- **02:16:58.96** Você tem tempo de validar as coisas, conhecer o seu público.
+- **02:17:03.40** Um pastor, um padre que fala para milhões de pessoas, ele primeiro começa falando para
+- **02:17:07.24** uma paróquia pequena. Entendeu? Então a coisa, ela funciona mais ou menos assim. Eu preciso
+- **02:17:15.88** martelar as mesmas ideias na cabeça da minha audiência. Eu estou com medo de martelar.
+- **02:17:21.40** Da vez que eu ouvir mas o meu público já não entendeu. As pessoas não entenderam.
+- **02:17:27.10** Escreve assim ó, Lidi é burro. Inclusive eu e você. Lidi é burro. Inclusive eu e
+- **02:17:34.96** você. Escreve assim, bom, ri junto. Lide é burro, inclusive eu e você. Eu sou burro
+- **02:17:49.40** quando eu sou Lide. Outro dia eu comprei uma imersão do sujeito no zoom de mil reais,
+- **02:17:54.16** assim, era um dia no zoom, paguei mil reais lá. Eu comprei e logo depois eu fui mandar
+- **02:18:00.36** mensagem no suporte. Alguém tira esse sérgio da live aí chato pra caralho? Chega uns
+- **02:18:08.04** espíritos obsessores aqui de vez em quando, não, nem o que eles querem a atenção, parece
+- **02:18:12.16** umas crianças. Me dá atenção, me dá atenção, me dá atenção, porra bicho, vai trabalhar
+- **02:18:16.88** caralho. Ó, presta atenção no negócio. Eu fui na... Com... Eu não recebi o acesso
+- **02:18:28.60** e fui mandar mensagens no suporte.
+- **02:18:30.40** Cadê meu acesso?
+- **02:18:31.90** Aí quando eu ia mandar, cadê meu acesso?
+- **02:18:35.36** Sabe o que aconteceu?
+- **02:18:37.54** Sabe o que aconteceu?
+- **02:18:41.18** Eu descobri que era o vivo.
+- **02:18:42.38** Então você até é eu, que estou aqui na posição de palco, né?
+- **02:18:51.58** Eu, que estou aqui, faço uma merda dessa, o alumno de vocês é pior ainda, então ele
+- **02:18:58.22** E não vai entender de primeira.
+- **02:19:00.78** Fala assim na tua cabeça, as pessoas precisam ser mais repetidas do que lembradas.
+- **02:19:06.62** As pessoas precisam ser mais repetidas do que lembradas.
+- **02:19:12.62** Então o jogo é muito mais sobre criar crenças certas na cabeça das pessoas, tirando as
+- **02:19:17.70** crenças erradas.
+- **02:19:18.70** Isso é, isso é, venda, isso é doutrinação.
+- **02:19:24.70** Enquanto se eu só crio conteúdo ensinando, o que vai acontecer?
+- **02:19:27.90** Eu vou entregar todo o meu conteúdo gratuito e a pessoa não vai colocar, porque ela ali é para ela.
+- **02:19:33.40** Ela não entendeu que ela é capaz de fazer aquilo ali.
+- **02:19:36.20** Então eu preciso dominar a arte de doutrina.
+- **02:19:40.90** Por isso que eu não chamo de linha editorial de conteúdo.
+- **02:19:45.20** Eu chamo de linha...
+- **02:19:49.70** Doutrinação.
+- **02:19:52.20** O que é a linha de doutrinação?
+- **02:19:55.10** Linha de doutrinação.
+- **02:19:56.30** Ficou sem dar para ver, né?
+- **02:19:58.80** Linha de dor é o tema dos...
+- **02:20:00.00** o segundo dia do ato final, que vai ser essa imersão de três dias nos um, que vai ser essa imersão de três dias nos um,
+- **02:20:08.52** onde eu vou te mostrar como construir a audiência qualificada,
+- **02:20:12.02** criar uma comunidade e vender sem precisar fazer esforço, se posicionando como líder de movimento.
+- **02:20:20.06** Dia 1, dia 2, dia 3, aí você vai receber o orquebook com exercícios de bônus e o meu livro.
+- **02:20:28.42** 100 primeiros vão receber o fotografado, meu livro,
+- **02:20:31.66** mais os outros que comprarem.
+- **02:20:33.66** Os primeiros mil vão receber o livro, tá?
+- **02:20:37.30** E aí você fala assim, Davi, só o livro não custaria os 90 reais,
+- **02:20:42.46** mas é porque o objetivo...
+- **02:20:43.62** Tira esse Acer da Live aí também.
+- **02:20:45.62** Todo mundo que estiver enchendo o saco,
+- **02:20:47.12** tira esses filhos da puta.
+- **02:20:49.12** Sempre que tiver o Farise nas próximas,
+- **02:20:52.02** Essas criancinhas que vem aqui, sabe, me incomodar, cara, sabe, vai bater uma punheta, mano.
+- **02:21:01.56** Entendeu? Vai tocar uma punheta, vai, vai ver um pornosinho, vai.
+- **02:21:06.18** Vai ser um desocupado aí, vai.
+- **02:21:09.82** Parem de ser crianças, vocês não são crianças, vocês são adultos, porra.
+- **02:21:15.26** Entendeu? Vai arrumar o que fazer, vai ver um divertidamente.
+- **02:21:18.72** Entendeu?
+- **02:21:20.72** E não fique enchendo o saco de quem realmente quer aprender, de quem é empresário de fato,
+- **02:21:25.72** de quem está pensando em construir negócio, de quem não é adolescente.
+- **02:21:28.72** O meu conteúdo, ele não é para adolescente, ele não é para moleque.
+- **02:21:34.72** Esse tipo de coisa aqui, não é para moleque.
+- **02:21:37.72** Não é para moleque.
+- **02:21:39.72** E se ficar de moleque vai sair. Já pedi para o meu time moderar.
+- **02:21:42.72** ok? Se você é moleque, se você tá aqui pra brincar, se você não quer construir
+- **02:21:50.28** negócio, ócio, no ditagem, que viu um anúncio meu e achou divertidinho, saia, não é pra
+- **02:21:57.12** você, não é pra você, meu conteúdo não é pra você, meu conteúdo é pra quem tem
+- **02:22:02.08** mentalidade de longo prazo, mentalidade de longo prazo, pra quem tá pensando em ganhar
+- **02:22:10.16** dinheiro para quem está pensando em servir as pessoas, porque o nosso lema é servir,
+- **02:22:14.70** ser visto e ser lembrado.
+- **02:22:15.94** Escreve assim.
+- **02:22:16.94** Servi, ser visto e ser lembrado.
+- **02:22:20.68** E existe um segredo escondido nisso aqui, que é uma parte do meu método, que é ser
+- **02:22:27.26** ser visto ser lembrado
+- **02:22:40.58** que que é ser visto ser lembrado? é o nosso movimento
+- **02:22:47.18** ser visto ser lembrado essa é a estrutura que você precisa se você quer
+- **02:22:55.30** explodindo digital.
+- **02:22:57.72** Eu preciso primeiro servir.
+- **02:23:01.06** O que é servir?
+- **02:23:03.38** É falar o que eu acredito para a maior parte das pessoas.
+- **02:23:06.68** É abrir os olhos das pessoas.
+- **02:23:08.42** Existem milhares de pessoas na internet só esperando pelo seu pior conteúdo.
+- **02:23:14.70** Existem milhares de pessoas na internet explicando pelo seu pior conteúdo, esperando pela tua
+- **02:23:19.54** pior live.
+- **02:23:21.86** Precisando disso.
+- **02:23:24.10** por você.
+- **02:23:25.10** E se eu penso em servir mais, se a minha cabeça é uma cabeça de servir mais, de servir em
+- **02:23:35.30** escala, de servir o máximo de pessoas que eu puder, eu serei visto.
+- **02:23:39.76** Só que para eu ser visto eu preciso ser eu mesmo.
+- **02:23:41.82** Eu não posso vestir personagens, eu não posso fingir uma coisa que eu não sou.
+- **02:23:46.42** Então eu vou servir sendo eu mesmo, eu vou servir sem mentir, eu vou servir sem ser
+- **02:23:52.00** personagem e eu vou ser visto e depois que eu for visto o que que eu preciso ser lembrado
+- **02:24:00.32** por isso que eu quero que você guarda na sua cabeça que é o código de conduta do
+- **02:24:05.28** líder de movimento.
+- **02:24:07.56** Ser vi ser visto e ser lembrado, só que ser vi não é entregar pérolas aos porcos.
+- **02:24:14.40** Ser vi não é entregar pérolas aos porcos.
+- **02:24:17.72** Ser vi não é entregar todo o seu conteúdo gratuito,
+- **02:24:20.94** ser vi é abrir os olhos das pessoas.
+- **02:24:23.10** E essa é a grande diferença entre o professor e o líder de movimento.
+- **02:24:26.52** O professor ensina, o líder de movimento abre os olhos das pessoas,
+- **02:24:31.26** ele desperta as pessoas,
+- **02:24:32.92** ele faz as pessoas perceberem que o problema que elas têm não necessariamente é real.
+- **02:24:38.32** Porque a maior parte do problema das pessoas que não compram de você é imaginário,
+- **02:24:42.88** só que você precisa mostrar isso para elas.
+- **02:24:45.12** É o seu trabalho educar essas pessoas,
+- **02:24:47.40** É o seu trabalho construir conteúdo da forma correta, fazendo com que essas pessoas se sintam parte dessa comunidade.
+- **02:24:59.90** Davi, eu tenho medo de investir em crenças e perder a compreensão das pessoas.
+- **02:25:03.20** Você não vai perder a compreensão, se só vai, vai atrair gente mais qualificada.
+- **02:25:10.30** Se eu sou agente, cada.
+- **02:25:11.40** E a pessoa que ela reclama, a pessoa que ela se incomoda é porque lá no fim das contas
+- **02:25:20.48** ela não entendeu a sua real mensagem.
+- **02:25:25.24** Então pensa assim, a maior parte das pessoas do digital está em cima do muro.
+- **02:25:32.40** A maior parte das pessoas está em cima do muro.
+- **02:25:41.24** Se eu estou em cima do muro, eu sou mais um no mercado.
+- **02:25:48.44** Se eu estou em cima do muro, eu sou mais um no mercado.
+- **02:25:53.34** Quando eu paro de ser mais um, quando eu levanto o meu próprio muro e eu tenho de um lado
+- **02:25:59.36** Lovers
+- **02:26:00.36** E do outro lado, haters
+- **02:26:04.36** E eu não preciso ter medo de ter hater
+- **02:26:11.36** Porque se eu tenho medo de ter hater
+- **02:26:15.36** Também vai ser muito difícil que eu tenha lovers
+- **02:26:18.36** Também vai ser muito difícil que eu tenha pessoas que me amem
+- **02:26:26.36** O que está em cima do muro?
+- **02:26:29.36** Está em cima do muro é fazer conteúdo para agradar a audiência.
+- **02:26:32.76** Está em cima do muro é falar assim, ó, o que será que as pessoas querem?
+- **02:26:40.52** Deixa eu tentar me moldar o que elas querem.
+- **02:26:41.96** O que é não estar em cima do muro é entender que você não tem que se moldar o que as
+- **02:26:51.44** pessoas querem, porque as pessoas não sabem o que querem.
+- **02:26:55.16** e os Steve Jobs, quando ele criou o iPhone,
+- **02:26:57.36** ele tivesse prestado atenção só no que as pessoas querem,
+- **02:27:00.44** sabe o que ele teria feito?
+- **02:27:01.46** Criado um novo Blackberry.
+- **02:27:04.64** Ele teria criado um novo Blackberry.
+- **02:27:08.30** Ele não teria criado o iPhone.
+- **02:27:13.58** Se o cara que criou o carro tivesse perguntado o que as pessoas queriam,
+- **02:27:17.64** ele ia entregar xarretes com mais cavalos,
+- **02:27:21.24** não um carro.
+- **02:27:22.28** Então, liderança tem a ver com inovação.
+- **02:27:25.08** liderança tem a ver com entender que o seu cliente ele não sabe o que ele quer
+- **02:27:29.72** e você precisa dizer para ele o que ele quer
+- **02:27:32.76** isso é o processo de doutrinação
+- **02:27:35.02** isso é o processo de doutrinação
+- **02:27:36.52** é você contar para o seu cliente o que ele quer
+- **02:27:39.02** é você mostrar para o seu cliente que ele deve querer aquilo que vai levar ele a um sonho
+- **02:27:43.46** então ele só tem clareza do sonho
+- **02:27:46.76** ele só tem clareza do sonho, ele só tem clareza da visão
+- **02:27:49.54** você tem que virar para ele e mostrar
+- **02:27:52.10** como ele vai chegar a esse sonho
+- **02:27:53.60** Só que para mostrar como, primeiro, eu preciso tirar as pessoas dessa caverna.
+- **02:27:57.94** Quem conhece a caverna de Platão, fala eu.
+- **02:28:00.88** Quem conhece a caverna de Platão?
+- **02:28:02.66** A caverna de Platão é assim.
+- **02:28:04.20** Tem várias pessoas vendo sombras na parede de uma caverna
+- **02:28:07.66** e elas acham que as sombras na parede dessa caverna são a realidade.
+- **02:28:13.86** Elas acreditam que as sombras na parede dessa caverna são a realidade.
+- **02:28:18.66** O que eu preciso é mostrar para as pessoas a realidade verdadeira, é mostrar para as
+- **02:28:25.82** pessoas que a realidade tem saída daquela caverna.
+- **02:28:29.66** Se eu mostro para as pessoas a saída da caverna elas vêm comigo, elas me seguem,
+- **02:28:33.98** elas decidem comprar de mim.
+- **02:28:35.50** Se eu viro para as pessoas e eu não mostro a saída da caverna, e eu só falo, gente,
+- **02:28:44.10** vou te mostrar como sair da caverna, só que a pessoa nem sabe que ela precisa sair da
+- **02:28:48.10** caverna. Ela nem sabe que ela precisa sair da caverna. Você não serviu o suficiente.
+- **02:28:55.44** A gente vai pensar que que foi Cristo? Um líder de movimento. Foi um cara que veio à
+- **02:29:01.52** terra salvar as pessoas. Só que as pessoas não sabiam que precisavam de Jesus quando
+- **02:29:07.92** ele chegou. Tanto que ele foi reiteado. Jesus é o cara com mais haters. Talvez o cara tenha
+- **02:29:12.78** mais reyter do que love. Tem gente que explode prédio por causa de Jesus. Mas por quê? Porque
+- **02:29:20.02** todo mundo que faz alguma coisa de forte para as pessoas vai incomodar. Então você não
+- **02:29:25.14** tem que ter medo de incomodar, você tem que ter vontade de incomodar. Coragem de não
+- **02:29:29.80** agradar e vontade de incomodar, porque a vontade de incomodar ela é vontade de fazer
+- **02:29:34.66** barulho. A vontade de fazer barulho é vontade de tocar nas pessoas no momento profundo e
+- **02:29:42.30** dizer para elas olha eu posso te ajudar assim como eu estou dizendo para você
+- **02:29:45.88** agora eu posso te ajudar confia eu já tive aí eu já estive aí eu já estive
+- **02:29:52.16** começando ou esse ano vai bater mais de 10 milhões só esse ano nos últimos
+- **02:29:57.72** três anos foram 65 milhões
+- **02:30:00.00** e se olha e fala e não está, é todo como.
+- **02:30:04.30** E o que eu estou fazendo?
+- **02:30:06.30** Te dando a oportunidade de comprar o como.
+- **02:30:08.80** Te dando a oportunidade de comprar você se posicionar como líder de movimento.
+- **02:30:14.60** Hoje eu postei nos stories vários grandes players do mercado digital dizendo o movimento
+- **02:30:20.50** é o próximo passo do mercado.
+- **02:30:24.24** é o próximo passo do mercado quem explode
+- **02:30:26.72** quem explode no mercado a líder de movimento porra nenhuma não é?
+- **02:30:33.04** Vocês são burros demais, vocês são burros demais
+- **02:30:36.92** claro que explodem o prédio por causa de Jesus gente
+- **02:30:41.28** o talibã lá do bagulho ele vai pra pra ele ficar do que?
+- **02:30:44.44** pra de Jesus porque ele odeia Jesus, ele é o rei de Jesus
+- **02:30:47.64** ele vai lá e explode um prédio, não é?
+- **02:30:49.32** porque a de Jesus não, ele é que se os cristãos seguem um macarrão com queijo
+- **02:30:54.20** Porra, pensa caralho, vocês não usam o cérebro de vocês?
+- **02:30:58.52** Pelo amor de Deus, é muito impressionante cara.
+- **02:31:02.48** Como é que vocês não pensam?
+- **02:31:04.36** É muito impressionante como é que vocês não pensam.
+- **02:31:07.44** Mas eu estou aqui pra quem pensa.
+- **02:31:09.32** Eu estou aqui pra quem pensa, eu estou aqui pra quem quer...
+- **02:31:14.12** Davi, eu tenho a dificuldade de escolher o meu movimento, definir a especificidade, eu
+- **02:31:19.52** vou te ensinar no ato final.
+- **02:31:21.12** Você que tá aqui na live, compra o outro final, cara.
+- **02:31:23.12** Vem pro outro final, confie em mim.
+- **02:31:26.88** Confie em mim.
+- **02:31:28.68** Vai ser uma entrega online do nível de inmersão presencial.
+- **02:31:36.32** Percebe?
+- **02:31:39.48** Percebe?
+- **02:31:41.48** Quem é que caiu pra dentro? Escreve assim, tô dentro.
+- **02:31:46.28** Escreve assim, tô dentro.
+- **02:31:48.88** Estamos junto, galera.
+- **02:31:50.08** Alguém aqui tem um motivo muito diferente para não ter comprado?
+- **02:31:54.16** Um motivo pelo qual você não comprou.
+- **02:31:56.00** Se alguém tiver um motivo bom, eu vou responder.
+- **02:31:58.92** Então, criação de movimento é um processo mais ou menos assim.
+- **02:32:04.24** Quero que você visualize isso aqui.
+- **02:32:07.80** O motivo não pode ser que você não tenha dinheiro.
+- **02:32:11.28** Falta de dinheiro é falta de compromisso.
+- **02:32:16.32** Olha só, normalmente, e eu vou falar um negócio aqui pra vocês, tá?
+- **02:32:21.68** Saco é quebrado.
+- **02:32:22.68** Quanto comigo?
+- **02:32:24.88** Que quem o saco no comentário é quebrado, porque ninguém que prospera enche o saco.
+- **02:32:32.72** Quem prospera cala a boca, gera resultado e aprende.
+- **02:32:38.64** Todo mundo que tá enchendo o saco no comentário é quebrado.
+- **02:32:44.60** Quem é expert?
+- **02:32:45.60** Quem vende o seu curso em uma aventoria?
+- **02:32:48.96** Quem, né?
+- **02:32:50.96** Tá de verdade comprometido a servir as pessoas e agir como adulto,
+- **02:32:54.48** não vai ficar encher no saco.
+- **02:32:55.80** Nem vai se incomodar com o meu palavrão.
+- **02:33:01.24** Entendeu?
+- **02:33:04.16** Davi, não me ensino do capaz, por isso que eu não comprei,
+- **02:33:06.44** eu vou estar junto com você.
+- **02:33:08.48** Capaz você vai ser porque você vai ter método, mano.
+- **02:33:10.48** Se é só essa questão, pode comprar sem medo,
+- **02:33:12.32** porque eu vou estar junto com você.
+- **02:33:13.64** vai ser ao vivo comigo no zoom tipo aqui isso é com muito menos gente pra eu poder olhar de fato te acompanhar
+- **02:33:22.08** percebe
+- **02:33:25.96** percebe
+- **02:33:32.52** tem um bom pra, vale a pena quem sabe para uma mentoria individual no futuro
+- **02:33:38.84** ai vem para a mentoria individual, tem 20 mil reais como começa
+- **02:33:42.52** Dá atenção para um negócio aqui, gente.
+- **02:33:45.34** Criação de movimento, eu quero que vocês guardem uma imagem na cabeça de vocês.
+- **02:33:49.22** É como se fosse um muro com uma bandeira afincada no centro e uma fresta nesse muro.
+- **02:33:55.54** Então, imagina essa imagem aqui.
+- **02:33:57.54** Imagina essa imagem aqui.
+- **02:34:00.54** A bandeira é o movimento.
+- **02:34:04.54** E é isso que vai chamar a atenção das pessoas.
+- **02:34:09.04** É a minha bandeira levantada.
+- **02:34:11.04** Minha bandeira levantada é o que vai chamar a atenção das pessoas.
+- **02:34:15.16** O muro são as minhas crenças.
+- **02:34:18.64** Então, só consegue entrar dentro do muro quem acredita no que eu acredito.
+- **02:34:24.16** Quem não se conecta com a minha personalidade com o jeito que eu sou.
+- **02:34:26.92** Quem não se conecta com verdadeiramente o que eu acredito com a minha personalidade
+- **02:34:36.68** sem eu precisar fingir personagens, ficar escravo de saber.
+- **02:34:40.58** Fingir é uma coisa que eu não sou, cara.
+- **02:34:44.48** Essas pessoas, elas não entram.
+- **02:34:46.48** Só que elas conseguem ver nesse muro por essa frestinha.
+- **02:34:50.28** Essa frestinha gera o que a gente chama de FOMO,
+- **02:34:53.98** ou Fear of Missing Out,
+- **02:34:56.98** que é o medo de não pertencer.
+- **02:35:00.58** FOMO, Fear of Missing Out,
+- **02:35:02.68** medo de não pertencer.
+- **02:35:04.28** Então, tem um muro alto que são os meus princípios e valores.
+- **02:35:09.80** E eu só vou gerar desejo, eu só vou atrair quem se conecta com os meus princípios e
+- **02:35:15.58** valores.
+- **02:35:16.58** Davi, mas o que que acontece se eu atrair pessoas?
+- **02:35:22.36** O que que acontece se eu atrair pessoas que não necessariamente se conectam comigo,
+- **02:35:26.56** mas que só querem comprar meu produto?
+- **02:35:28.32** É um problema muito grande, que é o seguinte, cara, você vai ter que ficar sempre pisando
+- **02:35:32.44** em ovos e fingindo um personagem.
+- **02:35:35.76** Você vai ter que ficar sempre pisando em ovos e fingindo um personagem.
+- **02:35:39.76** Você nunca vai conseguir ser você.
+- **02:35:45.48** E aí é tipo aquele relacionamento onde eu criei uma imagem para atrair essa pessoa.
+- **02:35:54.92** Eu fingi uma coisa que eu não sou para atrair essa pessoa.
+- **02:35:58.24** E aí sabe o que vai acontecer?
+- **02:36:00.04** A hora que essa pessoa descobre o relacionamento termina, desculpa, não é esse tipo de relacionamento
+- **02:36:05.36** que eu quero com você.
+- **02:36:06.86** E é exatamente assim que você tem que agir com a tua audiência essa cor.
+- **02:36:11.76** Não é o tipo de pessoa que você quer.
+- **02:36:16.94** Aquele tipo de pessoa que você precisa pisar em um alvo.
+- **02:36:20.32** Aquele tipo de pessoa que você não pode ser você.
+- **02:36:24.26** Faz sentido ou não?
+- **02:36:25.50** Escreve assim, total.
+- **02:36:27.88** Escreve assim, total.
+- **02:36:28.96** faz sentido de fato. Tem quantas pessoas aí ao vivo ainda?
+- **02:36:34.96** Muitos finais, muito bom minha gente. E eu estou vendo aqui várias pessoas altamente
+- **02:36:44.26** qualificadas. Eu estou aqui vendo gente comprometidas e é muito feio de fato que dois vagabundos
+- **02:36:52.24** tirem a atenção de um monte de gente que está comprometida. Eu quero ouvir uma coisa
+- **02:36:57.80** de vocês qual foi o maior insight de hoje?
+- **02:37:04.80** Qual foi o maior insight de hoje?
+- **02:37:08.80** Eu quero ouvir de vocês e eu vou ler esse maior insight de hoje.
+- **02:37:11.80** Ainda tem 30h de aula, tá?
+- **02:37:13.80** Eu vou terminar as 11h, mas eu quero fazer o baseado no melhor insight e entregar um
+- **02:37:17.80** pouquinho mais.
+- **02:37:18.80** Eu vou escolher um melhor insight para aprofundar.
+- **02:37:20.80** Criar movimento, tribo, gerar consciência.
+- **02:37:24.80** professor versus doutrinador ter coragem de incomodar
+- **02:37:28.16** fazer uma live pra vender uma live
+- **02:37:31.28** então é isso que eu falo cara
+- **02:37:34.28** o mínimo que você faz se você vier no meus bagulho
+- **02:37:38.24** é você aprender a fazer lançamento de sete dígitos
+- **02:37:40.52** da vi qual que é o pior coisa que acontece se eu comprar o outro final
+- **02:37:44.36** você vai ver como é que fatura milhão de almas ao vivo
+- **02:37:47.36** você quer aprender eu vou fazendo isso
+- **02:37:49.36** eu não preciso fingir que não
+- **02:37:53.86** Vocês vão fazer a mesma coisa que eu, eu não, um humano de verdade.
+- **02:37:58.10** Não preciso fingir uma coisa que eu não sou.
+- **02:37:59.88** Criar movimento.
+- **02:38:01.76** Tem alguém esperando pelo meu pior conteúdo.
+- **02:38:04.06** Cara, esse site é foda.
+- **02:38:06.70** Esse site é foda.
+- **02:38:07.70** Oh yeah.
+- **02:38:08.70** Tem alguém esperando pelo meu pior conteúdo.
+- **02:38:11.98** Feed the Insta, Atração, Consciência, Aquecimento.
+- **02:38:14.50** Ensinar versus Doutrina.
+- **02:38:15.66** Se você entende isso, muda tudo.
+- **02:38:17.66** Criar discurso.
+- **02:38:18.66** Sês formato de conteúdo.
+- **02:38:22.94** interessante, não? Olha os grandes e perceber que eles aplicam o que eu falo. O que vocês
+- **02:38:26.76** acham que eu sou mentor de tanto Big Player do digital? É que eles aplicam exatamente
+- **02:38:31.70** o que eu falo.
+- **02:38:32.70** Quem é que sentiu que eu entreguei muito hoje? Quem é que sentiu que eu entreguei
+- **02:38:41.42** muito hoje? Agora eu vou encher o saco de vocês e eu vou falar que eu menti. Ih, Davi,
+- **02:38:48.38** começou a copiar. Eu menti. Eu falei que essa é a minha melhor entrega dos últimos 3
+- **02:38:52.34** anos, sim, a gratuita. Até hoje eu não fiz uma entrega gratuita tão cabulosa quanto
+- **02:38:58.34** essa aqui gratuitamente nos últimos 3 anos. Entregar tanta prática, tanta clareza.
+- **02:39:04.34** Só que que pague. E se você gostou disso aqui no ato final, isso aqui foi 1% do que
+- **02:39:14.34** eu vou entregar dentro do ato final. Davi, o que você vai entregar no ato final?
+- **02:39:19.34** organizar tudo que você aprendeu hoje em método, em passo a passo com exercício.
+- **02:39:23.14** Você vai clicar aqui e comprar.
+- **02:39:28.14** Eu me divirto com o chat, eu me divirto com o chat.
+- **02:39:31.94** Me divirto com o chat, acho uma delícia.
+- **02:39:35.94** Acho uma delícia.
+- **02:39:37.34** Mas eu vou falar, sabe o que eu preferia, Luiz?
+- **02:39:39.54** Na próxima, que ele estivesse aqui,
+- **02:39:42.14** para eu não precisar olhar para baixo.
+- **02:39:44.34** Isso aqui é ruim.
+- **02:39:45.94** Tem que fazer assim, para ler o chat.
+- **02:39:47.74** Mas eu gosto de conversar com as pessoas.
+- **02:39:49.24** Nessa aula, ela é uma conversa, não é um monólogo,
+- **02:39:51.88** onde eu fico aqui falando e você aprender, né?
+- **02:39:54.64** Eu quero ouvir vocês.
+- **02:39:55.68** David libera essa aula, não há pra receber ela gravada.
+- **02:39:59.12** Fica em paz.
+- **02:40:00.00** Fique em paz.
+- **02:40:04.00** Deixa eu perguntar uma coisa pra vocês, quantas faturas por mês no digital?
+- **02:40:09.00** Quantas faturas por mês no digital?
+- **02:40:13.00** Escrevei. 15, 30K, 100K, 5K, 20K, 50K, 0, 0, 0, 0.
+- **02:40:22.00** No digital, 0, mas e na vida?
+- **02:40:25.00** 3K, 50K, muito bom.
+- **02:40:28.00** No final do ato final, é quase redundante, né?
+- **02:40:32.00** No final do ato final, eu vou entregar para vocês a comunidade,
+- **02:40:37.00** eu vou vender para vocês a comunidade, lá dentro,
+- **02:40:39.00** eu vou mostrar exatamente como você vai fazer.
+- **02:40:41.00** Atingir 100 mil por mês nas próximas 10 semanas, aplicando três pilares, tá?
+- **02:40:46.00** São três pilares para atingir 100 mil por mês nas próximas 10 semanas.
+- **02:40:51.00** Criação de movimento.
+- **02:40:58.00** Ecosistema de comunidade, que é sobre produto.
+- **02:41:06.60** E o terceiro pilar chama-se Funis de doutrinação.
+- **02:41:16.40** Funis do Outrinação, que é sobre conteúdo e sobre conteúdo, conversão, essa parada
+- **02:41:28.86** de atração, consciência e aquecimento só que transformado em um funil.
+- **02:41:35.60** Transformado em um funil.
+- **02:41:37.80** Percebe?
+- **02:41:38.80** Então é criação de movimento para atrair as pessoas certas, ecossistema de comunidade
+- **02:41:43.52** para TL e TV e vender várias vezes para o mesmo cliente.
+- **02:41:46.84** E funis de doutrinação.
+- **02:41:51.72** Eu quero perguntar uma coisa para vocês.
+- **02:41:53.24** Quem é que já teve resultado com meu conteúdo gratuito?
+- **02:41:55.36** A Claudette aí está falando.
+- **02:41:58.20** Abrir 20 vagas vem de 12, convertir 4% de um produto de 3K.
+- **02:42:01.88** Puta que o pariu.
+- **02:42:03.32** 12 vezes 3 dá quanto?
+- **02:42:05.72** 12, 24, 36.
+- **02:42:08.32** Então ela fez 36 mil no orgânico.
+- **02:42:11.80** Vem de 60K esse mês.
+- **02:42:13.80** Olha isso, fez 60K esse mês com meu conteúdo gratuito.
+- **02:42:16.80** Vocês têm que me agradecer, tem que comprar de mim por gratidão.
+- **02:42:20.80** Eu entrei, trago gratuitos para os mais termais do Brasil.
+- **02:42:23.80** Eu falo sem sacanagem, vocês têm que comprar de mim por gratidão.
+- **02:42:26.80** Só que eu sou tão comproventido em servir você que eu cobro 97 reais no bagulho.
+- **02:42:31.80** Então é criação de movimento, ecossistema de comunidade e funis de doutrinação.
+- **02:42:37.80** Criação de movimento, ecossistema de comunidade, funígio da outra nação.
+- **02:42:44.80** Se eu te contar, dentro do meu mastermind, a gente tem um negócio chamado PIX da Gratidão.
+- **02:42:49.80** Vocês sabem onde isso? PIX da Gratidão. O que é o PIX da Gratidão?
+- **02:42:52.80** Cada insight que alguém dá, a gente faz o PIX para a pessoa pelo insight.
+- **02:42:56.80** Então, tipo assim, é um grupo de pessoas que valoriza tanto a sabedoria,
+- **02:43:01.80** É um grupo de pessoas que valoriza tanto o conhecimento, que tem pessoas que não valorizam
+- **02:43:07.24** o conhecimento.
+- **02:43:08.24** Então elas vêm aqui, ficam três horas na minha live, enchem o saco pra caralho e não
+- **02:43:12.88** pagam porra nenhuma.
+- **02:43:13.88** Tudo bem, eu sirvo vocês de graça.
+- **02:43:15.72** De onde isso veio tem muito mais.
+- **02:43:17.72** Então assim, meu conteúdo não é escasso pra eu me preocupar com isso.
+- **02:43:20.60** Só que, só que, olha só.
+- **02:43:23.16** Lá dentro tem o Pix da Gratidão.
+- **02:43:25.28** O cara tá sentado numa mesa de restaurante.
+- **02:43:30.20** Um sujeito vira um bagulho.
+- **02:43:34.78** Validei isso aqui, deu certo. Fiz tal estratégia, deu certo.
+- **02:43:38.12** O cara fala, passa teu pix, manda mil reais, lá, 997.
+- **02:43:41.90** Pau, por que? Por gratidão.
+- **02:43:44.66** Porque a gente tá abedorando, andam juntas.
+- **02:43:46.56** Hoje eu fiquei três horas de conteúdo te ensinando.
+- **02:43:48.68** Três horas. Foram três horas de live.
+- **02:43:51.24** E é óbvio que em 3 horas para mil pessoas aqui ao vivo pode ter parecido um pouco desorganizado.
+- **02:44:00.04** Mas nós vamos organizar nesses 3 dias.
+- **02:44:03.48** Volta lá, por favor, no slide do ato final.
+- **02:44:07.84** O que é o ato final?
+- **02:44:08.84** São 3 dias.
+- **02:44:10.84** 19 do sete.
+- **02:44:12.04** Eu vou te ajudar como construir um movimento que atrai clientes qualificados.
+- **02:44:15.56** 20 do 7, eu vou mostrar como criar uma comunidade engajada e fiel.
+- **02:44:22.12** 21 do 7, você vai vender todo dia sem implorar o da desconto e essas 3 coisas vão te levar
+- **02:44:29.08** 100 mil por mês.
+- **02:44:30.72** De bônus, você vai receber um mapa de implementação com exercícios práticos e o meu livro, os
+- **02:44:36.56** 100 primeiros vão receber autografado, mas os 1000 primeiros vão receber.
+- **02:44:39.88** Tudo isso por 97 reais.
+- **02:44:45.80** Volta pra mim aqui.
+- **02:44:46.80** E é óbvio que vale muito mais do que 97 reais.
+- **02:44:49.60** A gente deve ter feito o que hoje, um 100 mil.
+- **02:44:51.88** Provavelmente a gente fez uns 100 mil reais hoje agora aqui.
+- **02:44:54.16** Deve ter vendido uns mil.
+- **02:44:56.16** E cara, muito sincero, isso não faz tanta diferença.
+- **02:45:00.00** E é foda eu virar pra você e dizer, Davi, meu dinheiro não faz diferença pra você,
+- **02:45:05.08** você vai receber isso aqui na tua casa.
+- **02:45:07.04** cara, então, porque a gente está fazendo de resultado, esses 97 reais que você pô, é
+- **02:45:14.48** muito mais por um saturamento.
+- **02:45:17.56** Na verdade, eu vou investir esse dinheiro todo em tráfego de novo para fazer R$ 2 milhões
+- **02:45:23.04** lá no dia 21.
+- **02:45:25.04** Entendeu?
+- **02:45:26.04** Então, assim, não se preocupa.
+- **02:45:27.04** Os teus 97 reais, eles vão ser bem usados.
+- **02:45:36.56** o time vai queimar tudo em anúncio. Fique em paz. Fique em paz. Eu vou botar tudo.
+- **02:45:43.56** Então, ó, você vai receber esse livro aqui, Marketing Ideológico, que está em pré-venda,
+- **02:45:48.56** quando ele lançar oficialmente, você vai receber na tua casa de presente, por ter
+- **02:45:51.56** comprado o ato final. Aonde compra o seu curso? Dias 21 eu vou te vender lá no final do
+- **02:45:57.56** ato final. Ó, deixa eu recapitular, eu vou deixar parado um tempinho ali para vocês
+- **02:46:02.06** lerem. Isso é o que você vai receber no ato final. São esses três dias aqui.
+- **02:46:09.06** Primeiro dia, construção de audiência baseada em criação de movimento.
+- **02:46:14.70** O segundo dia, construção de comunidade engajada para as pessoas pedirem para comprar
+- **02:46:18.90** seu produto. Vocês perceberam nessa live aqui que as pessoas estavam pedindo para comprar
+- **02:46:23.14** meu produto? As pessoas estavam pedindo para comprar meu produto.
+- **02:46:28.34** E diz, vocês querem que eu faça o pitch? Manda gente, faz o pitch.
+- **02:46:30.96** Manda o link aí.
+- **02:46:32.08** Cara, por que as pessoas estão pedindo para comprar meu produto?
+- **02:46:34.78** É porque eu aplico o que eu ensino, cacete.
+- **02:46:37.04** Óbvio. Óbvio.
+- **02:46:39.04** Isso é, é risório esse valor.
+- **02:46:40.54** É risório, 97 reais.
+- **02:46:42.04** Beleza.
+- **02:46:43.54** Você vai ter primeiro dia criação de movimento, segundo dia construção de linha editorial,
+- **02:46:49.50** comunidade, terceiro dia.
+- **02:46:50.94** Como é que você faz um pitch ideológico de alta conversão?
+- **02:46:54.20** Você vai receber um mapa de implementação, o workbook de implementação em PDF, todo
+- **02:46:59.60** mundo que comprava receber.
+- **02:47:01.00** Então, você vai poder fazer os exercícios de cada dia junto comigo, extremamente prático,
+- **02:47:06.48** e vai receber o meu livro de presente na sua casa.
+- **02:47:10.00** Beleza?
+- **02:47:11.00** Aí você vai pagar aí, hoje, R$ 97.
+- **02:47:17.44** Gente, eu quero agradecer a vocês pelo conteúdo de hoje, pela atenção de vocês hoje aqui,
+- **02:47:25.84** nessa degustação que vocês tiveram.
+- **02:47:30.48** Vocês tiveram aqui uma degustação, um pouco da minha metodologia, uma degustação do
+- **02:47:35.04** que funcionou para os nossos clientes, o que vai funcionar para você.
+- **02:47:39.92** Essa metodologia já gerou mais de 65 milhões de reais e o milhão 66 ele pode ser seu.
+- **02:47:47.12** depende de uma única decisão que você pode tomar agora, clicando aqui e se
+- **02:47:52.34** inscrevendo gratuitamente para o ato final. Fala assim, tamo junto 19, escreve assim
+- **02:47:57.82** tamo junto 19. Quem já ganhou o ato final,
+- **02:48:03.18** quem já comprou o ato final, a gente está junto 19, escreve assim tamo junto 19.
+- **02:48:07.42** Dia 19 a gente está junto, novamente ao vivo.
+- **02:48:17.12** E você vai botar a murra, e vai falar que foi sobre o que é a possibilidade de comprar o como.
+- **02:48:25.12** Isso é para quem comprou, né?
+- **02:48:27.12** Para quem comprou, pode escrever, estamos junto 19, que vocês vão estar comigo.
+- **02:48:30.12** Gente, obrigado pela atenção de vocês.
+- **02:48:33.12** Esse foi o fim do conteúdo, mas é o início do meu ato final e do seu ato final.
+- **02:48:39.12** Meu ato final, porque dependendo do fatoramento que a gente faça com isso,
+- **02:48:43.12** eu nunca mais vou fazer uma imersão no mundo dessa aí.
+- **02:48:46.12** E o seu ato final, porque vai ser, de fato, o último método que você vai precisar aprender
+- **02:48:51.32** para finalmente faturar 100 mil por mês.
+- **02:48:55.72** Conta comigo, ser visto e ser lembrado.
+- **02:48:57.72** É nem isso que a gente acredita, e é isso que eu vou te ajudar a fazer, de andar junto
+- **02:49:03.52** e deixar eu o que já tive aí te guiar no caminho.
+- **02:49:07.20** Beijo para vocês, compro o ato final e até dia 19.
+- **02:49:09.52** Valeu!
+<!-- TRANSCRIPT-END -->

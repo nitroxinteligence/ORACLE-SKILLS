@@ -1,0 +1,1273 @@
+---
+id: "dr-tratados-transcricoes-yt-1c8malmeo-8"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/1c8maLmeo_8.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=1c8maLmeo_8"
+source_path: "brutos/davi/youtube_native/1c8maLmeo_8.json"
+captured_at: "2026-10-21T18:59:29-03:00"
+sha256: "d51099106d6b4805622361822934bf2999d11fff5d1d35a79739083f596e1f34"
+trust_status: "unreviewed"
+source_id: "yt:1c8maLmeo_8"
+source_date: "2024-11-23"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3145
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #39: Como ter conteúdo infinito
+
+Fonte: [Hora Idealista #39: Como ter conteúdo infinito](https://www.youtube.com/watch?v=1c8maLmeo_8). Publicação: 2024-11-23. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/1c8maLmeo_8.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/ofertas-e-monetizacao|Ofertas e monetização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/planejamento-editorial|Planejamento editorial]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.36** nos Instagram e agora também no nosso
+- **00:03.28** YouTube Galera do YouTube que tá aí ao
+- **00:05.24** vivo comigo fala oi galera do Instagram
+- **00:08.24** tá comigo no Instagram fala oi todo dia
+- **00:11.04** meio dia Live Exatamente meu irmão todo
+- **00:13.00** dia meio dia tem Live ontem eu fiz a
+- **00:15.48** Live às 8 horas da noite
+- **00:22.84** com
+- **00:26.24** segredo segredo eu vou compartilhar
+- **00:31.56** segredo você inclusive ontem eu não fiz
+- **00:34.60** a Live meio-dia ontem eu fiz a Live às 8
+- **00:37.04** horas da noite n com o ce da bu Felipe
+- **00:41.96** Donato a Live de ontem ficou salva tá
+- **00:45.00** normalmente a Live não fica salva mas a
+- **00:47.28** de ficou salva EUA tertir o maior
+- **00:51.04** Educacional do Brasil perfeito então e
+- **00:54.68** aí galera do YouTube como é que vocês
+- **00:56.12** estão e aí galera do Instagram como é
+- **00:57.52** que vocês estão tudo bem
+- **01:00.56** vocês vamos agora para falar para vocês
+- **01:03.28** como você vai ter conteúdo Tem uma
+- **01:05.48** galera que vai per ess Tero conteúdo aí
+- **01:08.92** H anos anos anos tá mudo não tá mudo
+- **01:13.52** como tá mudo como tá mudo como é que tá
+- **01:17.36** mudo
+- **01:18.80** cara saudade de você seu lindinho
+- **01:21.52** saudade para [ __ ] waltemberg você
+- **01:23.96** sumiu tá mudo no YouTube né tá baixo o
+- **01:26.44** som pera aí
+- **01:33.28** e e e agora sim [ __ ] agora tou o pau
+- **01:37.24** é isso aí e aí não tá mudo não cara não
+- **01:40.08** tá mudo não dia 7:8 é Floripa É isso aí
+- **01:43.28** meu irmão é isso aí dia 7:8 é Floripa
+- **01:47.00** vai ser maravilhoso esse evento cara
+- **01:49.40** saudade de você valberg quero te ver no
+- **01:51.64** evento cara você tá querendo só agora
+- **01:53.24** viajar no no Egito tá querendo só ver
+- **01:56.12** pirâmide
+- **02:01.76** Agora sim vocês estão me ouvindo agora
+- **02:03.52** sim vocês estão me ouvindo pronto pronto
+- **02:05.72** pronto agora vocês estão me ouvindo
+- **02:07.56** pronto tava com os faraós aprendendo as
+- **02:10.84** técnicas novas pra gente aplicar nos
+- **02:12.56** movimentos [ __ ] isso aí dá um funil
+- **02:14.40** hein o segredo dos faraós segredo oculto
+- **02:17.92** dos faraós gente
+- **02:19.56** ó que acontece 7 e 8 dezembro vai ter o
+- **02:23.20** ET sumit aqui em florip essa imão
+- **02:24.96** maravilhosa quem vem vem quem vem vem
+- **02:27.72** quem ficar de fora vai ficar de fora Man
+- **02:30.00** é sobre isso o conteúdo Hoje hoje eu
+- **02:31.28** quero falar para vocês sobre como ter
+- **02:33.68** conteúdo infinito Muita gente me
+- **02:35.76** pergunta Cara Davi como é que você
+- **02:37.36** consegue fazer Live todos os dias como é
+- **02:40.40** que você consegue fazer Live todos os
+- **02:42.44** dias como é que você consegue produzir
+- **02:45.96** reels todos os dias como é que você
+- **02:48.36** consegue tá o tempo todo tendo tema
+- **02:51.56** diferente conteúdo diferente para
+- **02:53.56** produzir como é que eu faço para ter
+- **02:55.72** mais conteúdo eu não sei sobre o que
+- **02:57.36** falar eu não sei o que falar não sei o
+- **02:59.20** que dizer hora meu conteúdo acaba não
+- **03:01.64** quem é que sente essa dor escreve aí eu
+- **03:04.88** escreve aí eu se você já pensou isso
+- **03:07.40** alguma vez na vida eu tenho certeza que
+- **03:09.68** todos vocês alguma vez na vida Já
+- **03:11.84** pensaram isso [ __ ] e se eu não tiver
+- **03:14.92** mais o que falar uma hora meu conteúdo
+- **03:16.48** vai acabar vai ficar repetitivo como é
+- **03:19.16** que eu vou fazer uma live todo dia como
+- **03:20.72** é que eu vou postar reels todo dia como
+- **03:22.72** é que eu vou postar Stories todo dia uma
+- **03:24.80** hora a audiência Vai cansar do meu
+- **03:26.80** conteúdo como é que o Davi consegue
+- **03:29.00** fazer Live todos os dias eu vou te
+- **03:30.68** explicar como é que eu consigo fazer
+- **03:31.92** Live todos os dias é que eu falo a mesma
+- **03:34.08** coisa todo
+- **03:35.64** dia só que de uma forma diferente cara
+- **03:38.72** já Soltei o segredo do conteúdo infinito
+- **03:40.56** mas eu vou explicar para vocês que
+- **03:42.04** acontece a maior parte das
+- **03:44.76** pessoas produz conteúdo errado a maior
+- **03:48.36** parte das pessoas não entende Qual a
+- **03:50.68** função primordial da produção de
+- **03:52.80** conteúdo e ensinam a produzir conteúdo
+- **03:55.40** errado Inclusive eu vou falar uma coisa
+- **03:56.84** polêmica aqui tá eu vou dizer uma coisa
+- **03:58.96** polêmica mas 90% dos cursos de produção
+- **04:02.40** de conteúdo do Instagram te ensinam a
+- **04:04.12** forma mais difícil menos funcional e
+- **04:06.52** menos lucrativa de produzir conteúdo
+- **04:08.16** pronto falei a maior
+- **04:10.84** parte dos Treinamentos e das mentorias
+- **04:13.88** que se intitulam mentorias e
+- **04:15.96** treinamentos de produção de conteúdo
+- **04:18.76** perfeito te ensinam a produzir conteúdo
+- **04:21.72** de uma forma
+- **04:23.00** errada de uma forma não funcional de uma
+- **04:26.24** forma não lucrativa o que acontece é o
+- **04:28.16** seguinte normalmente as pessoas têm a
+- **04:30.44** visão de que para produzir um bom
+- **04:32.16** conteúdo elas precisam falar sobre
+- **04:33.80** diversos temas sim ou não você precisa
+- **04:35.96** no seu Instagram falar de diversas temas
+- **04:38.68** perfeito diversos
+- **04:41.28** temas o lance é você não precisa falar
+- **04:44.32** de diversos temas não pera aí Davi Mas
+- **04:46.44** se eu não falar de diversos temas a
+- **04:48.00** audiência vai cansar do meu conteúdo eu
+- **04:50.60** preciso dar várias dicas diferentes eu
+- **04:52.96** preciso falar de diversos temas para que
+- **04:55.36** as pessoas elas tenham o desejo de
+- **04:58.08** comprar de mim sim ou não não Porque
+- **05:00.36** quanto mais eu der dicas pras pessoas
+- **05:02.84** mais elas vão gerar comigo uma coisa
+- **05:05.20** chamada reciprocidade você já ouviram
+- **05:07.92** falar disso que quanto mais você
+- **05:10.04** entregar conteúdo gratuito e der dicas
+- **05:12.88** gratuitas pras pessoas mais elas vão
+- **05:15.36** gerar com você reciprocidade e portanto
+- **05:18.56** vão querer comprar de você porque elas
+- **05:20.60** estão super agradecidas por tudo de
+- **05:23.08** gratuito que você entregou é assim ou
+- **05:26.32** não é funciona assim ou não funciona
+- **05:29.88** que já ouviu que funciona
+- **05:31.56** assim óbvio né claro claro eu vou
+- **05:35.16** entregar dicas gratuitas vou pegar o meu
+- **05:37.92** conhecimento que eu estudei durante anos
+- **05:39.72** aquilo que eu sei aquilo que funcionou
+- **05:41.24** para mim e vou entregar gratuitamente
+- **05:44.32** pras pessoas em troca de reciprocidade
+- **05:47.00** em troca de gratidão e por causa dessa
+- **05:49.20** gratidão as pessoas vão comprar não não
+- **05:52.36** é assim que funciona isso é a maior
+- **05:55.36** mentira isso é a maior balela isso é a
+- **05:58.84** maior sei lá
+- **06:01.96** heresia que já inventaram na cabeça das
+- **06:05.44** pessoas a ideia de que o seu
+- **06:10.20** Instagram ele é feito para gerar
+- **06:12.96** gratidão na sua audiência e por gratidão
+- **06:16.92** a tudo gratuito que você entregou as
+- **06:19.08** pessoas vão comprar não é essa a lógica
+- **06:22.24** não é assim que funciona o comportamento
+- **06:25.08** humano o seu Instagram e o seu conteúdo
+- **06:28.00** ele deve ser pautado em Ger
+- **06:31.52** desejo não em gerar reciprocidade a
+- **06:35.16** reciprocidade é importante mas
+- **06:36.68** reciprocidade sem desejo não gera
+- **06:39.52** conversão reciprocidade sem desejo não
+- **06:43.04** vende reciprocidade sem desejo não
+- **06:45.80** converte eu preciso aprender a Gerar
+- **06:48.36** desejo e aí para aprender a Gerar desejo
+- **06:51.04** eu preciso substituir o conteúdo de
+- **06:53.60** valor que é um conceito idiota pelo
+- **06:56.48** conteúdo de doutrinação anota
+- **07:00.48** substitua o conteúdo de valor pelo
+- **07:03.48** conteúdo de
+- **07:05.04** doutrinação qual é a diferença do
+- **07:07.24** conteúdo de valor pro conteúdo de
+- **07:08.92** doutrinação vou te explicar conteúdo de
+- **07:11.28** valor é assim você vai lá pega todo o
+- **07:13.84** conteúdo que você estudou durante anos
+- **07:16.04** pega tudo aquilo que você sabe que você
+- **07:18.08** aprendeu e que você tem a entregar pras
+- **07:19.92** pessoas você vai lá e entrega isso
+- **07:22.04** gratuitamente pras
+- **07:23.92** pessoas deou botar o fone aqui para
+- **07:26.32** melhorar o áudio você vai lá e você
+- **07:28.28** entrega isso gratuitamente para as
+- **07:29.76** pessoas e aí de tanto nutrir elas com
+- **07:33.20** coisas gratuitas elas vão ter
+- **07:34.52** reciprocidade com você e vão comprar
+- **07:36.00** isso é uma mentira a real forma de ter
+- **07:38.60** conteúdo infinito e não só conteúdo
+- **07:41.16** infinito mas conteúdo infinito que
+- **07:43.80** vende que mais importante do que ter
+- **07:46.04** conteúdo infinito é ter conteúdo
+- **07:47.76** infinito que vende a forma mais
+- **07:50.20** importante inteligente de fazer isso é
+- **07:52.32** muito simples é você primeiro entender
+- **07:54.68** que você não precisa produzir conteúdo
+- **07:56.96** sobre várias coisas você precisa definir
+- **08:00.16** uma coisa chamada crença central ou
+- **08:03.00** discurso escreve assim ó crença central
+- **08:05.80** ou discurso cara escuta isso aqui que
+- **08:08.36** isso aqui você não vai ouvir nem mais
+- **08:10.00** term de R 30.000 no mercado tá você
+- **08:13.20** precisa dominar um conceito chamado
+- **08:15.56** crença central ou então discurso
+- **08:18.00** perfeito e o único conteúdo que eu tenho
+- **08:21.00** que produzir é sobre essa crença central
+- **08:23.20** ou esse discurso o que que é a crença
+- **08:25.08** Central crença Central é a única crença
+- **08:28.16** a única mensagem que precisa entrar na
+- **08:30.52** cabeça do seu público para que ela tenha
+- **08:32.44** autod desejo de compra para que ela
+- **08:35.12** queira comprar de você então existe uma
+- **08:38.16** sequência de coisas existe uma coisa
+- **08:39.96** Central uma crença Central que precisa
+- **08:42.32** entrar na cabeça da sua audiência que se
+- **08:44.52** entrar na cabeça da sua audiência a sua
+- **08:46.52** audiência vai querer comprar de você
+- **08:48.92** perfeito todo mundo tem isso vamos fazer
+- **08:52.04** um exercício vamos fazer um exercício
+- **08:54.04** escreve aqui qual é a única coisa que a
+- **08:56.32** sua audiência tem que entender que se
+- **08:58.08** ela entender isso ela compra de de você
+- **09:00.76** vocês têm essa essa
+- **09:05.08** clareza vocês têm essa mensagem você tem
+- **09:08.20** essa essa essa essa essa resposta porque
+- **09:11.76** é a única resposta que você tem que ter
+- **09:13.36** sobre a tua estratégia de
+- **09:14.92** conteúdo é a única estratégia que você
+- **09:17.52** tem que ter para você levantar uma
+- **09:19.72** geração de comunidade para você levantar
+- **09:22.64** um monte de gente que vai querer comprar
+- **09:25.28** de você a única resposta que você tem
+- **09:27.48** que ter é essa qual é a crença central e
+- **09:31.24** única que eu preciso implementar na
+- **09:33.76** cabeça da minha audiência para ela
+- **09:35.20** querer comprar uma vez que eu defino
+- **09:37.60** essa crença Central O que que eu vou
+- **09:39.44** fazer eu vou colocar essa crença Central
+- **09:41.76** como intenção e eu não preciso produzir
+- **09:45.04** conteúdo sobre vários temas o que eu
+- **09:47.36** preciso é arrumar vários Ganchos
+- **09:50.36** diferentes diferentes Ganchos e
+- **09:52.60** diferentes estímulos para que as pessoas
+- **09:54.84** cheguem na mesma
+- **09:56.40** conclusão então a minha função na minha
+- **09:58.80** produção conteúdo que gera desejo não é
+- **10:01.68** estar falando sobre vários temas
+- **10:03.52** diferentes mas sim procurar caminhos
+- **10:06.20** diferentes argumentos diferentes
+- **10:08.80** narrativas diferentes e exemplos
+- **10:11.16** diferentes para fazer vocês chegarem na
+- **10:13.48** mesma conclusão qual conclusão a
+- **10:16.16** conclusão de que líderes de movimento
+- **10:17.88** vendem mais do que especialistas comuns
+- **10:20.28** a conclusão de que se você se posicionar
+- **10:22.52** como líder de movimento você vai se
+- **10:24.36** tornar referência no seu mercado vai
+- **10:26.28** conseguir servir melhor o seu cliente e
+- **10:28.24** enriquecer muito mais rápido a conclusão
+- **10:30.92** de que os idealistas vão dominar o
+- **10:33.00** mercado é só isso que eu preciso é só
+- **10:36.00** isso que eu preciso eu só preciso
+- **10:38.00** colocar na sua cabeça essa conclusão e
+- **10:40.60** se essa conclusão for Clara dentro da
+- **10:42.72** sua cabeça você vai ter desejo de
+- **10:44.40** comprar os programas da minha empresa
+- **10:46.72** você vai ter desejo de comprar os meus
+- **10:48.60** produtos você vai estar pronto e
+- **10:52.68** consciente Então o que eu preciso é
+- **10:54.88** definir essa única crença central ou o
+- **10:58.20** que a gente chama também aqui na nossa
+- **10:59.92** metodologia de discurso se eu defino
+- **11:02.64** essa crença central ou discurso o que eu
+- **11:05.32** preciso é encontrar vários caminhos para
+- **11:07.48** chegar nessa mesma crença Central você
+- **11:09.68** imagina que essa crença Central seja uma
+- **11:11.56** cidade então É como se eu dissesse assim
+- **11:13.56** olha aqui a gente fala sobre São Paulo e
+- **11:16.20** eu defino que essa crença Central é São
+- **11:20.52** Paulo percebe que tem várias estradas
+- **11:23.40** para chegar a São Paulo tem vários
+- **11:25.60** caminhos para chegar a São Paulo e tem
+- **11:27.28** várias formas de te levar a São Paulo
+- **11:30.20** a minha função no conteúdo gratuito no
+- **11:32.36** final das contas é
+- **11:35.16** essa conduzir você há várias formas de
+- **11:38.92** chegar em São
+- **11:40.76** Paulo perfeito já soltou seu treinamento
+- **11:44.40** na black friday não vou falar no final
+- **11:46.44** da Live querida fica aqui até o final da
+- **11:48.36** Live que no final da Live eu vou
+- **11:50.16** explicar sobre a black friday tá E vocês
+- **11:52.04** vão rir porque ontem meu financeiro
+- **11:55.08** quase se demitiu aqui na
+- **11:56.92** empresa a a a Sabrina do meu financeiro
+- **12:00.28** ficou [ __ ] comigo mesmo por causa da
+- **12:01.84** oferta que vai fazer que eu falei não eu
+- **12:03.64** vou fazer essa oferta aqui né a oferta
+- **12:05.64** de black friday que a gente vai fazer
+- **12:06.92** que vai abrir no dia 28 aí a a Sabrina
+- **12:10.48** que cuida do financeiro aqui da empresa
+- **12:12.40** falou assim cara não não é possível essa
+- **12:14.64** [ __ ] vai dar prejuízo não faz nem
+- **12:16.20** sentido você fazer uma oferta dessa para
+- **12:18.60** um para um programa tão valioso a gente
+- **12:20.36** consegue tranquilamente vender isso
+- **12:23.60** [ __ ] cinco vezes mais caro e as pessoas
+- **12:26.40** vão querer comprar cinco vezes mais caro
+- **12:28.60** esse esse esse preço que a gente né que
+- **12:31.76** a gente pratica de cinco vezes mais do
+- **12:33.96** que a oferta que você vai fazer ele é um
+- **12:35.84** preço normal as pessoas querem comprar
+- **12:37.76** nesse preço você não precisa dar esse
+- **12:39.52** desconto aí eu falei não pera aí mas é
+- **12:42.20** não é sobre o desconto n é sobre quanto
+- **12:43.92** dinheiro eu vou fazer a questão é que
+- **12:45.48** tem um monte de gente que ainda não teve
+- **12:47.00** a oportunidade de virar meu case de
+- **12:48.72** sucesso e ter a minha mente acelerando o
+- **12:50.44** negócio e agora na black friday eu quero
+- **12:52.28** dar oportunidade descer a barreira de
+- **12:53.96** entrada e fazer ninguém ter desculpa
+- **12:56.28** para não virar meu mentorado e não
+- **12:57.76** explodir no digital aí ela ficou [ __ ]
+- **13:00.52** comigo falou cara não é possível Davi
+- **13:03.00** né Enfim no final da Live eu explico
+- **13:05.52** Então qual que é o ponto tá voltando
+- **13:06.88** aqui primeira coisa que você precisa
+- **13:09.16** fazer definir qual é essa crença
+- **13:12.68** Central perfeito que que é conteúdo de
+- **13:15.16** doutrinação primeira coisa do conteúdo
+- **13:17.16** de doutrinação eu preciso definir o meu
+- **13:19.44** discurso como é que eu defino o meu
+- **13:21.68** discurso atenção um um bom discurso ele
+- **13:25.44** é criado na interseção entre três ideias
+- **13:28.44** Peg is é conteúdo de mentoria presta
+- **13:31.80** atenção pega o caderno papel a caneta
+- **13:33.76** presta atenção que isso aqui é conteúdo
+- **13:35.20** de
+- **13:36.20** mentoria como é que eu defino a crença
+- **13:38.60** central do meu negócio tem a ver com os
+- **13:41.04** meus valores mais ou menos tem a ver com
+- **13:42.84** seu discurso central com seu discurso
+- **13:46.24** único perfeito como é que é o seguinte ó
+- **13:50.16** toda verdade ela mora na interceção
+- **13:53.28** entre ideias toda verdade mora na
+- **13:56.08** interseção entre ideias que que é uma
+- **13:57.56** interseção imagina tr círculos o meio
+- **14:00.80** Entre esses três círculos é a verdade
+- **14:02.92** isso é uma técnica que inclusive o FBI e
+- **14:05.76** e e né agências de investigação usam
+- **14:09.40** para descobrir a verdade como é que elas
+- **14:11.72** fazem elas conversam com três pessoas
+- **14:13.44** que viram a mesma cena e o que tem em
+- **14:16.48** comum entre essas três coisas é a
+- **14:18.24** verdade quais são essas três ideias que
+- **14:20.40** você tem que colocar dentro de uma
+- **14:21.72** interseção para descobrir o seu discurso
+- **14:24.20** Central A Primeira ideia é o porquê a
+- **14:27.84** segunda ideia é o problema e a terceira
+- **14:30.92** ideia é o
+- **14:32.40** propósito
+- **14:34.92** perfeito por problema propósito escreve
+- **14:38.84** assim por problema propósito que que é o
+- **14:41.32** porquê é o motivo de existência do seu
+- **14:43.64** negócio você tá aqui para quê você serve
+- **14:46.20** para quê Por que que o seu negócio
+- **14:48.16** existe por que que a sua marca existe
+- **14:49.92** por que que seu movimento existe isso é
+- **14:52.16** a primeira pergunta que você tem que se
+- **14:53.64** fazer segunda pergunta problema Qual o
+- **14:57.20** problema que a gente combate
+- **15:00.56** Quais as idei que a gente combate quais
+- **15:02.52** as dores Quais as indignações que a
+- **15:04.48** gente combate isso é o
+- **15:06.52** problema e a terceira pergunta qual a
+- **15:09.24** finalidade do meu negócio Qual a
+- **15:11.88** finalidade do meu conteúdo qual
+- **15:13.72** finalidade do Meu método isso leva as
+- **15:16.20** pessoas para onde elas se tornam o do
+- **15:18.64** outro lado tá Então essas são as três
+- **15:21.68** perguntas que tem que fazer o por O
+- **15:24.56** problema e a Prom eu tiver do por
+- **15:29.16** problema e da promessa que que eu vou
+- **15:31.48** fazer eu vou encontrar interseção entre
+- **15:33.68** os três Então deixa eu dar um exemplo
+- **15:35.32** fala o nicho aí fala fala o nicho de
+- **15:37.16** vocês aí para eu dar um exemplo prático
+- **15:39.28** tá falo de vocês aí para eu poder dar um
+- **15:42.40** exemplo
+- **15:44.36** prático do que que é por problema e
+- **15:50.44** promessa ou propósito que é mais ou
+- **15:53.44** menos a mesma coisa escreve um nicho
+- **15:55.96** aqui na liveit beleza ó imobiliário tá
+- **15:59.84** vamos lá ó por quê beleza Fitness por aí
+- **16:03.24** você vai investigar cara por que o meu
+- **16:05.00** negócio existe aí você vai entender que
+- **16:06.52** seu negócio exist lá para
+- **16:09.76** trazer um corpo forte para pessoas
+- **16:12.52** comuns então o objetivo do meu negócio é
+- **16:15.44** fazer com que pessoas comuns tenham
+- **16:17.60** corpos
+- **16:19.12** fortes
+- **16:21.08** beleza isso
+- **16:23.16** é o porquê perfeito eu tem um problema
+- **16:29.16** Qual o problema o problema
+- **16:32.44** é a cultura da
+- **16:36.16** obesidade não é problema é a obesidade
+- **16:40.32** crônica o
+- **16:41.68** sedentarismo a
+- **16:44.40** procrastinação problema atenção problema
+- **16:48.12** não é inimigo incomum são coisas
+- **16:50.56** diferentes problema é uma coisa inimigo
+- **16:53.16** comum é
+- **16:55.24** out então
+- **16:57.84** problema crastinação a obesidade o
+- **17:03.40** sedentarismo
+- **17:04.92** perfeito e o propósito a finalidade a
+- **17:08.76** finalidade é cara tornar as pessoas mais
+- **17:10.96** magras e
+- **17:14.44** saudáveis Beleza então por que que
+- **17:16.84** existe porque todos precisam ter um
+- **17:18.64** corpo forte qual o problema combate
+- **17:21.68** sedentarismo a
+- **17:23.32** procrastinação Qual o propósito fazer
+- **17:26.28** com
+- **17:27.16** que todo brasileiro consiga ter um corpo
+- **17:30.92** saudável e forte
+- **17:32.68** beleza
+- **17:34.96** perfeito uma vez que eu definir isso eu
+- **17:37.48** vou encontrar interseção entre as três
+- **17:40.88** ideias isso é o meu discurso então aqui
+- **17:43.64** o meu discurso ficaria mais ou menos
+- **17:45.24** assim fazer com que as pessoas tenham
+- **17:48.08** corpos fortes e saudáveis combatendo a
+- **17:51.44** obesidade a procrastinação e a o
+- **17:54.36** sedentarismo beleza isso é o discurso
+- **17:56.72** então a única coisa que eu preciso
+- **17:58.24** enfiar cabeça das pessoas é isso eu só
+- **18:00.84** preciso enfiar na cabeça das pessoas
+- **18:02.44** seguinte olha você precisa deixar de ser
+- **18:03.88** sedentário procrastinador e você precisa
+- **18:06.08** ter um corpo forte se eu enfiar na
+- **18:08.04** cabeça da minha audiência que ela
+- **18:09.24** precisa ter um corpo forte Ela vai
+- **18:11.08** querer
+- **18:12.20** comprar então eu só preciso convencer
+- **18:14.88** ela disso de várias formas diferentes
+- **18:16.92** então meu conteúdo ele não precisa ser
+- **18:18.64** sobre vários temas ele precisa ser sobre
+- **18:20.64** um único
+- **18:22.36** tema que é você precisa ter um corpo
+- **18:26.76** forte e a eu ter vários caminhos e
+- **18:29.72** vários argumentos diferentes para
+- **18:31.76** convencer as pessoas dessa única ideia ó
+- **18:36.00** faz com mentoria de microlabial Pô sei
+- **18:39.16** lá imagina que que que que a tua
+- **18:41.32** mentoria de microlabial entrega que não
+- **18:43.28** é sobre o produto entendeu então não
+- **18:45.12** adianta você falar o produto porque não
+- **18:47.56** é sobre o
+- **18:49.60** produto a ideia Central Cara isso aqui é
+- **18:52.40** um Gold a ideia Central que o conteúdo
+- **18:54.28** tem que implementar não tem que est
+- **18:56.08** conectada com o produto tem que est
+- **18:57.64** conectada com curso do
+- **19:02.12** negócio Beleza você ensina a fazer
+- **19:04.68** lábios perfeito então você não ensina a
+- **19:06.56** fazer lábio você cria resgatador de
+- **19:11.76** autoestima Então você vai enfiar uma
+- **19:14.16** coisa na cabeça das pessoas o que as
+- **19:16.16** pessoas mais dão valor é a autoestima
+- **19:18.12** delas portanto se você puder oferecer
+- **19:20.64** para elas autoestima elas te pagam o
+- **19:22.48** quanto você quiser acabou isso é um
+- **19:24.88** discurso isso é o meu discurso Qual o
+- **19:27.12** meu discurso meu discurso é o que as
+- **19:29.04** pessoas mais valorizam é autoestima
+- **19:31.96** portanto se você for capaz de vender
+- **19:34.60** para elas uma autoestima
+- **19:37.96** alta Você pode cobrar o quanto você
+- **19:40.80** quiser acabou essa pessoa não vai querer
+- **19:42.64** comprar tua mentoria de microlabial ela
+- **19:44.80** compra o teu discurso de que agora ela
+- **19:46.64** tem na mão o ativo mais valioso das
+- **19:49.24** pessoas que é a autoestima
+- **19:52.44** percebe E aí toda a minha linha
+- **19:54.92** Editorial de conteúdo ela é focada em
+- **19:58.16** que ela é focada justamente justamente
+- **20:01.28** em convencer as pessoas dessa ideia e eu
+- **20:03.84** vou procurar vários temas e vários
+- **20:05.48** Ganchos diferentes ah Davi mas eu não
+- **20:07.92** sou criativo para encontrar esses vários
+- **20:09.84** Ganchos diferentes para poder implantar
+- **20:12.16** essa crença Central cara muito simples
+- **20:14.84** [ __ ] vai no chat GPT escreve a tua
+- **20:17.24** crença central e fala assim ó esse é o
+- **20:19.64** discurso central do meu negócio Essa é a
+- **20:21.60** crença Central que eu preciso
+- **20:22.88** implementar na cabeça da minha audiência
+- **20:24.76** agora me dê 200 formas diferentes de
+- **20:28.04** falar aqui pronto você tem 200 conteúdos
+- **20:31.96** você tem 200 dias de
+- **20:34.20** conteúdo porque você teve 200 Ganchos
+- **20:37.00** diferentes e 200 narrativas diferentes
+- **20:39.68** para que as pessoas cheguem em uma única
+- **20:42.16** conclusão Então as pessoas produzem
+- **20:44.64** conteúdo errado porque elas ficam
+- **20:45.84** pensando em dar dica mas na verdade é oo
+- **20:47.56** contrário Na verdade só preciso mapear
+- **20:49.44** Qual é o meu discurso Central porque
+- **20:52.52** esse discurso Central ele vai ser o eixo
+- **20:54.92** criador do meu movimento vai ser ele que
+- **20:57.44** vai fazer as pessoas quererem me ouvir e
+- **21:00.44** por isso prestarem atenção no meu
+- **21:02.08** conteúdo e a função do conteúdo gratuito
+- **21:04.60** do líder de movimento é diferente do
+- **21:06.76** conteúdo gratuito do influencer do
+- **21:08.52** professorzinho o líder de movimento ele
+- **21:10.88** constrói conteúdo para doutrinar ou seja
+- **21:13.44** para colocar na cabeça das pessoas
+- **21:15.52** crenças que vão fazer elas desejarem
+- **21:17.52** andar contigo e é por isso que você
+- **21:19.40** vende muito mais muitas vezes tendo
+- **21:21.28** muito menos audiência muitas vezes
+- **21:23.08** investindo muito menos em tráfego pago a
+- **21:26.00** galera se assusta quando eu falo que eu
+- **21:28.24** ainda não botei meu zero da
+- **21:30.00** audiência se assusta o pessoal se
+- **21:33.64** assusta qual recomenda GPT ou clou o GPT
+- **21:37.92** ele é melhor para ter ideia o cloud é
+- **21:39.76** melhor para escrever cpia tá GPT é
+- **21:42.72** melhor para ter ideia Cloud é melhor
+- **21:44.48** para escrever cópia a galera assusta
+- **21:47.60** quando eu falo que eu ainda não botei o
+- **21:49.36** zero da audiência falou Car ainda não
+- **21:52.00** investi em cons audiência calma segura
+- **21:55.36** respira tu Confio Em Mim confio segura
+- **21:57.48** então eu ainda não botei o zero da
+- **22:00.60** construção de
+- **22:02.12** audiência Nem comecei Nem
+- **22:06.20** comecei estamos brincando testando
+- **22:09.16** botando o pezinho na
+- **22:12.44** água perfeito botando o pezinho na água
+- **22:16.44** só que por que que eu vendo
+- **22:19.28** tanto só que por que que eu cresço
+- **22:22.20** tanto porque eu entendi como fazer da
+- **22:24.84** forma correta é o que eu ensino para
+- **22:26.44** vocês líder de movimento
+- **22:29.20** não produz conteúdo PR ensinar você
+- **22:32.36** ensina dentro do teu curso você ensina
+- **22:34.20** dentro da tua mentoria você ensina dento
+- **22:36.64** do teu
+- **22:38.36** produto chegou seu livro aqui para mim
+- **22:40.84** Davi já ali metade dele tô assustado com
+- **22:43.20** tanta informação divisor de águas cara O
+- **22:45.84** livro tá absurdo
+- **22:47.52** ABS Então vamos lá líder de movimento
+- **22:51.04** não produz conteúdo para ensinar ele
+- **22:53.48** produz conteúdo para doutrinar que que é
+- **22:56.36** doutrinar define a crença Central que
+- **22:59.20** você quer implementar a crença Central
+- **23:01.32** que você quer colocar na cabeça da
+- **23:02.52** audiência que é o seu discurso perfeito
+- **23:05.80** só que tem uma segunda coisa que você
+- **23:07.28** tem que definir essa segunda coisa que
+- **23:09.48** você tem que definir chama-se crença
+- **23:11.72** errada ou paradigma Então você só tem
+- **23:14.76** que ter duas coisas para produzir
+- **23:16.28** conteúdo infinito A primeira é a crença
+- **23:19.44** Central que você quer enfiar na cabeça
+- **23:21.00** da audiência é a crença Central que você
+- **23:23.92** precisa
+- **23:25.12** implementar segunda o paradigma que você
+- **23:27.72** precisa
+- **23:30.32** O problema é que vocês não TM clareza
+- **23:32.12** dessas duas coisas você não sabe qual
+- **23:34.76** crença Central você tem que né convencer
+- **23:37.96** a audiência e você não sabe qual é o
+- **23:43.00** paradigma que você tem que quebrar então
+- **23:45.52** o seu conteúdo ele é um conteúdo
+- **23:47.12** aleatório ele não é
+- **23:49.12** intencional você fica dando dicas
+- **23:51.32** aleatórias sobre várias coisas tentando
+- **23:53.36** gerar reciprocidade Então sempre que eu
+- **23:54.96** vou ajudar o mentorado a definir a linha
+- **23:57.00** editorial essa é a primeira coisa que a
+- **23:58.64** gente define primeiro ponto b a crença
+- **24:02.04** Central todo movimento para acontecer
+- **24:04.48** tem que ter uma única crença Central
+- **24:06.80** essa única crença Central A gente chama
+- **24:09.24** de discurso uma vez que eu defini essa
+- **24:12.20** única crença Central eu preciso definir
+- **24:14.36** a barreira que impede a minha audiência
+- **24:16.52** de entender essa crença Central essa
+- **24:18.52** barreira se chama paradigma O que é um
+- **24:20.96** paradigma é uma crença
+- **24:24.12** errada percebe uma vez que eu defini a
+- **24:27.12** crença Central e uma vez que eu entendi
+- **24:29.28** a crença errada que eu preciso quebrar o
+- **24:31.92** que eu preciso é muito simples bicho é
+- **24:34.36** ter múltiplos Ganchos não são múltiplos
+- **24:38.08** conteúdos diferentes atenção eu ten que
+- **24:40.52** ter múltiplos Ganchos diferentes para
+- **24:42.76** falar a mesma
+- **24:44.52** coisa eu só preciso ter múltiplos
+- **24:47.64** Ganchos
+- **24:49.68** diferentes e isso uma inteligência
+- **24:52.44** artificial por exemplo atualmente já
+- **24:54.04** consegue me ajudar eu consigo jogar numa
+- **24:55.84** ia e a ia me dizer pô tá tá aqui 20
+- **24:59.04** Ganchos diferentes para você conseguir
+- **25:01.36** falar essa única crença central e
+- **25:03.32** quebrar esse único paradigma uma vez que
+- **25:05.92** isso é feito o seu conteúdo ele começa a
+- **25:08.28** ter um outro poder porque ele é um
+- **25:10.16** conteúdo muito mais orientado à
+- **25:11.80** conversão ele é um conteúdo muito mais
+- **25:14.84** orientado a resultado E aí você entende
+- **25:17.40** a função do conteúdo gratuito e parae de
+- **25:19.92** ter trabalho de perguntar para você
+- **25:21.60** mesmo o que que eu vou falar cara o que
+- **25:23.56** que você vai falar essas duas coisas ou
+- **25:25.64** você vai estar quebrando a crença
+- **25:28.56** limitante ou você vai est implantando a
+- **25:31.32** crença
+- **25:32.60** central com vários Ganchos
+- **25:35.80** diferentes se você observar eu já devo
+- **25:38.40** ter feito mais de 200 lives seguidas
+- **25:40.60** aqui no Instagram em todas eu chego no
+- **25:43.24** final na mesma conclusão Só que essa
+- **25:45.64** mesma conclusão não necessariamente ela
+- **25:47.64** tá literal no tema da Live na maior
+- **25:49.84** parte das vezes ela tá no
+- **25:52.08** subtexto ou seja uma outra temática mas
+- **25:55.60** essa outra temática é um gancho onde a
+- **25:57.40** moral da história é a mesma conclusão
+- **26:00.16** sempre entendeu Entendeu cara se você
+- **26:04.48** aprende a fazer isso Acabou você tem
+- **26:06.32** contúdo infinito você nunca mais se
+- **26:07.96** preocupa em construir linha editorial E
+- **26:09.80** você tem a falsa sensação de que a sua
+- **26:11.36** audiência cansa né Tem gente que tem
+- **26:13.48** essa sensação ah não mas Davi a minha
+- **26:15.32** audiência vai cansar se eu falar sempre
+- **26:17.04** a mesma coisa você não vai falar sempre
+- **26:19.00** a mesma coisa você vai chegar no texto
+- **26:21.88** ou no
+- **26:23.76** subtexto sempre na mesma conclusão então
+- **26:27.44** nas linhas ou n Entrelinhas No final a
+- **26:30.80** moral da história é sempre a mesma mas
+- **26:33.32** não quer dizer que você vai falar a
+- **26:34.80** mesma coisa você sempre vai usar
+- **26:36.72** palavras diferentes metáforas diferentes
+- **26:38.88** narrativas diferentes e exemplos
+- **26:43.28** diferentes para fazer a mesma
+- **26:47.48** coisa uma vez Eu fiz uma sessão
+- **26:49.88** estratégias com
+- **26:52.08** guru eu saí desanimada da vida percepção
+- **26:55.24** que eu estava totalmente errada que
+- **26:57.32** desconstruir jornada do meu trabalho e o
+- **26:59.24** que eu defendo é por isso que vocês
+- **27:00.44** ficam com Crise existencial que vocês
+- **27:02.04** ficam escutando guru mas no caso que eu
+- **27:05.08** ajudo profissionais da área tem um lábio
+- **27:06.92** perfeito eu vendo autoestima como crença
+- **27:09.08** Central exato [ __ ] o que você vende
+- **27:11.88** não importa o que você entrega importa o
+- **27:14.80** discurso intangível que existe em volta
+- **27:16.92** do que você
+- **27:18.40** entrega cara 90% do mercado não entende
+- **27:21.44** isso aqui é por isso que continua
+- **27:22.84** patinando o resultado cara não importa o
+- **27:26.64** que você vende não é sobre o que você
+- **27:29.52** vende não é sobre o que você entrega
+- **27:32.28** vender mais é sobre qual é o discurso
+- **27:35.32** intangível
+- **27:37.44** em volta da sua oferta Qual o discurso
+- **27:41.04** intangível em volta da sua promessa a
+- **27:44.60** crença Central definida e implementada
+- **27:47.92** em volta do seu conteúdo é isso que
+- **27:50.60** importa de
+- **27:52.44** verdade é isso que cria
+- **27:56.80** movimento de desena do produto esquece
+- **27:59.88** produto esquece nicho esquece Persona
+- **28:01.88** Cara eu já falei esquece produto esquece
+- **28:05.28** nicho esquece Persona movimento não se
+- **28:07.52** cria com nicho não se cria com produto
+- **28:09.44** não se cria com Persona se cria com
+- **28:11.16** discurso produto quem te diz se tá bom
+- **28:13.80** ou ruim é quem já comprou mas aqui a
+- **28:15.84** gente não tá falando de pós-venda a
+- **28:17.32** gente tá falando de
+- **28:20.24** pré-venda no
+- **28:22.24** pré-venda no pré-venda o produto não
+- **28:25.84** importa no pré-venda o que tem dentro do
+- **28:28.80** produto não importa antes da conversão o
+- **28:31.96** que importa é a promessa e o que importa
+- **28:34.24** é a crença Central embutida antes da
+- **28:37.60** oferta cara o que eu tô falando para
+- **28:40.12** vocês eu paguei centenas de milhares de
+- **28:43.36** reais para entender o que eu tô falando
+- **28:45.64** para vocês tá sendo compartilhado em
+- **28:48.36** mastermind grandes players do mercado
+- **28:53.36** agora
+- **28:55.08** atenção antes da conversão
+- **28:58.52** o produto não importa antes da conversão
+- **29:01.96** só importa uma coisa a crença Central
+- **29:05.08** que é implantada na mente da audiência
+- **29:07.60** para fazer com que a oferta tenha
+- **29:09.40** percepção de
+- **29:11.40** valor então
+- **29:13.40** é quebra a crença errada Um quebra a
+- **29:16.76** crença errada dois implanta a crença
+- **29:19.32** certa três faz uma promessa quatro faz
+- **29:23.32** uma oferta
+- **29:25.16** acabou crença errada crença certa
+- **29:28.24** promessa oferta crença errada crença
+- **29:30.88** certa promessa oferta isso é
+- **29:37.16** marketing isso é
+- **29:42.16** marketing desvia da criança errada
+- **29:45.72** implanta a criança certa promete o céu
+- **29:49.12** engaja na tribo e faz uma
+- **29:52.84** oferta quebra a crença errada né
+- **29:58.64** desvia dela implanta a criança
+- **30:03.24** certa engaja a tribo faz uma promessa e
+- **30:06.36** faz uma oferta é só isso cara é só isso
+- **30:10.32** gera audiência quebra a crença errada
+- **30:13.40** implanta crença séa engaje a
+- **30:17.68** tribo faz uma promessa faz uma
+- **30:22.64** oferta vamos lá vamos lá vamos lá olha
+- **30:29.20** imagina o seguinte quando você gera
+- **30:32.80** autoridade imagina que quando seu
+- **30:34.88** cliente começa a te seguir É como se
+- **30:36.80** você tivesse comprando um terreno
+- **30:38.76** perfeito comprando um
+- **30:40.92** terreno comprando um terreno Como assim
+- **30:44.44** comprando um terreno eu compro o terreno
+- **30:46.60** que que eu vou fazer depois que eu
+- **30:47.76** compro um terreno eu vou limpar o
+- **30:50.48** terreno então passo um limpa o terreno
+- **30:53.68** cara conteúdo é só isso aqui passo um
+- **30:55.68** limpa o terreno por que que eu passo
+- **30:57.68** tanto tant tempo falando mal de Persona
+- **30:59.48** de nicho de Guru eu tô limpando o
+- **31:02.04** terreno eu tô desconstruindo as crenças
+- **31:05.56** erradas que que os gurus do mercado que
+- **31:08.72** os babaca Mercenários colocaram na
+- **31:11.52** cabeça de vocês é isso que eu tô fazendo
+- **31:13.52** desconstruindo nessas crenças
+- **31:15.68** errad então eu vou lá Limpo o
+- **31:19.20** terreno depois eu planto a semente o que
+- **31:21.88** que é plantar semente plantar semente é
+- **31:23.60** implantar a criança certa primeiro limpa
+- **31:26.36** o terreno depois plantar a
+- **31:29.44** semente que que é plantar a semente
+- **31:32.16** plantar a semente é enfiar a criança
+- **31:35.76** ca perfeito plantar a semente e colocar
+- **31:39.68** a crença
+- **31:41.12** C depois que que eu tenho que fazer
+- **31:43.48** regar a
+- **31:45.44** semente regar a semente regar a semente
+- **31:49.00** é engajar a tribo é gerar
+- **31:54.52** pertencimento e depois que eu Rego a
+- **31:56.88** semente a árvore cresce eu colho o fruto
+- **31:59.76** aí eu faço
+- **32:01.04** oferta o fruto é a oferta a
+- **32:05.04** venda é o fruto só que para colher o
+- **32:08.44** fruto eu preciso primeiro limpar o
+- **32:10.04** terreno depois plantar a semente depois
+- **32:13.12** regar a
+- **32:15.76** semente
+- **32:17.40** adubar regar E aí sim eu posso colher o
+- **32:20.56** fruto que é fazer a oferta o grande
+- **32:22.40** problema é que vocês querem fazer a
+- **32:24.08** oferta antes de limpar o terreno E aí
+- **32:28.52** vocês não entendem Porque que o teu
+- **32:29.88** cliente tem objeção você fala ah mas é o
+- **32:32.48** meu nicho Ah mas é o meu cliente não é
+- **32:34.52** seu nicho não é o seu cliente é que você
+- **32:36.28** pensou da forma errada você entregou um
+- **32:38.16** monte de conteúdo de valor só que você
+- **32:40.12** não percebeu que o seu cliente tem
+- **32:42.08** crenças limitantes que impedem ele de
+- **32:44.40** comprar de você ele tem
+- **32:47.08** paradigmas coisas na cabeça dele que
+- **32:49.76** fazem ele não acreditar na sua promessa
+- **32:53.20** e o teu produto pode ser o melhor do
+- **32:55.68** mundo e o que você vende pode ser o
+- **32:58.28** melhor do mercado o seu cliente não se
+- **33:01.16** sente capaz ele não tem sentimento de
+- **33:04.32** capacidade ele não acredita que ele é
+- **33:07.52** capaz porque ele tem paradigmas na
+- **33:09.84** cabeça dele frustrações na cabeça dele
+- **33:12.64** indignações na cabeça dele que fizeram
+- **33:15.28** ele sentir que não é capaz Então o que
+- **33:17.68** eu preciso fazer no conteúdo gratuito é
+- **33:20.04** só aquecer o sentimento de capacidade da
+- **33:23.56** audiência é empoderar essas pessoas e
+- **33:26.32** fazer com que elas acreditem que são
+- **33:28.16** capazes porque se elas acreditam que são
+- **33:30.36** capazes e quebram essas crenças centrais
+- **33:33.00** eu consigo facilmente depois implantar
+- **33:35.76** crença certa plantando a semente regando
+- **33:38.16** a semente engajando a tribo aquecendo e
+- **33:40.36** aí a oferta fica Irresistível muito mais
+- **33:44.76** facilmente percebe aí muito mais
+- **33:47.76** facilmente a oferta é irresistível muito
+- **33:49.88** mais facilmente a conversão é alta isso
+- **33:52.08** aqui eu tô te explicando
+- **33:53.96** comportamentalmente
+- **33:55.56** tá com base na estrutura de
+- **33:58.68** funcionamento sociológico do ser
+- **34:01.64** humano a mecânica por trás de uma
+- **34:05.40** conversão alta e a mecânica por trás de
+- **34:08.28** uma oferta Irresistível Qual que é a
+- **34:10.88** mecânica por trás de uma alta taxa de
+- **34:12.72** conversão a mecânica por trás de uma
+- **34:14.84** alta taxa de conversão é a preparação do
+- **34:17.44** terreno é que vocês querem colher o
+- **34:19.80** fruto sem preparar o terreno aí não
+- **34:22.36** funciona bicho aí não funciona não
+- **34:25.08** adianta colher o fruto sem preparar o
+- **34:27.00** terreno primeiro primeiro eu preciso
+- **34:28.36** prepar o terreno depois eu colh eu colho
+- **34:30.36** o fruto quanto melhor eu preparo o
+- **34:32.44** terreno mais rápido eu colho o
+- **34:35.00** fruto quanto melhor eu preparo o terreno
+- **34:37.84** mais simples é colher o
+- **34:40.76** fruto sacou ou não entendeu ou não cara
+- **34:45.24** isso aqui é completamente
+- **34:47.44** 802 isso aqui muda jogo completamente E
+- **34:50.76** aí você começa a perceber que produzir
+- **34:52.80** conteúdo é muito mais
+- **34:55.68** simples você começa a Perceber que você
+- **34:58.12** tá aí travado frustrado pensando [ __ ]
+- **35:01.48** que que falta para eu explodir e dar o
+- **35:02.96** próximo passo que que falta para eu
+- **35:04.68** chegar no próximo nível o que que falta
+- **35:06.48** para minha audiência me ouvir pras
+- **35:08.40** pessoas se conectarem com a minha
+- **35:10.24** mensagem pras pessoas [ __ ] terem desejo
+- **35:12.40** de comprar de mim de verdade o que que
+- **35:14.16** falta o que falta É você parar de fazer
+- **35:17.00** O mais difícil é que você tá fazendo O
+- **35:19.60** mais difícil que dá menos
+- **35:22.68** resultado entendeu É isso que falta
+- **35:28.12** porque o eixo da sua Comunicação tá
+- **35:30.40** errado porque sua forma de enxergar sua
+- **35:33.32** Comunicação tá errada você tá mando e e
+- **35:36.44** moldando e modulando toda a tua
+- **35:38.16** estratégia de comunicação pensada em
+- **35:40.48** gerar valor não pensada em gerar desejo
+- **35:43.08** só que valor você tem que gerar dentro
+- **35:44.88** do produto valor você tem que gerar
+- **35:46.88** depois da compra antes você precisa
+- **35:48.88** gerar desejo e
+- **35:50.68** aquecimento tem que fazer as pessoas se
+- **35:52.96** sentirem extremamente capazes e sentirem
+- **35:55.24** que querem comprar isso agora porque
+- **35:56.72** isso vai mudar com completamente a vida
+- **35:58.32** delas em algum nível seja na
+- **36:00.60** micropigmentação labial seja no mercado
+- **36:03.56** imobiliário seja qual
+- **36:06.12** seja o que você vende é sempre uma
+- **36:08.64** promessa de uma vida melhor acabou o que
+- **36:11.40** você vende é sempre uma promessa contra
+- **36:13.28** uma frustração o que você vende é sempre
+- **36:16.16** a resposta o remédio para uma
+- **36:20.12** indignação você sempre vai vender isso o
+- **36:23.12** remédio para uma indignação a cura de um
+- **36:26.16** sofrimento a a esperança contra o medo
+- **36:30.56** toda a narrativa de venda toda a
+- **36:33.28** narrativa de venda toda a oferta é
+- **36:35.60** sempre a mesma coisa é sempre uma grande
+- **36:38.28** esperança e uma grande transformação
+- **36:40.32** contra um grande medo é sempre uma
+- **36:43.00** grande esperança e uma grande
+- **36:44.40** transformação contra uma grande
+- **36:45.96** indignação percebe é sempre a mesma
+- **36:49.60** coisa então é muito mais simples fazer
+- **36:52.84** apegado ao fundamento O problema é que
+- **36:54.72** vocês não se apegam ao fundamento vocês
+- **36:56.76** querem se apegar ha ha e o problema de
+- **37:00.88** vocês é tentar se apegar ha o problema
+- **37:03.40** de vocês é ficar ouvindo picareta e
+- **37:05.64** ficar ouvindo n ficar
+- **37:09.44** ouvindo Mercenário que quer te ensinar
+- **37:13.00** hack hack de engajamento
+- **37:17.72** hacks estratégia única de
+- **37:20.72** [Música]
+- **37:23.40** conteúdo e você não se apega aos
+- **37:25.60** fundamentos do comportamento humano
+- **37:28.40** porque se você entendesse os fundamentos
+- **37:30.20** do comportamento humano você perceberia
+- **37:33.40** que essa lógica de uma venda baseada em
+- **37:35.76** reciprocidade não faz sentido Deixa eu
+- **37:38.20** te provar isso que eu tô falando para
+- **37:39.60** vocês não acharem que eu tô falando isso
+- **37:41.20** da minha cabeça Quais são as marcas mais
+- **37:43.68** desejadas do
+- **37:45.76** mundo me fala as marcas mais desejadas
+- **37:48.64** do mundo vamos lá patc Felipe
+- **37:53.08** Rolex
+- **37:55.00** Ferrari Porsche
+- **37:57.72** dot gabana Louis Vuitton
+- **38:03.64** guci essa são as marcas mais desejadas
+- **38:07.76** do mundo
+- **38:12.00** Apple que que a Apple te deu de graça
+- **38:14.60** que te gerou reciprocidade
+- **38:16.84** aí o iPhone te gerou
+- **38:20.00** reciprocidade a Lamborghini te gerou
+- **38:22.80** reciprocidade
+- **38:27.84** a Ferrari gera
+- **38:31.84** reciprocidade não
+- **38:33.92** né Pera aí as coisas que as pessoas mais
+- **38:37.64** desejam não são pautadas em
+- **38:40.52** reciprocidade você tá dizendo isso
+- **38:44.48** mesmo as coisas que as pessoas mais
+- **38:47.12** desejam são pautadas em um discurso
+- **38:49.84** intangível Num sentimento de
+- **38:54.04** poder Num sentimento de ser capaz de ser
+- **38:57.84** reconhecido de ser aceito de
+- **39:00.60** pertencer as coisas que as pessoas mais
+- **39:04.28** desejam são pautadas no sentimento de
+- **39:09.52** pertencimento no desejo de pertencimento
+- **39:13.08** você quer comprar um Rolex não porque o
+- **39:15.64** Rolex te gerou reciprocidade mas porque
+- **39:18.56** comprando o Rolex Você pertence a uma
+- **39:22.56** tribo comprando Ferrari Você pertence a
+- **39:25.84** uma tribo
+- **39:29.12** comprando Lamborghini comprando doti
+- **39:31.44** gabana comprando Gucci Tomando café no
+- **39:36.08** Starbucks Você pertence a uma tribo que
+- **39:39.60** tem uma visão de mundo específica e tem
+- **39:42.16** uma esperança específico um sonho
+- **39:45.12** compartilhado
+- **39:47.04** específico E é isso que as pessoas
+- **39:49.64** compram de
+- **39:51.44** você é isso que as pessoas compram de
+- **39:54.48** você
+- **39:58.20** por isso que para ter conteúdo infinito
+- **40:01.68** a primeira coisa que eu tenho que
+- **40:02.92** definir é esse eixo central de discurso
+- **40:06.32** que vai fazer com que as pessoas desejem
+- **40:08.80** estar junto comigo que vai fazer com que
+- **40:11.24** as pessoas desejem andar comigo que vai
+- **40:13.76** fazer com que as pessoas desejem
+- **40:15.44** pertencer à minha tribo Se as pessoas
+- **40:18.36** desejarem pertencer à minha tribo
+- **40:20.68** comprar é só um pedaço do processo e é
+- **40:24.24** por isso que criação de movimento é uma
+- **40:26.08** estratégia tão poderosa
+- **40:30.00** agora deixa eu fazer uma pergunta para
+- **40:31.64** vocês quem aqui gostaria de ter a minha
+- **40:34.48** ajuda pessoal mesmo ao vivo para criar o
+- **40:37.64** seu
+- **40:39.00** movimento teu ecossistema de comunidade
+- **40:41.48** a tua linha Editorial de
+- **40:44.28** doutrinação quem é aqui gostaria escreve
+- **40:48.60** eu quem gostaria dessa minha ajuda
+- **40:51.44** pessoal
+- **40:52.84** mesmo pessoal escreve eu aqui
+- **40:58.12** pode escrever eu pessoal aí do YouTube
+- **41:00.64** escreve eu pessoal aí do Instagram
+- **41:02.24** escreve
+- **41:04.52** eu cara eu tava brincando no meio da
+- **41:06.96** Live aqui que meu financeiro quase me
+- **41:08.60** bateu ontem mas é verdade será o que
+- **41:10.68** acontece vou explicar para vocês eu
+- **41:13.00** decidi fazer uma black
+- **41:14.80** friday só que eu não vou fazer uma black
+- **41:18.28** friday de todos os meus cursos vitalício
+- **41:21.44** pela metade do dobro do preço não vou
+- **41:23.52** fazer isso não vou fazer isso quem me
+- **41:26.80** conhece mais tempo sabe que aqui dentro
+- **41:28.84** da que é a nossa empresa eu tenho um
+- **41:31.36** principal programa que é o Eternity ele
+- **41:33.96** é um programa de
+- **41:35.44** implementação Davi qual a diferença de
+- **41:37.60** um treinamento de uma mentoria para um
+- **41:39.36** programa de implementação é que numa
+- **41:41.60** mentoria num treinamento você aprende o
+- **41:44.60** conteúdo faz sozinho se vira e tira
+- **41:47.36** dúvidas com o mentor o meu principal
+- **41:50.28** programa não é ISO ele é um programa de
+- **41:52.32** implementação Como assim implementação
+- **41:54.64** eu vou pessoalmente fazer junto com você
+- **41:57.56** eu vou pessoalmente Criar o seu
+- **41:59.08** movimento eu vou pessoalmente desenhar
+- **42:01.08** sua comunidade eu vou pessoalmente
+- **42:03.68** desenhar tua linha editorial junto com
+- **42:05.68** você com apostila material de apoio
+- **42:07.88** playbook plano de ação individual feito
+- **42:10.00** pelo meu time de consultores e mentores
+- **42:11.92** aqui internos da
+- **42:13.80** empresa hoje esse programa de
+- **42:16.08** implementação ele é exclusivamente
+- **42:18.80** presencial perfeito hoje esse programa
+- **42:21.56** de implementação ele é exclusivamente
+- **42:23.72** presencial e custa R 18.000 por pessoa
+- **42:28.00** para participar desse programa de
+- **42:29.56** implementação e é exclusivamente
+- **42:31.92** presencial aqui no nosso escritório em
+- **42:33.92** Florianópolis
+- **42:35.56** perfeito eu decidi que nessa black
+- **42:37.88** friday eu vou fazer algo que ninguém no
+- **42:39.84** mercado fez ao invés de vender um monte
+- **42:42.84** de curso numa oferta Irresistível pela
+- **42:45.20** metade do dobro do preço eu pela
+- **42:47.24** primeira vez vou abrir uma turma online
+- **42:49.00** do meu programa de implementação onde eu
+- **42:51.36** vou selecionar 100 pessoas vão ter 100
+- **42:55.64** pessoas
+- **42:57.48** que vão ter um programa de implementação
+- **42:59.56** imersivo junto
+- **43:01.40** comigo igual do presencial só que online
+- **43:05.16** com quatro imersões ao vivo quatro dias
+- **43:09.08** imersivos nesses quatro dias imersivos
+- **43:12.20** eu vou ajudar você a criar o seu
+- **43:13.80** movimento seu ecossistema de comunidade
+- **43:15.28** sua linha editorial junto com você e com
+- **43:17.28** os meus Consultores ao vivo olhando
+- **43:19.76** pessoalmente pro seu negócio por isso
+- **43:21.52** que são só 100 vagas porque a gente não
+- **43:23.00** tem agenda para atender todo mundo tá E
+- **43:26.32** olha só
+- **43:28.28** Você ainda vai ter material de apoio
+- **43:30.00** playbook apostila com
+- **43:32.48** exercícios para fazer os exercícios ao
+- **43:34.84** vivo junto comigo e você vai sair desse
+- **43:36.96** programa de implementação com seu
+- **43:39.00** movimento sua comunidade e sua linha
+- **43:42.24** Editorial de doutrinação completamente
+- **43:44.44** criados agora lá vai quer bomba vocês
+- **43:47.28** querem a bomba vocês querem a bomba
+- **43:48.72** Generosa vocês querem a bomba usada
+- **43:50.64** vocês querem a bomba louca como eu falei
+- **43:53.60** a versão presencial desse programa de
+- **43:55.24** implementação custa R 18.000 só que
+- **43:57.68** nessa Friday eu vou abrir uma turma 100%
+- **44:00.24** online vai ser a única desse
+- **44:02.60** ano vai custar menos
+- **44:05.84** de00 e você ainda vai levar de presente
+- **44:09.12** os meus Quatro melhores
+- **44:14.08** treinamentos como vai ser esse
+- **44:15.96** individual Eu tenho pessoas do meu time
+- **44:17.88** querida que vão ajudar a desenhar o
+- **44:19.52** plano de ação individual a criação do
+- **44:22.28** movimento não vai ser individual vai ser
+- **44:24.08** em grupo nós vamos fazer uma
+- **44:25.80** implementação em grupo ual é no
+- **44:27.68** presencial custa R 18.000 por pessoa
+- **44:30.40** para uma implementação em grupo
+- **44:31.88** presencial uma implementação individual
+- **44:33.80** custa R 250.000 não tem vaga não tem
+- **44:36.80** vaga Tá a em grupo a em grupo Tá a em
+- **44:41.96** grupo custa 18.000 por pessoa e é
+- **44:44.80** presencial aqui na nossa sede em
+- **44:46.52** Florianópolis perfeito eu vou abrir uma
+- **44:48.72** turma online E aí fica tranquilo que com
+- **44:51.36** a personalização da entrega nós
+- **44:53.44** resolvemos nosso time de consultores vai
+- **44:55.80** est dentro e vão ser só sem vagas pra
+- **44:57.88** gente poder olhar negócio por negócio
+- **45:00.60** dentro desse programa de implementação
+- **45:03.16** eu vou abrir vagas para esse programa de
+- **45:05.20** implementação
+- **45:06.36** online que vai ter minha melhor entrega
+- **45:08.92** por menos de r00 e ainda vai levar todos
+- **45:12.00** os meus melhores quatro treinamentos de
+- **45:14.92** bônus material de apoio playbook plano
+- **45:17.68** de ação apostila no dia 28 dentro um
+- **45:21.72** grupo VIP do WhatsApp você só precisa
+- **45:23.32** digitar Black
+- **45:24.76** aqui você só precisa digitar para entrar
+- **45:27.56** no grupo Quem não tiver no grupo não vai
+- **45:29.68** receber essa oferta especial Esquece
+- **45:32.76** quem não tiver no grupo não vai receber
+- **45:35.28** essa oferta especial e vai ficar para
+- **45:38.36** trás Então você vai escrever a palavra
+- **45:41.48** Black aqui
+- **45:43.16** embaixo pessoal que tá no YouTube é só
+- **45:45.92** mandar Black no meu Instagram no meu
+- **45:48.28** Direct do Instagram você vai escrever a
+- **45:50.68** palavra Black você vai entrar no grupo
+- **45:52.80** do
+- **45:53.56** WhatsApp beleza dia 27 à noite vou
+- **45:57.16** revelar a oferta Dia 27 à noite eu vou
+- **46:00.60** revelar a
+- **46:02.52** oferta dia 28 de manhã eu vou abrir
+- **46:05.72** carrinho e vai ficar só 24 horas no ar
+- **46:08.96** se não fechar 100 vagas antes eu acho
+- **46:11.48** pessoalmente que vai fechar tá vão ser
+- **46:15.04** só 100
+- **46:17.16** vagas serve para quem tá começando do
+- **46:19.52** zero serve serve também para quem já tá
+- **46:21.56** no mercado criação de movimento é
+- **46:23.92** independente do seu nível se você tá
+- **46:25.52** começando você vai começar certo se você
+- **46:27.52** já tá escalando você vai escalar mais
+- **46:28.88** rápido tá tudo bem Tá então digita aqui
+- **46:33.40** embaixo a palavra Black para entrar no
+- **46:36.24** grupo de WhatsApp vai ser uma oferta
+- **46:38.84** especial Ok Davi Tô só curioso não quero
+- **46:43.28** só ver vai ser de graça não vai custar
+- **46:45.52** menos de r00 Mas é uma oferta Ok é uma
+- **46:49.88** oferta você vai entrar no grupo se você
+- **46:52.40** tiver interessado em receber essa oferta
+- **46:54.88** especial para ter acesso ao meu programa
+- **46:57.44** de implementação
+- **46:59.32** online que vai ter uma entrega igual ao
+- **47:02.36** do presencial só que online perfeito
+- **47:05.76** igual ao do presencial só que online
+- **47:08.24** Davi como é que de 18 18.000 você
+- **47:10.08** consegue cobrar menos de r$ 500 isso
+- **47:12.16** vale a pena para você mais ou menos só
+- **47:14.92** que tem dois motivos que eu tô fazendo
+- **47:16.56** isso o primeiro motivo é que eu quero
+- **47:18.52** acelerar o resultado de vocês para vocês
+- **47:20.68** comprarem outros programas mais caros
+- **47:22.52** meus depois beleza pô Davi com essa
+- **47:25.44** sinceridade toda exatamente com essa
+- **47:27.28** sinceridade toda o meu modelo de negócio
+- **47:29.84** ele é um modelo de negócio Educacional
+- **47:32.04** baseado em escada de valor então eu só
+- **47:35.04** Ganho muito dinheiro se vocês tiverem
+- **47:37.08** muito resultado só o que que eu percebi
+- **47:39.88** tem um monte de gente que poderia ser
+- **47:41.72** baita case de sucesso mas que tá um
+- **47:44.52** pouco difícil porque não teve a barreira
+- **47:46.60** de entrada ainda não consegue por
+- **47:48.48** exemplo pagar um programa de R 18.000
+- **47:50.52** que é o meu programa
+- **47:52.92** parpal percebe então eu falei cara como
+- **47:55.64** é que eu vou vender coisa cara para essa
+- **47:57.16** galera depois eu preciso fazer eles
+- **47:58.32** ganharem dinheiro como é que eu vou
+- **47:59.80** fazer eles ganharem dinheiro eu vou
+- **48:01.00** criar um programa de implementação
+- **48:02.20** online ridiculamente barato para eles
+- **48:04.52** terem resultado rápido e eu poder
+- **48:06.80** acender eles para produtos mais caros
+- **48:08.88** depois ok então que fique claro meu
+- **48:11.16** objetivo é um só com esse negócio vender
+- **48:13.88** para vocês de novo depois beleza beleza
+- **48:17.92** Esse é meu único objetivo formar cases
+- **48:21.32** de sucesso que vão ter resultado rápido
+- **48:24.16** e que vão acender dentro da minha
+- **48:26.04** esteira de prod produtos ok que fique
+- **48:30.00** combinado beleza eu acho que é legal eu
+- **48:32.40** ter essa sinceridade aqui para não PR
+- **48:34.52** nossa relação não ficar [ __ ] né Sem
+- **48:37.04** transparência é por isso que eu vou
+- **48:38.96** fazer tão barato beleza é por isso que
+- **48:41.12** vai ser tão barato é porque eu vou botar
+- **48:43.28** 100 pessoas para dentro tá dessas 100
+- **48:47.04** pessoas vai ser menos de R 1500 Então
+- **48:49.88** vou faturar no máximo R 200.000 o que
+- **48:53.08** pra gente aqui dentro da ether não é um
+- **48:54.84** faturamento alto eu poderia fazer uma
+- **48:56.92** Friday para faturar milhões percebe eu
+- **48:59.40** poderia tranquilamente fazer uma black
+- **49:01.04** friday para faturar milhões só que eu
+- **49:02.80** vou botar uma turma Seleta dentro desse
+- **49:04.64** programa de
+- **49:06.36** implementação E aí depois imagina se 10
+- **49:10.36** pessoas dali de dentro fazem R 100.000
+- **49:12.60** nas
+- **49:13.84** primeiras duas TRS qu C semanas em cinco
+- **49:17.92** semanas eu preparei meu cliente dos
+- **49:19.92** sonhos e aí eu acendo esse cara pro
+- **49:22.20** presencial aí eu acendo esse cara pro e
+- **49:24.24** Academy que é o meu outro programa E aí
+- **49:26.92** se torna lucrativo para
+- **49:29.12** mim
+- **49:32.88** perfeito então o meu objetivo é acelerar
+- **49:35.52** o resultado de vocês se você quer
+- **49:36.96** participar dessa black friday e ter
+- **49:39.20** acesso ao meu melhor programa de
+- **49:41.12** implementação na primeira turma
+- **49:44.64** online por um preço
+- **49:47.52** ridiculamente barato porque assim ó não
+- **49:49.72** é barato gente é ridiculamente barato é
+- **49:53.00** ridiculamente barato generosamente
+- **49:55.24** barato
+- **49:57.52** você vai escrever a palavra Black aqui
+- **49:59.56** embaixo se você já escreveu a palavra
+- **50:01.52** Black você vai entrar dentro do meu
+- **50:05.72** grupo de WhatsApp tá bom e no dia
+- **50:09.20** 28 eu vou abrir as vagas por 24 Horas
+- **50:13.32** dia 27 à noite eu vou fazer uma live
+- **50:16.12** nessa Live eu vou explicar a oferta vou
+- **50:18.56** explicar exatamente como vai funcionar o
+- **50:20.40** programa vou explicar exatamente quais
+- **50:22.52** vão ser os entregáveis
+- **50:25.12** quando serão as aulas do programa online
+- **50:28.04** mano entra no grupo bicho para de fazer
+- **50:29.92** pergunta escreve Black e entra no grupo
+- **50:31.92** lá eu vou dar todas as informações sacou
+- **50:34.20** o objetivo de ter um grupo de WhatsApp é
+- **50:36.24** justamente Esse beleza o objetivo de ter
+- **50:38.96** um grupo no WhatsApp é justamente Esse é
+- **50:41.24** eu pegar e fazer uma live só paraas
+- **50:44.04** pessoas que estão no
+- **50:45.40** grupo dando todas as informações de
+- **50:48.52** Quando vão ser as imersões ao vivo de
+- **50:50.28** como vai funcionar o material de apoio
+- **50:52.28** de como vai funcionar a entrega com os
+- **50:54.08** consultores de como vai ser o
+- **50:55.68** acompanhamento de qual é a oferta
+- **50:58.08** especial e de como você vai ter acesso a
+- **51:00.40** um programa de implementação onde eu vou
+- **51:02.52** pessoalmente Criar o seu movimento com
+- **51:04.20** você então digita a palavra Black aqui
+- **51:07.52** embaixo para participar tá
+- **51:10.48** bom vão ser 100 vagas só não quero mais
+- **51:15.04** e eu vou abrir só por 24 horas então se
+- **51:18.88** você tá aqui nessa Live e tocou no teu
+- **51:21.52** coração você falou cara [ __ ] eu quero
+- **51:23.36** aprender com esse cara eu quero que ele
+- **51:24.52** implemente a metodologia dele no meu
+- **51:26.04** negócio e quero [ __ ] black friday né
+- **51:28.44** pagar barato você vai lá no
+- **51:31.28** meu ou aqui no chat do Instagram ou
+- **51:35.12** galera que tá no YouTube pode mandar no
+- **51:36.80** meu Direct a palavra Black beleza aí
+- **51:40.56** você vai est no grupo se você não tiver
+- **51:42.80** no grupo você não vai ouvir falar você
+- **51:44.28** não vai ver oferta você não vai saber
+- **51:46.44** nem o que tá acontecendo tá tem que tá
+- **51:48.60** no grupo para receber a oferta por isso
+- **51:50.60** que eu tô criando o grupo porque é para
+- **51:52.28** selecionar para fechar e só receber essa
+- **51:55.04** oferta de black friday quem tiver
+- **51:56.96** realmente disposto beleza digita a
+- **52:00.32** palavra Black aqui embaixo vai uma
+- **52:04.12** automação
+- **52:05.92** e vai te colocar dentro do grupo do
+- **52:08.84** WhatsApp beleza minha gente beijo para
+- **52:11.52** vocês estamos junto conta comigo É
+- **52:15.76** nós até
+- **52:21.04** segunda-feira vocês do YouTube até
+- **52:23.92** segunda-feira
+<!-- TRANSCRIPT-END -->

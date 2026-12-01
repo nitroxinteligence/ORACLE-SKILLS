@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-27",
+  "documentation_read": [
+    "~/.local/share/uv/tools/agent-reach/lib/python3.11/site-packages/agent_reach/skill/SKILL.md",
+    "~/.local/share/uv/tools/agent-reach/lib/python3.11/site-packages/agent_reach/skill/references/social.md",
+    "~/.local/share/uv/tools/agent-reach/lib/python3.11/site-packages/agent_reach/skill/references/web.md"
+  ],
+  "attempts": [
+    {
+      "route": "agent-reach doctor --json",
+      "instagram_active_backend": null,
+      "instagram_status": "warn",
+      "observation": "OpenCLI instalado; extensão conectada não detectada pelo doctor."
+    },
+    {
+      "route": "opencli instagram user ciaandre --limit 36 -f yaml",
+      "exit_code": 1,
+      "result": "HTTP 429 - make sure you are logged in to Instagram",
+      "posts_returned": 0,
+      "retried": false
+    },
+    {
+      "route": "Jina Reader",
+      "urls": [
+        "https://copyhacks.com.br/9-palavras-magicas-que-voce-deve-usar-e-algumas-combinacoes/",
+        "https://copyhacks.com.br/wp-content/uploads/2016/07/RECOMPENSA-1-GATILHOS-MENTAIS-NA-PR%C3%81TICA.pdf"
+      ],
+      "result": "422 DownstreamServiceFailureError: Failed to resolve domain copyhacks.com.br (EAI_AGAIN)"
+    },
+    {
+      "route": "Jina Reader",
+      "url": "https://andrecia.com.br/metodo-cia-v1/",
+      "result": "404 Not Found"
+    },
+    {
+      "route": "Jina Reader",
+      "urls": [
+        "https://www.copyu.com.br/livescia",
+        "https://lp.copyhacks.com.br/carta-de-vendas-copywriting-extremo1623179633293",
+        "https://pay.hotmart.com/N72841112V?checkoutMode=10&sck=botao2",
+        "https://paulomaccedo.com/livro-copywriting/"
+      ],
+      "result": "Texto público recuperado. Arquivos temporários com o texto integral das páginas foram apagados após redação das sínteses originais. Nenhum livro completo foi obtido."
+    },
+    {
+      "route": "Exa search connector",
+      "result": "Trechos indexados substantivos de artigos e páginas oficiais recuperados. Um resultado não solicitado e não legitimado de PDFCoffee foi descartado e não foi salvo no corpus nem usado na síntese."
+    },
+    {
+      "route": "Agent Reach / Jina Reader",
+      "url": "http://www.copyhacks.com.br/wp-content/uploads/2016/07/RECOMPENSA-1-GATILHOS-MENTAIS-NA-PR%C3%81TICA.pdf",
+      "result": "42203 Domain www.copyhacks.com.br could not be resolved",
+      "content_acquired": false
+    }
+  ],
+  "privacy": "Sem leitura de cookies, login ou credenciais. Sem mensagens, compras, inscrições ou alterações em contas.",
+  "validation": "Somente parse JSON, contagem de 12 URLs únicas e busca de travessão nos arquivos produzidos. Nenhum teste de produto foi realizado."
+}

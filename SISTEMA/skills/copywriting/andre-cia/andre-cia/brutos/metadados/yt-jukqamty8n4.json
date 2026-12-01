@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-jUKqAMtY8N4",
+  "video_id": "jUKqAMtY8N4",
+  "url": "https://www.youtube.com/watch?v=jUKqAMtY8N4",
+  "title": "7 Dicas Comprovadas Que Aumentam as Suas Vendas na Internet",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 254,
+  "priority": 26,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160522",
+  "caption_files": [
+    "jUKqAMtY8N4.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:15Z",
+  "platform": "YouTube",
+  "caption_sha256": "4cee8c2cd5c22b0415ed49db6c24ea2b817201945ffb71201458cbd003a23f54",
+  "transcript_word_count": 764,
+  "raw_path": "brutos/fontes/yt-jukqamty8n4.md",
+  "treated_path": "tratados/fontes/yt-jukqamty8n4.md",
+  "metadata_path": "brutos/metadados/yt-jukqamty8n4.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

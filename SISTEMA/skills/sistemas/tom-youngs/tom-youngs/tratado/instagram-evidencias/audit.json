@@ -1,0 +1,34 @@
+{
+  "schema": "tom-youngs-instagram-unified-v1",
+  "created_at": "2026-11-07T03:39:28.197216+00:00",
+  "posts": 806,
+  "captions_nonempty": 788,
+  "asr_components": 822,
+  "asr_status_counts": {
+    "ok": 697,
+    "low_information_needs_review": 75,
+    "media_or_asr_error": 50
+  },
+  "ocr_candidates": 1266,
+  "ocr_status_counts": {
+    "text_detected": 778,
+    "no_text_detected": 322,
+    "low_confidence": 160,
+    "deduplicated": 6
+  },
+  "unmatched": [],
+  "all_referenced_asr_and_ocr_hashes_verified": true,
+  "metadata_audio_contradictions": [
+    "C1HMY0INyHz",
+    "C1eXOs-NClJ"
+  ],
+  "no_audio_audit_sha256": "013687866de392643dafc5c24f22a73f6b9d1a842a62e7a9277f6990bf920a0c",
+  "full_human_read_claimed": false,
+  "accepted_qna": 0,
+  "output_sha256": "a8d40c1399495398cad3fd531ea92d45eee0759abc47bea2a63b683066d2ad66",
+  "source_manifests": {
+    "bruto/instagram/normalized/posts.jsonl": "7f3debae55d9df93e408aee6d4d3ddda456aa194804aaf198f72435a7176f01a",
+    "bruto/instagram/asr/manifest.jsonl": "3c95684efaad0039d4876ae90d760a5560a0079cb1c8d7d6b49ec15eb543080f",
+    "bruto/instagram/ocr/manifest.jsonl": "d044e5bf1b7ff8e092564cade55636fe233ddebbc83075407e5053410c15f382"
+  }
+}

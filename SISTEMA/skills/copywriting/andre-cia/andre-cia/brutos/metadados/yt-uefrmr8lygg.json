@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-UefRmr8LYGg",
+  "video_id": "UefRmr8LYGg",
+  "url": "https://www.youtube.com/watch?v=UefRmr8LYGg",
+  "title": "André Cia - Copy - Este Realmente sabe Tudo de Copy - Empreendedorismo e Marketing Digital - Luciano",
+  "channel": "Luciano Rezende",
+  "channel_id": "UCNbRuFWI-cOEC-rYD3ym6eQ",
+  "duration_seconds": 2764,
+  "priority": 9,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20200410",
+  "caption_files": [
+    "UefRmr8LYGg.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:34:58Z",
+  "platform": "YouTube",
+  "caption_sha256": "5d522fa14e86d292e1a185575614f592a766c51daa09a1af8b009e431c83433f",
+  "transcript_word_count": 6865,
+  "raw_path": "brutos/fontes/yt-uefrmr8lygg.md",
+  "treated_path": "tratados/fontes/yt-uefrmr8lygg.md",
+  "metadata_path": "brutos/metadados/yt-uefrmr8lygg.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

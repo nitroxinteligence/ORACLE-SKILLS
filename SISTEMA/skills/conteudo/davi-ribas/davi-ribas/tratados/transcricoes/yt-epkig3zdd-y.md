@@ -1,0 +1,2487 @@
+---
+id: "dr-tratados-transcricoes-yt-epkig3zdd-y"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/EPkIG3ZdD_Y.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=EPkIG3ZdD_Y"
+source_path: "brutos/davi/youtube_native/EPkIG3ZdD_Y.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "c5327fcfc3200b81f1400f009d30aa96d8caa3a12195bab526de36127f8d67aa"
+trust_status: "unreviewed"
+source_id: "yt:EPkIG3ZdD_Y"
+source_date: "2023-10-10"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 4551
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Ele Gerou Mais De R$50 Milhões Com O Marketing Ideológico | Davi Ribas - Kiwicast #200
+
+Fonte: [Ele Gerou Mais De R$50 Milhões Com O Marketing Ideológico | Davi Ribas - Kiwicast #200](https://www.youtube.com/watch?v=EPkIG3ZdD_Y). Publicação: 2023-10-10. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/EPkIG3ZdD_Y.json`)
+
+Notas de revisão textual: `{"speaker_attribution": "Sem diarização. Perguntas dirigidas a Davi e respostas subsequentes permitem atribuição contextual; elogios e reformulações dos hosts não foram incorporados como fala dele.", "reading_mode": "temática de legendas nativas, sem leitura integral ou revisão do áudio", "reading_ranges_seconds": [[445, 1020], [2055, 2210]]}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/grande-ideal|Grande ideal]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.00** Fala galera, sejam todos muito
+- **00:01.76** bem-vindos a mais um Kiwicast, o podcast
+- **00:04.08** da Kiwify. Eu sou Carol Vilas Novas.
+- **00:05.88** Eu sou Marcelo Golberto.
+- **00:07.08** E para você que ainda não conhece o
+- **00:08.16** Kiwicast, é o podcast que traz toda
+- **00:09.76** semana pessoas que fazem dinheiro
+- **00:11.28** através do marketing digital. E hoje nós
+- **00:13.36** estamos recebendo aqui na mesa do
+- **00:15.04** podcast um cara que é especialista
+- **00:17.12** número um no Brasil em criação de
+- **00:19.92** movimento e marketing ideológico, gente.
+- **00:23.28** Tem três anos de experiência com o
+- **00:24.80** mercado digital e já faturou mais de 50
+- **00:27.28** milhões de reais só nos bastidores. É
+- **00:30.44** conselheiro de empresários e líderes que
+- **00:32.68** desejam mais do que simplesmente altos
+- **00:34.84** faturamentos, mas sim mover multidões e
+- **00:38.08** dominar os seus mercados. Quem Quem que
+- **00:40.64** esse rapaz aí, Marcelão? Impactante essa
+- **00:42.64** intro, hein, Carol?
+- **00:43.16** Chama para a gente.
+- **00:44.04** Vou chamar. Seja muito bem-vindo.
+- **00:49.40** Davi Ribas.
+- **00:51.68** Vem para cá.
+- **00:52.88** Servir para ser visto, fazer para ser
+- **00:54.64** lembrado. Esse é o nosso lema, agora eu
+- **00:56.20** explico. Muito prazer estar aqui. Vamos
+- **00:58.08** trocar essa ideia que vai ser bom
+- **00:59.08** demais.
+- **00:59.52** é todo nosso. Olá, cara, seja bem-vindo,
+- **01:01.24** hein, Davi. Cara, a gente está ansioso
+- **01:02.92** para aprender com você, porque você tem
+- **01:03.96** uns tópicos bem interessantes para
+- **01:05.60** trazer os conhecimentos aí para a gente,
+- **01:07.20** hein, cara. Mas antes, conta um pouco aí
+- **01:09.24** da sua história, de onde é que você
+- **01:10.56** veio, qual foi o meio que você cresceu,
+- **01:12.80** que eu eu sei aí que o meio impacta
+- **01:14.52** bastante na pessoa, né, cara?
+- **01:15.92** Totalmente. Cara, é interessante contar
+- **01:17.92** a minha história, porque eu sou um cara
+- **01:19.04** que não vim do marketing digital e
+- **01:20.88** também não tenho aquela jornadinha do
+- **01:22.48** herói padrão que as pessoas contam de
+- **01:24.60** vir da labuta, estava muito mal e aí
+- **01:27.32** trabalhei horas e horas na frente de um
+- **01:29.44** computador e do nada fiquei
+- **01:31.16** multimilionário sozinho. Não foi assim
+- **01:32.72** muito bem que funcionou. Eu sou um cara
+- **01:34.64** que, diferente da maior parte dos
+- **01:36.16** empreendedores, eu vim da arte. Eu sou
+- **01:38.04** filho de uma atriz e de um palhaço que
+- **01:39.52** largaram a grande mídia, a capital, o
+- **01:42.28** Rio de Janeiro, para irem para o
+- **01:44.12** interior fazer teatro, circo para as
+- **01:45.92** crianças carentes. Minha família tem um
+- **01:47.72** monte de artista, artista plástico,
+- **01:49.20** escritor, palhaço, atriz e eu cresci
+- **01:51.24** nesse mundo, cercado de artista, cercado
+- **01:53.48** de músico, cercado de poeta. Isso moldou
+- **01:55.92** muito meu imaginário por muito tempo.
+- **01:57.92** Fui um cara que fiz teatro durante a
+- **01:59.44** minha adolescência inteira. A minha
+- **02:00.60** primeira formação de comunicação
+- **02:03.36** é do teatro. Foi ali que eu desenvolvi
+- **02:05.24** essa habilidade de de oratória, foi ali
+- **02:07.00** que eu cresci. Só que no meio da minha
+- **02:09.76** adolescência, no meio da minha vida, a
+- **02:11.88** grande guinada que fez eu fazer o que eu
+- **02:13.84** faço hoje foi a política. Eu aos 15 anos
+- **02:16.92** de idade, 14 anos de idade, me filiei ao
+- **02:18.76** Partido Comunista do Brasil. Era um
+- **02:21.04** jovem extremamente revoltado com a
+- **02:23.12** realidade. Fui aquele jovem rebelde que
+- **02:25.32** todo mundo
+- **02:26.52** foi, né? Só que ali eu percebi pela
+- **02:28.80** primeira vez, quando eu discursava
+- **02:30.32** naqueles palanques, que existiam pessoas
+- **02:32.88** que precisavam ouvir fortemente o que
+- **02:35.00** era óbvio para mim.
+- **02:36.48** E ali me despertou a primeira vez, cara,
+- **02:38.04** dá para ajudar muita gente e realmente
+- **02:39.80** do jeito certo dá para mudar esse país.
+- **02:41.64** Depois de muito tempo me tornei
+- **02:42.80** empreendedor,
+- **02:44.08** iniciei no marketing digital depois que
+- **02:45.72** larguei o ensino médio, querendo uma
+- **02:47.56** fonte de renda inicialmente só ganhar um
+- **02:49.16** pouco mais de dinheiro, mas depois de um
+- **02:50.92** tempo trabalhando já no mercado digital
+- **02:52.68** como copywriter, vendendo os cursos de
+- **02:54.16** conquista que eu vendia na época,
+- **02:55.40** fazendo os bicos todos, eu percebi que
+- **02:57.88** na verdade aquela chama de revolução que
+- **02:59.84** eu tinha não era pelo comunismo, pela
+- **03:02.48** política que eu ia conseguir, mas sim
+- **03:03.88** pelo empreendedorismo, pela pelo
+- **03:06.20** digital, pela capacidade de usar essa
+- **03:08.32** ferramenta que a gente tem na mão de
+- **03:09.44** falar com tantas pessoas para conseguir
+- **03:11.52** de fato mudar a maneira que a educação
+- **03:13.80** funciona. Cara, mas assim, 50 milhões de
+- **03:16.52** reais só nos bastidores é muita coisa.
+- **03:18.72** Que que que você fez para ter esses
+- **03:19.96** resultados? Quais eram as suas
+- **03:21.16** atividades? Indiretamente, né? Eu não
+- **03:23.68** botei 50 milhões de reais no bolso.
+- **03:25.36** Desses 50, dois, três, quatro vieram
+- **03:27.24** para o meu bolso diretamente. A grande
+- **03:29.08** questão foi Eu ajudei pessoas que
+- **03:31.28** tiveram muito resultado e eu estive em
+- **03:33.00** muitos projetos muito grandes, né? Por
+- **03:35.76** exemplo, um dos casos de case de
+- **03:37.48** sucesso, o conselheiro que sou até hoje
+- **03:39.68** do negócio é o próprio Alan Lopes
+- **03:40.88** Padone, né? O cara da micropigmentação
+- **03:43.00** que tem muito resultado. Até hoje eu
+- **03:44.28** ajudo ele com a construção de narrativa
+- **03:46.40** de alguns projetos e por aí vai. É um
+- **03:48.32** cara de múltiplas centenas de milhões. O
+- **03:50.32** André Diamando, o Sex Canvas, foi um
+- **03:51.76** cara que eu ajudei também. E antes disso
+- **03:53.60** eu fiz vários lançamentos de seis, de
+- **03:55.32** sete dígitos como copywriter, aí uns 20
+- **03:58.16** lançamentos, uns 15 projetos em que eu
+- **04:00.60** dei consultoria. Então somando tudo
+- **04:02.60** isso, a soma de todo esse projeto, né,
+- **04:04.64** de todo esse resultado
+- **04:06.12** gera em média uns 50 milhões de reais. É
+- **04:08.24** interessante falar isso até, porque
+- **04:10.08** muita gente vem aqui e fala: "Não,
+- **04:11.96** faturei 50 milhões". Mas é legal trazer
+- **04:13.84** a realidade. Galera, ninguém aqui botou
+- **04:15.88** 50 milhões de reais no bolso, né? A
+- **04:17.68** gente trabalhou em vários projetos,
+- **04:19.48** gerou vários várias coisas, criou
+- **04:21.72** projetos que em sua totalidade somam
+- **04:24.68** essa cifra que é gostosa de falar, que é
+- **04:26.88** gostosa de colocar na bio do Instagram,
+- **04:29.04** mas é um resultado que eu nem gosto de
+- **04:31.32** atribuir diretamente a mim. Eu atribuo
+- **04:33.24** aos projetos que eu participei, a coisas
+- **04:35.40** que eu cocriei, construí junto, ajudei a
+- **04:38.48** crescerem, né? Perfeito, boa visão de
+- **04:40.44** mercado, visão madura. É muito bom, até
+- **04:42.24** porque eu
+- **04:43.48** muitas das ações que poluem o digital é
+- **04:45.60** a venda do número. Número, número,
+- **04:47.56** número e aí, quando a gente está muito
+- **04:49.16** focado em número, a gente para de focar
+- **04:50.56** em qualidade. Muitas pessoas param de
+- **04:53.04** focar na ética e moral e aí a gente vê
+- **04:54.92** um mercado que tem um potencial
+- **04:55.84** gigantesco às vezes ser poluído por um
+- **04:57.32** grupo pequeno que acaba
+- **04:59.48** como é que eu posso dizer, distraindo
+- **05:00.88** para uma coisa que talvez chame mais
+- **05:01.96** atenção, que são as cifras. Mas quando
+- **05:03.36** você traz uma visão madura dessa de
+- **05:04.60** cara, isso é muito legal, cara. Exato,
+- **05:06.72** eu nem falei, eu só falei porque vocês
+- **05:08.00** perguntaram, na verdade. Mas se você
+- **05:09.60** olhar o meu posicionamento no geral, eu
+- **05:11.04** não sou um cara que fala muito de
+- **05:12.40** números, não sou um cara que fala muito
+- **05:13.76** de dígitos, porque com uma visão mais
+- **05:16.52** empresário que eu tenho, eu percebo que
+- **05:18.84** essa visão é uma visão muito
+- **05:19.64** adolescente, né? Quanto é que tu já
+- **05:21.36** faturou? Pera aí, mas quanto é que eu
+- **05:22.44** faturei importa no quê? É exatamente.
+- **05:24.24** Pensando no macro de como o negócio
+- **05:26.60** funciona. Sim. Mas você falou que
+- **05:28.48** participou de vários lançamentos, teve
+- **05:29.92** nos bastidores com grandes players como
+- **05:31.84** copywriter. Hoje a gente sabe que você
+- **05:34.16** ficou muito conhecido pela criação de
+- **05:35.80** movimentos. Então, antes de a gente
+- **05:37.96** entrar nessa sua especialidade de
+- **05:39.12** movimentos,
+- **05:40.44** como é que você fez para sair desse
+- **05:41.92** background de copy e ir para um novo
+- **05:43.88** posicionamento no digital? Perfeito,
+- **05:46.48** mano, muito boa pergunta. Acontece o
+- **05:47.80** seguinte, a minha copy ela já era uma
+- **05:49.68** copy diferente. Ela eu já tinha um jeito
+- **05:51.96** de escrever copy diferente por conta da
+- **05:53.68** política. Muito cedo, quando eu entrei
+- **05:55.68** no digital, eu percebi nos lançamentos
+- **05:58.48** os mesmos padrões
+- **06:00.44** que existiam na política. Eu percebi que
+- **06:02.76** para mover multidões,
+- **06:04.48** o passo a passo, o workflow é sempre o
+- **06:07.64** mesmo. Então, por eu ter esse background
+- **06:09.76** político, por assistir muito filme,
+- **06:11.32** talvez, eu tinha uma copy mais
+- **06:13.52** ideológica. Os vídeos de vendas que eu
+- **06:15.80** fazia, as VSLs que eu vendia como
+- **06:17.56** freela, vendi muita VSL como freela,
+- **06:19.52** cara, elas tinham um quê mais
+- **06:21.80** ideológico, elas pareciam uns discursos
+- **06:24.16** presidenciais, elas pareciam uns
+- **06:26.04** discursos de manifestação, eram
+- **06:27.92** motivacionais, eram profundas. Isso não
+- **06:30.60** só gerava bastante resultado, né? Boa
+- **06:33.00** parte desse resultado veio, por exemplo,
+- **06:34.80** de perpétuos, de lançamentos que eu
+- **06:36.04** vendi freela. Vendi eh pacote de copy,
+- **06:39.76** vendi pacote de de
+- **06:41.88** de lançamento, criava até os próprios
+- **06:43.64** conteúdos meus na época de conquista,
+- **06:45.32** tá? Já vendi curso de sedução no começo.
+- **06:48.04** E a grande questão é, a minha copy ela
+- **06:50.56** já era diferente. Eu tinha um um
+- **06:51.76** resultado da copy diferente por fazer
+- **06:54.36** coisas diferentes, por ter essa
+- **06:55.52** abordagem mais ideológica, mais
+- **06:56.96** holística, uma abordagem um pouco mais
+- **06:58.52** profunda. Eram copies que tocavam num
+- **07:00.64** lance mais emocional, não era só gatilho
+- **07:02.20** mental. E eu comecei a rapidamente ficar
+- **07:04.08** conhecido
+- **07:05.36** por isso, né? Começou a dar resultado,
+- **07:07.32** eu comecei a ficar conhecido e eu usava
+- **07:09.36** desses princípios primeiramente de
+- **07:11.04** maneira desorganizada para construir as
+- **07:12.88** campanhas, para construir minhas
+- **07:14.16** consultorias. As pessoas que eu ajudava,
+- **07:15.92** eu já ajudava baseado nesses princípios,
+- **07:18.44** né? Só que depois eu organizei essa
+- **07:20.52** metodologia. E aí que surgiu a criação
+- **07:22.88** de movimentos que eu ensino hoje. Ela
+- **07:24.16** foi a organização, né? O marketing
+- **07:26.16** ideológico, ele foi a organização de
+- **07:27.92** tudo aquilo que eu já aplicava de
+- **07:29.16** maneira separada, mas que agora se
+- **07:30.96** tornou uma coisa única com início, meio
+- **07:32.60** e fim que pode ser ensinada e replicada
+- **07:34.48** por qualquer negócio. Legal. Assim,
+- **07:36.68** Davi, a gente viu aí que você é número
+- **07:39.12** um no Brasil em criação de movimentos. A
+- **07:41.12** gente quer entrar mais profundamente
+- **07:43.12** nesse assunto, mas antes eu queria
+- **07:44.68** entender o que que é especificamente
+- **07:46.92** marketing ideológico. Perfeitamente.
+- **07:49.80** Então eu estou curioso, cara. Criação de
+- **07:51.60** movimento, ele é uma coisa dentro do
+- **07:53.32** marketing ideológico, né? A principal
+- **07:54.92** ferramenta. O que é marketing
+- **07:56.40** ideológico? Marketing é marketing, ideo,
+- **07:59.16** né, ideia, logos, lógica. Então o que
+- **08:01.32** que é ideológico? É um marketing
+- **08:03.44** construído em cima de vender uma
+- **08:04.56** ideologia e não um produto, né? Eu não
+- **08:07.00** sei se alguém já usou esse nome, não sei
+- **08:08.48** se eu cunhei esse nome. Peguei para mim,
+- **08:10.48** não tem ninguém usando, é meu, mas é
+- **08:12.44** bonitinho.
+- **08:13.08** É bom você patentear, hein, cara? Porque
+- **08:14.60** os caras já estão ali de olho agora. É,
+- **08:16.28** eu mesma nunca tinha ouvido falar aqui
+- **08:17.72** na mesa do Kiwicast. É, primeira vez. A
+- **08:19.52** própria criação de movimento eu estava
+- **08:21.04** estou nesse processo também de serem
+- **08:22.52** coisas que eu estou trazendo para mim,
+- **08:24.56** né? Não é um conceito que eu criei, é um
+- **08:25.88** conceito da sociologia, mas que eu
+- **08:28.04** desenvolvi para o marketing e aprofundei
+- **08:30.08** tendo uma metodologia validada disso
+- **08:31.60** mesmo. Marketing ideológico é o
+- **08:32.84** seguinte, o que que a gente entendeu?
+- **08:34.72** Que que é marketing? Marketing é você
+- **08:36.40** vender para seres humanos. E seres
+- **08:38.08** humanos são fruto do meio. Seres humanos
+- **08:40.12** vivem em sociedade. Seres humanos são
+- **08:41.68** movidos por tribos. Se você parar para
+- **08:43.52** pensar e perceber rapidamente, existe
+- **08:45.84** uma coisa que todo ser humano quer,
+- **08:47.84** acima de liberdade, acima de
+- **08:49.44** sobrevivência, acima de reprodução e por
+- **08:51.52** aí vai, que é identidade e
+- **08:53.36** pertencimento.
+- **08:54.88** O ser humano, acima de tudo, quer fazer
+- **08:56.32** parte de uma comunidade e ter uma causa
+- **08:59.12** maior do que ele para seguir. Então o
+- **09:00.88** que que é marketing ideológico? É a
+- **09:02.84** gente construir nossas campanhas de
+- **09:04.36** mercado, nossas campanhas de lançamento,
+- **09:06.60** nossas campanhas de marca baseado em
+- **09:08.68** construir uma ideologia e vender como
+- **09:11.04** consequência. Mas o que você vende não é
+- **09:12.80** um produto. Eu não vendo essa xícara
+- **09:14.80** aqui. Eu vendo toda uma visão da
+- **09:16.48** realidade, um movimento para você
+- **09:18.20** pertencer, né? Eu que construo uma
+- **09:20.16** ideologia e fazendo parte dessa
+- **09:22.20** ideologia, você vai comprar o que eu
+- **09:23.84** quiser que você compre. Por exemplo,
+- **09:25.40** quer um exemplo claro disso? A Apple.
+- **09:27.48** A Apple ela vende uma ideologia.
+- **09:29.20** Não é um iPhone. E o iPhone nem é o
+- **09:31.28** melhor celular de todos. Mas como tem
+- **09:33.24** uma ideologia clara, pense diferente,
+- **09:35.20** seja empreendedor, lute contra o status
+- **09:36.92** quo, uma filosofia de vida. Marketing
+- **09:39.24** ideológico é o marketing que vende
+- **09:41.00** filosofias de vida antes de vender
+- **09:42.72** produtos, que cria movimentos antes de
+- **09:44.76** criar narrativas. E tudo se dá por causa
+- **09:47.20** desse crescimento, já que
+- **09:49.24** é o que existe mais profundo no ser
+- **09:50.52** humano. Então a gente está tocando num
+- **09:51.64** lugar muito mais deep da coisa. É legal,
+- **09:55.00** é legal dizer também que para construir
+- **09:56.76** toda todo esse movimento e partir para
+- **09:59.00** uma ideologia, você tem que saber contar
+- **10:00.72** boas histórias, né? É, entender de
+- **10:02.76** pessoas, saber contar boas histórias.
+- **10:04.64** assim para envolver.
+- **10:06.20** Exatamente. Então a grande questão é
+- **10:07.84** essa, marketing ideológico é isso, é
+- **10:09.04** contar uma história sobre uma tribo.
+- **10:11.04** É contar, contar uma história sobre quem
+- **10:12.48** somos, sobre em que acreditamos, contra
+- **10:15.20** quem lutamos, quem seguimos. Ué, eu não
+- **10:17.76** falei de produto até agora.
+- **10:20.04** Só que
+- **10:21.04** não importa o produto. Produto é
+- **10:22.64** commodity, não importa o produto que
+- **10:24.56** você vende. Se eu te convencer da minha
+- **10:26.52** visão de mundo, você compra a calota do
+- **10:27.88** meu sapato. É por isso que as pessoas
+- **10:29.52** compram dos influencers o que eles
+- **10:30.84** venderem, é porque eles compram a
+- **10:32.12** ideologia, a visão de mundo, a
+- **10:34.00** identificação mimética com o líder, né?
+- **10:36.56** Ó, isso aqui já foi um grande, um belo
+- **10:38.40** de um insight. Por favor, dê o like se
+- **10:40.52** você ainda não deu o like nesse podcast,
+- **10:42.44** porque assim
+- **10:43.08** Verdade. Inovador. Já até para terminar
+- **10:45.08** o que o que acha agora.
+- **10:46.44** Não, calma. Segura, segura.
+- **10:48.64** Segura que tem muita pergunta que a
+- **10:49.96** gente traz do Davi. E cara, muito legal,
+- **10:51.88** adorei esse conceito inicial porque eu
+- **10:53.32** consigo ver que as maiores organizações
+- **10:55.20** do mundo, elas vendem conceitos e não
+- **10:57.60** produtos. Depois que elas vendem o
+- **10:59.36** conceito, qualquer produto a gente
+- **11:00.96** compra. E quando a gente traz isso para
+- **11:02.68** o digital, que é um mercado novo, mas
+- **11:04.20** baseado em fundamentos antigos, a gente
+- **11:06.88** consegue ver a aplicação disso e o
+- **11:08.12** mercado que naturalmente vai chegar no
+- **11:09.84** seu ponto de maturação máxima já já.
+- **11:11.88** Então se você consegue antecipar esse
+- **11:13.52** movimento, nossa, muito bom, parabéns
+- **11:15.56** pela visão. Estamos juntos. E entrando
+- **11:18.12** agora um pouco nessa questão de criação
+- **11:19.60** de movimento, né? Tem um ou outro player
+- **11:21.64** que fala de movimento, o que é legal,
+- **11:23.36** mas eu gosto de, eu gosto de querer esse
+- **11:25.28** bate-papo porque você tem uma
+- **11:26.16** metodologia por trás disso, não é só um,
+- **11:29.04** uma idealização. Então falando sobre a
+- **11:31.48** sua metodologia de movimento, o que é
+- **11:33.20** que ela é na prática? Exato, que massa,
+- **11:35.72** mano. Primeiro, vamos desmistificar uma
+- **11:38.04** coisa. Por que que eu sou o número um de
+- **11:39.68** criação de movimento? Eu, eu número um,
+- **11:41.20** Davi? Eu vi o Pablo Marçal falar disso
+- **11:43.32** anos atrás. É, só que o Pablo fala de
+- **11:45.20** várias coisas e menciona esse termo. Eu
+- **11:47.16** só me posiciono a partir disso.
+- **11:49.36** Entende? Essa é a grande diferença. Para
+- **11:51.44** mim, criação de movimento, ela não é uma
+- **11:54.16** ferramenta dentro de algo. Ela é o todo.
+- **11:57.24** Ela é o meu posicionamento como um todo.
+- **11:58.88** Ela é aquilo que eu falo. Justamente por
+- **12:00.32** isso eu organizei uma metodologia. Que
+- **12:01.80** que eu entendi? Falando de metodologia,
+- **12:04.36** se você olhar comigo, as grandes
+- **12:06.28** revoluções da história,
+- **12:08.04** os grandes
+- **12:09.28** movimentos políticos, ditaduras, grandes
+- **12:11.76** marcas e os maiores lançamentos do
+- **12:13.28** mercado digital, você percebe um padrão.
+- **12:15.72** Padrão esse que existe em quatro
+- **12:16.96** princípios. Um grande ideal, um líder
+- **12:19.48** corajoso, um inimigo ameaçador e uma
+- **12:21.36** comunidade identificada. Tudo que
+- **12:23.20** aconteceu de importante na história
+- **12:24.76** seguiu esse workflow, seguiu esse
+- **12:26.80** playbook, seguiu esse passo-a-passo. Que
+- **12:29.28** que eu fiz? Eu organizei isso.
+- **12:31.12** E eu transformei em uma estrutura que
+- **12:32.60** você pode utilizar nas suas campanhas
+- **12:34.68** para ter multiplicação de vendas, uma
+- **12:36.32** marca muito mais conhecida, dominar a
+- **12:38.44** arte de mover multidões e construir uma
+- **12:40.36** comunidade
+- **12:41.60** que não só gosta do seu produto, mas são
+- **12:44.04** fiéis e evangelizadores da sua causa, o
+- **12:46.76** que é muito mais profundo, o que é uma
+- **12:48.44** identificação muito mais intrínseca com
+- **12:51.08** o cliente, o que te faz, obviamente,
+- **12:52.92** liderar o seu mercado. Eu quero que
+- **12:54.52** vocês imaginem comigo uma pirâmide com
+- **12:56.80** quatro níveis. Você tem empresa ou
+- **12:59.32** expert, marca, tribo, movimento.
+- **13:03.12** Então é, quem tá aqui embaixo, em
+- **13:04.88** empresa, é qualquer CNPJ aberto. Empresa
+- **13:07.28** é empresa, se você comunica como uma
+- **13:08.56** empresa, você já perdeu o jogo. Marca,
+- **13:10.68** eu construo significado.
+- **13:13.12** Eu construo história.
+- **13:14.76** Eu construo relacionamento. Só que
+- **13:16.80** marcas, tem várias marcas e as marcas
+- **13:18.44** também concorrem entre si. Onde que você
+- **13:20.32** começa a mudar de jogo? Quando você se
+- **13:21.80** comunica como uma tribo,
+- **13:23.40** como uma comunidade. Só comunidade por
+- **13:25.44** comunidade, a Cracolândia também é uma
+- **13:26.88** comunidade, são pessoas com os mesmos
+- **13:28.16** interesses, fumar crack. Que que é um
+- **13:29.76** movimento? É quando existe uma causa
+- **13:31.64** maior que move essa comunidade. Então
+- **13:33.96** toda a minha tese de marketing, toda a
+- **13:36.08** maneira com que eu construo o marketing,
+- **13:37.88** é sempre baseado em ter uma grande causa
+- **13:39.52** para seguir,
+- **13:40.68** um grande inimigo para combater, um
+- **13:42.52** líder para ser, né, exemplo daquilo ali
+- **13:45.64** e uma comunidade com suas histórias,
+- **13:47.48** práticas e regras próprias. Isso cria
+- **13:49.88** mais LTV, no caso, quantas vezes o
+- **13:52.48** cliente compra de você, isso diminui o
+- **13:54.44** teu CAC, faz você atrair as pessoas mais
+- **13:56.92** facilmente e vender mais barato para
+- **13:58.44** elas, porque aumenta a força e o poder
+- **14:00.60** de impacto da sua mensagem.
+- **14:02.68** Uau. Percebe? Uhum. E, e quando a gente
+- **14:04.96** tá falando assim, criar comunidade, o
+- **14:07.12** que que você
+- **14:08.40** vê com a sua experiência e até você
+- **14:10.28** ajuda, né, nos seus clientes,
+- **14:12.88** para terem como principal ponto para
+- **14:16.20** conseguir, conseguir conectar com a
+- **14:17.88** audiência e criar comunidade a ponto de
+- **14:19.80** eles serem seguidores, eh, fiéis da sua
+- **14:22.64** marca, da, enfim, criarem uma tribo
+- **14:24.76** mesmo. Que que um cara precisa ter para
+- **14:26.56** ser um líder de uma comunidade? Então,
+- **14:28.48** para ser líder de movimento, né, que é
+- **14:29.88** como eu chamo os meus clientes, a minha
+- **14:31.76** comunidade, e eu digo que é assim que as
+- **14:33.36** pessoas têm que se posicionar,
+- **14:34.32** inclusive. Não como professor, não como
+- **14:36.36** empresário, como líder de movimento, é
+- **14:37.96** outra frequência. Mas a grande coisa
+- **14:40.00** aqui é, como é que eu construo uma
+- **14:41.44** comunidade forte? O que que é uma
+- **14:42.56** comunidade forte? Imagina a primeira
+- **14:44.48** comunidade da história, uma tribo em
+- **14:45.84** volta de uma fogueira. Como se organiza
+- **14:47.88** uma tribo em volta de uma fogueira? O
+- **14:49.16** que faz uma tribo ser uma tribo? Pensa
+- **14:50.84** na sua religião. Você tem histórias
+- **14:53.12** sempre repetidas, práticas sempre
+- **14:55.16** repetidas e regras sempre seguidas. Eu
+- **14:57.36** chamo de MRD, mito, rito e doutrina.
+- **15:00.72** Então você tem histórias, práticas e
+- **15:03.04** regras que moldam o imaginário daquela
+- **15:05.28** comunidade. Você quer um exemplo? Algum
+- **15:07.08** de vocês é cristão?
+- **15:09.20** Católico? Não? Sim. Beleza, beleza.
+- **15:11.84** Catolicismo, vamos pensar. O
+- **15:13.28** catolicismo, ele tem um livro, né, um
+- **15:15.44** livro mitológico do catolicismo.
+- **15:17.68** Mitologos, é lógico e histórica. Ele tem
+- **15:20.28** ali uma história sobre aquela tribo.
+- **15:23.56** E a gente tem três tipos de história. A
+- **15:25.00** gente tem uma história de criação,
+- **15:27.16** Gênesis e o Primeiro Testamento. A gente
+- **15:29.20** tem uma jornada do líder, Segundo
+- **15:31.32** Testamento, história de Jesus. E no meio
+- **15:33.28** desse caminho a gente tem várias micro
+- **15:34.56** narrativas, várias pequenas historinhas
+- **15:36.84** que são contadas, parábolas que são
+- **15:38.56** contadas para colocar crenças em você,
+- **15:41.56** para dizer como você deve viver a sua
+- **15:43.04** vida.
+- **15:44.00** Então essas histórias moldam o
+- **15:45.32** imaginário da tribo, é o M, mito, que é
+- **15:47.48** o primeiro princípio de comunidade.
+- **15:49.04** Segundo, rito, você passa em frente à
+- **15:50.88** igreja, você faz assim. Você vai à missa
+- **15:52.96** todo domingo, você reza antes de dormir
+- **15:55.00** e quando acorda.
+- **15:56.48** São práticas. Você tem um símbolo único.
+- **15:59.76** Então a gente tem princípios, né, como o
+- **16:01.56** símbolo. A gente tem uma doutrina
+- **16:03.48** também.
+- **16:04.60** Os mandamentos, os pecados capitais, que
+- **16:06.96** que a gente acredita e que que a gente
+- **16:08.20** não acredita. Não é à toa que eles são o
+- **16:09.96** movimento mais bem-sucedido da história,
+- **16:11.92** né? Fizeram um lançamento 2023 anos
+- **16:14.68** atrás e tão com o carrinho aberto até
+- **16:16.48** hoje. É verdade. O maior LTV. Né? Por
+- **16:18.68** quê? Porque existe o maior LTV do mundo.
+- **16:21.52** Jesus é o maior expert da história e a,
+- **16:25.84** o catolicismo, o cristianismo no geral,
+- **16:27.84** é a empresa mais bem-sucedida. Nunca
+- **16:29.76** existiu marca mais bem-sucedida do que o
+- **16:31.64** cristianismo. Você vê a cruz, você sabe,
+- **16:33.52** você entende, você pega aquele conceito.
+- **16:35.52** Então a grande coisa é, mito, rito e
+- **16:37.68** doutrina, histórias, práticas e regras
+- **16:39.56** comuns entre umas pessoas. Isso forma
+- **16:41.52** uma comunidade. Mas eu, eu entendo que
+- **16:43.44** assim, e aí você me corrige se eu tiver
+- **16:45.12** errada.
+- **16:46.08** A pessoa para chegar nesse nível de
+- **16:48.48** influência de uma comunidade, de uma, de
+- **16:50.96** um, de, de criar movimento, ela precisa
+- **16:53.24** já ter um, as suas ideologias muito bem
+- **16:55.44** estabelecidas, né? Para que com a
+- **16:57.64** exposição delas, você consiga trazer
+- **17:00.40** pessoas que se identifiquem. Exato. É
+- **17:02.56** por isso que é uma das primeiras coisas
+- **17:03.80** que a gente faz quando a gente pega um
+- **17:04.96** novo cliente ou quando a gente aplica
+- **17:06.32** nas nossas imersões presenciais, por
+- **17:07.84** exemplo, é extrair o teu sistema de
+- **17:09.44** crenças.
+- **17:10.52** Quais são as coisas em que você acredita
+- **17:12.08** e que você não acredita? Como você
+- **17:13.88** acredita que deveria ser o mundo? Que
+- **17:15.68** coisas você luta contra? Que coisas você
+- **17:17.68** luta a favor?
+- **17:19.16** Como você quer ser lembrado depois da
+- **17:20.40** sua morte? Isso é muito mais importante
+- **17:21.84** do que tudo, porque é o cerne da sua
+- **17:24.12** mensagem, é a causa que as pessoas vão
+- **17:26.12** seguir, que é muito mais importante do
+- **17:27.76** que se o produto é bom ou ruim. É muito
+- **17:29.12** mais profundo. É legal dizer isso porque
+- **17:31.08** às vezes a gente tá aqui falando, ah,
+- **17:32.32** líder de movimento e tal, e aí as
+- **17:34.32** pessoas que tão aqui assistindo acham
+- **17:35.88** que é uma coisa simples, já vão para
+- **17:37.60** esse lugar propriamente, mas é todo um,
+- **17:40.56** um trabalho interno que tu tem que
+- **17:41.88** fazer, tu tem que entrar, olhar para
+- **17:44.12** dentro de si e ver quais são as suas
+- **17:45.64** crenças e, e como é que você vai se
+- **17:47.44** posicionar diante do mundo com elas ou
+- **17:49.64** sem elas ou transformá-las. Exato, mas é
+- **17:52.04** uma escolha.
+- **17:53.20** Porque pensa comigo, ou você é líder ou
+- **17:54.80** você é liderado.
+- **17:56.08** Justo. Ou você conduz ou você é
+- **17:57.72** conduzido.
+- **17:59.00** Então não é para todos. Meu conteúdo não
+- **18:01.08** é para todos. E por que que eu era
+- **18:02.44** underground até pouco tempo atrás? Eu
+- **18:04.60** comecei a viralizar porque eu comecei a
+- **18:05.80** viralizar conteúdo sobre outras coisas,
+- **18:07.52** as pessoas começaram a me conhecer. Mas
+- **18:09.20** sobre criação de movimento é muito
+- **18:10.48** difícil viralizar. Por quê? Porque é um
+- **18:12.52** assunto profundo que trata do mecanismo
+- **18:15.72** sociológico mais poderoso do mundo
+- **18:17.64** aplicado ao marketing, que é a
+- **18:19.08** capacidade de arrastar multidões a
+- **18:20.68** acreditar em alguma coisa. Isso move a
+- **18:22.36** humanidade.
+- **18:23.64** Isso destrói e cria governos. Isso muda
+- **18:27.00** e desmuda religiões. Então a grande
+- **18:29.08** coisa é, qual que é o lugar do líder de
+- **18:31.44** movimento? O líder de movimento, ele é
+- **18:33.16** aquele que escolhe honrar a própria
+- **18:34.96** história, extrair a essência dele e
+- **18:37.28** transformar em uma narrativa que arrasta
+- **18:39.08** multidões. E você que tá do outro lado e
+- **18:40.80** quer se posicionar na internet, você tem
+- **18:42.16** que entender que esse é o jeito certo. A
+- **18:43.88** maior parte das pessoas vai falar assim
+- **18:45.00** para você, olha o que o seu cliente quer
+- **18:48.04** e se posicione a partir do que o seu
+- **18:49.20** cliente quer. Não.
+- **18:50.72** Um, vamos lá. Se você entende de
+- **18:52.60** sociologia, você sabe que o teu cliente
+- **18:54.20** quer o que você quiser que ele queira.
+- **18:56.32** Senão a gente não vendia para público
+- **18:57.56** frio.
+- **18:58.52** Você só vende para público frio porque
+- **18:59.68** você cria uma narrativa na cabeça do
+- **19:00.92** cara e ele passa a querer aquilo, você
+- **19:02.12** gera um desejo. Justo. Hã, você gera um
+- **19:04.16** desejo na cabeça do cara, ele não
+- **19:05.28** precisa do teu produto de dropshipping.
+- **19:07.52** Você foi lá e fez ele precisar do
+- **19:09.16** negocinho que faz assim. Então essa é a
+- **19:11.04** coisa, né? Então dá, desejos podem ser
+- **19:13.52** moldados. Qual que é o jeito certo de
+- **19:15.48** você se posicionar? Você precisa ter a,
+- **19:17.96** a interseção
+- **19:19.48** entre quem é você
+- **19:21.84** e o que de você a sua comunidade quer.
+- **19:25.68** Então é assim, primeiro eu deixo crenças
+- **19:27.48** muito claras, a maneira com que eu vejo
+- **19:29.44** o mundo muito claro no meu negócio. Eu
+- **19:31.32** atraio pessoas que se conectam com essas
+- **19:33.08** crenças, depois eu vejo as dores e
+- **19:34.52** desejos e vendo alguma coisa para elas.
+- **19:36.52** Entendeu? Mas todo o processo correto de
+- **19:38.64** atração das pessoas é atrair a partir do
+- **19:40.76** que você acredita, porque a atração é
+- **19:43.00** muito mais profunda. Se eu te atraio só
+- **19:45.04** por esse produto e você tem um produto
+- **19:47.08** mais barato ou diferentinho, você muda.
+- **19:49.12** Agora se você comprou a a
+- **19:50.80** dessa água,
+- **19:52.00** dificilmente você vai mudar. É por isso
+- **19:53.40** que você tem orgulho de dizer "lá em
+- **19:55.04** casa é tudo Apple", mas não tem orgulho
+- **19:56.68** de dizer "lá em casa é tudo Samsung".
+- **19:59.16** É porque existe uma relação ideológica.
+- **20:02.88** Entende? Então, não, não é fácil. E não,
+- **20:05.76** não é uma coisa que você vai construir
+- **20:06.96** do dia para noite, mas é a forma mais
+- **20:09.28** poderosa de você se posicionar.
+- **20:11.48** É uma construção. Você vai extraindo as
+- **20:13.24** suas crenças, criar o teu grande ideal,
+- **20:14.76** criar teu inimigo, é um processo, existe
+- **20:16.16** um método para isso. Não é ah, só um
+- **20:18.32** conceito, existe método. Só que
+- **20:20.80** leva tempo, assim como tudo que dá
+- **20:22.12** resultado. Não adianta você achar que é
+- **20:23.60** mais uma formulinha mágica. O que eu
+- **20:25.36** menos quero é que agora as pessoas
+- **20:27.00** passem a ver criação de movimento como o
+- **20:28.88** novo funil americano, né? A nova
+- **20:31.00** estratégia oculta secreta que em três
+- **20:32.76** dias você tem resultado. Não, é difícil
+- **20:34.08** para tá? E é para ser.
+- **20:36.88** Cara, eu tirei uma dúvida que me surgiu
+- **20:38.72** aqui enquanto você tava falando.
+- **20:40.60** Quando a gente tem a criação, vamos
+- **20:42.20** supor que eu crie um movimento, isso me
+- **20:43.84** gera um CAC excelente, o custo de
+- **20:45.84** aquisição por cliente, que a galera vai
+- **20:47.36** vindo ali meio que automático, porque as
+- **20:49.60** pessoas querem seguir alguém. E você
+- **20:51.48** gera LTV, que é vender mais uma, mais de
+- **20:53.76** uma vez para a mesma pessoa, porque você
+- **20:55.20** acaba construindo um relacionamento e
+- **20:57.68** aquela pessoa quer comprar de você quase
+- **20:59.88** que independente do que você tenha a
+- **21:01.56** ofertar. Aham. OK. No livro do Philip
+- **21:04.56** Kotler, Marketing 4.0, ele fala que o
+- **21:06.56** último passo da jornada de um cliente é
+- **21:08.56** ele se tornar um advogado da marca, que
+- **21:10.64** é a galera que vai matar e morrer por
+- **21:12.36** você, que é o que a galera da Apple e
+- **21:13.60** Samsung faz um contra os outros. Mas
+- **21:16.12** quando eu penso em formação de
+- **21:17.72** movimento, eu, eu imagino que eu esteja
+- **21:19.60** bem errado.
+- **21:20.68** Parece que eu tô construindo algo
+- **21:22.48** baseado naquilo que eu acredito, é a
+- **21:24.40** minha verdade ou o que eu quero que as
+- **21:25.92** pessoas acreditem que é a minha verdade.
+- **21:28.24** E as pessoas vão me seguir.
+- **21:31.20** Enquanto quando eu visualizo muito o
+- **21:32.96** mercado presente do digital, parece que
+- **21:35.36** eu faço uma pesquisa para encontrar as
+- **21:37.40** pessoas e baseado nisso eu vou até elas.
+- **21:41.24** Parece que é como se eu tivesse
+- **21:42.08** invertendo a polaridade do marketing.
+- **21:44.88** Então
+- **21:45.88** baseado nessa construção, tá? Eu tava
+- **21:47.44** tipo, não posso ficar confuso, porque é
+- **21:48.88** um negócio importante.
+- **21:50.32** Vamos lá.
+- **21:51.60** Dando uma pesquisada no seu conteúdo,
+- **21:53.16** você fala que não adianta você
+- **21:55.36** simplesmente pesquisar o indivíduo, você
+- **21:56.84** tem de pesquisar principalmente o meio
+- **21:58.36** que ele vem, para entender quem é a sua
+- **22:00.36** persona. Só que
+- **22:02.40** partindo do pressuposto de que o que eu
+- **22:03.88** falei tá correto,
+- **22:05.36** onde é que entra a pesquisa na criação
+- **22:07.64** de movimento? É que são passos.
+- **22:10.92** Na minha visão, não existe você criar
+- **22:13.36** algo para a audiência sem saber quem é
+- **22:14.64** você. Tu vai tá botando uma máscara.
+- **22:16.84** Hum. Você vai tá vivendo um arquétipo
+- **22:19.04** que você acha que é o que a tua
+- **22:19.88** audiência quer. Aí tu bota um terninho,
+- **22:21.28** vai fazer uma cara de mal, vai dizer
+- **22:22.40** "não, minha audiência quer o governante,
+- **22:23.64** então eu tenho que ser o governante".
+- **22:25.28** Exato. "Minha audiência quer uma
+- **22:26.16** mentoria high ticket, então eu tenho que
+- **22:27.60** ser o high ticket. A minha audiência
+- **22:29.36** quer isso aqui". Então, então você fica
+- **22:30.72** moldando a sua identidade ao que os
+- **22:32.00** outros querem.
+- **22:33.76** É o, passos.
+- **22:35.76** Primeiro sei muito claro quem eu sou.
+- **22:38.12** Primeiro sei muito claro o que eu tenho
+- **22:39.36** para entregar. Sei muito claro a
+- **22:40.96** mensagem que eu tenho para o mundo.
+- **22:43.44** Depois eu mapeio ideologicamente a minha
+- **22:45.92** persona.
+- **22:47.08** Eu não mapeio só aqueles dados IBGE. Ah,
+- **22:49.40** onde mora, quantos anos tem? Isso é
+- **22:50.88** importante? É, mas tem que mapear desejo
+- **22:52.80** e credo também.
+- **22:54.28** Que coisa as pessoas quer,
+- **22:55.88** que coisa ela não quer e que coisas ela
+- **22:57.84** acredita e não acredita.
+- **23:00.04** Você entende a identidade cultural do
+- **23:01.96** teu cliente. E aí você adapta a tua
+- **23:04.16** narrativa tendo claro o que você é para
+- **23:06.56** a persona. Hum, que massa, cara. Mas eu
+- **23:08.72** primeiro mapeio quem eu sou.
+- **23:11.04** Dentro antes de fora. Porque se dentro
+- **23:13.80** antes de fora, eu só preciso ajustar a
+- **23:15.24** narrativa.
+- **23:16.32** Se é fora antes de dentro, eu vou ter
+- **23:17.64** uma crise de identidade.
+- **23:19.44** É, cara.
+- **23:19.88** Mais tem no mercado digital.
+- **23:21.24** Exatamente, é o que mais tem. E assim,
+- **23:22.88** você tem 21 anos. Parece aqui que a
+- **23:25.16** gente tá conversando com um senhor de
+- **23:26.56** 80. Pela experiência de, de vida e aí, e
+- **23:30.24** aí entrando até no que você falou, que a
+- **23:32.28** pessoa precisa se mapear por dentro para
+- **23:34.16** depois pensar em criação de movimento e
+- **23:36.96** tudo mais, como é que foi esse processo
+- **23:38.28** para ti?
+- **23:39.44** Dificultoso, tá até hoje. Eu acho que é
+- **23:41.44** um processo infinito, né? O tal do
+- **23:42.80** autoconhecimento.
+- **23:44.52** Que é, cara, um processo interno e
+- **23:46.00** eterno. Nunca vai acabar. Eu vou tá me
+- **23:48.04** conhecendo até o dia que eu morrer e
+- **23:49.40** depois que eu morrer, para onde seja,
+- **23:51.24** seja lá que eu for, eu também vou tá
+- **23:53.52** continuando a me conhecer. Só que a
+- **23:56.08** minha grande diferença para
+- **23:58.48** a maior parte das pessoas que não chegam
+- **23:59.92** nessa conclusão é que eu sempre fui
+- **24:01.04** muito mais questionador. Então meu
+- **24:02.84** problema da adolescência era quem é
+- **24:04.16** Deus? O que eu tô fazendo aqui? Qual que
+- **24:06.04** é o objetivo da minha vida?
+- **24:07.56** A grande diferença é que eu tive esse
+- **24:08.36** problema cedo. Então eu fui buscar
+- **24:10.72** respostas para ele cedo também. E muito
+- **24:13.52** de eu querer ajudar as pessoas a serem
+- **24:15.16** líderes de movimento, empreendedores a
+- **24:16.96** serem líderes de movimento é
+- **24:18.68** um,
+- **24:19.68** eu entendo que o Brasil só muda assim.
+- **24:21.76** Eu digo que o que a gente tá fazendo não
+- **24:23.48** é ajudar marqueteiros a faturarem mais,
+- **24:25.80** é construir um país líder no mundo com
+- **24:27.72** empresas líderes de mercado comandadas
+- **24:29.84** por líderes de movimento.
+- **24:31.68** É trazer soberania para a identidade do
+- **24:34.32** brasileiro, do empreendedor, que é quem
+- **24:36.52** realmente pode mudar as coisas, do
+- **24:38.16** empresário, do influenciador, que
+- **24:40.20** influencia muita gente e a gente pode
+- **24:41.92** mudar a educação do país assim. Então a
+- **24:43.84** grande coisa é
+- **24:45.48** quando a gente fala de criação de
+- **24:46.64** movimento, na verdade é um processo de
+- **24:48.04** olhar para dentro.
+- **24:49.40** Entender quem eu sou nesse mundo, porque
+- **24:50.96** o meu movimento é uma manifestação de
+- **24:52.64** quem eu sou na terra.
+- **24:54.16** Como é que eu olho para quem eu sou
+- **24:55.16** nesse mundo? Você olha para pai e mãe.
+- **24:56.92** Você olha para a ancestralidade. Você
+- **24:58.64** olha para o que você veio fazer aqui,
+- **25:01.36** de fato.
+- **25:02.92** Hã? Eu não seria quem sou
+- **25:05.40** sem ter clareza de quem fui
+- **25:08.04** e de quem esteve antes de mim. Eu sou
+- **25:10.52** filho de líderes de movimento.
+- **25:12.48** Meus pais tem um movimento chamado Viva.
+- **25:14.44** Né? Eles tem um movimento, eles tem uma
+- **25:15.92** visão de mundo de, cara, a gente pode
+- **25:19.00** mudar as coisas. Eu acho que na verdade
+- **25:21.60** tudo isso se resume a você reconhecer
+- **25:23.20** que dentro de você existe uma chama, que
+- **25:25.08** é uma chama que diz assim
+- **25:26.84** "as coisas não são como são".
+- **25:29.44** Eu não aceito elas como são.
+- **25:31.36** Eu torno elas o que elas podem ser.
+- **25:34.04** E é esse tipo de mentalidade que muda
+- **25:35.44** uma nação.
+- **25:36.48** Então é, só você reconhecer que dentro
+- **25:38.16** de você existe uma chama, uma causa
+- **25:39.72** maior, que muita gente tá esperando por
+- **25:41.52** você.
+- **25:42.64** Tem muita gente esperando hoje pelo que
+- **25:44.40** você tem dentro de você para dizer para
+- **25:46.04** essas pessoas. E é como Martin Luther
+- **25:47.84** King dizia "o que preocupa o mundo não é
+- **25:50.32** o barulho dos maus, é o silêncio dos
+- **25:52.16** bons".
+- **25:53.12** Então enquanto as pessoas tem essa
+- **25:54.32** renúncia em olhar para dentro
+- **25:56.32** e acham que isso aqui é papo de
+- **25:57.24** maconheiro, né? Ah, nada aqui, aqui,
+- **25:59.60** olhar para dentro nada, eu quero fazer
+- **26:00.84** dinheiro.
+- **26:01.84** É porque você não entendeu. Um, você nem
+- **26:03.12** ganhou dinheiro e dois, você nem
+- **26:04.12** entendeu o que que é a vida.
+- **26:05.80** Entende?
+- **26:06.88** Uau.
+- **26:07.88** Muito bom.
+- **26:08.92** Pô, se você, se você um dia aparecer
+- **26:10.68** usando Samsung, eu ia ficar muito
+- **26:12.56** chateado. Muito
+- **26:14.64** Eu ia ficar decepcionado. No mínimo
+- **26:17.12** incrédulo. Por quê? Porque você
+- **26:19.40** representa muito o movimento da Apple,
+- **26:21.68** né? De questionar o status quo. E eu era
+- **26:23.60** anti-Apple, tá? Eu consigo imaginar isso
+- **26:25.36** também. Eu era na época de comunista. Na
+- **26:26.96** época de comunista. Eu era anti-Apple,
+- **26:28.72** cara. Eu falava "não, o iPhone nem é tão
+- **26:30.68** bom assim. Não precisa de iPhone nada,
+- **26:34.48** qualquer celular serve, capitalismo
+- **26:36.12** selvagem". É a primeira vez que eu
+- **26:37.76** comprei um negócio desse aqui, eu falei
+- **26:38.84** "AirDrop, né?"
+- **26:41.04** Nunca mais saiu. Que negócio bem feito
+- **26:43.92** para caramba. Comecei a pesquisar a
+- **26:45.48** história do Steve Jobs, todo o movimento
+- **26:47.16** que ele construiu e vi que é realmente
+- **26:48.88** uma empresa que é legal. Porque é uma
+- **26:50.56** coisa interessante de falar.
+- **26:52.32** Think different, que é o movimento da
+- **26:54.76** Apple, o grande ideal e a gente entra na
+- **26:56.32** metodologia profundamente depois,
+- **26:58.64** não é só uma frase, não é só um slogan,
+- **27:00.80** é uma filosofia de negócio.
+- **27:02.80** É different na embalagem, é different na
+- **27:04.84** logo que é uma maçã, é different na sede
+- **27:06.84** deles que parece uma nave espacial, é
+- **27:08.60** different em tudo.
+- **27:10.20** Então criação de movimento também é
+- **27:12.04** assumir a sua mensagem como código de
+- **27:14.12** conduta,
+- **27:15.16** teu e da tua comunidade.
+- **27:17.44** É claro que isso cria mais faturamento,
+- **27:18.76** é óbvio, mas não é sobre isso. Aham.
+- **27:21.16** Entendeu? A gente fala de faturamento
+- **27:22.36** porque é a copy que
+- **27:23.88** engaja as pessoas que tão do outro lado,
+- **27:26.28** né? Era a copy que eu tava buscando
+- **27:28.12** inicialmente quando eu comecei no
+- **27:29.24** digital. Só que depois de um tempo eu
+- **27:31.04** comecei a perceber que eu tenho uma
+- **27:32.04** parte de Deus na mão.
+- **27:33.72** Eu consigo me comunicar de maneira
+- **27:35.60** onipresente.
+- **27:37.20** E quanto mais eu botar em tráfego, mais
+- **27:38.64** onipresente eu sou.
+- **27:40.32** Eu consigo escalar minha mensagem de
+- **27:42.60** forma onipotente,
+- **27:44.60** por várias mídias diferentes e agora com
+- **27:46.56** inteligência artificial até onisciente a
+- **27:48.48** gente consegue ser.
+- **27:49.72** Então a gente democratizou, Deus
+- **27:52.04** democratizou para a gente uma parte dele
+- **27:53.64** para a gente fazer revolução, para a
+- **27:55.12** gente fazer as pessoas evoluírem,
+- **27:56.40** Olha que visão interessante sobre a
+- **27:58.60** tecnologia
+- **28:00.16** e digital e principalmente inteligência
+- **28:03.20** artificial. Bem bonito.
+- **28:04.80** para mim é isso. O digital é uma parte
+- **28:06.44** de Deus que ele deu para a gente, para a
+- **28:07.92** gente ser um pouco mais dele, porque no
+- **28:09.24** fundo a gente é, né? Ele é a gente, a
+- **28:11.08** gente é ele, é tudo a mesma coisa. É, a
+- **28:13.48** gente, é Deus está no centro da nossa
+- **28:15.04** alma.
+- **28:15.84** Então na verdade, o digital é assim,
+- **28:17.72** galera, os bons mensageiros agora tem
+- **28:19.68** voz. Vai, abre uma live aí.
+- **28:22.12** Tipo assim, ele fez isso de propósito
+- **28:24.04** para ver se você se toca, né?
+- **28:27.04** Tudo é de propósito. Nada nessa terra
+- **28:28.84** não é de propósito. Eu acredito nisso
+- **28:30.60** também. Eu também, eu gosto disso. É. Ô,
+- **28:33.56** mas vamos supor que, beleza, eu tenho
+- **28:35.08** uma comunidade, eu tenho pessoas que
+- **28:38.64** estão acreditando na minha mensagem.
+- **28:41.88** Como é que eu posso fazer com que essas
+- **28:43.24** pessoas deixem de ser simplesmente
+- **28:45.32** clientes
+- **28:46.88** para eles, para que eles realmente se
+- **28:48.40** sintam pertencentes de algo maior, que é
+- **28:50.52** no caso do movimento? Eu tenho que ter o
+- **28:52.24** MRD,
+- **28:53.28** histórias, práticas e regras, mas eu
+- **28:54.72** tenho que ter a
+- **28:56.40** quatro, o quarteto fantástico principal
+- **28:58.04** do movimento, que é uma causa, um
+- **29:00.00** inimigo e um líder.
+- **29:02.28** Então, o que que eu tenho que fazer com
+- **29:03.72** essa comunidade? Esses clientes, eles
+- **29:05.24** tem que ter uma causa maior clara
+- **29:07.32** e um inimigo claro. A favor do que a
+- **29:09.44** gente luta? Para que que você tá
+- **29:10.44** comprando o meu produto? Você tá
+- **29:11.80** comprando porque a gente junto está
+- **29:13.40** construindo X.
+- **29:15.32** Você sai de uma comunicação de produto e
+- **29:17.32** entra numa comunicação de crença, é um
+- **29:18.88** modo de se comunicar.
+- **29:20.76** Você se comunica falando sempre dessa
+- **29:22.44** causa maior e as pessoas passam a ser
+- **29:24.24** arrastadas para essa causa maior, não só
+- **29:26.68** por, ah, o produto dele é bom, mas
+- **29:28.96** estamos juntos construindo aquilo ali e
+- **29:30.48** lutando contra aquele lá.
+- **29:32.96** Isso gera na pessoa muito mais forte.
+- **29:36.00** Qual lançamento tu acha que fatura mais?
+- **29:38.56** Não, eu não quero nem mais falar de
+- **29:39.48** produto agora. Ah, não, não, a conversa
+- **29:41.56** é muito mais profunda. Mas tu entende
+- **29:43.08** que qual lançamento fatura mais? O que
+- **29:45.04** tem um produto, uma dor e uma solução ou
+- **29:46.64** o que tem um inimigo da nossa alma e uma
+- **29:48.84** causa que é o sei que da nossa vida.
+- **29:51.12** Verdade. Se a gente olhar para política
+- **29:52.68** e também para espiritualidade, a gente
+- **29:54.04** consegue ter essa resposta.
+- **29:55.08** Exatamente. Mas lançamento político e
+- **29:56.64** religioso é a mesma coisa.
+- **29:58.12** É, eu fiz um vídeo que já viralizou, já
+- **30:00.08** falei do problema, caiu meu Instagram,
+- **30:01.80** eu estou com outro Instagram agora,
+- **30:03.28** justamente porque eu fiz um vídeo "O que
+- **30:04.56** o nazismo nos ensina sobre lançamentos".
+- **30:06.92** Explicando como que Hitler ter tomado o
+- **30:09.32** poder na Segunda Guerra Mundial, você
+- **30:10.80** pode fazer um debriefing daquilo e é um
+- **30:12.20** lançamento em uma das duas narrativas.
+- **30:13.84** Eu ensino que você tem uma narrativa
+- **30:15.48** dual para fazer qualquer projeto. Ela
+- **30:17.44** pode ser feita em grande sonho ou grande
+- **30:19.12** ameaça. Então a gente tem um grande
+- **30:21.04** sonho a atingir ou uma grande ameaça.
+- **30:22.52** Daqui a pouco eu pego ali e mostro a
+- **30:24.36** estrutura. Existe uma estrutura exata de
+- **30:25.92** narrativa que você pode usar. Olha aqui
+- **30:27.88** então. A hora é essa. Só que é o meu
+- **30:29.72** livro, tá gente? Um dos meus livros. É,
+- **30:31.92** tem um outro saindo agora chamado De
+- **30:33.16** Lucro Para a História, que vai ser o meu
+- **30:35.00** livro de manifesto mesmo, mas esse aqui
+- **30:36.52** é o meu é o livro da nossa metodologia.
+- **30:38.08** Ó, tem a doutrina aqui, vira até uma
+- **30:40.28** estrela de Davi. Aí tem a toda estrutura
+- **30:42.36** da doutrina, como é que eu crio meu
+- **30:43.56** sistema de crenças. E aqui no final, a
+- **30:46.52** gente tem as narrativas ideológicas para
+- **30:48.76** venda. Né? Então a gente tem a narrativa
+- **30:51.08** baseada em medo e a narrativa baseada em
+- **30:52.84** sonho. A baseada em medo é: indignação,
+- **30:56.36** projeção do futuro, dor do presente,
+- **30:59.12** propõe uma luta, tem uma provação que
+- **31:01.20** normalmente é o carrinho aberto e tem
+- **31:02.96** uma recompensa.
+- **31:04.72** Quer fazer parte da comunidade, quer
+- **31:06.08** chegar na causa, ganhar alguma coisa. E
+- **31:08.12** quando a narrativa é baseada em sonho, a
+- **31:10.20** gente imagina um futuro, fala das dores
+- **31:12.28** do presente, tem uma jornada para o
+- **31:14.16** sonho como a jornada do herói, tem um
+- **31:15.88** limiar de chegada que é uma batalha
+- **31:17.44** final e uma recompensa. Entendeu? Tem as
+- **31:19.64** duas aqui, ó. Tanto essa aqui baseada em
+- **31:22.16** sonho,
+- **31:23.36** quanto essa aqui baseada em medo. São
+- **31:26.08** duas narrativas que se você olhar
+- **31:27.96** qualquer eleição, qualquer lançamento,
+- **31:29.80** qualquer religião, qualquer grande
+- **31:31.88** movimento na história, ele começou com
+- **31:33.60** uma dessas duas narrativas.
+- **31:35.60** Ó, uma uma dúvida que eu fiquei aqui
+- **31:37.24** agora.
+- **31:39.04** Eu ainda estou estou presa na idade.
+- **31:42.80** Como é que você é chegou é assim
+- **31:45.80** conectando
+- **31:46.52** a tua identidade? Achei que ia
+- **31:48.76** Eu quero entender porque você contou aí
+- **31:51.08** um pouco do seu background, mas hoje
+- **31:53.04** você é conselheiro de grandes
+- **31:54.96** empresários com 21 anos, tem toda essa
+- **31:57.20** experiência, você me contou, você teve
+- **31:58.80** várias experiências muito cedo e é por
+- **32:00.52** isso que hoje você tem toda a sua
+- **32:02.16** consciência. Mas como é que você chegou
+- **32:04.24** nessas pessoas e como é que você começou
+- **32:06.60** a se posicionar como conselheiro de de
+- **32:09.68** grandes líderes? Então, eu comecei dando
+- **32:12.56** umas consultorias.
+- **32:14.24** Parei de vender. Começou tudo com eu
+- **32:15.72** querendo ganhar um pouco mais de
+- **32:16.68** dinheiro, né? Foi um processo natural.
+- **32:18.48** Eu vendia copy isolada, eu vendia uns
+- **32:20.32** cursinho ali, uns cursinho aqui de coisa
+- **32:21.64** que eu nem acreditava, mas é que eu
+- **32:22.64** precisava de dinheiro.
+- **32:24.20** E eu comecei depois a vender pacote de
+- **32:25.92** consultoria. Então em vez de vender só
+- **32:29.44** uma VSL
+- **32:30.80** ou vender só alguns criativos e um vídeo
+- **32:33.20** de vendas, eu vendia a VSL junto com uma
+- **32:35.76** call para posicionamento arquetípico,
+- **32:37.56** uma call para criação de movimento,
+- **32:39.48** outra call para isso aqui e eu comecei a
+- **32:41.08** vender programas de consultoria.
+- **32:42.84** Assim, em vez de cobrar dois, eu cobrava
+- **32:45.04** 20.
+- **32:46.64** Entendeu?
+- **32:47.84** E eu tinha muito mais autoridade. Então
+- **32:49.44** na verdade o high ticket salvou a minha
+- **32:50.68** vida. Olha isso. Porque o que que eu
+- **32:52.52** fiz? Eu falei: "Cara, essa coisa que eu
+- **32:54.08** tenho vale muito". Foi um
+- **32:54.88** reconhecimento, eu falei: "Cara, eu
+- **32:55.76** tenho um conhecimento, velho".
+- **32:57.28** Que muito cara multimilionário chora e
+- **32:59.44** não tem.
+- **33:00.68** Que que eu posso fazer? Eu comecei a
+- **33:02.12** vender pacotes de consultoria. Não para
+- **33:04.08** os melhores do mercado.
+- **33:05.68** Primeiro.
+- **33:07.12** Não para os melhores do mercado, mas
+- **33:08.72** para pessoas que tinham dinheiro para
+- **33:09.88** pagar. Na época parcelavam lá quatro de
+- **33:12.04** cinco, dois de 10 e eu ganhava um
+- **33:14.04** dinheiro, pô, para mim estava
+- **33:15.00** maravilhoso. Entendeu?
+- **33:17.76** E eu comecei a entregar essas coisas e
+- **33:19.44** começou a dar resultado. Aí eu comecei a
+- **33:20.88** abrir mentoria em grupo.
+- **33:22.32** E mesmo assim ainda meio nos bastidores.
+- **33:23.96** Eu tinha meus grupinhos de mentoria ali,
+- **33:25.28** mas nada viralizador.
+- **33:27.40** Na verdade, o que fez eu chegar nos
+- **33:29.08** grandes caras e a gente falou desse
+- **33:30.72** assunto no restaurante, pode falar
+- **33:31.92** agora, foi cancelamento.
+- **33:34.68** Por quê? Polêmica.
+- **33:37.36** Eu entendi uma coisa.
+- **33:39.80** Um, audiência é igual a dinheiro. Dois,
+- **33:41.72** visibilidade é igual a dinheiro.
+- **33:43.52** E não importa se eu só atraio clientes
+- **33:45.12** qualificados. Se eu tenho visibilidade
+- **33:47.08** para caramba, as pessoas me veem, até as
+- **33:49.72** que eu quero.
+- **33:51.12** Então o que que eu pensei? Cara, como é
+- **33:52.56** que eu vou fazer para prospectar os
+- **33:53.88** caras mais do mercado?
+- **33:55.96** Eu não posso
+- **33:57.20** só rodar um anúncio, porque o CAC vai
+- **33:58.92** ser muito alto, né? Quanto eu vou pagar
+- **34:00.60** pelo lead de um cara muito bom? Eu não
+- **34:02.04** tenho esse dinheiro agora.
+- **34:03.52** Então eu fui no Sem Groselha Podcast do
+- **34:05.60** meu amigo Fermento de uma maneira
+- **34:06.84** altamente intencional e fui me arrumando
+- **34:09.36** uma treta atrás da outra, falei um monte
+- **34:11.20** de coisa. Sertanejo é música de corno e
+- **34:13.28** a Anitta ser top um do mundo é o fim da
+- **34:15.60** picada e é muito fácil ser famosa se
+- **34:17.92** você for mulher e gostosa. Várias.
+- **34:20.96** Que aconteceu? Os vídeos viralizaram.
+- **34:23.04** Foi cancelado. Fui cancelado várias
+- **34:24.72** vezes. Só que
+- **34:27.36** no fundo eu sabia que o meu cliente
+- **34:29.12** ideal
+- **34:30.08** por ser um cara de valores, por ser um
+- **34:31.44** cara inteligente, ele ia entender o que
+- **34:33.04** eu estava falando.
+- **34:34.32** Então eu jogava uma coisa muito polêmica
+- **34:36.04** para irritar o homem comum, mas um
+- **34:37.76** estudo psicanalítico por trás que o cara
+- **34:40.00** falava
+- **34:41.36** "Esse cara sabe alguma coisa que eu não
+- **34:42.40** sei". E ele me seguia.
+- **34:44.80** A maior parte dominante dos meus
+- **34:47.60** clientes de ultra alto ticket.
+- **34:50.40** Eu cobrei 70, 80, 100 mil reais em
+- **34:53.00** algumas consultorias.
+- **34:54.52** E esses caras me conheceram por polêmica
+- **34:56.28** que eu me envolvi. Foi aí que eu
+- **34:57.64** desenvolvi o funil CNP, que é crença,
+- **34:59.84** narrativa, promessa. É basicamente o
+- **35:01.96** seguinte, eu jogo um conteúdo de crença
+- **35:04.96** e impulsiono esse conteúdo de crença,
+- **35:06.68** algo viral. E a viralização tem um
+- **35:08.40** padrão, tá? É polêmica, crença forte,
+- **35:10.56** curiosidade e recompensa rápida ou
+- **35:12.64** afirmação contraintuitiva. Anota.
+- **35:15.24** Todo vídeo que tiver polêmica, crença
+- **35:17.52** forte, afirmação contraintuitiva,
+- **35:19.84** recompensa rápida ou curiosidade nos
+- **35:21.60** primeiros dois segundos, viraliza.
+- **35:24.36** Então eu coloquei isso,
+- **35:26.40** certo? Junto com uma crença forte minha,
+- **35:28.68** do meu movimento, que o meu cliente se
+- **35:30.64** identifica. Então o que que é o funil
+- **35:32.36** CNP? Primeiro eu gero identificação com
+- **35:34.20** os meus valores. Aí o cara me segue.
+- **35:36.52** Depois que ele virou minha audiência,
+- **35:38.24** ele recebe um vídeo view
+- **35:40.20** falando de criação de movimento.
+- **35:42.16** E aí os clientes certos que foram pegos
+- **35:43.72** naquela viralização massificada falam
+- **35:46.12** "Que que esse cara? Interessante o que
+- **35:47.08** ele está dizendo".
+- **35:48.16** Se ele assistir mais 50% ele toma
+- **35:49.72** conversão na cabeça.
+- **35:51.16** Só que a conversão fica muito mais
+- **35:52.16** barata. E eu consigo furar a bolha.
+- **35:55.08** Sem precisar gastar milhões em CAC.
+- **35:57.48** Eu faço isso até hoje. É um é um é um
+- **35:59.36** dado que a gente tem na nossa empresa.
+- **36:01.32** Para eu crescer eu preciso viralizar.
+- **36:02.68** Por quê?
+- **36:03.72** É muito difícil ser líder dos líderes de
+- **36:05.24** movimento.
+- **36:06.80** É muito difícil eu criar um movimento de
+- **36:08.44** líderes de movimento. Porque o líder não
+- **36:10.16** vai reproduzir o meu ritual, ele vai
+- **36:11.44** fazer o dele.
+- **36:12.84** Ele não vai repetir o meu grande ideal,
+- **36:14.20** ele vai ter o dele.
+- **36:15.64** Então eu sou o mago dos heróis, o mago
+- **36:17.96** dos governantes. Eu não sou o líder, eu
+- **36:20.20** sou o guia desses líderes, o
+- **36:21.36** conselheiro.
+- **36:23.16** Para eu conseguir vender para esses
+- **36:24.08** caras, eu não podia me posicionar par a
+- **36:25.52** par, porque na
+- **36:27.56** selva só tem um leão.
+- **36:30.00** E é o meu cliente.
+- **36:31.56** Eu reconheço o herói, o governante é o
+- **36:33.48** meu cliente. Eu sou o Merlin.
+- **36:36.00** Eu sou o cara que tem
+- **36:38.40** o grimório.
+- **36:39.52** Eu sou o cara que tem a magia, eu sou o
+- **36:41.28** cara que tem as ferramentas.
+- **36:43.44** Entendeu? Esse cara conecta com o meu
+- **36:45.08** movimento, conecta, mas ele não vai
+- **36:46.28** reproduzir, porque ele tem o movimento
+- **36:47.52** dele.
+- **36:49.04** Percebe? Então como é que eu faço isso
+- **36:50.60** acontecer? Eu
+- **36:52.20** uso do senso comum e uso das
+- **36:55.16** da massa de manobra que vai ficar muito
+- **36:56.80** e vai me retiar e vai
+- **36:58.88** engajar para caramba. Quando o cara
+- **37:00.52** engaja, o algoritmo da rede social fala
+- **37:02.72** "Ei, que legal, está engajando. Deixa eu
+- **37:04.24** jogar para mais gente, mesmo que seja
+- **37:05.36** xingamento". Porque o algoritmo não está
+- **37:07.00** nem aí, o importante é ter interação.
+- **37:09.44** Aí eu chego em mais pessoas.
+- **37:11.28** E no mundo que a gente vive, alcance é
+- **37:12.80** igual a dinheiro.
+- **37:14.16** Se você é visto, você é comprado.
+- **37:17.20** É verdade. Ó, a importância do de
+- **37:20.12** entender sobre posicionamento
+- **37:21.32** arquetípico, né? Não, total. Tipo assim,
+- **37:22.76** ah não, eu não eu eu quero ser líder,
+- **37:24.56** mas para eu ser líder eu não vou ser
+- **37:26.24** líder.
+- **37:27.08** É muito contraintuitivo, mas é o melhor
+- **37:29.00** caminho a seguir. Muito bom, cara. É, no
+- **37:30.80** meu caso, é que assim, eu tenho uma
+- **37:32.44** opinião até diferente sobre arquétipos,
+- **37:34.00** tá mano?
+- **37:34.88** É, a maior parte das pessoas dizem
+- **37:35.92** assim, os gurus arquetípicos, né? "Os
+- **37:37.88** melhores arquétipos para vender são o
+- **37:39.84** mago, o governante e o sábio, né? Porque
+- **37:42.48** high ticket". nenhuma.
+- **37:44.60** nenhuma. A verdade é simples, é
+- **37:46.44** assim, ó.
+- **37:47.28** O melhor arquétipo é o teu.
+- **37:49.20** Quem você é.
+- **37:50.80** E você só vai projetar quem você é de
+- **37:52.72** forma intencional.
+- **37:54.20** É simples o processo, na verdade, não
+- **37:55.44** precisa complicar.
+- **37:56.88** O que você precisa é esse
+- **37:58.00** reconhecimento. Quem sou eu na narrativa
+- **38:00.48** do meu cliente?
+- **38:01.96** Quem sou eu na história que o meu
+- **38:03.56** negócio conta?
+- **38:05.04** Né? O meu arquétipo dominantemente são
+- **38:07.12** mago, criativo e rebelde. Se você olhar
+- **38:09.84** minha personalidade, você vê claramente
+- **38:11.20** os três. Só que por que que eu projeto
+- **38:14.04** mais o mago na frente?
+- **38:16.08** Que é realmente dominante no meu caso,
+- **38:17.72** mas por que que eu faço questão de
+- **38:19.80** projetar intencionalmente?
+- **38:21.64** Porque eu sei que o meu cliente ideal,
+- **38:23.64** ele não quer outro rei
+- **38:26.08** no reino.
+- **38:27.44** Ele é o rei do reino.
+- **38:29.96** Eu sou conselheiro do rei.
+- **38:33.36** Então ele vem na minha imersão
+- **38:34.44** presencial, ele vem nas minhas lives,
+- **38:36.00** ele vem nas minhas consultorias, para
+- **38:37.40** quê?
+- **38:38.40** Para pegar as magias.
+- **38:40.56** Para pegar os mecanismos, para pegar as
+- **38:42.28** ferramentas.
+- **38:43.76** Ele não vai me idolatrar.
+- **38:45.52** E eu nem quero que ele me idolatre.
+- **38:47.28** Tanto que esse é o lugar que eu quero na
+- **38:48.28** política. Já me perguntaram: "Davi, tu
+- **38:49.92** quer um lugar na política"? Eu falei:
+- **38:51.08** "Quero". "Qual? Tu quer se eleger"? Eu
+- **38:52.44** falei: "Não".
+- **38:53.84** Eu quero ser o cara que influencia na
+- **38:56.08** opinião de quem se elege.
+- **38:58.56** Porque assim eu consigo fazer uma
+- **38:59.96** diferença significativa sem precisar
+- **39:02.20** entrar na linha de fogo.
+- **39:04.48** Agora que
+- **39:05.32** uma uma coisa, as pessoas que chegam
+- **39:07.60** então são já pessoas líderes, já são a
+- **39:10.40** galera que já tem os próprios
+- **39:12.40** movimentos, a a a própria ideologia, mas
+- **39:15.72** querem os seus conselhos.
+- **39:17.64** É, depende. Eu sou o cara mais
+- **39:19.16** democrático desse país em termos de
+- **39:21.20** audiência. Eu tenho no meu Instagram
+- **39:22.72** hoje bilionários e gente que nem começou
+- **39:24.64** no digital ainda. Que me admira pelas
+- **39:26.48** coisas que eu falo, que veio da
+- **39:27.56** viralização e tem caras que já tem seus
+- **39:29.68** movimentos e só querem meus conselhos e
+- **39:31.80** aí eu ocupo uma posição de conselheiro
+- **39:33.68** dentro da empresa, por exemplo, faço
+- **39:34.84** parte do board.
+- **39:36.00** E outras são pessoas que já estão
+- **39:37.48** posicionado que é o meu cliente ideal,
+- **39:38.52** esse é do meio, tá? É o cara que já está
+- **39:40.56** posicionado no digital,
+- **39:42.20** já tem seus resultados iniciais seis
+- **39:44.96** dígitos, múltiplos seis talvez, já
+- **39:46.88** entende de marketing.
+- **39:48.64** Só que ele quer escalar, ele quer uma
+- **39:50.32** mensagem clara, ele quer um
+- **39:51.60** posicionamento mais único, ele quer
+- **39:53.12** saber as crenças dele, ele quer entender
+- **39:54.76** o que que ele veio fazer aqui.
+- **39:56.40** Né? Claro que ele ele não tá buscando
+- **39:57.68** autoconhecimento, ele tá buscando vender
+- **39:59.20** mais.
+- **40:00.24** Só que ele buscando vender mais, vem pra
+- **40:01.84** minha imersão, entende como vender mais,
+- **40:04.88** só que ele percebe que no meio do
+- **40:06.04** caminho existe um que que eu tô fazendo
+- **40:07.60** nessa terra.
+- **40:09.24** Então eu acabo dizendo que criação de
+- **40:10.52** movimento na verdade é autoconhecimento
+- **40:11.96** através do marketing.
+- **40:13.40** Você vem buscando um mecanismo pra
+- **40:14.88** arrastar multidões, você vai ter.
+- **40:16.52** Você vem buscando um mecanismo pra
+- **40:17.96** escalar extremamente seu negócio, você
+- **40:19.32** vai ter. Você vem buscando profundidade,
+- **40:21.32** um conteúdo que você nunca viu que tem
+- **40:22.48** escrito em nenhum livro, você vai ter.
+- **40:24.60** Só que no meio do caminho você vai achar
+- **40:26.20** quem é você.
+- **40:27.40** E essa é a parte mais legal, é onde me
+- **40:28.84** dá mais tesão, é você me ouvir falar,
+- **40:31.20** você preencher as ferramentas e você
+- **40:33.04** caramba, eu tô lembrando de quem eu sou.
+- **40:35.68** Eu tô lembrando das coisas que eu
+- **40:36.96** acredito, do que é inegociável pra mim,
+- **40:39.16** cara, isso é um tesão, me emociona, de
+- **40:41.12** verdade. Eu ver alguém ali na minha
+- **40:43.12** imersão relembrando tudo que é
+- **40:45.72** inegociável pra ela
+- **40:47.92** e dizendo
+- **40:49.12** eu sou isso.
+- **40:50.84** Eu tenho uma coisa pra dizer
+- **40:52.56** e existem pessoas esperando pra me
+- **40:53.88** ouvir.
+- **40:54.88** Perfeito, perfeito. E já chegou alguém
+- **40:57.48** pra tu assim numa
+- **41:00.56** não necessariamente tá ali já
+- **41:02.36** desenvolvida essa essa parte de liderar
+- **41:04.48** movimentos, mas ele tem essa chama. A
+- **41:06.88** maior parte. A maior parte.
+- **41:08.48** Como é que você conduz essa galera? É
+- **41:10.52** mais fácil, é bem fácil o cara que já
+- **41:12.04** tem a chama acesa. O mais difícil, o
+- **41:14.00** cliente que eu até não gosto, é o cara
+- **41:16.24** que vem pra imersão sem a chama acesa.
+- **41:18.72** Só querendo dinheiro.
+- **41:20.16** Que ele não vai entender. Metade ele vai
+- **41:21.80** achar maravilhoso, meu Deus, isso aqui
+- **41:22.84** vai fazer eu faturar milhões, outra
+- **41:24.08** metade ele tá assim.
+- **41:26.40** Porque ele nem quer olhar pra esse
+- **41:27.12** lugar. Agora, o cara que já tá com a
+- **41:29.04** chama acesa, eu só preciso dar a
+- **41:30.12** metodologia
+- **41:31.52** e ele entende rápido porque ele já tem o
+- **41:33.08** feeling.
+- **41:34.48** Porque ele sabe que existem pessoas
+- **41:35.80** esperando pra ouvir.
+- **41:37.44** Ele sabe que existem pessoas esperando
+- **41:39.04** pela marca dele.
+- **41:40.60** Ele sabe que ele quer eternizar e ser
+- **41:42.44** lembrado. Foi daí que nasceu o nosso
+- **41:44.64** grande ideal do meu movimento, servir
+- **41:47.16** pra ser visto, fazer pra ser lembrado.
+- **41:50.60** Você quer ser visto? Sirva.
+- **41:52.84** Porque o servir e o ser visto são muito
+- **41:54.56** parecidos, né? O serviço e o ser visto
+- **41:57.00** são muito parecidos semanticamente, tem
+- **41:58.52** coisa aí.
+- **41:59.60** Você quer ser visto? Sirva.
+- **42:01.96** E nunca faça só por dinheiro.
+- **42:04.04** Nunca faça só por status, nunca faça só
+- **42:06.44** por ego, faça por imortalidade.
+- **42:08.64** Faz pra ser lembrado, porque nada te
+- **42:10.28** para.
+- **42:11.12** É impossível você ser parado em um
+- **42:13.28** caminho que você tá fazendo pra ser
+- **42:14.60** lembrado e influenciar positivamente
+- **42:16.60** gerações depois de você,
+- **42:18.36** criando o teu próprio sistema. Você só
+- **42:20.40** muda o sistema mudando o teu sistema,
+- **42:22.56** criando a tua forma de ver o mundo junto
+- **42:24.48** com a tua comunidade.
+- **42:26.16** Por que que eu sei que eu não vou mudar
+- **42:27.28** o mundo sozinho? Porque nem todo mundo
+- **42:28.68** vai se identificar comigo. Mas se eu for
+- **42:30.48** capaz de ajudar vários líderes que cada
+- **42:33.40** um com suas tribos, cada um com as suas
+- **42:34.96** visões, cada um com as suas missões
+- **42:37.56** conseguem liderar várias pessoas, a
+- **42:38.96** gente de fato muda a educação
+- **42:41.44** Não é demagogia, não é ilusão, não é
+- **42:43.68** utopia, dá pra fazer.
+- **42:45.80** A gente bota 100.000 pessoas numa live
+- **42:48.20** se fizer um de um lançamento.
+- **42:50.64** Então dá pra fazer.
+- **42:52.52** Ô, mas Davi, me tira uma dúvida.
+- **42:54.08** Tentando trazer agora na prática pra
+- **42:56.68** galera do digital. Aham. Tem uma galera
+- **42:58.36** que vai acompanhar esse podcast aqui com
+- **42:59.56** a gente, uma galera que tá começando,
+- **43:00.88** uma galera que já tem um faturamento, tá
+- **43:02.12** consolidada. Aham. E eles vão entender
+- **43:04.64** que talvez esse seja o futuro do
+- **43:06.36** marketing, as pessoas não vão mais falar
+- **43:07.92** sobre produto, vão começar a falar sobre
+- **43:09.76** movimentos, ideologias. Mas é. Então
+- **43:11.52** supondo que o cara chegou aqui, ele já
+- **43:13.64** tem o produto dele e ele até vende bem.
+- **43:15.72** Aham. Como é que essa metodologia
+- **43:17.72** auxilia esse cara a sair do patamar de
+- **43:20.56** eu vendo o meu produto pra eu vendo uma
+- **43:23.04** ideologia? É possível ou ele tem de
+- **43:25.12** construir tudo do zero? Claro que é
+- **43:26.80** possível. A metodologia é simples, se
+- **43:28.24** você parar pra olhar, quais são os
+- **43:29.32** primeiros princípios, né? Você tem um
+- **43:31.20** grande ideal, um líder corajoso, um
+- **43:33.40** inimigo ameaçador e uma comunidade
+- **43:34.96** identificada.
+- **43:36.08** Então você vai fazer uma extração das
+- **43:37.24** tuas crenças e vai transformar essas
+- **43:39.20** crenças em uma frase de efeito
+- **43:42.12** ou em um slogan ou em um acrônimo. Você
+- **43:44.56** vai ter intercessão entre essas três
+- **43:46.00** coisas aqui, ó, causa, luta e legado.
+- **43:48.64** Uma causa, uma luta e um legado. Isso é
+- **43:50.24** sua mensagem.
+- **43:51.48** Então Davi, por que que eu não escalo
+- **43:53.24** pros múltiplos sete dígitos, por
+- **43:54.52** exemplo? Porque a sua mensagem não tá
+- **43:55.84** clara. Ah, não, mas meus anúncios que
+- **43:57.80** tão caros. Seus anúncios tão caros
+- **43:59.84** porque a mensagem não tá clara.
+- **44:01.92** Se a mensagem tiver clara e direcionada
+- **44:03.84** e forte, barateia os anúncios porque
+- **44:05.80** você conecta com o lado profundo do
+- **44:07.56** público. Marketing é uma ciência humana,
+- **44:09.24** amigo.
+- **44:10.28** É sobre o humano do outro lado.
+- **44:12.40** Então você baixa o cac com isso. Então
+- **44:14.08** qual que é o rolê?
+- **44:15.16** Primeiro eu identifico a minha mensagem.
+- **44:17.08** Como é que eu identifico a minha
+- **44:18.04** mensagem? Ela é a intercessão entre uma
+- **44:20.72** causa, uma luta e um legado, ou seja,
+- **44:25.48** como eu acho que o mundo deve ser,
+- **44:28.32** que coisas eu combato e luto contra
+- **44:30.64** e como eu quero ser lembrado ou o meu
+- **44:32.12** negócio quer ser lembrado. A
+- **44:33.32** intercessão, tipo um Ikigai,
+- **44:35.36** entre as três coisas
+- **44:37.28** é sua mensagem. Depois você vai pegar
+- **44:39.68** essa mensagem e você vai transformar em
+- **44:41.44** um grande ideal. O que que é um grande
+- **44:43.52** ideal? Grande ideal é um slogan,
+- **44:45.80** frase de efeito, crença forte ou
+- **44:48.28** acrônimo que resume o teu movimento, que
+- **44:50.52** vai chegar antes de você.
+- **44:52.24** Por exemplo, Bruninho veio aqui, A A A.
+- **44:54.68** Uhum. Atitude, ação e abundância é um
+- **44:56.32** grande ideal.
+- **44:57.68** Vá cuidar da sua vida, do Pablo, é um
+- **44:59.48** grande ideal.
+- **45:01.24** Pense diferente da Apple, é um grande
+- **45:03.04** ideal.
+- **45:04.24** Coragem pra ser sexy, do Diamant, que eu
+- **45:06.04** ajudei a construir, é um grande ideal.
+- **45:08.36** Entende?
+- **45:09.56** Isso é um grande ideal, é uma frase no
+- **45:11.44** brainer que resume o teu movimento e que
+- **45:13.80** as pessoas vão repetir. Já viram o que
+- **45:15.16** acontece com o Bruninho? Que ele bota A
+- **45:16.36** A A A A e todo mundo tá tá tá tá tá.
+- **45:18.40** até que tatuou, né?
+- **45:19.20** Tatua, isso é
+- **45:21.24** isso te ajuda a subir o faturamento, é
+- **45:22.60** óbvio, por motivos óbvios, não preciso
+- **45:24.36** explicar, precisa? Não. Por que ajuda?
+- **45:26.52** Porque as pessoas se conectam mais
+- **45:27.68** facilmente, elas defendem a tua marca,
+- **45:29.44** elas falam de você, elas reproduzem
+- **45:31.40** isso, elas compram com muito menos
+- **45:32.76** objeção.
+- **45:34.00** Porque tu quando você tem uma crença
+- **45:35.60** primeiro e um produto depois, você tira
+- **45:37.40** as objeções. Porque você já moldou o
+- **45:39.24** sistema de crenças da pessoa.
+- **45:40.68** Verdade. Então é muito mais fácil ela
+- **45:41.92** comprar de você. É, do que oferecer um
+- **45:43.52** produto e ter de mudar as crenças de
+- **45:44.92** última hora. Não, você primeiro molda o
+- **45:47.32** sistema de crenças, depois você oferece
+- **45:48.76** se quiser. Muito bom. Fiéis primeiro,
+- **45:50.80** clientes depois. Quer subir pros sete
+- **45:52.52** dígitos, oito dígitos? Fiéis primeiro,
+- **45:54.88** clientes depois.
+- **45:56.36** Primeiro o cara compra a tua ideologia,
+- **45:57.72** depois o teu produto, vai ser muito mais
+- **45:59.08** rápido.
+- **46:00.44** E a ideologia ela tá sempre associada
+- **46:02.68** com o que a sua audiência quer de você?
+- **46:06.16** Não, a ideologia é o que vocês acreditam
+- **46:08.40** juntos. Lembra que eu falei da união?
+- **46:10.20** Aham. É o quem eu sou, o que eu acredito
+- **46:14.28** e o que a minha audiência tá buscando.
+- **46:15.72** Eu uno as duas coisas e formo a
+- **46:17.08** mensagem.
+- **46:18.48** Entendeu?
+- **46:19.44** É um primeiro e outro depois, não é que
+- **46:21.20** não precise de um ou não precise de
+- **46:22.48** outro, você precisa dos dois. Então eu
+- **46:23.96** vou ter um grande ideal, depois de
+- **46:25.76** definir o grande ideal eu defino um
+- **46:26.92** inimigo comum, o inimigo ameaçador,
+- **46:29.32** que ele é o mesmo culpado pelo que você
+- **46:31.64** odeia no mundo
+- **46:33.04** e pelas dores da sua comunidade. Então
+- **46:35.04** você sempre vai culpar
+- **46:37.16** as dores da comunidade a um elemento
+- **46:38.48** externo, que é o seu inimigo.
+- **46:40.56** Você vai ter um líder que representa
+- **46:41.96** arquetipicamente as dores da comunidade
+- **46:43.84** e os desejos também.
+- **46:45.44** Esse cara vai conduzir essas pessoas a
+- **46:47.36** favor de uma causa, contra o inimigo. E
+- **46:49.68** essa comunidade vai ter histórias,
+- **46:51.00** práticas e regras comuns, é isso.
+- **46:53.16** Assim você cria movimento. Tem processo
+- **46:55.04** pra cada um dos das coisas? Tem. Existe
+- **46:57.00** metodologia pra cada um dos processos.
+- **46:59.72** Só que na prática, você constrói no teu
+- **47:02.60** branding, você constrói do seu
+- **47:04.00** posicionamento uma comunicação de
+- **47:05.48** movimento,
+- **47:06.52** uma comunicação de massas, uma
+- **47:08.12** comunicação ideológica, por isso
+- **47:09.72** marketing ideológico. Como é isso de
+- **47:11.48** comunicação de movimento, comunicação de
+- **47:14.32** massa? É isso, é que ao invés de eu me
+- **47:16.52** comunicar como uma empresa, eu me
+- **47:17.72** comunico como um movimento.
+- **47:19.44** Você percebe a diferença de alguém que
+- **47:20.64** se comunica como um movimento, como a
+- **47:21.92** Apple, e a LG que se comunica como uma
+- **47:23.16** empresa? Assim. Não fala sobre produto,
+- **47:25.04** eu falo sobre ideias. Outra fala sobre
+- **47:26.72** uma visão de mundo que a gente
+- **47:28.16** compartilha.
+- **47:29.48** Então por exemplo, o que que o Tiago
+- **47:30.48** Finch faz muito bem com os Outliers? Ele
+- **47:32.16** não vende PLR ou como vender PLR, ele
+- **47:34.52** vende aquela visão de mundo.
+- **47:37.16** E aí o que ele vende no meio do
+- **47:38.68** processo? tá caro. Entendeu?
+- **47:41.64** compram. Porque elas vão comprar o que
+- **47:43.24** você quiser que elas comprem no meio do
+- **47:44.68** caminho, ninguém se se importa com
+- **47:46.68** produto.
+- **47:48.12** Entendeu?
+- **47:49.24** É importante você ter um bom produto? É
+- **47:50.72** óbvio que é importante você ter um bom
+- **47:51.92** produto, mas isso não tem que ser falado
+- **47:53.24** num podcast.
+- **47:54.68** Se o teu produto é uma merda, você não
+- **47:55.64** devia tá no mercado, entende? É isso aí,
+- **47:57.92** vai assim, isso a seleção natural
+- **47:59.12** resolve.
+- **48:00.52** Isso a própria mercadologia resolve, os
+- **48:02.40** produtos ruins vão sumindo
+- **48:04.28** ao longo do tempo.
+- **48:05.56** Né? Produtos que não entregam o que
+- **48:06.64** prometem, que mentem pras pessoas, que
+- **48:08.32** tem promessas fantasiosas.
+- **48:10.16** Só o de verdade fica, é natural, é uma
+- **48:11.92** seleção natural.
+- **48:13.36** Só que o que eu tô dizendo é, você não
+- **48:15.56** tem que ter uma comunicação pautada em
+- **48:17.92** produto.
+- **48:19.04** Você tem que ter uma comunicação pautada
+- **48:20.36** em mensagem primeiro. Produto ele é uma
+- **48:22.92** ferramenta pra alcançar a causa.
+- **48:25.72** Entendeu como é que fica a narrativa?
+- **48:27.76** Tem uma causa
+- **48:29.20** que a gente busca junto.
+- **48:30.84** Nós somos uma comunidade. Quem somos
+- **48:32.64** nós? Essa comunidade busca uma causa,
+- **48:34.88** que é o grande ideal, resumido em uma
+- **48:36.68** frase, em um sloganzinho.
+- **48:38.48** Ela segue um líder, que é o cara que já
+- **48:40.44** conseguiu aquilo ali ou que tem as
+- **48:41.88** ferramentas pra conseguir aquilo ali.
+- **48:44.44** E ela luta contra o inimigo que impede a
+- **48:46.52** comunidade de chegar na causa e ao mesmo
+- **48:48.08** tempo é responsável pelas dores da
+- **48:49.64** comunidade.
+- **48:51.16** Será que é por isso que muita gente,
+- **48:53.60** pode ser que não tenha nada a ver com o
+- **48:54.64** que eu vou falar agora, mas eu vou falar
+- **48:55.60** porque agora me surgiu isso aqui.
+- **48:57.40** Será que é por isso que muita gente tem
+- **48:58.56** dificuldade de vender a mostrando a
+- **49:01.60** própria imagem? Porque talvez ela ainda
+- **49:04.32** não saiba quais são as crenças dela e
+- **49:07.00** talvez pra vender você precisa acreditar
+- **49:09.40** muito no que tu tá vendendo.
+- **49:11.40** Exato. Eu acho que quem não vende com a
+- **49:13.44** própria imagem é porque não acredita no
+- **49:14.64** produto que vende, tá?
+- **49:16.24** Pra mim é só isso. Essa coisa de venda
+- **49:17.76** sem aparecer, eu posso dar essa opinião
+- **49:19.20** claramente aqui. Eu sei que vai até
+- **49:20.88** contra pessoas que já vieram aqui, mas é
+- **49:22.28** a minha visão. Pra mim não existe venda
+- **49:23.84** sem aparecer.
+- **49:24.88** Venda sem aparecer pra mim é ou tu tá
+- **49:26.28** vendendo um produto que você não
+- **49:27.48** acredita
+- **49:28.52** só por dinheiro e aí a tua saúde vai te
+- **49:30.48** cobrar, sou nem eu.
+- **49:32.20** Eu nunca vi um cara que viveu a vida
+- **49:33.76** toda de enganar os outros não ficar
+- **49:35.36** doente, é quase um karma natural da
+- **49:37.20** vida. Não é porque fica doente por causa
+- **49:38.92** de uma coisa divina, é porque realmente
+- **49:40.12** o cara vai percebendo que,
+- **49:41.92** né, a hora que ele ganha dinheiro ele
+- **49:42.96** fala: "Tá, só isso?"
+- **49:44.48** E não não tem um sentido grande na
+- **49:46.44** coisa, ou você tem uma síndrome do
+- **49:48.28** impostor do de achar que não é
+- **49:50.36** bom o suficiente, só que aí você nem
+- **49:51.56** vende. Entendeu? Então, para mim não
+- **49:53.24** existe venda sem aparecer. Se a tua
+- **49:54.96** empresa não tem uma cara, procure uma
+- **49:56.32** cara, ou bote a tua, que é o ideal.
+- **49:58.84** Uau, polêmico aqui, hein? Polêmico,
+- **50:00.52** polêmico. É a estratégia do cara.
+- **50:02.28** ouviu aqui. Não, mas assim, é diferente
+- **50:03.68** de tudo que a gente ouviu aqui. É legal
+- **50:05.88** também ter uma perspectiva dessa para
+- **50:08.28** trazer uma
+- **50:09.76** ampliar a visão da galera que assiste.
+- **50:11.84** Agora assim, pesquisando sobre os seus
+- **50:13.20** conteúdos, eu vi que na sua metodologia
+- **50:14.84** você tem quatro pilares para construção
+- **50:17.16** do branding, né?
+- **50:18.60** Você pode falar sobre isso?
+- **50:19.60** É o quatro pilares de construção de
+- **50:20.44** movimento. Fala de novo para a gente. Um
+- **50:21.92** ideal, um grande ideal,
+- **50:24.16** um líder corajoso, um inimigo ameaçador
+- **50:26.44** e uma comunidade identificada. Ideal é a
+- **50:29.32** causa, resumida em uma frasezinha,
+- **50:30.88** slogan ou acrônimo.
+- **50:32.48** Líder, esse cara que vai representar
+- **50:34.60** essa causa, um inimigo, quem a gente
+- **50:37.04** luta contra e impede a gente de alcançar
+- **50:38.88** a causa, e uma comunidade identificada.
+- **50:41.48** Movimento igual branding?
+- **50:43.32** Não, é que é um branding de movimento.
+- **50:45.56** Legal. Entendeu? Movimento ele pode
+- **50:47.56** entrar dentro de branding.
+- **50:49.32** Movimento é uma ferramenta de branding.
+- **50:50.80** O que que é branding? Branding é gestão
+- **50:52.76** de uma marca.
+- **50:53.96** Davi, qual na sua visão é a melhor forma
+- **50:56.00** de gerir uma marca? Criando um
+- **50:57.32** movimento. Perfeito. Entendeu? Essa é a
+- **50:59.32** minha visão. Então, tipo assim,
+- **51:01.12** branding, posicionamento, movimento são
+- **51:02.96** nomes para coisa. Movimento é usar essa
+- **51:06.08** ferramenta sociológica para posicionar
+- **51:08.28** sua marca. Não deixa de ser
+- **51:09.84** posicionamento de marca, entendeu? É
+- **51:11.60** posicionamento de marca de um jeito
+- **51:13.56** específico, que é criação de movimento.
+- **51:15.36** Criação de movimento é um mecanismo, é o
+- **51:16.76** meio, não é o fim. O fim é crescer,
+- **51:18.84** propagar sua mensagem, chegar em mais
+- **51:20.24** pessoas, vender mais, crescer sua
+- **51:21.84** empresa e, principalmente, dar lucro
+- **51:24.20** para a história da humanidade, porque é
+- **51:26.16** para isso que a gente veio aqui, para
+- **51:27.24** fazer a humanidade andar.
+- **51:28.80** Legal. Bom, aproveitando que você tocou
+- **51:30.76** nesse tópico de visão,
+- **51:33.20** por que você acredita que Pô, não, teve
+- **51:35.32** só 20 minutos de podcast até agora?
+- **51:37.20** Acho que tá chegando em uma hora, cara.
+- **51:38.44** 50. 50? Porque apagou o bagulho agora?
+- **51:40.60** Eu falei há 20 minutos. Ah!
+- **51:42.52** Eu nossa! Eu falei: "Meu Deus, eu já
+- **51:44.28** falei tanta coisa em 20 minutos, amigo.
+- **51:47.16** Vamos embora". Tá demorando, tá
+- **51:48.52** demorando mais para apagar, então. Vamos
+- **51:50.20** embora, vamos embora. Perfeito. Ô, mas
+- **51:51.76** então, aproveitando que a gente tocou
+- **51:52.84** nesse tópico de visão, por que que por
+- **51:55.24** que você acredita, Davi, que movimento é
+- **51:57.60** o futuro do marketing?
+- **52:00.24** Boa pergunta. Movimento é o futuro do
+- **52:02.24** marketing porque
+- **52:04.24** um, por uma sofisticação natural de
+- **52:05.64** mercado, é a pirâmide que eu falei.
+- **52:08.08** Então, as pessoas começaram comprando de
+- **52:09.76** empresas.
+- **52:11.04** E aí, quem se comunica só como uma
+- **52:12.52** empresa saturou, né? Sabe essa coisa de
+- **52:14.12** mercado tá saturado? Que que é? Quem se
+- **52:16.16** comunica só como uma empresa, expert ou
+- **52:17.72** produto, perdeu o espaço.
+- **52:19.96** Ficaram as marcas, quem tinha marca
+- **52:21.40** pessoal, branding pessoal, mensagem,
+- **52:24.24** legal. Agora as marcas também ficaram
+- **52:26.52** muito concorridas e aí chegou a era dos
+- **52:29.48** tribos, das comunidades.
+- **52:31.60** Só que as comunidades também saturam por
+- **52:33.44** falta de uma causa maior. É só ah, um
+- **52:35.32** monte de gente tem uma comunidade
+- **52:36.32** engajada na internet, né?
+- **52:38.04** Só que se essa comunidade não tem uma
+- **52:39.28** causa maior, dificilmente ela tem
+- **52:40.64** longevidade.
+- **52:42.16** Então, quem sobrevive? Quem gabarita
+- **52:44.36** isso, porque você trata o teu negócio
+- **52:46.08** como se fosse uma religião.
+- **52:47.88** E religiões permeiam ao longo das eras.
+- **52:50.08** Ideologias permeiam ao longo das eras.
+- **52:52.36** Então, você que quer ter um negócio que
+- **52:53.80** permeia,
+- **52:55.16** que fica, você precisa criar um
+- **52:56.28** movimento.
+- **52:57.72** Entende? É essa a coisa, por isso é o
+- **52:59.00** futuro, é porque é a última onda.
+- **53:02.28** Quando você traz isso, perdão. Diz, diz.
+- **53:04.56** Quando você traz isso fica muito mais
+- **53:05.76** fácil visualizar a igreja, por exemplo,
+- **53:08.08** o cristianismo, catolicismo, o que seja,
+- **53:09.56** como um negócio. Mano, isso isso explica
+- **53:11.44** tudo, velho.
+- **53:12.76** Eu
+- **53:13.52** duvido para vocês, eu trago esse
+- **53:15.04** desafio, do fundo do meu coração, me
+- **53:16.76** traz alguma coisa que muda ou a história
+- **53:19.00** da humanidade, alguma coisa que move
+- **53:20.88** multidões que não tem esses quatro
+- **53:22.28** pilares.
+- **53:24.00** Você não consegue achar. Fala para a
+- **53:25.24** gente de novo qual que é.
+- **53:26.72** Um grande ideal,
+- **53:28.08** um líder corajoso, um inimigo ameaçador
+- **53:30.16** e uma comunidade identificada.
+- **53:33.32** Quem somos,
+- **53:34.72** em que acreditamos, quem seguimos e
+- **53:36.64** contra quem lutamos.
+- **53:38.36** Não existe nada que mova multidões no
+- **53:40.32** mundo que não siga esse padrão.
+- **53:43.44** Aí você fala: "Pô, Davi, mas eu não
+- **53:45.08** quero mover multidões, eu tô querendo
+- **53:46.68** vender". Você não entendeu que é a mesma
+- **53:48.12** coisa, amigo?
+- **53:50.00** Vender em escala é mover multidões a
+- **53:51.96** desejarem algo.
+- **53:53.72** Então, você quer ser o número um do seu
+- **53:54.88** mercado? Você quer se diferenciar
+- **53:56.72** completamente da concorrência? Crie um
+- **53:58.68** movimento. Por quê? Porque o movimento
+- **54:00.76** ele nasce da tua história e não tem nada
+- **54:02.84** que possa ser mais teu do que a tua
+- **54:04.48** história.
+- **54:05.60** Tua história não é copiável. E você pode
+- **54:07.36** transferir isso para a marca, né? Porque
+- **54:09.84** para ser escalável, uma hora você não
+- **54:11.88** pode só depender da sua imagem ali para
+- **54:14.48** vender, né? Claro, só que tu pensa em
+- **54:16.88** Apple, você pensa em quem?
+- **54:18.64** No Steve Jobs, exatamente. Pensei nesse
+- **54:21.08** exemplo, inclusive. Entendeu? Então, é
+- **54:22.96** assim, tua marca tem uma cara e tua cara
+- **54:25.04** tem uma marca.
+- **54:26.52** A marca vai trazer o equity,
+- **54:28.52** vai trazer a perpetuidade, mas a marca
+- **54:30.48** representa o movimento e você, líder,
+- **54:32.24** representa a marca.
+- **54:33.96** Uhum. Percebe? Isso não não uma coisa
+- **54:35.72** não briga contra a outra. A gente tem
+- **54:36.92** mania de criar essas briguinhas, né? Tem
+- **54:38.72** que ter cara ou não tem que ter cara,
+- **54:39.88** isso não são dois lados.
+- **54:41.76** A cara ajuda a escalar.
+- **54:43.88** A marca ajuda a perpetuar. São fases.
+- **54:46.28** Mas como é que mas eu eu vejo que as
+- **54:48.60** pessoas talvez tenham alguma dificuldade
+- **54:51.32** na hora de associar a imagem que é muito
+- **54:54.28** forte já entre o seu
+- **54:56.40** o seu movimento, a sua audiência, a
+- **54:58.28** marca dela. Às vezes ela sabe da marca
+- **55:00.64** dela, tá ali a empresa dela e tal, e ela
+- **55:03.32** quer associar toda essa autoridade que
+- **55:05.16** ela tem com a imagem dela à marca. A
+- **55:08.24** ideia é que seja construído junto. O
+- **55:10.32** mesmo movimento do líder é o movimento
+- **55:12.12** da marca.
+- **55:13.68** O líder é só um representante do
+- **55:15.24** movimento. O movimento é maior que o
+- **55:16.64** líder.
+- **55:17.72** É, o movimento tem que ser maior que o
+- **55:19.08** líder. Sempre. A mensagem é sempre maior
+- **55:20.76** que o mensageiro. O líder é só o
+- **55:22.36** caminho. Assim como o produto é a
+- **55:24.48** ferramenta para atingir a causa,
+- **55:27.12** o líder é o
+- **55:28.76** que traz a ferramenta.
+- **55:30.76** É o cara que conhece a ferramenta e que
+- **55:32.64** ajuda as pessoas, vende para elas um
+- **55:34.24** treinamento ou um produto ou alguma
+- **55:35.64** coisa que tem essa ferramenta
+- **55:37.68** para atingir a causa. Você vê o Ícaro de
+- **55:39.36** Carvalho, por exemplo. Ele não fala
+- **55:41.60** nada, tipo assim, quase nada, né? Fala
+- **55:43.64** algumas coisas do do Novo Mercado, mas o
+- **55:45.92** o Instagram dele, por exemplo, é cheio
+- **55:48.08** de opiniões dele. Porque marcas têm
+- **55:50.72** slogans, pessoas têm opiniões. Exato.
+- **55:52.84** Esse é o trabalho do líder de movimento.
+- **55:54.08** O Ícaro é um líder de movimento.
+- **55:56.20** E você vê como é que ele vende o Novo
+- **55:57.28** Mercado, né?
+- **55:59.52** Porque ele não tá falando de produto,
+- **56:00.88** ele vende a visão de vida dele. E parte
+- **56:03.32** da visão de vida dele é: "Trabalho com
+- **56:04.84** digital, então assina aí 79,90, vai".
+- **56:09.52** eu eu acho que não, mas talvez tenha
+- **56:10.88** alguém que não percebeu o poder disso do
+- **56:12.92** movimento. Mas, cara, falando desses
+- **56:14.88** quatro pilares, olha isso, por exemplo:
+- **56:16.96** "Nós somos os alemães, trabalhadores de
+- **56:19.76** bem, que dedicamos nossa vida inteira
+- **56:21.28** para construir essa nação".
+- **56:23.28** Aí a galera já opa, me identifiquei com
+- **56:25.60** algo aí. Aí vai, joga: "E tem aquela
+- **56:27.36** galera de lá, os judeus, que eles tão
+- **56:29.20** tentando tirar a nossa autonomia e vão
+- **56:31.40** destruir a nossa linhagem".
+- **56:33.84** Aí pô, já tem o inimigo do outro lado
+- **56:35.16** ali, o cara fica: "Pô, eu sou alemão, eu
+- **56:37.16** tenho essa minha história, eu não quero
+- **56:38.20** que aquele cara de lá estrague minha
+- **56:39.36** história". Aí vem o cara e fala: "E eu
+- **56:41.40** tô aqui para ajudar vocês e ajudar a
+- **56:44.32** nossa nação a se libertar dos
+- **56:45.92** usurpadores". Aí agora o cara fala: "Pô,
+- **56:48.44** tem uma pessoa para me levar, pô,
+- **56:49.88** facilitou minha vida". Aí o cara vai e
+- **56:51.36** mete: "Aí, vocês tão comigo? Vocês vão
+- **56:53.08** me ajudar a realizar esse propósito"?
+- **56:54.48** Clica no link. Aí acabou, cara. Vem
+- **56:55.88** comigo, que arrasta para cima, vem
+- **56:57.32** comigo, dias tal, tal, tal. Você tá
+- **56:59.60** entendendo? Você quer saber o que o
+- **57:01.04** nazismo nos ensina sobre lançamentos?
+- **57:03.08** Vamos lá. Lembra que eu falei da
+- **57:04.56** narrativa ideológica para vendas, né? Tô
+- **57:06.60** pegando o livro, para quem não entendeu,
+- **57:07.76** isso aqui é o meu livro da minha
+- **57:08.76** metodologia. É legal olhar porque a
+- **57:11.04** coisa é tangível, entendeu? Mostrar que
+- **57:12.72** existe método por trás da coisa. Olha só
+- **57:14.80** que legal.
+- **57:15.72** Narrativa baseada em medo, indignação,
+- **57:18.20** futuro, presente, luta, provação,
+- **57:20.08** recompensa. Indignação: "Nossa, a
+- **57:22.24** Alemanha está sendo usurpada, vocês
+- **57:24.44** estão perdendo dinheiro, fomos enganados
+- **57:26.84** pelo mundo inteiro e agora não temos
+- **57:28.28** mais nada, mas sonhamos, futuro, com uma
+- **57:30.96** Alemanha próspera". Aí o próprio
+- **57:32.56** símbolo, a suástica, representa
+- **57:34.48** prosperidade no budismo.
+- **57:36.48** É, é um símbolo budista de prosperidade,
+- **57:38.36** então no inconsciente coletivo já puxa.
+- **57:41.08** Uma Alemanha mais próspera, uma Alemanha
+- **57:42.84** crescente, dominante do mundo, que
+- **57:44.32** merecemos ser, todo mundo ah! Aí vem
+- **57:46.48** presente, indignação, futuro, presente.
+- **57:48.56** Mas no presente temos esse e esse
+- **57:50.80** problema, esse e esse problema e tudo
+- **57:52.36** isso culpa dos judeus. Por isso, vamos
+- **57:54.12** começar uma guerra, expandir o nosso
+- **57:56.00** território, lutar contra os judeus,
+- **57:57.84** persegui-los, a luta.
+- **57:59.32** Provação, temos que dominar outras
+- **58:00.92** nações, recompensa, teremos a Grande
+- **58:02.88** Alemanha. Então, por causa dessa
+- **58:04.96** narrativa, você consegue convencer um
+- **58:07.20** país inteiro a matar judeu ou a comprar
+- **58:08.88** seu produto.
+- **58:11.12** Entendeu? Dizer: "Vamos começar uma
+- **58:12.96** guerra" ou "Vem comigo e arrasta para
+- **58:14.12** cima" dá no mesmo. Uau. Meu, que
+- **58:16.00** analogia fantástica.
+- **58:17.04** Muito bom, né? Fantástica.
+- **58:18.32** Entendeu? Muito poderoso, cara. Ô,
+- **58:20.24** inclusive, nas suas consultorias, já
+- **58:22.88** chegou alguém para assim
+- **58:25.80** com essa dificuldade de se posicionar
+- **58:28.24** como um líder de movimento? E o que que
+- **58:30.64** trava essa pessoa?
+- **58:32.48** Normalmente, crise de identidade. É um
+- **58:34.08** cara que ele não
+- **58:35.80** sabe quem ele é.
+- **58:37.16** Não tem clareza do que que ele veio
+- **58:38.20** fazer aqui e para onde vai. Então, o
+- **58:39.76** processo que eu mais faço com ele é
+- **58:41.44** fazer as perguntas certas.
+- **58:42.96** E tentar ajudar ele a clarificar a
+- **58:44.84** própria mensagem. Normalmente, quando
+- **58:45.92** ele clarifica a mensagem, ele entende
+- **58:49.20** o que que ele veio fazer aqui. Quando
+- **58:50.60** ele entende, ele se posiciona a partir
+- **58:52.76** daquilo, entendeu? É um processo que às
+- **58:54.80** vezes é demoradinho, mas existe
+- **58:56.44** ferramenta para isso, né? A galera que
+- **58:58.20** vem nas imersões, por exemplo, acaba
+- **58:59.80** saindo com um grande autoconhecimento
+- **59:01.32** dali, justamente por conta disso.
+- **59:03.56** Entendeu? Mas tem várias pessoas. E já
+- **59:05.48** vieram, inclusive, até uns que eu não
+- **59:06.64** posso falar, que vieram com más
+- **59:07.64** intenções. Sério? Já, já teve. Cara,
+- **59:09.88** quando você posiciona um negócio desse,
+- **59:11.08** você diz que tem o mecanismo mais
+- **59:12.12** poderoso do mundo,
+- **59:13.52** imagina, tá do lado de cá, como é que é?
+- **59:15.52** Eu tô dizendo para as pessoas e vendendo
+- **59:17.08** para elas que eu tenho uma solução que
+- **59:19.28** move multidões.
+- **59:20.92** Aí chega alguém para você e fala:
+- **59:21.92** "Então,
+- **59:22.80** tô querendo mover as multidões aqui".
+- **59:24.84** E aí eu Quem é essa pessoa? Quem são
+- **59:26.72** essas pessoas? Quem são as multidões?
+- **59:28.08** Cara, é não é legal falar é nem nomes,
+- **59:31.04** nem nem
+- **59:33.12** porque primeiro, eu não gosto de falar
+- **59:34.64** de pessoas. Só bem, né? É um erro que eu
+- **59:37.28** já cometi muito na, ah, antigamente,
+- **59:39.36** falar mal de pessoas, então, não, cara,
+- **59:41.28** hoje em dia
+- **59:42.40** eu não falo de pessoas, eu falo de
+- **59:44.24** ideias. Entendeu? E outra coisa é, cara,
+- **59:47.96** não faz sentido envolver nessas tretas,
+- **59:49.92** entende? Existem pessoas que tão muito
+- **59:51.60** mal intencionadas no digital e que usam
+- **59:53.72** isso como uma ferramenta para enganar
+- **59:54.88** pessoas, que usam isso como uma
+- **59:56.32** ferramenta para vender produto que não
+- **59:57.52** existe ou para, tipo, cara, ficar
+- **59:59.60** criando narrativas que levam as pessoas
+- **01:00:01.24** para o mal mesmo, que levam as pessoas
+- **01:00:02.84** para alienação, que levam as pessoas
+- **01:00:04.60** para o emburrecimento. Tu olha o TikTok,
+- **01:00:06.12** é só isso, né? O TikTok, ele é, tem um
+- **01:00:08.36** algoritmo manipulado no Brasil que só
+- **01:00:10.20** mostra bunda e de propósito, né?
+- **01:00:12.56** Enquanto na China tá mostrando criança
+- **01:00:14.76** fazendo força e ficando mais masculina,
+- **01:00:16.64** então, é de propósito, é para moldar o
+- **01:00:18.28** imaginário. Mas voltando ao assunto, é,
+- **01:00:20.44** não faz sentido falar quem são essas
+- **01:00:21.84** pessoas, mas o fato é, elas existem e é
+- **01:00:24.44** como o Luther King dizia, o que preocupa
+- **01:00:26.28** não é o barulho dos maus, é o silêncio
+- **01:00:27.88** dos bons.
+- **01:00:29.04** Então, se você que tá aí do outro lado
+- **01:00:30.40** não cria o seu movimento,
+- **01:00:32.40** não grita para as pessoas o que você
+- **01:00:33.76** acredita, não usa do seu negócio para
+- **01:00:35.96** dar lucro para a história da humanidade,
+- **01:00:37.76** para de fato ajudar mais pessoas, servir
+- **01:00:39.76** mais pessoas e é óbvio, enriquecendo o
+- **01:00:41.68** processo,
+- **01:00:42.64** alguém menos bem intencionado para do
+- **01:00:44.88** que você vai fazer. Então, só teve um
+- **01:00:47.72** Hitler porque não teve alguém bem
+- **01:00:49.32** intencionado no lugar.
+- **01:00:51.36** Forte. Entendeu?
+- **01:00:53.28** Só teve um Hitler porque não teve um
+- **01:00:54.88** Jesus.
+- **01:00:57.12** Jesus já tava na época dele e foi o
+- **01:00:58.92** maior líder de movimento que
+- **01:01:00.00** Já existiu.
+- **01:01:01.24** Sim. Entendeu? Então, se alguém
+- **01:01:03.88** não
+- **01:01:05.68** se posicionar assim, se você não for lá
+- **01:01:08.28** e movimentar as multidões e gritar para
+- **01:01:10.72** todo mundo que deseja te ouvir, alguém
+- **01:01:12.36** vai gritar para eles e talvez esse cara
+- **01:01:14.56** tenha um gritinho
+- **01:01:15.84** atraente,
+- **01:01:17.12** né?
+- **01:01:18.36** Ô, Davi, a gente fez umas perguntas
+- **01:01:20.04** aqui, mas a gente separou duas
+- **01:01:21.12** perguntinhas da galera que eles queriam
+- **01:01:22.52** saber. Claro. E vamos lá. Vou fazer uma,
+- **01:01:25.24** você faz outra, Carol. Pode ser. Uma
+- **01:01:26.96** delas eu imagi, eu imaginei que essa
+- **01:01:28.24** pergunta ia surgir na audiência. A
+- **01:01:29.36** pergunta é, é do @021_rb5.
+- **01:01:33.44** Tem, tem nome de hater. É, tem nome de,
+- **01:01:36.16** é meio estranho. Tem nome de fake, mas
+- **01:01:37.96** tudo bem.
+- **01:01:39.08** Ele perguntou assim, Davi,
+- **01:01:40.04** Nossa, agora eu leio a pergunta de fato.
+- **01:01:42.56** Hã. Como o marketing ideológico
+- **01:01:44.92** agregaria a um vendedor de PLR? Não
+- **01:01:48.24** agregaria.
+- **01:01:50.68** Primeiro, vamos lá, eu posso falar? Vou
+- **01:01:52.08** falar, gente, eu quero que você fale
+- **01:01:53.24** tudo,
+- **01:01:54.00** pela Um, PLR não existe.
+- **01:01:56.56** Não existe esse modelo de negócio. Não
+- **01:01:58.84** não existe, existe vender e for produto.
+- **01:02:01.12** Esse PLR, ah, eu compro os direitos,
+- **01:02:03.20** você não compra os direitos, você pega
+- **01:02:04.40** um produto, traduz e vende. Ah, certo ou
+- **01:02:06.88** errado? Cara, você faz o que quiser,
+- **01:02:08.52** entendeu? Se tem gente comprando, tem
+- **01:02:09.72** gente vendendo, é isso aí, né? É uma
+- **01:02:11.24** coisa basicamente mercadológica. Mas
+- **01:02:13.44** sinceramente, se você vende um produto
+- **01:02:15.40** que não foi você que criou, que você nem
+- **01:02:16.52** acredita, só para fazer dinheiro, você
+- **01:02:17.68** vai criar um movimento com quê?
+- **01:02:22.68** Entendeu?
+- **01:02:24.00** Nem é para criar movimento, nem é o meu
+- **01:02:25.64** cliente, assim, tipo, beleza, cara, faz
+- **01:02:27.68** aí teu rolê, mas eu particularmente não
+- **01:02:29.88** acredito. Por que não acredito? Não
+- **01:02:31.88** acredito porque eu acho que tudo que a
+- **01:02:33.20** gente faz tem que dar lucro para a
+- **01:02:34.56** história primeiro e depois para você.
+- **01:02:36.88** Entendeu? De nada adianta você
+- **01:02:39.32** fazer tudo só por dinheiro. Aí você diz,
+- **01:02:41.60** Davi, mas você fala de marketing,
+- **01:02:44.00** não é dinheiro? É, cara, mas olha,
+- **01:02:45.36** entende a coisa, cara, você só vive só
+- **01:02:47.68** por dinheiro ou porque você é um de
+- **01:02:49.24** um materialista, materialista, só vê
+- **01:02:51.76** matéria, não vê que existe uma questão
+- **01:02:53.12** espiritual, uma questão de honra na
+- **01:02:55.44** vida, uma questão de significado, você
+- **01:02:57.16** vê só matéria pela matéria e aí a tua
+- **01:02:58.72** vida é vazia ou você é um cara mal
+- **01:03:01.68** intencionado ou não ganhou dinheiro
+- **01:03:03.60** ainda. Eu acho que o cara que faz só por
+- **01:03:05.24** dinheiro é essas três opções, ou ele é
+- **01:03:07.00** mal intencionado, enganador mesmo, um
+- **01:03:09.64** estelionato e existem alguns, é
+- **01:03:12.08** outro é materialista, vê a vida só como
+- **01:03:14.08** uma matéria e aí, cara, né? Uma pena,
+- **01:03:16.16** mas uma vida vazia e
+- **01:03:18.52** por outro lado também, cara, se você
+- **01:03:20.96** não sabe disso e acha que não é nenhum
+- **01:03:22.68** dos dois, é porque você não ganhou
+- **01:03:24.00** dinheiro. Porque a hora que você faz
+- **01:03:25.88** dinheiro e você tem a grana, você fala,
+- **01:03:28.36** não é só isso. É isso que você legal,
+- **01:03:30.40** claro, grana serve para comprar
+- **01:03:31.56** conforto, é muito bom ter conforto,
+- **01:03:34.00** mas é sobre o quê?
+- **01:03:35.92** É sobre ter grana para bancar projetos
+- **01:03:38.00** que dão lucro para a história,
+- **01:03:39.88** que ajudam as pessoas, que me crescem
+- **01:03:41.96** como ser humano, né? Eu tava, eu
+- **01:03:43.88** conversei com vocês no restaurante e
+- **01:03:45.48** disse, eu tava conversando com o Alan
+- **01:03:46.48** outro dia, ele falou, mano, eu vendo a
+- **01:03:47.96** minha empresa, eu boto um bilhão no
+- **01:03:49.28** bolso, só que assim, mano, a gente pega
+- **01:03:51.36** um bilhão, vai eu, você, tua esposa, ah,
+- **01:03:54.08** a minha para Maldivas, passa lá 60 dias,
+- **01:03:56.40** volta, tá depressivo, tu precisa do
+- **01:03:57.92** game, cara.
+- **01:03:59.32** Entendeu? Você precisa do game, você
+- **01:04:00.60** precisa trabalhar, fazer as coisas.
+- **01:04:04.48** Eita, se não, cara, a tua vida não tem
+- **01:04:06.08** sentido, entendeu? Não tem sentido, o
+- **01:04:08.36** dinheiro, ele é um meio para fazer a
+- **01:04:10.52** vontade do grande espírito, de Deus, ele
+- **01:04:12.40** é o meio. tu espirrou.
+- **01:04:15.24** Ele é um meio para fazer as pessoas
+- **01:04:17.60** serem ajudadas por isso, entendeu?
+- **01:04:19.60** Se você vê o dinheiro como um fim,
+- **01:04:22.64** é uma vida vazia.
+- **01:04:24.08** É de fato uma vida vazia, entendeu?
+- **01:04:25.84** Então, não, não agrega para quem vende
+- **01:04:27.92** sem aparecer. Agrega, tipo, ah, pode
+- **01:04:30.08** agregar na narrativa e tal, vai ter uma
+- **01:04:31.60** narrativa mais forte, mas para quê?
+- **01:04:33.36** Entendeu? Eu não ajudaria, por exemplo,
+- **01:04:34.72** alguém chega para mim, Davi, eu quero
+- **01:04:36.00** vender um produto que eu nem acredito
+- **01:04:37.20** sem aparecer. Beleza, cara, vai procurar
+- **01:04:38.84** outro cara aí, eu não vou te ajudar não.
+- **01:04:41.00** Perfeito.
+- **01:04:42.24** É sobre isso também ser líder, se
+- **01:04:43.72** posicionar. Verdade.
+- **01:04:46.04** A ro, é, pergunta do @brunodonato.
+- **01:04:49.16** Como implementar uma crença no seu
+- **01:04:51.12** cliente que ele precisa do seu produto?
+- **01:04:53.92** Ah, olha lá, vamos lá, vamos lá. Você
+- **01:04:56.08** não tem que implementar a crença que ele
+- **01:04:58.12** precisa do teu produto,
+- **01:04:59.96** você tem que implementar a tua visão de
+- **01:05:02.40** mundo.
+- **01:05:03.96** Precisar do seu produto é uma
+- **01:05:05.44** consequência direta
+- **01:05:07.20** da sua visão de mundo. Então, vamos lá.
+- **01:05:10.32** Deixa eu te dar o exemplo de grandes
+- **01:05:11.92** lançamentos aqui. Vamos dar um exemplo
+- **01:05:13.64** daquele lançamento do Pablo, grandão,
+- **01:05:15.04** que aconteceu um tempo atrás, né? Cara,
+- **01:05:17.88** como é que é o lançamento
+- **01:05:19.56** do BML que eles usam o movimento muito
+- **01:05:21.60** bem, né? Brain in Movement Lançamento.
+- **01:05:23.40** Cara, como é que é o lançamento? Ele
+- **01:05:25.28** cria uma visão de mundo, ele cria uma
+- **01:05:26.72** narrativa de uma visão de mundo
+- **01:05:28.96** e depois ele apresenta um produto que é
+- **01:05:30.84** a ferramenta para alcançar essa causa.
+- **01:05:33.16** Então, você não cria a crença de querer
+- **01:05:35.48** o seu produto, você cria a crença de
+- **01:05:37.44** querer a sua causa e o produto é uma
+- **01:05:39.84** ferramenta para que essa causa seja
+- **01:05:41.28** alcançada.
+- **01:05:42.40** Entende? É assim que se dá a narrativa,
+- **01:05:44.40** é assim que se constrói a narrativa. O
+- **01:05:46.56** produto é sempre a ferramenta para
+- **01:05:48.24** alcançar a causa, entendeu? A gente pode
+- **01:05:50.00** falar de vários lançamentos ultra
+- **01:05:52.40** bem-sucedidos aqui que usam esse mesmo
+- **01:05:54.44** padrão, porque é um padrão de como
+- **01:05:56.32** funciona a mente do ser humano, né?
+- **01:05:58.44** Qual é o, cita alguns aí. Ó, vamos lá.
+- **01:06:01.64** 100 milhões do Find.
+- **01:06:03.56** Todos os lançamentos do Pablo.
+- **01:06:05.44** Os lançamentos do Ítalo, todos também.
+- **01:06:06.88** Cara, todo mundo que faz oito dígitos
+- **01:06:08.56** segue isso aqui. É verdade. Não, começa
+- **01:06:10.72** a olhar, todo mundo que faz múltiplos
+- **01:06:12.24** sete, oito dígitos segue isso aqui.
+- **01:06:14.12** Entendeu? Porque é o que, é como
+- **01:06:15.96** funciona o ser humano, entendeu? Eu não
+- **01:06:17.24** inventei a criação de movimento, gente,
+- **01:06:19.12** eu mapeei e transformei na metodologia,
+- **01:06:21.08** mas isso é um fenômeno sociológico do
+- **01:06:23.36** mundo.
+- **01:06:24.64** É como o ser humano funciona, o ser
+- **01:06:26.20** humano busca identidade e pertencimento,
+- **01:06:27.84** é um ser tribal que tem desejos
+- **01:06:29.72** miméticos. O que são desejos miméticos?
+- **01:06:32.32** Se eu te vejo gostando do iPhone, eu
+- **01:06:33.96** tenho tendência a querer gostar também
+- **01:06:35.48** porque você é da mesma comunidade que
+- **01:06:36.88** eu. Assim se molda o desejo das pessoas.
+- **01:06:40.16** Entende? É através da narrativa, é
+- **01:06:42.28** através da mimética de uma comunidade.
+- **01:06:45.08** É através da construção de um sistema de
+- **01:06:46.76** crenças forte. Eu costumo dizer que o
+- **01:06:48.44** teu perfil do Instagram, ele tem que ser
+- **01:06:50.16** como se fosse um feudo,
+- **01:06:52.52** com muro alto na frente. Esse muro é o
+- **01:06:54.36** teu sistema de crenças. Então, Davi,
+- **01:06:56.12** como segmentar o meu cliente, se é low
+- **01:06:57.92** ticket ou se é high ticket, se é isso, é
+- **01:07:00.16** a crença.
+- **01:07:01.56** O que segmenta o cliente é a crença,
+- **01:07:04.20** é o que ele acredita ou não acredita.
+- **01:07:06.56** Se ele te compra baseado no que você
+- **01:07:08.56** acredita, é muito mais facilmente que
+- **01:07:10.36** ele compre qualquer outra coisa.
+- **01:07:12.64** Entendeu? É uma coisa quase natural que
+- **01:07:14.56** aconteça. Perfeito. É por isso que a
+- **01:07:16.72** ambiência conta tanto, né?
+- **01:07:18.84** Principalmente no sistema de crença e no
+- **01:07:20.76** desenvolvimento pessoal da pessoa, da,
+- **01:07:22.40** de cada ser humano. Toda a diferença.
+- **01:07:24.40** Cara, que bate-papo incrível. A gente já
+- **01:07:26.72** teve, já estivemos com pessoas que
+- **01:07:28.44** falaram sobre movimento, mas eu acho que
+- **01:07:30.48** ninguém trouxe embasamento teórico tão
+- **01:07:32.24** consolidado por trás, né? Para
+- **01:07:33.72** justificar os porquês dessa metodologia.
+- **01:07:37.20** E, cara, fantástico. Inclusive, eu
+- **01:07:39.76** nunca, tudo bem, são ondas, elas vêm e
+- **01:07:42.12** vão e já já vai ter um momento que todo
+- **01:07:44.08** mundo vai tá jogando esse jogo, mas se
+- **01:07:46.12** eu tivesse do outro lado da telinha, eu
+- **01:07:47.52** não conseguiria sair daqui pensando em
+- **01:07:49.60** produto. Não, já é, sabe aquele meme do,
+- **01:07:52.80** psh.
+- **01:07:53.80** É, exato, porque o jogo virou, agora não
+- **01:07:55.76** faz mais sentido. Mas mas você entende
+- **01:07:57.56** que tem embasamento por trás desse jogo
+- **01:07:59.04** virar total? Você percebe que eu não, eu
+- **01:08:00.84** não tô vindo aqui trazer uma coisa que
+- **01:08:02.28** eu inventei e tirei da minha bunda,
+- **01:08:04.16** entendeu? É, isso é interessante trazer,
+- **01:08:06.00** principalmente num podcast sobre
+- **01:08:07.40** marketing, que é o Q Cast. Galera, eu
+- **01:08:09.40** não tirei isso aqui da minha cabeça.
+- **01:08:11.60** Não, cuidado, o Davi inventou,
+- **01:08:13.84** e ele supõe, não,
+- **01:08:15.52** é uma coisa de estudo de antropologia,
+- **01:08:18.40** sociologia, ciência social, como é que
+- **01:08:20.60** funciona o ser humano. Marketing é uma
+- **01:08:23.56** tendência que, marketing é uma teoria,
+- **01:08:25.88** né? Uma ferramenta que busca mapear,
+- **01:08:29.12** prever e conduzir o comportamento de
+- **01:08:31.56** consumo do cliente ideal. Isso é
+- **01:08:33.68** marketing. Marketing é mapear, prever e
+- **01:08:36.40** conduzir comportamento de consumo. Que
+- **01:08:38.52** que é movimento? Movimento é uma
+- **01:08:40.44** ferramenta para mapear melhor, prever
+- **01:08:42.44** melhor e conduzir melhor. E tem uma
+- **01:08:44.32** ferramenta de marketing, daí nasceu o
+- **01:08:46.08** marketing ideológico. É o mecanismo mais
+- **01:08:48.56** poderoso do mundo aplicado ao marketing,
+- **01:08:50.48** mas se aplica à política, à religião, à
+- **01:08:53.20** revoluções, a qualquer coisa que
+- **01:08:55.40** interage diretamente com humanos.
+- **01:08:58.04** Movimento funciona para quê, Davi? Para
+- **01:09:00.12** qualquer coisa que interage diretamente
+- **01:09:01.88** com humanos, porque é assim que o ser
+- **01:09:03.72** humano funciona.
+- **01:09:05.56** Que massa. Ô, esse é um bate-papo super
+- **01:09:07.64** rico, hein, Carol? Daqueles que a gente
+- **01:09:09.08** gosta, né? Super rico, do do jeito que a
+- **01:09:10.76** gente gosta, cara. E assim, a gente
+- **01:09:12.32** costuma finalizar o nosso episódio com
+- **01:09:14.04** uma pergunta mais reflexiva. Aham. Topa
+- **01:09:15.88** responder? Topo super. Então, de forma
+- **01:09:17.92** direta, Davi,
+- **01:09:18.80** nada de espiritualidade, nem
+- **01:09:19.96** aprofundamos, né? Fomos
+- **01:09:21.92** Não, é verdade. A gente foi no cerne.
+- **01:09:23.40** Sim, exato, era o que precisava ser para
+- **01:09:25.24** hoje.
+- **01:09:26.68** no essencial,
+- **01:09:27.64** Olha, vou direto, Davi, Hã. que mensagem
+- **01:09:30.24** você gostaria de ter ouvido quando
+- **01:09:31.92** começou no digital que você pode
+- **01:09:34.08** transmitir agora para quem está
+- **01:09:35.96** começando? Que mensagem eu gostaria de
+- **01:09:38.36** ter ouvido quando eu comecei no digital?
+- **01:09:41.24** Eu vou falar uma coisa muito diferente
+- **01:09:42.64** do que a maior parte das pessoas
+- **01:09:43.68** falaria.
+- **01:09:44.80** Talvez a maior parte das pessoas diria
+- **01:09:46.16** assim:
+- **01:09:47.48** Continue, tenha consistência, abra um
+- **01:09:50.48** pouco de mão do seu tempo e passe o
+- **01:09:52.36** tempo inteiro na frente do computador e
+- **01:09:54.40** faça dinheiro. Isso você tem que fazer
+- **01:09:56.28** mesmo, né?
+- **01:09:57.44** Gente, sinceramente, no mundo que a
+- **01:09:59.20** gente vive com os robôs quase dominando
+- **01:10:00.76** o mundo, ganhar grana é sua obrigação.
+- **01:10:03.08** Então assim, pera aí, não precisa falar
+- **01:10:04.76** isso, isso é óbvio. Mas eu diria
+- **01:10:07.76** antes de sair de casa olhe o quintal.
+- **01:10:11.44** Eu eu diria isso, antes de sair de casa
+- **01:10:13.20** olhe o quintal. Tem uma história de um
+- **01:10:14.28** árabe que é assim, ele queria um tesouro
+- **01:10:17.04** e ele foi numa taverna perguntar onde
+- **01:10:19.60** era o lugar do tesouro, ele tinha um
+- **01:10:21.08** mapa do tesouro. Aí o cara deu para ele
+- **01:10:23.00** lá o x no mapa, ele foi, viajou meses e
+- **01:10:26.16** meses até o lugar do tesouro, chegou no
+- **01:10:28.40** tesouro, encontrou um outro mapa
+- **01:10:31.40** que estava ao contrário.
+- **01:10:32.96** E o tesouro estava no quintal da casa
+- **01:10:34.32** dele.
+- **01:10:35.84** Ele volta meses e meses, chega lá, cava,
+- **01:10:39.04** o tesouro está ali.
+- **01:10:40.40** Então é, antes de sair de casa olhe o
+- **01:10:41.96** quintal
+- **01:10:43.08** é olhar para dentro.
+- **01:10:44.60** É perceber
+- **01:10:46.00** por que eu estou fazendo isso.
+- **01:10:48.52** Qual que é o meu objetivo com esse
+- **01:10:49.76** mercado? Eu tenho na mão uma ferramenta
+- **01:10:52.44** de influenciar milhões de pessoas.
+- **01:10:54.76** Eu tenho na minha mão a capacidade de
+- **01:10:56.60** fazer dinheiro infinito,
+- **01:10:58.80** de vender coisa infinita, de influenciar
+- **01:11:01.52** infinitas pessoas. Então se eu estou
+- **01:11:03.48** começando no digital agora, o que que eu
+- **01:11:04.84** tenho que pensar? Por que eu estou
+- **01:11:06.72** fazendo isso?
+- **01:11:09.12** Porque no primeiro dinheiro que você
+- **01:11:10.76** ganhar,
+- **01:11:12.00** primeiro resultado que você tiver,
+- **01:11:14.16** as primeiras pessoas que você impactar,
+- **01:11:16.32** elas vão ser reflexo disso.
+- **01:11:18.28** E toda a tua conduta vai ser reflexo
+- **01:11:20.08** disso.
+- **01:11:21.48** Servir para ser visto, fazer para ser
+- **01:11:23.52** lembrado.
+- **01:11:25.52** Essa tem que ser a tua cabeça.
+- **01:11:27.24** Se essa é a tua cabeça, tu entrou do
+- **01:11:28.96** jeito certo.
+- **01:11:31.08** Se a tua cabeça é qualquer outra, você
+- **01:11:32.56** está entrando por ego.
+- **01:11:34.16** Isso se entra por ego, você vai sair por
+- **01:11:35.92** ego.
+- **01:11:37.04** Não veja o digital como fim.
+- **01:11:39.32** Ele é um meio.
+- **01:11:41.40** Apesar de ter se tornado um mercado
+- **01:11:43.12** extremamente gigantesco no Brasil, o
+- **01:11:45.24** digital ainda é um meio.
+- **01:11:48.32** Então eu preciso agir
+- **01:11:50.76** com ele
+- **01:11:51.84** como um meio.
+- **01:11:52.84** Primeira pergunta que você tem que se
+- **01:11:54.00** fazer, por que? Eu sou Simon Sinek,
+- **01:11:56.12** comece pelo por que.
+- **01:11:59.28** Por que que eu estou fazendo isso?
+- **01:12:01.76** Ah, porque eu quero ganhar grana. Por
+- **01:12:03.04** que você quer ganhar grana?
+- **01:12:04.52** Porque eu quero ser livre. Por que você
+- **01:12:05.56** quer ser livre?
+- **01:12:06.72** Porque eu quero ajudar a minha família.
+- **01:12:07.64** Por que você quer ajudar a sua família?
+- **01:12:10.20** Se pergunte o por que você faz o que faz
+- **01:12:11.80** muitas vezes.
+- **01:12:13.32** Em algum momento você chega
+- **01:12:15.12** na sua causa, no real motivo de você
+- **01:12:17.40** estar fazendo o que faz.
+- **01:12:18.76** E aí tudo começa a fazer mais sentido.
+- **01:12:20.72** Não só o seu negócio começa a vender
+- **01:12:22.56** mais, mas a tua vida
+- **01:12:24.84** no geral começa a fazer mais sentido.
+- **01:12:27.00** Porque agora você faz por um significado
+- **01:12:28.76** maior que você.
+- **01:12:30.04** Uma coisa que eu aprendi com Tony
+- **01:12:31.16** Robbins, perguntaram para ele: Tony,
+- **01:12:32.96** como é que você faz para ter tanta
+- **01:12:33.92** energia?
+- **01:12:35.60** Aí o Tony disse: É que eu não empurro o
+- **01:12:37.36** meu negócio, eu sou puxado pela minha
+- **01:12:39.08** causa. E assim a gente finaliza esse
+- **01:12:41.24** podcast. Eu queria muito finalizar
+- **01:12:42.88** assim, ia ser top, mas a gente não
+- **01:12:44.88** terminou, né Marcelão? Não terminamos
+- **01:12:47.00** por que, Carol? Temos presentes, né? Ô
+- **01:12:49.92** Davi, muito obrigada pela sua presença
+- **01:12:51.72** aqui.
+- **01:12:52.16** achei que tinha frase de efeito, paraná,
+- **01:12:55.20** próximos capítulos.
+- **01:12:57.52** Muito obrigada pela sua presença,
+- **01:12:59.36** realmente esse podcast aqui vai ser algo
+- **01:13:01.12** que vai causar aí algumas disrupções,
+- **01:13:04.28** com certeza, em quem assistir. Isso é
+- **01:13:06.20** legal porque a gente gosta de trazer
+- **01:13:07.80** pessoas assim no podcast. Eu eu eu
+- **01:13:09.88** gosto, vocês perceberam que eu gosto
+- **01:13:11.08** bastante de incomodar, né? Sim. Mas é é
+- **01:13:13.40** é proposital, é porque eu acho que nada
+- **01:13:15.12** que te tira da tua zona, que não te tira
+- **01:13:16.84** da tua zona de conforto
+- **01:13:19.04** realmente te cresce. Então se você se
+- **01:13:20.76** sentiu incomodado com alguma coisa que
+- **01:13:22.12** eu falei, que bom.
+- **01:13:24.12** Significa que eu mexi em alguma coisa
+- **01:13:25.48** dentro de você que vai te dar resultado.
+- **01:13:27.28** Ah, que massa, vocês fizeram uma xícara
+- **01:13:29.20** minha com essa cara de mexicano.
+- **01:13:32.40** Eu fiquei muito igual, meu, não fiquei?
+- **01:13:35.00** Eu pareço muito mexicano. Não fui eu que
+- **01:13:37.28** disse, hein, Marcelão. Que massa, cara,
+- **01:13:39.32** que mas ficou legal para caramba.
+- **01:13:41.72** Ficou legal, mas esse presente é
+- **01:13:42.76** literalmente para agradecer a sua
+- **01:13:43.80** presença, cara, que bom.
+- **01:13:44.80** Estamos juntos. Obrigado por tirar um
+- **01:13:46.00** tempo para vir bater um papo com a gente
+- **01:13:47.44** e transmitir tanto conhecimento para a
+- **01:13:48.76** galera.
+- **01:13:49.40** massa demais.
+- **01:13:50.24** certeza que isso vai amadurecer muito o
+- **01:13:51.68** mercado no caminho certo. Eu acredito
+- **01:13:53.44** muito na sua nessa na sua ideologia e
+- **01:13:55.76** metodologia e eu acho que quem assistiu
+- **01:13:58.08** esse podcast, ficou com a gente até o
+- **01:13:59.28** fim, vai sair transformado. Parabéns,
+- **01:14:01.32** cara. Que bom, cara, fico muito feliz. O
+- **01:14:03.12** mercado precisa de pessoas como você,
+- **01:14:05.00** cada vez mais. Inclusive, para quem não
+- **01:14:07.08** te conhecia e te conheceu a partir desse
+- **01:14:08.68** podcast, deixa aí suas redes sociais.
+- **01:14:10.40** Sou Davi Ribas no Instagram, meu
+- **01:14:11.72** Instagram novo, @soudaviribas, é uma
+- **01:14:13.96** foto assim que eu pareço que estou muito
+- **01:14:15.12** sem paciência com você,
+- **01:14:16.92** mas é legal para caramba, tá? Segue no
+- **01:14:19.44** Instagram, tem YouTube também, tem
+- **01:14:21.04** TikTok, eu acho, tem que ver com o meu
+- **01:14:22.36** time de conteúdo, mas acho que tenho ou
+- **01:14:23.56** não tenho instalado no celular.
+- **01:14:25.08** Mas galera, o mais importante de tudo
+- **01:14:27.80** aqui, né, e primeiro obrigado pelo
+- **01:14:29.48** espaço, é muito bom estar falando para
+- **01:14:31.64** cada vez mais gente, porque essa
+- **01:14:33.40** mensagem, eu digo que ela não é minha,
+- **01:14:35.32** né, ela veio para mim. Eu sou o cara que
+- **01:14:36.80** aceitou a treta de trazer essa mensagem,
+- **01:14:40.96** que é uma mensagem que muito além de
+- **01:14:42.64** falar de marketing, fala da maneira com
+- **01:14:44.80** que a gente deve conduzir nossos
+- **01:14:45.96** negócios, né?
+- **01:14:47.60** O meu livro que está vindo aí, dê lucro
+- **01:14:49.20** para a história, ele fala sobre isso,
+- **01:14:51.40** sobre o fato de que o teu negócio, ele
+- **01:14:53.28** deve ser nada mais, nada menos do que um
+- **01:14:54.72** mecanismo para cumprir sua missão no
+- **01:14:56.28** mundo,
+- **01:14:57.12** né? E se a gente tiver um pouco mais
+- **01:14:58.60** essa visão, de verdade, gente, a gente
+- **01:15:00.48** muda a educação, porque o que você tem
+- **01:15:03.24** não é uma fonte de renda, você tem um
+- **01:15:04.92** negócio de educação. Não sei se você
+- **01:15:06.56** entendeu ainda, mas você tem uma empresa
+- **01:15:08.76** no ramo de educação. E sabe qual que é o
+- **01:15:11.48** maior problema do Brasil?
+- **01:15:13.28** Educação.
+- **01:15:15.20** Um dos pontos.
+- **01:15:16.52** Perfeito.
+- **01:15:16.96** Top.
+- **01:15:17.96** E as pessoas que ficaram aqui até o
+- **01:15:19.60** final, Marcelão, o que que elas precisam
+- **01:15:21.36** fazer? Para você que ficou com a gente
+- **01:15:23.24** até o final, em primeiro lugar,
+- **01:15:24.88** parabéns, eu tenho certeza que você vai
+- **01:15:26.40** sair transformado desse podcast, assim
+- **01:15:28.20** como nós dois. Se você não deixou o like
+- **01:15:30.32** ainda, já deixa o like, se inscreve no
+- **01:15:31.84** canal se você não está inscrito, ativa o
+- **01:15:33.64** sininho para receber a notificação
+- **01:15:35.00** sempre que sair mais um Qwikcast e deixa
+- **01:15:37.12** aqui nos comentários o que que você
+- **01:15:38.24** aprendeu com o Davi Ribas sobre
+- **01:15:39.92** movimento hoje e eu te vejo em algum
+- **01:15:42.32** lugar. Você sabe onde é? Você sabe onde
+- **01:15:43.68** é, Carol?
+- **01:15:43.96** Eu sei, é no próximo Qwikcast, eu te
+- **01:15:46.04** vejo lá, é um compromisso.
+<!-- TRANSCRIPT-END -->

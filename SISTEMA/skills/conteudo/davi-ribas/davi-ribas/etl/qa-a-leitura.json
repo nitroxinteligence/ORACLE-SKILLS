@@ -1,0 +1,1068 @@
+{
+  "date": "2026-10-21",
+  "scope": "Consultas temáticas no corpus SQLite local em modo somente leitura; contexto original das passagens consultado; sem alegação de leitura integral do acervo.",
+  "excluded_statuses": [
+    "quarantined",
+    "no_text"
+  ],
+  "notes": [
+    {
+      "id": "dr-qa-marketing-ideologico",
+      "file": "marketing-ideologico.md",
+      "topic": "Marketing ideológico",
+      "qa_count": 9,
+      "word_count_including_references": 1565,
+      "sources": [
+        "yt:D-bLyufBKss",
+        "yt:ZxkcivZPQZk",
+        "yt:mwVbNDa-FhI",
+        "yt:QIreF9tGbxM",
+        "yt:4enmJpzDezI",
+        "yt:dPdZBBFWnKo"
+      ],
+      "consulted_intervals": [
+        {
+          "source_id": "yt:D-bLyufBKss",
+          "start": 619,
+          "end": 851,
+          "question": "O que o termo designa no vocabulário do acervo?"
+        },
+        {
+          "source_id": "yt:ZxkcivZPQZk",
+          "start": 708,
+          "end": 852,
+          "question": "Quais níveis de comunicação ajudam a entender essa proposta?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2118,
+          "end": 2704,
+          "question": "Qual é a arquitetura mínima explicitamente apresentada?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2616,
+          "end": 2771,
+          "question": "Por que crenças ocupam uma posição tão central?"
+        },
+        {
+          "source_id": "yt:QIreF9tGbxM",
+          "start": 1023,
+          "end": 1202,
+          "question": "Isso é apenas uma técnica para parecer inspirador?"
+        },
+        {
+          "source_id": "yt:ZxkcivZPQZk",
+          "start": 482,
+          "end": 783,
+          "question": "Como o método usa religiões e marcas como exemplos?"
+        },
+        {
+          "source_id": "yt:D-bLyufBKss",
+          "start": 690,
+          "end": 851,
+          "question": "O que muda quando uma marca serve a uma comunidade já existente?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 112,
+          "end": 315,
+          "question": "Quais resultados e limites podem ser afirmados com segurança?"
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start": 1180,
+          "end": 1330,
+          "question": "Quais frentes maiores aparecem além da criação de movimento?"
+        },
+        {
+          "source_id": "yt:D-bLyufBKss",
+          "start": 831,
+          "end": 1154,
+          "question": "O que o termo designa no vocabulário do acervo?"
+        },
+        {
+          "source_id": "yt:ZxkcivZPQZk",
+          "start": 650,
+          "end": 783,
+          "question": "Como o método usa religiões e marcas como exemplos?"
+        },
+        {
+          "source_id": "yt:D-bLyufBKss",
+          "start": 831,
+          "end": 1154,
+          "question": "O que muda quando uma marca serve a uma comunidade já existente?"
+        }
+      ],
+      "answer_word_count": 987
+    },
+    {
+      "id": "dr-qa-criacao-de-movimento",
+      "file": "criacao-de-movimento.md",
+      "topic": "Criação de movimento",
+      "qa_count": 8,
+      "word_count_including_references": 1489,
+      "sources": [
+        "yt:mwVbNDa-FhI",
+        "yt:4enmJpzDezI",
+        "yt:D-bLyufBKss",
+        "yt:QIreF9tGbxM"
+      ],
+      "consulted_intervals": [
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2118,
+          "end": 2704,
+          "question": "O que precisa existir para haver movimento?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 57,
+          "end": 315,
+          "question": "Por que a proposta começa questionando a busca por clientes infinitos?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 996,
+          "end": 1219,
+          "question": "Como os quatro pilares se relacionam em vez de funcionar como checklist?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1200,
+          "end": 1285,
+          "question": "Qual é o lugar do nome do movimento?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2553,
+          "end": 2637,
+          "question": "O que mantém o movimento vivo depois da primeira adesão?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2202,
+          "end": 2569,
+          "question": "Como o movimento se diferencia de um mercado ou nicho?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2616,
+          "end": 2771,
+          "question": "Qual responsabilidade o líder conserva quando a comunidade retransmite a mensagem?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 548,
+          "end": 704,
+          "question": "Quais enumerações não devem ser fundidas?"
+        },
+        {
+          "source_id": "yt:D-bLyufBKss",
+          "start": 690,
+          "end": 1154,
+          "question": "O que precisa existir para haver movimento?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1613,
+          "end": 1777,
+          "question": "O que mantém o movimento vivo depois da primeira adesão?"
+        },
+        {
+          "source_id": "yt:QIreF9tGbxM",
+          "start": 1023,
+          "end": 1202,
+          "question": "Qual responsabilidade o líder conserva quando a comunidade retransmite a mensagem?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1264,
+          "end": 2215,
+          "question": "Quais enumerações não devem ser fundidas?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2553,
+          "end": 2704,
+          "question": "Quais enumerações não devem ser fundidas?"
+        }
+      ],
+      "answer_word_count": 890
+    },
+    {
+      "id": "dr-qa-grande-ideal",
+      "file": "grande-ideal.md",
+      "topic": "Grande ideal",
+      "qa_count": 8,
+      "word_count_including_references": 1370,
+      "sources": [
+        "yt:4enmJpzDezI",
+        "yt:QIreF9tGbxM",
+        "yt:mwVbNDa-FhI",
+        "yt:ZxkcivZPQZk"
+      ],
+      "consulted_intervals": [
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 615,
+          "end": 766,
+          "question": "O que é o grande ideal?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 996,
+          "end": 1151,
+          "question": "Por que o ideal é descrito como utópico?"
+        },
+        {
+          "source_id": "yt:QIreF9tGbxM",
+          "start": 1023,
+          "end": 1202,
+          "question": "Como ideal e propósito se relacionam?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2202,
+          "end": 2425,
+          "question": "Como uma categoria profissional pode se tornar uma causa?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2497,
+          "end": 2569,
+          "question": "O ideal precisa mencionar o produto?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 685,
+          "end": 833,
+          "question": "Por que o ideal precisa de liderança?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2497,
+          "end": 2637,
+          "question": "Qual é a relação entre ideal e inimigo?"
+        },
+        {
+          "source_id": "yt:QIreF9tGbxM",
+          "start": 1023,
+          "end": 1256,
+          "question": "Como reconhecer uma formulação sustentada pelas fontes?"
+        },
+        {
+          "source_id": "yt:ZxkcivZPQZk",
+          "start": 590,
+          "end": 724,
+          "question": "O que é o grande ideal?"
+        },
+        {
+          "source_id": "yt:QIreF9tGbxM",
+          "start": 1023,
+          "end": 1202,
+          "question": "O ideal precisa mencionar o produto?"
+        }
+      ],
+      "answer_word_count": 890
+    },
+    {
+      "id": "dr-qa-lideranca",
+      "file": "lideranca.md",
+      "topic": "Liderança",
+      "qa_count": 9,
+      "word_count_including_references": 1618,
+      "sources": [
+        "yt:4enmJpzDezI",
+        "yt:XAGe8XcW3AE",
+        "yt:BiSuXk5Js1g",
+        "yt:dPdZBBFWnKo",
+        "yt:mwVbNDa-FhI",
+        "yt:Y2BQSvMeJ80",
+        "yt:QIreF9tGbxM"
+      ],
+      "consulted_intervals": [
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 685,
+          "end": 833,
+          "question": "O que o líder representa na arquitetura do movimento?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 2104,
+          "end": 2283,
+          "question": "Ser apresentado como líder equivale a exercer liderança?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 2198,
+          "end": 2283,
+          "question": "Por que reputação e transformação entram em tensão?"
+        },
+        {
+          "source_id": "yt:XAGe8XcW3AE",
+          "start": 81,
+          "end": 719,
+          "question": "Como o herói do cotidiano amplia a ideia de liderança?"
+        },
+        {
+          "source_id": "yt:BiSuXk5Js1g",
+          "start": 2849,
+          "end": 3058,
+          "question": "O líder é herói ou guia da jornada da audiência?"
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start": 619,
+          "end": 794,
+          "question": "Que relação há entre propósito, personalidade e energia?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2616,
+          "end": 2771,
+          "question": "Como a liderança evita se tornar apenas culto à pessoa?"
+        },
+        {
+          "source_id": "yt:Y2BQSvMeJ80",
+          "start": 1764,
+          "end": 1825,
+          "question": "O que a comparação entre versões permite concluir?"
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start": 1244,
+          "end": 1330,
+          "question": "Quais três componentes formam a personalidade magnética nessa versão?"
+        },
+        {
+          "source_id": "yt:XAGe8XcW3AE",
+          "start": 81,
+          "end": 166,
+          "question": "O líder é herói ou guia da jornada da audiência?"
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start": 1180,
+          "end": 1330,
+          "question": "Que relação há entre propósito, personalidade e energia?"
+        },
+        {
+          "source_id": "yt:QIreF9tGbxM",
+          "start": 1023,
+          "end": 1202,
+          "question": "Como a liderança evita se tornar apenas culto à pessoa?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 685,
+          "end": 833,
+          "question": "O que a comparação entre versões permite concluir?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 2104,
+          "end": 2215,
+          "question": "O que a comparação entre versões permite concluir?"
+        },
+        {
+          "source_id": "yt:BiSuXk5Js1g",
+          "start": 2955,
+          "end": 3058,
+          "question": "O que a comparação entre versões permite concluir?"
+        }
+      ],
+      "answer_word_count": 967
+    },
+    {
+      "id": "dr-qa-jornada-do-heroi",
+      "file": "jornada-do-heroi.md",
+      "topic": "Jornada do herói",
+      "qa_count": 8,
+      "word_count_including_references": 1410,
+      "sources": [
+        "yt:XAGe8XcW3AE",
+        "yt:BiSuXk5Js1g",
+        "yt:HWfQa9s5R9k",
+        "yt:Y2BQSvMeJ80",
+        "yt:4enmJpzDezI"
+      ],
+      "consulted_intervals": [
+        {
+          "source_id": "yt:XAGe8XcW3AE",
+          "start": 3,
+          "end": 166,
+          "question": "Como a jornada é definida na live do herói cotidiano?"
+        },
+        {
+          "source_id": "yt:XAGe8XcW3AE",
+          "start": 542,
+          "end": 719,
+          "question": "Qual é a diferença entre herói mitológico e herói cotidiano?"
+        },
+        {
+          "source_id": "yt:BiSuXk5Js1g",
+          "start": 2849,
+          "end": 3058,
+          "question": "Por que a audiência também precisa de uma jornada?"
+        },
+        {
+          "source_id": "yt:HWfQa9s5R9k",
+          "start": 2759,
+          "end": 2855,
+          "question": "Qual é o papel do retorno e do elixir?"
+        },
+        {
+          "source_id": "yt:HWfQa9s5R9k",
+          "start": 2759,
+          "end": 3264,
+          "question": "A sequência arquetípica é uma única lista fixa?"
+        },
+        {
+          "source_id": "yt:HWfQa9s5R9k",
+          "start": 2964,
+          "end": 3046,
+          "question": "O que o mentor faz na interpretação apresentada?"
+        },
+        {
+          "source_id": "yt:Y2BQSvMeJ80",
+          "start": 5432,
+          "end": 5633,
+          "question": "Selecionar episódios da vida é o mesmo que inventar sofrimento?"
+        },
+        {
+          "source_id": "yt:BiSuXk5Js1g",
+          "start": 2955,
+          "end": 3058,
+          "question": "Como estudar essa ferramenta sem reduzi-la a um template de copy?"
+        },
+        {
+          "source_id": "yt:Y2BQSvMeJ80",
+          "start": 5366,
+          "end": 5573,
+          "question": "A sequência arquetípica é uma única lista fixa?"
+        },
+        {
+          "source_id": "yt:XAGe8XcW3AE",
+          "start": 81,
+          "end": 166,
+          "question": "Como estudar essa ferramenta sem reduzi-la a um template de copy?"
+        },
+        {
+          "source_id": "yt:HWfQa9s5R9k",
+          "start": 2759,
+          "end": 2855,
+          "question": "Como estudar essa ferramenta sem reduzi-la a um template de copy?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1348,
+          "end": 1424,
+          "question": "Como estudar essa ferramenta sem reduzi-la a um template de copy?"
+        }
+      ],
+      "answer_word_count": 853
+    },
+    {
+      "id": "dr-qa-inimigo-em-comum",
+      "file": "inimigo-em-comum.md",
+      "topic": "Inimigo em comum",
+      "qa_count": 8,
+      "word_count_including_references": 1359,
+      "sources": [
+        "yt:4enmJpzDezI",
+        "yt:XAGe8XcW3AE",
+        "yt:mwVbNDa-FhI",
+        "yt:ZxkcivZPQZk",
+        "yt:Y2BQSvMeJ80"
+      ],
+      "consulted_intervals": [
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 750,
+          "end": 958,
+          "question": "Qual é a função do inimigo na criação de movimento?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1835,
+          "end": 1932,
+          "question": "Por que o inimigo precisa ser ameaçador?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1835,
+          "end": 2052,
+          "question": "Inimigo comum e descrente são a mesma coisa?"
+        },
+        {
+          "source_id": "yt:XAGe8XcW3AE",
+          "start": 542,
+          "end": 719,
+          "question": "Como a ideia de monstros cotidianos aprofunda esse conceito?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2202,
+          "end": 2355,
+          "question": "Qual é o mecanismo de retirar a culpa imediata da audiência?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 881,
+          "end": 1029,
+          "question": "O que significa a metáfora dos muros altos?"
+        },
+        {
+          "source_id": "yt:ZxkcivZPQZk",
+          "start": 650,
+          "end": 724,
+          "question": "Como os exemplos de Apple e finanças usam a oposição?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1974,
+          "end": 2130,
+          "question": "Quais limites devem acompanhar o estudo do conceito?"
+        },
+        {
+          "source_id": "yt:Y2BQSvMeJ80",
+          "start": 3858,
+          "end": 3925,
+          "question": "Por que o inimigo precisa ser ameaçador?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2497,
+          "end": 2569,
+          "question": "Como os exemplos de Apple e finanças usam a oposição?"
+        }
+      ],
+      "answer_word_count": 862
+    },
+    {
+      "id": "dr-qa-comunidade-engajada",
+      "file": "comunidade-engajada.md",
+      "topic": "Comunidade engajada",
+      "qa_count": 8,
+      "word_count_including_references": 1369,
+      "sources": [
+        "yt:4enmJpzDezI",
+        "yt:mwVbNDa-FhI",
+        "yt:D-bLyufBKss",
+        "yt:BiSuXk5Js1g"
+      ],
+      "consulted_intervals": [
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 941,
+          "end": 1089,
+          "question": "O que distingue comunidade de audiência?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 299,
+          "end": 498,
+          "question": "Como identidade e pertencimento se reforçam?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 112,
+          "end": 368,
+          "question": "Qual é a relação econômica pretendida?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2553,
+          "end": 2637,
+          "question": "Como MRD transforma engajamento em prática recorrente?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1613,
+          "end": 1777,
+          "question": "O que diferencia um ritual de uma rotina aleatória?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1750,
+          "end": 1932,
+          "question": "Como a linguagem torna a comunidade reconhecível?"
+        },
+        {
+          "source_id": "yt:D-bLyufBKss",
+          "start": 690,
+          "end": 851,
+          "question": "Quando uma comunidade se torna parte de um movimento?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2553,
+          "end": 2771,
+          "question": "Que sinais de engajamento podem ser estudados sem inventar métricas?"
+        },
+        {
+          "source_id": "yt:BiSuXk5Js1g",
+          "start": 926,
+          "end": 1095,
+          "question": "Como a linguagem torna a comunidade reconhecível?"
+        },
+        {
+          "source_id": "yt:D-bLyufBKss",
+          "start": 831,
+          "end": 1154,
+          "question": "Quando uma comunidade se torna parte de um movimento?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2616,
+          "end": 2771,
+          "question": "Quando uma comunidade se torna parte de um movimento?"
+        }
+      ],
+      "answer_word_count": 845
+    },
+    {
+      "id": "dr-qa-mito-rito-doutrina",
+      "file": "mito-rito-doutrina.md",
+      "topic": "Mito, rito e doutrina",
+      "qa_count": 8,
+      "word_count_including_references": 1380,
+      "sources": [
+        "yt:mwVbNDa-FhI",
+        "yt:4enmJpzDezI",
+        "yt:ZxkcivZPQZk"
+      ],
+      "consulted_intervals": [
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2553,
+          "end": 2704,
+          "question": "O que a sigla MRD significa de forma explícita?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1264,
+          "end": 1424,
+          "question": "Como mito se relaciona com história de criação?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1613,
+          "end": 1777,
+          "question": "O que torna uma prática um rito?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1264,
+          "end": 1359,
+          "question": "Como a doutrina aparece nas versões consultadas?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1348,
+          "end": 2215,
+          "question": "Quais sete componentes estão documentados nessa palestra?"
+        },
+        {
+          "source_id": "yt:ZxkcivZPQZk",
+          "start": 650,
+          "end": 783,
+          "question": "Como o exemplo da Apple demonstra a integração de MRD?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2553,
+          "end": 2771,
+          "question": "Por que repetição não equivale automaticamente a manipulação eficaz?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2553,
+          "end": 2704,
+          "question": "Como usar MRD como instrumento de leitura do acervo?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2553,
+          "end": 2637,
+          "question": "O que torna uma prática um rito?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1409,
+          "end": 2215,
+          "question": "Como a doutrina aparece nas versões consultadas?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2553,
+          "end": 2704,
+          "question": "Quais sete componentes estão documentados nessa palestra?"
+        }
+      ],
+      "answer_word_count": 849
+    },
+    {
+      "id": "dr-qa-identidade-e-pertencimento",
+      "file": "identidade-e-pertencimento.md",
+      "topic": "Identidade e pertencimento",
+      "qa_count": 8,
+      "word_count_including_references": 1341,
+      "sources": [
+        "yt:4enmJpzDezI",
+        "yt:D-bLyufBKss",
+        "yt:mwVbNDa-FhI",
+        "yt:BiSuXk5Js1g"
+      ],
+      "consulted_intervals": [
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 419,
+          "end": 766,
+          "question": "Como esses dois conceitos são ligados no método?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1200,
+          "end": 1285,
+          "question": "Por que o nome de uma comunidade importa?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 484,
+          "end": 636,
+          "question": "Como objetos tornam a identidade socialmente visível?"
+        },
+        {
+          "source_id": "yt:D-bLyufBKss",
+          "start": 619,
+          "end": 851,
+          "question": "O que distingue identidade compartilhada de movimento autoral?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1750,
+          "end": 1932,
+          "question": "Como a linguagem produz uma fronteira entre dentro e fora?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 299,
+          "end": 498,
+          "question": "Que papel o acolhimento exerce depois da identificação inicial?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2616,
+          "end": 2771,
+          "question": "Como crença, compra e autodescrição se conectam?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 299,
+          "end": 636,
+          "question": "Quais limites de interpretação preservam o conceito?"
+        },
+        {
+          "source_id": "yt:D-bLyufBKss",
+          "start": 831,
+          "end": 1154,
+          "question": "O que distingue identidade compartilhada de movimento autoral?"
+        },
+        {
+          "source_id": "yt:BiSuXk5Js1g",
+          "start": 926,
+          "end": 1095,
+          "question": "Como a linguagem produz uma fronteira entre dentro e fora?"
+        }
+      ],
+      "answer_word_count": 851
+    },
+    {
+      "id": "dr-qa-doutrina-e-crencas",
+      "file": "doutrina-e-crencas.md",
+      "topic": "Doutrina e crenças",
+      "qa_count": 8,
+      "word_count_including_references": 1430,
+      "sources": [
+        "yt:4enmJpzDezI",
+        "yt:QIreF9tGbxM",
+        "yt:mwVbNDa-FhI",
+        "yt:ZxkcivZPQZk"
+      ],
+      "consulted_intervals": [
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1409,
+          "end": 1492,
+          "question": "O que crenças fazem na formação da comunidade?"
+        },
+        {
+          "source_id": "yt:QIreF9tGbxM",
+          "start": 1023,
+          "end": 1202,
+          "question": "Qual é a relação entre crenças e cosmovisão?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2553,
+          "end": 2704,
+          "question": "Doutrina significa somente regras explícitas?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1137,
+          "end": 1219,
+          "question": "Por que o autor contrapõe crenças a conteúdo apenas técnico?"
+        },
+        {
+          "source_id": "yt:ZxkcivZPQZk",
+          "start": 534,
+          "end": 724,
+          "question": "Como histórias e rituais fortalecem uma crença?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1835,
+          "end": 2130,
+          "question": "Por que o descrente aparece dentro da doutrinação?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2616,
+          "end": 2771,
+          "question": "Crença compartilhada elimina a importância da oferta?"
+        },
+        {
+          "source_id": "yt:QIreF9tGbxM",
+          "start": 1023,
+          "end": 1202,
+          "question": "Como registrar crenças sem inventar uma doutrina completa?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1264,
+          "end": 2215,
+          "question": "Doutrina significa somente regras explícitas?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2118,
+          "end": 2224,
+          "question": "Por que o autor contrapõe crenças a conteúdo apenas técnico?"
+        },
+        {
+          "source_id": "yt:QIreF9tGbxM",
+          "start": 1023,
+          "end": 1202,
+          "question": "Crença compartilhada elimina a importância da oferta?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1264,
+          "end": 2215,
+          "question": "Como registrar crenças sem inventar uma doutrina completa?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2553,
+          "end": 2704,
+          "question": "Como registrar crenças sem inventar uma doutrina completa?"
+        }
+      ],
+      "answer_word_count": 849
+    },
+    {
+      "id": "dr-qa-historia-de-origem",
+      "file": "historia-de-origem.md",
+      "topic": "História de origem",
+      "qa_count": 8,
+      "word_count_including_references": 1400,
+      "sources": [
+        "yt:4enmJpzDezI",
+        "yt:XAGe8XcW3AE",
+        "yt:Y2BQSvMeJ80",
+        "yt:w6rXI2nLtVk",
+        "yt:HWfQa9s5R9k",
+        "yt:ZxkcivZPQZk",
+        "yt:mwVbNDa-FhI"
+      ],
+      "consulted_intervals": [
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1264,
+          "end": 1424,
+          "question": "Que problema a história de origem pretende resolver?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1264,
+          "end": 1424,
+          "question": "Como ela se relaciona com mito e comunidade?"
+        },
+        {
+          "source_id": "yt:XAGe8XcW3AE",
+          "start": 81,
+          "end": 166,
+          "question": "História de origem e jornada do herói são equivalentes?"
+        },
+        {
+          "source_id": "yt:Y2BQSvMeJ80",
+          "start": 5432,
+          "end": 5633,
+          "question": "É necessário ter uma origem dramática?"
+        },
+        {
+          "source_id": "yt:w6rXI2nLtVk",
+          "start": 1305,
+          "end": 1448,
+          "question": "O que distingue origem de originalidade e autoralidade?"
+        },
+        {
+          "source_id": "yt:HWfQa9s5R9k",
+          "start": 2759,
+          "end": 2855,
+          "question": "Como a história serve à autoridade sem virar autoglorificação?"
+        },
+        {
+          "source_id": "yt:ZxkcivZPQZk",
+          "start": 650,
+          "end": 724,
+          "question": "Que papel a história da Apple exerce no exemplo do método?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1348,
+          "end": 1424,
+          "question": "Como reconstruir uma história a partir de material extraído?"
+        },
+        {
+          "source_id": "yt:mwVbNDa-FhI",
+          "start": 2553,
+          "end": 2637,
+          "question": "Como ela se relaciona com mito e comunidade?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1348,
+          "end": 1424,
+          "question": "História de origem e jornada do herói são equivalentes?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1348,
+          "end": 1424,
+          "question": "Como a história serve à autoridade sem virar autoglorificação?"
+        },
+        {
+          "source_id": "yt:XAGe8XcW3AE",
+          "start": 542,
+          "end": 719,
+          "question": "Como a história serve à autoridade sem virar autoglorificação?"
+        }
+      ],
+      "answer_word_count": 850
+    },
+    {
+      "id": "dr-qa-simbolos-e-linguagem",
+      "file": "simbolos-e-linguagem.md",
+      "topic": "Símbolos e linguagem",
+      "qa_count": 9,
+      "word_count_including_references": 1527,
+      "sources": [
+        "yt:4enmJpzDezI",
+        "yt:BiSuXk5Js1g",
+        "yt:ZxkcivZPQZk",
+        "yt:dPdZBBFWnKo"
+      ],
+      "consulted_intervals": [
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1472,
+          "end": 1629,
+          "question": "Qual é a função dos ícones no método?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 484,
+          "end": 636,
+          "question": "Como um símbolo se conecta à identidade coletiva?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1750,
+          "end": 1932,
+          "question": "O que são palavras sagradas fora de um contexto religioso?"
+        },
+        {
+          "source_id": "yt:BiSuXk5Js1g",
+          "start": 926,
+          "end": 1095,
+          "question": "Como unidade de linguagem ultrapassa o vocabulário?"
+        },
+        {
+          "source_id": "yt:ZxkcivZPQZk",
+          "start": 650,
+          "end": 724,
+          "question": "Qual é a relação entre símbolo e rito?"
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start": 619,
+          "end": 794,
+          "question": "Como propósito, personalidade e energia orientam os sinais?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1472,
+          "end": 1777,
+          "question": "Símbolos precisam ser luxuosos ou extraordinários?"
+        },
+        {
+          "source_id": "yt:BiSuXk5Js1g",
+          "start": 995,
+          "end": 1095,
+          "question": "Como estudar linguagem sem transformar o acervo num catálogo de truques?"
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start": 1244,
+          "end": 1330,
+          "question": "O que a aula chama de atmosfera simbólica?"
+        },
+        {
+          "source_id": "yt:ZxkcivZPQZk",
+          "start": 650,
+          "end": 783,
+          "question": "Como um símbolo se conecta à identidade coletiva?"
+        },
+        {
+          "source_id": "yt:4enmJpzDezI",
+          "start": 1613,
+          "end": 1777,
+          "question": "Qual é a relação entre símbolo e rito?"
+        },
+        {
+          "source_id": "yt:dPdZBBFWnKo",
+          "start": 1180,
+          "end": 1330,
+          "question": "Como propósito, personalidade e energia orientam os sinais?"
+        }
+      ],
+      "answer_word_count": 970
+    }
+  ],
+  "validation": {
+    "notes": 12,
+    "qa_total": 99,
+    "unique_sources": 11,
+    "full_wikilinks": true,
+    "timestamps_within_source_durations": true,
+    "no_u2014": true,
+    "vault_modified": false,
+    "network_used": false,
+    "database_mode": "ro"
+  }
+}

@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-c264bc6936a4c86bd3d3
+name: referrals-leads
 description: "Projetar programa de indicação/afiliados e medir qualidade. Use em Leads / Relacionamento."
 metadata:
   departamento: leads
   especialista: rodrigo-noll
   skill-id: LEA-REL-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # referrals
 
 ## Especialista e contexto

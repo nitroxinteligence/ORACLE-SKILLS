@@ -1,5 +1,5 @@
 ---
-name: oracle-skill-abb9c4ea4dad1b721b1c
+name: comment-writer
 description: 'Write warm, direct collaboration comments. Trigger: PR feedback, issue
   replies, reviews, Slack messages, or GitHub comments.'
 license: Apache-2.0
@@ -9,12 +9,11 @@ metadata:
   departamento: codigo
   especialista: engenheiro-de-software
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 
 # comment-writer
 
 Especialista digital: Engenheiro de software.
 
-Leia e aplique o [procedimento completo](../../../../recursos-skills/code/skills/comment-writer/SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/code/skills/comment-writer`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
+Leia e aplique o [procedimento completo](../../../../recursos-skills/code/skills/comment-writer/UPSTREAM-SKILL.md). O original e todas as dependências permanecem juntos em `SISTEMA/recursos-skills/code/skills/comment-writer`. Resolva scripts, referências e caminhos relativos a partir dessa pasta de origem, conforme suas instruções. Esta entrada organiza a biblioteca; não instala ferramentas nem configura contas externas.
 
 [[SISTEMA/skills/codigo/engenheiro-de-software/indice|Especialista]] · [[SISTEMA/skills/codigo/indice|Departamento]]

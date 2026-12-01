@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-C0zBPaqfQOs",
+  "video_id": "C0zBPaqfQOs",
+  "url": "https://www.youtube.com/watch?v=C0zBPaqfQOs",
+  "title": "POR QUE A SUA COPY NÃO CONVERTE - PARTE 1",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 192,
+  "priority": 73,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160222",
+  "caption_files": [
+    "C0zBPaqfQOs.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:36:02Z",
+  "platform": "YouTube",
+  "caption_sha256": "fede1691bfea82800cc448af5e9b4ef897ec4770adc9fd62151ac5cbe4b87f89",
+  "transcript_word_count": 495,
+  "raw_path": "brutos/fontes/yt-c0zbpaqfqos.md",
+  "treated_path": "tratados/fontes/yt-c0zbpaqfqos.md",
+  "metadata_path": "brutos/metadados/yt-c0zbpaqfqos.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-p_L3QZYpU_k",
+  "video_id": "p_L3QZYpU_k",
+  "url": "https://www.youtube.com/watch?v=p_L3QZYpU_k",
+  "title": "Dúvidas dos Snappers: Como faço meus conteúdos",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 135,
+  "priority": 35,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160506",
+  "caption_files": [
+    "p_L3QZYpU_k.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:24Z",
+  "platform": "YouTube",
+  "caption_sha256": "1498c13b524717bc5c50a0d8d9fd8f9d1d2a398bbf8a714d0c3a0b0500006e67",
+  "transcript_word_count": 420,
+  "raw_path": "brutos/fontes/yt-p-l3qzypu-k.md",
+  "treated_path": "tratados/fontes/yt-p-l3qzypu-k.md",
+  "metadata_path": "brutos/metadados/yt-p-l3qzypu-k.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

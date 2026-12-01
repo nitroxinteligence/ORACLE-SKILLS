@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-8ZkNXa64JFk",
+  "video_id": "8ZkNXa64JFk",
+  "url": "https://www.youtube.com/watch?v=8ZkNXa64JFk",
+  "title": "3 Elementos de uma Oferta de Vendas Matadora!",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 261,
+  "priority": 25,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160526",
+  "caption_files": [
+    "8ZkNXa64JFk.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:14Z",
+  "platform": "YouTube",
+  "caption_sha256": "e70a014c5d6c372c651dc21ab1e9a895d6a31691f581ba83b28db81af48535ca",
+  "transcript_word_count": 750,
+  "raw_path": "brutos/fontes/yt-8zknxa64jfk.md",
+  "treated_path": "tratados/fontes/yt-8zknxa64jfk.md",
+  "metadata_path": "brutos/metadados/yt-8zknxa64jfk.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

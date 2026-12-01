@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-c5d058734bdd0ba0869b
+name: ads-plan
 description: "Montar plano de canais, orçamento, medição e riscos. Use em Tráfego / Mídia paga."
 metadata:
   departamento: trafego
   especialista: frederick-vallaeys
   skill-id: TRF-MID-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # ads-plan
 
 ## Especialista e contexto

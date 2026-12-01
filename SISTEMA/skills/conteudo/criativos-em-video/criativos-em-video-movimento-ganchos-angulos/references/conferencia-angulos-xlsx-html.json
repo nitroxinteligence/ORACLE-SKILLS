@@ -1,0 +1,8 @@
+{
+  "count": 78,
+  "unique_ids": 78,
+  "fields_per_angle": 4,
+  "normalization": "NFC, whitespace and U+2014 to hyphen as documented in derivative",
+  "differences": [],
+  "semantic_reading": "reuso das leituras 78 ângulos; planilha conferida por equivalência campo a campo"
+}

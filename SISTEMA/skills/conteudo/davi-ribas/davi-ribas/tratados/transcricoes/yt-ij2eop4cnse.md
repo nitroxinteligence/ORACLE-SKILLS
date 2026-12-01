@@ -1,0 +1,1613 @@
+---
+id: "dr-tratados-transcricoes-yt-ij2eop4cnse"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/iJ2eop4cnSE.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=iJ2eop4cnSE"
+source_path: "brutos/davi/youtube_native/iJ2eop4cnSE.json"
+captured_at: "2026-10-21T18:59:32-03:00"
+sha256: "16822f068dd737553c52fb9733427f663ebe9d33f4d856960bc8475291c1d6ca"
+trust_status: "unreviewed"
+source_id: "yt:iJ2eop4cnSE"
+source_date: "2026-07-28"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3832
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# O Tecnofeudalismo e a Semiótica dos Algoritmos  - ETER Ao Vivo | 003
+
+Fonte: [O Tecnofeudalismo e a Semiótica dos Algoritmos  - ETER Ao Vivo | 003](https://www.youtube.com/watch?v=iJ2eop4cnSE). Publicação: 2026-07-28. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/iJ2eop4cnSE.json`)
+
+Notas de revisão textual: `{"speaker_attribution": "Apresentação no canal Davi Ribas; vozes não diarizadas nem verificadas no áudio.", "caveats": ["Legendas nativas sem revisão humana; leitura parcial registrada.", "Obras e publicações mencionadas não foram lidas por esta análise.", "Alegações históricas, econômicas e tecnológicas não foram validadas."], "reading_mode": "thematic_native_captions", "reading_ranges_seconds": [[760, 1030], [1640, 1940], [2700, 2880], [2980, 3260], [3580, 3720]]}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/bolhas-e-algoritmos|Bolhas e algoritmos]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/simbolos-e-linguagem|Símbolos e linguagem]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao|Atenção e viralização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:03.44** Estamos ao vivo, produção. Vocês estão
+- **00:05.80** me ouvindo bem? Vocês estão me vendo
+- **00:07.12** bem? Me falem aí através dos
+- **00:09.40** comentários. Muito boa tarde, bom dia,
+- **00:12.40** boa tarde, boa noite, Brasil. Sejam
+- **00:14.16** muito bem-vindos a mais um Éter ao vivo,
+- **00:16.16** o programa favorito do empreendedor
+- **00:18.36** criativo brasileiro. Logo logo
+- **00:20.40** apareceremos ali no YouTube. Agora sim,
+- **00:22.56** aparecer grandão aqui na minha frente. E
+- **00:26.56** aí, galera, como é que vocês estão?
+- **00:28.24** Vamos chegando, vamos chegando, vamos
+- **00:29.64** entrando na live.
+- **00:31.96** Opa, colocar isso aqui para eu poder
+- **00:34.28** conversar com vocês através dos
+- **00:36.24** comentários enquanto a gente conversa.
+- **00:38.52** Passaram bem o final de semana?
+- **00:41.12** Voltamos à nossa agenda normal, mais uma
+- **00:43.40** segunda-feira, mais uma semana. Como é
+- **00:46.28** que vocês estão?
+- **00:47.96** >> Tão bem? Manda aí. Fala assim, ó. Tô
+- **00:50.32** bem, Davi. E vamos para mais uma aula ao
+- **00:53.12** vivo, né? Semana passada a gente fez
+- **00:55.88** duas aulas seguidas sobre o tema do
+- **00:58.44** Brasil. A gente falou sobre Brasil,
+- **01:01.16** sobre a importância do Brasil nesse
+- **01:03.32** momento, sobre o quanto de fato o
+- **01:06.20** empreendedor criativo brasileiro tá numa
+- **01:08.00** janela de oportunidade histórica,
+- **01:10.08** [roncando]
+- **01:10.88** extremamente importante e tem nessa
+- **01:13.44** janela de oportunidade uma vantagem
+- **01:15.96** competitiva,
+- **01:17.60** para não se dizer injusta, injusta
+- **01:20.00** mesmo, porque é uma vantagem
+- **01:21.20** competitiva, injusta, visto que nesse
+- **01:23.68** sentido a justiça seria todos terem as
+- **01:26.08** iguais oportunidades, mas nesse caso o
+- **01:28.16** Brasil ter oportunidades muito mais
+- **01:30.76** favorecidas do que todos os outros
+- **01:33.16** países do mundo. Nessa grande transição
+- **01:36.16** econômica que a gente tá vivendo de
+- **01:38.40** quarta revolução industrial. A gente tá
+- **01:40.76** sentado nesse momento, meu povo, em cima
+- **01:43.24** do stopim da quarta revolução
+- **01:44.96** industrial. as coisas estão mudando,
+- **01:47.80** estão mudando rápido. E a gente vai
+- **01:49.44** falar um pouco sobre isso hoje, porque
+- **01:51.32** um dos assuntos que mais chamou atenção
+- **01:55.20** na última live que a gente fez, na
+- **01:57.16** última aula ao vivo que a gente deu e
+- **01:59.28** que grande parte de vocês mandaram
+- **02:01.92** mensagem depois, fizeram um monte de
+- **02:03.96** perguntas sobre na caixinha do direct,
+- **02:06.76** foi o assunto do tecnofeudalismo,
+- **02:09.76** né? Eu expliquei na edição A Década do
+- **02:12.36** Brasil, edição da éter, que a gente eh
+- **02:15.24** leu na semana passada sobre esse novo
+- **02:18.40** sistema econômico sobre o qual nós
+- **02:21.08** estamos sendo apresentados agora. A
+- **02:23.56** gente tá sendo inserido nesse novo
+- **02:25.40** sistema econômico que é o
+- **02:26.76** tecnofeudalismo, que é o próximo passo
+- **02:29.44** depois do capitalismo, né? Quando eu
+- **02:31.12** disse que o capitalismo teria acabado,
+- **02:33.24** muita gente na última live ficou um
+- **02:35.44** pouco surpreso, como assim o capitalismo
+- **02:37.04** acabou? Que lógica é essa? E a verdade é
+- **02:38.68** essa, né? Tem um livro muito bom do
+- **02:40.60** Yanis Varofax, que eu já falei aqui
+- **02:42.24** algumas vezes, vou mencionar de novo,
+- **02:43.92** que é Tecnofeldudalism, technofudalismo,
+- **02:46.40** né? What killed capitalism, é o que
+- **02:48.40** matou o capitalismo e a explicação sobre
+- **02:50.88** o que que é esse novo sistema, o tecno
+- **02:54.40** feudalismo. Lembrando que todo o
+- **02:56.88** conteúdo dessas lives diárias é sempre
+- **02:59.16** um oferecimento da Ether. A Etter é a
+- **03:02.20** sua infraestrutura de inteligência
+- **03:04.44** cultural e comunicação de marca, a
+- **03:07.24** plataforma de inteligência cultural e
+- **03:08.88** comunicação de marca do empreendedor
+- **03:10.88** criativo brasileiro. Então, se você é um
+- **03:12.60** empreendedor criativo da nova economia,
+- **03:15.00** que acredita em profundidade, que gosta
+- **03:17.48** de conteúdo profundo e que quer ver
+- **03:19.40** conteúdos profundos traduzidos em
+- **03:21.40** ferramentas práticas para você construir
+- **03:23.72** uma marca autoral que gera desejo
+- **03:26.72** crescer o seu negócio e se diferenciar
+- **03:29.24** nessa grande era da superficialidade que
+- **03:32.24** a gente tá vivendo, construindo e
+- **03:34.20** monetizando sua marca autoral, a Etter é
+- **03:37.00** o lugar certo para você. Tem aqui em
+- **03:38.52** cima o QCode para você preencher o seu
+- **03:41.32** formulário de aplicação. Davi, por que
+- **03:43.48** formulário de aplicação e não um link
+- **03:46.44** para comprar direto? Porque a gente não
+- **03:48.20** vende a Ether para qualquer pessoa. Para
+- **03:50.08** entrar na Ether, você precisa um ser
+- **03:52.72** inteligente o suficiente para entender e
+- **03:55.64** aplicar o conteúdo que a gente entrega
+- **03:57.16** lá dentro. A gente não aceita gente
+- **03:58.72** burra na éter. E dois, você precisa ter
+- **04:01.00** valores alinhados com os nossos e com o
+- **04:03.32** movimento que a gente tá construindo.
+- **04:05.04** Com essas duas coisas, você pode fazer
+- **04:07.04** parte da ter e é só preencher a sua
+- **04:09.88** aplicação aqui. Se você tiver interesse
+- **04:12.08** em conhecer a oferta e assinar. Custa
+- **04:14.00** menos de R$ 100 por mês, menos do que
+- **04:16.16** uma pizza por final de semana. Não faz
+- **04:18.28** sentido nenhum tá de fora da Ether. É
+- **04:20.64** uma tremenda de uma burrice. Porque
+- **04:23.60** pensa só, o que que a Ether faz, né? O
+- **04:25.36** queer faz é pegar todo o conteúdo mais
+- **04:28.56** profundo que existe no mundo de
+- **04:30.04** história, filosofia, análise de mercado,
+- **04:32.44** comportamento do consumidor, marca,
+- **04:34.60** comunicação, etc e tal. Estudar
+- **04:38.20** profundamente com mais de 50 horas de
+- **04:40.60** pesquisa por edição,
+- **04:42.96** consolidar em teses concretas e te
+- **04:45.04** entregar como repertório aplicável.
+- **04:47.40** Então, é uma edição de uma revista
+- **04:49.16** digital por semana que você lê em 20
+- **04:51.64** minutos e que te economiza meses de
+- **04:54.68** tentativa e erro e meses de estudar
+- **04:57.40** sozinho e formular as teses sozinho,
+- **04:59.72** tendo aquilo que você não tem como um
+- **05:01.64** empreendedor, que é tempo. Então, se
+- **05:03.32** você é alguém que quer ferramentas
+- **05:05.36** aplicáveis extraídas do conteúdo de alta
+- **05:08.08** profundidade toda semana na sua mão, é
+- **05:11.20** só você preencher aqui a aplicação e
+- **05:14.32** assinar a Ether. Beleza, meu povo? Então
+- **05:17.00** vamos lá, vamos aprofundar nesse
+- **05:18.36** assunto. Hoje eu quero aprofundar com
+- **05:19.72** vocês em dois ou três assuntos
+- **05:21.84** principais. O primeiro é o
+- **05:23.08** tecnofeudalismo, só que a gente vai
+- **05:24.92** avançar nesse assunto. A gente vai falar
+- **05:26.44** do tecnofeudalismo, mas depois de falar
+- **05:28.72** do tecnofeudalismo, a gente vai
+- **05:29.96** aprofundar num assunto que, [ __ ] eu
+- **05:31.24** sou apaixonado, que é semiótica dos
+- **05:33.72** algoritmos.
+- **05:36.12** Tecnofeudalismo ele é feito de
+- **05:37.44** algoritmos de redes sociais, né?
+- **05:39.72** Principalmente de redes sociais e de
+- **05:41.12** inteligência artificial. É através deles
+- **05:44.28** que o tecnofeudalismo, esse sistema que
+- **05:46.84** eu vou explicar, se manifesta. e
+- **05:48.96** entender a semiótica dos algoritmos, ou
+- **05:51.68** seja, a ciência por trás dos
+- **05:54.40** significados de cada tipo de interação
+- **05:57.60** nas redes sociais é algo muito valioso
+- **06:00.12** para você dominar esse sistema, porque
+- **06:01.84** você vai entender exatamente o código
+- **06:03.40** fonte dele. Mas
+- **06:06.52** sem muito mais delongas, então eu vou
+- **06:08.44** abrir para vocês e vou explicar aqui o
+- **06:10.60** tecnofeudalismo. Me confirma se vocês
+- **06:12.44** estão vendo a minha tela aqui. A gente
+- **06:14.80** tem a Ether, né? Então, isso que vocês
+- **06:17.80** estão vendo aqui agora é a plataforma da
+- **06:21.48** Ether. Perfeito. Dentro da plataforma da
+- **06:23.80** Ether
+- **06:26.32** uma nova edição da revista toda semana e
+- **06:28.88** um acervo completo para você acessar. O
+- **06:31.44** conteúdo é realmente muito bom,
+- **06:32.72** realmente muito profundo. E hoje a gente
+- **06:34.96** vai aprofundar em duas edições
+- **06:36.44** principais. na edição A década do
+- **06:38.44** Brasil, onde eu falo sobre o
+- **06:39.68** tecnofeudalismo, e na edição corações
+- **06:42.96** miméticos, onde a gente fala sobre
+- **06:45.04** arquétipos e engenharia do desejo e
+- **06:46.96** semiótica dos algoritmos. E você vai
+- **06:49.12** entender exatamente a interseção entre
+- **06:52.60** essas duas coisas. Então, abrindo aqui,
+- **06:55.84** eu já falei disso aqui em outra live,
+- **06:57.60** tá? Acho que na aula dois, se eu não me
+- **06:59.84** engano, ou na aula um, eu já tinha
+- **07:01.88** aprofundado nesse mesmo tema, mas eu vou
+- **07:04.16** lembrar dele aqui agora ao vivo com
+- **07:06.08** vocês, para vocês lembrarem de alguns
+- **07:07.48** conceitos principais que são
+- **07:09.04** extremamente importantes pra gente
+- **07:10.48** conseguir ter a continuidade do nosso
+- **07:12.20** assunto. Então, que que é o tal do
+- **07:14.00** tecnofeudalismo, Davi? Que que é esse
+- **07:15.92** tecnofeudalismo que você tanto tá
+- **07:17.56** falando? Tecnofeudalismo, ele é
+- **07:19.60** justamente o sistema que vem depois do
+- **07:23.44** capitalismo, beleza? Ou seja, ele é o
+- **07:25.76** próximo passo, ele está sendo o próximo
+- **07:27.76** passo depois do capitalismo. O
+- **07:30.36** capitalismo, meu povo, ele acabou.
+- **07:32.56** Beleza? O capitalismo ele acabou. Eu vou
+- **07:34.08** explicar porque ele acabou
+- **07:36.76** até a terceira revolução industrial. Até
+- **07:39.92** a terceira revolução industrial, ou
+- **07:41.76** seja, quando foram lançados os
+- **07:43.00** computadores e a gente teve o
+- **07:44.40** processamento de dados pela primeira
+- **07:46.16** vez. E aí, se você quiser ouvir essa
+- **07:48.24** explicação mais profunda sobre as três
+- **07:50.20** revoluções industriais, eu te recomendo
+- **07:52.72** assistir as aulas um e dois que estão
+- **07:55.64** salvas no meu canal do YouTube, tá? Da
+- **07:57.64** semana passada, porque nelas eu
+- **07:59.00** aprofundo um pouco mais. A partir até a
+- **08:01.52** terceira revolução industrial, a
+- **08:03.28** dinâmica central da economia era uma
+- **08:05.28** dinâmica de otimizar esforço versus
+- **08:07.36** resultado. Ou seja, eu ia aumentando a
+- **08:09.84** escala de produção de um mesmo esforço
+- **08:12.32** físico, mas o esforço intelectual ainda
+- **08:15.48** ficava com o ser humano.
+- **08:18.20** Só que existe uma grande questão. Quando
+- **08:20.32** a inteligência artificial aparece,
+- **08:23.08** quando os algoritmos de redes sociais se
+- **08:25.16** tornam mais inteligentes,
+- **08:27.68** nasce então um novo sistema, uma mudança
+- **08:29.92** da base material da economia. Pessoal
+- **08:32.56** fala muito sobreva economia, né? Ai, a
+- **08:34.92** nova economia, a nova economia. Só que
+- **08:37.40** esses esses malucos, eles falam de nova
+- **08:39.48** economia como se fosse assim: "Ai, a
+- **08:41.80** nova economia são os creators."
+- **08:44.40** Que que que que é a nova economia? A
+- **08:46.04** nova economia é a creators economy. O
+- **08:48.44** [ __ ] meu irmão. O [ __ ] É claro
+- **08:50.64** que a nova economia não é a creators
+- **08:52.52** economy. A creators economy é um aspecto
+- **08:55.28** da nova economia.
+- **08:57.28** Mas a nova economia não é gente
+- **08:58.72** produzindo conteúdo na rede social. É
+- **09:00.96** muito mais profundo do que isso. A nova
+- **09:02.96** economia pressupõe uma mudança de base
+- **09:05.40** material da mesma. Quer dizer, a mudança
+- **09:07.20** de base material da economia. A economia
+- **09:10.40** que antes era pautada em ativos físicos,
+- **09:14.00** ouro, terras, energia, etc. e tal, se
+- **09:17.76** torna cada vez mais uma economia baseada
+- **09:20.72** em linguagem,
+- **09:23.00** onde o terreno a ser conquistado
+- **09:26.08** não é mais o terreno físico, mas o
+- **09:28.92** terreno subjetivo do ser humano. Ou
+- **09:31.72** seja, é uma economia que se propõe a
+- **09:34.52** monetizar os desejos, os sonhos, os
+- **09:37.56** medos. Não se assustem. Se daqui vai o
+- **09:40.76** quê? Cinco, se aninhos começarem a
+- **09:43.80** vender anúncio em sonho.
+- **09:46.28** Não se assustem. Não se assustem. Vai
+- **09:48.88** ter gente agora para falar: "Davi, você
+- **09:50.52** é maluco, não é possível uma [ __ ]
+- **09:51.96** dessa. Me dê 5 anos. Me dê 5 anos. Daqui
+- **09:55.48** 5 anos você me fala: "Estarão vendendo
+- **09:58.08** advertising, estarão vendendo anúncios
+- **10:00.36** em sonhos".
+- **10:02.24** [ __ ] vai usar aquele neuralink no
+- **10:04.36** cérebro, né, para poder conversar com a
+- **10:06.60** Iá pensando. Aí todo mundo vai ficar
+- **10:08.60** gênio, né? Vai todo mundo ficar gênio.
+- **10:10.08** Caraca, agora eu consigo conversar com
+- **10:11.84** uma Iá com a força do meu pensamento.
+- **10:14.08** Ótimo. Aí você vai estar dormindo na sua
+- **10:16.44** cama, na sua intimidade e vai pular um
+- **10:18.72** EDS na tua cabeça, vai pular um anúncio
+- **10:21.16** na sua cabeça e as pessoas vão pagar
+- **10:23.36** para anunciar nos sonhos e na
+- **10:25.16** imaginação. Isso não é uma distopí, não
+- **10:27.56** é black mirror, isso é coisa que vai
+- **10:29.60** acontecer nos próximos anos.
+- **10:31.44** Possivelmente, né? Que que é isso? Isso
+- **10:34.28** é o tecnofeudalismo.
+- **10:36.64** Vamos relembrar o feudalismo, gente.
+- **10:38.28** Como é que era o feudalismo? O
+- **10:39.32** feudalismo foi o seguinte, ó. Tinham lá
+- **10:41.48** as terras, existia o Império Romano.
+- **10:43.88** Quando o Império Romano caiu, igual os
+- **10:45.64** Estados Unidos estão caindo agora, é
+- **10:47.32** igual, você pode ver na outra aula lá eu
+- **10:49.12** expliquei essa essa correlação.
+- **10:52.32** Houveram então os feudos, a
+- **10:54.24** descentralização dos feudos. Esses
+- **10:56.60** feudos, eles eram basicamente
+- **10:59.56** governados por um rei, um nobre, que
+- **11:03.60** tinha em volta dele um clero,
+- **11:06.48** né, religioso. E existia ali uma
+- **11:08.68** narrativa de que esse nobre tinha uma
+- **11:13.44** permissão divina para governar e que
+- **11:16.84** aqueles que não tinham essa permissão
+- **11:19.00** divina eram então servos e vassalos. Que
+- **11:22.68** que eram os servos e vassalos? Os servos
+- **11:24.92** e vassalos eram as pessoas que
+- **11:26.32** trabalharam, trabalhavam naquele feudo,
+- **11:29.76** mas elas não tinham propriedade sobre
+- **11:32.28** nada dentro daquele feudo. Dentro
+- **11:34.96** daquele feudo, nada era delas. A terra é
+- **11:37.36** do senhor feudal, as ferramentas são do
+- **11:39.72** senhor feudal,
+- **11:42.12** os insumos são do senhor feudal. Eles
+- **11:44.80** plantavam, colhiam, produziam e em troca
+- **11:49.32** podiam pagar aluguel com o trabalho
+- **11:51.88** deles do próprio feudo onde eles
+- **11:54.12** moravam. Atenção isso aqui. Então, há
+- **11:56.96** uma propriedade, uma determinada
+- **11:59.12** propriedade.
+- **12:00.76** Essa propriedade é de um senhor feudal.
+- **12:04.20** Senhor feudal, esse que diz ter uma
+- **12:08.32** permissão divina para governar,
+- **12:11.24** porque é o mais eficiente de acordo com
+- **12:13.12** Deus.
+- **12:14.32** E todos aqueles que não são esses
+- **12:16.24** nobres,
+- **12:17.96** né, que que eles faziam? Trabalhavam
+- **12:20.40** nessas terras, produziam riqueza para
+- **12:23.52** esse senhor feudal. E uma vez que eles
+- **12:25.72** produziam riqueza para esse senhor
+- **12:27.00** feudal, eles com a riqueza que produziam
+- **12:29.52** ainda pagavam aluguel para poder morar
+- **12:32.20** no feudo.
+- **12:34.28** Aí você fala: "Davi, isso é distopia.
+- **12:36.48** Pega o vídeo do Elon Musk. Pega o vídeo
+- **12:38.52** do El Musk. Eu vou mandar no grupo da
+- **12:40.40** Éter, tá? Quem for assinante da Étera,
+- **12:42.16** eu vou mandar no grupo da Éter. Quem não
+- **12:43.68** for assinante da Etter, vai ter que
+- **12:44.88** procurar sozinho depois. Tem um vídeo do
+- **12:46.84** Elon Musk essa semana num entrevista
+- **12:49.44** dizendo: "Para que você precisa do
+- **12:50.96** dinheiro? Para que você precisa de bens?
+- **12:52.64** Para que você precisa de propriedade?
+- **12:55.96** Tendo uma renda universal e a moeda
+- **12:58.80** sendo outra, nós não precisamos mais do
+- **13:00.92** dinheiro.
+- **13:03.40** Você pode alugar serviços e bens de
+- **13:05.56** outra forma. Atenção, alugar serviços e
+- **13:07.92** bens. Então o que esses caras querem
+- **13:09.76** acabar no fundo é com a propriedade
+- **13:11.36** privada, né? Com a propriedade
+- **13:14.56** individual do sujeito. O pessoal tem
+- **13:16.32** medo dos comunistas dizendo que os
+- **13:17.72** comunistas que querem acabar com a
+- **13:19.00** propriedade privada. Mas vou te falar,
+- **13:21.16** existe um risco muito maior dos
+- **13:23.44** tecnofeudalistas acabarem com a
+- **13:25.68** propriedade privada e não dos
+- **13:27.04** comunistas. Porque o que que esses caras
+- **13:28.28** querem no final do dia? Isso não sou eu
+- **13:29.56** que tô dizendo. [limpando a garganta] É
+- **13:31.24** Elan Musk, é Samtman, é o Alex Carp, é o
+- **13:34.64** Peter Tillo. São esses malucos. Que que
+- **13:37.44** eles estão dizendo? que o seguinte, olha
+- **13:38.80** só, a gente conseguiu produzir tanta
+- **13:40.56** tecnologia que agora tudo bem o mundo
+- **13:44.20** ser um mundo alugado. Como assim um
+- **13:45.88** mundo alugado? Muito simples, a gente
+- **13:47.64** faz todo mundo poder parar de trabalhar,
+- **13:51.32** deixa todo mundo obsoleto, faz a maior
+- **13:54.16** parte da população ter basic e income,
+- **13:58.04** né, que é a renda básica universal,
+- **14:01.36** e viram pensionistas dos algoritmos.
+- **14:05.08** Então, os novos castelos feudais, o que
+- **14:08.56** eles são? Os novos castelos feudais são
+- **14:11.68** as plataformas
+- **14:14.52** que, por sua vez, não são uma
+- **14:17.00** propriedade sobre uma terra, mas a
+- **14:19.64** propriedade sobre um outro território,
+- **14:21.64** sobre o território subjetivo do ser
+- **14:24.00** humano,
+- **14:26.00** sobre o território da identidade, sobre
+- **14:27.84** o território cognitivo. algoritmos e
+- **14:30.92** ferramentas de inteligência artificial
+- **14:32.96** nada mais são do que uma ferramenta de
+- **14:35.00** eclosure, ou seja, de cercamento
+- **14:37.92** do território cognitivo
+- **14:42.32** dos sujeitos
+- **14:44.16** que agora se tornam pensionistas dos
+- **14:46.24** algoritmos. Como assim? Muito simples.
+- **14:48.56** Eu e você ficamos pedindo coisas para IA
+- **14:52.32** e a IA faz tudo pela gente. Ficamos
+- **14:55.24** scrollando no Rels e nas ferramentas
+- **14:57.72** digitais que não são nossas, que não são
+- **15:00.08** de nossa propriedade. Todo o conteúdo
+- **15:02.48** que a gente publica lá não é de nossa
+- **15:04.28** propriedade. O algoritmo dessas redes
+- **15:06.92** sociais e dessas plataformas de
+- **15:08.36** inteligência artificial não é de nossa
+- **15:10.40** propriedade.
+- **15:12.44** A gente consome
+- **15:14.76** e produz dados. E esses dados aumentam o
+- **15:18.00** valuation dessas empresas e aumentam a
+- **15:20.96** inteligência dos dados dessas empresas
+- **15:23.28** para que elas possam vender publicidade
+- **15:25.48** mais caro.
+- **15:27.40** E aí eles querem massificar
+- **15:29.24** culturalmente, deixando tudo muito raso,
+- **15:31.48** tudo muito burro, tudo muito slop, né?
+- **15:34.04** Eles criam esse slop de redes sociais,
+- **15:36.72** esse monte de conteúdo produzido por IA
+- **15:38.88** de dopamina barata para deixar todo
+- **15:40.64** mundo idiota.
+- **15:43.12** E conforme as pessoas vão ficando
+- **15:45.16** idiotas, o que acontece? Isso vai
+- **15:47.08** homogeneizando o pensamento e tornando a
+- **15:49.64** maior parte das pessoas ali dos usuários
+- **15:51.84** passivos, parte de uma mesma massa de
+- **15:54.08** zumbis ansiosos
+- **15:56.28** que vendem a própria identidade para as
+- **15:59.20** plataformas, acreditando nessas
+- **16:01.96** plataformas como um grande mediador das
+- **16:05.40** relações
+- **16:07.08** sociais, culturais e civilizacionais.
+- **16:09.68** Nada muito diferente do que a figura de
+- **16:11.56** Deus na Idade Média. Então, é correto e
+- **16:14.92** faz todo sentido afirmar que nós estamos
+- **16:16.68** vivendo uma nova idade média.
+- **16:19.00** O sistema é igual. Perfeito. O sistema
+- **16:21.64** tecnofeudalismo é igual ao feudalismo. A
+- **16:24.08** única diferença é que agora ao invés de
+- **16:26.24** castelos feudais físicos, nós
+- **16:28.24** trabalhamos como servos e vassalos
+- **16:30.08** dentro de plataformas. Eu não sou dono
+- **16:32.52** do YouTube, eu não sou dono do
+- **16:34.52** Instagram, eu não sou dono do TikTok.
+- **16:36.68** Algum de vocês é: "Se for, me empresta
+- **16:38.72** um dinheiro aí", né? Se não for,
+- **16:41.40** entenda, você querendo ou não, e pode
+- **16:43.64** ter milhões na conta e pode ter o que
+- **16:45.12** você quiser, seu negócio é completamente
+- **16:47.08** dependente de uma plataforma.
+- **16:49.37** [roncando] Plataforma essa que é de um
+- **16:51.00** senhor feudal,
+- **16:53.56** beleza?
+- **16:55.16** De um dono dessa plataforma. E tudo que
+- **16:57.68** você produz dentro dessa plataforma gera
+- **17:00.12** riqueza para ele. E ele te dá um
+- **17:01.80** pedacinho para você pagar aluguel e
+- **17:03.44** continuar vivendo nessa plataforma. Só
+- **17:05.80** que tem uma outra coisa que é mais
+- **17:07.64** perigosa aqui, que é os algoritmos e
+- **17:11.64** principalmente a inteligência artificial
+- **17:14.72** aos poucos vai começando a ocupar o
+- **17:17.44** espaço e a fazer o trabalho que Deus
+- **17:20.00** fazia na Idade Média,
+- **17:22.88** no sentido narrativo, tá? Onde acontece
+- **17:26.60** o seguinte, existe um clero. Esse clero,
+- **17:29.64** quem são? É a grande elite da IA. é o
+- **17:31.84** vale do silício.
+- **17:33.80** É esse clero que sabe conversar
+- **17:36.16** diretamente com Deus, assim como o clero
+- **17:38.28** que sabe governar sobre o algoritmo da
+- **17:41.04** IA e definir como a IA pensa. Mas se a
+- **17:43.76** proposta é desse desses caras é que não
+- **17:45.60** tenha mais polícia na rua e toda o
+- **17:47.64** policiamento das ruas seja feito com
+- **17:49.36** drones e robôs,
+- **17:52.48** se há, se o plano desses caras é colocar
+- **17:55.48** chip na nossa cabeça para poder anunciar
+- **17:57.52** nos nossos sonhos e na nossa imaginação,
+- **18:00.76** se o plano desses caras é automatizar a
+- **18:03.16** justiça, é automatizar o governo, não
+- **18:06.04** sou eu que tô dizendo, olha lá o livro
+- **18:07.92** do Alex, do do Peter Tiá o manifesto que
+- **18:11.76** o Alex Carp seou da Palantir
+- **18:14.04** Technologies
+- **18:15.56** publicou no seu Twitter.
+- **18:18.96** Ele disse com todas as palavras que nós
+- **18:22.00** temos que ter CEOs
+- **18:24.84** governando com ajuda da IA,
+- **18:28.32** ou seja,
+- **18:30.20** senhores feudais enviados por Deus. E
+- **18:32.76** quem decide o que é certo ou errado?
+- **18:34.48** Aíá.
+- **18:37.44** Isso é perigosíssimo até paraa
+- **18:38.76** civilização, porque há aqui uma
+- **18:40.24** deturpação da religião, há aqui uma uma
+- **18:43.72** uma
+- **18:45.56** prostituição eh
+- **18:48.52** uma prostituição intencional da
+- **18:51.44** espiritualidade,
+- **18:53.72** que vai aos poucos trocando a figura de
+- **18:56.68** Deus e de uma ética universal
+- **18:59.04** transcendente
+- **19:03.76** para uma ideia imanente da realidade.
+- **19:06.00** idade, onde quem media todas as relações
+- **19:09.32** é o algoritmo e quem é dono desse
+- **19:10.96** algoritmo é o dono da Bigc. Feudalismo.
+- **19:14.12** Feudalismo é uma teocracia. A diferença
+- **19:16.76** é que Deus agora são as máquinas.
+- **19:19.44** E aqueles que antes seriam cidadãos,
+- **19:21.28** agora são servos e vassalos, ajoelhados
+- **19:24.04** no altar do seu conforto. Porque a
+- **19:26.12** narrativa que esses filhos da [ __ ] vão
+- **19:27.48** te vender, qual é? Você vai ter tudo de
+- **19:29.48** graça. Você não precisa ter nada. Você
+- **19:31.08** pode pagar aluguel de tudo.
+- **19:33.88** Para que ter as coisas? Para que ter
+- **19:35.68** propriedade? Para que ser dono? Para que
+- **19:38.40** ser dono se você pode ser assinante?
+- **19:41.68** Hum. Assinante do quê? De uma plataforma
+- **19:45.68** onde os seus dados são dessa plataforma.
+- **19:49.84** Vocês estão entendendo onde eu quero
+- **19:50.96** chegar? Faz sentido sim ou não, gente?
+- **19:53.80** As democracias do mundo inteiro estão
+- **19:55.24** sem saber o que fazer com as bigtechs.
+- **19:56.68** De fato, a mudança virou muito rápido e
+- **19:58.40** a e a própria figura do estado será
+- **20:00.16** outra. É isso que eu tô tentando
+- **20:01.64** explicar. O projeto destes caras é ST. O
+- **20:05.52** projeto deixa ficar a zé. Vamos diluir o
+- **20:07.92** Estado, vamos diluir a justiça, vamos
+- **20:10.28** diluir todas as instituições. Todas elas
+- **20:12.76** vão ser feitas por AI e a gente vai ser
+- **20:15.04** governado por CEOs, senhores feudais,
+- **20:18.96** dentro de um feudo platafórmico
+- **20:21.72** que tem como seu eixo de propriedade
+- **20:23.80** privada os nossos desejos, medos,
+- **20:27.24** vontades e a nossa imaginação. É uma
+- **20:29.56** privatização da imaginação,
+- **20:33.00** né?
+- **20:36.04** que faz com que naturalmente todos se
+- **20:38.24** tornem pensionistas diretos dos
+- **20:40.00** algoritmos,
+- **20:41.76** sejam eles consumidores, sejam eles
+- **20:43.92** produtores, a não ser que a gente, por
+- **20:45.44** exemplo, desenvolva tecnologia própria,
+- **20:47.88** que era a minha proposta. Minha
+- **20:49.16** proposta, qual foi? Qual é a minha
+- **20:50.36** proposta, ô João? Para lidar com as Big
+- **20:52.48** Techs. Minha proposta é a seguinte:
+- **20:54.00** vamos criar algoritmos e redes sociais
+- **20:56.60** open source, inteligências artificiais
+- **20:59.48** open source, onde os algoritmos são
+- **21:01.28** auditáveis,
+- **21:03.32** onde não há uma propriedade sobre os
+- **21:05.20** dados. Se a gente vive numa era de
+- **21:07.48** abundância da informação, a gente
+- **21:09.36** precisa descentralizar esses dados. A
+- **21:11.68** gente precisa fazer com que a gente
+- **21:12.80** tenha ferramentas de AI, ferramentas de
+- **21:15.40** rede social, etc.
+- **21:17.20** Open CE, que todos podem acessar e
+- **21:20.28** escolher o que os seus algoritmos
+- **21:22.08** mostram. Senão o nome é escravidão.
+- **21:25.40** Senão, o nome é servidão e vassalagem.
+- **21:28.56** Senão o nome é Idade Média. Não boa.
+- **21:31.08** Vocês t que acordar cara. Vocês precisam
+- **21:32.92** acordar,
+- **21:34.48** sacou? Se não for assim, se eu não puder
+- **21:37.00** escolher com minha livre e espontânea
+- **21:39.24** vontade, pela minha liberdade
+- **21:41.92** individual,
+- **21:43.56** o que eu quero que o algoritmo me
+- **21:45.28** mostre? Se eu não puder escolher quais
+- **21:48.04** vieses as inteligências artificiais que
+- **21:50.52** eu utilizo assumem, eu não tenho nenhum
+- **21:53.84** nível de liberdade em nenhuma camada. É
+- **21:56.72** isso que tá em jogo.
+- **21:58.92** Beleza? Então, quando eu falo sobre o
+- **22:00.88** tecnofeudalismo, eu tô falando sobre
+- **22:02.40** isso, sobre esse sistema que já está
+- **22:05.36** implementado.
+- **22:06.96** Já está implementado. Quantas coisas
+- **22:09.08** sobre você, seu chat EPT, seu Gemini,
+- **22:11.24** seu Cloud, não sabem? Quantas coisas
+- **22:13.68** sobre você, o seu Instagram, o seu, sua
+- **22:15.92** barra de pesquisa do Google e até a sua
+- **22:18.20** barra de pesquisa privada do Google não
+- **22:20.56** sabem sobre você?
+- **22:26.60** Percebem
+- **22:28.24** que é muito fácil assumir a narrativa de
+- **22:30.28** que há então agora uma força onisciente,
+- **22:32.76** onipresente e onipotente, que tá em
+- **22:34.88** todos os lugares,
+- **22:37.56** que controla tudo, que faz todos os
+- **22:39.24** cálculos e que acerta sempre. E você não
+- **22:41.32** precisa mais pensar. Você não precisa
+- **22:43.00** mais se preocupar, você não precisa nem
+- **22:44.52** sequer ter propriedade privada, tá tudo
+- **22:46.44** bem? Você aluga tudo com a sua renda
+- **22:48.04** básica universal, já vai tá tudo incluso
+- **22:50.16** no plano. Tá incluso no plano de
+- **22:52.52** assinatura. No plano de assinatura do
+- **22:54.00** quê? Da sua identidade. Que caso você vá
+- **22:57.24** contra as diretrizes da plataforma que
+- **22:59.28** eu defino, eu posso cancelar
+- **23:02.80** a sua identidade, eu posso cancelar a
+- **23:05.08** sua expressão, eu posso cancelar a sua
+- **23:06.88** existência. Eu acho uma hipocrisia
+- **23:08.76** tremenda as redes sociais falarem sobre
+- **23:10.60** liberdade de expressão.
+- **23:12.92** Não há liberdade de expressão, não há
+- **23:15.24** mais. A gente precisa parar de pensar no
+- **23:18.16** século XX com cabeça de século XX. E a
+- **23:21.00** gente precisa de ideias que sejam
+- **23:22.80** capazes de nos conduzir a uma nova forma
+- **23:25.04** de enxergar o mundo no século XX. Porque
+- **23:27.48** a nova economia pressupõe que a base
+- **23:29.84** material da economia mudou. E se a base
+- **23:32.16** material da economia mudou, isso
+- **23:33.88** significa que todas as camadas da
+- **23:36.08** sociedade mudaram.
+- **23:43.60** Entende? Todas as camadas da sociedade
+- **23:46.04** mudaram. A moeda é outra. A moeda não é
+- **23:48.04** mais o dinheiro. O dinheiro não existe
+- **23:49.76** mais. Tem um vídeo do Elan Musk que se
+- **23:52.36** eu achar aqui eu eu coloco para vocês.
+- **23:54.64** Pera aí, não vou achar aqui agora,
+- **23:58.04** mas eu mando depois dos grupos de
+- **23:59.48** WhatsApp também pro pessoal. Tem um
+- **24:01.20** vídeo do Elon Musk falando isso, cara.
+- **24:03.80** Falando isso. Para que você precisa do
+- **24:05.92** dinheiro? Você não precisa mais de
+- **24:08.44** dinheiro. A nova moeda é a atenção.
+- **24:10.92** Bingo. É a sua atenção, a nossa atenção,
+- **24:14.64** o seu foco, a sua energia que tá sendo
+- **24:17.08** drenada para plataformas que lucram com
+- **24:19.60** esses dados.
+- **24:22.20** É assim que o modelo de negócio
+- **24:23.48** funciona. Na prática, o nome disso é
+- **24:26.24** servidão e vassalagem.
+- **24:29.20** E se você questionar, existe uma IA que
+- **24:31.80** diz que o seu questionamento está errado
+- **24:33.60** e ela, com os vieses dos seus próprios
+- **24:35.92** algoritmos pode definir se você pode ou
+- **24:38.48** não fazer parte dessa sociedade. O que
+- **24:40.64** isso tem diferente da teocracia e da
+- **24:42.56** Idade Média?
+- **24:44.72** Me respondam. Alguém consegue? Alguém
+- **24:46.84** consegue me refutar? Me refutem. O que
+- **24:48.80** isso tem de diferente da teocracia da
+- **24:50.76** Idade Média? O que isso tem de diferente
+- **24:53.60** de um nobre que governa com um clero com
+- **24:56.52** servos e vassalos dentro de um feudo
+- **24:58.36** onde ninguém é dono de [ __ ] nenhuma.
+- **25:02.04** E todos vivem para a servidão ao nobre,
+- **25:05.52** que é um enviado de Deus ou da Iá, para
+- **25:08.84** governar de acordo com os algoritmos
+- **25:11.12** dela, que ah, foram criados por esse
+- **25:13.28** mesmo nobre. Hã, e as pessoas impedidas
+- **25:16.96** de acessar bíblias. Que que foi o
+- **25:18.44** renascimento, né? Que que foi o
+- **25:20.64** renascimento, gente? O renascimento
+- **25:23.04** italiano, ele aconteceu por um motivo,
+- **25:24.84** atenção, por causa da imprensa de
+- **25:27.04** Gutemberg, que fez com que Bíblias
+- **25:29.44** pudessem chegar às pessoas. E aí com
+- **25:31.76** elas, vendo o conteúdo teológico, elas
+- **25:34.52** começaram a olhar pro que muitos ã
+- **25:38.12** líderes da igreja diziam e falaram:
+- **25:40.00** "Pera aí, não é bem isso aí que tá
+- **25:41.52** escrito não, meu brother, eu acho que
+- **25:43.32** você entendeu errado a brincadeira aqui,
+- **25:45.88** não?" É claro que entendeu errado,
+- **25:47.32** [ __ ] Existi um nobre
+- **25:50.24** fazendo lobby
+- **25:52.36** para que se entendesse errado, porque a
+- **25:54.44** maneira de se entender errado
+- **25:55.56** naturalmente favorecia esse nobre que
+- **25:57.56** não precisava produzir [ __ ] nenhuma
+- **25:59.16** para ficar bilionário.
+- **26:01.48** Hum.
+- **26:03.92** E que naturalmente era dono daquelas
+- **26:05.92** terras e que tinha direito à riqueza não
+- **26:07.76** por mérito, não por vontade, não por
+- **26:09.48** criatividade, não por coragem,
+- **26:11.36** simplesmente por ser dono daquelas
+- **26:12.88** terras. E quem fez ele ser dono daquelas
+- **26:15.28** terras? Deus. Ah, [ __ ] Aí é [ __ ]
+- **26:17.16** também, né? Aí é [ __ ] também, né? Hoje
+- **26:20.60** parece uma maluquícia alguém dizer que é
+- **26:22.08** enviado de Deus para governar, né? Mas
+- **26:23.68** nem tanto, nem tanto, nem tanto, nem
+- **26:26.04** tanto, nem tanto, nem tanto.
+- **26:28.56** É só você olhar o lobby político nas
+- **26:31.08** igrejas neopentecostais no Brasil,
+- **26:34.76** né? É só você olhar o quanto tanto o
+- **26:37.12** Lula quanto o Bolsonaro ficam dizendo,
+- **26:39.40** né, fazendo fazendo eh campanha
+- **26:43.08** específica para os evangélicos.
+- **26:46.68** Quer dizer, essa história de enviado de
+- **26:48.72** Deus para governar, não fazer sentido,
+- **26:51.16** ser algo superado na modernidade, é
+- **26:54.04** também uma certa controvérsa. Quer
+- **26:57.40** dizer, que eu tô dizendo no fundo? O que
+- **26:59.24** eu tô dizendo no fundo é [roncando] o
+- **27:00.68** que tá posto é isso, entendeu? A partir
+- **27:02.80** do momento que todas as relações sociais
+- **27:05.96** e de consumo da sociedade são mediadas
+- **27:08.80** por plataformas, hoje é assim, vocês
+- **27:11.52** estão me vendo aqui, para vocês estarem
+- **27:13.32** me vendo aqui, conversando comigo, eu tô
+- **27:15.32** usando pelo menos umas três plataformas.
+- **27:19.40** Vocês não estão aqui na minha frente, na
+- **27:20.76** sala da minha casa, sentados aqui,
+- **27:22.60** trocando ideia. Vocês estão me vendo
+- **27:24.12** através de uma plataforma,
+- **27:28.40** plataforma essa que é feita de
+- **27:30.04** linguagem.
+- **27:31.84** Ou seja, a economia, a base material da
+- **27:34.68** economia deixou de ser o ouro, o
+- **27:37.44** dinheiro,
+- **27:40.44** as fábricas, o trabalho e se tornou a
+- **27:43.40** linguagem. Por isso a economia criativa.
+- **27:48.00** Por isso, economia criativa, no fundo,
+- **27:50.52** ela é uma economia linguística. É uma
+- **27:52.56** economia baseada em linguagem.
+- **27:56.24** Quem domina a linguagem domina a
+- **27:58.04** economia. Uma disputa de narrativas.
+- **28:00.04** deixou de ser uma disputa econômica, a
+- **28:02.00** base material da economia mudou. Então,
+- **28:03.68** se a base material da economia mudou,
+- **28:05.48** isso necessita que nós tenhamos novos
+- **28:09.32** paradigmas para olhar para essa
+- **28:11.24** economia.
+- **28:13.24** Isso necessita que a gente tenha um novo
+- **28:15.24** vocabulário para nomear as coisas, senão
+- **28:18.84** todo empreendedor está [ __ ]
+- **28:23.48** Beleza? Porque as nossas empresas, os
+- **28:25.56** nossos negócios, os nossos projetos
+- **28:27.44** dependem quase que completamente desses
+- **28:29.72** feudos digitais.
+- **28:32.16** Quem é você Instagram? Quem é você sem
+- **28:34.24** YouTube? Quem é você sem todas as
+- **28:35.96** plataformas que você usa, cara?
+- **28:38.84** E vocês precisam acordar para isso.
+- **28:41.04** Beleza?
+- **28:42.52** E para mim, a melhor forma e a principal
+- **28:46.28** forma de acordar para isso é você
+- **28:48.48** estudar o que eu chamo de semiótica dos
+- **28:51.04** algoritmos, que é o que a gente vai
+- **28:53.44** tratar na edição da número quatro, que
+- **28:57.24** eu vou abrir para vocês aqui e vou
+- **29:00.00** comentar com vocês um artigo específico,
+- **29:02.92** que eu acho que ele é um artigo que
+- **29:04.04** resolve melhor essa questão e explica
+- **29:06.64** melhor essa questão. O artigo é esse
+- **29:08.64** aqui, corações. A a a a
+- **29:12.88** edição é essa aqui, Corações Miméticos,
+- **29:15.68** tá? Ela é a edição de número quatro da
+- **29:17.84** Éter. Ela fala sobre o desejo, sobre a
+- **29:20.36** engenharia do desejo, sobre como são
+- **29:22.36** formados os desejos, as modas, etc. fala
+- **29:25.60** que a guerra da nova economia é uma
+- **29:27.92** guerra pelo coração. Então a gente
+- **29:29.80** explica que a guerra pelo poder sempre
+- **29:32.08** foi uma guerra pelo coração, por cativar
+- **29:34.08** corações. Explica a teoria do desejo
+- **29:37.36** mimético do Renê Girard e entrega
+- **29:41.24** métodos práticos para você saber como
+- **29:44.52** utilizar a teoria do desejo mimético
+- **29:46.52** para gerar desejo pra sua marca. explica
+- **29:49.88** os arquétipos e a relação dos arquétipos
+- **29:53.36** da moda e da fenomenologia. Então, a
+- **29:55.44** gente pega Hegel, pega Carol Pearon,
+- **29:57.96** pega Jung e e coloca isso numa linha do
+- **30:00.96** tempo para conseguir prever tendências
+- **30:03.12** de mercado a partir da ótica dos
+- **30:05.52** arquétipos. Tudo isso é muito legal. E
+- **30:07.36** quem for assinante da Ether, tá aqui o
+- **30:09.64** link, tanto na descrição quanto aqui no
+- **30:12.56** no QR code para você preencher a
+- **30:14.80** aplicação para ser assinante da Ether,
+- **30:17.12** tem acesso ao acervo completo desse
+- **30:19.44** conteúdo aqui, tá? Mas o que eu queria
+- **30:21.64** falar para vocês mesmo é sobre esse
+- **30:24.56** artigo aqui, o artigo e semiótica dos
+- **30:27.88** algoritmos, né? A gente fez um estudo,
+- **30:29.84** cara, profundo. Nesse estudo aqui, a
+- **30:31.36** gente deve ter gastado pelo menos umas
+- **30:33.04** 50 horas do nosso time fazendo esse
+- **30:35.60** estudo aqui. E esse estudo aqui é muito
+- **30:39.12** legal porque que que eu compreendi, né,
+- **30:42.20** que vamos lá, se se vamos assumir
+- **30:44.84** algumas premissas aqui pra gente ter um
+- **30:46.40** trabalho científico sério, se
+- **30:49.84** todas as mediações da nossa sociedade, a
+- **30:52.32** mediação de todas as relações da nossa
+- **30:54.48** sociedade é feita pelos algoritmos
+- **30:57.44** e os algoritmos
+- **30:59.36** são, por sua vez, modelos de linguagem,
+- **31:02.76** são feitos de linguagem, são modelos
+- **31:04.92** matemáticos feitos para ler.
+- **31:07.12** linguagem
+- **31:09.20** e que a base material da nova economia
+- **31:12.16** é, por sua vez, a linguagem. Então, eu
+- **31:15.16** preciso desenvolver um estudo profundo
+- **31:17.76** numa disciplina que a gente vai chamar
+- **31:19.40** de semiótica dos algoritmos, que é o
+- **31:21.88** quê? Que que é a semiótica, né? A
+- **31:24.32** semiótica, ela é precisamente o
+- **31:26.84** seguinte, é a ciência que estuda os
+- **31:29.56** signos e os processos de significação.
+- **31:33.44** Então, semiótica é qual é o significado
+- **31:36.76** por trás das palavras, dos símbolos, das
+- **31:39.72** cores, dos cenários, das coisas da
+- **31:42.40** linguagem, como um todo, né? Ela estuda
+- **31:44.76** o significado por trás da linguagem.
+- **31:47.16** Então, quando eu falo de semiótica dos
+- **31:49.28** algoritmos, o que eu tô falando é da
+- **31:51.56** gente estudar profundamente como esses
+- **31:54.64** algoritmos funcionam. Estudar algoritmos
+- **31:57.92** é tão importante hoje quanto estudar
+- **32:00.76** teologia na pós-dade média,
+- **32:05.44** tá? Por quê? Porque os algoritmos são
+- **32:08.36** esse mecanismo de controle pelo qual o
+- **32:11.56** tecnofeudalismo funciona. Então é
+- **32:14.32** importante que todo empreendedor
+- **32:15.68** criativo, que todo aquele que se
+- **32:17.00** pretende livre, no fundo, né, no fundo
+- **32:19.64** todo aquele que se pretende livre, que
+- **32:21.24** quer ser livre, ele precisa dominar esse
+- **32:23.56** território, ele precisa entender
+- **32:24.84** exatamente o que que acontece com os
+- **32:26.68** algoritmos, como exatamente eles
+- **32:28.68** funcionam. E a gente usar essa força
+- **32:31.36** maravilhosa, por um lado, porque ela
+- **32:33.08** permite que a gente fale com o mundo
+- **32:34.48** todo ao mesmo tempo e expanda a nossa
+- **32:36.64** mensagem mais tirânica por outro, porque
+- **32:39.32** nos torna completamente dependentes
+- **32:42.00** desses senhores feudais. A gente tem que
+- **32:43.52** entender como funciona
+- **32:45.84** e utilizar essas ferramentas para ter um
+- **32:48.12** resultado cada vez melhor e para ter
+- **32:50.00** cada vez mais independência. Então, a
+- **32:52.12** gente começa esse artigo falando desse
+- **32:53.64** livro que é muito bom, que é o 21
+- **32:55.84** liições pro século XX. Quem quiser tá
+- **32:57.76** aqui o nome, tá? Leiam esse livro que
+- **32:59.20** ele é absurdo. E aí, cara, no 21 lições
+- **33:02.76** pro século XX, o o Harari ele fala, né,
+- **33:06.24** sobre os algoritmos como sistemas
+- **33:08.44** avançados de engenharia comportamental
+- **33:10.60** feitos para hackear a mente humana.
+- **33:13.64** E aí ele parte de um princípio muito
+- **33:15.12** legal que a gente até colocou aqui. O
+- **33:16.72** Harar explica que nós, seres humanos, a
+- **33:20.04** gente é movido e todas as nossas
+- **33:21.68** decisões e o nosso comportamento são
+- **33:23.36** movidos por algoritmos bioquímicos que
+- **33:25.32** são matemáticos também. Tanto que a
+- **33:27.72** gente consegue medir nossa B12, a gente
+- **33:29.64** consegue medir o nosso cálcio, a gente
+- **33:31.88** consegue medir a dopamina do nosso
+- **33:34.56** cérebro, ou seja, há uma fórmula
+- **33:37.36** matemática,
+- **33:39.24** beleza? Que move naturalmente os nossos
+- **33:42.16** desejos, medos, né? Isso foi moldado na
+- **33:45.56** nossa evolução até aqui. A grande
+- **33:48.96** questão é que quando a tecnologia se
+- **33:50.80** torna capaz de não só prever como
+- **33:54.64** influenciar
+- **33:56.40** diretamente esses algoritmos bioquímicos
+- **33:59.56** humanos,
+- **34:01.12** a gente tem uma bomba nuclear na mão,
+- **34:02.68** né?
+- **34:04.56** A gente tem uma bomba nuclear.
+- **34:08.64** Por que que a gente tem uma bomba
+- **34:09.56** nuclear? Porque os algoritmos da rede
+- **34:11.96** social se tornam capazes então de
+- **34:13.60** eliminar completamente a a agência
+- **34:15.80** individual, intelectual e cognitiva do
+- **34:18.12** sujeito. Quando um feed te recomenda um
+- **34:20.56** livro, um artigo, um vídeo, você acha
+- **34:22.60** que tá escolhendo clicar, mas na verdade
+- **34:24.84** o algoritmo já cruzou trilhões de dados
+- **34:28.28** e já te entregou o estímulo visual
+- **34:30.92** correto, exato, com o tema exato para
+- **34:33.68** ter mais um segundo da sua atenção. A
+- **34:36.60** decisão já foi tomada pela máquina.
+- **34:39.40** é o que o Harari vai chamar de dadaísmo,
+- **34:41.48** né? Dadaísmo é um paradigma onde a
+- **34:45.00** humanidade deixa de confiar nos próprios
+- **34:47.68** sentimentos e na própria intuição e nas
+- **34:50.12** próprias instituições também,
+- **34:52.32** transferindo a autoridade sobre o que
+- **34:54.88** consumir,
+- **34:56.56** em quem votar e como viver para sistemas
+- **34:59.76** de processamento de dados. Teocracia.
+- **35:04.40** É isso que eu tô tentando explicar para
+- **35:06.04** vocês. O nome disso aqui, galera, é
+- **35:08.16** idade média.
+- **35:12.44** O algoritmo ele não é o espelho da
+- **35:13.96** sociedade, ele é o arquiteto direto da
+- **35:16.00** sociedade. Ele constrói em tempo real a
+- **35:18.72** civilização conforme prevê os impulsos
+- **35:21.88** humanos e manipula eles.
+- **35:25.88** Esse livro foi escrito antes
+- **35:29.32** de 2022, que foi o stopim da quarta
+- **35:32.72** revolução industrial. Eu eu considero,
+- **35:34.92** né, na linha do tempo que eu traço isso
+- **35:36.28** na minha cabeça, que a quarta revolução
+- **35:38.48** industrial ela começa oficialmente em
+- **35:41.40** 2022 no lançamento público do chat EPT.
+- **35:45.80** Para mim é isso. Para mim, no lançamento
+- **35:48.20** público do chat EPT, a
+- **35:52.76** quarta revolução industrial começou.
+- **35:55.76** O Harar escreveu esse livro em 2018
+- **36:01.52** e o chatpt realizou a profecia.
+- **36:06.08** Gente, quem aí já viu Apple Watch que
+- **36:08.28** mede como você corre?
+- **36:10.92** Quem aí já usou reloginho Garminim para
+- **36:12.88** correr?
+- **36:14.76** Quem aí tá usando aura ring para medir o
+- **36:17.88** próprio sono?
+- **36:20.44** Eu não tô dizendo que seja bom ou mal
+- **36:21.84** usar cada uma dessas coisas aqui, não,
+- **36:23.28** tá? Tô só literalmente fazendo uma
+- **36:25.00** constatação lógica.
+- **36:29.28** Entenda, a gente consome conteúdo nas
+- **36:32.08** redes sociais e na internet. A gente usa
+- **36:34.92** aplicativos para medir a qualidade da
+- **36:37.16** nossa saúde. A gente conhece nossas
+- **36:39.88** mulheres, nossos maridos e as pessoas da
+- **36:42.00** nossa vida em aplicativos de
+- **36:43.92** relacionamento. A gente pensa e constrói
+- **36:46.68** as coisas da nossa empresa em
+- **36:48.16** ferramentas de inteligência artificial.
+- **36:51.20** Os algoritmos se tornaram os mediadores
+- **36:54.80** de grande parte das relações da
+- **36:56.44** sociedade.
+- **36:59.24** Então, é necessário um entender como os
+- **37:02.08** algoritmos funcionam e dois usar a [ __ ]
+- **37:05.04** do feitiço contra o feiticeiro. utilizar
+- **37:08.80** os algoritmos como a ferramenta para
+- **37:11.40** impulsionar estéticas nobres, humanas,
+- **37:15.28** valores superiores
+- **37:18.40** que não nos deixem cair nessa idade das
+- **37:21.24** trevas para a qual estamos caminhando.
+- **37:25.88** Estamos caminhando para uma nova idade
+- **37:28.16** média teocrática, autoritária, governada
+- **37:32.12** por senhores feudais que vão se dizer
+- **37:35.44** socialistas e que vão se dizer
+- **37:37.32** capitalistas e que vão se dizer
+- **37:39.40** meritocracistas. A casa do [ __ ] Eles
+- **37:41.72** vão criar todas as histórias possíveis.
+- **37:44.20** Mas na prática o que acontece é isso
+- **37:45.84** aqui, é o tecnofeudalismo. É um mundo
+- **37:48.80** governado por algoritmos, um mundo de
+- **37:51.24** hipervigilância governado por
+- **37:52.68** algoritmos, onde os donos dos algoritmos
+- **37:54.52** mandam. Simples como como a como a vida,
+- **37:57.08** [ __ ] Por quê? Porque a base da
+- **37:58.68** economia e a base da realidade se tornou
+- **38:00.08** uma linguagem. Se a base da economia e a
+- **38:01.80** base da realidade são uma linguagem,
+- **38:03.00** quem controla a linguagem controla todo
+- **38:04.56** mundo. [ __ ] é difícil de entender.
+- **38:09.40** Pro sujeito não ficar no mínimo
+- **38:12.64** interessado nesse assunto, tem que
+- **38:14.24** faltar dois neurônios na cabeça, né? Não
+- **38:16.12** é possível que você que [ __ ] fala igual
+- **38:18.00** o Clov de Barros Filho. Não é possível
+- **38:20.52** que você que comeu na infância, né? Você
+- **38:23.76** que tem todos os neurônios do seu
+- **38:25.16** cérebro desenvolvidos, escuta isso aqui,
+- **38:27.32** não te dá pelo menos um arrepio, [ __ ]
+- **38:31.12** Hã, então a gente precisa um compreender
+- **38:34.48** como os algoritmos realmente funcionam
+- **38:37.32** e dois usar o feitiço como feiti contra
+- **38:40.12** o feiticeiro. Como é que a gente
+- **38:41.40** consegue usar a maneira que o sistema tá
+- **38:44.24** desenhado,
+- **38:45.96** usar a maneira que a coisa funciona para
+- **38:48.28** impulsionar boas ideias, ideias humanas,
+- **38:50.48** voltar a humanidade paraa vida real. Hã?
+- **38:54.28** Isso é o que a gente tem buscado fazer
+- **38:55.76** com os nossos movimentos.
+- **38:57.96** E para isso a gente precisa estudar a
+- **38:59.48** semiótica, tá? A semiótica ela é o
+- **39:01.48** conceito certo para estudar isso aqui,
+- **39:03.24** porque ela é a ciência que estuda os
+- **39:05.92** signos e o processo de significação, né?
+- **39:10.24** Ou seja, é o estudo da mente humana e de
+- **39:12.80** como a mente humana pega elementos
+- **39:14.72** simbólicos, palavras, sons, cores,
+- **39:16.88** comportamentos e traduz em conceitos,
+- **39:19.96** emoções, em valores, em ideias. Deixa eu
+- **39:23.16** melhorar a visualização da revista aqui
+- **39:24.80** para vocês. Pera aí.
+- **39:28.76** Aqui, ó.
+- **39:30.96** >> Até aqui vocês estão entendendo, meu
+- **39:32.20** povo?
+- **39:33.76** Está fazendo sentido?
+- **39:36.04** Então, vamos lá. Os algoritmos eles são,
+- **39:39.72** como muito bem escrito aqui na edição da
+- **39:42.16** éter, eh estruturas lógicas compostas
+- **39:46.32** por sequências finitas,
+- **39:49.40** ordenadas
+- **39:51.88** e inequívocas de instruções matemáticas.
+- **39:56.28** Eles funcionam como receitas
+- **39:58.36** computacionais
+- **40:00.12** projetadas para captar, reter e prever o
+- **40:05.00** comportamento humano.
+- **40:09.40** Eu só não entendi se a ideia é salvar o
+- **40:11.72** mundo ou se aproveitar disso. Se
+- **40:13.08** aproveitar disso para salvar o mundo,
+- **40:14.52** [ __ ] Se aproveitar disso para salvar o
+- **40:17.08** mundo, porque não os dois? As pessoas
+- **40:19.20** acham que você diagnosticar a falha de
+- **40:21.76** um sistema pressupõe que você vai
+- **40:23.44** negá-lo completamente. Você é o El Musk,
+- **40:25.68** por acaso? Não, pô. Então você não tem o
+- **40:27.12** que fazer, a não ser entender como o
+- **40:28.60** sistema funciona e fazer o seu melhor
+- **40:30.56** para dentro dele
+- **40:32.80** transcendê-lo, superá-lo, né? E fazer
+- **40:36.00** muito dinheiro e curtir muito a vida no
+- **40:37.52** processo. [ __ ] é isso, entendeu? No
+- **40:40.24** tem que parar com essa coisa mártir. Ai
+- **40:42.04** meu Deus, eu não vou me aproveitar das
+- **40:43.92** ferramentas que estão na minha mão. O
+- **40:45.40** [ __ ] Você vai se aproveitar de todas
+- **40:47.64** as ferramentas, entendendo como elas
+- **40:49.56** funcionam, não sendo usado por elas,
+- **40:52.00** usando-as, tendo consciência, sabendo o
+- **40:55.00** que você tá fazendo. Beleza? Então,
+- **40:59.40** eh, que que são os algoritmos no fundo,
+- **41:02.04** né? Os algoritmos eles são uma lógica de
+- **41:04.84** três estágios. Eles captam o seu
+- **41:07.88** comportamento. Então você tá lá no
+- **41:09.52** reals, beleza? Você tá lá no teu reals,
+- **41:13.72** aí você rolou o Rels, seu olho ficou 2
+- **41:17.64** segundos a mais na tela. No que o seu
+- **41:20.52** olho ficou 2 segundos a mais na tela,
+- **41:22.48** você scrollou ou não você pausou? Ou
+- **41:25.60** não, você deu like ou não você comentou?
+- **41:29.32** Ou não, você compartilhou ou você fez
+- **41:31.64** mais de uma dessas coisas,
+- **41:34.84** né? Você olhou pro lado, a câmera do seu
+- **41:37.08** celular viu,
+- **41:39.36** né?
+- **41:40.92** Então assim, qual é a parada? A parada é
+- **41:45.28** cada uma dessas interações,
+- **41:48.68** cada uma dessas interações
+- **41:52.44** serve para quê? Para mapear o seu
+- **41:55.56** comportamento. Entendi, Seguete. Mas a
+- **41:58.08** ideia são os dois, tá? A ideia são os
+- **42:00.16** dois. A ideia é que a gente entenda como
+- **42:01.76** o sistema funcione para se aproveitar de
+- **42:04.24** como o sistema funciona para plantar uma
+- **42:06.40** ideia diferente, para pensar numa outra
+- **42:08.72** humanidade, para pensar num outro
+- **42:10.16** Brasil, para pensar numa outra forma,
+- **42:11.64** porque eu não sei vocês, eu não quero
+- **42:13.00** ser servo nem vassalo de ninguém, tá?
+- **42:15.20** Então vamos lá.
+- **42:17.56** Beleza, você interagiu, então apareceu
+- **42:19.72** aqui, ó, ó, ó, gata, o algoritmo gosta
+- **42:22.44** de mim, pelo amor de Deus. Abriu o
+- **42:24.36** primeiro res aqui, ele já botou assim,
+- **42:25.88** ó. Casa em Gramado, 35 milhões. Abençoa,
+- **42:29.28** pô. Linda mesmo, hein?
+- **42:32.64** Linda mesmo, hein?
+- **42:36.28** E aí, galera? 35 milhões. Vamos,
+- **42:39.68** faz uma multipropriedade. Dezinho de
+- **42:41.96** cada um, fecha em três. Quem tá para
+- **42:43.88** negócio aí, manda bala, ó. Vamos lá,
+- **42:47.12** então. Beleza, apareceu aqui para mim,
+- **42:49.00** casa em Gramado, 35 milhões. Aí eu,
+- **42:51.08** [ __ ] maneira casa para caramba. Fui lá
+- **42:52.72** e fiz o quê? Curti, né?
+- **42:55.88** Curti. Que aconteceu? Hum. O algoritmo
+- **42:59.16** viu a minha pausa, viu o horário que eu
+- **43:01.32** interagi, viu a minha relação e falou o
+- **43:03.60** seguinte: "Olha que interessante, ele
+- **43:06.56** gosta de casas em Gramado, que maneiro."
+- **43:09.84** Aí já apareceu outro aqui, ó. Já
+- **43:11.12** apareceu outro imóvel. Pronto, agora eu
+- **43:12.60** vou ficar recebendo anúncio imobiliário
+- **43:14.64** infinito. Por quê? Porque ele captou o
+- **43:16.56** meu comportamento.
+- **43:19.24** No que ele captou o meu comportamento,
+- **43:21.52** esse dado vira um input,
+- **43:24.76** beleza?
+- **43:26.44** Esse dado vira um input. Uma vez que
+- **43:29.12** esse dado vira um input, i tem um
+- **43:31.96** cachorro aqui. Uma vez que esse dado
+- **43:34.28** vira um input, que acontece, né?
+- **43:38.32** Ele calcula a partir desse input
+- **43:41.88** perfeito
+- **43:43.72** o meu comportamento.
+- **43:45.76** Então ele cruza o meu comportamento para
+- **43:48.44** entender a partir do meu comportamento,
+- **43:51.24** quais são os meus vieses, quais são os
+- **43:53.84** gatilhos que me despertam atenção, que
+- **43:56.64** que faz eu parar de rolar, que que faz
+- **43:58.76** eu curtir, que que faz eu comentar, que
+- **44:01.24** que faz eu compartilhar? sempre pensando
+- **44:03.84** em otimizar pela retenção, ou seja, pelo
+- **44:07.68** tempo de tela, pelo quanto eu vou ficar
+- **44:10.88** ali dentro. Por quê? porque funciona
+- **44:12.72** como se fosse uma bolsa de valores.
+- **44:14.76** Quanto mais tempo de tela o usuário tem
+- **44:17.68** dentro da plataforma, mais a minha
+- **44:20.04** atenção que é a moeda sendo negociada
+- **44:22.72** nessa bolsa de valores, ela se valoriza.
+- **44:26.92** Conforme essa atenção valoriza, porque
+- **44:29.16** eu tenho mais tempo de tela, eu me torno
+- **44:31.52** um público mais qualificado para o
+- **44:34.08** anunciante.
+- **44:35.96** Do que eu me torno um público mais
+- **44:37.28** qualificado pro anunciante? O anunciante
+- **44:39.52** que patrocina a plataforma paga mais
+- **44:41.52** caro pela minha atenção.
+- **44:46.40** Em seguida, que que ele faz? Me entrega
+- **44:48.28** um novo estímulo.
+- **44:50.48** O vídeo, a polêmica, a notificação no
+- **44:52.84** momento certo, vídeo certo, no momento
+- **44:54.72** certo sobre o assunto certo. Para quê?
+- **44:57.04** Para corresponder ao meu input anterior
+- **44:59.04** e criar um novo input.
+- **45:01.52** Então, algoritmo de rede social nada
+- **45:03.44** mais é do que isso aqui.
+- **45:05.96** Comportamento que vira dado. Dado que
+- **45:08.16** prevê comportamento e que entrega um
+- **45:10.24** novo estímulo, que gera um novo
+- **45:11.72** comportamento, que vira um novo dado,
+- **45:14.40** que prevê um novo comportamento, gerando
+- **45:16.28** um novo estímulo. E assim vai,
+- **45:19.72** e assim vai. E assim vai. É um loop
+- **45:22.00** infinito. Cada estímulo gera um novo
+- **45:24.32** comportamento, que gera um novo input,
+- **45:25.88** que gera uma nova previsão, que cria um
+- **45:27.64** novo estímulo, que gera um novo
+- **45:28.88** comportamento, que gera um novo input.
+- **45:30.60** que gera uma nova previsão. E assim,
+- **45:32.28** meus caros, você passou 45 minutos no
+- **45:34.60** TikTok e não lembra das últimas 20
+- **45:36.64** coisas que você assistiu. E assim, meus
+- **45:39.12** caros, você abriu o Instagram para,
+- **45:41.20** [ __ ] mandar uma mensagem pra tua mãe e
+- **45:43.56** quando você vê, você perdeu 35 minutos
+- **45:47.52** e não se lembra de nada que você
+- **45:48.92** aprendeu.
+- **45:50.48** Por quê? Porque tá acontecendo
+- **45:52.44** exatamente este sistema, esse ciclo de
+- **45:55.76** retenção. Então, Davi, que que para mim
+- **45:58.28** que produz o conteúdo? Isso faz sentido.
+- **46:00.48** Qual é a lógica para mim que produz o
+- **46:02.48** conteúdo no que você tá dizendo? Poxa,
+- **46:04.00** muito simples. São os inputs, ou seja,
+- **46:08.84** os comportamentos
+- **46:11.80** da sua audiência em relação ao seu
+- **46:14.24** conteúdo,
+- **46:15.80** que vão trazer maior precisão pro
+- **46:18.36** cálculo
+- **46:20.28** de quais são os vieses daquele público e
+- **46:23.64** vai definir na prática se o algoritmo
+- **46:26.36** vai entregar ou não o seu o seu conteúdo
+- **46:28.80** para essa audiência de novo,
+- **46:31.60** entendeu? Então, o que que define?
+- **46:35.20** se você vai aparecer de novo pro mesmo
+- **46:37.04** público ou não. Que que define se o
+- **46:39.44** algoritmo vai ou não entregar o
+- **46:41.68** comportamento da sua audiência
+- **46:45.20** em relação ao seu estímulo. Seu conteúdo
+- **46:48.36** é um estímulo que gera um comportamento
+- **46:50.16** que vira uma nova previsão e que vai
+- **46:52.04** entregar um outro estímulo parecido.
+- **46:54.84** Esse outro estímulo parecido pode ser um
+- **46:56.88** outro conteúdo seu, mas para isso o
+- **46:59.20** comportamento precisa estar alinhado
+- **47:00.92** nesse sentido. Ou seja, eu preciso que o
+- **47:03.96** meu conteúdo gere comportamento de
+- **47:06.20** retenção.
+- **47:08.76** Tem lógica, galera?
+- **47:10.92** Faz sentido?
+- **47:14.84** Compreendido isso, a gente vem pro
+- **47:17.88** detalhamento. Então, como funciona?
+- **47:20.08** Captação? Tá aqui escrito: "O sistema
+- **47:22.52** rastreia silenciosamente o seu
+- **47:24.12** comportamento desde os vídeos que você
+- **47:26.12** curte até cada milissegundo do tempo que
+- **47:28.72** você passa olhando pra tela. e o seu
+- **47:30.68** comportamento é transformado em dados e
+- **47:32.48** números. Depois, o sistema cruza esses
+- **47:35.64** dados com milhões de pessoas para
+- **47:37.60** encontrar padrões e descobre
+- **47:39.52** matematicamente quais assuntos,
+- **47:41.72** polêmicas e estéticas funcionam melhor
+- **47:44.16** para te manter engajado, te inserindo em
+- **47:47.08** uma bolha. Vamos introduzir esse
+- **47:49.72** conceito. O que que é uma bolha? É uma
+- **47:52.24** realidade digital, um simulacro de
+- **47:54.92** linguagem criado para te mostrar apenas
+- **47:57.80** o que você quer ver. É por isso que
+- **47:59.28** quando você tá lá no seu explorar e você
+- **48:02.12** curte uma foto de praia, você vai
+- **48:05.60** resetar ou explorar, vão aparecer 35
+- **48:07.64** fotos de praia,
+- **48:11.20** né?
+- **48:14.76** Aí você fala: "Ô, biblioteca, que legal,
+- **48:16.72** Blum, 35 fotos de biblioteca".
+- **48:20.24** Hã, meu algoritmo essa semana tá só
+- **48:22.40** criança pintando e jogando tênis,
+- **48:25.56** né? [limpando a garganta]
+- **48:26.60** Porque essa [ __ ] entendem?
+- **48:29.48** E sabendo exatamente
+- **48:35.12** o que afeta o meu sistema nervoso, o meu
+- **48:38.36** comportamento, o algoritmo entrega o
+- **48:40.84** conteúdo perfeito para capturar minha
+- **48:42.44** atenção de novo, confirmando meus vieses
+- **48:45.80** e garantindo que eu continue rolando o
+- **48:47.60** feed.
+- **48:49.64** Beleza?
+- **48:52.00** Mas como é que a máquina sabe? A
+- **48:53.52** pergunta de ouro é: Como é que a máquina
+- **48:55.08** sabe os meus sentimentos? Atenção, olha
+- **48:57.48** aqui. Vamos pensar junto. Eu tô dizendo
+- **48:59.48** que a máquina sabe o que que você sente
+- **49:01.88** com conteúdo. Mas como é que a máquina
+- **49:04.36** sabe o que que você sente com conteúdo
+- **49:06.04** se ela é uma [ __ ] de um código
+- **49:07.56** matemático?
+- **49:10.88** É aqui que entra a semiótica, meus
+- **49:12.32** caros. É aqui que entra a semiótica,
+- **49:14.64** porque a semiótica é o estudo dos signos
+- **49:17.04** e de como os signos produzem
+- **49:18.80** significados.
+- **49:20.52** Ou seja,
+- **49:23.24** a semiótica vai olhar a embalagem de um
+- **49:26.48** semáforo, por exemplo, luz vermelha,
+- **49:30.00** e a gente vai interpretar que aquela luz
+- **49:33.40** vermelha do semáforo significa pare. Nos
+- **49:37.00** algoritmos, os signos são o quê? São as
+- **49:41.12** métricas. Bum!
+- **49:46.84** São as métricas, as interações.
+- **49:50.56** Então, o que que a máquina mapeia? A
+- **49:52.80** máquina sabe qual é a identidade do seu
+- **49:54.84** conteúdo, qual é a estética, qual é a
+- **49:57.04** cor, qual o ritmo, qual a trilha sonora,
+- **49:59.40** qual o tema. A sabe de tudo isso, mas
+- **50:02.68** ela não sabe qual é a reação do público
+- **50:05.80** ao seu conteúdo. Como ela sabe qual é a
+- **50:08.64** relação do público com o seu conteúdo?
+- **50:11.08** através dos signos de interação, curtir,
+- **50:14.48** compartilhar, comentar, salvar,
+- **50:20.24** né?
+- **50:22.48** E através destes padrões de interação,
+- **50:27.36** então você entrega identidade, cor,
+- **50:29.80** ritmo, trilha sonora, tom de voz,
+- **50:31.72** conteúdo.
+- **50:34.04** O algoritmo lê os sinais de interação,
+- **50:38.20** faz um cálculo de de afinidade e
+- **50:42.12** responde exatamente o que no seu
+- **50:44.84** conteúdo gerou cada uma das interações.
+- **50:49.72** Então, na prática, a máquina tá aqui
+- **50:52.32** escrito, é excelente em ler a embalagem
+- **50:54.80** do conteúdo que recomenda e mapea
+- **50:58.20** perfeitamente qual é a trilha sonora, a
+- **51:00.16** paleta de cores, as palavraschave, o
+- **51:02.24** gancho, o tom de voz de cada conteúdo. E
+- **51:05.80** ela sabe exatamente a identidade e a
+- **51:07.52** estética daquele material, mas ela não
+- **51:10.64** consegue fazer nenhuma ideia do que esse
+- **51:13.20** conteúdo produz subjetivamente no
+- **51:16.04** usuário ainda, porque o Will Musk ainda
+- **51:17.96** não conseguiu enfiar neurolink na cabeça
+- **51:19.72** de todo mundo, graças a Deus, né? Então,
+- **51:22.56** se ela ela não sabe se o vídeo te deixou
+- **51:24.76** indignado,
+- **51:27.08** inspirado, ou se você sentiu inveja
+- **51:29.40** daquela estética, então como é que ela
+- **51:31.44** vai saber o que te entregar? Muito
+- **51:33.88** simples. Para resolver essa cegueira,
+- **51:36.12** nascem os proxis comportamentais, que
+- **51:38.12** são os botões. E aí quando eu cruzo o
+- **51:41.40** signo
+- **51:43.80** com o conteúdo que existe no conteúdo, o
+- **51:46.80** signo conteúdo que existe no conteúdo
+- **51:48.24** fica uma merda, né? Quer dizer, quando
+- **51:49.56** eu quando eu quando eu cruzo o joinha, o
+- **51:52.52** coraçãozinho.
+- **51:54.48** Inclusive, falando em joinha,
+- **51:55.52** coraçãozinho, dá o like na live, fala
+- **51:57.96** pro YouTube aí, todo mundo agora que
+- **51:59.72** vocês gostam do meu conteúdo, bota aí
+- **52:01.92** like porque senão o YouTube não entrega
+- **52:04.08** para vocês as próximas lives. Então já
+- **52:06.92** clica no like aí.
+- **52:09.72** Para quê? Para vocês mostrarem pro
+- **52:11.76** algoritmo do YouTube que vocês gostam do
+- **52:14.08** meu conteúdo. Fazendo o quê? fazendo com
+- **52:16.60** que ele possa cruzar os signos que
+- **52:18.72** existem no meu conteúdo. Por exemplo, o
+- **52:20.64** tema, o que eu tô falando aqui agora, o
+- **52:22.92** que tá escrito na tela, a minha estética
+- **52:25.40** e te inserir dentro de uma bolha onde
+- **52:27.64** você receba mais dos meus conteúdos.
+- **52:29.60** Olha que legal.
+- **52:33.96** Então, dá o like aí,
+- **52:36.16** beleza?
+- **52:37.68** Só que o desejo ele tem diferentes
+- **52:39.32** níveis de intensidade. É para isso que
+- **52:40.96** existem diferentes métricas e não só o
+- **52:42.96** like. Cada métrica em cada rede social
+- **52:47.48** significa uma coisa diferente.
+- **52:51.08** E a gente da Ether fez esse estudo e
+- **52:53.64** esse mapeamento
+- **52:55.72** e trouxe para vocês aqui. Vamos ver se
+- **52:57.60** vocês conseguem ver o todo aqui. Pera
+- **53:00.24** aí, deixa eu arrumar na tela aqui para
+- **53:01.68** vocês conseguirem ver.
+- **53:08.12** Ó.
+- **53:14.48** Pronto. Depois eu volto ali pro lugar
+- **53:16.40** oficial.
+- **53:18.72** Pronto, agora dá para ver, né?
+- **53:22.68** Ótimo. Então,
+- **53:26.00** cada um dos
+- **53:29.40** elementos de interação, ele vai ter, no
+- **53:32.12** fundo, um significado.
+- **53:35.40** Que que é compartilhar? mimetismo e
+- **53:37.72** identidade. As pessoas compartilham para
+- **53:39.84** dizer algo sobre elas para outras
+- **53:41.96** pessoas. Chama social currency. Então eu
+- **53:45.36** compartilho para me sentir mais
+- **53:46.96** inteligente, para me sentir mais rico,
+- **53:48.96** para você me achar mais alguma coisa.
+- **53:52.20** Tem a ver com identidade, tem a ver com
+- **53:53.96** mimetismo. As pessoas não compartilham o
+- **53:56.16** que elas acham útil. Elas vão
+- **53:58.52** compartilhar algo útil se elas
+- **54:00.44** acreditarem que compartilhando aquilo,
+- **54:02.80** as outras pessoas vão ver elas como
+- **54:05.00** úteis.
+- **54:06.40** Entende?
+- **54:08.28** Então eu vou lá e compartilho. Galera,
+- **54:09.68** utilidade pública. No fundo, eu não tô
+- **54:12.04** compartilhando porque aquilo tem
+- **54:13.40** utilidade pública. Eu tô compartilhando
+- **54:15.36** porque eu quero ser visto como alguém
+- **54:18.04** que compartilha coisas de utilidade
+- **54:19.72** pública. Então, se o seu conteúdo tem
+- **54:22.32** baixo compartilhamento, que inclusive é
+- **54:24.28** a métrica mais poderosa e a mais
+- **54:26.04** importante do Instagram, isso significa
+- **54:28.24** o quê? Que você, o seu conteúdo tá
+- **54:30.36** falando muito de você. Você não tá
+- **54:32.36** conseguindo falar muito sobre o seu
+- **54:34.28** público, sobre as pessoas que te
+- **54:36.12** assistem.
+- **54:39.04** Salvar é o quê? Desejo de posse e
+- **54:41.00** aspiracional. Então, toda vez que tem
+- **54:43.00** muito salvamento, ou a pessoa quer
+- **54:45.00** guardar aquilo para ela, porque foi
+- **54:47.60** útil, foi valioso, ou ela aspira aquilo
+- **54:50.80** ali. Que que é comentário? É atrito
+- **54:53.44** relacional. Então, comentário vai dar
+- **54:55.68** muito comentário, principalmente quando
+- **54:57.36** você traz ideias que geram discordância.
+- **55:00.72** Toda a ideia que muita gente pode
+- **55:02.48** discordar gera muito comentário. Se as
+- **55:04.32** pessoas só concordam, gera menos
+- **55:06.00** comentário do que o que só do que o que
+- **55:08.24** elas discordam, porque as pessoas tendem
+- **55:10.48** matematicamente a comentar mais
+- **55:13.48** aquilo que elas discordam do que aquilo
+- **55:14.80** que elas concordam. Você concorda e
+- **55:16.04** fala: "Ah, que legal, dá um like". Você
+- **55:18.12** discorda? Não, você vai lá e fala: "Olha
+- **55:19.72** que isso, essa merda, não sei o quê".
+- **55:21.24** Daí surgiu os haters, que são uma
+- **55:22.92** ferramenta maravilhosa de engajamento
+- **55:24.52** também. Curtir é validação social. É, ó,
+- **55:27.76** achei maneirinho. E tempo de tela é
+- **55:30.32** atenção instintiva. Isso no Instagram.
+- **55:33.88** O algoritmo do Instagram quer o quê?
+- **55:37.40** Construção de tribo, identidade e
+- **55:38.88** pertencimento. É isso que ele quer.
+- **55:41.24** Beleza? Então, quanto mais o seu
+- **55:43.72** conteúdo for bom em construir tribo, em
+- **55:46.08** gerar identidade, pertencimento, social
+- **55:48.80** currency, as pessoas usarem o seu
+- **55:50.76** conteúdo para falar sobre elas, melhor.
+- **55:53.64** Já o YouTube, por exemplo, é diferente.
+- **55:56.52** O YouTube é um algoritmo de longo prazo,
+- **56:01.16** então o mais valioso é o inscrito.
+- **56:02.76** Inclusive, inscrevam-se no canal também
+- **56:05.40** e ativem as notificações. O segundo mais
+- **56:08.28** valioso é o watch time. Quer dizer que a
+- **56:10.12** minha curiosidade foi satisfeita.
+- **56:12.36** Terceiro mais valioso é o
+- **56:13.80** compartilhamento, utilidade externa.
+- **56:16.12** Curtir e discurtir é um feedback bem
+- **56:18.28** valioso, mas ele é binário. As pessoas
+- **56:20.20** gostam ou não gostam disso aqui. E tem o
+- **56:22.36** clique na thumbnail também que fala que
+- **56:24.12** a minha promessa foi aceita. Entenderam?
+- **56:27.44** Quer dizer, cada um desses elementos
+- **56:31.28** vão servir para dizer pro algoritmo como
+- **56:34.48** você tá se comportando em relação ao
+- **56:37.40** conteúdo. E aí, com base nisso, o
+- **56:40.12** algoritmo vai decidir se ele te mostra
+- **56:42.84** mais do meu conteúdo ou não.
+- **56:46.96** É assim que funciona, pro bem ou pro
+- **56:48.56** mal.
+- **56:50.84** Cada tipo de interação tem um
+- **56:52.48** significado diferente.
+- **56:56.72** Cada significado, cada signo
+- **56:59.76** produz nas pessoas algo diferente.
+- **57:04.96** Então, as perguntas mais inteligentes
+- **57:06.80** que você precisa se fazer, por exemplo,
+- **57:08.68** se você quiser ter muito
+- **57:10.08** compartilhamento no Instagram, é o
+- **57:11.52** seguinte: quem que é o público alvo
+- **57:13.36** desse conteúdo e quais signos esse
+- **57:17.16** conteúdo precisa comunicar. para gerar
+- **57:20.84** quais reações emocionais específicas no
+- **57:24.92** público?
+- **57:28.16** Não, eu quero ter um Instagram com muito
+- **57:30.80** compartilhamento, a pergunta é: quem é o
+- **57:33.00** público alvo desse conteúdo e quais
+- **57:35.04** signos ele precisa comunicar para que
+- **57:36.60** esse público se sinta suficientemente
+- **57:39.16** representado a ponto de usá-lo para
+- **57:40.96** dizer algo sobre si mesmo?
+- **57:44.56** Printa aí que isso aqui é ouro.
+- **57:47.28** Isso aqui é ouro. Ouro. Tira um print
+- **57:50.08** aí. Tira um print. Marca que tá na minha
+- **57:52.28** live diária. Fala assim, ó. Quem não tá
+- **57:54.08** ao vivo tá perdendo.
+- **57:56.56** É o conteúdo mais inteligente da
+- **57:57.96** internet. Vejam, é isso aqui. Então,
+- **58:00.56** como é que eu faço para ter
+- **58:03.52** um Instagram com autocompartilhamento?
+- **58:06.92** Pergunta que eu preciso me fazer: quem é
+- **58:09.60** o público alvo desse conteúdo? E quais
+- **58:12.52** signos? Eu preciso comunicar para que
+- **58:16.60** este público se sinta representado ao
+- **58:20.36** ponto de usar esse conteúdo para dizer
+- **58:23.44** algo sobre ele, não algo sobre mim, algo
+- **58:26.32** sobre ele. Assim como se eu quero ter
+- **58:28.88** muita ativação de notificação no
+- **58:30.84** YouTube, eu preciso me perguntar: "Quem
+- **58:32.84** é o público alvo?
+- **58:35.20** E quais signos o fariam se sentir
+- **58:37.24** suficientemente leal ao meu canal a
+- **58:39.56** ponto de querer ser imediatamente
+- **58:41.12** avisado dos próximos vídeos?
+- **58:45.36** Entende?
+- **58:47.56** Então, seu sucesso ou seu fracasso
+- **58:51.12** são determinados aqui por conhecer o
+- **58:54.52** campo de batalha, entender como os
+- **58:56.68** algoritmos funcionam,
+- **59:00.76** hã,
+- **59:02.32** naturalmente através deles ter uma
+- **59:05.16** ferramenta para você construir tua
+- **59:07.32** liberdade,
+- **59:09.16** tomando cuidado para que eles não acabem
+- **59:11.48** se tornando uma ferramenta de
+- **59:12.72** cerceamento da sua liberdade.
+- **59:16.00** Vocês entenderam?
+- **59:18.28** Faz sentido, meu povo. Davi, onde eu
+- **59:20.96** acesso esse conteúdo que você mostrou?
+- **59:23.32** Na Etter. Tudo que você precisa fazer é
+- **59:25.76** preencher a aplicação, o formulário de
+- **59:29.64** aplicação. A gente seleciona para
+- **59:31.88** fazerem parte da éter só pessoas que a
+- **59:34.12** gente acredita que tem capacidade
+- **59:36.08** intelectual suficiente e valores
+- **59:38.84** alinhados com os nossos. Beleza? Então,
+- **59:43.32** tecnocrata não entra e gente burra não
+- **59:45.32** entra.
+- **59:46.60** E aqui tem uma olhadinha na plataforma
+- **59:48.84** da étera, ó, uma nova edição toda semana
+- **59:53.00** sobre um novo tema.
+- **59:55.48** Sobre o que que são os temas, Davi?
+- **59:56.96** muito simples sobre tudo que você
+- **59:59.28** precisa para ter ferramentas práticas
+- **01:00:01.72** para construir uma marca autoral e
+- **01:00:04.52** monetizar uma marca autoral que te
+- **01:00:06.88** diferencia na era da superficialidade.
+- **01:00:08.76** Então, aherência
+- **01:00:12.12** cultural e comunicação de marca do
+- **01:00:15.20** empreendedor criativo brasileiro. Se
+- **01:00:17.04** você é um empreendedor criativo
+- **01:00:18.28** brasileiro e quer receber toda semana
+- **01:00:21.04** ferramentas que em 20 minutos de leitura
+- **01:00:23.96** te economizam meses de tentativa e erro,
+- **01:00:27.16** a Etter é para você.
+- **01:00:29.56** A gente tem, ó, edição sobre a maior
+- **01:00:32.12** transferência de riqueza do Brasil dessa
+- **01:00:34.92** geração e como aproveitar a janela de
+- **01:00:36.72** oportunidade, como construir uma marca
+- **01:00:38.84** autoral e desejada na era
+- **01:00:40.24** superficialidade, manual rebelde de
+- **01:00:42.44** inteligência artificial para
+- **01:00:43.68** empreendedores criativos, corações
+- **01:00:46.12** miméticos, que foi essa que eu mostrei
+- **01:00:47.96** sobre semiótica dos algoritmos, venda
+- **01:00:50.52** como um brasileiro, que foi uma edição
+- **01:00:52.24** maravilhosa que a gente fez sobre a
+- **01:00:54.24** antropologia de consumo do Brasil, ou
+- **01:00:56.68** seja, como o brasileiro compra e o
+- **01:00:58.76** comportamento de consumo do Brasil, a
+- **01:01:00.84** arte de fascinar multidões, como
+- **01:01:02.76** antecipar, construir e liderar
+- **01:01:04.08** movimentos culturais, o baile de
+- **01:01:06.16** máscaras, que foi a última edição que
+- **01:01:08.40** saiu, que fala sobre como construir o
+- **01:01:10.08** personagem certo para se destacar no
+- **01:01:12.52** teatro social do seu mercado. Essa
+- **01:01:14.28** semana agora tem versos e trovas que vai
+- **01:01:16.68** ser uma edição sobre narrativas, sobre
+- **01:01:18.88** cópia, sobre escrita persuasiva. Então,
+- **01:01:21.24** toda semana a gente entrega numa edição
+- **01:01:25.32** que dá para você ler em 20 minutos, tá?
+- **01:01:28.68** São 50 horas de pesquisa para fazer cada
+- **01:01:31.16** edição e elas viram essas peças lindas
+- **01:01:34.76** com cinco ou seis artigos em média, com
+- **01:01:37.56** textos fáceis de serem lidos, frameworks
+- **01:01:40.56** práticos que você pode ler em 20 minutos
+- **01:01:43.64** e que te entrega ferramentas aplicáveis
+- **01:01:46.44** para construir uma marca mais autoral,
+- **01:01:48.32** para se diferenciar na era da
+- **01:01:49.84** superficialidade
+- **01:01:51.48** em 20 minutos de leitura, economizando
+- **01:01:53.60** meses de tentativa e erro. Então, se
+- **01:01:55.76** esse assunto te interessa, o seu lugar é
+- **01:01:58.08** na Etter. Clica aí no link da descrição
+- **01:02:01.52** ou lê o QR code aqui e preenche a
+- **01:02:04.48** aplicação pro processo seletivo para
+- **01:02:07.08** você fazer parte da nova vanguarda
+- **01:02:09.32** criativa brasileira. Beleza, meu povo?
+- **01:02:11.36** Amanhã continuamos o assunto. Não sei se
+- **01:02:14.80** continuamos esse assunto. Eu acho que se
+- **01:02:17.12** deu para entender. Vocês entenderam? Faz
+- **01:02:18.76** sentido? Vocês têm perguntas? Vou
+- **01:02:20.08** responder três perguntas, caso hajam,
+- **01:02:22.76** caso não hajam, encerramos. E amanhã
+- **01:02:24.68** temos eh mais uma vez, caso haja ou não,
+- **01:02:28.60** né? Caso haja, olha Cíntia Chagas
+- **01:02:34.68** brigando comigo,
+- **01:02:37.12** né?
+- **01:02:39.56** Nossa, tô gripadaço.
+- **01:02:41.64** Beleza, meu povo,
+- **01:02:44.12** mandem perguntas aí. Se não houverem
+- **01:02:45.72** perguntas, amanhã continuamos todos os
+- **01:02:48.20** dias, meioia e 12 a gente dá essas aulas
+- **01:02:50.56** profundas aqui. Vocês gostaram do
+- **01:02:52.32** conteúdo, meu povo? Renato, show demais.
+- **01:02:56.20** Tamo junto, meu caro.
+- **01:02:58.72** Se você já gosta da live diária, imagina
+- **01:03:01.08** assinando a Éter, preenche a aplicação.
+- **01:03:05.68** Muito bom, muito bom. Muito bom. Sem
+- **01:03:08.76** perguntas. Ó, se vocês estão sem
+- **01:03:10.68** perguntas, de duas uma, ou vocês
+- **01:03:12.48** entenderam tudo, ou vocês não entenderam
+- **01:03:14.48** absolutamente nada. Se vocês não
+- **01:03:16.36** entenderam absolutamente nada, vocês
+- **01:03:17.84** deveriam estar fazendo perguntas, né? Eu
+- **01:03:19.72** acho que eu posso esclarecer, afinal o
+- **01:03:21.88** conteúdo dessa aula. Foi bastante
+- **01:03:24.64** profundo, né?
+- **01:03:27.80** Beleza, meu povo. Amanhã meioia e 12
+- **01:03:31.56** estamos juntos novamente aqui para mais
+- **01:03:35.36** um ao vivo e todas as lives ficam
+- **01:03:38.08** salvas, tá? Vocês podem assistir na
+- **01:03:40.28** gravação, depois revisar, anotar e ter
+- **01:03:43.72** acesso a esse conteúdo maravilhoso que
+- **01:03:45.28** nós todos os dias. Beleza, meu povo? Até
+- **01:03:47.76** amanhã, meio:1 mesmo, bate horário,
+- **01:03:49.84** mesmo bate canal. Valeu,
+<!-- TRANSCRIPT-END -->

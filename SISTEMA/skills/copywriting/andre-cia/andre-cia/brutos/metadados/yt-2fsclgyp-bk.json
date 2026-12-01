@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-2fsclGYp-Bk",
+  "video_id": "2fsclGYp-Bk",
+  "url": "https://www.youtube.com/watch?v=2fsclGYp-Bk",
+  "title": "Copywriting - Como Vender Mais por E-mail!",
+  "channel": "André Cia",
+  "channel_id": "UCnz_Ii_zBRZGbZYyKozLc0A",
+  "duration_seconds": 465,
+  "priority": 78,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20190214",
+  "caption_files": [
+    "2fsclGYp-Bk.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:36:08Z",
+  "platform": "YouTube",
+  "caption_sha256": "573ba02b344712439b21bb3a77188c54c700d3f0d0ee28735993f4826bd28c68",
+  "transcript_word_count": 1181,
+  "raw_path": "brutos/fontes/yt-2fsclgyp-bk.md",
+  "treated_path": "tratados/fontes/yt-2fsclgyp-bk.md",
+  "metadata_path": "brutos/metadados/yt-2fsclgyp-bk.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

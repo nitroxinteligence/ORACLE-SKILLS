@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-48fae2e59dbb3488b1bd
+name: gate-de-validacao-da-oferta
 description: "Definir hipóteses, teste de demanda, critério de morte e evidência antes de escalar. Use em Oferta / Estratégia da oferta."
 metadata:
   departamento: oferta
   especialista: alex-hormozi
   skill-id: OFE-EST-03
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # gate-de-validacao-da-oferta
 
 ## Especialista e contexto

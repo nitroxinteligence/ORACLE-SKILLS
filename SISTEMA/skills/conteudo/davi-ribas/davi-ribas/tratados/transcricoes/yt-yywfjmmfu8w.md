@@ -1,0 +1,1229 @@
+---
+id: "dr-tratados-transcricoes-yt-yywfjmmfu8w"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/yYWfjmMFu8w.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=yYWfjmMFu8w"
+source_path: "brutos/davi/youtube_native/yYWfjmMFu8w.json"
+captured_at: "2026-10-21T18:59:33-03:00"
+sha256: "edf717ca66640599061c62ac51bb5e99c0b12dc83ce085a15eb119d28030a3a2"
+trust_status: "unreviewed"
+source_id: "yt:yYWfjmMFu8w"
+source_date: "2025-02-20"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3060
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# A verdade sobre a Dieta da Selva | Hora Idealista #47
+
+Fonte: [A verdade sobre a Dieta da Selva | Hora Idealista #47](https://www.youtube.com/watch?v=yYWfjmMFu8w). Publicação: 2025-02-20. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/yYWfjmMFu8w.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/bolhas-e-algoritmos|Bolhas e algoritmos]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao|Atenção e viralização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/vendas-e-confianca|Vendas e confiança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:02.16** fala idealistas tudo bem com vocês sejam
+- **00:05.32** muito bem-vindos a mais uma live
+- **00:06.80** obviamente ao vivo e obviamente diária
+- **00:09.20** aqui no nosso YouTube aqui no nosso
+- **00:10.88** Instagram hoje mais no YouTube do que no
+- **00:13.08** Instagram por qu porque faremos um react
+- **00:16.52** hoje é dia de react hoje é dia de
+- **00:18.36** análise de negócio e hoje a gente vai
+- **00:20.84** analisar um cara que é muito engraçado
+- **00:22.40** Deixa eu ligar o ar condicionado senão
+- **00:24.28** vou morrer
+- **00:26.88** aqui hoje nós vamos analisar um cara que
+- **00:29.48** é muito Engraçado que tem um conteúdo
+- **00:32.00** muito bom que é um baita de um líder de
+- **00:35.12** movimento e que é nosso aluno cara é um
+- **00:37.40** cara que acompanhou o meu conteúdo e
+- **00:40.00** aplica a nossa metodologia o senhor
+- **00:42.52** Roberto Brandini da dieta da selva Vocês
+- **00:45.48** já viram esse cara ele é viral bicho ele
+- **00:48.00** é viral Esse cara é viral esse cara tá
+- **00:49.84** explodindo na rede social esse cara tá
+- **00:52.36** explodindo no Instagram construindo um
+- **00:55.04** movimento muito forte ele teve a treta
+- **00:58.04** né com cadoo Tavares sobre a diet da
+- **01:00.36** roça se era dieta da roça Ou se era
+- **01:02.72** dieta da selva qual era a dieta da roça
+- **01:04.84** qual era a dieta da selva mas bom eu
+- **01:07.16** conheço é ele ele é um cara que me
+- **01:09.60** mandou um Direct outro dia ele até me
+- **01:11.40** mandou aqui inclusive no Instagram
+- **01:14.56** dizendo que as métricas dele melhoraram
+- **01:16.64** muito que o resultado dele melhorou
+- **01:18.48** muito depois que ele aplicou criação de
+- **01:20.24** movimento que ele começou a vender muito
+- **01:22.48** mais que ele conseguiu ter muito mais
+- **01:24.40** gente na comunidade dele que ele
+- **01:25.96** conseguiu construir muito mais audiência
+- **01:27.56** e por aí vai então o que que nós vamos
+- **01:29.60** fazer fazer aqui o que nós vamos fazer
+- **01:31.60** aqui é literalmente analisar o conteúdo
+- **01:35.24** desse cara nós vamos entender o que que
+- **01:38.04** ele tá comunicando Qual é o movimento
+- **01:40.00** que ele tá criando em quais Pilares ele
+- **01:42.40** acertou E por que ele tá fazendo tanto
+- **01:44.64** sucesso meu time montou para mim aqui
+- **01:46.48** uma dzin né uma uma um resumo da dieta
+- **01:50.88** da selva e nós vamos reagir juntos a
+- **01:52.76** isso aí né esse cara Roberto Brandini
+- **01:55.40** ele tá seguindo um movimento que é um
+- **01:59.16** movimento maior
+- **02:00.40** que tá acontecendo no digital que é a
+- **02:02.36** galera do Fitness do Wellness do Sol e
+- **02:05.04** beber água e comer comida limpa Parece
+- **02:07.64** que agora ser normal tá na moda
+- **02:11.12** né Antigamente você bebia água comia na
+- **02:14.56** na hora certa comia comida limpa
+- **02:16.96** trabalhava vivia sua vida e pegava sol
+- **02:19.20** porque isso era o básico para sobreviver
+- **02:21.12** hoje em dia pelo jeito nós temos aqui
+- **02:24.08** uma grande uma grande moda da Galera
+- **02:27.48** Voltando às raízes ao natural
+- **02:30.44** a dieta da selva e a masculinidade
+- **02:33.28** animal Bas coma carne e por aí vai e
+- **02:36.80** esse cara tá viralizando muito tá tendo
+- **02:38.92** eu vejo esse cara na timeline o tempo
+- **02:40.52** todo e eu via ele muito cara eu via
+- **02:42.52** muito ele na timeline Via muito na
+- **02:43.84** timeline outro dia ele apareceu na Live
+- **02:45.68** minha apareceu em uma live minha e disse
+- **02:49.76** assim Davi eu estou aqui e tenho esse
+- **02:52.12** resultado porque eu apliquei sua
+- **02:53.52** metodologia apliquei o by thebook da
+- **02:55.92** criação de movimento e é esse o
+- **02:57.96** resultado que eu tô conseguindo com isso
+- **03:00.00** eí eu falei vamos analisar esse cara e é
+- **03:02.24** isso que nós vamos fazer aqui hoje nós
+- **03:03.96** vamos analisar esse cara seu Roberto
+- **03:05.84** Brandini vamos dar uma olhada aqui no
+- **03:08.24** Instagram dele para começar vocês estão
+- **03:11.80** vendo bem minha tela pessoal do
+- **03:13.08** Instagram se vocês quiserem ver a tela
+- **03:15.08** do react é interessante que os senhores
+- **03:17.36** vão para o YouTube tá porque lá no
+- **03:19.88** YouTube é que vocês vão ter a tela do
+- **03:21.52** react aqui Roberto brandine 120 162.000
+- **03:26.68** seguidores ensino a emagrecer com fruta
+- **03:30.40** jejum e sol mais de 600 alunos no regra
+- **03:33.56** do jogo mais de 600 alunos vira e selva
+- **03:36.36** por apenas 2970 por mês quer dizer ele
+- **03:40.04** tá criando aqui uma recorrência né uma
+- **03:44.08** comunidade de recorrência em volta desse
+- **03:46.80** movimento que ele tá construindo vamos
+- **03:48.32** dar uma olhada no conteúdo
+- **03:51.04** dele foto sem camisa né tradicional da
+- **03:54.40** galera do
+- **03:57.28** Fitness Car Pior que ele tinha maior
+- **04:00.12** cara de Beta mesmo hein nossa senhora
+- **04:02.64** olha a transformação aí galera acho que
+- **04:06.16** eu vou começar a fazer a dieta da selva
+- **04:09.40** também muito
+- **04:14.76** bom vamos analisar aqui o que que ele
+- **04:17.40** tem o que que pode
+- **04:19.56** melhorar tem algumas coisas que o time
+- **04:23.12** pediu aqui pra gente ver vídeo com 1
+- **04:25.52** milhão de views o conselho que o seu pai
+- **04:27.56** não te deu vamos entender porque que
+- **04:29.12** esse vídeo aqui funciona
+- **04:31.48** cara conselhos de homem que seu pai não
+- **04:34.60** te deu não vai tirar a gordura da carne
+- **04:38.00** gordura produz hormônio vai tomar água
+- **04:40.92** com sal para não ficar se empurrando de
+- **04:42.72** café o dia todo água com sal hidrata e
+- **04:44.92** vai tomar sol não passa protetor meia
+- **04:47.28** hora com óleo de coco vai fazer esporte
+- **04:49.88** de luta assim para não ficar apanhando
+- **04:51.24** os amiguinhos na escola e outra docinho
+- **04:54.08** não docinho derruba sua testosterona
+- **04:56.68** coma gordura vai sair com a menina
+- **04:59.20** sexta-feira a noite vai comer Ostra
+- **05:01.68** depois você confia e agradece seu pai ah
+- **05:03.84** tá sem garfa e faca Mete a mão no prato
+- **05:06.12** rapaz deixa de nojinho Oxe vai fazer
+- **05:08.88** algum esporte para você também melhorar
+- **05:10.64** seu músculo academia ou CrossFit quer
+- **05:12.96** mais dica é só seguir a página conselhos
+- **05:16.28** de homem que seu pai não te deu não vai
+- **05:19.36** tirar milhão de visualizações nessa
+- **05:21.76** brincadeira aqui por que que isso aqui
+- **05:24.12** funciona primeiro grande motivo crença
+- **05:28.00** como eu sempre expliquei para você e
+- **05:30.76** continuarei explicando para vocês
+- **05:32.52** infinitamente cara o conteúdo que
+- **05:34.76** constrói a audiência ele é o conteúdo de
+- **05:36.84** crença ele é o conteúdo de opinião Se
+- **05:39.40** você olhar a quantidade de interação que
+- **05:41.92** a gente tem a quantidade de interação
+- **05:44.76** que a gente tem olha a quantidade de
+- **05:46.52** interação cara 108.000 curtidas Olha a
+- **05:49.24** quantidade de
+- **05:50.56** comentários por quê Porque ele é um
+- **05:52.60** conteúdo simplesmente baseado em crença
+- **05:55.16** e ele fala coisas básicas aqui você
+- **05:57.24** percebe que ele não tá ensinando nada
+- **05:58.52** demais né ele tá tá falando alguma coisa
+- **06:00.24** demais não o que que ele tá dizendo
+- **06:01.40** conselhos de homem que teu pai não te
+- **06:03.32** deu gordura produz hormônio coma carne
+- **06:06.04** com gordura porque gordura produz
+- **06:07.60** hormônio boa senso comum vai tomar água
+- **06:10.12** com sal para não ficar se empurrando de
+- **06:11.88** café o dia todo água com sal hidrata e
+- **06:14.16** vai tomar sol não passa protetor meia
+- **06:16.44** hora com óleo de coco vai fazer esporte
+- **06:19.08** de luta assim para não ficar Pando os
+- **06:20.56** amiguinhos na escola então ao mesmo
+- **06:21.92** tempo que ele constrói crença ele também
+- **06:24.36** constrói ritual nesse conteúdo aqui a
+- **06:27.04** gente tem a presença de dois elementos
+- **06:28.88** de criação de movimento e só o fato
+- **06:31.56** desses dois elementos de criação de
+- **06:33.24** movimento estarem juntos torna viral a
+- **06:35.84** crença faz com que as pessoas
+- **06:39.68** fiquem concordando e discordando nos
+- **06:42.24** comentários e entendam vocês querem isso
+- **06:45.20** aqui o que vocês querem é isso aqui o
+- **06:48.88** que vocês querem é isso
+- **06:50.76** aqui no caso dele ele tem uma
+- **06:53.08** comunicação que é obviamente uma
+- **06:54.52** comunicação de massa o produto que ele
+- **06:56.68** tá vendendo é um produto de R 29,90
+- **06:58.80** então óbvio obviamente ele não tá muito
+- **07:01.44** preocupado com a qualificação do público
+- **07:03.24** ou com a segmentação isso é a primeira
+- **07:05.24** coisa Então dependendo do tipo de
+- **07:07.72** comunidade que você quer criar você tem
+- **07:09.36** que se atentar à segmentação de
+- **07:11.48** comunicação desse tipo de pessoa que
+- **07:12.92** você quer atrair Só que nesse caso aqui
+- **07:14.68** bicho ele não precisa de segmentação
+- **07:16.40** nenhuma porque ainal do dia ele tá
+- **07:18.12** falando para qualquer pessoa aqui ele tá
+- **07:20.40** direcionando o conteúdo principalmente
+- **07:21.92** para homens porque ele deve ter
+- **07:23.44** entendido que a galera da dieta da selva
+- **07:26.04** é muito mais homem do que mulher por
+- **07:27.76** motivos óbvios né o nome do bagulho é
+- **07:30.12** dieta da selva então o próprio Campo
+- **07:32.20** semântico dieta da selva faz com que
+- **07:36.08** você automáticamente tenha né uma coisa
+- **07:40.32** mais masculina uma coisa mais
+- **07:42.04** testosterona uma identificação mais
+- **07:43.92** nesse sentido e ele fala coisas cara eh
+- **07:47.56** do senso comum ele fala coisas que são
+- **07:50.08** polêmicas ele fala coisas que
+- **07:51.96** literalmente geram discussão e no final
+- **07:54.76** do dia o que você quer é isso
+- **07:57.36** aqui seja num nível mais qualificado
+- **08:00.28** seja no nível menos qualificado Mas o
+- **08:02.32** que você quer é transformar os seus
+- **08:04.40** comentários num chat da Wall se você não
+- **08:07.96** transforma os comentários do seu
+- **08:09.84** conteúdo de atração num chat da Wall o
+- **08:13.68** seu conteúdo de atração não é um bom
+- **08:15.60** conteúdo de atração porque o conteúdo de
+- **08:17.84** atração ele deve ser um conteúdo de
+- **08:19.72** crença por isso que esse conteúdo tem um
+- **08:22.08** milhão de visualizações outra docinho
+- **08:24.56** não docinho derruba sua testosterona
+- **08:27.12** coma gordura vai sair com menina
+- **08:29.80** sexta-feira à noite vai comer Ostra
+- **08:32.16** depois você confia e agradece seu pai ah
+- **08:34.32** tá sem gafa e faca meta a mão no prato
+- **08:36.56** rapaz deixa de novo crença crença crença
+- **08:38.56** tá sem faca meta a mão no prato vai sair
+- **08:40.84** com a menina coma Ostra Davi mas ele tá
+- **08:43.16** cagando regra Exatamente exatamente
+- **08:47.80** Ah dav mas Eu discordo do que ele tá
+- **08:50.04** dizendo eu não tô te perguntando se você
+- **08:51.52** concorda com o que ele tá dizendo ou não
+- **08:53.52** eu tô dizendo ol você que também produz
+- **08:56.12** conteúdo que também tem o seu produto
+- **08:57.64** que também tem a sua marca também tem
+- **08:59.16** sua as crenças também tem seus valores
+- **09:02.20** também tem as coisas que você
+- **09:04.24** acredita e você deve afirmar as coisas
+- **09:07.64** que você acredita como verdades
+- **09:09.56** absolutas para a
+- **09:11.72** audiência de uma de uma forma que você
+- **09:14.08** Atraia pessoas que concordam e e vai
+- **09:17.68** repelir pessoas que discordam isso cria
+- **09:20.64** um sentimento que ele é muito poderoso
+- **09:22.12** na rede social que é o sentimento do nós
+- **09:24.20** contra eles quando eu crio nós Contra
+- **09:26.12** Eles eu polarizo quando eu polarizo eu
+- **09:28.52** Gero a idade das pessoas conversarem
+- **09:31.56** exporem as suas opiniões E aí elas vêm
+- **09:34.16** concordar ou discordar aonde elas vêm
+- **09:36.64** concordar ou discordar no algoritmo ela
+- **09:39.48** vem concordar ou discordar nos
+- **09:41.12** comentários e quando elas concordam ou
+- **09:43.44** discordam nos comentários sabe o que
+- **09:45.16** acontece o algoritmo não tá lendo qual
+- **09:50.56** comentário o algoritmo não tá lendo se
+- **09:53.12** tem um monte de Hater aqui ele não tá
+- **09:55.72** preocupado com isso o algoritmo
+- **09:57.80** robozinho tá entendendo o quê tá
+- **09:59.72** entendendo tudo isso aqui como
+- **10:02.24** interação seja positiva ou seja negativa
+- **10:05.20** e o que que o algoritmo da rede social
+- **10:07.00** compreende que quando há interação há um
+- **10:10.28** comportamento de interesse se eu
+- **10:12.00** interagir com isso a interação
+- **10:14.16** comportamental ela é o nível mais
+- **10:15.96** profundo do interesse humano a gente
+- **10:18.40** interage com aquilo que a gente se
+- **10:20.88** interessa ou seja o algoritmo entende se
+- **10:24.44** as pessoas interagiram por bem ou por
+- **10:26.40** mal isso é relevante vou mostrar para
+- **10:28.24** mais pessoas e e é por isso que um vídeo
+- **10:30.00** como esse aqui fura a bolha e tem 1
+- **10:32.32** milhão de seguidores 1 milhão de
+- **10:34.64** visualizações entendeu E aí você fica
+- **10:37.76** trazendo muitas vezes um conteúdo muito
+- **10:39.40** técnico você quer trazer mais pessoas
+- **10:41.00** pra sua empresa você quer construir um
+- **10:42.84** conteúdo que atrai a galera só que você
+- **10:44.56** fica técnico demais e no que você fica
+- **10:46.96** técnico demais e não expõe as suas
+- **10:48.80** opiniões Você joga contra a própria
+- **10:51.64** lógica do algoritmo das redes sociais
+- **10:54.64** que é um algoritmo baseado em
+- **10:56.84** comunicação que gera Inter a porque é
+- **11:00.12** uma rede social o que eles querem é que
+- **11:02.16** as pessoas Conversem que elas interajam
+- **11:04.60** porque se elas interagem elas passam
+- **11:06.68** mais tempo ali o cérebro dispara mais
+- **11:09.04** dopamina e elas ficam mais presas dentro
+- **11:11.36** da rede social Então você tem que
+- **11:13.52** aprender a trabalhar conforme as regras
+- **11:15.96** que a própria rede social nos impõe em
+- **11:19.08** sua
+- **11:20.76** principiologia principiologico a rede
+- **11:23.48** social ela tem qual função a função de
+- **11:25.76** gerar concordância discordância
+- **11:27.52** entretenimento e pertencimento
+- **11:30.40** Então você deve sempre transformar os
+- **11:32.36** seus comentários num chat da Wall você
+- **11:34.84** precisa que as pessoas fiquem
+- **11:36.20** concordando ou discordando do que você
+- **11:38.64** diz porque isso gera um volume de
+- **11:40.52** interações que mostra pro algoritmo a
+- **11:42.76** relevância do seu
+- **11:44.40** conteúdo [ __ ] aula hein [ __ ] aula
+- **11:49.76** hein isso não tem nos cursinhos de
+- **11:52.20** conteúdo por aí isso não tem nas
+- **11:53.76** mentorias de criação de conteúdo por aí
+- **11:56.04** porque eles não levam em consideração o
+- **11:58.12** princípio olgo de como funcionam as
+- **12:00.96** redes sociais redes sociais interação
+- **12:04.88** humana por isso é que o conteúdo de
+- **12:07.28** crença funciona o conteúdo de crença por
+- **12:09.68** que que eu digo sempre que o conteúdo de
+- **12:11.16** atração que é o conteúdo que deve gerar
+- **12:13.32** audiência ele tem que ser um conteúdo de
+- **12:16.12** crença é porque a crença faz com que as
+- **12:19.36** pessoas interajam a gente gosta de ser
+- **12:22.16** ouvido a gente gosta de expor as nossas
+- **12:25.00** opiniões para o
+- **12:27.36** mundo então noo que eu vejo isso aqui e
+- **12:30.32** eu concordo eu vou lá escrever é É isso
+- **12:33.16** mesmo concordo faz sentido Se Eu
+- **12:35.80** discordo eu vou ficar sacaneando Não
+- **12:38.12** façam isso carne leva gordura pro
+- **12:40.08** coração e logo depois toma água com sal
+- **12:41.80** mexe na pressão CrossFit é meu pai é o
+- **12:45.56** meu inimigo CrossFit leva para você no
+- **12:47.72** caminho LGBT água com sal hidrata ó ó um
+- **12:52.44** concordando água com sal hidrata um
+- **12:55.12** segundo discordando CrossFit leva pro
+- **12:57.08** caminho aí o nutricionista inimigo da
+- **13:00.12** ciência percebe aí ó CrossFit quem
+- **13:03.80** confia no Careca boa pessoa não
+- **13:06.88** é meu pai me deu conselhos menores
+- **13:13.24** melhores tá vendo tá vendo tá vendo ess
+- **13:16.52** tem um monte de gente sacaneando tem um
+- **13:17.88** monte de Hater aqui mas mas isso pouco
+- **13:20.12** importa Porque no final do dia Óbvio a
+- **13:23.36** comunicação dele é uma comunicação de
+- **13:25.04** massa Então vai ter esse monte de
+- **13:26.60** Emerson xe aqui seguindo ele né esse
+- **13:30.04** monte de gente desqualificada aqui mas
+- **13:32.32** no final do dia o que ele tá trazendo é
+- **13:34.84** uma mensagem pro algoritmo de relevância
+- **13:37.48** E aí o algoritmo da rede social vai
+- **13:40.32** virar pro Instagram dele e vai dizer vou
+- **13:42.72** crescer sua audiência vou entregar ALC
+- **13:45.84** para você tem até inclusive aqui ó uma
+- **13:49.44** mensagem que o próprio Brandini me
+- **13:51.88** mandou dá uma olhada nisso aqui dá uma
+- **13:55.40** olhada nisso
+- **13:56.92** aqui uma mensagem que o PR Brand me
+- **14:00.48** mandou para eu analisar dá uma olhada
+- **14:03.32** nisso
+- **14:05.32** aqui olha que
+- **14:12.44** interessante 21 milhões de visualizações
+- **14:15.36** nos últimos 30 dias gente isso não é por
+- **14:18.28** acaso isso não é por acaso o algoritmo
+- **14:21.28** compreende o conteúdo
+- **14:23.48** dele como relevante ah mas tem um monte
+- **14:26.60** de gente fazendo rate e daí essas são as
+- **14:29.12** pessoas que compram E como eu sei que o
+- **14:31.56** Hater não é quem vai comprar então eu
+- **14:33.60** simplesmente não me importo com ele eu
+- **14:35.92** me importo com isso aqui porque na
+- **14:39.04** Creators Economy ou na attention Economy
+- **14:42.28** que é uma economia cuja atenção é o
+- **14:44.32** ativo mais valioso eu preciso aplicar a
+- **14:46.80** lei seis das 48 leis do poder e chamar a
+- **14:49.64** atenção a Qualquer Custo porque de nada
+- **14:51.60** adianta eu ser muito bom de nada adianta
+- **14:53.88** eu ser um profissional muito bom você
+- **14:55.64** talvez esteja nessa Live agora e você
+- **14:57.60** seja um nutricionista form que discorde
+- **15:00.16** de tudo que o Brandini fala tudo tem
+- **15:03.52** algum nutricionista aqui que discorda de
+- **15:05.52** tudo que o Brandini fala talvez tenha só
+- **15:07.72** que deixa eu te contar uma coisa
+- **15:09.00** nutricionista Você só não é mais visto
+- **15:11.72** pelas pessoas Você só não tem mais
+- **15:14.20** resultado Você só não vende mais porque
+- **15:16.28** você tem Medinho de
+- **15:18.12** Hater E aí alguém que tá comunicando na
+- **15:21.52** internet aquilo que você chama de
+- **15:23.16** desinformação e
+- **15:25.16** pseudociência tá faturando muito mais tá
+- **15:27.48** crescendo muito mais tá sendo muito mais
+- **15:29.28** visto e na economia da Atenção atenção é
+- **15:32.36** igual a poder atenção é igual a dinheiro
+- **15:34.68** se você não chama atenção de nada
+- **15:36.64** importa você ser muito bom de nada
+- **15:38.96** importa você pode ser um profissional
+- **15:40.68** incrível Você pode ter uma empresa
+- **15:42.48** incrível Você pode ter um produto
+- **15:44.24** incrível Você pode ter uma marca
+- **15:46.20** incrível Se você não for capaz de gerar
+- **15:48.96** isso aqui olha isso cara 21 milhões de
+- **15:52.80** visualizações 0% de
+- **15:56.44** anúncios significa que ele não botou um
+- **15:59.24** em tráfego pago e o conteúdo dele
+- **16:02.20** entrega 74% para não seguidores isso
+- **16:06.12** aqui o Instagram só faz com conteúdo de
+- **16:08.24** crença nenhum outro tipo de conteúdo tem
+- **16:11.16** o poder de furar a bolha tão fortemente
+- **16:13.32** quanto o conteúdo de crença Olhe para o
+- **16:15.72** Instagram de muitos grandes players no
+- **16:17.88** digital e você vai ver que eles não têm
+- **16:19.84** essas métricas
+- **16:21.48** aqui
+- **16:23.28** 4.8 milhões de contas
+- **16:26.52** alcançadas Olha que ele mandou aqui
+- **16:30.84** 27.000 seguidores nos últimos 30 dias
+- **16:34.28** inimigo comum rito ritual ideal grito de
+- **16:37.96** guerra tudo alinhado ou seja por ele
+- **16:41.00** aplicar elementos da criação de
+- **16:44.24** movimento na comunicação dele ele cresce
+- **16:47.68** a audiência que nem um
+- **16:51.52** [ __ ] 162.000 visualizações
+- **16:55.08** seguidores com 28 21 milhões de
+- **17:01.96** ele poderia ter muito mais seguidores e
+- **17:03.68** eu vou explicar que o Brandini tá
+- **17:05.16** perdendo muito dinheiro porque ele tá
+- **17:06.52** perdendo muitos seguidores eu vou
+- **17:07.96** explicar alguns erros que ele tá
+- **17:09.56** cometendo no final dessa Live mas agora
+- **17:11.88** a gente tá analisando Por que dá
+- **17:14.24** certo então esses vídeos de 1 milhão de
+- **17:17.04** visualizações como esse aqui que o meu
+- **17:19.44** time me
+- **17:21.88** mandou não é de 1 milhão de views
+- **17:25.72** conselhos que o teu pai não te deu
+- **17:29.96** Por que que ele funciona ó outro não te
+- **17:33.48** deu sal ua mesmo
+- **17:45.84** conteúdo ou seja o que que tá
+- **17:47.84** acontecendo aqui mano que que tá
+- **17:49.76** acontecendo aqui crença crença crença
+- **17:52.36** crença crença crença a crença faz as
+- **17:55.12** pessoas terem a necessidade de se
+- **17:56.80** manifestar quando elas têm a necessidade
+- **17:58.88** de manifestar elas interagem quando elas
+- **18:01.76** interagem o algoritmo sente que aquilo
+- **18:03.88** ali é relevante e te entrega para mais
+- **18:05.36** pessoas mais pessoas mais pessoas mais
+- **18:06.84** pessoas porque o algoritmo da rede
+- **18:08.32** social funciona assim ele só entrega
+- **18:12.20** aquilo que dá interação aquilo que as
+- **18:14.08** pessoas não interagem ele não entrega
+- **18:16.04** por isso tem um alcance baixo e você
+- **18:18.00** fica Totalmente Dependente de tráfego
+- **18:19.80** pago É por isso que esse cara o Brandini
+- **18:22.28** ele tem aqui ó 21 milhões de views sem
+- **18:26.08** tráfego pago porque ele gera um conteúdo
+- **18:28.92** de crença que divide opiniões E sem
+- **18:31.44** contar que ele atrai o público mais
+- **18:33.32** qualificado possível porque quando a sua
+- **18:35.68** linha de conteúdo de atração que é o
+- **18:37.92** conteúdo focado em construir audiência é
+- **18:41.04** uma linha de
+- **18:42.52** conteúdo de crença você repele o cliente
+- **18:46.40** errado e atrai o cliente certo repele o
+- **18:48.84** cliente errado e atrai o cliente certo
+- **18:51.00** por quê Porque a pessoa que se conecta
+- **18:53.20** com as suas opiniões costuma ser muito
+- **18:55.60** mais qualificada para comprar o seu
+- **18:57.12** produto porque ela é compatível
+- **18:58.76** ideologicamente com você é como se fosse
+- **19:00.88** um imã quanto mais eu tenho uma uma
+- **19:04.52** compatibilidade de princípios e valores
+- **19:06.80** é como se fosse numa empresa eu tenho o
+- **19:08.48** famoso Fit cultural que que tem numa
+- **19:10.56** empresa Fit cultural sempre que eu vou
+- **19:12.92** contratar um colaborador para as minhas
+- **19:14.24** empresas aqui a gente nunca foca
+- **19:16.64** primeiro na técnica do cara em ver se
+- **19:19.36** ele é bom Tecnicamente que que a gente
+- **19:21.32** faz normalmente avaliar o Fit cultural
+- **19:23.56** do cara será que ele tem uma
+- **19:24.88** compatibilidade de princípios e valores
+- **19:27.08** você tem que fazer a mesma coisa comal
+- **19:28.52** din audiência se você faz isso com
+- **19:30.68** colaborador Por que que você não faz
+- **19:32.08** isso com a tua audiência do Instagram
+- **19:33.76** tem que ter uma cultura igual existe uma
+- **19:35.64** cultura Empresarial não tem Fit cultural
+- **19:38.00** tá demitido o cara pode ser bom pode ser
+- **19:39.92** rico pode ser o que for tá demitido Ou
+- **19:42.16** seja eu tenho que poder demitir a minha
+- **19:44.20** audiência por falta de feit cultural que
+- **19:47.24** é a compatibilidade de valores então se
+- **19:50.12** eu crio conteúdo de crença eu também
+- **19:52.00** tenho a capacidade de atrair uma
+- **19:54.28** audiência com valores mais compatíveis
+- **19:56.32** que naturalmente vai ser uma audiência
+- **19:58.36** que vai vai me admirar mais que vai
+- **20:00.12** confiar mais que vai me escutar mais e
+- **20:02.56** que vai ver mais valor na marca pessoal
+- **20:04.40** que eu tenho no produto que eu tenho
+- **20:05.68** para entregar que
+- **20:07.08** aula que aula senhoras e senhores que
+- **20:10.48** aula vocês estão prestando atenção nisso
+- **20:11.76** vocês estão anotando
+- **20:13.68** né nossa
+- **20:16.60** senhora vamos lá meio milhão de views
+- **20:20.72** almoço é água com sal meu Deus do céu
+- **20:28.84** Essa é a quantidade que eu gosto de
+- **20:30.04** botar na minha água com
+- **20:37.68** sal curioso como o gosto fica bom quando
+- **20:40.92** seu corpo precisa do
+- **20:44.12** nutriente também fho acho que eu vou
+- **20:46.76** perder 1 l de suor no Ah
+- **20:56.16** tá ó
+- **21:02.84** aí a galera Ó
+- **21:07.00** pá brigando nos comentários brigando nos
+- **21:09.88** comentários pode ou não pode ou não água
+- **21:12.32** com sal [ __ ] se pode ou não pode sim
+- **21:14.56** dar
+- **21:16.00** dinheiro se o que ele tá falando é
+- **21:18.20** verdade ou não a ciência os
+- **21:19.80** nutricionistas e as pessoas que estudam
+- **21:21.40** isso que resolvam
+- **21:23.00** entende a comunidade científica que
+- **21:25.40** briga entre si eu não tô aqui para
+- **21:28.12** avaliar se o que ele tá dizendo é certo
+- **21:30.08** ou errado de forma alguma de forma
+- **21:33.36** alguma eu tô aqui para avaliar algo
+- **21:35.56** simples Tom
+- **21:40.80** intera Essa é a quantidade que eu gosto
+- **21:42.80** de
+- **21:43.96** botar ritual é um conteúdo mostrando
+- **21:47.96** claramente ritual beber água com sal é
+- **21:51.60** um ritual do movimento selva ele mostra
+- **21:54.64** isso claramente em vários conteúdos
+- **21:57.00** porque faz parte do processo
+- **21:59.20** de criação de um movimento você criar
+- **22:01.36** elementos repetitivos que sempre se
+- **22:03.76** repetem Óbvio porque eles são
+- **22:05.16** repetitivos Afinal sempre se repetem
+- **22:07.36** então preciso criar elementos que eu
+- **22:09.16** mostro sempre as mesmas crenças os
+- **22:12.28** mesmos rituais as mesmas frases porque é
+- **22:14.96** com isso que eu crio memória muitos de
+- **22:17.56** vocês T medo da repetição e vocês só não
+- **22:20.32** crescem a audiência de vocês vocês só
+- **22:22.16** não vendem mais justamente pelo medo da
+- **22:25.16** repetição que vocês
+- **22:27.52** t justamente pelo medo da repetição que
+- **22:30.12** vocês
+- **22:32.08** têm porque sem repetição eu não crio
+- **22:34.80** marca sem marca eu não crio
+- **22:38.04** poder eu não crio lembrança não crio
+- **22:42.20** retenção se eu não consigo fazer as
+- **22:44.60** pessoas lembrarem de mim eu não consigo
+- **22:47.44** vender são três passos eu primeiro
+- **22:49.88** preciso ser
+- **22:52.32** visto check preciso ser visto como é que
+- **22:55.72** eu sou visto crença crença crença crença
+- **22:59.04** opinião nada vai te fazer ser visto mais
+- **23:02.00** rápido do que as suas opiniões
+- **23:07.04** dividindo
+- **23:08.96** dividindo né
+- **23:12.84** Eh opiniões nos comentários fazendo as
+- **23:15.84** pessoas brigarem transformando meus
+- **23:17.72** comentários num chat da Wall porque
+- **23:20.04** lembra o algoritmo não
+- **23:22.64** compreende interação negativa ou
+- **23:24.92** interação positiva eu vou explicar no
+- **23:27.64** final por que ele não tem 1 milhão de
+- **23:29.48** seguidores e vários erros que ele tá
+- **23:31.00** cometendo
+- **23:32.24** Tá mas eu vou mas eu vou explicar no
+- **23:35.04** final agora vamos continuar análise aí
+- **23:36.92** eu dou a aula no final da análise e aí
+- **23:38.96** brandine ele tá aí ó sim tomo água com
+- **23:41.28** sal todo dia no primeiro Story do dia
+- **23:44.08** ritual Para quê Para ser lembrado porque
+- **23:46.96** primeiro eu preciso ser visto Depois eu
+- **23:48.96** preciso ser
+- **23:50.60** lembrado percebe se eu não for lembrado
+- **23:53.80** de nada adianta eu ser visto também e
+- **23:55.60** essa é a função dos rituais
+- **23:59.52** mel é o ketchup da natureza eu vi esse
+- **24:01.80** vídeo esse furou a bolha
+- **24:04.91** [Música]
+- **24:26.24** muito ó mes uma
+- **24:29.36** coisa você descobriu que mel é o ketchup
+- **24:32.60** da natureza de onde ele te tirou isso da
+- **24:34.44** cabeça dele mas ótimo é o que ele
+- **24:36.36** acredita é o que ele acredita é uma
+- **24:39.04** crença então ele vai lá e bate essa
+- **24:40.88** crença mel é o ketchup da natureza e aí
+- **24:43.52** ó vem gente aqui ó eu amo Mel com
+- **24:47.20** carne
+- **24:49.16** julguem repelente de mulher aí tem gente
+- **24:56.40** sacaneando entendeu
+- **25:00.00** falam do mel do mano mas se acaba no
+- **25:02.12** docinho do barbecue ó de novo treta
+- **25:05.72** Treta treta Treta treta Treta treta
+- **25:08.04** galera nos comentários pá pá pá pá pá
+- **25:11.04** interagindo interagindo interagindo
+- **25:14.08** interagindo e o algoritmo assim ó é isso
+- **25:16.80** interajam continuem interagindo estão
+- **25:19.28** interagindo vou mostrar isso aqui para
+- **25:20.64** mais pessoas vou mostrar isso aqui para
+- **25:22.24** mais pessoas vou botar a audiência dele
+- **25:24.20** cresce cara a audiência dele
+- **25:26.40** cresce aí aí que
+- **25:29.48** cresce entendeu E quem não sabe jogar o
+- **25:32.40** jogo não cresce aí você fala Poxa Davi
+- **25:34.52** Mas eu sou um profissional tão bom Poxa
+- **25:37.24** Davi Mas eu sou um empresário tão bom
+- **25:40.16** Poxa Davi mas o meu produto é tão bom
+- **25:42.84** bicho Se você não for visto de nada
+- **25:45.44** adianta você ser bom você tem que
+- **25:47.32** entender uma uma parada aqui é de
+- **25:50.16** maturidade você até tirar o Brandini
+- **25:52.20** daqui rapidex para conversar isso com
+- **25:53.76** vocês cara Vocês precisam ser um pouco
+- **25:55.92** mais adultos
+- **25:58.72** um pouco mais adultos e às vezes parecem
+- **26:00.04** mais crianças cara o jogo ele funciona
+- **26:03.16** conforme essas regras o mundo funciona
+- **26:06.52** conforme essas
+- **26:09.00** regras as pessoas elas funcionam
+- **26:12.56** conforme essas regras é é é a síntese
+- **26:16.08** primordial de como o ser humano funciona
+- **26:19.72** o algoritmo da rede social não é um robô
+- **26:22.12** que faz o que ele quiser ele só
+- **26:24.00** corresponde às predisposições naturais
+- **26:26.52** do ser humano
+- **26:28.56** então por exemplo se você senta numa
+- **26:30.12** mesa de poker Ok você vai jogar conforme
+- **26:34.12** as regras do Poker sim ou não e para
+- **26:36.60** você ganhar concorda comigo que você vai
+- **26:39.16** precisar jogar dentro das regras do
+- **26:41.12** póker e aprender como o jogo do póker
+- **26:43.28** funciona para conseguir ganhar no
+- **26:49.04** poker o ser humano ele funciona de um
+- **26:53.24** jeito são milhões de anos de
+- **26:56.60** evolução são de anos de
+- **27:00.96** desenvolvimento desde a construção
+- **27:03.16** primordial da civilização o ser humano
+- **27:05.36** ele funciona de um jeito o algoritmo das
+- **27:08.44** redes sociais ele só replica a maneira
+- **27:10.40** que o ser humano funciona e aí você vai
+- **27:13.00** lá e você quer ir contra o jeito que o
+- **27:14.64** ser humano
+- **27:16.96** funciona esquece o algoritmo das redes
+- **27:19.48** sociais percebe porque o algoritmo das
+- **27:21.04** redes sociais ele só reproduz aquilo que
+- **27:23.60** o ser humano faz naturalmente ele só
+- **27:26.44** reproduz o comportamento do ser humano
+- **27:29.00** o ser humano só deu atenção para aquilo
+- **27:31.76** que dividiu opiniões até
+- **27:35.16** hoje o mais conhecido sempre venceu o
+- **27:38.12** melhor até
+- **27:40.64** hoje as pessoas dão atenção para aquilo
+- **27:43.40** que se repete até hoje as pessoas querem
+- **27:46.00** se sentir pertencentes a tribos até hoje
+- **27:49.04** qual é a [ __ ] da finalidade de você
+- **27:52.32** jogar contra as regras do jogo é igual a
+- **27:55.80** [ __ ] da criança que fica [ __ ] porque tá
+- **27:57.60** chovendo
+- **27:59.24** tá chovendo hoje aqui em Floripa você
+- **28:00.96** ficou puto porque tá chovendo Cris não
+- **28:04.04** até porque se você ficar séri um idiota
+- **28:05.80** porque é uma [ __ ] que você não tem o
+- **28:06.92** menor controle você vai olhar pro céu
+- **28:09.92** [ __ ] tá chovendo tô puto irmão que que
+- **28:13.08** você pode fazer em relação a chuva nada
+- **28:15.64** é nada que você possa fazer está
+- **28:16.92** chovendo é um fato o fato é o ser humano
+- **28:19.16** ele funciona desse jeito então se eu
+- **28:21.76** quero ganhar esse jogo eu preciso
+- **28:23.44** compreender como funciona o
+- **28:25.48** joguinho e aprender a jogar o joguinho
+- **28:29.24** conforme os botões que eu preciso
+- **28:31.44** apertar no joguinho é como se fosse um
+- **28:33.04** videogame a rede social é igual a rede
+- **28:35.04** social funciona como um grande videogame
+- **28:37.32** eu preciso entender a mecânica do jogo
+- **28:40.84** aprender a mecânica do jogo e
+- **28:43.72** jogar
+- **28:45.36** entendeu E aí a gente não tá numa
+- **28:47.56** discussão moral do que que está certo ou
+- **28:49.52** que está errado a gente tá na discussão
+- **28:51.60** do que funciona ou não funciona se isso
+- **28:53.72** que ele tá dizendo é certo ou isso é
+- **28:55.52** errado é papo para nutricionista é papo
+- **28:57.64** para médico é pap para cientista
+- **28:59.08** alimentar não é pap marqueteiro eu estou
+- **29:01.64** falando aqui de marketing entendeu eu
+- **29:04.72** falando aqui de marketing ideológico eu
+- **29:06.24** tô falando aqui de construção de
+- **29:07.60** movimentos isso aqui é um case de
+- **29:09.84** construção de movimento é um case de
+- **29:12.00** geração de audiência é um case de
+- **29:14.76** monetização de audiência se tá certo se
+- **29:17.56** tá errado cara bicho [ __ ] entendeu
+- **29:20.56** [ __ ] se funciona para ele que ótimo
+- **29:22.76** ele que seja saudável seja feliz se
+- **29:24.88** alguém da comunidade científica olhar e
+- **29:26.72** falar isso a é uma merda ok faça estudos
+- **29:29.56** mostre e crie o seu conteúdo né a pessoa
+- **29:32.88** que discorda do Brandini tem toda tem
+- **29:36.48** toda e todo o direito de criar o
+- **29:39.08** conteúdo dela do jeito dela e falar o
+- **29:41.32** que ela acha né cria ISO seu conteúdo
+- **29:43.52** dizendo que comer carne mata comer ovo
+- **29:46.00** mata comer gordura mata e sal faz mal e
+- **29:49.92** sol faz mal crie o seu conteúdo cara
+- **29:52.44** crie o seu conteúdo entendeu
+- **29:58.64** Beleza então entendam isso crença
+- **30:01.44** opinião opinião gera audiência escreve
+- **30:04.84** aí opinião gera audiência opinião gera
+- **30:07.56** audiência que gera audiência é opinião
+- **30:10.12** beleza vamos continuar a nossa análise
+- **30:13.68** sistema mídia como inimigo ó o inimigo
+- **30:16.64** emcomum Mia manipula você você vai
+- **30:19.12** querer um docinho desse aqui esse
+- **30:20.88** docinho aqui seu corpo não tá querendo o
+- **30:23.00** açúcar daqui ele tá querendo a gordura
+- **30:25.32** vegetal daqui ó tá vendo que tem bolo
+- **30:27.04** tem esses cremes tem isso aqui em cima
+- **30:28.84** Que que é isso aqui gordura vegetal
+- **30:30.96** gordura hidrogenada que aí seu corpo
+- **30:33.08** quando bota na língua acha que tá tudo
+- **30:35.32** feito e que já vai produzir hormônio
+- **30:37.28** dentro do seu corpo só que a verdadeira
+- **30:38.96** solução para você não comer docinho é
+- **30:41.28** você comer gordura ó pode ser gordura de
+- **30:44.00** carne gordura de ovo de manteiga de
+- **30:45.72** leite de queijo de bacon do que você
+- **30:47.84** quiser mas se você não comer gordura
+- **30:50.16** pode anotar vai vir o gostinho na boca
+- **30:52.44** do docinho e você vai lá ah vida é
+- **30:54.32** equilíbrio eu vou querer porque sabe
+- **30:55.84** como é né eu corri hoje eu vou fazer
+- **30:57.60** isso que que vida é essa que eu vou
+- **30:59.32** viver se não vou comer meu docinho aqui
+- **31:00.76** com meu café de tarde é assim que a vida
+- **31:03.60** ol inimigo incomum então vocês viram
+- **31:05.68** Estamos vendo vários Pilares aqui né da
+- **31:08.20** criação de movimento repetidos a gente
+- **31:10.36** viu ritual da água com sal a gente viu
+- **31:13.56** crença mel é o ketchup da natureza a
+- **31:16.56** gente viu crença conselhos que o seu pai
+- **31:18.68** não te deu pegue sol óleo de coco não
+- **31:20.80** sei o quê crença crença crença crença
+- **31:22.64** crença crença e vamos lá criar conteúdo
+- **31:25.40** de crença não tem nada a ver com ser
+- **31:27.04** agressivo não tem nada a ver com ser
+- **31:29.28** polêmico tem a ver com expor claramente
+- **31:31.32** o que você acredita é que o Brandini tem
+- **31:33.48** um jeito engraçado de falar ele tem esse
+- **31:35.56** jeito né ele tem esse jeito né dele ele
+- **31:38.60** tá sendo autêntico Dá para ver que ele
+- **31:39.92** fala desse jeito mesmo só que se você é
+- **31:41.80** uma pessoa mais clauda mais sério Ok deu
+- **31:43.92** opiniões claramente de forma clauda e
+- **31:46.04** séria olha os comentários de novo quem
+- **31:49.56** vendeu pra gente que gordura animal faz
+- **31:51.28** mal e tem colesterol muito alto foi a
+- **31:52.76** indústria do óleo para lucrar com óleos
+- **31:54.48** vegetais não tem bacon na selva não
+- **31:57.00** coloca emb base aí estudo científico e
+- **31:59.44** essa voz afeminada sensacional muito
+- **32:01.72** verdade olha ali concordância
+- **32:03.72** discordância concordância discordância
+- **32:05.48** concordância discordância Essa é a
+- **32:08.12** mecânica do conteúdo de atração Essa é a
+- **32:11.48** mecânica do conteúdo de atração que que
+- **32:14.08** falta pro Brandini realmente ficar muito
+- **32:16.76** rico e que que falta pro Brandini
+- **32:18.40** realmente chegar em muito mais gente
+- **32:20.48** falta duas coisas aqui a primeira
+- **32:23.48** conteúdo de consciência ele é muito bom
+- **32:26.00** em conteúdo de atração mas muito
+- **32:28.20** conteúdo de consciência então ele não
+- **32:30.56** traz muita explicação falta artigo
+- **32:33.24** científico falta embasamento técnico né
+- **32:37.28** teve uma uma aluna Nossa que fez uma
+- **32:39.68** live com ele a Duda se eu não me engano
+- **32:42.44** ela tá até aqui em alguma Live
+- **32:46.36** dele aqu ele posta conteúdo para [ __ ]
+- **32:49.48** também né eu não vou
+- **32:51.68** achar será que é is
+- **32:54.12** aqui é Duda
+- **32:56.84** Lacerda d de aluna Nossa é nutricionista
+- **33:00.28** e é desse movimento do animal based
+- **33:02.76** também da da da começão de carne né
+- **33:06.40** fizeram uma live juntos a Duda tem um
+- **33:09.32** conteúdo parecido com o do Brandini mas
+- **33:11.68** ela traz muito mais o embasamento
+- **33:13.52** científico e nutricional por trás o que
+- **33:17.36** o Brandini precisa começar a trazer
+- **33:19.96** também se ele quiser ganhar mais
+- **33:22.04** audiência porque isso aqui é bom e ao
+- **33:24.36** mesmo tempo
+- **33:25.84** ruim ou seja ele tem tem 28 21 milhões
+- **33:30.44** de visualizações só que se a gente olha
+- **33:32.56** a quantidade de pessoas que foram
+- **33:34.52** convertidas em seguidores só
+- **33:37.12** 162.000 então ele tá muito bom em chamar
+- **33:39.76** atenção mas muito ruim em em converter
+- **33:42.68** essas pessoas em fiés porque o que que
+- **33:45.00** falta aqui falta segunda fase da
+- **33:47.60** doutrinação que é a consciência a
+- **33:50.48** doutrinação de uma audiência se dá por
+- **33:52.76** três fases atração crença crença crença
+- **33:56.28** crença opinião opinião opinião para
+- **33:58.32** dividir opiniões e fazer com que o
+- **34:00.40** algoritmo me entregue para mais gente
+- **34:02.96** assim eu furo a bolha e faço as pessoas
+- **34:05.12** me conhecerem concordando ou discordando
+- **34:07.40** de mim só que existe uma segunda linha
+- **34:09.52** que é a linha de consciência onde eu
+- **34:11.84** preciso trazer consciência de problema
+- **34:15.12** ou consciência de solução para que as
+- **34:17.48** pessoas percebam logicamente o valor que
+- **34:19.52** eu tenho para entregar e esse é o tipo
+- **34:22.24** de conteúdo que falta aqui no conteúdo
+- **34:24.44** do Brandini Ele tem muito conteúdo de
+- **34:26.72** crença né muito conteúdo de crença muito
+- **34:30.48** conteúdo de crença ó conteúdo de
+- **34:34.96** crença eu vou te mostrar agora Como
+- **34:38.64** que
+- **34:40.44** atração tá comendo frango
+- **34:44.00** arroz cada tatuagem que você faz tem um
+- **34:46.64** símbolo
+- **34:48.32** seção a natureza não foi desenhada para
+- **34:51.56** você olha o sistema
+- **34:55.00** agora atração
+- **35:00.45** [Música]
+- **35:04.76** atração atração por faz CrossFit e não
+- **35:07.92** musculação porque CrossFit é
+- **35:10.16** dinâmico você tiver com D como
+- **35:14.48** funciona vou te mostrar como é que toma
+- **35:16.56** sol diário todos os dias é diário todo
+- **35:18.88** dia então ó pega o sol entre 10 é meio
+- **35:22.48** atração v v vá seja
+- **35:25.72** sincero criando receita
+- **35:30.20** a entendeu então ele tem pouco conteúdo
+- **35:33.28** de consciência muito pouco conteúdo de
+- **35:35.48** consciência muito pouco Educacional de
+- **35:37.96** problema Educacional de solução
+- **35:39.80** explicação lógica entendeu então precisa
+- **35:43.36** fazer consciência por quê Porque Sem
+- **35:46.08** consciência Eu Gero muita View pouco
+- **35:49.72** seguidor e pouca venda porque eu não
+- **35:53.24** consigo convencer a minha Tribo do meu
+- **35:55.48** ponto eu acabo atraindo muita atenção
+- **35:57.12** para mim mas tenho dificuldade de
+- **35:59.96** converter então falta aqui mano conteúdo
+- **36:03.48** de consciência conteúdo um pouquinho
+- **36:05.84** mais denso que ele é um tipo de conteúdo
+- **36:07.60** que não vai ser orientado ao indicador
+- **36:09.40** de visualização eu não quero ter muita
+- **36:11.80** visualização no conteúdo de consciência
+- **36:13.84** o que eu quero é pegar as pessoas que
+- **36:15.32** vieram da Atração e mostrar para elas
+- **36:17.80** por provas lógicas provas sociais
+- **36:20.20** consciência de problema consciência de
+- **36:22.00** solução a solução que eu tenho para
+- **36:24.12** entregar o quanto eu sou autoridade para
+- **36:26.40** falar do que eu tô falando o quanto o
+- **36:27.96** que eu tô falando Tem embasamento o
+- **36:29.68** quanto isso realmente funciona pra sua
+- **36:31.36** vida e o quanto vale a pena investir
+- **36:33.52** Nisso porque aí você vende mais beleza
+- **36:37.80** então isso que você faz nas lives de
+- **36:40.36** conteúdo de consciência é importante ser
+- **36:42.48** trazido pro feed conteúdos um pouco mais
+- **36:45.76** densos que tem uma uma uma possibilidade
+- **36:48.20** menor de furarem a bolha Mas você já
+- **36:50.12** fura a bolha demais por que que desses
+- **36:52.36** 21 milhões de visualizações que você
+- **36:54.32** gerou você não gerou milhão 1 milhão de
+- **36:57.00** seguidores 500.000 seguidores porque
+- **36:59.36** muita gente que viu e
+- **37:02.68** interagiu gostou o
+- **37:05.16** suficiente né
+- **37:08.92** para
+- **37:11.64** engajar teve o suficiente de estímulo
+- **37:14.72** dopaminérgico para
+- **37:16.48** interagir mas não teve autoridade o
+- **37:20.00** suficiente para
+- **37:21.96** seguir nem teve consciência o suficiente
+- **37:25.24** para se interessar porque chamar atenção
+- **37:28.28** e gerar o interesse São fases
+- **37:30.60** diferentes atração consciência e
+- **37:33.28** aquecimento vem do mesmo princípio do
+- **37:35.84** Aida é como se fosse o aid né
+- **37:39.80** atração conscia aquecimento eu Ch de aca
+- **37:43.08** Mas seria mesma coisa de aid que eu acho
+- **37:44.76** o nome aid merda eu prefo consciência do
+- **37:47.12** que interesse Bele mas a ideia é atração
+- **37:50.72** chama atenção consciência gera o
+- **37:53.56** interesse aquecimento gera o desejo e
+- **37:56.04** quebra objeção
+- **37:58.08** Essa é a
+- **37:59.04** função conteúdo de atração gera
+- **38:01.36** audiência conteúdo de consciência
+- **38:03.24** desenvolve interesse pelo
+- **38:06.68** assunto aquecimento desejo e quebra de
+- **38:09.96** objeção para que na hora que ele faça um
+- **38:12.00** CTA de venda a conversão tenda a ser
+- **38:14.60** maior
+- **38:17.60** beleza que aula hein
+- **38:33.64** essa página não tá legal também cara
+- **38:36.56** porque ela não tá comunicando claramente
+- **38:38.68** o seu movimento ela não tá esteticamente
+- **38:42.24** bonita tá meio bugada aqui em algumas
+- **38:44.68** coisas pelo menos na versão
+- **38:47.96** mobile não corresponde a sua
+- **38:51.24** estética
+- **38:52.80** entendeu Então o negócio é dieta da
+- **38:55.60** selva Aí você faz uma página azul e
+- **38:57.60** preta [ __ ] não é legal entendeu não é
+- **39:00.48** legal não é legal não é legal é É
+- **39:04.32** interessante trazer mais esse Brand em
+- **39:06.36** Selva trazer mais o branding natureza
+- **39:08.64** trazer mais essa essa essa atmosfera
+- **39:12.92** visual que comunica com o discurso que
+- **39:15.12** você tá tendo entendeu tá um pouco fraco
+- **39:18.12** assim e você vai ter a maior revelação
+- **39:20.96** da sua vida tá isso não significa nada
+- **39:24.52** você vai descobrir o por você nunca
+- **39:26.56** conseguiu emagrecer ou ganhar massa isso
+- **39:28.76** é pro conteúdo de
+- **39:30.12** consciência o conteúdo de consciência
+- **39:33.20** tem a função de explicar o porquê das
+- **39:35.12** coisas atenção nisso aqui eu acho que
+- **39:38.28** essa talvez seja a maior aula sobre
+- **39:39.92** conteúdo de consciência que você vai
+- **39:41.52** ouvir o conteúdo de consciência não tem
+- **39:44.96** a função de explicar o que nem como como
+- **39:48.44** você vende no produto o que tá na
+- **39:50.92** promessa o conteúdo de consciência tem a
+- **39:53.60** função de trazer o porquê o que é o
+- **39:56.12** porquê o porqu que por trás das coisas
+- **39:58.68** então por que que você nunca conseguiu
+- **40:00.16** emagrecer Por que que comer gordura é
+- **40:02.20** melhor do que comer açúcar por que que
+- **40:04.28** água com sal faz bem por que tomar sol
+- **40:06.76** Quais são os benefícios do Sol o que o
+- **40:08.84** sol faz com o seu
+- **40:12.84** corpo percebe por que o sistema não quer
+- **40:16.44** que você saiba disso por que fazer
+- **40:18.36** atividade física todo dia Por que Por
+- **40:20.12** que Por que Por que Por qu por por por
+- **40:22.52** por por o conteúdo de consciência
+- **40:25.20** Responde às perguntas que a audiência
+- **40:27.36** ainda não se fez antes que a audiência
+- **40:29.72** se faça que aula Cris o conteúdo de
+- **40:33.64** consciência responde à perguntas que a
+- **40:37.28** audiência iria se fazer antes que a
+- **40:40.44** própria audiência se faça então ele ia
+- **40:43.12** dizer tem que tomar sol todo dia tem que
+- **40:45.36** beber água com sal tem que comer carne
+- **40:47.24** tem que enfiar TR no cu tem que fazer o
+- **40:49.00** que você quiser [ __ ] Ok massa legal
+- **40:52.00** para caramba mas e aí por antes que a
+- **40:54.40** pessoa se pergunte o porque ela já cai
+- **40:55.96** num conteúdo de consciência eu que
+- **40:57.60** explica o por para ela diz olha por que
+- **40:59.44** tomar sol por beber água com sal por que
+- **41:01.56** isso funciona quais são os artigos
+- **41:03.36** científicos quais são as bases para eu
+- **41:06.16** est te falando isso aqui quais são os
+- **41:08.16** fundamentos o que que eu estudei Quais
+- **41:10.12** são as explicações lógicas e Racionais
+- **41:12.48** para isso que eu tô te dizendo para você
+- **41:13.84** fazer com a sua vida essa é a função do
+- **41:16.32** conteúdo de
+- **41:18.08** consciência faz sentido galera não a
+- **41:21.08** função da página de
+- **41:23.56** vendas não a função da página de vendas
+- **41:27.84** isso tudo que tá escrito na página de
+- **41:29.56** vendas deveria ser Ou uma vsl ou um
+- **41:32.84** vídeo de vendas acaba sendo também um
+- **41:34.68** conteúdo de
+- **41:38.68** consciência ou um vídeo de vendas
+- **41:43.52** ou isso aqui tudo deveria conteúdo de
+- **41:46.64** consciência e a página de vendas em si
+- **41:48.80** tem que falar sobre o produto por
+- **41:50.44** exemplo tem um maluco aqui que é o
+- **41:55.40** Rafael grata
+- **41:58.88** é assim que escreve ou é rapael rapael
+- **42:06.36** gráfico Rafael grata também tem o mesmo
+- **42:09.12** rolê do Brandini opinião opinião opinião
+- **42:11.52** opinião opinião opinião conteúdo de
+- **42:13.32** crença conteúdo de crença conteúdo de
+- **42:14.92** crença conteúdo de crença Mas ele tem
+- **42:16.92** muito conteúdo de consciência também ó
+- **42:20.44** crença a estar desconfortável mas por
+- **42:23.32** anos aprendemos que quem mais nos ama é
+- **42:25.56** quem nos aceita por o que somos Como eu
+- **42:27.64** posso ficar calado se eu vejo seu
+- **42:29.28** potencial se eu checo como você tá É
+- **42:31.60** porque eu me preocupo e quero que você
+- **42:33.04** se torne sua melhor versão aceitar o
+- **42:34.72** outro é importante mas a partir do
+- **42:36.24** momento que perdemos espaço para
+- **42:37.84** conversas desconfortáveis o
+- **42:39.44** relacionamento perde o sentido crença
+- **42:41.40** crença crença crença percebe e o Rafael
+- **42:44.40** grata tem mais ou menos o mesmo formato
+- **42:46.84** do Brandini Como assim mais ou menos o
+- **42:49.80** mesmo formato do Brandini deve não tem
+- **42:51.48** nada a ver claro que tem tudo a ver
+- **42:52.96** conteúdo gravado com iPhone editado de
+- **42:56.24** uma forma mais
+- **42:58.64** falando sobre saúde
+- **43:00.76** bem-estar querendo ou não eles acabam
+- **43:03.16** sendo concorrentes
+- **43:04.72** indiretos só que o grata tem uma coisa
+- **43:07.20** interessante aqui dá uma olhada aqui na
+- **43:09.48** página de
+- **43:13.08** vendas retome o controle da sua vida era
+- **43:16.84** o que o brandinho tinha que escrever
+- **43:18.32** emagreça de uma vez por todas Isso é uma
+- **43:21.32** promessa e aqui um vsl Por que que não
+- **43:23.68** tá no vtb no YouTube eu não sei né ô
+- **43:27.20** Rafael grata ô João Campos ô João Campos
+- **43:30.60** Manda uma mensagem pro Rafael grata Ô
+- **43:32.88** Rafael grata Manda uma mensagem pro João
+- **43:34.96** Campos nosso querido amigo do vtb e bote
+- **43:37.48** essa vsl no vtb nesse vídeo vou te
+- **43:40.24** mostrar o que é o protocolo MFM e porque
+- **43:42.40** ele funcionou tão bem comigo isso
+- **43:44.36** apresentação de produto Essa é a função
+- **43:46.56** de uma página de vendas a página de
+- **43:49.08** vendas tem a função de apresentar
+- **43:50.60** produto enquanto o conteúdo tem a função
+- **43:53.76** de elevar a consciência não confundam as
+- **43:56.44** duas coisas não misturem as duas coisas
+- **43:59.60** entendeu então pro Brandini falta
+- **44:02.24** conteúdo de
+- **44:04.08** consciência mais conteúdo de consciência
+- **44:07.04** vamos ver nos Stories até nos
+- **44:09.76** Stories é muito lifestyle e é muita
+- **44:13.40** atração é muito ritual isso engaja isso
+- **44:16.88** funciona isso aqui ó ó ó ó ó crença
+- **44:21.20** crença crença
+- **44:23.64** crença falta conteúdo de consciência
+- **44:27.16** para conseguir converter esse alcance em
+- **44:31.08** seguidores mesmo em gente que vai
+- **44:33.00** comprar dele e falta uma página de
+- **44:35.32** vendas mais bem construída e mais
+- **44:37.00** conectada com a sua mensagem porque a
+- **44:39.56** mensagem que você tá trazendo não tem
+- **44:41.36** nada a ver com o que essa página tá
+- **44:43.40** comunicando e tem uma outra coisa né
+- **44:45.96** então aqui o que que eu botaria eu
+- **44:47.28** colocaria assim ó emagreça de uma vez
+- **44:51.28** por
+- **44:52.40** todas ou botar aqui em cima o aqui na na
+- **44:56.12** pré o segred segredo que o sistema
+- **44:57.80** escondeu de você o segredo que a mídia
+- **44:59.52** escondeu de você e aqui como emagrecer
+- **45:02.20** de uma vez por todas fazendo o básico e
+- **45:04.68** Óbvio por
+- **45:07.40** exemplo entendeu E aqui embaixo descubra
+- **45:11.12** como
+- **45:12.00** sol carne
+- **45:14.36** né jejum e sal podem te dar mais
+- **45:17.80** emagrecimento do que qualquer outra
+- **45:20.96** coisa sei lá
+- **45:24.32** entendeu então falta conteúdo de
+- **45:27.08** consciência
+- **45:28.80** aqui para que a coisa funcione mesmo mas
+- **45:32.44** é bom cara o Brandini ele é muito bom de
+- **45:34.44** atração mano Parabéns pelos elementos do
+- **45:36.88** movimento aplicados de jeito certo
+- **45:39.40** parabéns pelo conteúdo de atração que
+- **45:41.28** você tá fazendo Você tá gerando
+- **45:42.52** audiência muito rápido eu vi o Brandini
+- **45:44.96** explodir tá galera então assim eu lembro
+- **45:47.08** que uma vez eu tinha visto o Instagram
+- **45:48.48** dele bem no começo o Instagram era
+- **45:50.20** Brandini News e tinha tipo 5.000
+- **45:54.08** seguidores e do nada p o cara furou a
+- **45:57.80** bolha cresceu PR caramba mas falta aí
+- **46:00.64** conteúdo de consciência explicando o
+- **46:02.40** porqu por trás das coisas e fechando
+- **46:04.48** essas caixinhas né na cabeça das pessoas
+- **46:08.04** fechando essas pequenas caixinhas essas
+- **46:10.16** caixinhas de de objeção essas caixinhas
+- **46:13.24** de consciência na cabeça das pessoas
+- **46:14.84** porque é isso que vai fazer de fato as
+- **46:16.24** pessoas
+- **46:17.88** comprarem faz sentido s ou não minha
+- **46:20.32** gente faz sentido sen
+- **46:22.96** não muito bom hein Muito bom que aula
+- **46:25.92** hein que aula hein é isso amanhã tem
+- **46:29.28** mais amanhã tem
+- **46:32.36** mais vocês tem alguma pergunta manda
+- **46:34.96** pergunta aí vocês tem alguma pergunta
+- **46:36.56** sobre a aula de hoje sobre o conteúdo de
+- **46:38.16** hoje
+- **46:40.48** a a Duda Laer perguntou o que no
+- **46:43.36** Instagram formato mais atração tem algum
+- **46:46.92** formato que chama mais atenção cara
+- **46:48.64** normalmente reals Vel mas por porque o
+- **46:51.20** Instagram
+- **46:52.64** gosta o Instagram gosta mas testa não H
+- **46:57.52** regra PR formato tá formato você tem que
+- **47:00.28** testar o seu beleza formato você tem que
+- **47:02.84** testar o seu que cada um vai ter um
+- **47:05.04** formato nativo que vai funcionar melhor
+- **47:07.68** é difícil você cagar uma regra de que
+- **47:09.80** existe um formato ideal para todo mundo
+- **47:14.08** cada personalidade cada estilo de
+- **47:15.88** comunicação vai ter um formato melhor
+- **47:17.44** mas o reals ele costuma ser mais
+- **47:19.72** funcional assim vídeo no geral costuma
+- **47:22.64** engajar
+- **47:24.08** mais já falou sobre candidatos políticos
+- **47:27.36** falei sobre o Rodrigo manga né que é
+- **47:29.80** Prefeito a gente fez uma análise do
+- **47:31.28** Rodrigo manga tá até aqui no YouTube em
+- **47:33.52** 2026 a gente deve falar muito sobre os
+- **47:35.72** candidatos à eleição né eu vou lá pro
+- **47:39.00** Rio votar no Italo Marc para Governador
+- **47:41.92** Com certeza absoluta do tem meu
+- **47:46.44** voto
+- **47:48.08** entendeu bolsonaro vai est preso né
+- **47:51.20** Vocês viram galera estão pegando homem
+- **47:54.04** velho tão pegando homem [ __ ]
+- **47:58.52** bolsonaro vai preso com força Lula tá
+- **48:01.24** velho demais para concorrer
+- **48:04.96** não rola mais não não tem mais Lula tá H
+- **48:10.36** já e não terá bolsonaro então vai ser
+- **48:13.40** uma eleição interessante Será que
+- **48:15.04** teremos Pablo Marçal e Ciro Gomes no
+- **48:17.84** segundo
+- **48:19.20** turno ia ser engraçado hein Pablo Marçal
+- **48:23.80** contra Ciro Gomes no segundo
+- **48:27.76** matemática ah ô Pablo Marçal e Siro
+- **48:32.28** Gomes do segundo turno cara pro Brasil
+- **48:35.20** ia ser uma
+- **48:37.32** merda mas pro entretenimento geral da
+- **48:40.52** Nação ia ser engraçado
+- **48:43.44** demais para fazer react ia ser lindo
+- **48:49.16** cara para fazer react ia ser lindo Pablo
+- **48:52.64** Marçal contra Ciro
+- **48:55.72** Gomes se criar muito conteúdo de
+- **48:58.00** consciência no reals não perde a vontade
+- **48:59.76** do aluno comprar o curso não brandine
+- **49:01.96** porque o conteúdo de consciência não é o
+- **49:04.24** conteúdo do curso o conteúdo do curso
+- **49:06.64** ele tem que ensinar como o conteúdo de
+- **49:09.00** consciência explica o
+- **49:10.84** porquê por da o porquê das coisas
+- **49:14.80** entendeu então por exemplo lá dentro do
+- **49:17.24** curso você tem como tomar sol da forma
+- **49:19.76** correta e o conteúdo de consciência ele
+- **49:22.20** é a explicação do Por que sol faz bem é
+- **49:24.84** mais isso entendeu é a explicação ação
+- **49:27.04** mais densa e mais profunda do que que o
+- **49:28.64** sol faz bem o objetivo do conteúdo de
+- **49:30.72** consciência não é entregar o o conteúdo
+- **49:33.12** do seu produto o objetivo do conteúdo de
+- **49:36.00** consciência é explicar o valor disso é
+- **49:39.92** explicar o porquê disso é criar a
+- **49:42.08** necessidade do cara querer aprender
+- **49:43.80** sobre isso porque agora ele tá mais
+- **49:45.88** consciente é educar o cara sobre não
+- **49:48.12** ensinar como fazer vou dar um exemplo
+- **49:50.20** conteúdo de consciência é por que que
+- **49:53.52** água com sal faz bem tu todo dia toma
+- **49:55.92** água com sal e faz fala PR as pessoas
+- **49:57.72** que faz bem mas você não explica porque
+- **49:59.56** [ __ ] Acho que eu ten que tomar água
+- **50:00.88** com
+- **50:02.08** sal por mesmo Qual a explicação disso
+- **50:08.80** entenderam É
+- **50:10.68** isso Beleza minha gente beijo para vocês
+- **50:13.80** mais uma aula maravilhosa cara esse meu
+- **50:15.56** conteúdo do YouTube tá valendo ouro hein
+- **50:17.44** não hoje tá valendo ouro hein tá valendo
+- **50:20.36** ouro
+- **50:22.40** rein agora eu vou vou começar com a meta
+- **50:25.24** pessoal mano o o meu conteúdo do YouTube
+- **50:27.72** Tem que ser melhor do que todos os
+- **50:28.96** cursos de até R 5.000 do mercado
+- **50:31.12** digital todo mundo que vende qualquer
+- **50:34.08** merda de até R 5.000 meu conteúdo
+- **50:36.68** gratuito no YouTube vai ser melhor por
+- **50:38.04** quê Porque eu tô afim é nós beijo para
+- **50:40.76** vocês valeu todo todos os dias estamos
+- **50:43.92** aqui ao vivo em mais uma live obviamente
+- **50:46.52** ao vivo mais uma live obviamente diária
+- **50:49.28** beijo para vocês e amanhã temos mais um
+- **50:51.32** conteúdo aqui ao vivo no mesmo bate
+- **50:53.88** horário mesmo bate canal só vocês
+- **50:55.64** estarem aqui no Instagram no YouTube
+- **50:56.96** conectado junto comigo fechou beijo para
+- **50:59.24** vocês Avan
+<!-- TRANSCRIPT-END -->

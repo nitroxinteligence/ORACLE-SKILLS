@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-4XNB5Kir7eA",
+  "video_id": "4XNB5Kir7eA",
+  "url": "https://www.youtube.com/watch?v=4XNB5Kir7eA",
+  "title": "Palestra How To Do 2020 | Andre Cia | Sábado - Tarde",
+  "channel": "Luciano Rezende",
+  "channel_id": "UCNbRuFWI-cOEC-rYD3ym6eQ",
+  "duration_seconds": 4870,
+  "priority": 13,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20201221",
+  "caption_files": [
+    "4XNB5Kir7eA.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:03Z",
+  "platform": "YouTube",
+  "caption_sha256": "c110a74cc4806589ec68dc6c363ad8359730a627470cea956b6cf8661fe4abd1",
+  "transcript_word_count": 11286,
+  "raw_path": "brutos/fontes/yt-4xnb5kir7ea.md",
+  "treated_path": "tratados/fontes/yt-4xnb5kir7ea.md",
+  "metadata_path": "brutos/metadados/yt-4xnb5kir7ea.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

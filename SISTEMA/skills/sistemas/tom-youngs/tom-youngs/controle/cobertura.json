@@ -1,0 +1,177 @@
+{
+  "specialist": "Tom Youngs",
+  "status": "concluido",
+  "updated": "2026-11-07",
+  "counts_are_final": true,
+  "requested": {
+    "instagram_min": 400,
+    "instagram_max": 800,
+    "youtube_channel_min": 100,
+    "youtube_channel_max": 200,
+    "priority_youtube_ids": [
+      "Rp2tAqjsPWM",
+      "A_Uy8GtNFfY",
+      "740gr7HvFhE",
+      "Zb4h-FMB5gc",
+      "MX2ctHNCPew",
+      "Xg_2ogx-IoA"
+    ],
+    "qna_target": 500,
+    "qna_per_note_max": 100
+  },
+  "verified_loaded": {
+    "instagram_items": 806,
+    "instagram_transcripts": 697,
+    "youtube_items": 184,
+    "youtube_transcripts": 183,
+    "priority_youtube_transcripts": 6,
+    "accepted_qna": 282,
+    "instagram_low_information_transcripts": 75,
+    "instagram_no_audio_track": 50,
+    "instagram_images_ocr": 1266
+  },
+  "skill": {
+    "prepared": true,
+    "openbot_installed": true,
+    "codex_installed": true,
+    "openbot_skill_id": "local-skill-b7eee96e-8eaa-4bf3-a569-1eced0be5f63",
+    "openbot_revision": 2,
+    "installed_file_hashes_verified": true,
+    "retrieval_against_final_corpus_verified": true,
+    "openbot_enabled": true,
+    "receipt": "controle/instalacao-skill.json",
+    "qna_scan_required_on_every_activation": true,
+    "required_qna_notes": [
+      "tratado/qna/qna-001-100.md",
+      "tratado/qna/qna-101-200.md",
+      "tratado/qna/qna-201-282.md"
+    ],
+    "required_qna_counts": [
+      100,
+      100,
+      82
+    ]
+  },
+  "limitations": [
+    "YouTube: bKog96JOGUQ não acessado porque exige verificação de idade;183 transcrições disponíveis processadas.",
+    "Instagram:75 componentes com transcrição pouco informativa e50 sem trilha nas variantes capturadas; dois contradizem o metadado has_audio.",
+    "ASR e OCR automáticos; não houve escuta humana ou revisão audiovisual completa.",
+    "Vídeos originais não foram arquivados integralmente; preservados os textos, metadados, proveniência, hashes e as imagens arquivadas dentro do limite registrado.",
+    "Meta500 não alcançada:282 perguntas distintas sustentadas, sem multiplicar exemplos ou repetir respostas para aumentar a contagem."
+  ],
+  "priority_youtube_inventory_ids": [
+    "Rp2tAqjsPWM",
+    "740gr7HvFhE",
+    "Zb4h-FMB5gc",
+    "MX2ctHNCPew",
+    "Xg_2ogx-IoA"
+  ],
+  "inventory_evidence": {
+    "path": "bruto/youtube/2026-11-06-inventario-canal.json",
+    "sha256": "152fcf3088c664b8c82f69389ab23f1de483f218a414dfe3772ab2dd3cd0eb9e",
+    "unique_ids": 183,
+    "channel_id": "UC0fXtwqz8LoPPlsQInqck6Q"
+  },
+  "youtube_channel_inventory_items": 183,
+  "youtube_channel_transcripts": 182,
+  "youtube_missing_transcripts": [
+    {
+      "id": "bKog96JOGUQ",
+      "status": "access_check"
+    }
+  ],
+  "youtube_current_inventory": "bruto/youtube/inventory-current.jsonl",
+  "instagram_metadata_loaded": {
+    "unique_posts": 806,
+    "pages": 68,
+    "nonempty_post_captions": 788,
+    "video_components": 822,
+    "static_images": 1266,
+    "receipt": "controle/carga-instagram-metadata.json",
+    "audio_and_ocr_load_pending": false
+  },
+  "instagram_media_loaded": {
+    "receipt": "controle/carga-instagram-complete.json",
+    "verified_files": 7141,
+    "verified_bytes": 159672321,
+    "audio_video_components_processed": 822,
+    "usable_asr": 697,
+    "low_information_asr": 75,
+    "no_audio_track": 50,
+    "ocr_candidates_complete": 1266,
+    "human_listening_review": false,
+    "human_ocr_review": false
+  },
+  "instagram_treatment": {
+    "read_posts": 806,
+    "pending_posts": 0,
+    "draft_qna_before_global_review": 59,
+    "enrichments_proposed": 362,
+    "accepted_unique_qna_global": 282,
+    "acceptance_scope": "global_cross_platform_deduplicated"
+  },
+  "youtube_treatment_loaded_drafts": {
+    "draft_qna": 240,
+    "accepted_qna": 0,
+    "pools": {
+      "youtube-qna": 109,
+      "youtube-base-part2-qna": 47,
+      "youtube-supplement-qna": 84
+    },
+    "global_review_pending": false,
+    "primary_pool_load_pending": false,
+    "source_coverage_checkpoints_total": 183,
+    "historical_draft_snapshot": true
+  },
+  "instagram_parallel_treatment_loaded": {
+    "reviewed_posts": 600,
+    "draft_qna": 48,
+    "accepted_qna": 0,
+    "pools": {
+      "instagram-part1-qna": {
+        "posts": 200,
+        "draft_qna": 20
+      },
+      "instagram-part2-qna": {
+        "posts": 201,
+        "draft_qna": 16
+      },
+      "instagram-part3-qna": {
+        "posts": 199,
+        "draft_qna": 12
+      }
+    },
+    "global_review_pending": false,
+    "historical_draft_snapshot": true
+  },
+  "current_phase": "verified_complete",
+  "treatment_final": {
+    "youtube_transcripts_read": 183,
+    "instagram_posts_read_unique": 806,
+    "extracted_draft_qna": 299,
+    "unique_accepted_qna": 282,
+    "merge_groups": 16,
+    "drafts_merged_away": 17,
+    "enrichment_proposals": 653,
+    "enrichment_target_pairs_reviewed": 865,
+    "analysis_chapters": 8,
+    "notes_qna_counts": [
+      100,
+      100,
+      82
+    ],
+    "human_audiovisual_review": false,
+    "qna_data": "controle/qna.jsonl",
+    "id_map": "controle/id-map.json",
+    "scope": "reviewed_textual_paraphrases_not_independent_validation_of_source_claims"
+  },
+  "completed_at": "2026-11-07T15:03:20.526834+00:00",
+  "target_qna_achieved": false,
+  "complete_with_documented_limitations": true,
+  "routine": {
+    "id": "a9cf91a1-87f0-4f46-923e-bdac4c89b052",
+    "active": false,
+    "reason": "verified_completion"
+  },
+  "updated_at": "2026-11-07T15:08:57.569398+00:00"
+}

@@ -1,0 +1,2683 @@
+{
+  "created_at": "2026-11-06",
+  "source_inventory": "../../youtube/supplement/inventory.jsonl",
+  "seed_catalog": "../youtube-qna/qna.jsonl",
+  "corpus_total": 75,
+  "transcripts_available": 75,
+  "videos_read": 75,
+  "videos_pending": 0,
+  "qna_total": 84,
+  "enrichment_total": 90,
+  "videos": [
+    {
+      "video_id": "ZkjphHN88RU",
+      "title": "Building the Gym Launch of the Creator Economy",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 531 segmentos. O vídeo apresenta a visão do Creator Launch para negócios de criadores individuais, uma escada de conteúdo gratuito, lead magnets, produto de entrada, cohort, coaching, serviço done-for-you e SaaS; descreve resultados/cases como combustível de aquisição, uma tentativa anterior de muitos canais e uma recomendação de foco em um canal, além de um processo consultivo de Discovery. As metas e provas de desempenho são preservadas como planos e autorrelatos.",
+      "qna_derived": 1,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0001"
+      ],
+      "merged_intents": [
+        "escolha_de_canal_curto_longo",
+        "behind_the_curtains_workshop_para_cliente",
+        "venda_sem_call_janela_waitlist_documento",
+        "contraste_business_builder_lifestyle_entrepreneur"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "M1Re0Ju7_5E",
+      "title": "Case Study: How Ben Went From $5k to $20k Per Month In 4 Weeks",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 890 segmentos. O caso de Ben cobre crescimento de receita relatado, oferta e site simplificados, prova por depoimentos/resultados, transição de coaching individual para grupo por pressão de capacidade e tempo, terceirização de marketing/AI/email, melhoria contínua de conteúdo, conhecimento da audiência e nicho. Todos os números são relatos dos participantes; falas mantidas como caso do episódio devido à ausência de diarização explícita.",
+      "qna_derived": 1,
+      "qna_merged": 6,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0002"
+      ],
+      "merged_intents": [
+        "site_como_prova_e_skill_replicavel",
+        "access_stack_async_sync_capacity",
+        "formato_conteudo_frictionless_testar",
+        "nicho_scale20_coaches_negocio_apos_analise_membros",
+        "ia_conteudo_pesquisa_ideias_nao_redacao",
+        "escolha_de_canal_curto_longo"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "kN3XT_pvXmA",
+      "title": "How To Build A 6-Figure Writing Business with Dakota Robertson",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 1525 segmentos. A entrevista com Dakota cobre o escopo e preço de ghostwriting, sua transição para a agência, investimentos em mentoria e aprendizado de integridade, currículo de cohort, recomendações para iniciantes, conteúdo de marca em três pilares, rotina de batching, delegação por estágio e nicho. Afirmações autobiográficas, faixas financeiras e críticas a terceiros permanecem atribuídas ao relato do convidado e não verificadas.",
+      "qna_derived": 5,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0003",
+        "YS-0004",
+        "YS-0005",
+        "YS-0006",
+        "YS-0007"
+      ],
+      "merged_intents": [
+        "conteudo_mundo_conviccao_historia_transformacao",
+        "formato_conteudo_frictionless_testar",
+        "escolha_de_canal_curto_longo"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "cvVbvcwtxUk",
+      "title": "The Key To Making MASSIVE Amounts Of Money Online...",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 166 segmentos. O interlocutor relata a ideia de vender ferramentas para participantes de um mercado, uma empresa de aquários com diferenciação de site/branding/anúncios e práticas enganosas, incluindo avaliações falsas, identidades inventadas para solicitar cotações e imagens de equipe/instalações que não existiam. Registrei a lacuna de mercado em conjunto com um alerta ético, sem atribuir fala a Tom.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0008"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "S96BgfEZwRU",
+      "title": "\"This is what I would tell my 18yo self...\"",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 43 segmentos. Conversa curta sobre a percepção de dinheiro como 'Monopoly money', gastos sem estrutura em ideias de negócio e NFTs, e necessidade de separar emoção e decisões financeiras; não apresenta sistema ou passos suficientes para um Q&A próprio.",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [],
+      "rejected_notes": [
+        "insufficient_detail: reflexão sobre estrutura e emoção financeira sem método operacional; não foi convertida em resposta prescritiva"
+      ],
+      "qna_rejected": 1,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "rHJxA4y2VXo",
+      "title": "Making $250k Per Month With YouTuber Liam Evans",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 302 segmentos. O entrevistado relata um serviço digital de baixo custo, validação observada em marketplace, ClickFunnels, anúncios Meta, terceirização e automação de fulfillment; o apresentador formula uma sequência de decisão automatizar, IA, contratar. Números de gasto/receita permanecem autorrelatos e a origem/direitos do produto não são esclarecidos.",
+      "qna_derived": 2,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0009",
+        "YS-0010"
+      ],
+      "merged_intents": [
+        "contraste_business_builder_lifestyle_entrepreneur"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "XAmpN-A9pjA",
+      "title": "Breaking Out Of The Matrix And The Game Of Entrepreneurship with Liam Evans",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 1661 segmentos. A entrevista com Liam repete histórias já cobertas de aquários de luxo, serviço digital Etsy, anúncios, automação e retorno da renda ao estilo de vida; mergei os trechos duplicados em YS-0008, YS-0009, YS-0010 e no enriquecimento YT-0012. Novos pontos: três motivos para fechar a operação de aquários (mercado limitado, paixão desgastada e custo de oportunidade) e a necessidade de uma equipe complementar, estrutura e rotina. A conversa repete uma reflexão financeira curta sem detalhar um método, que foi rejeitada como item autônomo.",
+      "qna_derived": 2,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0008",
+        "YS-0009",
+        "YS-0010",
+        "YS-0011",
+        "YS-0012"
+      ],
+      "merged_intents": [
+        "caso_aquarios_vender_ferramentas_e_limites_eticos",
+        "servico_digital_anuncios_automacao_fulfillment",
+        "sequencia_decisao_automatizar_ia_contratar",
+        "contraste_business_builder_lifestyle_entrepreneur"
+      ],
+      "rejected_notes": [
+        "insufficient_detail: reflexão sobre gastos e estrutura financeira repete S96BgfEZwRU, mas não descreve método operacional"
+      ],
+      "qna_rejected": 1,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "88Pj8W235UQ",
+      "title": "Building A Tech Start-Up, Ending Global Youth Unemployment and The VC Game with Piers Collins",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 1806 segmentos. Piers descreve Hondo como proposta de identidade digital com competências verificadas para orientar decisões educacionais e contratação. Também discute fundação de startup sem experiência técnica, comunicação entre visão comercial e capacidade de entrega, produto enxuto, captação de VC, runway de 12 a 18 meses, geração de receita e cultura com foco em entregas. Experiências, estratégia e metas são relatos do convidado; a legenda não contém diarização formal.",
+      "qna_derived": 7,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0013",
+        "YS-0014",
+        "YS-0015",
+        "YS-0016",
+        "YS-0017",
+        "YS-0018",
+        "YS-0019"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "gXwDbpuOH-s",
+      "title": "Creating Chart Toppers, Perfecting Tech House & Downsides To The DJ Lifestyle with Khonsu The Child",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 2139 segmentos. Bertie descreve a trajetória de DJ e produtor, aprendizado autodidata com prática e colaboração, escolha de software, networking por eventos da indústria, diferenças entre distribuição própria e gravadoras, seleção de faixas por qualidade e espaçamento de lançamentos. Também relata custos da agenda de turnês, recuperação e efeitos na vida social. Recomendações e números são relatos pessoais; a legenda não tem diarização formal.",
+      "qna_derived": 5,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0023",
+        "YS-0024",
+        "YS-0025",
+        "YS-0026",
+        "YS-0027"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "WiEuUoqH6YY",
+      "title": "How I Ended Up In Entrepreneurship & Why I Quit Being A Dentist",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 1.984 segmentos. A conversa com Sienna Wilson detalha a mudança gradual de odontologia para tecnologia, uma reflexão de carreira com prós/contras e ikigai e a configuração de notificações para recuperar controle do tempo. Registrei como relatos autobiográficos e recomendações pessoais; as ideias sobre cripto aparecem como explicação simplificada, sem validação técnica e não geraram Q&A próprio.",
+      "qna_derived": 3,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0028",
+        "YS-0029",
+        "YS-0030"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "uNXdDQHArxg",
+      "title": "\"I can't even imagine where I'll be in 5 years....\"",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 66 segmentos. O interlocutor descreve metas pessoais e empresariais para cinco anos, como comprar uma casa e ampliar clubes de membros em Miami e Dubai. A resposta é majoritariamente aspiracional e não detalha método de execução; não foi convertida em Q&A.",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [],
+      "rejected_notes": [
+        "insufficient_detail: objetivos futuros e motivação sem processo operacional detalhado"
+      ],
+      "qna_rejected": 1,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "ULVe_6G0L0A",
+      "title": "\"Andrew Tate is a positive force for the majority of men...\" by Ameer Hussain From Dark Labs",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 161 segmentos. O interlocutor discute figuras públicas e rede social em tom opinativo; o único ponto convertido em Q&A é sua orientação prática para pausar antes de reagir, considerar o argumento contrário e evitar uma guerra de tweets.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0021"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "c4Up4oVfE-U",
+      "title": "Chasing Excellence, Leaving The Matrix and Future of Dark Labs with Ameer Hussain",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 2,160 segmentos. A entrevista com Ameer Hussain descreve o posicionamento inicial da Dark Labs frente à Dark Echelon, a intenção de formalizar documentação/processos/finanças desde o lançamento, o plano condicional para retomar conteúdo com consistência e a preparação de agendas de reuniões antes das viagens. Registros mantêm previsões como planos do período e atribuem essas falas a Ameer, sem inferir validação posterior.",
+      "qna_derived": 3,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0031",
+        "YS-0032",
+        "YS-0033"
+      ],
+      "merged_intents": [
+        "formato_conteudo_frictionless_testar"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "CDPcZV2fSBs",
+      "title": "Andrew Tate's Former Training Partner On If \"The Matrix\" ACTUALLY Exists",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 211 segmentos. A conversa aborda alegações políticas sobre controle da mídia, internet e instituições, além de afirmações gerais sobre pesquisa farmacêutica. As afirmações aparecem como opinião e não são demonstradas no episódio; não foram transformadas em fatos ou Q&A.",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [],
+      "rejected_notes": [
+        "insufficient_support: alegações especulativas e afirmações sobre pesquisa/saúde não verificadas no episódio"
+      ],
+      "qna_rejected": 1,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "qgvfFD7tLl4",
+      "title": "Andrew Tate's Training Partner On The Feeling Moments Before A Cage Fight",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 60 segmentos. O interlocutor descreve o aumento de intensidade antes de uma luta, o pico ao caminhar para a jaula e o medo particular de enfrentar diretamente outro profissional treinado para machucá-lo.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0020"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "yBPoeNafa7U",
+      "title": "Andrew Tate's Former Training Partner On His Criminal Allegations",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 86 segmentos. O interlocutor relata sua impressão pessoal sobre o caráter e a habilidade de marketing de Andrew Tate, mas não oferece evidência independente para avaliar acusações legais. Não derivei Q&A que pudesse sugerir conclusão sobre alegações de crime.",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [],
+      "rejected_notes": [
+        "insufficient_support: opiniões pessoais não estabelecem a veracidade ou falsidade de alegações legais"
+      ],
+      "qna_rejected": 1,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "7AZgYgv6vZk",
+      "title": "Dale Hardiman on Fighting with Andrew & Tristan Tate, The Matrix, Elite Performance and Combat",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 1,977 segmentos. Dale Hardman fala sobre a combinação de atendimento clínico e gestão, o propósito que atribui ao treinamento dos Royal Marines, o uso de treinador e dados no endurance, além de experiências de luta e comunicação online. Mesclei as duas últimas intenções com YS-0020 e YS-0021; enriquecido YT-0023 com a reflexão sem autopunição e comparação. Alegações clínicas, políticas e sobre o caso Tate foram preservadas como opiniões no contexto e não convertidas em conselho médico ou afirmações verificadas.",
+      "qna_derived": 3,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0034",
+        "YS-0035",
+        "YS-0036",
+        "YS-0020",
+        "YS-0021"
+      ],
+      "merged_intents": [
+        "experiencia_pre_luta_intensidade_e_medos",
+        "discordancia_online_pausa_reflexao_e_abertura"
+      ],
+      "rejected_notes": [
+        "high_stakes_unverified_medical_claims: comentários sobre investigação, cirurgia e resultados clínicos não foram convertidos em orientação de saúde.",
+        "unverified_allegations_and_political_opinion: comentários sobre alegações criminais e teorias de controle não foram tratados como fatos."
+      ],
+      "qna_rejected": 2,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "92ot5fe2YTs",
+      "title": "Greg Norman Jr. On How Nike CRUSHED it in Web3 with RTFKT",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 163 segmentos. Greg Norman Jr. analisa o lançamento Nike/RTFKT como exemplo dos riscos de coordenação, contratos e aprovações em grandes organizações e da experimentação em Web3. Também descreve vendas digitais à comunidade como forma de estimar demanda e quantidade a fabricar; isso complementa YT-0038. As explicações do convidado não foram verificadas independentemente.",
+      "qna_derived": 1,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0022"
+      ],
+      "merged_intents": [
+        "entrevistas_clientes_orientacao_produto"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "DaXjkTrxIOA",
+      "title": "Are NFTs Dead?! Is Greg Norman Jr. still in Web3?",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 38 segmentos. A conversa curta declara confiança no potencial duradouro da tecnologia Web3 e cita usos por marcas, esporte, artistas e fãs, mas não apresenta método de negócio, métricas ou evidência independente suficiente para um Q&A operacional.",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [],
+      "rejected_notes": [
+        "insufficient_detail: posição geral sobre o potencial Web3 sem mecanismo ou procedimento suficientemente detalhado"
+      ],
+      "qna_rejected": 1,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "UX4P_8mMkGw",
+      "title": "Greg Norman Jr. on the Learnings from LIV Golf's Pilot Year",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 301 segmentos. A entrevista com Greg Norman Jr registra a descrição do modelo de franquias e participação dos jogadores no valor das equipes, além da convivência de jogadores, caddies, funcionários e famílias após as rodadas. Posicionamentos e expectativas permanecem atribuídos a Greg e ao período da temporada inicial, sem afirmar resultados posteriores.",
+      "qna_derived": 2,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0037",
+        "YS-0038"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "MWMy_2nUyBQ",
+      "title": "Greg Norman Jr on The Business Of Competition, Web3 Revolution & LIV Golf Pilot Year Learnings",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 1.505 segmentos. O convidado descreve rotina diária adaptável a viagens, sistemas pessoais de anotações para relações com clientes, desenvolvimento iterativo de software que precisa funcionar para equipes operacionais e um paralelo entre repetição esportiva e aprendizagem de negócio. Também aprofunda os temas já existentes sobre coordenação de grandes marcas, franquias esportivas e convivência da equipe; a validação digital antes de fabricar foi mesclada no enriquecimento YT-0038.",
+      "qna_derived": 4,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0039",
+        "YS-0040",
+        "YS-0041",
+        "YS-0042"
+      ],
+      "merged_intents": [
+        "lancamento_digital_marca_grande_contratos_e_coordenacao",
+        "franquia_esportiva_valor_de_marca_participacao_dos_jogadores",
+        "convivencia_pos_evento_comunidade_jogadores_equipe_familias",
+        "entrevistas_clientes_orientacao_produto"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "Ne_ItFiTWs4",
+      "title": "This Is The Most IMPORTANT Trait Of Influential Leaders",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 113 segmentos. Um interlocutor relaciona liderança a propor uma visão de produto, transmiti-la à medida que a organização cresce e combinar diretrizes claras com autonomia de decisão. O trecho não apresenta processo nem exemplo mensurado.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0043"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "GJmmjc8gCmc",
+      "title": "Turning Disaster Into FORTUNE With A Hustle Mindset",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 291 segmentos. O entrevistado relata pivotar operações presenciais para centros de testagem quando eventos foram cancelados, atender fábricas, escalar centros móveis com contratação e software, e usar a receita para manter a marca ativa por competições virtuais. Números e alegações médicas não foram tratados como verificados.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0044"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "RRlaeNW10pw",
+      "title": "Risk DOESN'T Exist In Business?!",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 149 segmentos. O entrevistado defende buscar soluções quando acredita numa ideia e relata que seu conceito de prova urbana de ciclismo foi bem-sucedido regionalmente, mas não foi levado a um mercado internacional mais amplo. Trata-se de avaliação retrospectiva sem estimativa de mercado.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0045"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "sfXnEP1fZ68",
+      "title": "The Business Of Endurance with Christian Toetzke | The Summit Club E3",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 1.429 segmentos. O entrevistado relata origem de sua primeira ideia de evento, expansão global da High Rocks, padronização por manuais e protocolos, formas de entrada para participantes iniciantes, sua rotina de treino e uma cultura de equipe flexível com liderança presente nos eventos. Partes sobre liderança, risco e pandemia repetem temas de vídeos já lidos e foram mescladas; não foram reproduzidas alegações médicas.",
+      "qna_derived": 4,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0046",
+        "YS-0047",
+        "YS-0048",
+        "YS-0049"
+      ],
+      "merged_intents": [
+        "visao_produto_diretrizes_claras_autonomia_delegacao",
+        "pivot_crise_ativos_operacionais_testes_volta_marca",
+        "confianca_ideia_risco_apetite_expansao",
+        "entrevistas_clientes_orientacao_produto"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "Ov0gjUgt0ZI",
+      "title": "The Art of Collecting with Philip Kalinko | The Summit Club E2",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 1.083 segmentos. Philip relata que passou do apego de colecionador a tratar NFTs como ativos com preço após perdas de mercado; descreve uma meta de saída de 2x para uma compra, conversão imediata para USDC após uma lição anterior de manter ganhos em ETH, e ressalta que também perdeu em muitas negociações. A conversa não sustenta recomendação universal nem prova de retorno.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0050"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "Cthk3YW7qRA",
+      "title": "The Journey To The Summit with Adventure Photographer Vincent Schnabl | The Summit Club E1",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 1.313 segmentos. Vincent conta como aprendeu fotografia com celular, uma câmera emprestada e prática autodidata no YouTube; discute limitações específicas de equipamento e frio em campo. Também descreve a construção de uma coleção coesa de montanhas influenciada pelo espaço de NFTs e distingue essa série da fotografia de aventura, que considera sua paixão e obra de peça única. A conversa inclui relatos de montanhismo e risco de avalanche, sem oferecer um protocolo suficiente de segurança; não extraí instruções operacionais.",
+      "qna_derived": 2,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0051",
+        "YS-0052"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [
+        "Risco de avalanche: conversa relata uma situação específica, mas não fornece método de avaliação ou controle seguro para virar orientação."
+      ],
+      "qna_rejected": 1,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "AmdnTY7UXBk",
+      "title": "NFT NYC 2022 Full Vlog | Biggest NFT Conference In The World | NFT YouTuber",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 364 segmentos. É um vlog de viagem a uma conferência de NFTs, com música, conversas fragmentárias, apresentação incompleta de um projeto de realidade aumentada e trechos promocionais sem sequência suficiente para sustentar um procedimento ou alegação estável. Não derivei Q&A.",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [],
+      "rejected_notes": [
+        "fragmentario: vlog com falas descontínuas e trechos musicais; as referências a projetos e eventos não sustentam resposta completa nem atribuição confiável."
+      ],
+      "qna_rejected": 1,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "x351JO-2lOE",
+      "title": "WHAT TO TAKE ON A SKI SEASON",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 130 segmentos. Tom descreve franquia de bagagem de uma viagem de ônibus, estratégia de deixar espaço para itens acumulados e a lista pessoal de roupas e equipamento de esqui. A fala casual sobre levar muitos analgésicos não foi transformada em orientação.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0053"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "BYk9sy9qO10",
+      "title": "How to have your MOST PRODUCTIVE WEEK EVER | The Motivation Myth Book",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 215 segmentos. Tom resume um capítulo de The Motivation Myth com sete práticas: planejamento dominical, tarefas pequenas, lista realista com prioridade, reuniões curtas, foco sem multitarefa, uso intencional do tempo entre tarefas e registro do tempo gasto. Ele atribui motivação à experiência de progresso. A transcrição representa a síntese dele do livro.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0054"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "XtZ6Fb7mrws",
+      "title": "The MOST IMPORTANT exercise you'll ever do | Jordan Peterson lecture",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 234 segmentos. Tom relata descobrir que gostava de escrever quando usava exercícios guiados e descreve a carta ao eu futuro: imaginar aspectos concretos da vida em cinco anos, escrever, decompor etapas e assumir uma direção sem exigir precisão da previsão. A ideia é apresentada como experiência pessoal inspirada em dois materiais citados no episódio.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0055"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "EV96RBFgY-c",
+      "title": "How Tim Ferriss CHANGED MY LIFE | Four Hour Work Week",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 165 segmentos. Tom atribui ao The 4-Hour Workweek a reflexão sobre tempo, produtividade e caminhos fora da odontologia; relata conflito entre velocidade/volume de atendimentos e seu padrão desejado de cuidado, além de ter abandonado um projeto de instrumentos cirúrgicos antes de uma encomenda grande. Mesclei esse contexto ao Q&A YS-0028, que já descreve a transição gradual para tecnologia.",
+      "qna_derived": 0,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0028"
+      ],
+      "merged_intents": [
+        "transicao_de_carreira_teste_em_paralelo_renda_e_compromisso"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "NLGyk8cDG6o",
+      "title": "WHY phones CAUSE anxiety | how to STOP it",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 414 segmentos. Tom descreve uma rotina para reduzir estímulos do celular: apagar apps sem uso por seis meses, desativar alertas e badges de redes sociais, preservar alertas funcionais, agrupar mensagens e esconder apps em páginas secundárias. Mesclei essas táticas ao Q&A YS-0030 em vez de repetir a pergunta sobre notificações.",
+      "qna_derived": 0,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0030"
+      ],
+      "merged_intents": [
+        "controle_de_notificacoes_badges_e_tempo_de_uso"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "YjR6ND2My-s",
+      "title": "Want to STICK to your goals? Do this....",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 110 segmentos. Tom descreve a Law of 100 como compromisso de produzir cem unidades antes de avaliar resultados e transforma a ideia em uma promessa pessoal de publicar um vídeo por semana durante cem semanas, com uma viagem como recompensa. Registrei como enriquecimento de YT-0053, sem criar Q&A repetido.",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [],
+      "rejected_notes": [],
+      "qna_rejected": 0,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "-5pI4BtTQXA",
+      "title": "SUNRISE SUMMIT HIKE IN ST ANTON",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 8 segmentos. A transcrição é fragmentária, com indicações de música e letras curtas, sem conteúdo operacional ou afirmação informativa confiável.",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [],
+      "rejected_notes": [
+        "insufficient_detail: segmentos escassos e predominantemente musicais"
+      ],
+      "qna_rejected": 1,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "buXgbw6nubc",
+      "title": "DON'T DO A SKI SEASON  | VAL D'ISERE",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 19 segmentos. O vídeo combina uma chamada breve sobre ski season, falas curtas e música ambiente; não apresenta conteúdo operacional suficiente para Q&A.",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [],
+      "rejected_notes": [
+        "insufficient_detail: montagem curta sem processo ou conselho detalhado"
+      ],
+      "qna_rejected": 1,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "i1ItLBGt7bk",
+      "title": "END OF THE ROAD FESTIVAL 2017",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "reading_notes": "Percorridos integralmente os 185 segmentos. O arquivo é principalmente música e aplausos, com conversas sociais breves e desconexas; não há explicação ou processo contínuo que sustente Q&A.",
+      "qna_derived": 0,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [],
+      "rejected_notes": [
+        "fragmentario: vlog de festival com música e falas sociais descontínuas; não há conteúdo estruturado suficiente para resposta completa."
+      ],
+      "qna_rejected": 1,
+      "source_group": "youtube_supplement"
+    },
+    {
+      "video_id": "fqK1IqX3FBc",
+      "title": "Case Study: How Louis Hit His First $130k Month (Without Sales Calls!)",
+      "published_at": "2025-09-09",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Percorridos integralmente os 1.300 segmentos. Lewis relata uma oferta em francês para formação de coaches de fitness: combina fundamentos de treino e nutrição com aplicação prática, comunicação e resultados de clientes. Ele situa a oportunidade no mercado francófono, onde percebe menos concorrentes diretos e recomenda analisar o que eles oferecem. No caso apresentado, diz ter dispensado chamadas de venda como rotina, mantendo poucas chamadas curtas para prospects já informados e liberando tempo para produto, clientes e conteúdo. A conversa também descreve tentativa de formatos: reels e podcast, vlog misturado a educação no YouTube e posterior preferência por aulas formais em estúdio; métricas de receita/audiência são autorrelatos sem verificação independente.",
+      "qna_derived": 2,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0056",
+        "YS-0057"
+      ],
+      "merged_intents": [
+        "venda_sem_call_janela_waitlist_documento",
+        "formato_conteudo_frictionless_testar"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0
+    },
+    {
+      "video_id": "00ZqveioE9w",
+      "title": "claude just gave me my $5m/year scaling plan",
+      "published_at": "2026-05-16",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Percorridos integralmente os 1.232 segmentos. No balanço trimestral, Tom explica que reposicionou a consultoria para clientes com tração, alterou pagamentos à mensalidade e investiu em sistemas/IA, aceitando menor caixa imediato em favor de LTV e robustez de longo prazo. A mudança de público e mensagem passou de gargalo de capacidade para gargalo de demanda; ele observa que marketing novo leva meses para atrair o público correto e diferencia a mensagem para iniciantes (tração) e avançados (tempo/táticas). Também relata os limites de usar apenas uma conta ou sem reservas para aplicar Profit First e os objetivos de equipe/conteúdo. Valores de faturamento, perdas, metas e resultados são autorrelatos do apresentador; a proposta de crescimento futuro é plano, não resultado comprovado.",
+      "qna_derived": 1,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0058"
+      ],
+      "merged_intents": [
+        "pricing_antecipado_split_transicao_recorrencia",
+        "nicho_scale20_coaches_negocio_apos_analise_membros",
+        "ai_assistant_ip_base_context_prompt_testes"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0
+    },
+    {
+      "video_id": "wZ-Ih7r0N-4",
+      "title": "How To Make Success Inevitable In Coaching or Consulting Businesses",
+      "published_at": null,
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Percorridos integralmente os 1.145 segmentos. Tom apresenta, em uma sessão de grupo sobre Creator Launch, um mapa de modos de falha do cliente: listar onde o cliente pode travar, associar uma intervenção e marcar se ela será feita pelo provedor ou em conjunto. A seleção deve considerar preferência do cliente, risco de execução e esforço relativo; registrar o progresso em uma lista interna detalhada, mostrando ao cliente uma versão simplificada apenas com o que é oportuno. O mapa também pode estruturar conteúdo público e a oferta de implementação/acompanhamento. O próprio apresentador descreve a proposta como versão inicial em desenvolvimento, não sistema validado universalmente.",
+      "qna_derived": 2,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0059",
+        "YS-0060"
+      ],
+      "merged_intents": [
+        "oferta_4ps_pessoa_problema_plano_promessa",
+        "conteudo_mundo_conviccao_historia_transformacao"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0
+    },
+    {
+      "video_id": "0Bfosr1YtBQ",
+      "title": "The 8 Steps To Future Proof Your Creator Business (Do Them ASAP)",
+      "published_at": "2026-03-07",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Percorridos integralmente os 964 segmentos. Tom organiza um “digital moat” para criadores em oito ativos: dados/insights próprios, propriedade intelectual e bancos de recursos, provas/cases, presença consistente que gera familiaridade, mídia própria (email), IA em acelerantes/agentes/auditorias, comunidade que conecta online e presencial, e gosto/valores/estilo visual. Recomenda pontuar a situação atual e estruturar ativos com dados próprios, prova e distribuição; também descreve uma IA personalizada com dados do negócio e exemplos de métricas que considera alavancas. As explicações e resultados, inclusive os relatos de clientes, são declarações do apresentador e não foram verificados externamente; previsões sobre IA e mercado são opiniões.",
+      "qna_derived": 1,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0061"
+      ],
+      "merged_intents": [
+        "moat_diferenciacao_dados_decisoes",
+        "captura_prova_primeira_vitoria_case_study",
+        "metricas_alavancagem_tempo_atencao_email_list",
+        "ai_assistant_ip_base_context_prompt_testes",
+        "formato_conteudo_frictionless_testar"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0
+    },
+    {
+      "video_id": "5Xqo28UGyhA",
+      "title": "My $106,329 Per Month Game Plan (NEW Micro-Education Model)",
+      "published_at": "2024-05-13",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Percorridos integralmente os 935 segmentos. Tom relata como traduziu uma vida desejada em uma meta mensal: estimar custos de família, moradia, viagens, lazer, doações, reserva, educação e outros objetivos, somá-los e depois ajustar para impostos e margem de lucro. Durante a demonstração ele reconhece erro em sua conta e a transcrição contém valores/ moedas inconsistentes, então registrei o método sem tratar o alvo numérico como cálculo validado. Também descreve restrições de negócio alinhadas à vida que quer: menos de 20 horas semanais, chamadas para ajudar clientes em vez de vender, sem trabalho em fins de semana/noites, margem acima de 80% e equipe enxuta; essa era uma intenção/plano à época.",
+      "qna_derived": 1,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0062"
+      ],
+      "merged_intents": [
+        "contraste_business_builder_lifestyle_entrepreneur",
+        "four_systems_fascinate_educate_invite_transform",
+        "venda_sem_call_janela_waitlist_documento",
+        "behind_the_curtains_workshop_para_cliente",
+        "pricing_antecipado_split_transicao_recorrencia"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0
+    },
+    {
+      "video_id": "UHonjKrnqFw",
+      "title": "How To Grow A $10,000 Per Month Coaching Business On Skool (Step-By-Step Business Plan)",
+      "published_at": "2024-02-11",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Percorridos integralmente os 907 segmentos. Tom defende a microeducação de alto ticket como alternativa ao baixo ticket quando não há grande distribuição: vender para poucas pessoas pode exigir menos audiência, embora não seja regra universal. Expõe uma sequência para transformar habilidade em negócio educativo: aprender, criar conteúdo, praticar a habilidade, ensiná-la, formar comunidade e vender implementação/infraestrutura; complementa com fases de aquisição de habilidade, prova, comunidade e produto pago/ecossistema. Também usa a “tríade de influência” (personagem atraente, nova oportunidade e causa voltada ao futuro) e um funil de conteúdo/ads, comunidade, DM/chamada, cliente e case. Valores e números de mercado, terceiros e resultados são declarações não verificadas; o plano ainda usa calls de venda.",
+      "qna_derived": 1,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0063"
+      ],
+      "merged_intents": [
+        "pesquisa_publica_interna_dores_desfechos",
+        "micro_offer_30d_janela_upgrade_validacao",
+        "conteudo_mundo_conviccao_historia_transformacao",
+        "four_systems_fascinate_educate_invite_transform",
+        "venda_sem_call_janela_waitlist_documento"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0
+    },
+    {
+      "video_id": "cUGyiCsE9VY",
+      "title": "the EXACT Step-By-Step Path From 0 to $100k/Month As A Creator",
+      "published_at": "2025-07-13",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Percorridos integralmente os 808 segmentos. Tom descreve a “leverage trap” como uma fase inicial de trabalho pouco alavancado, depois a evolução de sua oferta para criadores. Relata ter feito cerca de 60 conversas de networking para identificar problemas de iniciantes e lançar uma cohort beta de 12 semanas para 15 pessoas, com o objetivo de obter resultados e depoimentos. Conta também como migrou de consultoria síncrona individual para atendimento majoritariamente assíncrono, limitando os espaços individuais. O crescimento é descrito como não linear e condicionado por gargalos; duração, números, preços e resultados são autorrelatos.",
+      "qna_derived": 1,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0064"
+      ],
+      "merged_intents": [
+        "pesquisa_publica_interna_dores_desfechos",
+        "access_stack_async_sync_capacity"
+      ],
+      "rejected_notes": [],
+      "qna_rejected": 0
+    },
+    {
+      "video_id": "CthkYmKeNio",
+      "title": "I Completed The 4-Hour Work Week (Drive With Me Ep3)",
+      "published_at": "2025-10-05",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Percorridos integralmente os 882 segmentos. Tom reflete sobre desenhar a empresa conforme valores e restrições pessoais; relata eliminar novos atendimentos síncronos individuais, pois o suporte assíncrono podia responder em 24-48 horas, e compara o uso de chamadas de blueprint com o volume de perguntas. Distingue, em sua opinião, empreendedores motivados pelo negócio como jogo e os motivados por impacto/ajuda, dizendo que nenhum tipo é inerentemente certo ou errado. Também narra como a leitura de The 4-Hour Workweek influenciou sua visão de tempo e como, durante uma situação pessoal difícil, chegou a trabalhar cerca de uma hora por dia em alguns dias úteis. Alegações sobre ROI, volume de wins e projeções promocionais não foram convertidas em Q&A por não descreverem método e não terem verificação independente.",
+      "qna_derived": 1,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0065"
+      ],
+      "merged_intents": [
+        "access_stack_async_sync_capacity",
+        "criar_regras_de_negocio_alinhadas_a_valores"
+      ],
+      "rejected_notes": [
+        "high_claim_no_method: afirmações de 1.48 milhão de pontos, 3.5 milhões de wins e retorno médio em 1.9 meses são promocionais e não acompanhadas de método ou amostra verificável; rejeitadas como Q&A prescritivo."
+      ],
+      "qna_rejected": 1
+    },
+    {
+      "video_id": "whP_4cnkXiA",
+      "title": "How To Escape The 9 to 5 In 90 Mins Per Day",
+      "published_at": "2024-06-08",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Percorridos integralmente os 781 segmentos. Tom apresenta seis princípios de gestão do tempo: estabelecer limites e dominar o calendário; proteger a atenção; clarificar metas por meio de visão, brain dumps e ajuda/accountability; organizar foco com metas mensais, prioridade diária e cronotipo; priorizar descanso e rotina noturna; e criar blocos de trabalho profundo, começando pela tarefa mais resistente. Relata ainda três alarmes para alternar entre escrita, treino e comunicação, além de um modelo de 90 minutos antes do expediente para projetos próprios. Recomendações de saúde mencionadas de passagem não foram transformadas em orientação; alegações sobre manifesto/quantum foram rejeitadas como não sustentadas.",
+      "qna_derived": 1,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0066"
+      ],
+      "merged_intents": [
+        "controle_de_notificacoes_badges_e_tempo_de_uso"
+      ],
+      "rejected_notes": [
+        "high_stakes_personal_habits_excluded: não derivei orientação sobre nicotina, cafeína, exposição solar, banho frio ou meditação clínica; são hábitos pessoais sem validação no vídeo.",
+        "unsupported_scientific_claim: menções a manifestação e física quântica foram rejeitadas como explicação de produtividade."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "V-ZWuq3Ht5E",
+      "title": "How To Grow Your Coaching Or Consulting Business With One Simple Ad (OSA Protocol)",
+      "published_at": "2024-02-20",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Percorridos integralmente os 713 segmentos. Tom apresenta um protocolo de quatro passos para anúncios “Follow Me”: construir um banco de conteúdo gratuito sobre sete desafios do público, preparar perfil social com oferta/provas/próxima ação, impulsionar Reel ou carrossel com CTA para seguir e acompanhar métricas desde custo por seguidor até clientes/caixa. Detalha um roteiro de anúncio e sugere testar ângulos e audiências semanalmente. Também apresenta uma conta de métricas e orçamento para uma meta mensal, mas reconhece dificuldade com cálculo mental e recomenda usar planilha; a conta não incorpora claramente a taxa de comparecimento. Resultados, benchmarks, vendas e retorno são declarações não verificadas.",
+      "qna_derived": 2,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0067",
+        "YS-0068"
+      ],
+      "merged_intents": [
+        "retargeting_de_conteudo_organico_para_audiencia"
+      ],
+      "rejected_notes": [
+        "no_qna_rejection: claims and benchmarks remain in records only with explicit author-reported limitations."
+      ],
+      "qna_rejected": 0
+    },
+    {
+      "video_id": "OZi9uaI2Fu0",
+      "title": "Building A Simple $1M/Year Consulting Business (Drive With Me Ep2)",
+      "published_at": "2025-09-22",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Percorridos integralmente os 797 segmentos. Tom descreve os resultados financeiros como novos contratos, reportando média de cerca de US$105 mil mensais e pico de US$194 mil em abril, além de elevar preços e limitar novas entradas. O foco operacional foi montar estrutura enxuta: editor de Instagram para liberar pesquisa e ideação, concierge de clientes, editor freelancer de YouTube e consultor de IA/sistemas. Relata implementar pipeline de dados, limpar informações para uso em IA e oferecer aos clientes uma versão inicial de assistente de decisão treinada em sua propriedade intelectual, com reconstrução planejada para as oito semanas seguintes. Os números e planos são autorrelatos; a gravação não confirma conclusão futura.",
+      "qna_derived": 1,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0069"
+      ],
+      "merged_intents": [
+        "moat_diferenciacao_dados_decisoes",
+        "ai_assistant_ip_base_context_prompt_testes"
+      ],
+      "rejected_notes": [
+        "financial_metrics_self_report_no_operational_method: média de novos contratos, pico mensal, precificação e taxa de adesão não foram transformados em Q&A geral; definições e resultados não são verificados.",
+        "future_product_plan_unverified: a reconstrução da IA e a conclusão do programa até dezembro são planos da data da gravação, não resultados confirmados."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "LcGDQOv8k6Y",
+      "title": "How To Transform Your Life In 2024 (the Opposite Method)",
+      "published_at": "2023-11-28",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 719 segmentos da transcrição. Tom reconstrói sua entrada na odontologia privada por participação em fóruns, publicação de casos, networking, observação de profissionais e trabalho parcial antes de uma vaga integral. Apresenta quatro passos de mudança: escolher referências, identificar lacunas de habilidades, adotar hábitos e retirar hábitos que disputam o mesmo tempo. Sono, abstinência e benefícios de saúde aparecem como vivências/opiniões; não foram convertidos em orientação clínica. Há imprecisões cronológicas na fala sobre o surgimento das redes sociais.",
+      "qna_derived": 2,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0070",
+        "YS-0071"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [
+        "clinical_and_unverified_causality: relatos sobre álcool, nicotina, sono e saúde não foram convertidos em protocolo de tratamento.",
+        "chronology_unverified: a fala sobre Instagram ainda não existir em certas datas não foi tratada como cronologia confirmada."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "SR_0jVfImGQ",
+      "title": "Relax, you're about to be so rich...here's the gameplan",
+      "published_at": "2026-06-28",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 829 segmentos. Tom distingue faturamento/caixa de patrimônio, relata reinvestimento em educação e descreve fechar lacunas de habilidade com formação específica e mentores complementares. Reavalia solopreneurship como fase, planeja negócio de cinco pessoas e reconhece perder a liberdade de improvisar à medida que constrói estrutura. Os casos Richard/Lewis e os montantes são declarações promocionais, sem prova causal; afirmações de que tudo funciona ou de que a crença garante resultado foram rejeitadas como garantia.",
+      "qna_derived": 1,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0072"
+      ],
+      "merged_intents": [
+        "mentoria_atalho_accountability_vetagem_integridade",
+        "equipe_enxuta_delegar_edicao_clientes_sistemas",
+        "guardrails_sem_copia_do_modelo_do_mentor"
+      ],
+      "rejected_notes": [
+        "unsupported_guarantee: a afirmação de que tudo funciona e de que fé garante o resultado é uma convicção do autor, não uma garantia sustentada.",
+        "selection_and_causality: exemplos de alunos bem-sucedidos não demonstram que gastar mais em formação causa o crescimento."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "UPyhq7oeZo0",
+      "title": "Case Study: How Patricia Went From $0 to $37k/m in 6 Months With Her Education Business",
+      "published_at": "2025-08-19",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 636 segmentos. Patricia relata formação e carreira em engenharia de software, saída do emprego e criação de programa de carreira para profissionais hispanofalantes buscarem oportunidades no exterior, trabalhando perfil e entrevistas. A conversa cobre tempo de compra, investimento, restrições de carreira e resultados alegados de US$37 mil em junho, sem detalhar receita ou comprovar o número. Tom reforça simplicidade de educação em outro idioma e modelos adaptáveis a preferências; Patricia descreve planos de contratar assistente e coaches especialistas. Material majoritariamente de caso, incorporado a intenções existentes.",
+      "qna_derived": 0,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "timeline_de_compra_sinalizacao",
+        "guardrails_sem_copia_do_modelo_do_mentor",
+        "mercado_linguistico_oportunidade_analise_concorrentes"
+      ],
+      "rejected_notes": [
+        "financial_case_not_causal: o mês de US$37 mil é relato promocional, sem definição contábil e sem prova causal da mentoria.",
+        "inspirational_risk_not_generalized: apostar em si e sair de um bom emprego são experiências pessoais, não recomendações universais.",
+        "future_hires_unverified: assistente virtual e coaches especializados são planos declarados, sem execução confirmada."
+      ],
+      "qna_rejected": 3
+    },
+    {
+      "video_id": "q-R2IWBiaEw",
+      "title": "More Followers Won’t Make You Rich In 2025, But This Will",
+      "published_at": "2024-12-15",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 595 segmentos. Tom explica pré-venda por conteúdo longo, confiança gradual, tempo de compra e ofertas behind-the-curtains. Define sales assets, cinco formatos e um roteiro de sete partes. Acrescenta Authority Diamond, traços pessoais e distribuição de vídeos em podcast. As alegações de pesquisa 7-11-4, queda de confiança e superioridade universal do YouTube não foram verificadas. O exemplo financeiro de Dan contém números incompatíveis na legenda e foi excluído como prova numérica. No fechamento, o checklist de sete partes foi separado da definição/formatos de sales assets, encaminhados como fonte a YB-0035.",
+      "qna_derived": 1,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0073"
+      ],
+      "merged_intents": [
+        "conteudo_mundo_conviccao_historia_transformacao",
+        "behind_the_curtains_workshop_para_cliente",
+        "timeline_de_compra_sinalizacao",
+        "escolha_de_canal_curto_longo",
+        "ativo_venda_sintese_valor_atracao_conversao_formatos_distribuicao"
+      ],
+      "rejected_notes": [
+        "external_research_unverified: 7-11-4, índice de confiança e participação de streaming são alegações secundárias não checadas.",
+        "numeric_caption_conflict: o caso de Dan contém valores incompatíveis na legenda; não foi usado como prova de receita."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "tVCxeKRlEqo",
+      "title": "the EXACT path to $20.000/mo (without funnels, cold outreach or sales calls)",
+      "published_at": "2024-11-30",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 534 segmentos. Introdução à série descreve passagem de agência para consultoria, regras pessoais de ausência de calls, poucas horas e simplicidade, lifecycle de lead/customer/client/case study e desenho de trás para frente: oferta, vídeo, comunidade/email e anúncio. Ao final propõe inventário de quatro medidas atuais. O financiamento da mentoria aparece com possível erro de reconhecimento no valor total; não inferi correção. Projeções da economia criadora, 7-11-4 e ROAS são citações ou relatos não verificados.",
+      "qna_derived": 1,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0074"
+      ],
+      "merged_intents": [
+        "four_systems_fascinate_educate_invite_transform",
+        "criar_regras_de_negocio_alinhadas_a_valores",
+        "financiar_mentoria_educacao_sem_caixa"
+      ],
+      "rejected_notes": [
+        "unverified_7_11_4_and_market_projection: pesquisas e previsão de mercado não foram validadas.",
+        "reported_roas_not_causal: o retorno de anúncios e resultados de clientes não sustentam uma vantagem universal de flywheel sobre funil.",
+        "transcript_financial_ambiguity: valores de receita e preço de mentoria têm possíveis erros de legenda e não foram corrigidos por adivinhação."
+      ],
+      "qna_rejected": 3
+    },
+    {
+      "video_id": "6M469Kn-cYA",
+      "title": "Ep 4 - BTS: Building A $1m Per Year Solo Consulting Biz | Thursday",
+      "published_at": "2025-02-06",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 596 segmentos. Vlog inclui planejamento de projetos, masterclass de convidado, book club e práticas pessoais de alimentação/treino, mas a exposição principal é sobre duas crenças que Tom diz ter revisado: culpa ou julgamento associado a dinheiro e autodefinição como não criativo. O primeiro caso envolve conversa com os pais e o segundo reavaliação de evidências de trabalhos já realizados. Não tratei sintomas visuais, fitness ou causalidade de crenças sobre renda como orientação clínica ou fato científico.",
+      "qna_derived": 1,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0075"
+      ],
+      "merged_intents": [
+        "mentalidade_fear_faith_abundance_recaidas"
+      ],
+      "rejected_notes": [
+        "clinical_excluded: sintomas de visão, hábitos de alimentação, treino e dispositivos aparecem como vivências pessoais, sem avaliação clínica.",
+        "unsupported_causality: sucesso financeiro após revisão de crenças não comprova causalidade."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "IigEJ9TJDSM",
+      "title": "reality of making $27,800 in a day as an online consultant",
+      "published_at": "2025-02-07",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 549 segmentos. Tom relata primeira fase de novo CRM em Airtable, migração de dados e função do concierge Ed restrita a dados/comunicação, preservando a consultoria com Tom. Há feedback inicial positivo e plano de refinamento, sem dados de resultado. O vlog descreve book club, onboarding, projeto de editor e rotina; números do dia diferenciam contratos/receita e caixa de forma hesitante. Repete financiamento da mentoria com freelance e critério de entrada para clientes já ativos. Não converti pressão comercial em garantia de resultado.",
+      "qna_derived": 0,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "metricas_mensais_nps_alerta_abaixo_8",
+        "financiar_mentoria_educacao_sem_caixa",
+        "nicho_scale20_coaches_negocio_apos_analise_membros",
+        "equipe_enxuta_delegar_edicao_clientes_sistemas"
+      ],
+      "rejected_notes": [
+        "financial_numbers_ambiguous: receita/contratos do dia e caixa são hesitantes, não foram combinados nem usados como retorno comprovado.",
+        "sales_pressure_not_guarantee: promessas de ganhar mais rápido e necessidade universal de mentor não foram tratadas como evidência.",
+        "future_editor_test_not_result: teste para editor e estilo visual eram planos, não contratação ou efeito confirmado."
+      ],
+      "qna_rejected": 3
+    },
+    {
+      "video_id": "FcTeB3Hz8rU",
+      "title": "your personal brand has ZERO personality (how to fix it)",
+      "published_at": "2026-04-25",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 482 segmentos. Tom critica a diluição da voz pelo uso de IA para ampliar volume de conteúdo e apresenta Attractive Character Diamond, com visão, valores, antagonismos e traços pessoais. Explica exercícios para cada ponto e que a personalidade aparece pelo tom e pela história. Em contraste com a fonte de 2024, esclarece que vices aqui não são cigarro ou bebida, mas peculiaridades e falhas. Resultados financeiros e pontos de dados são alegações; não demonstram causalidade do framework.",
+      "qna_derived": 1,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0076"
+      ],
+      "merged_intents": [
+        "hipotese_teste_mercado_revisao_conteudo"
+      ],
+      "rejected_notes": [
+        "reported_results_not_causal: receita, vitórias de clientes e milhões de pontos de dados não comprovam eficácia causal do diamond.",
+        "universal_ai_prediction_unverified: afirmações sobre ausência de futuro para influenciadores de IA são opiniões/previsões."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "bAYKb4S3r9c",
+      "title": "If you're ambitious, broke and in your 20s or 30s, please watch this",
+      "published_at": "2025-08-23",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 432 segmentos. Tom lista 13 mudanças pessoais: tratar trabalho como brincadeira; retirar notícias; bloquear apps antes de criar; reduzir medo; preparar estado positivo; estudar referências; rever crenças sobre dinheiro; priorizar resultado do cliente; adotar identidade de criador; ler livros; investir em formação; focar clientes em vez de concorrentes; e responder a conflitos com compaixão. O material amplia intenções já registradas. Afirmações sobre universo, dinheiro infinito, comportamento fixado aos cinco anos, causalidade do estado emocional e retorno garantido foram delimitadas ou rejeitadas.",
+      "qna_derived": 0,
+      "qna_merged": 5,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "mentalidade_fear_faith_abundance_recaidas",
+        "moat_diferenciacao_dados_decisoes",
+        "financiar_mentoria_educacao_sem_caixa",
+        "controle_de_notificacoes_badges_e_tempo_de_uso",
+        "opposite_method_referencias_lacunas_adotar_substituir_habitos"
+      ],
+      "rejected_notes": [
+        "psychology_unsupported: comportamento supostamente fixado aos cinco anos não foi reproduzido como fato científico.",
+        "metaphysical_and_financial_guarantee: universo, dinheiro infinito e retorno inevitável não foram tratados como fatos ou garantias.",
+        "causality_unproven: as 13 mudanças e o crescimento financeiro são associação autobiográfica, não prova causal."
+      ],
+      "qna_rejected": 3
+    },
+    {
+      "video_id": "DogSwnCrNZc",
+      "title": "Why Skool Will Make Alex Hormozi Billions (And You Millions)",
+      "published_at": "2024-01-28",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 425 segmentos. Tom argumenta que a oportunidade de microeducação vai além de marketing e usa jardinagem, animais e habilidades profissionais como exemplos. Explica Skool como infraestrutura pronta para compartilhar conhecimento que antes exigia plataforma própria. Preço histórico de cerca de US$100/mês, valorizações e previsões não foram tratados como atuais. Há defesa promocional forte, ridicularização de críticos e garantias de enriquecimento sem suporte; não foram repetidas como conclusões.",
+      "qna_derived": 1,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0077"
+      ],
+      "merged_intents": [
+        "equacao_sucesso_tempo_plano_clareza_accountability",
+        "inicio_criador_habilidade_demanda_plataforma_consistencia"
+      ],
+      "rejected_notes": [
+        "unfounded_platform_wealth_guarantee: previsões de bilhões para fundadores e milhões para usuários não foram usadas como resultados ou garantias.",
+        "argument_from_authority_not_validation: investimento de celebridade e ridicularização de críticos não demonstram que a oportunidade seja legítima ou lucrativa.",
+        "historical_and_market_claims_unverified: história universitária, valorações e projeções foram mencionadas sem validação externa e não geraram Q&A factual."
+      ],
+      "qna_rejected": 3
+    },
+    {
+      "video_id": "1I8sZNBfVhg",
+      "title": "I'm 37. Here's How I Escaped The 9-5 and Made My First $1m",
+      "published_at": "2026-05-02",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 454 segmentos. Vlog de esqui reconstrói cinco lições pessoais: curiosidade, confiança no próprio percurso, agir com fé, procurar inspiração/visão e imersão em habilidades; encerra com empreendedorismo como desenvolvimento e serviço. O exercício Future Vision de escrever o próximo ano amplia o exercício de visão já catalogado. A imersão no esqui é metáfora autobiográfica de aprendizagem. Declarações de que tudo dá certo, a conspiração de elites e o retorno inevitável ao risco não foram adotadas como fatos.",
+      "qna_derived": 0,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "mentalidade_fear_faith_abundance_recaidas",
+        "visao_pessoal_carta_futuro_especificidade_e_retroengenharia",
+        "habilidade_repeticao_falha_iteracao_empreendedorismo_esporte"
+      ],
+      "rejected_notes": [
+        "universal_success_guarantee_unfounded: tudo dar certo e riscos sempre recompensados não são fatos verificáveis.",
+        "conspiracy_claim_unsupported: a narrativa de controle por elites não foi tratada como explicação factual.",
+        "education_spending_not_roi_proof: despesas de educação e receita são relatos e não comprovam retorno causal."
+      ],
+      "qna_rejected": 3
+    },
+    {
+      "video_id": "tUi4WL0n85M",
+      "title": "Alex Hormozi Invests In Sam Ovens SKOOL Platform (How You Can Profit Too)",
+      "published_at": "2024-01-14",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 270 segmentos disponíveis; a legenda termina abruptamente durante o anúncio de relançamento em março. Tom interpreta investimento de Hormozi em Skool, fala de comunidades GolfWRX/Dental Town e sugere três movimentos: criar em vez de só consumir, aprender um conjunto de habilidades de distribuição/negócio e elevar padrões com sistemas/hábitos. Projeções macro, UBI e perda universal de trabalho são alegações não verificadas. O final ausente impede confirmar o restante do anúncio.",
+      "qna_derived": 0,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "inicio_criador_habilidade_demanda_plataforma_consistencia",
+        "referencias_profissionais_shadowing_prova_networking"
+      ],
+      "rejected_notes": [
+        "macro_and_ubi_claims_unverified: projeções de economia/automação e narrativa de renda básica não foram adotadas como fatos.",
+        "incomplete_source_ending: a transcrição termina no meio do anúncio de relançamento, sem completar o nome da plataforma."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "XaxSASst-SA",
+      "title": "How I Close $164K/Month Without Sales Calls (You Only Need TWO Metrics)",
+      "published_at": "2025-12-06",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 384 segmentos. Tom apresenta horas mensais de visualização de conteúdo longo e tamanho da lista como métricas de alavancagem, descreve o formato semanal simplificado de Rick e a conversão por convite ao e-mail. Principal atualização documental: ele reconhece expressamente que a regra 7-11-4 foi atribuída incorretamente ao Google e distingue a regra da ideia ZMOT. A correção é registrada como declaração posterior do autor, sem validar a história externa. Resultados de alunos e estatísticas de desistência de criadores não são auditados.",
+      "qna_derived": 0,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "regra_7114_atribuida_google_horas_contatos_canais_confianca",
+        "metricas_alavancagem_tempo_atencao_email_list",
+        "formato_conteudo_frictionless_testar",
+        "venda_sem_call_janela_waitlist_documento"
+      ],
+      "rejected_notes": [
+        "creator_dropout_statistics_unverified: estatísticas de oito/cinquenta/cem episódios não têm fonte auditável no vídeo.",
+        "two_metrics_not_guarantee: mil visualizações e mil e-mails não demonstram caminho garantido a sete dígitos."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "-X5mWCsv2Ss",
+      "title": "The Simplest Framework To Make More Money In Online Business ($0-$50k+/month System)",
+      "published_at": "2024-08-04",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 505 segmentos. Tom mostra quatro sistemas em nomenclatura de 2024: entrega/oferta, atração/anúncio, criação de clientes de entrada/comunidade e conversão/vídeo. Uma oferta tem acessos distintos, com capacidade limitada; lista e grupo são camadas diferentes. Regra operacional nova: alternar a promoção da oferta de entrada e da oferta principal, sem sobreposição. Afirmações financeiras e atribuição da regra 7-11-4 ao Google são históricas e não confirmadas, com retratação posterior em outra fonte.",
+      "qna_derived": 0,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "four_systems_fascinate_educate_invite_transform",
+        "venda_sem_call_janela_waitlist_documento",
+        "access_stack_async_sync_capacity",
+        "behind_the_curtains_workshop_para_cliente"
+      ],
+      "rejected_notes": [
+        "financial_caption_ambiguity: limites e meta mensal têm transcrição imprecisa, sem cálculo exato derivado.",
+        "historical_google_attribution: atribuição de 7-11-4 ao Google foi posteriormente contestada pelo próprio autor."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "7fLYMu9hP9A",
+      "title": "The EXACT System I Use To Close $150k/m With No Sales Calls",
+      "published_at": "2025-07-19",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 349 segmentos. Tom apresenta Chat to Close em marca, conversas e fechamento; detalha hierarquia de sinais de intenção, critérios quatro/cinco estrelas e conversa com saída sem pressão. Define fechamento como próximo passo e exemplifica cinco conversas qualificadas diárias. Conteúdo longo é condição anterior ao uso de documento. Receita, abandono de calls e previsão de morte das calls são declarações, sem validade universal ou causalidade demonstrada.",
+      "qna_derived": 1,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0078"
+      ],
+      "merged_intents": [
+        "venda_sem_call_janela_waitlist_documento",
+        "dm_seguidor_novo_permissao_desafio_qualificacao"
+      ],
+      "rejected_notes": [
+        "sales_calls_prediction_unverified: desaparecerem em dez anos é previsão pessoal, não fato.",
+        "revenue_no_causality: US$530 mil recebidos e ausência de calls são autorrelatos sem prova causal."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "do_ySFuM11A",
+      "title": "Generate 4,121 Leads From One Instagram Reel Using ManyChat (No Landing Pages)",
+      "published_at": "2024-10-24",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 372 segmentos. Tom mostra o fluxo geral ManyChat para capturar e-mails, adicionar à lista e sequência de boas-vindas do ConvertKit e encaminhar para vídeo longo sem landing page. Não revela a configuração técnica, oferecendo template duplicável em workshop. O modelo e a diferença entre grupo Skool e lista de e-mail repetem fontes existentes. Quatro mil e-mails, milhares de envios e novos contratos são números relatados, sem comprovação de qualidade ou atribuição causal.",
+      "qna_derived": 0,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "manychat_comment_email_youtube",
+        "behind_the_curtains_workshop_para_cliente",
+        "crescimento_criador_leverage_trap_e_gargalos"
+      ],
+      "rejected_notes": [
+        "technical_howto_withheld: o vídeo não ensina configuração completa de ManyChat; não inventei gatilhos ou integração.",
+        "count_not_quality: quatro mil e-mails e onze clientes são alegações, sem comprovação de atribuição ou qualificação."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "6xkyjjjIzR0",
+      "title": "How To Level Up Your Life And Business (Create Your New Identity)",
+      "published_at": "2024-04-14",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 351 segmentos. Apesar do título sobre identidade, a exposição trata duas pontas de um negócio de aquisição/conversão/entrega: capacidade pessoal e capacidade de gerar cliente satisfeito/prova. Tom usa a analogia do encanamento, KPIs, crescimento e consolidação e relata pausar aquisição para reforçar programa. O exercício de identidade é citado como recurso externo, sem ensinar seus passos; não reconstruí um worksheet ausente. A explicação evolucionária de ansiedade/procrastinação não foi tratada como diagnóstico.",
+      "qna_derived": 0,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "gargalos_high_ticket_cascata_nove_etapas",
+        "crescimento_criador_leverage_trap_e_gargalos"
+      ],
+      "rejected_notes": [
+        "worksheet_not_present: o exercício de identidade é apontado em outro curso, mas seus passos não são ensinados nesta fonte.",
+        "psychology_not_diagnosis: ansiedade, procrastinação e resposta evolucionária não foram usadas como diagnóstico de gargalo pessoal."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "kirAlm9IpKM",
+      "title": "I Can’t Believe I Built The Dream Creator Business",
+      "published_at": "2025-12-21",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 364 segmentos. Tom reflete sobre 2025, liberdade para acompanhar a namorada e férias; relata ano de consolidação, reconstrução da empresa e dificuldade em definir próximo objetivo após realizar desejos materiais. Para 2026 anuncia marketing mais orientado a ajudar, foco trimestral em conteúdo curto, temporadas de oito semanas de trabalho e quatro de recuperação e possível contratação para coleta de vitórias. São planos da gravação, não fatos futuros confirmados.",
+      "qna_derived": 0,
+      "qna_merged": 4,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "cadencia_trimestral_recuperar_revisar_sprint",
+        "captura_prova_primeira_vitoria_case_study",
+        "conteudo_mundo_conviccao_historia_transformacao",
+        "crescimento_criador_leverage_trap_e_gargalos"
+      ],
+      "rejected_notes": [
+        "future_plan_not_completion: contratação, temporada e foco de conteúdo são planos de dezembro de 2025.",
+        "lifestyle_reflection_not_method: viagens, carro e poder de consumo são experiências, sem método adicional de resultado."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "sEtO0497TaY",
+      "title": "How To Get Ahead Of 99% Of People (Quit Being Average)",
+      "published_at": "2025-04-27",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 304 segmentos. Tom narra tentativa de outras carreiras e estágio em tecnologia enquanto mantinha renda odontológica. Resume três princípios pessoais: gostar do processo, foco em uma habilidade/oferta e pequenas melhorias por conhecimento aplicável. O contraste concreto entre ler sobre grandes equipes sem ter equipe e ler sobre assistente virtual ao contratar sustenta Q&A novo sobre escolha de conhecimento. A regra 1%/37 vezes não foi apresentada como ganho medido e promessas de grandeza não foram tratadas como garantia.",
+      "qna_derived": 1,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0079"
+      ],
+      "merged_intents": [
+        "criar_regras_de_negocio_alinhadas_a_valores",
+        "transicao_de_carreira_teste_em_paralelo_renda_e_compromisso"
+      ],
+      "rejected_notes": [
+        "one_percent_not_measured: 1% ao dia e 37 vezes em um ano são analogia matemática, não evolução observada.",
+        "greatness_guarantee_unfounded: perseguir grandeza não garante sucesso ou segurança."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "nG67fw4UItE",
+      "title": "my 25 year old dream finally came true",
+      "published_at": "2025-06-10",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 373 segmentos. Unboxing de equipamento de golfe contém um exemplo de recompensa adiada e critérios pessoais de fitting: aparência do ferro, modelo mais tolerante no ferro quatro, shaft, peso, alinhamento e grips. Tom associa parte da distância esperada à diferença de loft entre conjuntos. Não há prova de ganho em campo, aconselhamento profissional ou avaliação independente; marcas e números são os que ele relata possuir, não especificação de compra atual.",
+      "qna_derived": 1,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0080"
+      ],
+      "merged_intents": [
+        "profit_first_contas_separadas_pagamento_empreendedor_gratificacao_adida"
+      ],
+      "rejected_notes": [
+        "equipment_performance_unverified: expectativa de distância maior não foi testada na fonte."
+      ],
+      "qna_rejected": 1
+    },
+    {
+      "video_id": "1tw6V5dPhfg",
+      "title": "heading down now",
+      "published_at": "2024-09-29",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 282 segmentos. Tom documenta migração da restrição de volume de leads para ascensão/conversão após automação e crescimento no Instagram. Relata orientação de coach para reduzir YouTube e e-mails, manter Instagram e consertar sistemas. Descreve início do Scale 20 com feedback de dez dias e intenção multianual; não considerei feedback inicial como eficácia comprovada. Critério de entrada de setembro de 2024 difere de fases posteriores, preservado com data.",
+      "qna_derived": 0,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "nicho_scale20_coaches_negocio_apos_analise_membros",
+        "crescimento_criador_leverage_trap_e_gargalos"
+      ],
+      "rejected_notes": [
+        "early_feedback_not_efficacy: dez dias de feedback positivo não demonstram resultados do programa.",
+        "lead_count_not_conversion: relato de mil leads em uma semana não comprova qualidade ou vendas atribuídas à automação."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "WiC3PD4sh90",
+      "title": "How To Grow An Audience So Fast It Feels Like Cheating",
+      "published_at": "2025-05-20",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 252 segmentos. Tom organiza Instagram em otimizar perfil, modelar referências, extrair ideias, modificar, manter consistência e usar stories para oferta. Registra intenção explícita de copiar de perto primeiros cinco segundos/gancho e estrutura, tensionando fontes que defendem adaptação sem cópia. O fluxo ManyChat para e-mail e YouTube é reiterado. Novo Q&A concentra-se em stories como episódios com bastidores e convites. Crescimento e efeito sobre algoritmo são declarações, não relações demonstradas.",
+      "qna_derived": 1,
+      "qna_merged": 3,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0081"
+      ],
+      "merged_intents": [
+        "pesquisa_conteudo_validado_adaptacao_propria",
+        "formato_conteudo_frictionless_testar",
+        "protocolo_follow_me_anuncio_perfil_prova_jornada"
+      ],
+      "rejected_notes": [
+        "algorithm_causality_unverified: crescimento e consistência não provam regra do algoritmo.",
+        "close_copy_tension_preserved: a orientação de replicar gancho quase literalmente foi documentada como tensão, sem ser convertida em prova de originalidade ou autorização."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "snu9dzQOMmg",
+      "title": "The ONLY Decision You Need To Make Before 2026",
+      "published_at": "2025-12-03",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 251 segmentos. Tom relata mastermind com educadores mais experientes, atenção à entrega e exercício de oito minutos por gargalo durante conversa entre pares. Sugere avaliar se o grupo traz visão de próximos passos e pessoas adiante. Anuncia profissionalizar conteúdo em formato e cadência no ano seguinte. Patrimônio coletivo, retorno garantido e generalização de que todos os educadores cuidam de clientes não foram tratados como fatos.",
+      "qna_derived": 1,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0082"
+      ],
+      "merged_intents": [
+        "formato_conteudo_frictionless_testar"
+      ],
+      "rejected_notes": [
+        "wealth_and_roi_unverified: patrimônio coletivo e vencer sempre ao investir são afirmações sem prova.",
+        "future_professionalization_not_done: metas de conteúdo para 2026 não foram tratadas como execução confirmada."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "UV7Ny2I_OCE",
+      "title": "Your Race. Your Rules. Your Success.",
+      "published_at": "2024-07-20",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 227 segmentos. Tom fala de comparação social, ritmos distintos para modelos de negócios diferentes, paciência e necessidade de direção sem previsão exata. Relata levar cerca de um ano para recuperar receita de negócio anterior em outro modelo. Há grupo informal com prêmio de viagem, mas sem método de gestão completo. Os prazos e a carreira futura de trinta anos são ilustrações e opiniões, não garantias.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0083"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [
+        "career_time_not_guarantee: a conta de trinta anos de carreira restante é ilustrativa e não contempla todas as circunstâncias pessoais."
+      ],
+      "qna_rejected": 1
+    },
+    {
+      "video_id": "oA0rB3ppVs0",
+      "title": "you are the only competition",
+      "published_at": "2025-02-28",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 251 segmentos. Tom apresenta estúdio, plano de um vídeo no canal principal e uma aula em outro canal e expectativas de crescimento após pausa para construir fundamentos. A maior parte restante é reflexão autobiográfica sobre paciência e viradas em partidas de golfe. Modelos de equipamento são falados com incerteza; não gerei especificação de setup ou recomendação técnica. Crescimento sem postar e metas futuras permanecem autorrelatos.",
+      "qna_derived": 0,
+      "qna_merged": 2,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "escolha_de_canal_curto_longo",
+        "comparacao_trajetoria_referencias_direcao_sem_prazo_universal"
+      ],
+      "rejected_notes": [
+        "equipment_names_uncertain: modelos de câmera/microfone são ditos com incerteza, sem especificação técnica inferida.",
+        "future_schedule_and_results: metas de seguidores e prêmios futuros não são realizações confirmadas."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "dWpmqcMyFHw",
+      "title": "The Simple Way To Avoid Creative Burnout",
+      "published_at": "2025-11-01",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 176 segmentos. Tom descreve temporadas editoriais de oito semanas ativas e quatro de pausa, acordo prévio com editor e planejamento antecipado de títulos, ideias e capas. Relata teste de dezesseis vídeos em oito semanas e suspensão de aulas por falta de capacidade enquanto reconstruía Scale 20. Não é protocolo clínico de prevenção de burnout: sucesso do teste e sustentabilidade são avaliações pessoais e o plano de 2026 ainda era futuro.",
+      "qna_derived": 1,
+      "qna_merged": 0,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [
+        "YS-0084"
+      ],
+      "merged_intents": [],
+      "rejected_notes": [
+        "burnout_prevention_unproven: a experiência de pausa não constitui tratamento ou garantia de prevenção de burnout.",
+        "next_year_schedule_not_confirmed: cronograma de 2026 é plano da gravação de outubro de 2025."
+      ],
+      "qna_rejected": 2
+    },
+    {
+      "video_id": "C6Ya5bOQ7J4",
+      "title": "The Single Mindset Shift To Unlock Your Dream Business",
+      "published_at": "2024-09-07",
+      "transcript_status": "ok",
+      "read_status": "read_full",
+      "source_group": "youtube_base_additional",
+      "reading_notes": "Lidos integralmente os 175 segmentos. Tom descreve competição amigável e referências de cinco a dez anos como direção para aprender habilidades e elevar qualidade da própria entrega. Reconhece que redes mostram só parte da vida de alguém e que a direção pode mudar. Ao final diz que a competição é consigo mesmo. Alegações de dinheiro infinito e vantagem universal de gamers são opiniões não fundamentadas; não foram incorporadas como fatos.",
+      "qna_derived": 0,
+      "qna_merged": 1,
+      "qna_rejected_duplicate": 0,
+      "qna_ids": [],
+      "merged_intents": [
+        "comparacao_trajetoria_referencias_direcao_sem_prazo_universal"
+      ],
+      "rejected_notes": [
+        "infinite_money_and_gamer_advantage_unverified: generalizações sobre dinheiro e gamers não foram sustentadas.",
+        "competitive_success_not_guarantee: comparar produto e buscar mentoria não demonstra sucesso inevitável."
+      ],
+      "qna_rejected": 2
+    }
+  ],
+  "assigned_total": 75,
+  "seed_comparison": {
+    "path": "../../controle/qna-youtube-seed-58.jsonl",
+    "item_count": 58,
+    "use": "deduplication comparison only, not evidence"
+  },
+  "coverage_by_group": {
+    "youtube_supplement": {
+      "source_inventory": "../../youtube/supplement/inventory.jsonl",
+      "assigned_total": 37,
+      "videos_read": 37,
+      "videos_pending": 0,
+      "video_ids": [
+        "ZkjphHN88RU",
+        "M1Re0Ju7_5E",
+        "kN3XT_pvXmA",
+        "cvVbvcwtxUk",
+        "S96BgfEZwRU",
+        "rHJxA4y2VXo",
+        "XAmpN-A9pjA",
+        "88Pj8W235UQ",
+        "gXwDbpuOH-s",
+        "WiEuUoqH6YY",
+        "uNXdDQHArxg",
+        "ULVe_6G0L0A",
+        "c4Up4oVfE-U",
+        "CDPcZV2fSBs",
+        "qgvfFD7tLl4",
+        "yBPoeNafa7U",
+        "7AZgYgv6vZk",
+        "92ot5fe2YTs",
+        "DaXjkTrxIOA",
+        "UX4P_8mMkGw",
+        "MWMy_2nUyBQ",
+        "Ne_ItFiTWs4",
+        "GJmmjc8gCmc",
+        "RRlaeNW10pw",
+        "sfXnEP1fZ68",
+        "Ov0gjUgt0ZI",
+        "Cthk3YW7qRA",
+        "AmdnTY7UXBk",
+        "x351JO-2lOE",
+        "BYk9sy9qO10",
+        "XtZ6Fb7mrws",
+        "EV96RBFgY-c",
+        "NLGyk8cDG6o",
+        "YjR6ND2My-s",
+        "-5pI4BtTQXA",
+        "buXgbw6nubc",
+        "i1ItLBGt7bk"
+      ],
+      "qna_derived": 55,
+      "enrichments": 18,
+      "qna_rejected": 13,
+      "qna_merged": 32
+    },
+    "youtube_base_additional": {
+      "source_inventory": "../../youtube/inventory.jsonl",
+      "assigned_total": 38,
+      "videos_read": 38,
+      "videos_pending": 0,
+      "video_ids": [
+        "fqK1IqX3FBc",
+        "00ZqveioE9w",
+        "wZ-Ih7r0N-4",
+        "0Bfosr1YtBQ",
+        "5Xqo28UGyhA",
+        "UHonjKrnqFw",
+        "cUGyiCsE9VY",
+        "CthkYmKeNio",
+        "whP_4cnkXiA",
+        "V-ZWuq3Ht5E",
+        "OZi9uaI2Fu0",
+        "LcGDQOv8k6Y",
+        "SR_0jVfImGQ",
+        "UPyhq7oeZo0",
+        "q-R2IWBiaEw",
+        "tVCxeKRlEqo",
+        "6M469Kn-cYA",
+        "IigEJ9TJDSM",
+        "FcTeB3Hz8rU",
+        "bAYKb4S3r9c",
+        "DogSwnCrNZc",
+        "1I8sZNBfVhg",
+        "XaxSASst-SA",
+        "-X5mWCsv2Ss",
+        "7fLYMu9hP9A",
+        "do_ySFuM11A",
+        "6xkyjjjIzR0",
+        "kirAlm9IpKM",
+        "sEtO0497TaY",
+        "nG67fw4UItE",
+        "1tw6V5dPhfg",
+        "tUi4WL0n85M",
+        "WiC3PD4sh90",
+        "snu9dzQOMmg",
+        "UV7Ny2I_OCE",
+        "oA0rB3ppVs0",
+        "dWpmqcMyFHw",
+        "C6Ya5bOQ7J4"
+      ],
+      "videos": [
+        {
+          "video_id": "fqK1IqX3FBc",
+          "title": "Case Study: How Louis Hit His First $130k Month (Without Sales Calls!)",
+          "published_at": "2025-09-09",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Percorridos integralmente os 1.300 segmentos. Lewis relata uma oferta em francês para formação de coaches de fitness: combina fundamentos de treino e nutrição com aplicação prática, comunicação e resultados de clientes. Ele situa a oportunidade no mercado francófono, onde percebe menos concorrentes diretos e recomenda analisar o que eles oferecem. No caso apresentado, diz ter dispensado chamadas de venda como rotina, mantendo poucas chamadas curtas para prospects já informados e liberando tempo para produto, clientes e conteúdo. A conversa também descreve tentativa de formatos: reels e podcast, vlog misturado a educação no YouTube e posterior preferência por aulas formais em estúdio; métricas de receita/audiência são autorrelatos sem verificação independente.",
+          "qna_derived": 2,
+          "qna_merged": 2,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0056",
+            "YS-0057"
+          ],
+          "merged_intents": [
+            "venda_sem_call_janela_waitlist_documento",
+            "formato_conteudo_frictionless_testar"
+          ],
+          "rejected_notes": [],
+          "qna_rejected": 0,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "00ZqveioE9w",
+          "title": "claude just gave me my $5m/year scaling plan",
+          "published_at": "2026-05-16",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Percorridos integralmente os 1.232 segmentos. No balanço trimestral, Tom explica que reposicionou a consultoria para clientes com tração, alterou pagamentos à mensalidade e investiu em sistemas/IA, aceitando menor caixa imediato em favor de LTV e robustez de longo prazo. A mudança de público e mensagem passou de gargalo de capacidade para gargalo de demanda; ele observa que marketing novo leva meses para atrair o público correto e diferencia a mensagem para iniciantes (tração) e avançados (tempo/táticas). Também relata os limites de usar apenas uma conta ou sem reservas para aplicar Profit First e os objetivos de equipe/conteúdo. Valores de faturamento, perdas, metas e resultados são autorrelatos do apresentador; a proposta de crescimento futuro é plano, não resultado comprovado.",
+          "qna_derived": 1,
+          "qna_merged": 3,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0058"
+          ],
+          "merged_intents": [
+            "pricing_antecipado_split_transicao_recorrencia",
+            "nicho_scale20_coaches_negocio_apos_analise_membros",
+            "ai_assistant_ip_base_context_prompt_testes"
+          ],
+          "rejected_notes": [],
+          "qna_rejected": 0,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "wZ-Ih7r0N-4",
+          "title": "How To Make Success Inevitable In Coaching or Consulting Businesses",
+          "published_at": null,
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Percorridos integralmente os 1.145 segmentos. Tom apresenta, em uma sessão de grupo sobre Creator Launch, um mapa de modos de falha do cliente: listar onde o cliente pode travar, associar uma intervenção e marcar se ela será feita pelo provedor ou em conjunto. A seleção deve considerar preferência do cliente, risco de execução e esforço relativo; registrar o progresso em uma lista interna detalhada, mostrando ao cliente uma versão simplificada apenas com o que é oportuno. O mapa também pode estruturar conteúdo público e a oferta de implementação/acompanhamento. O próprio apresentador descreve a proposta como versão inicial em desenvolvimento, não sistema validado universalmente.",
+          "qna_derived": 2,
+          "qna_merged": 2,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0059",
+            "YS-0060"
+          ],
+          "merged_intents": [
+            "oferta_4ps_pessoa_problema_plano_promessa",
+            "conteudo_mundo_conviccao_historia_transformacao"
+          ],
+          "rejected_notes": [],
+          "qna_rejected": 0,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "0Bfosr1YtBQ",
+          "title": "The 8 Steps To Future Proof Your Creator Business (Do Them ASAP)",
+          "published_at": "2026-03-07",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Percorridos integralmente os 964 segmentos. Tom organiza um “digital moat” para criadores em oito ativos: dados/insights próprios, propriedade intelectual e bancos de recursos, provas/cases, presença consistente que gera familiaridade, mídia própria (email), IA em acelerantes/agentes/auditorias, comunidade que conecta online e presencial, e gosto/valores/estilo visual. Recomenda pontuar a situação atual e estruturar ativos com dados próprios, prova e distribuição; também descreve uma IA personalizada com dados do negócio e exemplos de métricas que considera alavancas. As explicações e resultados, inclusive os relatos de clientes, são declarações do apresentador e não foram verificados externamente; previsões sobre IA e mercado são opiniões.",
+          "qna_derived": 1,
+          "qna_merged": 5,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0061"
+          ],
+          "merged_intents": [
+            "moat_diferenciacao_dados_decisoes",
+            "captura_prova_primeira_vitoria_case_study",
+            "metricas_alavancagem_tempo_atencao_email_list",
+            "ai_assistant_ip_base_context_prompt_testes",
+            "formato_conteudo_frictionless_testar"
+          ],
+          "rejected_notes": [],
+          "qna_rejected": 0,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "5Xqo28UGyhA",
+          "title": "My $106,329 Per Month Game Plan (NEW Micro-Education Model)",
+          "published_at": "2024-05-13",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Percorridos integralmente os 935 segmentos. Tom relata como traduziu uma vida desejada em uma meta mensal: estimar custos de família, moradia, viagens, lazer, doações, reserva, educação e outros objetivos, somá-los e depois ajustar para impostos e margem de lucro. Durante a demonstração ele reconhece erro em sua conta e a transcrição contém valores/ moedas inconsistentes, então registrei o método sem tratar o alvo numérico como cálculo validado. Também descreve restrições de negócio alinhadas à vida que quer: menos de 20 horas semanais, chamadas para ajudar clientes em vez de vender, sem trabalho em fins de semana/noites, margem acima de 80% e equipe enxuta; essa era uma intenção/plano à época.",
+          "qna_derived": 1,
+          "qna_merged": 5,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0062"
+          ],
+          "merged_intents": [
+            "contraste_business_builder_lifestyle_entrepreneur",
+            "four_systems_fascinate_educate_invite_transform",
+            "venda_sem_call_janela_waitlist_documento",
+            "behind_the_curtains_workshop_para_cliente",
+            "pricing_antecipado_split_transicao_recorrencia"
+          ],
+          "rejected_notes": [],
+          "qna_rejected": 0,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "UHonjKrnqFw",
+          "title": "How To Grow A $10,000 Per Month Coaching Business On Skool (Step-By-Step Business Plan)",
+          "published_at": "2024-02-11",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Percorridos integralmente os 907 segmentos. Tom defende a microeducação de alto ticket como alternativa ao baixo ticket quando não há grande distribuição: vender para poucas pessoas pode exigir menos audiência, embora não seja regra universal. Expõe uma sequência para transformar habilidade em negócio educativo: aprender, criar conteúdo, praticar a habilidade, ensiná-la, formar comunidade e vender implementação/infraestrutura; complementa com fases de aquisição de habilidade, prova, comunidade e produto pago/ecossistema. Também usa a “tríade de influência” (personagem atraente, nova oportunidade e causa voltada ao futuro) e um funil de conteúdo/ads, comunidade, DM/chamada, cliente e case. Valores e números de mercado, terceiros e resultados são declarações não verificadas; o plano ainda usa calls de venda.",
+          "qna_derived": 1,
+          "qna_merged": 5,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0063"
+          ],
+          "merged_intents": [
+            "pesquisa_publica_interna_dores_desfechos",
+            "micro_offer_30d_janela_upgrade_validacao",
+            "conteudo_mundo_conviccao_historia_transformacao",
+            "four_systems_fascinate_educate_invite_transform",
+            "venda_sem_call_janela_waitlist_documento"
+          ],
+          "rejected_notes": [],
+          "qna_rejected": 0,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "cUGyiCsE9VY",
+          "title": "the EXACT Step-By-Step Path From 0 to $100k/Month As A Creator",
+          "published_at": "2025-07-13",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Percorridos integralmente os 808 segmentos. Tom descreve a “leverage trap” como uma fase inicial de trabalho pouco alavancado, depois a evolução de sua oferta para criadores. Relata ter feito cerca de 60 conversas de networking para identificar problemas de iniciantes e lançar uma cohort beta de 12 semanas para 15 pessoas, com o objetivo de obter resultados e depoimentos. Conta também como migrou de consultoria síncrona individual para atendimento majoritariamente assíncrono, limitando os espaços individuais. O crescimento é descrito como não linear e condicionado por gargalos; duração, números, preços e resultados são autorrelatos.",
+          "qna_derived": 1,
+          "qna_merged": 2,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0064"
+          ],
+          "merged_intents": [
+            "pesquisa_publica_interna_dores_desfechos",
+            "access_stack_async_sync_capacity"
+          ],
+          "rejected_notes": [],
+          "qna_rejected": 0,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "CthkYmKeNio",
+          "title": "I Completed The 4-Hour Work Week (Drive With Me Ep3)",
+          "published_at": "2025-10-05",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Percorridos integralmente os 882 segmentos. Tom reflete sobre desenhar a empresa conforme valores e restrições pessoais; relata eliminar novos atendimentos síncronos individuais, pois o suporte assíncrono podia responder em 24-48 horas, e compara o uso de chamadas de blueprint com o volume de perguntas. Distingue, em sua opinião, empreendedores motivados pelo negócio como jogo e os motivados por impacto/ajuda, dizendo que nenhum tipo é inerentemente certo ou errado. Também narra como a leitura de The 4-Hour Workweek influenciou sua visão de tempo e como, durante uma situação pessoal difícil, chegou a trabalhar cerca de uma hora por dia em alguns dias úteis. Alegações sobre ROI, volume de wins e projeções promocionais não foram convertidas em Q&A por não descreverem método e não terem verificação independente.",
+          "qna_derived": 1,
+          "qna_merged": 2,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0065"
+          ],
+          "merged_intents": [
+            "access_stack_async_sync_capacity",
+            "criar_regras_de_negocio_alinhadas_a_valores"
+          ],
+          "rejected_notes": [
+            "high_claim_no_method: afirmações de 1.48 milhão de pontos, 3.5 milhões de wins e retorno médio em 1.9 meses são promocionais e não acompanhadas de método ou amostra verificável; rejeitadas como Q&A prescritivo."
+          ],
+          "qna_rejected": 1,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "whP_4cnkXiA",
+          "title": "How To Escape The 9 to 5 In 90 Mins Per Day",
+          "published_at": "2024-06-08",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Percorridos integralmente os 781 segmentos. Tom apresenta seis princípios de gestão do tempo: estabelecer limites e dominar o calendário; proteger a atenção; clarificar metas por meio de visão, brain dumps e ajuda/accountability; organizar foco com metas mensais, prioridade diária e cronotipo; priorizar descanso e rotina noturna; e criar blocos de trabalho profundo, começando pela tarefa mais resistente. Relata ainda três alarmes para alternar entre escrita, treino e comunicação, além de um modelo de 90 minutos antes do expediente para projetos próprios. Recomendações de saúde mencionadas de passagem não foram transformadas em orientação; alegações sobre manifesto/quantum foram rejeitadas como não sustentadas.",
+          "qna_derived": 1,
+          "qna_merged": 1,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0066"
+          ],
+          "merged_intents": [
+            "controle_de_notificacoes_badges_e_tempo_de_uso"
+          ],
+          "rejected_notes": [
+            "high_stakes_personal_habits_excluded: não derivei orientação sobre nicotina, cafeína, exposição solar, banho frio ou meditação clínica; são hábitos pessoais sem validação no vídeo.",
+            "unsupported_scientific_claim: menções a manifestação e física quântica foram rejeitadas como explicação de produtividade."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "V-ZWuq3Ht5E",
+          "title": "How To Grow Your Coaching Or Consulting Business With One Simple Ad (OSA Protocol)",
+          "published_at": "2024-02-20",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Percorridos integralmente os 713 segmentos. Tom apresenta um protocolo de quatro passos para anúncios “Follow Me”: construir um banco de conteúdo gratuito sobre sete desafios do público, preparar perfil social com oferta/provas/próxima ação, impulsionar Reel ou carrossel com CTA para seguir e acompanhar métricas desde custo por seguidor até clientes/caixa. Detalha um roteiro de anúncio e sugere testar ângulos e audiências semanalmente. Também apresenta uma conta de métricas e orçamento para uma meta mensal, mas reconhece dificuldade com cálculo mental e recomenda usar planilha; a conta não incorpora claramente a taxa de comparecimento. Resultados, benchmarks, vendas e retorno são declarações não verificadas.",
+          "qna_derived": 2,
+          "qna_merged": 1,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0067",
+            "YS-0068"
+          ],
+          "merged_intents": [
+            "retargeting_de_conteudo_organico_para_audiencia"
+          ],
+          "rejected_notes": [
+            "no_qna_rejection: claims and benchmarks remain in records only with explicit author-reported limitations."
+          ],
+          "qna_rejected": 0,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "OZi9uaI2Fu0",
+          "title": "Building A Simple $1M/Year Consulting Business (Drive With Me Ep2)",
+          "published_at": "2025-09-22",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Percorridos integralmente os 797 segmentos. Tom descreve os resultados financeiros como novos contratos, reportando média de cerca de US$105 mil mensais e pico de US$194 mil em abril, além de elevar preços e limitar novas entradas. O foco operacional foi montar estrutura enxuta: editor de Instagram para liberar pesquisa e ideação, concierge de clientes, editor freelancer de YouTube e consultor de IA/sistemas. Relata implementar pipeline de dados, limpar informações para uso em IA e oferecer aos clientes uma versão inicial de assistente de decisão treinada em sua propriedade intelectual, com reconstrução planejada para as oito semanas seguintes. Os números e planos são autorrelatos; a gravação não confirma conclusão futura.",
+          "qna_derived": 1,
+          "qna_merged": 2,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0069"
+          ],
+          "merged_intents": [
+            "moat_diferenciacao_dados_decisoes",
+            "ai_assistant_ip_base_context_prompt_testes"
+          ],
+          "rejected_notes": [
+            "financial_metrics_self_report_no_operational_method: média de novos contratos, pico mensal, precificação e taxa de adesão não foram transformados em Q&A geral; definições e resultados não são verificados.",
+            "future_product_plan_unverified: a reconstrução da IA e a conclusão do programa até dezembro são planos da data da gravação, não resultados confirmados."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "LcGDQOv8k6Y",
+          "title": "How To Transform Your Life In 2024 (the Opposite Method)",
+          "published_at": "2023-11-28",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 719 segmentos da transcrição. Tom reconstrói sua entrada na odontologia privada por participação em fóruns, publicação de casos, networking, observação de profissionais e trabalho parcial antes de uma vaga integral. Apresenta quatro passos de mudança: escolher referências, identificar lacunas de habilidades, adotar hábitos e retirar hábitos que disputam o mesmo tempo. Sono, abstinência e benefícios de saúde aparecem como vivências/opiniões; não foram convertidos em orientação clínica. Há imprecisões cronológicas na fala sobre o surgimento das redes sociais.",
+          "qna_derived": 2,
+          "qna_merged": 0,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0070",
+            "YS-0071"
+          ],
+          "merged_intents": [],
+          "rejected_notes": [
+            "clinical_and_unverified_causality: relatos sobre álcool, nicotina, sono e saúde não foram convertidos em protocolo de tratamento.",
+            "chronology_unverified: a fala sobre Instagram ainda não existir em certas datas não foi tratada como cronologia confirmada."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "SR_0jVfImGQ",
+          "title": "Relax, you're about to be so rich...here's the gameplan",
+          "published_at": "2026-06-28",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 829 segmentos. Tom distingue faturamento/caixa de patrimônio, relata reinvestimento em educação e descreve fechar lacunas de habilidade com formação específica e mentores complementares. Reavalia solopreneurship como fase, planeja negócio de cinco pessoas e reconhece perder a liberdade de improvisar à medida que constrói estrutura. Os casos Richard/Lewis e os montantes são declarações promocionais, sem prova causal; afirmações de que tudo funciona ou de que a crença garante resultado foram rejeitadas como garantia.",
+          "qna_derived": 1,
+          "qna_merged": 3,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0072"
+          ],
+          "merged_intents": [
+            "mentoria_atalho_accountability_vetagem_integridade",
+            "equipe_enxuta_delegar_edicao_clientes_sistemas",
+            "guardrails_sem_copia_do_modelo_do_mentor"
+          ],
+          "rejected_notes": [
+            "unsupported_guarantee: a afirmação de que tudo funciona e de que fé garante o resultado é uma convicção do autor, não uma garantia sustentada.",
+            "selection_and_causality: exemplos de alunos bem-sucedidos não demonstram que gastar mais em formação causa o crescimento."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "UPyhq7oeZo0",
+          "title": "Case Study: How Patricia Went From $0 to $37k/m in 6 Months With Her Education Business",
+          "published_at": "2025-08-19",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 636 segmentos. Patricia relata formação e carreira em engenharia de software, saída do emprego e criação de programa de carreira para profissionais hispanofalantes buscarem oportunidades no exterior, trabalhando perfil e entrevistas. A conversa cobre tempo de compra, investimento, restrições de carreira e resultados alegados de US$37 mil em junho, sem detalhar receita ou comprovar o número. Tom reforça simplicidade de educação em outro idioma e modelos adaptáveis a preferências; Patricia descreve planos de contratar assistente e coaches especialistas. Material majoritariamente de caso, incorporado a intenções existentes.",
+          "qna_derived": 0,
+          "qna_merged": 3,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "timeline_de_compra_sinalizacao",
+            "guardrails_sem_copia_do_modelo_do_mentor",
+            "mercado_linguistico_oportunidade_analise_concorrentes"
+          ],
+          "rejected_notes": [
+            "financial_case_not_causal: o mês de US$37 mil é relato promocional, sem definição contábil e sem prova causal da mentoria.",
+            "inspirational_risk_not_generalized: apostar em si e sair de um bom emprego são experiências pessoais, não recomendações universais.",
+            "future_hires_unverified: assistente virtual e coaches especializados são planos declarados, sem execução confirmada."
+          ],
+          "qna_rejected": 3,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "q-R2IWBiaEw",
+          "title": "More Followers Won’t Make You Rich In 2025, But This Will",
+          "published_at": "2024-12-15",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 595 segmentos. Tom explica pré-venda por conteúdo longo, confiança gradual, tempo de compra e ofertas behind-the-curtains. Define sales assets, cinco formatos e um roteiro de sete partes. Acrescenta Authority Diamond, traços pessoais e distribuição de vídeos em podcast. As alegações de pesquisa 7-11-4, queda de confiança e superioridade universal do YouTube não foram verificadas. O exemplo financeiro de Dan contém números incompatíveis na legenda e foi excluído como prova numérica. No fechamento, o checklist de sete partes foi separado da definição/formatos de sales assets, encaminhados como fonte a YB-0035.",
+          "qna_derived": 1,
+          "qna_merged": 5,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0073"
+          ],
+          "merged_intents": [
+            "conteudo_mundo_conviccao_historia_transformacao",
+            "behind_the_curtains_workshop_para_cliente",
+            "timeline_de_compra_sinalizacao",
+            "escolha_de_canal_curto_longo",
+            "ativo_venda_sintese_valor_atracao_conversao_formatos_distribuicao"
+          ],
+          "rejected_notes": [
+            "external_research_unverified: 7-11-4, índice de confiança e participação de streaming são alegações secundárias não checadas.",
+            "numeric_caption_conflict: o caso de Dan contém valores incompatíveis na legenda; não foi usado como prova de receita."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "tVCxeKRlEqo",
+          "title": "the EXACT path to $20.000/mo (without funnels, cold outreach or sales calls)",
+          "published_at": "2024-11-30",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 534 segmentos. Introdução à série descreve passagem de agência para consultoria, regras pessoais de ausência de calls, poucas horas e simplicidade, lifecycle de lead/customer/client/case study e desenho de trás para frente: oferta, vídeo, comunidade/email e anúncio. Ao final propõe inventário de quatro medidas atuais. O financiamento da mentoria aparece com possível erro de reconhecimento no valor total; não inferi correção. Projeções da economia criadora, 7-11-4 e ROAS são citações ou relatos não verificados.",
+          "qna_derived": 1,
+          "qna_merged": 3,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0074"
+          ],
+          "merged_intents": [
+            "four_systems_fascinate_educate_invite_transform",
+            "criar_regras_de_negocio_alinhadas_a_valores",
+            "financiar_mentoria_educacao_sem_caixa"
+          ],
+          "rejected_notes": [
+            "unverified_7_11_4_and_market_projection: pesquisas e previsão de mercado não foram validadas.",
+            "reported_roas_not_causal: o retorno de anúncios e resultados de clientes não sustentam uma vantagem universal de flywheel sobre funil.",
+            "transcript_financial_ambiguity: valores de receita e preço de mentoria têm possíveis erros de legenda e não foram corrigidos por adivinhação."
+          ],
+          "qna_rejected": 3,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "6M469Kn-cYA",
+          "title": "Ep 4 - BTS: Building A $1m Per Year Solo Consulting Biz | Thursday",
+          "published_at": "2025-02-06",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 596 segmentos. Vlog inclui planejamento de projetos, masterclass de convidado, book club e práticas pessoais de alimentação/treino, mas a exposição principal é sobre duas crenças que Tom diz ter revisado: culpa ou julgamento associado a dinheiro e autodefinição como não criativo. O primeiro caso envolve conversa com os pais e o segundo reavaliação de evidências de trabalhos já realizados. Não tratei sintomas visuais, fitness ou causalidade de crenças sobre renda como orientação clínica ou fato científico.",
+          "qna_derived": 1,
+          "qna_merged": 1,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0075"
+          ],
+          "merged_intents": [
+            "mentalidade_fear_faith_abundance_recaidas"
+          ],
+          "rejected_notes": [
+            "clinical_excluded: sintomas de visão, hábitos de alimentação, treino e dispositivos aparecem como vivências pessoais, sem avaliação clínica.",
+            "unsupported_causality: sucesso financeiro após revisão de crenças não comprova causalidade."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "IigEJ9TJDSM",
+          "title": "reality of making $27,800 in a day as an online consultant",
+          "published_at": "2025-02-07",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 549 segmentos. Tom relata primeira fase de novo CRM em Airtable, migração de dados e função do concierge Ed restrita a dados/comunicação, preservando a consultoria com Tom. Há feedback inicial positivo e plano de refinamento, sem dados de resultado. O vlog descreve book club, onboarding, projeto de editor e rotina; números do dia diferenciam contratos/receita e caixa de forma hesitante. Repete financiamento da mentoria com freelance e critério de entrada para clientes já ativos. Não converti pressão comercial em garantia de resultado.",
+          "qna_derived": 0,
+          "qna_merged": 4,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "metricas_mensais_nps_alerta_abaixo_8",
+            "financiar_mentoria_educacao_sem_caixa",
+            "nicho_scale20_coaches_negocio_apos_analise_membros",
+            "equipe_enxuta_delegar_edicao_clientes_sistemas"
+          ],
+          "rejected_notes": [
+            "financial_numbers_ambiguous: receita/contratos do dia e caixa são hesitantes, não foram combinados nem usados como retorno comprovado.",
+            "sales_pressure_not_guarantee: promessas de ganhar mais rápido e necessidade universal de mentor não foram tratadas como evidência.",
+            "future_editor_test_not_result: teste para editor e estilo visual eram planos, não contratação ou efeito confirmado."
+          ],
+          "qna_rejected": 3,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "FcTeB3Hz8rU",
+          "title": "your personal brand has ZERO personality (how to fix it)",
+          "published_at": "2026-04-25",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 482 segmentos. Tom critica a diluição da voz pelo uso de IA para ampliar volume de conteúdo e apresenta Attractive Character Diamond, com visão, valores, antagonismos e traços pessoais. Explica exercícios para cada ponto e que a personalidade aparece pelo tom e pela história. Em contraste com a fonte de 2024, esclarece que vices aqui não são cigarro ou bebida, mas peculiaridades e falhas. Resultados financeiros e pontos de dados são alegações; não demonstram causalidade do framework.",
+          "qna_derived": 1,
+          "qna_merged": 1,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0076"
+          ],
+          "merged_intents": [
+            "hipotese_teste_mercado_revisao_conteudo"
+          ],
+          "rejected_notes": [
+            "reported_results_not_causal: receita, vitórias de clientes e milhões de pontos de dados não comprovam eficácia causal do diamond.",
+            "universal_ai_prediction_unverified: afirmações sobre ausência de futuro para influenciadores de IA são opiniões/previsões."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "bAYKb4S3r9c",
+          "title": "If you're ambitious, broke and in your 20s or 30s, please watch this",
+          "published_at": "2025-08-23",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 432 segmentos. Tom lista 13 mudanças pessoais: tratar trabalho como brincadeira; retirar notícias; bloquear apps antes de criar; reduzir medo; preparar estado positivo; estudar referências; rever crenças sobre dinheiro; priorizar resultado do cliente; adotar identidade de criador; ler livros; investir em formação; focar clientes em vez de concorrentes; e responder a conflitos com compaixão. O material amplia intenções já registradas. Afirmações sobre universo, dinheiro infinito, comportamento fixado aos cinco anos, causalidade do estado emocional e retorno garantido foram delimitadas ou rejeitadas.",
+          "qna_derived": 0,
+          "qna_merged": 5,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "mentalidade_fear_faith_abundance_recaidas",
+            "moat_diferenciacao_dados_decisoes",
+            "financiar_mentoria_educacao_sem_caixa",
+            "controle_de_notificacoes_badges_e_tempo_de_uso",
+            "opposite_method_referencias_lacunas_adotar_substituir_habitos"
+          ],
+          "rejected_notes": [
+            "psychology_unsupported: comportamento supostamente fixado aos cinco anos não foi reproduzido como fato científico.",
+            "metaphysical_and_financial_guarantee: universo, dinheiro infinito e retorno inevitável não foram tratados como fatos ou garantias.",
+            "causality_unproven: as 13 mudanças e o crescimento financeiro são associação autobiográfica, não prova causal."
+          ],
+          "qna_rejected": 3,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "DogSwnCrNZc",
+          "title": "Why Skool Will Make Alex Hormozi Billions (And You Millions)",
+          "published_at": "2024-01-28",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 425 segmentos. Tom argumenta que a oportunidade de microeducação vai além de marketing e usa jardinagem, animais e habilidades profissionais como exemplos. Explica Skool como infraestrutura pronta para compartilhar conhecimento que antes exigia plataforma própria. Preço histórico de cerca de US$100/mês, valorizações e previsões não foram tratados como atuais. Há defesa promocional forte, ridicularização de críticos e garantias de enriquecimento sem suporte; não foram repetidas como conclusões.",
+          "qna_derived": 1,
+          "qna_merged": 2,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0077"
+          ],
+          "merged_intents": [
+            "equacao_sucesso_tempo_plano_clareza_accountability",
+            "inicio_criador_habilidade_demanda_plataforma_consistencia"
+          ],
+          "rejected_notes": [
+            "unfounded_platform_wealth_guarantee: previsões de bilhões para fundadores e milhões para usuários não foram usadas como resultados ou garantias.",
+            "argument_from_authority_not_validation: investimento de celebridade e ridicularização de críticos não demonstram que a oportunidade seja legítima ou lucrativa.",
+            "historical_and_market_claims_unverified: história universitária, valorações e projeções foram mencionadas sem validação externa e não geraram Q&A factual."
+          ],
+          "qna_rejected": 3,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "1I8sZNBfVhg",
+          "title": "I'm 37. Here's How I Escaped The 9-5 and Made My First $1m",
+          "published_at": "2026-05-02",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 454 segmentos. Vlog de esqui reconstrói cinco lições pessoais: curiosidade, confiança no próprio percurso, agir com fé, procurar inspiração/visão e imersão em habilidades; encerra com empreendedorismo como desenvolvimento e serviço. O exercício Future Vision de escrever o próximo ano amplia o exercício de visão já catalogado. A imersão no esqui é metáfora autobiográfica de aprendizagem. Declarações de que tudo dá certo, a conspiração de elites e o retorno inevitável ao risco não foram adotadas como fatos.",
+          "qna_derived": 0,
+          "qna_merged": 3,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "mentalidade_fear_faith_abundance_recaidas",
+            "visao_pessoal_carta_futuro_especificidade_e_retroengenharia",
+            "habilidade_repeticao_falha_iteracao_empreendedorismo_esporte"
+          ],
+          "rejected_notes": [
+            "universal_success_guarantee_unfounded: tudo dar certo e riscos sempre recompensados não são fatos verificáveis.",
+            "conspiracy_claim_unsupported: a narrativa de controle por elites não foi tratada como explicação factual.",
+            "education_spending_not_roi_proof: despesas de educação e receita são relatos e não comprovam retorno causal."
+          ],
+          "qna_rejected": 3,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "XaxSASst-SA",
+          "title": "How I Close $164K/Month Without Sales Calls (You Only Need TWO Metrics)",
+          "published_at": "2025-12-06",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 384 segmentos. Tom apresenta horas mensais de visualização de conteúdo longo e tamanho da lista como métricas de alavancagem, descreve o formato semanal simplificado de Rick e a conversão por convite ao e-mail. Principal atualização documental: ele reconhece expressamente que a regra 7-11-4 foi atribuída incorretamente ao Google e distingue a regra da ideia ZMOT. A correção é registrada como declaração posterior do autor, sem validar a história externa. Resultados de alunos e estatísticas de desistência de criadores não são auditados.",
+          "qna_derived": 0,
+          "qna_merged": 4,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "regra_7114_atribuida_google_horas_contatos_canais_confianca",
+            "metricas_alavancagem_tempo_atencao_email_list",
+            "formato_conteudo_frictionless_testar",
+            "venda_sem_call_janela_waitlist_documento"
+          ],
+          "rejected_notes": [
+            "creator_dropout_statistics_unverified: estatísticas de oito/cinquenta/cem episódios não têm fonte auditável no vídeo.",
+            "two_metrics_not_guarantee: mil visualizações e mil e-mails não demonstram caminho garantido a sete dígitos."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "-X5mWCsv2Ss",
+          "title": "The Simplest Framework To Make More Money In Online Business ($0-$50k+/month System)",
+          "published_at": "2024-08-04",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 505 segmentos. Tom mostra quatro sistemas em nomenclatura de 2024: entrega/oferta, atração/anúncio, criação de clientes de entrada/comunidade e conversão/vídeo. Uma oferta tem acessos distintos, com capacidade limitada; lista e grupo são camadas diferentes. Regra operacional nova: alternar a promoção da oferta de entrada e da oferta principal, sem sobreposição. Afirmações financeiras e atribuição da regra 7-11-4 ao Google são históricas e não confirmadas, com retratação posterior em outra fonte.",
+          "qna_derived": 0,
+          "qna_merged": 4,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "four_systems_fascinate_educate_invite_transform",
+            "venda_sem_call_janela_waitlist_documento",
+            "access_stack_async_sync_capacity",
+            "behind_the_curtains_workshop_para_cliente"
+          ],
+          "rejected_notes": [
+            "financial_caption_ambiguity: limites e meta mensal têm transcrição imprecisa, sem cálculo exato derivado.",
+            "historical_google_attribution: atribuição de 7-11-4 ao Google foi posteriormente contestada pelo próprio autor."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "7fLYMu9hP9A",
+          "title": "The EXACT System I Use To Close $150k/m With No Sales Calls",
+          "published_at": "2025-07-19",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 349 segmentos. Tom apresenta Chat to Close em marca, conversas e fechamento; detalha hierarquia de sinais de intenção, critérios quatro/cinco estrelas e conversa com saída sem pressão. Define fechamento como próximo passo e exemplifica cinco conversas qualificadas diárias. Conteúdo longo é condição anterior ao uso de documento. Receita, abandono de calls e previsão de morte das calls são declarações, sem validade universal ou causalidade demonstrada.",
+          "qna_derived": 1,
+          "qna_merged": 2,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0078"
+          ],
+          "merged_intents": [
+            "venda_sem_call_janela_waitlist_documento",
+            "dm_seguidor_novo_permissao_desafio_qualificacao"
+          ],
+          "rejected_notes": [
+            "sales_calls_prediction_unverified: desaparecerem em dez anos é previsão pessoal, não fato.",
+            "revenue_no_causality: US$530 mil recebidos e ausência de calls são autorrelatos sem prova causal."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "do_ySFuM11A",
+          "title": "Generate 4,121 Leads From One Instagram Reel Using ManyChat (No Landing Pages)",
+          "published_at": "2024-10-24",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 372 segmentos. Tom mostra o fluxo geral ManyChat para capturar e-mails, adicionar à lista e sequência de boas-vindas do ConvertKit e encaminhar para vídeo longo sem landing page. Não revela a configuração técnica, oferecendo template duplicável em workshop. O modelo e a diferença entre grupo Skool e lista de e-mail repetem fontes existentes. Quatro mil e-mails, milhares de envios e novos contratos são números relatados, sem comprovação de qualidade ou atribuição causal.",
+          "qna_derived": 0,
+          "qna_merged": 3,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "manychat_comment_email_youtube",
+            "behind_the_curtains_workshop_para_cliente",
+            "crescimento_criador_leverage_trap_e_gargalos"
+          ],
+          "rejected_notes": [
+            "technical_howto_withheld: o vídeo não ensina configuração completa de ManyChat; não inventei gatilhos ou integração.",
+            "count_not_quality: quatro mil e-mails e onze clientes são alegações, sem comprovação de atribuição ou qualificação."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "6xkyjjjIzR0",
+          "title": "How To Level Up Your Life And Business (Create Your New Identity)",
+          "published_at": "2024-04-14",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 351 segmentos. Apesar do título sobre identidade, a exposição trata duas pontas de um negócio de aquisição/conversão/entrega: capacidade pessoal e capacidade de gerar cliente satisfeito/prova. Tom usa a analogia do encanamento, KPIs, crescimento e consolidação e relata pausar aquisição para reforçar programa. O exercício de identidade é citado como recurso externo, sem ensinar seus passos; não reconstruí um worksheet ausente. A explicação evolucionária de ansiedade/procrastinação não foi tratada como diagnóstico.",
+          "qna_derived": 0,
+          "qna_merged": 2,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "gargalos_high_ticket_cascata_nove_etapas",
+            "crescimento_criador_leverage_trap_e_gargalos"
+          ],
+          "rejected_notes": [
+            "worksheet_not_present: o exercício de identidade é apontado em outro curso, mas seus passos não são ensinados nesta fonte.",
+            "psychology_not_diagnosis: ansiedade, procrastinação e resposta evolucionária não foram usadas como diagnóstico de gargalo pessoal."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "kirAlm9IpKM",
+          "title": "I Can’t Believe I Built The Dream Creator Business",
+          "published_at": "2025-12-21",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 364 segmentos. Tom reflete sobre 2025, liberdade para acompanhar a namorada e férias; relata ano de consolidação, reconstrução da empresa e dificuldade em definir próximo objetivo após realizar desejos materiais. Para 2026 anuncia marketing mais orientado a ajudar, foco trimestral em conteúdo curto, temporadas de oito semanas de trabalho e quatro de recuperação e possível contratação para coleta de vitórias. São planos da gravação, não fatos futuros confirmados.",
+          "qna_derived": 0,
+          "qna_merged": 4,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "cadencia_trimestral_recuperar_revisar_sprint",
+            "captura_prova_primeira_vitoria_case_study",
+            "conteudo_mundo_conviccao_historia_transformacao",
+            "crescimento_criador_leverage_trap_e_gargalos"
+          ],
+          "rejected_notes": [
+            "future_plan_not_completion: contratação, temporada e foco de conteúdo são planos de dezembro de 2025.",
+            "lifestyle_reflection_not_method: viagens, carro e poder de consumo são experiências, sem método adicional de resultado."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "sEtO0497TaY",
+          "title": "How To Get Ahead Of 99% Of People (Quit Being Average)",
+          "published_at": "2025-04-27",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 304 segmentos. Tom narra tentativa de outras carreiras e estágio em tecnologia enquanto mantinha renda odontológica. Resume três princípios pessoais: gostar do processo, foco em uma habilidade/oferta e pequenas melhorias por conhecimento aplicável. O contraste concreto entre ler sobre grandes equipes sem ter equipe e ler sobre assistente virtual ao contratar sustenta Q&A novo sobre escolha de conhecimento. A regra 1%/37 vezes não foi apresentada como ganho medido e promessas de grandeza não foram tratadas como garantia.",
+          "qna_derived": 1,
+          "qna_merged": 2,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0079"
+          ],
+          "merged_intents": [
+            "criar_regras_de_negocio_alinhadas_a_valores",
+            "transicao_de_carreira_teste_em_paralelo_renda_e_compromisso"
+          ],
+          "rejected_notes": [
+            "one_percent_not_measured: 1% ao dia e 37 vezes em um ano são analogia matemática, não evolução observada.",
+            "greatness_guarantee_unfounded: perseguir grandeza não garante sucesso ou segurança."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "nG67fw4UItE",
+          "title": "my 25 year old dream finally came true",
+          "published_at": "2025-06-10",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 373 segmentos. Unboxing de equipamento de golfe contém um exemplo de recompensa adiada e critérios pessoais de fitting: aparência do ferro, modelo mais tolerante no ferro quatro, shaft, peso, alinhamento e grips. Tom associa parte da distância esperada à diferença de loft entre conjuntos. Não há prova de ganho em campo, aconselhamento profissional ou avaliação independente; marcas e números são os que ele relata possuir, não especificação de compra atual.",
+          "qna_derived": 1,
+          "qna_merged": 1,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0080"
+          ],
+          "merged_intents": [
+            "profit_first_contas_separadas_pagamento_empreendedor_gratificacao_adida"
+          ],
+          "rejected_notes": [
+            "equipment_performance_unverified: expectativa de distância maior não foi testada na fonte."
+          ],
+          "qna_rejected": 1,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "1tw6V5dPhfg",
+          "title": "heading down now",
+          "published_at": "2024-09-29",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 282 segmentos. Tom documenta migração da restrição de volume de leads para ascensão/conversão após automação e crescimento no Instagram. Relata orientação de coach para reduzir YouTube e e-mails, manter Instagram e consertar sistemas. Descreve início do Scale 20 com feedback de dez dias e intenção multianual; não considerei feedback inicial como eficácia comprovada. Critério de entrada de setembro de 2024 difere de fases posteriores, preservado com data.",
+          "qna_derived": 0,
+          "qna_merged": 2,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "nicho_scale20_coaches_negocio_apos_analise_membros",
+            "crescimento_criador_leverage_trap_e_gargalos"
+          ],
+          "rejected_notes": [
+            "early_feedback_not_efficacy: dez dias de feedback positivo não demonstram resultados do programa.",
+            "lead_count_not_conversion: relato de mil leads em uma semana não comprova qualidade ou vendas atribuídas à automação."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "tUi4WL0n85M",
+          "title": "Alex Hormozi Invests In Sam Ovens SKOOL Platform (How You Can Profit Too)",
+          "published_at": "2024-01-14",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 270 segmentos disponíveis; a legenda termina abruptamente durante o anúncio de relançamento em março. Tom interpreta investimento de Hormozi em Skool, fala de comunidades GolfWRX/Dental Town e sugere três movimentos: criar em vez de só consumir, aprender um conjunto de habilidades de distribuição/negócio e elevar padrões com sistemas/hábitos. Projeções macro, UBI e perda universal de trabalho são alegações não verificadas. O final ausente impede confirmar o restante do anúncio.",
+          "qna_derived": 0,
+          "qna_merged": 2,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "inicio_criador_habilidade_demanda_plataforma_consistencia",
+            "referencias_profissionais_shadowing_prova_networking"
+          ],
+          "rejected_notes": [
+            "macro_and_ubi_claims_unverified: projeções de economia/automação e narrativa de renda básica não foram adotadas como fatos.",
+            "incomplete_source_ending: a transcrição termina no meio do anúncio de relançamento, sem completar o nome da plataforma."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "WiC3PD4sh90",
+          "title": "How To Grow An Audience So Fast It Feels Like Cheating",
+          "published_at": "2025-05-20",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 252 segmentos. Tom organiza Instagram em otimizar perfil, modelar referências, extrair ideias, modificar, manter consistência e usar stories para oferta. Registra intenção explícita de copiar de perto primeiros cinco segundos/gancho e estrutura, tensionando fontes que defendem adaptação sem cópia. O fluxo ManyChat para e-mail e YouTube é reiterado. Novo Q&A concentra-se em stories como episódios com bastidores e convites. Crescimento e efeito sobre algoritmo são declarações, não relações demonstradas.",
+          "qna_derived": 1,
+          "qna_merged": 3,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0081"
+          ],
+          "merged_intents": [
+            "pesquisa_conteudo_validado_adaptacao_propria",
+            "formato_conteudo_frictionless_testar",
+            "protocolo_follow_me_anuncio_perfil_prova_jornada"
+          ],
+          "rejected_notes": [
+            "algorithm_causality_unverified: crescimento e consistência não provam regra do algoritmo.",
+            "close_copy_tension_preserved: a orientação de replicar gancho quase literalmente foi documentada como tensão, sem ser convertida em prova de originalidade ou autorização."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "snu9dzQOMmg",
+          "title": "The ONLY Decision You Need To Make Before 2026",
+          "published_at": "2025-12-03",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 251 segmentos. Tom relata mastermind com educadores mais experientes, atenção à entrega e exercício de oito minutos por gargalo durante conversa entre pares. Sugere avaliar se o grupo traz visão de próximos passos e pessoas adiante. Anuncia profissionalizar conteúdo em formato e cadência no ano seguinte. Patrimônio coletivo, retorno garantido e generalização de que todos os educadores cuidam de clientes não foram tratados como fatos.",
+          "qna_derived": 1,
+          "qna_merged": 1,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0082"
+          ],
+          "merged_intents": [
+            "formato_conteudo_frictionless_testar"
+          ],
+          "rejected_notes": [
+            "wealth_and_roi_unverified: patrimônio coletivo e vencer sempre ao investir são afirmações sem prova.",
+            "future_professionalization_not_done: metas de conteúdo para 2026 não foram tratadas como execução confirmada."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "UV7Ny2I_OCE",
+          "title": "Your Race. Your Rules. Your Success.",
+          "published_at": "2024-07-20",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 227 segmentos. Tom fala de comparação social, ritmos distintos para modelos de negócios diferentes, paciência e necessidade de direção sem previsão exata. Relata levar cerca de um ano para recuperar receita de negócio anterior em outro modelo. Há grupo informal com prêmio de viagem, mas sem método de gestão completo. Os prazos e a carreira futura de trinta anos são ilustrações e opiniões, não garantias.",
+          "qna_derived": 1,
+          "qna_merged": 0,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0083"
+          ],
+          "merged_intents": [],
+          "rejected_notes": [
+            "career_time_not_guarantee: a conta de trinta anos de carreira restante é ilustrativa e não contempla todas as circunstâncias pessoais."
+          ],
+          "qna_rejected": 1,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "oA0rB3ppVs0",
+          "title": "you are the only competition",
+          "published_at": "2025-02-28",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 251 segmentos. Tom apresenta estúdio, plano de um vídeo no canal principal e uma aula em outro canal e expectativas de crescimento após pausa para construir fundamentos. A maior parte restante é reflexão autobiográfica sobre paciência e viradas em partidas de golfe. Modelos de equipamento são falados com incerteza; não gerei especificação de setup ou recomendação técnica. Crescimento sem postar e metas futuras permanecem autorrelatos.",
+          "qna_derived": 0,
+          "qna_merged": 2,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "escolha_de_canal_curto_longo",
+            "comparacao_trajetoria_referencias_direcao_sem_prazo_universal"
+          ],
+          "rejected_notes": [
+            "equipment_names_uncertain: modelos de câmera/microfone são ditos com incerteza, sem especificação técnica inferida.",
+            "future_schedule_and_results: metas de seguidores e prêmios futuros não são realizações confirmadas."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "dWpmqcMyFHw",
+          "title": "The Simple Way To Avoid Creative Burnout",
+          "published_at": "2025-11-01",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 176 segmentos. Tom descreve temporadas editoriais de oito semanas ativas e quatro de pausa, acordo prévio com editor e planejamento antecipado de títulos, ideias e capas. Relata teste de dezesseis vídeos em oito semanas e suspensão de aulas por falta de capacidade enquanto reconstruía Scale 20. Não é protocolo clínico de prevenção de burnout: sucesso do teste e sustentabilidade são avaliações pessoais e o plano de 2026 ainda era futuro.",
+          "qna_derived": 1,
+          "qna_merged": 0,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [
+            "YS-0084"
+          ],
+          "merged_intents": [],
+          "rejected_notes": [
+            "burnout_prevention_unproven: a experiência de pausa não constitui tratamento ou garantia de prevenção de burnout.",
+            "next_year_schedule_not_confirmed: cronograma de 2026 é plano da gravação de outubro de 2025."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        },
+        {
+          "video_id": "C6Ya5bOQ7J4",
+          "title": "The Single Mindset Shift To Unlock Your Dream Business",
+          "published_at": "2024-09-07",
+          "transcript_status": "ok",
+          "read_status": "read_full",
+          "reading_notes": "Lidos integralmente os 175 segmentos. Tom descreve competição amigável e referências de cinco a dez anos como direção para aprender habilidades e elevar qualidade da própria entrega. Reconhece que redes mostram só parte da vida de alguém e que a direção pode mudar. Ao final diz que a competição é consigo mesmo. Alegações de dinheiro infinito e vantagem universal de gamers são opiniões não fundamentadas; não foram incorporadas como fatos.",
+          "qna_derived": 0,
+          "qna_merged": 1,
+          "qna_rejected_duplicate": 0,
+          "qna_ids": [],
+          "merged_intents": [
+            "comparacao_trajetoria_referencias_direcao_sem_prazo_universal"
+          ],
+          "rejected_notes": [
+            "infinite_money_and_gamer_advantage_unverified: generalizações sobre dinheiro e gamers não foram sustentadas.",
+            "competitive_success_not_guarantee: comparar produto e buscar mentoria não demonstra sucesso inevitável."
+          ],
+          "qna_rejected": 2,
+          "source_group": "youtube_base_additional"
+        }
+      ],
+      "qna_derived": 29,
+      "enrichments": 72,
+      "qna_rejected": 63,
+      "qna_merged": 93
+    }
+  },
+  "qna_rejected_total": 76,
+  "updated_at": "2026-11-07",
+  "status": "pool_complete_drafts_global_review_pending",
+  "semantic_review": {
+    "global_acceptance": false,
+    "local_draft_qna": 84,
+    "strong_merge_proposals": [
+      {
+        "source_id": "YS-0063",
+        "target_id": "YB-0001"
+      },
+      {
+        "source_id": "YS-0073",
+        "target_id": "YT-0092"
+      },
+      {
+        "source_id": "YS-0076",
+        "target_id": "YB-0045"
+      }
+    ],
+    "candidate_count_after_known_strong_merge": 81,
+    "report": "deduplication-review.json",
+    "additional_merge_comparisons": [
+      {
+        "ids": [
+          "YS-0062",
+          "YT-0091"
+        ],
+        "status": "global_comparison_pending",
+        "scope": "conceito e cálculo da meta mensal"
+      },
+      {
+        "ids": [
+          "YS-0078",
+          "YT-0102"
+        ],
+        "status": "global_comparison_pending",
+        "scope": "priorização da audiência e prontidão de quatro/cinco estrelas"
+      }
+    ]
+  }
+}

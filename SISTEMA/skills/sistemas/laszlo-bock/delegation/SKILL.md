@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-73f26b44dc8808ca0c19
+name: delegation
 description: "Criar brief de delegação com outcome, autoridade, limites e checkpoints. Use em Sistemas / Pessoas."
 metadata:
   departamento: sistemas
   especialista: laszlo-bock
   skill-id: SIS-PES-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # delegation
 
 ## Especialista e contexto

@@ -1,0 +1,19 @@
+{
+  "source_id": "yt-7VCE0C52Fm8",
+  "video_id": "7VCE0C52Fm8",
+  "url": "https://www.youtube.com/watch?v=7VCE0C52Fm8",
+  "title": "Revertendo Objeções na Copy",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 271,
+  "priority": 65,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160412",
+  "caption_files": [
+    "7VCE0C52Fm8.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:54Z"
+}

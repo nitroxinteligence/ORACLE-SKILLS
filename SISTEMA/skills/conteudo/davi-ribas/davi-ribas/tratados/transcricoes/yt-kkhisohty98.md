@@ -1,0 +1,1263 @@
+---
+id: "dr-tratados-transcricoes-yt-kkhisohty98"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/kkHiSoHty98.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=kkHiSoHty98"
+source_path: "brutos/davi/youtube_native/kkHiSoHty98.json"
+captured_at: "2026-10-21T18:59:32-03:00"
+sha256: "eac5a4945a585872a5f6e0f55100e4de8bc724ce369c7f68b9efcb24e0fa9635"
+trust_status: "unreviewed"
+source_id: "yt:kkHiSoHty98"
+source_date: "2026-07-29"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2969
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# A Teoria das Bolhas e uma introdução à Autoralidade - ETER Ao Vivo | 004
+
+Fonte: [A Teoria das Bolhas e uma introdução à Autoralidade - ETER Ao Vivo | 004](https://www.youtube.com/watch?v=kkHiSoHty98). Publicação: 2026-07-29. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/kkHiSoHty98.json`)
+
+Notas de revisão textual: `{"speaker_attribution": "Apresentação no canal Davi Ribas; vozes não diarizadas nem verificadas no áudio.", "caveats": ["Legendas nativas sem revisão humana; leitura parcial registrada.", "Obras e publicações mencionadas não foram lidas por esta análise.", "Alegações históricas, econômicas e tecnológicas não foram validadas."], "reading_mode": "thematic_native_captions", "reading_ranges_seconds": [[620, 780], [1480, 1740], [1980, 2430], [2480, 2760]]}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/bolhas-e-algoritmos|Bolhas e algoritmos]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/autoralidade-e-autenticidade|Autoralidade e autenticidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao|Atenção e viralização]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/simbolos-e-linguagem|Símbolos e linguagem]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **01:08.68** E mais uma vez eu tomando de 10 a 0 para
+- **01:12.48** o YouTube e para as máquinas, né? Eu sou
+- **01:16.04** o cara que mais sofre com a revolta das
+- **01:17.72** máquinas no mundo, né? Parece uma
+- **01:20.20** senhora de 90 anos mexendo no
+- **01:21.48** computador. Pois muito bem, agora sim,
+- **01:24.28** agora sim, agora sim, agora sim. Então,
+- **01:26.00** vamos recomeçar a live fazendo novamente
+- **01:27.76** a introdução. Sejam bem-vindos a mais
+- **01:30.76** uma Étera ao vivo, o programa favorito
+- **01:33.68** do empreendedor criativo brasileiro.
+- **01:35.88** Vocês estão bem? Bom dia, boa tarde, boa
+- **01:39.00** noite, dependendo de qual lugar do mundo
+- **01:41.68** que você tá [roncando]
+- **01:42.72** nessa maravilhosa eh
+- **01:46.16** terça-feira de inverno ou de verão,
+- **01:48.36** dependendo do lugar do mundo em que você
+- **01:50.24** está. Escreve aí para mim de que lugar.
+- **01:52.20** Do mundo, do planeta Terra, do
+- **01:53.68** multiverso. Você fala comigo hoje, nessa
+- **01:57.04** terça-feira. Hoje teremos uma aula
+- **01:58.36** maravilhosa. Quem tava aí na aula de
+- **01:59.72** ontem, ó? Diretamente de Angola.
+- **02:02.36** Diretamente,
+- **02:04.24** acho português, angolano. Lindo, lindo,
+- **02:06.64** lindo, lindo, lindo. Boa tarde, Bahia.
+- **02:10.36** Bahia. Saudade da Bahia. Tava falando
+- **02:12.60** ontem que eu tava com saudade de
+- **02:13.76** Salvador, cara.
+- **02:15.36** Fui a Salvador no final do ano passado.
+- **02:17.80** Tô doido para ir paraa Bahia de novo,
+- **02:19.96** principalmente porque eu tenho estudado
+- **02:21.36** muito o sincretismo religioso
+- **02:23.20** brasileiro. Tenho encontrado ali várias
+- **02:25.56** respostas para vários dramas
+- **02:27.16** civilizacionais que eu tô tentando
+- **02:28.64** resolver na minha própria cabeça
+- **02:29.88** enquanto eu lavo a louça. Eh, [risadas]
+- **02:32.76** e aí eu comecei a estudar e eu
+- **02:34.52** desenvolvi um certo hiperfoco pela pelo
+- **02:38.16** sincretismo religioso brasileiro. Acho
+- **02:40.08** que ele mora grandes moram grandes
+- **02:42.16** segredos pra gente compreender o século
+- **02:44.92** XX. Esse é um outro papo, não é disso
+- **02:46.24** que eu quero falar hoje não. Santo
+- **02:48.28** André, São Paulo. Coisa boa. Minha
+- **02:50.44** gente. Sejam muito bem-vindos. E hoje eu
+- **02:52.44** queria falar para vocês, né? Quero falar
+- **02:54.36** para vocês, queria o [ __ ] Ontem
+- **02:56.16** queria uma coisa para vocês aqui, ó.
+- **02:58.24** Parem de usar o futuro do pretérito, tá?
+- **03:00.68** Toda vez que eu uso o futuro do
+- **03:01.96** pretérito, eu me corrijo. Você não usem
+- **03:03.88** o futuro do pretérito, que isso é é uma
+- **03:06.24** parte amaldiçoada da linguagem, tá? Eh,
+- **03:09.76** porque o que que é o futuro do
+- **03:10.92** pretérito, né? [roncando] O futuro do
+- **03:12.56** pretérito,
+- **03:14.20** ele é um passado
+- **03:17.52** que não aconteceu
+- **03:19.64** e que, por mais que eu queira que ele
+- **03:23.00** aconteça, eu parto da premissa de que
+- **03:25.88** ele não vai acontecer e aceito que ele
+- **03:28.44** não acontecerá, né? Quer dizer, o futuro
+- **03:30.88** pretérito é no fundo uma posição
+- **03:33.76** passiva, pacata e de certo modo
+- **03:37.16** escravizada de estar na realidade.
+- **03:39.64** Porque eu digo o seguinte, ó, eu queria,
+- **03:41.88** você queria, você deixou de querer,
+- **03:44.32** então, né? Ah, quando eu tinha 20 anos,
+- **03:47.28** eu queria não sei o que e hoje eu não
+- **03:48.92** quero mais. Ah, beleza. OK. Eu queria
+- **03:52.24** algo que hoje eu me percebo não querer.
+- **03:54.76** Agora, quando o sujeito vem e fala
+- **03:55.96** assim, ó: "Ah, eu queria muito ir pra
+- **03:58.32** Bahia".
+- **03:59.92** né? Hoje eu queria falar para vocês,
+- **04:02.00** queria o [ __ ] [ __ ] eu quero falar
+- **04:03.84** para vocês uma coisa e não à toa, eu
+- **04:05.84** falarei e exatamente isso que eu farei
+- **04:08.48** neste momento, né? A linguagem ela muda
+- **04:11.48** completamente a nossa postura diante da
+- **04:14.00** realidade. Dito isso, eu quero
+- **04:15.72** compartilhar com vocês, gente, uma
+- **04:20.56** uma grande
+- **04:25.28** procurando a palavra,
+- **04:27.48** não é uma indignação,
+- **04:29.84** uma grande angústia. Hum, pode ser
+- **04:33.32** angústia.
+- **04:34.72** Quero compartilhar com vocês uma grande
+- **04:36.32** angústia
+- **04:37.96** que eu tenho há muitos anos, tive
+- **04:40.64** durante muito tempo e recorrentemente
+- **04:43.12** penso sobre isso e passei a pensar mais
+- **04:45.60** sobre isso quando percebi que essa
+- **04:47.36** angústia que eu tenho há muito tempo era
+- **04:50.08** também a angústia dos nossos membros da
+- **04:52.76** éter, dos nossos alunos, dos nossos
+- **04:54.76** clientes, da nossa comunidade aqui, né?
+- **04:58.48** E aí, falando com o pessoal no grupo de
+- **05:01.20** WhatsApp da Ether, falando com o pessoal
+- **05:04.44** no
+- **05:06.52** os membros da comunidade, né? Inclusive
+- **05:08.28** tá aqui o link para você preencher a
+- **05:10.24** aplicação e assinar a Éter, fazer parte
+- **05:12.00** da nossa comunidade. Ah, eu percebi que
+- **05:15.12** é uma angústia geral. E é uma angústia
+- **05:17.64** geral de um tipo específico de pessoa.
+- **05:21.24** Qual é esse tipo específico de pessoa do
+- **05:23.68** qual eu tô dizendo que essa é uma
+- **05:25.00** angústia geral? São pessoas que elas
+- **05:28.04** acreditam que elas vieram na vida para
+- **05:29.88** criar coisas únicas, que tem, eu acho
+- **05:31.68** que tem dois ou três, enfim, deve ter
+- **05:34.12** mais tipos de pessoas, mas eu separo num
+- **05:36.40** geral as pessoas em dois grandes grupos,
+- **05:38.84** tá? Existem aquelas pessoas que elas vêm
+- **05:42.12** ao mundo
+- **05:43.92** querendo
+- **05:45.80** participar concretamente da história das
+- **05:48.80** coisas, beleza? Então, elas querem
+- **05:51.84** adicionar algo novo ao mundo, elas
+- **05:53.68** querem criar coisas novas, elas querem
+- **05:56.32** produzir, construir e e
+- **05:59.96** comentar no mundo coisas novas, coisas
+- **06:03.04** diferentes, coisas únicas, coisas que
+- **06:05.20** ainda não existiam. são pessoas que elas
+- **06:07.20** vêm para somar, né, e multiplicar a
+- **06:10.12** beleza, a ordem, enfim, todas as coisas
+- **06:11.72** do mundo. Tem um outro tipo de pessoa
+- **06:13.52** que não, tem um outro tipo de pessoa que
+- **06:16.56** vem para consumir e para eh de certa
+- **06:21.44** forma se adequar ao mundo, né? é um tipo
+- **06:24.84** de pessoa que que a a a pulsão interna
+- **06:27.16** dela não é uma pulsão interna de como é
+- **06:29.32** que eu consigo adicionar algo novo, algo
+- **06:31.48** diferente, algo único a esse mundo. A
+- **06:33.32** pulsão interna dela é tipo assim, cara,
+- **06:35.96** deixa eu encontrar aqui meu lugarzinho
+- **06:39.24** ao sol nesse mundo e ficar nele aqui
+- **06:42.48** numa boa, confortável, bem, cuidando da
+- **06:44.24** minha família, da minha vida. E é isso.
+- **06:46.00** E as minhas ambições terminam na minha
+- **06:50.36** satisfação dos meus confortos pessoais,
+- **06:52.84** tá? Eu acho realmente que existem esses
+- **06:55.08** dois tipos de pessoas. E eu não tô
+- **06:56.92** dizendo para vocês de forma alguma que
+- **06:58.24** uma posição ela seja mais ou menos
+- **07:03.16** justa, ou seja, mais ou menos digna do
+- **07:05.80** que a outra, tá? Não tô dizendo isso de
+- **07:07.64** forma alguma. Eu acho que as duas
+- **07:09.04** posições elas são dignas à sua maneira e
+- **07:11.96** cada um faz o que quiser da própria
+- **07:15.04** vida, né?
+- **07:16.23** >> [roncando]
+- **07:16.64** >> Mas ao mesmo tempo
+- **07:19.84** eu sou o primeiro tipo de pessoa
+- **07:22.64** e eu tenho na minha convivência pessoal,
+- **07:25.40** no meu círculo íntimo e até de certo
+- **07:28.00** modo na minha audiência
+- **07:30.32** uma certa repulsa
+- **07:32.56** ao primeiro tipo. Porque eu acho que o
+- **07:35.08** primeiro tipo de pessoa é ingrato,
+- **07:37.16** entendeu?
+- **07:38.48** O primeiro tipo de pessoa é uma pessoa
+- **07:40.28** ingrata, é uma pessoa que ela recebe de
+- **07:43.00** Deus, ou seja, lá da entidade que ela
+- **07:44.88** acredite.
+- **07:47.12** A capacidade de criar,
+- **07:49.40** capacidade de questionar, capacidade de
+- **07:51.92** pensar, a capacidade de adicionar novas
+- **07:54.56** coisas ao mundo. E ela rega diante disso
+- **07:58.32** por um puro ato de preguiça, entendeu?
+- **08:01.20** Ah, não. Tá. Vou fazer aqui o
+- **08:02.84** caminhozinho
+- **08:04.40** validado e validado. Diz caminho
+- **08:07.28** validado, mas
+- **08:09.68** o o ô
+- **08:11.80** seguir aqui a cartilha, bancar o meu
+- **08:14.16** conforto, me salvar, salvar os meus e
+- **08:17.12** acabou, né? E a vida se resume a isso.
+- **08:19.84** Eu vou passar o resto da vida atrás
+- **08:21.24** desses pequenos prazeres e atrás desses
+- **08:24.00** dessas pequenas satisfações,
+- **08:26.60** ã, bobinhas, né? Qualquer de dinheirinho
+- **08:30.28** a mais na compra, na conta compra,
+- **08:32.60** entendeu? Ela ela eu não falando nem de
+- **08:35.08** dinheiro, não, tá? Falando de dinheiro.
+- **08:37.52** Só pode ser milionária e ser um ou
+- **08:39.08** outro, ou pode ser pobre e ser um ou
+- **08:40.36** outro. Acho que não é muito essa
+- **08:41.52** questão. É mais uma questão da
+- **08:43.04** disposição interna mesmo.
+- **08:46.16** E eu vou assumir como premissa que eu tô
+- **08:48.32** falando pro primeiro tipo de pessoa, tá?
+- **08:50.96** Com qual tipo de pessoa vocês se
+- **08:52.36** identificam? escreve aí nos comentários
+- **08:54.68** se é o primeiro ou segundo tipo de
+- **08:56.20** pessoa, se é o tipo de pessoa que vem
+- **08:58.52** pro mundo para adicionar algo novo ao
+- **09:00.32** mundo, se é o tipo de pessoa que tem
+- **09:03.76** no seu trabalho, na sua vocação, na sua
+- **09:05.44** missão, aquilo que você faz, o objetivo
+- **09:07.04** de adicionar coisas boas e melhores a
+- **09:09.24** esse mundo e criar com Deus, que na
+- **09:11.40** minha visão é isso, neste mundo, né? Ou
+- **09:14.64** você é alguém que não, Davi, meus
+- **09:17.28** objetivos se resumem aos meus
+- **09:20.00** confortinhos individuais e as minhas
+- **09:22.56** comprinhas no Walmart e a minha casinha
+- **09:25.08** Orlando e tá tudo bem. Justo,
+- **09:29.00** é justo. Você faz você quiser a sua vida
+- **09:30.88** e eu vou lutar com a minha alma para que
+- **09:32.92** você tenha liberdade de fazê-lo, apesar
+- **09:35.40** de eu achar mesquinho. É justo.
+- **09:38.92** Mas talvez você não seja a minha
+- **09:40.68** audiência.
+- **09:42.40** Beleza? Acho que é importante deixar
+- **09:44.08** isso claro também. Talvez você não seja
+- **09:45.80** minha audiência mesmo. Talvez você não
+- **09:47.64** faça parte do grupo de pessoas que vão
+- **09:49.92** gostar de me assistir, porque o grupo de
+- **09:52.60** pessoas que gostam de me assistir
+- **09:54.56** recorrentemente estão no primeiro grupo,
+- **09:56.96** né? No grupo que quer adicionar coisas
+- **09:58.88** novas ao mundo. E neste grupo
+- **10:02.64** a gente tem que tomar um cuidado muito
+- **10:03.92** grande, né?
+- **10:06.72** tem que tomar um cuidado muito grande,
+- **10:08.00** porque principalmente quando a gente
+- **10:10.36** fala de nova economia,
+- **10:13.00** e quando eu falo nova economia, eu tô
+- **10:14.52** englobando tudo que nasce com a
+- **10:16.80** internet, todos os negócios que se
+- **10:18.64** tornam mais viáveis, com tem mais
+- **10:20.88** capacidade de crescer e tem novas
+- **10:22.68** oportunidades por causa da internet, das
+- **10:24.92** redes sociais, da inteligência
+- **10:26.12** artificial, dessa economia da
+- **10:28.32** comunicação, economia da linguagem que a
+- **10:30.56** gente tá vivendo, principalmente no
+- **10:32.64** contexto de nova economia,
+- **10:35.16** existe uma armadilha perigosíssima sobre
+- **10:37.52** a qual eu até postei um vídeo agora no
+- **10:39.40** meu reals, resumindo um pouco do que eu
+- **10:41.48** ia falar nessa live, que é a armadilha
+- **10:44.88** do método validado, é a armadilha do
+- **10:47.80** caminho percorrido e a ideia de que ah,
+- **10:54.56** comprar,
+- **10:56.40** né,
+- **10:58.08** a ideia de que comprar um caminho já
+- **11:00.32** percorrido por alguém, né?
+- **11:04.40** Eh,
+- **11:06.60** é suficiente para ter algum tipo de
+- **11:08.64** resultado e para construir coisas
+- **11:10.56** grandes na vida, né? Ou seja, quer
+- **11:12.04** dizer, eu vou lá, vou entender o que o
+- **11:14.08** Davi fez e ao invés de eu prestar
+- **11:15.64** atenção no que o Davi fez e pegar
+- **11:17.24** aquelas premissas do caminho que o Davi
+- **11:19.84** me apresenta e pensar sobre essas
+- **11:22.20** premissas, adaptando elas ao meu
+- **11:24.96** contexto, fazendo uma boa leitura de
+- **11:26.88** cenário e articulando o repertório de
+- **11:29.24** forma inteligente para conseguir então
+- **11:31.84** descobrir o meu caminho, criar o meu
+- **11:33.48** caminho, pensar as coisas da minha
+- **11:35.24** forma.
+- **11:36.84** Eh, se você não olha com essa lente, se
+- **11:39.44** você olha só com a lente de vou
+- **11:40.76** percorrer o caminho percorrido pelo
+- **11:42.24** Davi, vou tentar fazer as coisas
+- **11:44.64** exatamente do jeito ao pé da letra que
+- **11:46.64** ele tá me dando no seu respectivo passo
+- **11:48.76** a passo,
+- **11:50.48** em algum nível há um risco muito grande
+- **11:52.64** disso da merda, entendeu? Tem uma frase
+- **11:55.80** do Antônio Machado que eu gosto muito,
+- **11:58.52** muito mesmo, que é o seguinte, né? Não
+- **12:01.60** há caminho caminhando. Caminho se faz ao
+- **12:04.24** caminhar. Gosto muito dessa frase. Não
+- **12:07.08** há caminho. Camin caminhante. vírgula,
+- **12:09.04** não há caminho. Caminho se faz ao
+- **12:11.08** caminhar. Quer dizer, eh, um cara até
+- **12:13.80** comentou um negócio muito legal aqui num
+- **12:16.08** num comentário, ele escreveu o seguinte:
+- **12:18.84** "Ã,
+- **12:23.24** mas para eu chegar,
+- **12:26.76** né, no método que eu uso hoje, eu não
+- **12:29.40** tive que percorrer o caminho do outro. É
+- **12:31.36** só ver as coisas ou usar as coisas do
+- **12:33.52** caminho dele da minha forma. Exatamente.
+- **12:35.32** O que que ele fez? Ele, exatamente, ele
+- **12:37.08** pensou de forma autoral.
+- **12:39.36** entende?
+- **12:41.12** Responder aqui, ó. Você pensou
+- **12:44.28** forma autoral com base em premissas
+- **12:48.08** observáveis. É isso no fundo.
+- **12:50.96** E é perigoso cair nesse nessa
+- **12:54.36** nessa coisa do caminho validado, do
+- **12:56.12** método pronto, do passo a passo. Porque
+- **12:58.44** quantos passos a passos você já não
+- **13:00.08** estudou na sua vida, quantos passos a
+- **13:02.12** passos você já não tem na sua mão agora,
+- **13:03.96** né, em termos só de informação. O lance
+- **13:06.80** é que eu ter a informação de que para
+- **13:09.28** subir no alto da montanha, que eu vejo
+- **13:11.28** da janela dessa sala aqui que eu tô eu
+- **13:14.68** só preciso seguir reto, depois virar à
+- **13:16.48** direita, depois virar à esquerda, depois
+- **13:18.52** desviar de uma árvore e procurar a
+- **13:21.40** trilha que vai por perto da cachoeira,
+- **13:23.52** seguindo sempre à direita por mais ou
+- **13:25.36** menos 1 hora e meia.
+- **13:27.20** Isso não pressupõe
+- **13:30.44** que eu serei capaz de sair aqui com toda
+- **13:32.84** a preparação necessária, sabendo como
+- **13:36.00** pisar em cada lugar, sabendo qual pedra
+- **13:38.04** escorrega, qual pedra não escorrega,
+- **13:39.68** sabendo se vão ter animais, sabendo que
+- **13:42.12** horas é melhor e se eu não tenho esses
+- **13:43.88** detalhes, se eu não em algum nível, se
+- **13:46.36** eu já não fiz uma trilha antes, se eu
+- **13:48.44** não sei quais são as premissas básicas
+- **13:50.16** para se fazer uma trilha, se eu não sei
+- **13:51.68** quais são as preparações básicas para se
+- **13:53.92** fazer uma trilha, teu caminho adianta de
+- **13:55.92** quase merda. nenhuma, entendeu? Porque
+- **13:57.64** no fundo, ã,
+- **14:00.48** a separação entre o não ter o resultado
+- **14:02.76** e seja qual for o resultado que você
+- **14:04.64** queira construir na sua vida e ter o
+- **14:07.04** resultado tem muito mais a ver com as
+- **14:10.68** pequenas decisões que você toma no meio
+- **14:13.16** da jornada com base no seu repertório do
+- **14:15.92** que necessariamente em conhecer o
+- **14:17.76** caminho de ponta a ponta.
+- **14:20.12** Faz sentido isso aqui que eu tô dizendo?
+- **14:23.32** Que eu tô dizendo? Eu tô dizendo entre
+- **14:25.40** sair daqui e chegar lá
+- **14:29.28** tem muito mais a ver com as pequenas
+- **14:32.04** decisões, os pequenos ajustes de rota e
+- **14:34.84** de experiencia do caminho que eu vou
+- **14:37.52** tendo ao longo do processo
+- **14:39.88** do que necessariamente eu conhecer o
+- **14:42.00** caminho daqui até lá. Por quê? Porque eu
+- **14:44.88** posso, posso, é possível
+- **14:48.20** sair da minha casa
+- **14:50.52** e indo em direção a subir a montanha.
+- **14:54.64** atravessar uma rua de um jeito meio
+- **14:56.16** torto e ser atropelado e morrer. Posso,
+- **14:59.08** isso é perfeitamente possível.
+- **15:01.64** Inclusive, olha depois as estatísticas
+- **15:04.40** aí de gente que morreu por acidente de
+- **15:06.40** trânsito hoje, né? Muita gente morreu
+- **15:10.28** por acidente de trânsito hoje. Muita
+- **15:11.80** gente vai morrer por acidente de
+- **15:13.32** trânsito hoje.
+- **15:16.24** Acontece acidente de trânsito, né? Você
+- **15:18.80** morre.
+- **15:20.28** E aí,
+- **15:22.48** qual é a coisa, né?
+- **15:25.24** A coisa é a seguinte,
+- **15:28.40** para tomar essas pequenas decisões do
+- **15:30.92** dia a dia, muito mais vale leitura de
+- **15:34.60** cenário e
+- **15:37.68** articulação de repertório
+- **15:41.24** do que necessariamente a compreensão de
+- **15:43.60** qual caminho daqui até lá. Porque na
+- **15:46.28** hora de atravessar a rua, eu tenho que
+- **15:47.84** saber olhar pros dois lados. Eu preciso
+- **15:49.76** entender se aquela rua, se dá tempo do
+- **15:51.60** carro vir. Eu preciso ter repertório
+- **15:53.60** para calcular o tempo do carro chegar
+- **15:55.68** até mim para saber se eu posso
+- **15:57.00** atravessar ou se é melhor eu esperar.
+- **15:58.80** Tem que saber se aquele carro vai parar
+- **16:00.36** ou não.
+- **16:02.28** Se eu tô com meu cachorro, eu tenho que
+- **16:03.56** ver se o meu cachorro tá me acompanhando
+- **16:05.16** o suficiente ou se ele não vai dar uma
+- **16:06.44** travada no meio da rua e só atrapalhar.
+- **16:09.44** São essas pequenas decisões somadas ao
+- **16:12.64** longo do caminho que no fundo definem se
+- **16:14.92** eu chego lá ou não, se eu chego lá em
+- **16:17.24** segurança ou não, se eu chego lá na hora
+- **16:19.40** ou não. Percebe?
+- **16:22.16** são variáveis menores.
+- **16:25.08** E o passo a passo, a ideia de ter um
+- **16:27.52** passo a passo, a ideia de existir um
+- **16:29.92** método,
+- **16:32.28** muitas vezes ela nos ilude
+- **16:35.64** com a ideia
+- **16:37.72** que conhecer o caminho é o suficiente
+- **16:40.24** para se chegar lá, que não se confirma
+- **16:44.16** com verdade. Na prática a gente tem
+- **16:46.24** ilusão de que a gente sabe o caminho.
+- **16:47.56** Não, eu tenho passo a passo, a hora que
+- **16:48.72** eu quiser eu faço. Não, porque na hora
+- **16:50.64** de fazer vai ter um critério
+- **16:52.28** qualitativo,
+- **16:54.36** vai ter um critério do como você faz,
+- **16:57.88** vai ter um critério de como você avalia
+- **16:59.96** se o que você tá fazendo é certo ou não,
+- **17:02.40** é melhor ou não.
+- **17:05.44** Nessa hora, meu irmão, vou contar um
+- **17:07.68** negócio para vocês.
+- **17:09.60** Quem resolve é o feeling
+- **17:11.88** nessa hora, quem resolve é o repertório.
+- **17:14.36** Nessa hora quem resolve é a experiência.
+- **17:16.68** Nessa hora quem resolve não é passo a
+- **17:19.84** passo,
+- **17:22.08** porque ah não, Davi, mas eu posso ter um
+- **17:23.72** passo a passo documentado em toda a
+- **17:25.60** granularidade de detalhes possível. Pode
+- **17:30.08** mesmo assim na hora H
+- **17:33.72** é o feeling, é o que você sente na hora,
+- **17:35.52** é a decisão que você toma, é o
+- **17:37.40** repertório que você tem, é a sua
+- **17:38.92** capacidade de articular seu repertório e
+- **17:41.28** suas ideias e tudo que você tem de
+- **17:43.04** ferramentas disponíveis na sua mão para
+- **17:44.84** tomar aquela decisão naquele momento que
+- **17:46.44** te leva à aquele resultado. Então,
+- **17:49.68** por que que eu tô falando isso?
+- **17:54.04** Porque já que é assim,
+- **17:56.64** então eu deveria gastar menos energia
+- **17:59.24** tentando procurar quais foram os
+- **18:01.00** caminhos já percorridos,
+- **18:04.36** gastar mais energia, entendendo quais
+- **18:07.28** são as premissas por trás de quem
+- **18:11.12** conseguiu percorrer aquele caminho.
+- **18:14.04** Quais são os padrões entre os muitos
+- **18:16.60** caminhos percorridos
+- **18:18.72** que se repetem sempre?
+- **18:22.96** E quais são dentro desses padrões os
+- **18:25.84** critérios qualitativos, ou seja,
+- **18:28.68** critérios de análise
+- **18:31.32** de análise qualitativa, osérios de
+- **18:33.44** qualidades específicas
+- **18:37.08** que me fazem saber se eu estou ou não
+- **18:40.64** cumprindo para com esses fundamentos,
+- **18:46.64** não necessariamente para com esse
+- **18:49.48** processo.
+- **18:51.48** Porque pode ser que eu faça adaptações
+- **18:53.76** no processo e não só tá tudo bem como é
+- **18:58.60** a presumo
+- **19:00.92** que faz todo sentido você fazer
+- **19:02.60** adaptações no processo. é natural fazer
+- **19:06.00** adaptação processo. Digo mais, é
+- **19:07.84** necessário fazer
+- **19:11.68** que não é
+- **19:14.36** de forma alguma
+- **19:17.16** eh saudável e vai sempre te levar a um
+- **19:20.00** resultado ruim.
+- **19:22.16** Esquecer os primeiros fundamentos,
+- **19:24.44** primeiras premissas, as bases. E as
+- **19:27.36** bases elas são complexas. Davi, mas não
+- **19:30.76** dá para simplificar as bases? É claro,
+- **19:32.88** mas para simplificar as bases é
+- **19:34.80** necessário compreender a sua
+- **19:36.84** complexidade, porque a simplicidade ela
+- **19:39.40** não é o contrário da sofisticação. A
+- **19:41.84** simplicidade não é o contrário da
+- **19:43.80** complexidade. Se o Leonardo Vin falou em
+- **19:47.52** na na no renascimento italiano,
+- **19:51.28** simplicidade não é o contrário da
+- **19:53.12** sofisticação. A simplicidade é o auge da
+- **19:55.92** sofisticação.
+- **19:57.56** É o auge da complexidade. Simples é o
+- **20:00.84** auge do complexo. Faz simples quem
+- **20:03.64** domina todas as camadas do complexo. E é
+- **20:06.56** isso que as pessoas não entendem.
+- **20:09.72** Então elas tentam simplificar removendo
+- **20:12.44** complexidade.
+- **20:15.24** Mas não é removendo complexidade que se
+- **20:17.24** simplifica,
+- **20:19.04** é sabendo ter a inteligência
+- **20:22.84** que vem do latim inteligere, que é
+- **20:25.88** eleger entre para fazer as escolhas
+- **20:29.68** certas dentro daquela complexidade, de
+- **20:33.08** forma que você identifique quais são as
+- **20:35.76** variáveis realmente determinantes. e
+- **20:38.80** articule essas variáveis determinantes
+- **20:42.28** apontadas ao seu objetivo.
+- **20:45.92** É diferente. É o oposto do que todo
+- **20:48.48** mundo faz quando fala em simplificar.
+- **20:51.56** E é por isso que a simplicidade
+- **20:53.28** normalmente acaba ficando vaga, rasa,
+- **20:57.72** idiota.
+- **20:59.08** É o que você, é o que o Mia faz quando
+- **21:00.80** você pede, simplifique esse texto.
+- **21:03.76** Muitas vezes o que ela vai fazer não é
+- **21:06.36** pegar o texto e literalmente eh fazer o
+- **21:10.64** processo de espremer sofisticação até o
+- **21:14.04** auge para compreender as primeiras
+- **21:15.68** premissas axiomáticas e desdobrar essas
+- **21:18.60** premissas axiomáticas em implicações que
+- **21:21.04** me levem a clareza somente das variáveis
+- **21:24.24** determinantes.
+- **21:27.16** Entende?
+- **21:28.56** Não, ela vai fazer o contrário. Ela vai
+- **21:31.52** pegar, vai olhar, tá, o que que é
+- **21:34.64** central aqui, mas sem compreender as
+- **21:37.44** premissas por trás. Ela vai pegar as
+- **21:39.08** palavras de maneira vaga, tá? Quais são
+- **21:41.20** as palavras, os substantivos, verbos e
+- **21:43.40** adjetivos principais dessa brincadeira?
+- **21:45.88** Ah, esses. Então, tá bom. A a
+- **21:47.80** simplificação é essa aqui. O que que ela
+- **21:49.64** fez? Ela tornou vago porque ela
+- **21:51.64** simplificou em cima da linguagem, não em
+- **21:53.96** cima dos conceitos que existem dentro da
+- **21:57.12** linguagem, das ideias concretas que
+- **21:59.04** existem dentro da linguagem. E é por
+- **22:00.96** isso que eu falo uma coisa para você,
+- **22:02.52** essa coisa fica vaga,
+- **22:04.84** porque eu não tô enriquecendo o
+- **22:07.28** conceito, eu não tô te dando mais
+- **22:09.16** informação de uma informação melhor em
+- **22:11.96** termos qualitativos. Eu só tô dizendo as
+- **22:14.36** palavras principais daquilo ali, sem
+- **22:16.72** você compreender as premissas por trás
+- **22:18.64** de por cada uma dessas palavras
+- **22:20.76** principais deve ser colocada em cada um
+- **22:23.28** desses lugares.
+- **22:25.60** Vocês estão entendendo onde eu quero
+- **22:26.56** chegar?
+- **22:28.36** É um quebra-cabeças que você tem que
+- **22:30.08** montar dentro da complexidade. Um
+- **22:32.48** processo artístico no fundo, né? em que
+- **22:35.80** eu preciso pegar complexidades e
+- **22:38.48** multiplicidades, que são multiplicidades
+- **22:41.52** eh diferentes e heterogêneas entre si. E
+- **22:44.76** eu preciso construir uma ordem que rege
+- **22:47.52** essa multiplicidade dentro de um
+- **22:49.48** determinado objetivo e de uma
+- **22:51.48** determinada intenção que eu tô colocando
+- **22:55.76** ali. Isso é um processo de autoria, isso
+- **22:58.72** é um processo de criação.
+- **23:01.76** É diferente de um processo de seguir a
+- **23:04.00** receita.
+- **23:05.56** E por mais que te leve a um resultado
+- **23:07.40** OK,
+- **23:09.60** sempre vai limitar esse resultado e
+- **23:11.64** sempre vai limitar esse crescimento ao
+- **23:14.08** entendimento e a articulação das
+- **23:16.28** premissas basais daquele determinado
+- **23:18.48** conteúdo. Eu dei um exemplo do conteúdo
+- **23:20.64** que eu postei no Rels, por exemplo, do
+- **23:22.28** bolo. Hã, imagina que você vai fazer um
+- **23:24.84** bolo.
+- **23:29.36** Cara, dá para fazer um bolo de n formas
+- **23:31.08** diferentes. Quantas formas existem para
+- **23:33.44** você fazer um bolo? Pô, quantos tipos de
+- **23:35.20** bolo diferente existem? Quantos
+- **23:37.04** ingredientes de bolo diferentes existem?
+- **23:40.52** Quando eu falo que eu vou te entregar
+- **23:41.68** uma receita de bolo, a pergunta que você
+- **23:43.48** deveria se fazer não é qual bolo.
+- **23:47.16** Eu posso te entregar uma receita de um
+- **23:48.52** bolo que você não gosta. Eu, por
+- **23:49.84** exemplo, não gosto muito de banana, tá?
+- **23:52.20** Gosto muito de banana. Se gosta,
+- **23:57.40** se você me der uma receita de um bolo de
+- **23:58.96** banana, por mais que eu faça o bolo de
+- **24:01.20** banana, certo? Ah, uma chance muito
+- **24:03.20** grande. Eu acho uma merda o bolo de
+- **24:04.44** banana. Afinal, hã, eu não quero um bolo
+- **24:07.32** de banana. Não era um bolo de banana que
+- **24:08.64** eu queria desde o começo. O que que eu
+- **24:09.72** queria? Eu queria um bolo de eh floresta
+- **24:11.96** negra com frutas vermelhas. [ __ ] você
+- **24:13.52** me deu a receita de um bolo de banana.
+- **24:14.96** Que que de que adianta? Não, Davi, mas
+- **24:16.88** você pode ir lá e procurar o método do
+- **24:18.56** floresta negra com frutas vermelhas?
+- **24:20.32** Posso, eu posso saber reproduzir aquele
+- **24:22.28** método. Isso inclusive é importantíssimo
+- **24:24.36** para o desenvolvimento de um bom bolo de
+- **24:27.68** banana, de um de um bom bolo de frutas
+- **24:29.60** vermelhas. Mas vocês entendem que seguir
+- **24:31.36** o método vai levar um resultado mediano
+- **24:33.72** e que eu com o meu feeling, com o meu
+- **24:35.92** jeito, com o jeito que eu gosto, com o
+- **24:37.80** meu gosto. Gosto é a palavra. Eu com meu
+- **24:41.00** gosto, que nada mais é do que
+- **24:42.60** repertório. Porque para eu gostar ou
+- **24:44.60** desgostar de alguma coisa, isso é o quê?
+- **24:46.24** Isso é um critério qualitativo que eu
+- **24:48.00** atribuo a realidade. E para se atribuir
+- **24:50.24** um critério qualitativo à realidade, eu
+- **24:51.84** preciso ter o critério. E para ter o
+- **24:53.60** critério é necessário a experimentação,
+- **24:55.56** porque não existe critério sem
+- **24:57.04** experimentação. Então o que que é uma
+- **24:58.76** pessoa com bom gosto? É uma pessoa com
+- **25:00.12** muito repertório.
+- **25:02.28** Eu já tomei tantos vinhos na minha vida
+- **25:03.84** que eu tenho um bom gosto para vinho. Eu
+- **25:05.72** já provei muitos vinhos diferentes. Eu
+- **25:07.44** sei escolher. Eu tenho inteligência
+- **25:09.96** enológica. Eu sei escolher entre um bolo
+- **25:14.36** ou outro bolo, né? Um vinho ou outro
+- **25:18.48** vinho, quer dizer, perdão, um vinho
+- **25:20.20** outro vinho. Eu sei escolher uma uva ou
+- **25:22.56** outra uva, eu sei escolher uma origem ou
+- **25:24.60** outra origem, porque eu conheço e domino
+- **25:26.80** os fundamentos centrais do que que uma
+- **25:28.80** tende de diferente da outra. Isso eu
+- **25:30.68** tenho um critério qualitativo para
+- **25:32.44** escolher.
+- **25:34.44** Beleza?
+- **25:35.80** Isso é gosto, é bom gosto. E no fundo,
+- **25:38.56** deixa eu contar um negócio para vocês, o
+- **25:39.64** diferencial verdadeiro que alguém tem é
+- **25:42.00** esse, entendeu? Principalmente num
+- **25:44.92** contexto de nova economia, redes
+- **25:46.76** sociais, posicionamento, diferenciação,
+- **25:48.96** comunicação e todas essas coisas que a
+- **25:51.12** gente tá se propondo a falar sobre aqui.
+- **25:52.64** Quer dizer,
+- **25:54.48** irmão, ganha quem tem gosto melhor,
+- **25:55.96** velho. Ganha quem tem mais bom gosto. É
+- **25:58.52** isso, entendeu? eh, ganha quem tem mais
+- **26:00.92** critério qualitativo, quem compreende
+- **26:02.84** melhor em quais tendências entrar, quais
+- **26:05.08** bolhas furar, quais discursos
+- **26:07.08** reproduzir, quais discursos atacar. Eu
+- **26:09.48** tenho inteligência cultural e
+- **26:11.40** comunicacional. Isso é inteligência
+- **26:13.04** cultural. O que que é cultura? Cultura é
+- **26:15.40** a soma de todas as ideias, rituais,
+- **26:17.96** comportamentos e etc, modas e por aí vai
+- **26:21.52** que se formam em uma determinada
+- **26:23.40** sociedade. Que que é a nova economia? É
+- **26:25.44** uma economia cultural.
+- **26:27.80** uma economia onde a cultura se torna a
+- **26:30.32** base material da economia, a linguagem
+- **26:32.80** se torna a base material da economia e
+- **26:34.76** não há cultura sem linguagem. A cultura
+- **26:36.84** é feita de linguagens, da multiplicidade
+- **26:40.32** da linguagem. O que que é a cultura
+- **26:42.08** brasileira? Cultura brasileira é
+- **26:44.00** encontrar a unidade que rege a
+- **26:45.88** multiplicidade dessa determinada
+- **26:48.48** linguagem, dessas múltiplas linguagens
+- **26:51.04** pelas quais os brasileiros traduzem o
+- **26:53.96** Brasil, a própria vida e o mundo. Isso é
+- **26:55.36** cultura. Então, que que quando a gente
+- **26:57.00** fala que a éter é uma plataforma de
+- **26:59.08** inteligência cultural, que que a gente
+- **27:01.16** tá dizendo? Que a gente vai te dar
+- **27:02.52** critério para escolher o que é melhor ou
+- **27:04.20** pior para cada uma das comunicações que
+- **27:07.12** você necessariamente vai fazer
+- **27:09.92** e para cada uma das decisões que você
+- **27:11.64** vai precisar tomar. Você vai entender
+- **27:14.28** como modas se formam, como tendências se
+- **27:16.28** formam, quais são as tendências que
+- **27:17.88** estão acontecendo nesse momento, o que
+- **27:20.20** determina para uma coisa dar certo ou
+- **27:21.68** dar errado, culturalmente falando, como
+- **27:24.16** comunicações, discursos, narrativas
+- **27:26.32** pegam ou não pegam e por pegam ou não
+- **27:28.60** pegam. É isso que você vai entender
+- **27:30.24** dentro da Ether. Existe inclusive um
+- **27:32.08** formulário de aplicação para você clicar
+- **27:35.60** aqui. Se você for alguém com capacidade
+- **27:37.72** intelectual para entender e executar e
+- **27:39.56** tiver alinhado com os nossos valores,
+- **27:41.04** você vai ser selecionado. Existe um
+- **27:42.76** processo seletivo, porque a gente preza
+- **27:44.84** muito pela qualidade da nossa
+- **27:46.44** comunidade. Tá no primeiro link da
+- **27:48.44** descrição. E se você quiser ter um
+- **27:50.32** gostinho de quero mais do nosso
+- **27:51.68** trabalho, na descrição também tem a
+- **27:54.44** primeira edição da revista que a gente
+- **27:56.24** deixa liberada gratuitamente. Você pode
+- **27:58.36** ler essa primeira edição da Ether, que é
+- **28:00.68** uma revista digital semanal e
+- **28:02.40** comunidade, e aí você consegue entender
+- **28:05.36** um pouco mais da qualidade do trabalho
+- **28:07.20** que a gente tá fazendo ali. Meu grande
+- **28:09.00** trabalho com a Ether, inclusive com
+- **28:10.68** essas lives diárias que eu tô fazendo
+- **28:12.80** aqui para vocês, é, no fundo, ensinar
+- **28:15.04** vocês a pensar dessa forma. De que
+- **28:17.24** forma? De forma autoral. Que que é
+- **28:19.56** pensar de forma autoral? é pensar com
+- **28:22.28** aquele determinado espírito, com aquela
+- **28:25.28** determinada disposição interna que a
+- **28:27.40** gente falou no começo da live de
+- **28:29.52** adicionar coisas novas ao mundo. Então,
+- **28:31.52** pessoas autorais no geral elas são
+- **28:34.12** aquelas que
+- **28:37.08** querem criar coisas suas, entende?
+- **28:41.12** Querem criar o próprio jeito de fazer as
+- **28:42.80** coisas, querem deixar uma marca no
+- **28:45.40** mundo, construir uma marca. E uma marca,
+- **28:48.28** para que ela seja boa, ela
+- **28:50.00** determinantemente precisa ser autoral.
+- **28:52.16** Porque uma marca que não é autoral, ela
+- **28:53.84** cai no lugar do genérico. Ela é uma
+- **28:55.64** cópia. E por mais que uma cópia funcione
+- **28:58.84** do ponto de vista de resultado
+- **29:00.56** quantitativo, qualitativamente ela não
+- **29:04.56** se se
+- **29:06.52** justifica, entende? Ela não tem valor
+- **29:08.32** qualitativo, ela tem valor quantitativo.
+- **29:10.36** Sei lá, esse produto fatura R$ 200.000
+- **29:13.00** R$ 1.000 por dia. E é um produto que eu
+- **29:15.80** modelei e copiei da gringa. Legal. Mas
+- **29:19.52** cara, eh, beleza. Do ponto de vista
+- **29:22.00** quantitativo, isso é um ótimo resultado,
+- **29:24.68** mas você só leva o ponto de vista
+- **29:26.40** quantitativo? Consideração. Eu não,
+- **29:29.64** entende? Eu não, eu não levo só o ponto
+- **29:32.04** de vista quantitativo. Para mim a beleza
+- **29:34.00** é importante, para mim os valores nobres
+- **29:36.12** são importantes, para mim a filosofia
+- **29:38.16** por trás das coisas eh
+- **29:41.56** ela é importante,
+- **29:43.52** entendeu?
+- **29:48.00** Essa é a coisa.
+- **29:51.92** Então,
+- **29:53.60** se essas coisas são importantes para
+- **29:55.16** você, o critério que você tem que
+- **29:57.24** utilizar para avaliar as coisas e para
+- **29:59.72** determinar qual caminho você vai seguir,
+- **30:02.56** não pode ser só o critério do resultado
+- **30:04.92** quantitativo,
+- **30:07.36** senão, por mais que você tenha esse
+- **30:09.24** resultado quantitativo e eu desejo do
+- **30:11.32** fundo do meu coração que você tenha tudo
+- **30:13.60** que você gere e faça e crie gere de fato
+- **30:16.44** muito resultado. Há uma grande chance
+- **30:18.84** disso em alguma camada te entristecer.
+- **30:21.36** Há uma grande chance disso em alguma
+- **30:22.76** camada não ser suficiente. Mas essa
+- **30:26.04** insuficiência ela aparece por causa do
+- **30:29.28** que e ela aparece vinda de onde? Porque
+- **30:31.84** o critério qualitativo do que você tá
+- **30:34.04** fazendo não tá alinhado. Pode ser o
+- **30:36.60** contrário também. Você pode ter algo
+- **30:38.20** qualitativamente muito bom, mas que não
+- **30:41.16** tem um grande resultado quantitativo.
+- **30:43.88** Eh, quer dizer, Davi, o meu trabalho é
+- **30:45.48** muito legal, o que eu faço é muito bom,
+- **30:47.40** todo mundo fala bem, eu realmente
+- **30:50.44** tenho experiência, eu realmente sei o
+- **30:52.12** que eu tô fazendo, mas eh,
+- **30:55.92** né, quantitativamente
+- **30:59.60** não tá me dando o resultado desejado.
+- **31:03.76** Aí
+- **31:05.32** vem uma coisa, né?
+- **31:07.72** que é você questionar o seu critério
+- **31:09.24** qualitativo. É isso, entendeu?
+- **31:12.60** É isso. No fundo, nesse momento, talvez
+- **31:15.60** o seu critério qualitativo do que é bom
+- **31:17.72** ou ruim para aquele determinado
+- **31:19.20** contextoja
+- **31:20.88** errado.
+- **31:24.64** Você precisa olhar para essa premissa,
+- **31:27.04** porque coisa boa no geral
+- **31:29.92** dá certo. Ah, não, pô Davi, mas tem um
+- **31:31.60** monte de gente boa que não é famosa.
+- **31:33.28** Claro, eles não tinham os canais de
+- **31:36.32** distribuição e as ferramentas
+- **31:38.52** necessárias para fazer dar certo na sua
+- **31:40.44** determinada época. Mas isso de forma
+- **31:43.00** alguma pressupõe que tendo outros
+- **31:46.56** mecanismos de distribuição,
+- **31:49.44** isso não daria certo, entendeu?
+- **31:53.00** Eh, principalmente agora que a gente tá
+- **31:54.24** falando de redes sociais, quer dizer,
+- **31:55.88** tudo isso que eu tô dizendo é para o
+- **31:57.44** contexto em que em que existem redes
+- **31:59.24** sociais. Então, se a gente tá num
+- **32:01.12** contexto que existem em redes sociais,
+- **32:04.00** você tem uma grande vantagem no É se o
+- **32:06.52** teu trabalho for [ __ ] você criar uma
+- **32:09.52** forma [ __ ] um estilo [ __ ] um jeito
+- **32:11.88** [ __ ] de comunicar isso tendo
+- **32:14.04** inteligência cultural para entender
+- **32:17.80** o cenário, né?
+- **32:20.68** Entendendo esse cenário,
+- **32:23.20** o comportamento das pessoas, as ideias
+- **32:25.08** que estão na cabeça das pessoas, se
+- **32:27.20** comunicar e se posicionar de forma mais
+- **32:30.68** inteligente,
+- **32:35.36** aí você tem uma vantagem, aí você tem um
+- **32:37.72** diferencial, aí você tem uma um ouro na
+- **32:40.36** mão, você sabe ler o espírito do tempo,
+- **32:43.40** você sabe ler o cenário, você vê
+- **32:45.28** conteúdo não com os óculos do
+- **32:47.92** consumidor, você vê o conteúdo com os
+- **32:50.04** óculos de quem tem inteligência
+- **32:51.32** cultural. Quer entender? Tá, quais são
+- **32:54.00** as ideias que estão sendo defendidas
+- **32:55.64** aqui? A quais ideias essas ideias que
+- **32:58.40** estão sendo se contrapõem?
+- **33:03.32** Como é que eu encontro a contraposição
+- **33:04.92** dessas ideias para entender dentro desse
+- **33:07.24** tabuleiro cultural onde várias
+- **33:09.84** narrativas estão disputando a hegemonia
+- **33:12.84** de determinadas bolhas,
+- **33:15.68** né? Vou até mostrar isso para vocês. Eh,
+- **33:18.56** tem até numa revista da Ether. Isso, não
+- **33:20.76** é nessa que tá aberta não, mas eu vou
+- **33:23.12** mostrar para vocês exatamente qual é.
+- **33:25.60** Essa aqui é a revista sobre
+- **33:26.72** autoralidade, a edição número dois, tá?
+- **33:31.24** Mas não é essa que eu quero mostrar para
+- **33:32.80** vocês, não. O que eu quero mostrar para
+- **33:34.72** vocês é a edição número seis. Essa aqui,
+- **33:38.68** ó, arte de fascinar multidões. Como
+- **33:41.44** antecipar, construir e liderar
+- **33:43.76** movimentos culturais. que dominam o
+- **33:46.68** mercado, né? E o que que eu precisamente
+- **33:50.08** quero mostrar para vocês? A explicação
+- **33:52.36** dessa dinâmica das bulhas, porque eu
+- **33:54.00** acho que ela é extremamente importante
+- **33:55.84** pro nosso assunto aqui e vai trazer para
+- **33:58.04** vocês uma clareza muito interessante.
+- **34:00.72** Olha só
+- **34:02.60** qual é o negócio das bulhas, tá? Isso é
+- **34:04.20** uma é uma revista sobre criação de
+- **34:06.48** movimentos, beleza? E sobre nova
+- **34:08.76** economia, como os movimentos culturais
+- **34:10.56** se formam. Mas o ponto principal que eu
+- **34:12.64** gostaria de conversar com vocês hoje
+- **34:14.60** aqui, que eu quero conversar com vocês
+- **34:16.12** hoje aqui, é o ponto da
+- **34:19.92** teoria das bolhas, né, e de como no
+- **34:21.96** fundo funciona essa dinâmica de
+- **34:25.92** comunicação dentro do cenário de nova
+- **34:29.76** economia. Me confirma se vocês estão
+- **34:31.96** vendo bem a tela, por favor.
+- **34:34.80** Vejam qual a grande coisa aqui, né? A
+- **34:37.32** grande coisa aqui é a seguinte. Você vai
+- **34:39.04** imaginar que todas as plataformas
+- **34:41.36** digitais, seja o Instagram, seja o
+- **34:43.96** YouTube, independente de qual plataforma
+- **34:45.92** a gente esteja falando, é como se fosse
+- **34:47.96** uma piscina de bolinha, beleza? Uma
+- **34:50.16** piscina cheia de bolhas.
+- **34:53.20** Dentro dessa piscina, várias dessas
+- **34:56.76** bolhas tão disputando
+- **35:00.76** a hegemonia, quer dizer o controle, o a
+- **35:03.88** a ocupação do espaço do sabão.
+- **35:07.48** Beleza?
+- **35:10.08** Existem grandes bolhas, existem pequenas
+- **35:13.12** bolhas. Essas bolhas são feitas do quê?
+- **35:15.52** Que que tem dentro dessas bolhas?
+- **35:17.60** Atenção das pessoas. É como se fossem
+- **35:19.76** bolhas transparentes feitas de atenção.
+- **35:22.64** Imagina isso. Bolhas transparentes
+- **35:24.68** feitas de atenção.
+- **35:28.12** E aí dentro de cada uma dessas bolhas
+- **35:31.16** transparentes feitas de atenção, existem
+- **35:34.24** sempre disputas acontecendo.
+- **35:37.36** Essas disputas acontecem como que que
+- **35:39.96** que sobre pigmentos. Quer dizer, existem
+- **35:43.00** pigmentos específicos de tinta ou de
+- **35:45.76** fumaça colorida. Você pode imaginar como
+- **35:47.76** você quiser na sua cabeça, mas imagina
+- **35:50.32** pigmentos de tinta sendo colocados
+- **35:53.04** dentro dessas bolhas. Cada um desse
+- **35:56.12** pigmento, desses pigmentos, são o que a
+- **35:58.36** gente vai chamar de movimentos. Que que
+- **36:00.08** são os movimentos? senão cores
+- **36:02.84** diferentes, acho que enxergar como cores
+- **36:04.88** deixa a metáfora clara, que disputam a
+- **36:07.84** hegemonia da atenção dentro de uma
+- **36:10.44** determinada bolha, que é um grupo de
+- **36:12.44** pessoas que vão se movendo para
+- **36:14.60** determinados interesses e conforme eles
+- **36:17.24** vão comprando essas narrativas, né,
+- **36:19.24** essas histórias de determinados grupos
+- **36:21.92** de pessoas, eles passam a fazer parte de
+- **36:24.00** tribos e se formar em bolhas. Então,
+- **36:26.12** existe uma macrobolha da plataforma
+- **36:28.40** dentro de uma grande piscina de bolinha
+- **36:30.32** e dentro dessas bolhas, pigmentos estão
+- **36:33.40** disputando
+- **36:35.00** a atenção ali dentro, né? Imagina então
+- **36:37.72** que existem gotas de tinta diferentes.
+- **36:40.32** Vamos imaginar que você aqui é, sei lá,
+- **36:42.48** gota amarela, beleza? Existe dentro
+- **36:45.04** daquela bolha disputando com você também
+- **36:47.52** uma gota vermelha e uma gota azul.
+- **36:50.60** Beleza? Imagina tão as três ali, a gota
+- **36:52.32** amarela, a gota vermelha e a gota azul.
+- **36:54.52** Só que a gota vermelha tá ali fora, elas
+- **36:56.68** tão tão se movimentando, né, dentro da
+- **36:58.72** piscina de bolinhas.
+- **37:00.64** E aí,
+- **37:02.56** como a dinâmica da rede social em si
+- **37:05.60** funciona? Ela funciona a partir da
+- **37:08.28** dialética das bolhas, quer dizer, da
+- **37:12.04** disputa
+- **37:13.56** dessas desses pigmentos de tinta pelo
+- **37:17.44** domínio específico daquela bolha. Porque
+- **37:20.08** quanto mais aquela tinta se alastra
+- **37:22.44** naquela bolha, que que significa? Que
+- **37:24.72** ela tem mais tempo de atenção das
+- **37:26.84** pessoas que estão ali dentro. Elas têm
+- **37:28.60** mais retenção, elas têm mais espaço
+- **37:30.96** dentro daquela bolha. Quanto mais ela
+- **37:33.00** ocupa espaço dentro da bolha, mais essa
+- **37:34.88** bolha cresce. Conforme essa bolha
+- **37:37.16** cresce, ela vai comendo, né? Ela vai se
+- **37:40.32** alimentando das outras bolhas daquele
+- **37:42.92** determinada daquela determinada
+- **37:44.72** macrobolha, ganhando espaço na piscina,
+- **37:47.56** que é o mercado.
+- **37:49.84** A metáfora ficou clara?
+- **37:53.92** E aí no meio dessa disputa, algumas
+- **37:56.52** coisas podem acontecer.
+- **37:58.80** Algumas coisas podem acontecer. Primeira
+- **38:00.64** coisa que pode acontecer,
+- **38:02.80** tem uma síntese das bolhas.
+- **38:05.40** Então, tem a bolha amarela, tem a bolha
+- **38:07.20** azul, elas se fundem e nasce uma nova
+- **38:10.28** bolha. Quando isso acontece, por
+- **38:11.88** exemplo, isso acontece quando há
+- **38:13.60** parcerias entre membros que disputam a
+- **38:16.16** mesma atenção, que é uma coisa muito
+- **38:18.20** inteligente de ser feita, que é, por
+- **38:19.96** exemplo, pô, eu tenho aqui o meu estilo
+- **38:21.48** autoral, minha marca, meu universo
+- **38:24.68** dentro da minha microbolha aqui da
+- **38:26.40** audiência que me acompanha e o
+- **38:28.32** ciclaninho também. Eu e o ciclaninho, ao
+- **38:31.00** invés de nós disputarmos essa mesma
+- **38:33.84** atenção, ah, Davi, mas eu e o Ciclaninho
+- **38:36.24** não falamos do mesmo tema, não importa,
+- **38:37.96** vocês estão disputando a mesma atenção,
+- **38:39.72** mesmo que por temas diferentes. No
+- **38:41.88** fundo, o que que você faz? Você eh se
+- **38:45.76** funde, você funde a sua atenção com a
+- **38:48.12** atenção deste fulano. E aí dentro
+- **38:51.16** daquela bolha determinada há uma síntese
+- **38:54.08** das duas bolhas, um cruzamento das duas
+- **38:56.32** audiências. Outra coisa que pode
+- **38:58.16** acontecer é o domínio. Quando a bolha
+- **39:00.36** azul, por exemplo, que existe no seu
+- **39:02.16** mercado, é muito maior do que a sua
+- **39:04.16** bolha amarela, pode ser que no fundo
+- **39:06.48** você vire parte dessa bolha azul. Você
+- **39:08.92** acabe sendo eh atraído, sua bolha
+- **39:12.04** amarela não cresça o suficiente para
+- **39:14.04** disputar com a bolha azul. E aí ela é
+- **39:16.92** consumida por essa bolha azul, a
+- **39:18.64** hegemonia daquela determinada bolha se
+- **39:21.08** torna azul, nãoé? E
+- **39:25.64** e aí, beleza? E aí você é coaduvante
+- **39:28.28** dentro desse desse desse determinado
+- **39:30.52** mercado. Outra coisa que pode acontecer
+- **39:32.36** é uma interferência, é chegar um
+- **39:33.76** terceiro player, que é uma bolha branca
+- **39:36.32** e começar a disputar com vocês. E agora
+- **39:38.68** a disputa não ser mais entre o amarelo e
+- **39:40.84** o azul naquela bolha, mas sobre o
+- **39:42.40** amarelo, o azul e o branco. E aí
+- **39:44.60** naturalmente isso pode vir a virar uma
+- **39:46.20** síntese verde clara ou pode virar a
+- **39:48.84** ficar completamente branca ou pode vir a
+- **39:50.56** ficar completamente amarela, dependendo
+- **39:52.32** de como essa dinâmica se dê. Outra coisa
+- **39:54.20** é a colisão com uma bolha externa. Eu
+- **39:55.80** tenho a bolha azul aqui que tá
+- **39:57.52** disputando com a amarela, mas vem a
+- **39:59.20** bolha vermelha que é muito maior e rupt
+- **40:01.84** engole essa bolha azul criando uma
+- **40:03.72** grande bolha é roxa. Então a cor que
+- **40:07.44** ganha mais volume, normalmente ela é
+- **40:11.40** literalmente a que domina a atenção
+- **40:15.12** específica dentro daquela determinada
+- **40:16.88** bolha. E essa
+- **40:19.60** atenção específica que você vai
+- **40:21.16** construir ou não, vai depender da sua
+- **40:23.92** capacidade de cativar os corações das
+- **40:25.84** pessoas. vai depender da sua capacidade
+- **40:28.60** de ah ter mais atenção para você do que
+- **40:32.12** outras pessoas têm para elas dentro
+- **40:34.36** daquela determinada disputa de mercado,
+- **40:36.20** que é essa piscina de bolinhas que eu
+- **40:37.56** descrevi. E nesse aspecto, o que você
+- **40:40.40** tem que fazer não é tentar ficar mais
+- **40:42.36** parecido com as cores que já existem
+- **40:44.96** naquelas bolhas, porque isso que a
+- **40:45.92** metáfora da cor é legal, porque pô,
+- **40:47.80** pensa cores, né, tintas. Você não tem
+- **40:49.84** que tentar ter uma cor de tinta mais
+- **40:52.04** parecida com a cor de tinta que tá
+- **40:53.60** disputando com você. Você quer dizer, se
+- **40:55.28** eu sou uma cor verde, o que eu preciso
+- **40:57.52** não é me tornar mais amarelo e clarear o
+- **41:00.48** meu verde para que eu consiga de de
+- **41:03.12** alguma maneira hornar melhor com aquele
+- **41:05.92** determinado aquela determinada hegemonia
+- **41:08.36** amarela. Pelo contrário, eu tenho que ir
+- **41:10.08** lá pegar a hegemonia amarela e pintá-la
+- **41:12.00** de verde.
+- **41:14.28** Eu tenho que ganhar espaço. Eu preciso
+- **41:16.16** disputar e vencer. O meu verde tem que
+- **41:18.52** ser mais forte do que o seu amarelo. Ele
+- **41:21.32** essencialmente tem que ser mais
+- **41:22.84** poderoso, mais potente. O movimento
+- **41:25.32** verde tem que ser mais poderoso que o
+- **41:27.84** movimento amarelo. Mais autoral, mais
+- **41:30.64** forte, com mais percepção de valor, com
+- **41:32.88** mais autenticidade, porque é isso que no
+- **41:35.24** fundo vai fazer com que esse verde se
+- **41:37.56** torne forte o suficiente para consumir o
+- **41:40.36** amarelo. E mesmo que ele clareie e fique
+- **41:42.84** um verde mais claro por causa do
+- **41:45.04** amarelo, tudo bem. Mas foi o verde quem
+- **41:47.48** venceu. Ele é um verde que se dilui um
+- **41:49.32** pouco. É natural que conforme você
+- **41:51.40** cresce a diluição, [ __ ] pega aí uma
+- **41:53.80** tela de tinta na sua casa, pega a tinta
+- **41:56.16** e coloca num pontinho concentrado no
+- **41:58.20** meio da tela. Ele vai ser um pontinho
+- **41:59.92** hiper concentrado, é uma audiência hiper
+- **42:02.28** fiel, uma parada hiper autoral. A
+- **42:04.16** dificuldade é você manter esse verde eh
+- **42:07.00** na no quadro inteiro com a mesma
+- **42:09.88** profundidade, com a mesma potência, que
+- **42:11.88** você manteria o verde pequeno naquele
+- **42:13.88** quadro
+- **42:15.56** de um mesmo tamanho, né? Quer dizer,
+- **42:17.12** então eu preciso ter mais tinta, eu
+- **42:18.64** preciso ter mais concentração de tinta.
+- **42:21.16** E quanto mais concentração de tinta
+- **42:23.04** verde eu tenho naquela determinada tela,
+- **42:25.60** mais eu consigo espalhar essa tinta
+- **42:27.72** verde pela tela de forma que esse verde
+- **42:29.92** não se dilua. Mesmo que hajam outras
+- **42:32.12** cores, a minha tinta é mais concentrada.
+- **42:35.00** E pela minha tinta ser mais concentrada,
+- **42:37.04** ela ganha mais espaço, chama mais
+- **42:38.96** atenção, ocupa mais território do que
+- **42:41.28** uma tinta não concentrada. Tem lógica o
+- **42:43.96** que eu tô dizendo? Faz sentido, gente.
+- **42:45.92** Falem aí através dos comentários. É por
+- **42:48.84** isso que a autoralidade é a grande
+- **42:50.92** coisa. É por isso que construir o seu
+- **42:53.60** caminho, o seu estilo, sua comunicação,
+- **42:57.44** a cultura que você constrói dentro da
+- **42:59.36** sua audiência da maneira mais autoral
+- **43:02.44** possível,
+- **43:04.36** é muito mais inteligente, entende?
+- **43:06.48** Porque essa autoralidade, ela é o que
+- **43:09.28** torna, no fundo, a sua
+- **43:12.44** tinta uma tinta mais forte.
+- **43:18.40** uma tinta mais concentrada,
+- **43:22.20** uma tinta mais uníssona.
+- **43:25.08** E aí, por causa disso, mesmo que outras
+- **43:27.52** cores estejam disputando aquela bolha,
+- **43:29.96** pela sua tinta ser mais concentrada,
+- **43:32.16** mais sua, mais única, mais autêntica,
+- **43:34.64** mais singular, uma combinação de
+- **43:37.48** pigmentos mais própria, né, e essencial
+- **43:41.52** em alguma medida.
+- **43:43.52** É isso que vai fazer com que você
+- **43:45.04** consiga disputar mais a atenção dentro
+- **43:47.40** das bolhas e naturalmente se diferenciar
+- **43:49.40** e gerar mais percepção de valor pelo seu
+- **43:52.24** trabalho. Não vai ser você seguir um
+- **43:54.16** caminho mais validado, quer dizer,
+- **43:56.32** tentar se tornar um pouco mais amarelo,
+- **43:59.44** né? Você não vai dominar o a bolha com a
+- **44:02.68** tinta verde se tornando um pouco mais
+- **44:04.52** amarelo. Você você vai dominar a bolha
+- **44:06.36** com a tinta verde se tornando mais
+- **44:07.72** verde. E se houver um amarelo no meio do
+- **44:09.96** caminho que você tenha que incorporar,
+- **44:11.48** tudo bem. Você incorpora o amarelo, mas
+- **44:13.16** você incorpora o amarelo dentro do seu
+- **44:15.04** verde,
+- **44:17.00** entendeu? E não se rendendo a esse
+- **44:19.36** amarelo de em algum nível, se deixando
+- **44:22.04** amarelar, porque se você se deixar
+- **44:24.00** amarelar, ficou até meio poético mesmo,
+- **44:25.92** né? você se deixa amarelar,
+- **44:28.56** no fundo
+- **44:30.96** há uma grande chance de você se tornar
+- **44:33.32** amarelo. E no fundo, se você se torna
+- **44:35.48** amarelo, é o movimento amarelo que
+- **44:37.92** vence, é a hegemonia amarela que vence,
+- **44:39.88** não é a hegemonia verde. Quer dizer,
+- **44:41.48** houve uma diluição do seu caráter
+- **44:43.68** qualitativo, do seu gosto, da sua, do
+- **44:46.56** seu projeto, da sua missão, da sua
+- **44:48.92** mensagem para se adequar a um
+- **44:51.56** determinado vocabulário de um
+- **44:53.36** determinado mercado. quando na verdade o
+- **44:55.72** que você deveria estar fazendo é
+- **44:56.92** apresentar para esse mercado um novo
+- **44:58.52** vocabulário, é apresentar para esse
+- **45:00.32** mercado uma nova forma de enxergar as
+- **45:02.52** coisas, entende? É um pouco mais por
+- **45:04.32** esse lado. Então é importante que a
+- **45:06.28** gente a partir dos próximos dias comece
+- **45:08.44** a trabalhar nesse assunto da
+- **45:09.60** autoralidade, porque a autoralidade é
+- **45:11.32** literalmente a moeda mais valiosa do
+- **45:12.84** próximo século. Porque a autoralidade
+- **45:15.04** ela é no fundo a única coisa capaz, se
+- **45:17.48** bem feita, uma autoralidade
+- **45:18.72** qualitativamente alinhada, porque não é
+- **45:20.80** só porque é autoral que é bom, né? São
+- **45:22.20** coisas diferentes, pode ser autoral e
+- **45:23.44** ser ruim também.
+- **45:24.68** eh, do ponto de vista de gosto, mas
+- **45:26.76** normalmente pessoas com um gosto melhor,
+- **45:29.24** com repertório maior, criam coisas
+- **45:31.04** autorais maiores. Inclusive, é por isso
+- **45:32.72** que a éter existe, né? Existe a
+- **45:34.36** possibilidade aqui de você assinar a
+- **45:37.00** Éterório,
+- **45:40.96** justamente para que você se torne mais
+- **45:43.20** autoral, para que você construa uma
+- **45:44.88** marca mais forte. Então, o primeiro link
+- **45:47.64** da descrição e esse QR code aqui levam
+- **45:50.28** pro formulário de aplicação, onde você
+- **45:52.28** vai dar os nossos seus dados. E o meu
+- **45:54.28** time vai te mandar mensagem. A gente vai
+- **45:56.84** olhar o seu perfil, vai entender quem é
+- **45:58.32** você. E se você fizer sentido paraa
+- **45:59.84** nossa comunidade, a gente vai te mandar
+- **46:01.48** uma mensagem para te apresentar a oferta
+- **46:04.16** da Etter. Perfeito. Amanhã nós vamos
+- **46:07.04** falar mais profundamente sobre
+- **46:08.96** autoralidade. Hoje foi uma
+- **46:10.32** introduçãozinha
+- **46:11.88** para vocês entenderem essa dinâmica das
+- **46:13.76** bolhas. Ela ficou clara, vocês têm
+- **46:16.40** perguntas.
+- **46:18.60** Hoje vai precisar ser uma live mais
+- **46:20.44** rapidinha, 45 minutos, que o dia tá
+- **46:23.44** corridaço, tem fazer, mas amanhã, meio e
+- **46:27.92** 12 nós estamos aqui ao vivo
+- **46:31.96** feito aí a gente vai aprofundar nesse
+- **46:34.04** assunto da autoralidade, como se tornar
+- **46:36.52** mais autoral, porque se você olhar nas
+- **46:39.68** últimas aulas, quando a gente falou
+- **46:40.96** sobre década do Brasil e sobre a
+- **46:43.08** vantagem competitiva do empreendedor
+- **46:44.92** brasileiro e o tecnofeudalismo e a
+- **46:46.96** homogêna ização do pensamento e tudo
+- **46:49.12** isso. No fundo, autoralidade, criar
+- **46:51.96** coisas [ __ ] e originais que imprimem no
+- **46:55.56** mundo uma marca única e que representam
+- **46:58.76** e carregam valores nobres na sua
+- **47:00.80** composição, é o eixo que resolve todo
+- **47:02.92** esse problema. é o eixo que nos nos
+- **47:05.24** coloca como uma espécie de resistência a
+- **47:07.40** esse mundo burro e e homogêneo de
+- **47:10.92** pensamento, de mau gosto e massificado
+- **47:13.68** que se desenha pela frente cada vez
+- **47:16.84** mais.
+- **47:18.72** Então, a gente precisa acelerar essa
+- **47:22.24** vida, acertar esse repertório ter na mão
+- **47:25.04** as ferramentas para que isso aconteça.
+- **47:28.04** Se não formos nós, quem será? Se não for
+- **47:30.48** agora, quando será, né?
+- **47:35.28** Deixa eu ver se tem pergunta. Ler os
+- **47:37.28** comentários.
+- **47:39.48** Sem perguntas, meu povo.
+- **47:42.68** Vocês são,
+- **47:44.68** deve est todo mundo almoçando, né?
+- **47:49.96** Livezinha na hora do almoço, assim, o
+- **47:51.40** pessoal assiste almoçando.
+- **47:53.52** Eu também assisto um monte de coisa
+- **47:54.56** almoçando, não comento nada. Eu gosto de
+- **47:56.56** ver vocês comentando para conversar.
+- **48:00.04** É nós, meu povo. Amanhã meio 12 estamos
+- **48:03.72** ao vivo novamente. Vocês entenderam?
+- **48:05.20** Vocês gostaram do assunto? Então, a
+- **48:07.56** reflexão inicial que fica aqui pra gente
+- **48:10.32** nessa primeira aula e a gente continua
+- **48:11.80** esse assunto amanhã é a seguinte, né?
+- **48:15.08** Eh,
+- **48:19.36** como é que eu posso
+- **48:21.88** me tornar mais autoral?
+- **48:24.48** Que que eu faço pro meu trabalho ser
+- **48:25.76** mais autoral? O que que eu faço para
+- **48:27.00** aquilo que eu construo ser mais único,
+- **48:29.16** mais singular? Criar caminhos novos,
+- **48:31.48** vocabulários novos, estilos novos,
+- **48:33.76** coisas novas que antes não existiam no
+- **48:35.76** mundo. Como fazer disso o mecanismo do
+- **48:38.76** meu sucesso? Porque aí se isso dá certo,
+- **48:42.68** você tem tanto o critério quantitativo
+- **48:44.80** de resultado quanto o critério
+- **48:46.56** qualitativo.
+- **48:48.44** E você consegue ter o melhor dos dois
+- **48:49.88** mundos, né? Claro, isso aqui que eu tô
+- **48:51.60** falando só vai fazer sentido para
+- **48:54.28** pessoas eh que se importam critério
+- **48:57.16** qualitativo das coisas, só com o
+- **48:59.16** critério quant eu me importo. Beleza? Eu
+- **49:02.72** tô falando aqui para quem se importa
+- **49:04.48** também. Beleza, galera? Amanhã no mesmo
+- **49:07.16** bate horário, no mesmo bate canal.
+- **49:09.72** Assunto sensacional. Parabéns, Davi.
+- **49:11.48** Você consegue sintetizar ao mesmo tempo
+- **49:13.60** e ampliar a nossa percepção dos novos
+- **49:15.64** tempos sem perguntas, só ouvindo por
+- **49:17.24** enquanto. Tamo junto, Alê. Então é isso
+- **49:19.32** meu povo. Amanhã meioia 12 novamente
+- **49:21.44** estamos aqui no mesmo bate horário,
+- **49:22.64** mesmo bate canal para mais um ao vivo.
+- **49:25.96** Estamos junto. Conta comigo. Até amanhã.
+- **49:28.64** M.
+<!-- TRANSCRIPT-END -->

@@ -1,0 +1,42 @@
+{
+  "updated": "2026-10-22T22:21:18.452701+00:00",
+  "new_readings": 41,
+  "unique_sources": 41,
+  "hashes_verified": 41,
+  "pending_eligible": 0,
+  "legacy_integral_receipts_without_individual_note": [
+    "AREAS/profissional/ai-cowork-2/execucao/2026-10-22/10-checklist-de-etapas.md",
+    "AREAS/profissional/ai-cowork-2/index.md",
+    "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/AGENTS.md",
+    "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/atencao-e-viralizacao.md",
+    "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica.md",
+    "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento.md",
+    "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/SKILL.md",
+    "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/indice.md",
+    "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/references/operacao.md",
+    "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/ig-daapbqxoj9t.md",
+    "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/ig-dwkp9rnjhn7.md",
+    "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-qd0rdcd1owo.md"
+  ],
+  "summary": {
+    "davi-ribas": {
+      "inventoried": 2089,
+      "eligible_files": 496,
+      "eligible_unique_prior_hashes": 496,
+      "integral_readings": 496,
+      "blocked_unread_both_dataless": 0,
+      "unread_resident_or_other": 0,
+      "local_working_copies": 496
+    },
+    "movimento": {
+      "inventoried": 63,
+      "eligible_files": 63,
+      "eligible_unique_prior_hashes": 63,
+      "integral_readings": 63,
+      "blocked_unread_both_dataless": 0,
+      "unread_resident_or_other": 0,
+      "local_working_copies": 63
+    }
+  },
+  "limits": "Escopo textual elegível; índices e fichas são derivados, não novas aulas. Sem revisão audiovisual, diarização, obras externas ou validação de alegações comerciais."
+}

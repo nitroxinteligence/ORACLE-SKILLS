@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-c374687bb3440a191a3b
+name: first-customer-finder
 description: "Encontrar primeiros clientes por sinais públicos recentes. Use em Leads / Captação."
 metadata:
   departamento: leads
   especialista: aaron-ross
   skill-id: LEA-CAP-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # first-customer-finder
 
 ## Especialista e contexto

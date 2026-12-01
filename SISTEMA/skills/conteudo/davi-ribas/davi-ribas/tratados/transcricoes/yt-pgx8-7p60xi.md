@@ -1,0 +1,1943 @@
+---
+id: "dr-tratados-transcricoes-yt-pgx8-7p60xi"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/pGX8-7p60XI.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=pGX8-7p60XI"
+source_path: "brutos/davi/youtube_native/pGX8-7p60XI.json"
+captured_at: "2026-10-21T18:59:33-03:00"
+sha256: "ee1e07e1d286be283f837876802b342cda724a7ceccd2db7caa8cadb8f876af6"
+trust_status: "unreviewed"
+source_id: "yt:pGX8-7p60XI"
+source_date: "2026-07-25"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 4399
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# ETER Ao Vivo | 002 - As Vantagens Injustas do Brasil entre 2027 a 2034
+
+Fonte: [ETER Ao Vivo | 002 - As Vantagens Injustas do Brasil entre 2027 a 2034](https://www.youtube.com/watch?v=pGX8-7p60XI). Publicação: 2026-07-25. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/pGX8-7p60XI.json`)
+
+Notas de revisão textual: `{"speaker_attribution": "Exposição atribuível a Davi pelo contexto da live; sem diarização ou conferência audiovisual.", "caveats": ["Generalizações nacionais, comparações linguísticas, dados e previsões não foram validados.", "O período 2027 a 2034 consta do título; a fala contém datas truncadas. Revistas mencionadas não foram lidas."], "reading_mode": "leitura temática de legendas nativas; sem leitura integral ou revisão do áudio", "reading_ranges_seconds": [[370.199, 842.16], [1182.72, 1704.279], [2361.16, 2622.28], [2940.72, 3343.2]]}`.
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/repertorio-e-criatividade|Repertório e criatividade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/ia-e-soberania-cognitiva|IA e soberania cognitiva]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/estudos-de-caso|Estudos de caso]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:04.88** Estamos ao vivo, produção. Cadê o
+- **00:07.24** controle da televisão que tá aqui na
+- **00:09.24** minha frente para eu poder ver se eu
+- **00:11.68** estou ao vivo de fato e poder conversar
+- **00:13.80** com vocês através do chat? Me confirmem
+- **00:18.32** se eu estou ao vivo. Me confirme se
+- **00:20.12** vocês estão me vendo bem, se vocês estão
+- **00:22.88** me ouvindo bem.
+- **00:25.68** Vocês me vem bem? Vocês me ouvem bem?
+- **00:27.52** Ah, hoje eu tô bonito aqui, hein? Como é
+- **00:31.32** que eu abro o chat dessa brincadeira?
+- **00:35.28** Como é que eu vejo chat ao vivo? Acho
+- **00:38.36** que ainda não tem chat ao vivo, então
+- **00:40.00** ele não apareceu. Quem tiver aí ao vivo
+- **00:42.16** com a gente, deixa eu fazer os stories
+- **00:43.68** aqui. Quem tiver ao vivo aí com a gente,
+- **00:46.32** usem o chat para eu conseguir entender
+- **00:49.04** se vocês estão aqui, se vocês estão me
+- **00:51.24** ouvindo bem, se vocês estão me vendo
+- **00:52.92** bem. Tudo isso através aí dos
+- **00:56.08** comentários. Deixa eu ver, tem pessoas
+- **00:58.28** assistindo aqui já. Dá oi no chat,
+- **01:00.44** galera. Ótimo áudio, imagem, muito bom.
+- **01:02.68** Ah, perfeito. Tô vendo aqui vocês agora
+- **01:04.84** na minha frente no chat. Hoje eu tô com
+- **01:06.60** uma estruturinha mais maneirinha aqui. A
+- **01:09.28** cada dia de live a gente vai melhorando.
+- **01:11.04** Eu sou muito esse cara. Eu não gosto de
+- **01:13.36** atrasar muito fazer as coisas não.
+- **01:15.28** Então, ao invés de eu pensar: "Nossa,
+- **01:16.84** quando tiver tudo bonitinho, eu faço a
+- **01:18.44** live, [ __ ] abre a live de qualquer
+- **01:19.76** jeito." Ontem, quem estava presente,
+- **01:21.96** inclusive me viu apanhando de 10 a 0 pro
+- **01:25.48** OBS, pras ferramentas aqui, para
+- **01:27.60** conseguir estar ao vivo com vocês. Mas
+- **01:29.72** de ontem para hoje eu fiz um curso auto
+- **01:33.08** de data de construção
+- **01:35.88** de lives e a gente ficou bom nesse
+- **01:38.28** negócio. Vocês estão bem, minha gente?
+- **01:40.40** Sejam muito bem-vindos a mais um Éter ao
+- **01:42.84** vivo, o programa favorito do
+- **01:45.16** empreendedor criativo brasileiro. Fala
+- **01:47.48** aí de onde você fala, do Brasil e do
+- **01:49.28** mundo. Manda aí, Davi, por que esse
+- **01:51.88** horário não seria melhor à noite que tem
+- **01:53.72** gente em casa? À noite eu não posso,
+- **01:55.16** querida. À noite eu não posso. Tem gente
+- **01:57.92** que prefere à noite. Eu não prefiro à
+- **01:59.60** noite. O horário que eu posso é
+- **02:01.00** meio-dia. E eu acho que quem trabalha
+- **02:03.32** muito durante o dia tem no horário do
+- **02:05.16** almoço um horário muito estratégico, né?
+- **02:07.52** Um horário que às vezes você tem uma
+- **02:09.28** hora, 40 minutinhos, duas horinhas ali
+- **02:11.48** que você consegue comer e tal. E
+- **02:13.32** enquanto você come, enquanto você faz as
+- **02:14.96** suas coisas, a sua pausa, a gente vai
+- **02:16.72** aqui também te alimentando do seu
+- **02:19.20** repertório, né? Então se você escolhe
+- **02:21.04** almoçar comigo todos os dias, além de
+- **02:23.44** você se alimentar do seu alimento, da
+- **02:26.04** sua comida, você também se alimenta do
+- **02:28.28** seu repertório. À noite eu não consigo
+- **02:30.04** fazer de jeito nenhum, até porque eu sou
+- **02:32.32** um cara que dorme e acorda cedo, tá?
+- **02:36.40** tem uma certa síndrome de senhora de 90
+- **02:38.16** anos até nisso, né? Eu sou o cara que,
+- **02:39.88** meu irmão, se deixar mesmo, se eu quiser
+- **02:41.76** mesmo, é, [ __ ] é 9 horas da noite eu
+- **02:43.16** tô na cama, 5 horas da manhã eu tô em
+- **02:44.96** pé. Eu gosto muito de acordar cedo,
+- **02:47.00** então eu preciso dormir cedo e aí fazer
+- **02:48.84** live à noite não faz sentido.
+- **02:51.68** Vocês estão bem, minha gente? Me falem
+- **02:53.76** aí. Aí, hoje o que que a gente vai fazer
+- **02:55.36** aqui? Hoje a gente vai continuar o nosso
+- **02:57.88** assunto de ontem. Quem tava ao vivo
+- **02:59.92** ontem? Ah, inclusive falando em assunto
+- **03:02.16** de hoje, assunto de ontem, deixa eu
+- **03:03.36** fazer um negócio aqui, que isso eu
+- **03:04.96** esqueci de fazer e na próxima vez nós
+- **03:08.04** temos que fazer, ó. Pronto. Tem que
+- **03:10.72** lembrar de fazer isso antes da live, que
+- **03:12.80** é vir aqui, pegar o link no YouTube.
+- **03:16.20** Aí eu venho aqui, pego o link no
+- **03:17.36** YouTube, pega o link, bota lá, vai no
+- **03:19.12** stories, abre aqui. Pum, cadê Bay? Bota
+- **03:23.44** aqui. Ti, bota cá. Bota o link.
+- **03:28.36** Estamos ao vivo.
+- **03:35.20** Venham
+- **03:37.72** todos.
+- **03:42.32** Bum.
+- **03:45.96** Venha. Vou botar venha em vez de venham
+- **03:48.28** todos. Pronto. Aí ó, ficou maneirinho.
+- **03:51.24** Stories.
+- **03:52.72** Pronto, tem que jogar no stories porque
+- **03:54.20** senão o time briga comigo. Fala: "Davi,
+- **03:56.08** você não divulga as coisas que você
+- **03:57.60** faz?" Pronto. E aí, agora sim tem uma
+- **04:00.48** galera chegando aqui, pessoal dizendo
+- **04:02.56** que tava aqui ontem. Muito bom. Se você
+- **04:04.20** tava aqui ontem, essa aula ela vai ser
+- **04:06.40** melhor ainda para você. Se você não tava
+- **04:08.16** aqui ontem, tá assistindo esse vídeo
+- **04:09.84** solto no YouTube, chegou agora, muito
+- **04:11.96** prazer. Eu sou o David Ribas, escritor,
+- **04:14.12** renascentista brasileiro, fundador da
+- **04:15.96** Étera,
+- **04:18.28** inclusive eu coloquei aqui hoje, ó, o Q
+- **04:20.16** codezinho para quem quiser conhecer a
+- **04:22.72** Etter. O conteúdo que a gente apresenta
+- **04:25.20** nessas lives é sempre um um oferecimento
+- **04:27.84** da Éter, a plataforma oficial de
+- **04:31.12** inteligência cultural e comunicação pro
+- **04:33.36** empreendedor criativo da Nova Economia
+- **04:35.08** Brasileira. Então, se você é um
+- **04:37.00** empreendedor criativo que trabalha na
+- **04:38.68** nova economia, quer dizer, se posiciona
+- **04:40.84** nas redes sociais, se comunica para
+- **04:42.84** adquirir mais cliente, para crescer o
+- **04:44.12** seu negócio, para fazer com que as suas
+- **04:45.72** ideias, o seu produto, a sua arte seja
+- **04:47.48** vista, a Etter é o lugar certo para
+- **04:50.64** você. Nossa revista digital e comunidade
+- **04:54.04** voltada a te entregar inteligência
+- **04:56.08** cultural, repertório, ferramentas de
+- **04:58.44** comunicação para você se destacar cada
+- **05:01.00** vez mais na nova economia. Tem aqui o Q
+- **05:04.88** code para vocês preencherem a aplicação.
+- **05:07.44** A Ether funciona com processo seletivo,
+- **05:10.08** então naturalmente você precisa ser
+- **05:11.96** selecionado para fazer parte, porque a
+- **05:13.72** gente preza muito pela qualidade dos
+- **05:16.48** nossos membros dentro da nossa
+- **05:19.00** comunidade. Então você pode aqui
+- **05:20.88** preencher sua ficha de aplicação e
+- **05:23.44** conhecer um pouco mais de como funciona
+- **05:25.68** a Ether. O conteúdo das lives é sempre
+- **05:27.72** um oferecimento da Etter, que é a nossa
+- **05:30.08** revista, o nosso instituto de pesquisa e
+- **05:32.16** tudo que a gente tá construindo aqui,
+- **05:33.92** meu povo. Vocês lembram do assunto de
+- **05:35.40** ontem? Vocês lembram do assunto de
+- **05:37.88** ontem? Qual foi o maior insight de vocês
+- **05:40.40** ontem? Joga aí nos comentários. Vamos
+- **05:42.96** lá. A gente tava falando pulando aqui
+- **05:46.00** rapidamente para vocês. Confirma se
+- **05:47.68** vocês estão vendo a minha tela. Ah, hoje
+- **05:50.72** ficou bonito, né? Ontem tava meio
+- **05:53.84** gambiarra. Hoje a gente já arrumou a
+- **05:56.32** brincadeirinha aqui, o negócio ficou
+- **05:57.68** sexy. Ontem nós estávamos falando sobre
+- **06:02.32** a edição número um da Éter, que a gente
+- **06:05.04** publicou em maio desse ano, mas que a
+- **06:07.52** gente começa essa pesquisa em agosto do
+- **06:10.20** ano passado, quando a gente posta aquele
+- **06:12.92** post maravilhoso chamado
+- **06:16.00** Ser brasileiro é o novo luxo. E quando a
+- **06:17.80** gente posta Ser brasileiro é o novo luxo
+- **06:21.48** esse assunto explode no Brasil. a ideia
+- **06:24.24** de que existe um sonho brasileiro
+- **06:26.32** renascendo, um renascimento brasileiro
+- **06:29.32** acontecendo, uma revolução cultural que
+- **06:31.92** pode, se a gente fizer direito,
+- **06:34.04** concretamente colocar o Brasil nos top
+- **06:36.12** cinco países do mundo. Por quê? Porque
+- **06:39.52** agora, como a gente viu na edição de
+- **06:41.72** ontem, a economia mudou, a base material
+- **06:44.84** da economia mudou. E com essa revolução
+- **06:47.56** tecnológica acontecendo junto com essa
+- **06:49.56** revolução cultural criada por causa da
+- **06:51.84** inteligência artificial, nós estamos
+- **06:53.68** vivendo nesse momento no Brasil um
+- **06:55.84** momento muito parecido com o que
+- **06:57.92** Florença viveu em 1500, onde teve o
+- **07:01.04** renascimento e a Itália se tornou o
+- **07:02.80** centro da Europa, muito parecido com o
+- **07:04.84** que a França e a Inglaterra viveram ali
+- **07:07.20** perto da Revolução Industrial, que o
+- **07:09.04** Iluminismo, junto com a primeira
+- **07:10.52** revolução industrial transformaram a
+- **07:13.44** Inglaterra na maior potência mundial. e
+- **07:16.20** com os Estados Unidos no século XX, que
+- **07:18.00** se tornou a maior potência hegemônica
+- **07:20.04** até agora. Quer dizer, a próxima
+- **07:22.28** potência depois dos Estados Unidos, a
+- **07:24.88** gente sabe que é a China, mas o Brasil,
+- **07:28.12** falando de Ocidente precisa se
+- **07:30.60** posicionar como a nova grande hegemonia.
+- **07:33.16** Nós precisamos, para que o século XX dê
+- **07:35.80** certo, é necessário que o Brasil assuma
+- **07:38.20** o lugar que antes era dos Estados
+- **07:39.80** Unidos, de diretor da visão do Ocidente.
+- **07:42.56** O Ocidente não precisa mais de um sonho
+- **07:44.56** americano. O O sonho brasileiro.
+- **07:48.84** E aí chegando então a essa conclusão de
+- **07:51.76** que o que o Ocidente precisa é de um
+- **07:54.20** sonho brasileiro, a gente vem para
+- **07:56.20** justificar o porquê. Por que que a gente
+- **07:58.76** tá afirmando então que entre 2024
+- **08:04.96** vai haver uma grande janela de
+- **08:07.60** oportunidade para o empreendedor
+- **08:09.92** brasileiro, especialmente o empreendedor
+- **08:11.96** criativo brasileiro. Por que que a gente
+- **08:14.32** tá dizendo que há uma revolução
+- **08:15.60** cultural, que é uma década do Brasil se
+- **08:17.92** apontando e por que que a gente tá
+- **08:19.48** afirmando que o empreendedor brasileiro
+- **08:21.88** tem uma vantagem competitiva injusta
+- **08:24.56** nessa história? É exatamente isso que as
+- **08:26.08** próximas páginas dessa edição da Éter,
+- **08:28.44** que é a nossa primeira edição publicada
+- **08:31.84** em maio desse ano, eh se propõe a
+- **08:35.08** responder concretamente, né? E é isso
+- **08:37.64** que é uma continuação direta do assunto
+- **08:39.40** de ontem, que a gente vai continuar a
+- **08:40.84** partir de agora.
+- **08:42.48** Eh, a gente explicou ontem a coisa do
+- **08:44.60** tecnofeudalismo e, né, explicou que o
+- **08:47.40** Brasil ele tá bem posicionado nessa nova
+- **08:50.48** era, nessa nova economia, justamente por
+- **08:53.44** causa de duas coisas principais que a
+- **08:55.92** gente tem, né, os nossos recursos
+- **08:58.40** naturais e os nossos ativos culturais.
+- **09:03.08** De um lado, o mundo precisa do Brasil
+- **09:06.00** pra nova economia girar, pra revolução
+- **09:09.32** da inteligência artificial acontecer e
+- **09:11.68** por aí vai. O mundo ele precisa do
+- **09:13.80** Brasil. É necessário ter o Brasil porque
+- **09:16.28** só o Brasil tem os minérios raros e a
+- **09:19.80** água e todos os recursos naturais que
+- **09:22.64** são necessários para que a inteligência
+- **09:25.04** artificial aconteça.
+- **09:28.32** E além disso, a gente tem ativos
+- **09:30.00** culturais também.
+- **09:33.28** Porque enquanto a inteligência
+- **09:34.72** artificial é ótima em formular fórmulas
+- **09:37.28** prontas,
+- **09:39.36** o brasileiro ele tem um Brazilian way of
+- **09:42.48** thinking, quer dizer, ele tem uma forma
+- **09:44.56** brasileira de pensar que se desenvolveu
+- **09:47.68** a partir da nossa raiz antropológica. O
+- **09:50.40** brasileiro
+- **09:52.28** ele é um sincretismo ambulante. O
+- **09:55.48** brasileiro ele é uma missigenação
+- **09:59.48** ambulante no próprio sentido puro da
+- **10:02.12** coisa que é bicho. No Brasil, desde
+- **10:05.56** sempre, nós somos esse povo filho de
+- **10:08.24** muitos povos. Nós somos esse microcosmos
+- **10:10.92** do mundo, onde aqui temos todas as
+- **10:13.08** culturas do mundo inteiro misturadas
+- **10:15.32** entre si, o que nos torna um povo muito
+- **10:17.64** criativo.
+- **10:19.68** Não à toa nós fomos eleitos por Kani,
+- **10:23.48** o país da criatividade, essa ideia da
+- **10:25.72** criatividade brasileira que existe no
+- **10:27.64** fundo na própria forma da gente inventar
+- **10:30.08** as coisas, né? O Brasil inventou o
+- **10:31.88** samba, inventou o avião, inventou a urna
+- **10:34.52** eletrônica, você tem Imbraer, Havaianas,
+- **10:36.96** Farm Rio, diversas grandes marcas. E
+- **10:39.20** quando você olha para tudo isso, você
+- **10:40.64** percebe que num geral
+- **10:43.92** o padrão é sempre o mesmo. O Brasil ele
+- **10:45.84** tem uma aura criativa, ele tem uma
+- **10:47.76** espécie de espírito criativo natural da
+- **10:51.64** sua personalidade, que a gente chama da
+- **10:53.68** coisa da gambiarra ou que a gente pode
+- **10:55.68** chamar da coisa da da
+- **10:59.48** Jinga ou que a gente pode chamar da
+- **11:00.88** coisa do Boró. Quer dizer, vão dar-se
+- **11:02.96** vários nomes, vão dar-se várias várias
+- **11:05.04** nomeclaturas, várias formas de tentar
+- **11:06.96** nomear esse fenômeno. Mas na prática o
+- **11:09.08** fenômeno existe. Na prática o fenômeno
+- **11:12.04** ele tá aí. O Brasil é um mundo muito
+- **11:15.28** criativo. O Brasil é um país muito
+- **11:16.92** criativo. E olha para o que tá
+- **11:18.88** acontecendo no mundo agora, né? A gente
+- **11:20.56** tá vivendo um mundo cada vez menos
+- **11:22.04** criativo. A gente tá vivendo um mundo
+- **11:24.04** onde tá acontecendo o fenômeno do AI
+- **11:26.32** slop. Quer dizer, tá todo mundo vendo
+- **11:28.48** merda na internet. O conteúdo da
+- **11:30.28** internet, eu tava vendo um dado, me
+- **11:32.24** assustou num artigo esse dado, de que
+- **11:34.36** mais de 60% do conteúdo produzido hoje
+- **11:36.76** na internet já é gerado por inteligência
+- **11:38.84** artificial.
+- **11:41.20** Então, o mundo, por causa disso, começa
+- **11:43.28** a desejar os bens que são escassos pela
+- **11:46.16** própria lei de oferta e demanda. Isso
+- **11:48.40** faz naturalmente então com que esse
+- **11:50.44** espírito brasileiro, mais criativo, mais
+- **11:53.12** humano, mais relacional, que tem um
+- **11:55.92** conjunto de valores que se diferencia
+- **11:58.36** muito do conjunto de valores
+- **11:59.88** anglo-saxão, que é o conjunto de valores
+- **12:02.36** dos Estados Unidos, né, e que pode ser
+- **12:05.04** concretamente uma resposta pro século
+- **12:07.72** XX.
+- **12:09.28** Então, é natural que haja uma demanda
+- **12:11.92** cultural pelo Brasil. Foi o que a gente
+- **12:14.00** escreveu aqui, né? Enquanto a tecnologia
+- **12:17.12** das bigtechs transforma o consumidor
+- **12:19.64** passivo em um zumbi ansioso, o mundo
+- **12:22.80** implora por criatividade, por natureza,
+- **12:26.16** e nisso o Brasil lidera. Nisso o Brasil
+- **12:28.16** é a grande referência. Então, o
+- **12:30.04** tabuleiro do mundo, ele tá desenhado a
+- **12:32.36** favor do Brasil. Nesse momento a gente
+- **12:34.00** vive um momento histórico, absolutamente
+- **12:36.24** histórico, em que de fato o tabuleiro do
+- **12:39.12** mundo, o tabuleiro geopolítico, o
+- **12:41.44** tabuleiro cultural, ele tá apontado para
+- **12:44.80** o Brasil.
+- **12:48.00** Isso é uma grande vantagem competitiva
+- **12:50.44** para o empreendedor brasileiro.
+- **12:55.48** O Brasil, inclusive, é um dos países
+- **12:57.28** mais empreendedores do mundo, o mais
+- **12:59.76** empreendedor do Ocidente. Nós somos no
+- **13:01.48** Brasil 47 milhões de empreendedores. E o
+- **13:04.68** empreendedorismo, ele tá no nosso DNA,
+- **13:07.28** no DNA da própria palavra brasileiro,
+- **13:09.92** que não é brasiliano, que não é
+- **13:11.32** brasiliense. A gente é brasileiro, como
+- **13:13.76** os padeiros, como os ferreiros, como os
+- **13:15.52** marceneiros. Por etimologia, o
+- **13:17.40** brasileiro é aquele que constrói o
+- **13:19.04** Brasil.
+- **13:20.88** Então, nós somos o país mais
+- **13:22.44** empreendedor e o país mais criativo do
+- **13:24.92** Ocidente.
+- **13:26.56** Só que a gente continua idolatrando uma
+- **13:28.76** estética,
+- **13:31.08** a gente continua idolatrando uma forma
+- **13:33.04** de pensar, a gente continua idolatrando
+- **13:35.60** uma mentalidade que é literalmente
+- **13:38.44** contrária à nossa mentalidade, que no
+- **13:40.64** fundo faz com que a gente só exporte
+- **13:42.88** nossa matériapra para enriquecer marcas,
+- **13:45.64** para enriquecer tecnologias e para
+- **13:47.44** enriquecer governo de outros países.
+- **13:51.20** Só que mente pra [ __ ] quem fala que
+- **13:53.56** isso é culpa da nossa capacidade.
+- **13:56.72** No fundo, a gente até aqui tava jogando
+- **14:00.16** regras do jogo desenhadas pra gente
+- **14:02.16** perder. Não somos um país empreendedor
+- **14:05.44** porque o governo não deixa com altos
+- **14:07.16** impostos. É, mas não é o imposto o
+- **14:09.52** problema. Vocês vão entender o
+- **14:10.72** verdadeiro problema. O imposto é só de
+- **14:12.96** onde vem o dinheiro. Mas o problema não
+- **14:14.60** tá no imposto. E eu vou explicar isso já
+- **14:16.40** já. O problema é outro. esse essa
+- **14:19.64** história de que o problema é o imposto
+- **14:21.48** ou essa história de que o problema é o
+- **14:25.32** estado ou essa história de que o
+- **14:26.80** problema é o neoliberal. Então todas
+- **14:29.16** essas histórias no fundo elas são
+- **14:30.60** histórias muito mais políticas do que de
+- **14:32.76** fato a realidade. Eu vou explicar com
+- **14:34.32** números para vocês que que realmente
+- **14:36.00** trava o empreendedorismo brasileiro.
+- **14:38.20** Cheguei agora. Que livro é esse? Esse
+- **14:39.80** não é um livro, cara. Isso é a revista
+- **14:43.28** Ether, a nossa revista, tá? O Q code
+- **14:45.28** aqui para você assinar. a gente publica
+- **14:47.40** semanalmente eh uma edição da revista
+- **14:50.76** sobre os mais diversos temas para
+- **14:52.84** entregar inteligência cultural e
+- **14:54.32** ferramentas de comunicação e
+- **14:56.64** diferenciação pro empreendedor criativo
+- **14:59.08** brasileiro, tá? Então, no primeiro link
+- **15:00.68** da descrição e no QR code que tá aqui em
+- **15:02.88** algum lugar da tela voando aí você pode
+- **15:05.40** conhecer um pouco mais, preencher o
+- **15:06.80** formulário de aplicação para se tornar
+- **15:08.76** um assinante da Ether. Beleza? Então,
+- **15:10.68** vamos lá, galera.
+- **15:12.56** A gente tava jogando um jogo que foi
+- **15:15.32** feito pra gente perder. Qual o jogo,
+- **15:16.84** Davi? O jogo da mentalidade anglo-saxã.
+- **15:19.20** [ __ ] pensa comigo, galera. Vamos
+- **15:21.28** pensar um pouquinho. Vamos ao céleblo,
+- **15:23.32** né? Vamos ao célebro. Vamos deixar de
+- **15:25.20** ser humildes intelectualmente. Então,
+- **15:27.48** vamos lá. Vamos para uma aulinha de
+- **15:28.96** história aqui. Olha pra história do
+- **15:31.28** dinheiro. Vamos fazer história do
+- **15:33.08** dinheiro. Como é que é a história do
+- **15:34.20** dinheiro? Vamos perceber. Toda a grande
+- **15:36.12** transferência de riqueza da história
+- **15:38.36** veio de uma ruptura tecnológica.
+- **15:41.80** E desde 1850, quando tem a primeira
+- **15:44.16** revolução industrial, nós passamos até
+- **15:46.00** aqui por três revoluções industriais.
+- **15:47.96** Então, Davi, nós passamos por quantas
+- **15:49.84** revoluções industriais? Nós passamos por
+- **15:52.00** três revoluções industriais, beleza?
+- **15:54.72** Primeira, segunda e terceira revolução
+- **15:56.68** industrial. A primeira revolução
+- **15:58.32** industrial, o que que ela fez? Ela
+- **16:00.48** automatizou a força física. Antes, o
+- **16:03.12** trabalhador trabalhava pela manufatura.
+- **16:05.64** Lembram lá, olinha da quinta série de
+- **16:07.12** escola? Manufatura, que é o quê? fazer
+- **16:09.48** coisas com a mão. O sapateiro ia lá e
+- **16:11.84** precisava fazer sapato por sapato. E
+- **16:14.28** aquilo ali era vocação do sapateiro. O
+- **16:16.64** sapateiro vivia para fazer sapatos e ele
+- **16:19.52** fazia pouquíssimos sapatos. Afinal,
+- **16:21.68** fazer sapatos dependia única e
+- **16:23.96** exclusivamente da sua força física.
+- **16:27.60** Beleza? Então, veio a primeira revolução
+- **16:29.92** industrial e trouxe as máquinas a vapor.
+- **16:34.68** E quando a primeira revolução industrial
+- **16:36.32** traz as máquinas a vapor, que acontece?
+- **16:40.16** Eu automatizo a força física e agora eu
+- **16:41.92** tenho produção sem a necessidade de uma
+- **16:44.76** pessoa fazer o trabalho inteiro e
+- **16:47.08** começam a se ter os operários, né?
+- **16:49.76** Surgem os operários, que são aqueles que
+- **16:51.84** operam as máquinas.
+- **16:54.28** Depois veio a segunda revolução
+- **16:55.88** industrial, onde veio o fordismo, por
+- **16:58.12** exemplo, né? O fordismo, ele é um
+- **17:00.16** fenômeno da segunda revolução
+- **17:01.72** industrial, onde foi criada a escala de
+- **17:03.76** produção.
+- **17:06.72** Então, agora eu tinha multifábricas com
+- **17:09.40** esteiras de produção que ao invés de
+- **17:11.56** produzirem um sapato ou 10 sapatos,
+- **17:14.44** agora produzem 100 sapatos. No tempo que
+- **17:16.72** uma máquina a vapor produzia 2, 3, 4, 5.
+- **17:20.68** Então eu crio a escala de produção. E a
+- **17:22.96** terceira revolução industrial foi o
+- **17:25.20** processamento de dados. Foi quando veio
+- **17:26.88** o Google, foi quando veio a internet,
+- **17:29.04** foi quando vieram os computadores.
+- **17:33.12** Beleza?
+- **17:34.76** E o dinheiro foi para quem? Nessas
+- **17:37.04** últimas três revoluções industriais.
+- **17:39.40** Nessas últimas três revoluções
+- **17:41.68** industriais, ganhou dinheiro,
+- **17:43.60** principalmente quem conseguia replicar
+- **17:46.16** processos em escala.
+- **17:49.04** Aí, atenção aqui, todo mundo atento.
+- **17:53.20** Replicar processos em escala, sistema,
+- **17:57.16** engenharia. Não à toa, quem ficou rico?
+- **18:02.44** A Inglaterra e os Estados Unidos. A
+- **18:04.32** Alemanha.
+- **18:05.84** Ah, por que que Inglaterra, Estados
+- **18:08.72** Unidos e Alemanha foram os países que
+- **18:11.40** ficaram mais ricos nas últimas três
+- **18:13.96** revoluções industriais? Por um modelo
+- **18:16.40** muito simples, [ __ ] Porque a
+- **18:18.08** mentalidade anglo-saxã,
+- **18:20.92** que é uma mentalidade de países frios,
+- **18:23.64** onde não se planta [ __ ] nenhuma, onde
+- **18:26.28** eles viviam em guerra com medo de
+- **18:29.00** vikings invadirem a sua cidade. E aí os
+- **18:32.16** vikings estavam lá de boa também e
+- **18:33.92** vinham os cristãos e matavam os vikings
+- **18:35.88** e aí iam os vikings e matavam os
+- **18:37.20** cristãos.
+- **18:39.16** E aí depois disso foi para os Estados
+- **18:40.52** Unidos e teve d guerra civil nos Estados
+- **18:42.92** Unidos. Depois, [ __ ] negros contra
+- **18:45.20** brancos nos Estados Unidos e sul contra
+- **18:47.16** o norte nos Estados Unidos. Guerra,
+- **18:49.04** guerra, guerra, guerra.
+- **18:52.80** Então, o povo [limpando a garganta]
+- **18:54.36** anglossaxão,
+- **18:56.44** esse povo lá dos cantos, né, da
+- **18:58.12** Alemanha, um povo também germânico, né,
+- **19:00.68** do Sacro Império Germânico, que depois
+- **19:02.92** tem ali, né, a
+- **19:05.16** na Grã-Bretanha, Inglaterra, esse povo,
+- **19:08.08** né, esse povo que depois se tornou o
+- **19:11.36** povo dos Estados Unidos da América, ele
+- **19:14.12** foi forjado ao longo da história e da
+- **19:17.08** sua ancestralidade
+- **19:19.04** com uma mentalidade lógica.
+- **19:21.48** com uma mentalidade calculista, com uma
+- **19:24.12** mentalidade processual.
+- **19:29.84** E essa mentalidade
+- **19:32.00** foi o que fez com que eles dominassem a
+- **19:34.28** era industrial, as últimas três
+- **19:36.44** revoluções industriais, que foram
+- **19:38.64** revoluções industriais baseadas
+- **19:42.72** nessa lógica, nessa mentalidade, no
+- **19:46.32** esforço físico automatizado através de
+- **19:48.92** processos. Por outro lado, por que que o
+- **19:51.52** Brasil foi apenas a fazenda do mundo?
+- **19:54.08** Por que que o Brasil apenas entregou
+- **19:56.52** comida, né, principalmente minério e
+- **19:59.36** matéria e prima? Bom, um pouco por causa
+- **20:01.80** do imperialismo, mas também porque
+- **20:05.56** esse modelo industrial das últimas três
+- **20:08.08** revoluções industriais, ele é oposto à
+- **20:09.92** mentalidade brasileira,
+- **20:12.64** que é uma mentalidade que vem de
+- **20:15.08** Portugal, vem dos indígenas, vem dos
+- **20:17.48** africanos, que é uma mentalidade mais
+- **20:20.08** visionária. Por exemplo, o brasileiro
+- **20:22.52** ele não é processual, ele é visionário.
+- **20:25.20** Ele tem o que os portugueses chamam de
+- **20:27.08** espírito náutico, essa coisa de querer
+- **20:29.12** cruzar os mares, cruzar os rios,
+- **20:31.80** encontrar e o outro lado do mundo, o
+- **20:34.84** novo mundo. O Brasil representa
+- **20:36.76** simbolicamente esse novo mundo. Nós
+- **20:39.36** somos mais adaptáveis, nós somos mais
+- **20:41.64** relacionais, nós somos mais criativos. O
+- **20:44.48** brasileiro, por natureza
+- **20:47.92** antropológica,
+- **20:49.60** não se dá bem com o modelo anglo-saxão,
+- **20:53.28** não se dá bem com hust culture. Por quê?
+- **20:55.96** Porque a gente vive numa [ __ ] de uma
+- **20:57.08** terra em que tudo que se planta dá. A
+- **20:58.68** gente é rico, [ __ ]
+- **21:01.56** A gente é rico,
+- **21:03.88** então não preciso de rustle. Eu planto
+- **21:05.84** comida, dá comida no chão, [ __ ]
+- **21:08.32** Comida e infinito. Tem fruta pr [ __ ]
+- **21:11.48** pr tudo quanto é lado. É calor, é
+- **21:13.04** tropical, tem mar e montanha e belezas
+- **21:16.04** naturais. [ __ ] é óbvio. É óbvio que a
+- **21:19.80** gente não vai desenvolver a mesma
+- **21:21.28** mentalidade de um povo que foi forjado
+- **21:23.40** no meio da neve, numa seca do [ __ ]
+- **21:25.44** onde não dava para plantar [ __ ]
+- **21:26.64** nenhuma. E o tempo todo vi um viking
+- **21:29.44** explodir a tua cidade, estuprava suas
+- **21:32.16** mulheres e e e [ __ ] roubava o seu
+- **21:34.96** ouro. Você entende?
+- **21:38.20** Faz sentido o que eu tô dizendo? Sim ou
+- **21:39.72** não? Vocês estão comigo?
+- **21:43.80** Hã?
+- **21:45.60** Então é como se o brasileiro nas últimas
+- **21:47.64** revoluções industriais tivesse tentando,
+- **21:51.12** né, eh,
+- **21:54.40** jogar xadrez num campo de futebol.
+- **21:58.00** Jogar xadrez num campo de futebol. É
+- **21:59.64** isso, entendeu? O brasileiro tentando
+- **22:01.36** corresponder ao Hustle Cuture e a
+- **22:03.36** mentalidade industrial anglossaxã, jogar
+- **22:05.64** xadrez em campo de futebol. Mais ou
+- **22:07.52** menos, né? Tá aí o trabalho no cerrado.
+- **22:09.84** Não, claro, tem variações climáticas,
+- **22:12.08** mas eu digo em lato senso, eu digo no
+- **22:13.96** geral. No geral, o Brasil é um dos
+- **22:16.64** países com solo mais abundante do mundo.
+- **22:19.68** No geral, o Brasil sempre foi um dos
+- **22:21.92** países com mais riquezas naturais do
+- **22:24.00** mundo.
+- **22:25.76** No geral, claro, existem exceções, mas
+- **22:28.76** eu não posso levar exceção em
+- **22:30.28** consideração para tirar conclusões,
+- **22:32.12** porque [ __ ] senão eu tô maluco,
+- **22:33.52** entendeu? Eu preciso pensar nas no
+- **22:36.28** macro, preciso pensar no lato senso da
+- **22:38.20** coisa. No lato senso da coisa, [ __ ] o
+- **22:41.08** Brasil é rico para [ __ ] entendeu?
+- **22:42.68** muito mais rico do que do que eram os
+- **22:44.88** países anglo-saxãos. Beleza? Isso por um
+- **22:47.28** lado.
+- **22:48.80** Eh, e na quarta revolução industrial tem
+- **22:51.80** uma coisa interessante, porque na quarta
+- **22:53.96** revolução industrial, o que a quarta
+- **22:55.56** revolução industrial objetivamente faz é
+- **22:57.60** o quê? É virar esse tabuleiro de xadrez
+- **23:00.52** de cabeça para baixo. Por quê? Porque a
+- **23:04.16** AI, a inteligência artificial, ela é o
+- **23:08.24** último estágio
+- **23:11.56** da lógica industrial, porque ela
+- **23:13.80** automatiza a repetição de padrões e o
+- **23:16.32** pensamento operacional. Então, se na
+- **23:18.88** primeira revolução industrial você
+- **23:20.36** precisava do operador da máquina, na
+- **23:22.60** segunda revolução industrial você
+- **23:24.04** precisava do engenheiro que construía e
+- **23:26.80** e operava a máquina num nível mais,
+- **23:28.76** operava várias máquinas. E na terceira
+- **23:30.80** revolução industrial, as máquinas eram
+- **23:32.80** mais automatizadas ainda. Você tinha
+- **23:34.52** computadores fazendo as coisas e você
+- **23:36.48** precisava do trabalho intelectual de
+- **23:38.28** pessoas, se leva os diretores e e
+- **23:40.80** pessoas que tivessem o trabalho
+- **23:42.04** intelectual daquela empresa. Na
+- **23:43.92** inteligência artificial, na era da
+- **23:45.52** inteligência artificial, grande parte
+- **23:48.04** desse trabalho intelectual, que é um
+- **23:49.80** trabalho intelectual de exatas, ele é
+- **23:52.20** substituído, né? Ai, ela tem problema
+- **23:55.64** com as humanas. A E ai é ruim de
+- **23:58.00** humanas. A E AI não serve paraa escrita,
+- **24:00.48** filosofia, dar sentido ao mundo. Fica
+- **24:03.80** ruim. O cara tem que ser bom para fazer
+- **24:05.92** uma coisa boa com ai né? Agora, nas
+- **24:08.48** exatas, tudo que é matemático, tudo que
+- **24:10.52** é processual, tudo que é lógico, tudo
+- **24:13.36** que tem resposta certa e é objetivo, meu
+- **24:16.76** irmão, em pouco tempo é tudo ai sacou?
+- **24:19.68** em pouco tempo é tudo ai o ser humano
+- **24:22.16** ele de fato ele não precisa mais tanto
+- **24:26.72** das exatas do ponto de vista de evolução
+- **24:28.92** tecnológica, mas ao mesmo tempo nunca
+- **24:30.84** precisamos tanto das humanas, né? Tem um
+- **24:33.24** tem uma outra questão aí, mas acho que a
+- **24:34.84** gente não precisa aprofundar nela.
+- **24:35.88** Agora, [roncando] o ponto central é o
+- **24:37.56** seguinte,
+- **24:39.76** a repetição de padrões
+- **24:42.48** ficou acessível. Agora você pode abrir o
+- **24:44.64** seu cloud, você vai lá no cloud code,
+- **24:46.56** você vai dizer para ele assim o
+- **24:47.68** seguinte: "Olha, eu quero que você crie
+- **24:49.28** um processo que todos os dias você vai
+- **24:52.40** eh me perguntar quais são as tarefas
+- **24:54.84** principais que eu tenho que fazer no
+- **24:56.40** dia? Para cada tarefa principal, você
+- **24:58.84** vai me ajudar a quebrar essa tarefa
+- **25:00.40** principal em partes. Para cada parte,
+- **25:03.00** você vai desenvolver um fluxo de
+- **25:05.40** trabalho, um processo operacional passo
+- **25:07.48** a passo. E para cada um desses processos
+- **25:09.80** operacionais passo a passo, você vai
+- **25:11.44** elencar ferramentas que que eu tenho que
+- **25:14.20** fazer e o que que você pode fazer
+- **25:15.64** sozinho. Você pede essa [ __ ] para ir,
+- **25:17.44** ah, pronto, ela vai automatizar um
+- **25:18.84** processo para você que você demoraria
+- **25:20.72** semanas para montar sozinho em 5
+- **25:22.80** minutos,
+- **25:24.44** entendeu? Você pode pegar a transcrição
+- **25:26.20** de uma reunião e falar: "Transforme isso
+- **25:28.20** aqui numa apresentação comercial com a
+- **25:29.92** identidade visual da minha empresa já
+- **25:31.84** com a proposta pronta para ser enviada
+- **25:33.40** pro cliente". Ela vai fazer
+- **25:36.56** isso. Por um lado, acelera a
+- **25:37.96** massificação do mercado, porque faz todo
+- **25:40.92** mundo fazer a mesma merda e todo mundo
+- **25:42.40** ficar igual e todo mundo fazer um
+- **25:43.72** conteúdo sempre igual e todo mundo usar
+- **25:45.28** as mesmas ferramentas e fica tudo um
+- **25:47.32** grande slop, fica tudo uma grande merda,
+- **25:49.80** né? Porque a produção em massa se torna
+- **25:51.76** infinita. E aí, pela própria lei de
+- **25:53.44** oferta e demanda, se a produção em massa
+- **25:55.20** se torna infinita, ela perde valor.
+- **25:59.04** Então, a tendência do mercado de luxo, a
+- **26:02.56** tendência do valor, a tendência do
+- **26:05.00** desejo pros próximos anos é que a gente
+- **26:07.52** tenha mais desejo pelo human, por aquilo
+- **26:10.04** que é humano e original,
+- **26:12.56** né?
+- **26:14.32** Porque tudo fica muito artificial,
+- **26:15.96** homogêneo e previsível.
+- **26:18.92** E não é sobre rejeitar a tecnologia, tá
+- **26:20.64** gente? mas é usar como ferramenta para
+- **26:22.32** impulsionar a autenticidade,
+- **26:24.60** né? Então é natural que
+- **26:28.64** quanto mais a gente terceirize o
+- **26:30.48** pensamento para IA, quanto mais a gente
+- **26:33.48** eh utilize IA em todos os processos, vá
+- **26:36.44** haver uma homogeneização, vá haver uma
+- **26:39.76** massificação, vai ficar tudo meio
+- **26:41.36** parecido.
+- **26:43.32** E aí as pessoas vão desejar o quê?
+- **26:46.52** Elas vão desejar,
+- **26:49.72** elas vão desejar o quê? Criatividade.
+- **26:54.08** Inclusive, o resultado com Iá para
+- **26:56.24** pessoas que já são criativas é melhor.
+- **26:59.12** Então, por isso a gente chega à seguinte
+- **27:00.68** conclusão, gente, de que o Brasil não só
+- **27:02.84** tá numa janela de convergência perfeita
+- **27:05.08** que a gente explicou ontem, aí eu não
+- **27:06.60** vou aprofundar hoje, tá? Se você quiser
+- **27:08.60** saber o que é janela de convergência,
+- **27:10.36** você vai lá e assiste a aula de ontem.
+- **27:13.08** Eh,
+- **27:15.64** como o nosso modelo mental, isso é muito
+- **27:18.00** [ __ ] chega a ser profético. Eu me sinto
+- **27:21.48** dentro do espírito do tempo. É assim que
+- **27:23.28** eu me sinto. Eu me sinto embebido pelo
+- **27:25.60** espírito do tempo. Porque, [ __ ] eu sou
+- **27:27.48** a [ __ ] do empreendedor criativo
+- **27:29.96** brasileiro num momento em que todas as
+- **27:32.64** tendências do mundo apontam pro Brasil
+- **27:35.48** como sendo o epicentro tecnológico do
+- **27:37.92** próximo século.
+- **27:40.32** a gente tem uma convergência cultural e
+- **27:42.16** econômica perfeita para um renascimento
+- **27:44.64** cultural brasileiro e para uma
+- **27:46.08** gigantesca transferência de riqueza no
+- **27:48.16** Brasil. E o brasileiro, eu, o
+- **27:50.52** empreendedor criativo brasileiro, tenho
+- **27:52.76** a [ __ ] da vantagem injusta mais absurda
+- **27:55.28** do mundo,
+- **27:57.00** que é o meu pensamento criativo,
+- **28:00.12** que é o modelo mental brasileiro. O
+- **28:02.60** modelo mental brasileiro, o Brazilian
+- **28:04.76** way of thinking, como estão chamando os
+- **28:06.96** gringuitos, né? Eh, ou seja, o jeito de
+- **28:10.00** pensar genuinamente brasileiro, ele é
+- **28:12.68** meu, [ __ ] eu tenho essa merda. Então,
+- **28:14.64** eu tenho a faca e o queijo na mão.
+- **28:18.56** Você que tá aqui comigo agora, você tem
+- **28:20.40** a faca e o queijo na mão.
+- **28:24.60** O problema é o seguinte,
+- **28:27.36** a gente tá nesse exato momento jogando o
+- **28:30.16** queijo fora e enfiando a faca no cu.
+- **28:33.28** É isso que a gente tá fazendo.
+- **28:38.28** Hã,
+- **28:40.08** a única pergunta que faz sentido vocês
+- **28:42.48** se fazerem agora é essa aqui, [ __ ] É a
+- **28:45.44** única pergunta que faz sentido vocês se
+- **28:47.12** fazerem agora. Quer dizer, pô Davi, se o
+- **28:50.60** cenário que você tá falando é esse
+- **28:52.32** mesmo,
+- **28:55.00** caraca, então existe uma grande janela
+- **28:56.92** de oportunidade pro Brasil mesmo, [ __ ]
+- **28:58.68** faz sentido o que você tá dizendo. E,
+- **29:01.36** caraca, o empreendedor brasileiro, ele
+- **29:03.20** tem uma vantagem competitiva [ __ ] né,
+- **29:05.56** [ __ ] É verdade.
+- **29:07.80** Então, para onde tá indo essa dinheiro
+- **29:09.32** todo que não tá indo pro meu bolso? É a
+- **29:10.64** pergunta que eu faço, né?
+- **29:13.44** Então, cadê os empreendedores
+- **29:14.76** brasileiros sendo os mais influentes,
+- **29:16.40** poderosos e admirados do mundo,
+- **29:21.08** entendeu?
+- **29:22.72** Silicon Valley é o [ __ ] Quero fazer
+- **29:24.84** o Sambaqui Valley, irmão. Quero fazer o
+- **29:26.92** Vale do Sambak aqui em Floripa.
+- **29:29.92** Alô, Lucas Pinhel,
+- **29:33.92** né? É isso que eu quero fazer, [ __ ] Eu
+- **29:35.76** quero que o sambaqui seja [ __ ] Não, o
+- **29:38.20** Silicon. A Silicon, [ __ ] A gente
+- **29:39.84** estava aqui antes, rapaz. Respeito o
+- **29:41.80** verdadeiro Bastião das Américas. Então
+- **29:43.72** assim, ó, para onde tá indo essa [ __ ]
+- **29:46.40** dessa riqueza toda, né? Para onde tá aí
+- **29:49.80** na [ __ ] dessa riqueza toda? Aí a gente
+- **29:51.60** chega no que tá acontecendo no Brasil
+- **29:53.48** agora, que nem que vai falar: "Ah, Davi,
+- **29:55.12** o problema do Brasil é o PT. Ah, Davi, o
+- **29:57.68** problema do Brasil é o Bolsonaro. Ah,
+- **29:59.80** Davi, o problema do Brasil é o imposto.
+- **30:02.04** Ah, vocês são todos malucos, [ __ ] que
+- **30:04.96** não olham números. Eu vou mostrar o
+- **30:07.44** problema do Brasil para vocês. Eu vou
+- **30:08.80** mostrar o problema do Brasil para vocês.
+- **30:10.36** Gente, o problema do Brasil é o
+- **30:11.36** seguinte. Eu defino da seguinte forma: o
+- **30:14.12** Brasil é o país do futuro que se
+- **30:16.68** esqueceu de si mesmo bem no momento em
+- **30:19.00** que esse futuro chegou. Isso foi o que
+- **30:21.56** eu escrevi aqui na edição da Éter. Eu
+- **30:23.36** acho que faz uma síntese muito
+- **30:25.56** interessante. O Brasil é o país do
+- **30:28.48** futuro que se esqueceu de si mesmo bem
+- **30:31.40** no momento em que este futuro chegou. Só
+- **30:34.36** que esse esquecimento não é um acidente.
+- **30:37.52** O Brasil não tá se esquecendo de si
+- **30:39.24** mesmo por um acidente, por uma coisa ai
+- **30:41.88** gente se esqueceu, que triste, né? Essa
+- **30:43.88** [ __ ] é um projeto.
+- **30:46.04** E esse projeto é financiado por
+- **30:48.16** banqueiros e por uma elite de burocratas
+- **30:51.12** que são vendidos às elites
+- **30:52.92** internacionais operando um projeto muito
+- **30:55.76** simples. Extrair a riqueza do Brasil
+- **30:58.48** para fora enquanto impede o empreendedor
+- **31:00.76** brasileiro de produzir riqueza aqui
+- **31:02.32** dentro. Porque se o empreendedor
+- **31:03.92** brasileiro começar a produzir riqueza
+- **31:05.52** aqui dentro, o Brasil vai ser dono dos
+- **31:08.36** próprios recursos. E se o Brasil for
+- **31:10.88** dono dos próprios recursos, se houverem
+- **31:13.56** empreendedores nacionalistas que queiram
+- **31:15.64** ver o Brasil grande, é, o Brasil vai
+- **31:18.08** deixar de ser a [ __ ] do mundo.
+- **31:22.80** Entendem? É, é óbvio. É óbvio que o
+- **31:26.00** problema é esse. Nós somos a [ __ ] do
+- **31:28.24** país mais multimilionário do planeta
+- **31:30.32** Terra.
+- **31:34.00** né? Nós somos o país mais rico do mundo
+- **31:37.16** nesse momento.
+- **31:39.12** E aí pode se fazer duas coisas, né? Com
+- **31:41.48** esse cara muito rico. Você pode deixar
+- **31:43.80** ele ser rico e deixar ele ser rei ou
+- **31:45.92** passar a perna nele e roubar o tesouro
+- **31:47.44** dele. Imagina o seguinte: você é o
+- **31:48.88** herdeiro de um império, mas você é
+- **31:51.04** convencido pelos administradores do seu
+- **31:53.20** império,
+- **31:55.12** né? Você é é é é convencido pelos
+- **32:00.20** administradores de que o seu tesouro não
+- **32:02.52** tem valor nenhum e você tá falido. E aí
+- **32:04.48** enquanto você vive com migalhas,
+- **32:08.04** eles estão vendendo sua riqueza para
+- **32:09.92** impérios rivais. Isso é o Brasil hoje,
+- **32:12.08** tá? O Brasil hoje é isso. O Brasil hoje
+- **32:14.16** ele é o herdeiro de um império. Ele é a
+- **32:16.32** [ __ ] de um rei, o rei mais rico do
+- **32:18.52** mundo inteiro nesse momento,
+- **32:21.32** né?
+- **32:22.60** Mas ele tá sendo convencido pelos seus
+- **32:24.56** administradores, políticos, banqueiros,
+- **32:27.32** burocratas,
+- **32:30.00** que o nosso dinheiro não tem valor
+- **32:31.40** nenhum, que a gente tá em crise, que meu
+- **32:34.00** Deus, isso são muitos problemas, que tem
+- **32:36.08** que cortar gastos e que não sei o quê.
+- **32:39.52** E aí, enquanto a gente vive na migalha
+- **32:41.36** pagando o imposto mais caro do mundo com
+- **32:42.96** a [ __ ] de uma taxa de juros de 15% ao
+- **32:45.72** ano, que impede que qualquer filha da
+- **32:47.64** [ __ ] queira produzir um fone de ouvido.
+- **32:50.28** A gente não pode querer inventar um fone
+- **32:51.76** de ouvido brasileiro, porque olha o
+- **32:53.16** custo de você abrir uma indústria de
+- **32:54.32** fone de ouvido, [ __ ] O cara vai falir
+- **32:56.28** em três meses, cara. Olha a taxa de
+- **32:58.00** juros dá 15%, né?
+- **33:01.72** Então, o empreendedor brasileiro, ele é
+- **33:03.16** esse herdeiro.
+- **33:04.96** E existem os nossos administradores,
+- **33:07.00** esses babaquinhas que estão cuidando do
+- **33:08.96** Brasil, esses crápulas que administram o
+- **33:11.48** nosso país. E como é que eles operam? Eu
+- **33:13.28** vou explicar para vocês. Vai ficar claro
+- **33:15.60** que o problema não é imposto apenas. O
+- **33:18.36** imposto ele é um sintoma. O problema não
+- **33:20.52** é a taxa de juros porque o estado gasta
+- **33:22.52** demais. Isso também é um sintoma. A
+- **33:24.88** questão econômica do Brasil é
+- **33:26.88** extremamente mais simples do que essa.
+- **33:30.12** Primeira coisa, olha dados oficiais que
+- **33:31.96** você vai comprovar o que eu tô dizendo.
+- **33:33.60** Hoje 40% dos gastos do governo federal
+- **33:36.56** vão para o serviço da dívida pública.
+- **33:39.56** Que que é serviço da dívida pública?
+- **33:41.28** Explicando de maneira muito clara para
+- **33:43.60** você, técnica e simples. Pensa assim: o
+- **33:47.72** estado gasta mais do que arrecada,
+- **33:51.08** beleza?
+- **33:53.56** e fica em dívida.
+- **33:56.12** Só que ao invés dele pegar essa dívida
+- **33:58.88** direto com o brasileiro, direto com o
+- **34:01.28** empreendedor, direto com o trabalhador
+- **34:05.04** e o próprio brasileiro poder investir no
+- **34:07.92** governo e receber esse dinheiro de
+- **34:09.48** volta, que seria, por exemplo, tesouro
+- **34:11.00** direto, que não é muito estimulado, por
+- **34:13.72** mais que eh se justifique com a taxa de
+- **34:16.20** juros e tudo mais, eh mesmo assim, o que
+- **34:18.92** que eles fazem? Eles pegam a maioria do
+- **34:20.60** dinheiro não com o brasileiro, mas com o
+- **34:22.64** banco.
+- **34:24.80** Porque seria tudo bem o juro ser alto.
+- **34:27.52** Seria tudo bem o juro ser alto se esse
+- **34:29.60** dinheiro tivesse retornando direto pra
+- **34:31.16** ponta. Quer dizer, se eu empresto o
+- **34:33.20** dinheiro pro estado e o estado me
+- **34:34.92** devolve com a celica enorme, [ __ ]
+- **34:37.28** beleza. Como é que vai viabilizar isso?
+- **34:39.88** Não sei, não sou economista, mas
+- **34:42.00** pensando do ponto de vista lógico,
+- **34:44.08** beleza, OK, tudo bem. O dinheiro ele tá
+- **34:46.20** retornando com juros pra fonte de quem
+- **34:48.20** emprestou. Hoje também. A diferença é
+- **34:50.72** que quem empresta dinheiro são os
+- **34:51.96** banqueiros financiados pelo capital
+- **34:54.60** internacional com dinheiro lastreado
+- **34:56.76** fora do Brasil.
+- **34:59.96** Aí que que eles fazem? Eles emprestam
+- **35:02.64** dinheiro pro governo como um ativo.
+- **35:07.24** Depois pressionam o Banco Central
+- **35:10.32** através de lobby para manter a taxa de
+- **35:13.48** juros alta sob a narrativa da inflação.
+- **35:18.00** Só que a inflação do Brasil não é uma
+- **35:19.60** inflação de oferta.
+- **35:23.16** Hum. Quer dizer, perdão, não é inflação
+- **35:25.20** de demanda.
+- **35:27.00** Não.
+- **35:28.60** Então, no fundo, a inflação do Brasil é
+- **35:30.04** um problema de produção, é um problema
+- **35:31.96** de imposto no produto. É uma mentira
+- **35:34.52** essa [ __ ] A inflação do Brasil não é
+- **35:36.48** inflação por causa de valorização da
+- **35:37.64** moeda.
+- **35:40.52** E aí que acontece? Muito simples.
+- **35:42.60** Enquanto eu e você, empreendedores
+- **35:45.00** maravilhosos, brasileiros, trabalhadores
+- **35:47.40** desse país, pagamos uma [ __ ] de um
+- **35:50.44** imposto abusivo.
+- **35:53.68** Não é nem na renda, né, nem no na PJ. a
+- **35:55.88** gente paga o imposto abusivo no produto,
+- **35:58.32** que é o pior de todos eles. As coisas
+- **36:00.92** ficam cada vez mais caras, o aluguel
+- **36:02.72** cada vez mais caro, os bens de consumo
+- **36:04.92** cada vez mais caros.
+- **36:07.32** Você não consegue pagar barato pelas
+- **36:08.88** coisas. Seu dinheiro vale menos a cada
+- **36:11.12** dia.
+- **36:12.64** Imposto, imposto, imposto e taxa e taxa
+- **36:14.44** e taxa. Hã, enquanto isso, esse nosso
+- **36:18.36** dinheiro vai para onde? Pro governo. E
+- **36:20.80** 40% desse dinheiro que vai pro governo,
+- **36:23.08** vai para onde?
+- **36:24.88** pros serviços da dívida pública, que
+- **36:27.84** resumindo de maneira simples, significa
+- **36:29.76** dinheiro no bolso de banqueiro rentista
+- **36:31.48** que não faz merda nenhuma na vida e vive
+- **36:33.88** de especulação financeira. Eba!
+- **36:37.40** Daniel Vorcaros, né? Daniel Vorcaros. Ou
+- **36:41.16** como você acha que Daniel Vorcaro roubou
+- **36:43.40** tanto dinheiro se por um mecanismo
+- **36:45.96** legalizado pelo próprio governo,
+- **36:47.68** comprando lobby com senadores e
+- **36:49.60** deputados para conseguir nã CDBs caros
+- **36:53.92** demais, com juros abusivos e, né?
+- **36:58.40** E o banco quer que o empreendedor fique
+- **37:00.12** endividado para ele rolar a dívida pra
+- **37:01.80** frente, essa dívida acumular dívida em
+- **37:03.36** cima de dívida, em cima de dívida, em
+- **37:04.88** cima de dívida e o país fica
+- **37:06.44** completamente atrasado.
+- **37:08.96** E os outros 20% do gasto do governo vão
+- **37:11.24** para bancar privilégios. Salário de
+- **37:13.52** deputado, salário de senador, salário de
+- **37:16.08** juiz,
+- **37:17.96** salário de procurador,
+- **37:20.60** auxílio não sei o quê, auxílio não sei
+- **37:22.64** que lá, emenda do [ __ ] a qu e um monte
+- **37:25.92** de merda que não precisava, né? Porque
+- **37:27.68** [ __ ] se você é o fodão da política,
+- **37:30.24** seja bem-sucedido em outra coisa,
+- **37:31.88** construa patrimônio em outro com outra
+- **37:33.48** coisa e vá fazer política porque você
+- **37:34.88** quer o bem da nação, não porque você
+- **37:36.12** quer ganhar dinheiro. Não acho que
+- **37:37.12** político tinha que ter salário, tá?
+- **37:39.40** Começa por aí, tá? Ah, Davi, qual é a
+- **37:41.52** sua opinião política? que político tinha
+- **37:43.28** que não tinha que ter salário. Acho que
+- **37:45.00** político tinha que trabalhar por eh
+- **37:47.48** voluntariado.
+- **37:51.08** E se ele não entregar uma coisa que ele
+- **37:53.00** prometeu, ele nunca mais pode ser
+- **37:54.16** reeleito e é obrigado a pagar de volta
+- **37:57.04** todo o dinheiro que ele gastou. Hã,
+- **37:58.32** vamos ver se não resolve a política
+- **37:59.92** brasileira. Rapidinho, meu irmão,
+- **38:01.68** rapidinho, rapidinho,
+- **38:05.40** rapidinho. Tira o salário, pô. Não é
+- **38:07.44** mais cargo, não ganha dinheiro nenhum.
+- **38:09.84** Tira a emenda, tira a [ __ ] toda. Ele tá
+- **38:11.44** lá para servir voluntariado, se [ __ ]
+- **38:13.44** mesmo. Político tem que se [ __ ]
+- **38:15.32** entendeu? Tem que se [ __ ] tem que ser
+- **38:16.64** um ato de negação de si mesmo. O cara
+- **38:18.60** não tem que ir lá para se promover, ele
+- **38:19.96** tem que ir lá para sofrer, tem que ir lá
+- **38:21.48** para se [ __ ] e resolver os problemas
+- **38:23.08** coletivos. Esse é outro papo. O papo é o
+- **38:26.88** seguinte: há uma asfixia financeira.
+- **38:28.80** Então, há no Brasil uma asfixia
+- **38:30.68** financeira. maior parte do imposto que a
+- **38:32.92** gente paga vai para pagar serviços da
+- **38:34.72** dívida pública, enquanto a outra maior
+- **38:37.04** parte vai para pagar salário de
+- **38:38.52** banqueiro e deputado e [ __ ] e
+- **38:40.32** burocrata. Quer dizer, 60% do gasto
+- **38:43.36** público quase vai para isso.
+- **38:47.16** Aí a pergunta que vocês devem estar se
+- **38:48.80** fazendo se vocês são minimamente
+- **38:50.20** inteligentes, é assim: Davi, como é que
+- **38:51.48** a gente deixa? Se é esse, se esses são
+- **38:53.88** os dados, vocês podem verificar, tá?
+- **38:55.16** Pode printar aí, jogar no no no Gemini9,
+- **38:58.12** no Cloud [ __ ] A4. Aqui, obviamente, a
+- **39:00.72** gente resumiu o dado em lato senso, mas
+- **39:03.72** você vai ver que o desdobramento dos
+- **39:05.48** dados leva a essa conclusão. Veja
+- **39:09.48** por que a gente deixa, como é que a
+- **39:11.64** gente deixa, né?
+- **39:15.16** Por que que a gente já não explodiu
+- **39:17.80** esses caras e e mudou as coisas? Olha,
+- **39:21.16** por um motivo muito simples,
+- **39:23.76** muito, muito, muito, muito, muito,
+- **39:25.28** muito, muito simples.
+- **39:29.84** Cultura.
+- **39:31.64** E talvez seja essa equação que as porras
+- **39:34.44** dos militantes políticos ainda não
+- **39:36.20** resolveram.
+- **39:37.80** O problema do Brasil não é um problema
+- **39:39.64** político. O problema do Brasil é um
+- **39:40.76** problema cultural.
+- **39:43.44** Porque para que o sequestro seja
+- **39:45.76** bem-sucedido,
+- **39:47.92** que que eu preciso fazer? Eu preciso
+- **39:50.92** construir uma submissão psicológica se
+- **39:53.20** não tem revolta, se não tem revolução. O
+- **39:55.40** Brasil precisava de uma revolução
+- **39:56.52** burguesa como que aconteceu na França,
+- **39:59.44** na Holanda. A revolução holandesa, ela é
+- **40:01.96** o maior benchmark pro Brasil. Foi uma
+- **40:03.72** revolução pacífica feita por
+- **40:05.84** comerciantes e empreendedores,
+- **40:09.36** só mudando a maneira de enxergar a
+- **40:11.36** economia, de enxergar as relações.
+- **40:13.68** Leiam, tem um livro muito bom chamado
+- **40:15.68** Era das Revoluções, do Farrid Zarrid,
+- **40:20.16** Farrid, Farrid, Zacaria, Farrid,
+- **40:22.24** Zacaria, eu acho que é. E esse livro
+- **40:24.44** chama Era das Revoluções. Esse livro Era
+- **40:27.08** das Revoluções, ele ele fala sobre a
+- **40:28.64** revolução holandesa e mostra como que o
+- **40:30.40** Brasil precisava, no fundo, era uma
+- **40:31.32** revolução burguesa, entendeu? Era ter
+- **40:33.12** uma burguesia nacionalista, uma elite
+- **40:35.08** intelectual, cultural e econômica rica
+- **40:38.04** para [ __ ] que quer um Brasil grande.
+- **40:40.12** Hoje a elite do Brasil é uma elite vira
+- **40:41.68** lata em grande parte, né? A gente tem no
+- **40:43.88** Brasil uma um uma galera, uns
+- **40:46.04** bilionários, muito bilionários, mas que
+- **40:47.84** tipo querem que se [ __ ] o Brasil,
+- **40:49.36** entendeu? E são inclusive banqueiros,
+- **40:51.24** porque enquanto os bilionários do Brasil
+- **40:52.88** forem banqueiros, vai dar merda,
+- **40:54.12** entendeu? tem que ser os empreendedores.
+- **40:56.28** Eh, não dá para banco ser o bagulho mais
+- **40:58.64** lucrativo do mundo e a economia ser
+- **41:00.84** financeiriada, porque ela não produz
+- **41:02.20** nada concreto na sociedade, entendeu? O
+- **41:04.20** cara que ganha dinheiro sendo banqueiro,
+- **41:06.00** ele não ganha dinheiro produzindo um
+- **41:07.44** produto que outra pessoa vai comprar
+- **41:08.76** para resolver um problema. Ele ganha
+- **41:10.56** dinheiro fazendo nada, coçando o saco e
+- **41:12.48** andando de lanche, enquanto o juro do
+- **41:15.28** dinheiro pago pelos empreendedores rende
+- **41:17.48** na conta dele. É uma maluquícia, é uma
+- **41:19.48** coisa escrota para [ __ ] entendeu?
+- **41:22.20** Eh, como é que a gente deixa essa merda
+- **41:23.84** acontecer? Por um motivo muito simples,
+- **41:25.24** pô. Existe um processo de submissão
+- **41:27.68** psicológica. Vocês já estudaram a
+- **41:29.64** síndrome do Estou como? Vocês sabem o
+- **41:31.32** que que é? Fala aí nos comentários.
+- **41:34.28** Vocês já estudaram a síndrome do
+- **41:35.52** Estcommo?
+- **41:38.72** A síndrome do Estocomo é isso, galera.
+- **41:40.44** Síndrome do Estocommo, ela é o seguinte,
+- **41:43.04** é o sequestrador que faz com que o seu
+- **41:46.60** sequestrado
+- **41:48.12** sinta uma espécie de admiração, uma
+- **41:50.36** espécie de gratidão, uma espécie de amor
+- **41:52.32** pelo seu próprio sequestrador, né? Hoje
+- **41:54.88** o Brasil é isso, pô. O Brasil hoje tem
+- **41:56.52** uma síndrome do estou como coletiva que
+- **41:59.00** é mantida como sequestrando a nossa
+- **42:01.32** inteligência,
+- **42:03.72** inundando o nosso mercado de Virgínias e
+- **42:05.92** lixo cultural e fórmula pronta e
+- **42:09.04** promessa milagrosa e bet e essa história
+- **42:11.96** de alegria na pobreza, essa merda de
+- **42:14.48** alegria na pobreza tem que ser
+- **42:16.00** destruída, cara. Essa história, esse
+- **42:18.32** espírito sôfrego latino-americano de ai
+- **42:20.92** nós sofremos tanto, mas sabemos tirar
+- **42:22.92** beleza do sofrimento. Seria muito mais
+- **42:24.84** belo se não tivesse ninguém sofrendo.
+- **42:26.32** [ __ ] né? Ai, olha só como o Brasil
+- **42:29.40** tira beleza da fome. É ótimo. A gente é
+- **42:31.72** [ __ ] mesmo. A gente é bom em produzir
+- **42:33.08** beleza pr [ __ ] Mas vamos produzir
+- **42:34.64** beleza com os negócios mais produtivos.
+- **42:36.16** Vamos.
+- **42:37.52** Não é que a gente sabe produzir beleza
+- **42:39.64** da fome, é que a gente sabe produzir
+- **42:41.32** beleza. O Brasil é o país belo. O Brasil
+- **42:43.32** é o país da arte, da criatividade, da
+- **42:45.36** beleza. O brasileiro, ele embeleza o
+- **42:47.40** mundo. A gente tem uma vocação para com
+- **42:49.40** a beleza. A questão é: você quer
+- **42:51.60** produzir beleza da fome mesmo, [ __ ]
+- **42:53.76** Eu não quero, entendeu? Eu não quero
+- **42:55.20** ninguém passando fome, [ __ ] Essa
+- **42:58.28** história de, ai, meu Deus, nós somos
+- **43:00.40** explorados, mas nós dançamos. Ah, vamos
+- **43:02.60** dançar sem ser explorado, então, né? Eu
+- **43:04.80** acho que deve ser melhor, [ __ ] né? Na
+- **43:07.20** nossa própria festa, do nosso próprio
+- **43:08.88** castelo, do nosso próprio reino, né? Aí
+- **43:11.16** cria essa estética decadente
+- **43:14.28** que é feita para quê? Produzir o quê?
+- **43:16.12** Viralatismo cultural. O sentimento de
+- **43:18.44** que o Brasil é bunda, carnaval, funk,
+- **43:20.24** sertanejo universitário, que aqui é tudo
+- **43:21.92** uma merda e que aqui é todo mundo burro,
+- **43:23.40** que o brasileiro é burro, que é todo
+- **43:24.96** mundo analfabeto intelectual. É, é
+- **43:27.08** mesmo, é verdade. O ponto é é de
+- **43:29.84** propósito. É isso que eu tô tentando
+- **43:31.36** explicar para vocês. Não é por um
+- **43:33.00** realismo. Ai, meu Deus, o Brasil é
+- **43:34.44** analfabeto. Não, isso é um projeto.
+- **43:37.60** Isso é um projeto,
+- **43:40.76** entendeu?
+- **43:42.28** É um sistema pensado para fazer com que
+- **43:45.00** o brasileiro
+- **43:47.08** sinta vergonha do Brasil.
+- **43:49.28** Porque quando o brasileiro sente
+- **43:50.92** vergonha do Brasil, ele abre mão
+- **43:52.92** exatamente daquilo que mais o podia
+- **43:55.04** diferenciar, que é a sua originalidade.
+- **43:56.96** Ele começa a achar que o que é
+- **43:58.32** brasileiro é menos interessante. Ele
+- **44:00.40** começa a achar que o que é brasileiro é
+- **44:02.04** menos importante, que o que é brasileiro
+- **44:03.92** é menos bom. Aí fodeu.
+- **44:07.88** Aí fodeu.
+- **44:10.28** Ele abre mão da própria origem. Quando
+- **44:11.84** ele abre mão da própria origem, ele abre
+- **44:13.68** mão do próprio repertório. E se ele abre
+- **44:16.24** mão do próprio repertório, ele não
+- **44:17.44** consegue ter criatividade. Por
+- **44:19.36** criatividade é você pegar o seu
+- **44:21.28** repertório de origem e articular,
+- **44:24.28** combinando elementos diferentes do seu
+- **44:26.76** repertório para resolver problemas do
+- **44:28.88** presente. Isso é criatividade.
+- **44:32.60** Então a gente sem matériapra para criar
+- **44:34.92** e nessa pressão de sobrevivência que a
+- **44:37.12** gente vive, até quem tem dinheiro,
+- **44:39.60** entendeu? até quem tem dinheiro. Eh, os
+- **44:43.04** comunistas e os socialistas são muito
+- **44:44.84** safados nesse nesse caso, esses da
+- **44:47.44** internet, porque eles veem um discurso
+- **44:49.60** de que todo mundo que tem dinheiro é mal
+- **44:51.32** e tá eh eh eh
+- **44:54.20** fazendo establishment na sociedade. Ai,
+- **44:56.48** a elite brasileira, mas eles não
+- **44:58.00** explicam que essa elite não é o pequeno
+- **44:59.92** burguês, eh, [ __ ] milionário da
+- **45:02.72** internet, não é o empreendedor que
+- **45:04.40** conseguiu dar certo no próprio negócio.
+- **45:06.76** A verdadeira elite não é o empreendedor.
+- **45:09.96** O Brasil não tem uma elite de
+- **45:11.60** empreendedores. Quem dera tivesse, seria
+- **45:14.28** outro país. O Brasil é um país com
+- **45:16.48** empreendedores extremamente resilientes,
+- **45:19.80** que aguentam tomar porrada para caramba,
+- **45:22.04** que estão muito a quem do próprio
+- **45:23.56** potencial, mas a elite do Brasil são
+- **45:26.24** banqueiros que você não sabe o nome.
+- **45:32.96** São pessoas que você não sabe o nome.
+- **45:35.68** São pessoas que não são esse. Ah,
+- **45:36.84** banqueirinho. Ah, banqueiro. Você tá
+- **45:38.40** falando o quê? Do Guilherme Benchimol.
+- **45:40.00** Não, rapaz. Não, rapaz. Não, rapaz. Não,
+- **45:45.16** entendeu? Você não conhece os bichos.
+- **45:48.12** Você não conhece. Você não conhece. Você
+- **45:49.76** não sabe quem são. Daniel Vorcar era
+- **45:52.64** famoso por acaso? Ele apareceu porque
+- **45:55.04** fez merda. Porque, quer dizer, porque
+- **45:56.28** fez merda não, porque a merda dele
+- **45:57.44** apareceu, né? Porque alguém alguém
+- **45:59.96** interessa que a merda do Daniel Vorcar
+- **46:02.08** apareça, né? A pergunta que você tem que
+- **46:03.96** se fazer sobre o caso do Vorcaro não é:
+- **46:05.52** "Ai, meu Deus, vai cair a república". É:
+- **46:07.68** quem tá deixando vazar?
+- **46:10.40** Quem quer que isso aconteça? Quem tá
+- **46:12.24** ganhando dinheiro com isso? Hã?
+- **46:16.24** Quem será o concorrente do Daniel
+- **46:17.76** Vorcaro que ganha muito dinheiro com
+- **46:19.32** eles assumindo todo o BO que todo mundo
+- **46:21.52** tava fazendo lá, né? Então é só uma boa
+- **46:23.28** pergunta.
+- **46:24.96** Então, cada conteúdo raso, cada produto
+- **46:26.80** genérico, cada oferta desenhada para
+- **46:30.24** explorar o desespero das pessoas, cada
+- **46:32.52** virginismo e neymarismo cultural que a
+- **46:34.96** gente tem na sociedade, criam esse
+- **46:37.08** sentimento de que o Brasil é uma merda,
+- **46:38.60** de que o Brasil não tem salvação, de que
+- **46:40.44** as coisas brasileiras são ruins e por aí
+- **46:42.64** vai, entendeu? E esse sentimento cria,
+- **46:44.64** por sua vez, o viralatismo cultural, que
+- **46:46.48** por sua vez faz com que o brasileiro não
+- **46:48.56** tenha orgulho da própria origem e,
+- **46:50.76** portanto, não consiga acessar o seu
+- **46:52.76** próprio potencial.
+- **46:56.96** Porque para ser criativa é preciso ter
+- **46:59.16** repertório. E a sua maior fonte de
+- **47:01.16** repertório é o ambiente que você vive, a
+- **47:03.52** sua história, a história dos seus
+- **47:05.00** clientes, suas memórias, suas vivências,
+- **47:07.64** sua visão de mundo são brasileiras.
+- **47:10.20** Você é brasileiro, você nasceu aqui,
+- **47:12.20** você não consegue fugir disso. Você
+- **47:13.80** deixar de ser brasileiro, você nasceu
+- **47:15.68** aqui, [ __ ] né? E se você não nasceu
+- **47:17.40** aqui é, mas tem sangue brasileiro, você
+- **47:19.68** é brasileiro também,
+- **47:22.32** entende?
+- **47:24.28** Então o que a gente entende no fundo é
+- **47:27.44** muito simples, né?
+- **47:31.96** Conforme você copia o estrangeiro para
+- **47:35.12** ganhar dinheiro, no fundo o que você tá
+- **47:37.44** fazendo é devolver esse dinheiro
+- **47:42.16** pro estrangeiro,
+- **47:48.00** que é o que a pequena elite brasileira
+- **47:50.76** faz.
+- **47:53.40** Não é que eles são os grandes vilões da
+- **47:54.84** história, não. O problema é que eles
+- **47:56.96** vivem numa síndrome do Estocomo. Então
+- **47:58.44** eles trabalham, trabalham, trabalham,
+- **47:59.72** trabalham, se fodem, se fodem, se fodem,
+- **48:01.12** se fodem, geram receita. Essa receita
+- **48:03.48** vai pro estado do estado, vai pro bolso
+- **48:05.48** dos banqueiros.
+- **48:07.56** E o pequeno lucrozinho suado que eles
+- **48:09.56** tiveram, o que que eles vão fazer? Ah, o
+- **48:11.60** dinheiro dos banqueiros vai pras elites
+- **48:13.24** internacionais e vai pros grandes, vai
+- **48:15.44** pro dólar e vai pr, vai pros Estados
+- **48:16.96** Unidos e pra Europa, né? No final do
+- **48:18.64** dia, se você for olhar o caminho do
+- **48:20.36** dinheiro tá indo para lá.
+- **48:22.12** E os nossos queridinhos eh pequenos
+- **48:25.12** burgueses fazem o quê? Vão lá, né? E eu
+- **48:27.28** me incluo nesses queridinhos pequenos
+- **48:28.72** burgueses, tá? Eh, acho isso importante.
+- **48:31.60** Eu sou um queridinho pequeno burguês.
+- **48:33.84** Eh, eles fazem o quê? Eles vão lá
+- **48:35.44** comprar grife importada. A diferença é
+- **48:36.92** que eu não ligo para essas merdas, né?
+- **48:37.92** Eu compro coisas mais legais porque eu
+- **48:39.12** já consegui e me limpar dessa sujeira,
+- **48:41.80** desse desse dessa hegemonia cognitiva,
+- **48:44.80** entendeu? Mas
+- **48:47.44** todos nós pequenos burgueses brasileiros
+- **48:50.28** em algum nível, o que que a gente faz,
+- **48:51.76** né? Que a gente faz é no fundo pegar
+- **48:54.56** esse dinheiro e dar para comprar marca
+- **48:57.04** gringa, né? Eu vou lá e compro um
+- **48:58.20** iPhone, né? Um iMac. Eu tô aqui com o
+- **49:00.72** meu iPhone no meu iMac com Apple TV na
+- **49:03.56** minha frente, né?
+- **49:06.60** Um iPad para ver aqui o meu o meu chat,
+- **49:09.68** né? E eu dei [limpando a garganta] todo
+- **49:10.48** o dinheiro pro governo dos Estados
+- **49:11.64** Unidos, né? Aí você fala: "Ué, Davi, mas
+- **49:13.88** Apple é bom?" É, é, é ótimo. Por que que
+- **49:15.52** não tem um brasileiro melhor?
+- **49:18.00** Por que que não tem um uma tecnologia
+- **49:19.76** brasileira melhor do que a da Apple, né?
+- **49:23.40** O editorial da Ether fala sobre
+- **49:24.92** soberania cognitiva. Sim, na edição,
+- **49:28.20** a gente aprofunda muito nesse assunto.
+- **49:30.64** Eh, Humberto, na edição número três tem
+- **49:33.44** uma edição da Éter que chama O Verbo e a
+- **49:35.68** Máquina. E nessa edição da hétero, o
+- **49:37.80** verbo e a máquina, a gente fala sobre o
+- **49:40.40** imperialismo cognitivo, que é como
+- **49:42.48** através da inteligência artificial eles
+- **49:44.76** estão podando a nossa linguagem. Esse
+- **49:47.00** texto que você olha como texto de chat
+- **49:49.44** EPT, no fundo ele é um texto meio em
+- **49:51.84** inglês, ele é um texto que ele não é
+- **49:53.92** otimizado pr pra língua portuguesa, ele
+- **49:56.52** pensa em inglês, entendeu? E aí,
+- **49:58.84** conforme você vai trazendo a sua
+- **50:01.40** linguagem para essa linguagem, not it,
+- **50:04.92** it's it, it, it, sabe? essa coisa que
+- **50:07.40** não tem métrica, não tem música, não tem
+- **50:09.60** ritmo como a língua portuguesa. Isso
+- **50:12.08** tira as suas possibilidades de
+- **50:14.04** potencialidade da sua própria linguagem,
+- **50:15.60** de modo que você empobrece a sua
+- **50:17.28** linguagem e perde o pensamento criativo.
+- **50:19.52** Porque o inglês ele é uma língua mais
+- **50:23.36** métrica, mais metrificada e mais simples
+- **50:25.96** também por causa daquele pensamento
+- **50:27.64** anglossaxão que a gente explicou, né?
+- **50:29.48** Então a a língua portuguesa ela é mais
+- **50:32.08** plástica, né? Ela ela é mais ela ela
+- **50:34.76** ainda mais o português brasileiro que é
+- **50:36.52** lindo, né? Ele tem essa plasticidade,
+- **50:38.24** ele tem essa musicalidade. Todo
+- **50:40.12** brasileiro no fundo fala cantando.
+- **50:42.08** Enquanto o americano, o o inglês eles
+- **50:44.12** têm uma uma língua que é no geral uma
+- **50:46.08** língua mais eh eh anglosaxã mesmo, a
+- **50:50.28** língua mais
+- **50:52.20** menos criativa no fundo, né? O inglês é
+- **50:55.48** menos criativo do que o português. Há
+- **50:57.56** menos possibilidade de de neologismos e
+- **51:01.24** há menos possibilidade de trocar dil.
+- **51:02.68** não tem humor, entendeu? Eles as coisas
+- **51:04.60** eles não tm até graça, não tem duplo
+- **51:06.24** sentido, não tem [ __ ] nenhuma,
+- **51:07.24** entendeu? Então há assim uma colonização
+- **51:10.40** cognitiva nesse sentido. E a gente
+- **51:12.08** aprofunda bastante nesse tema, Humberto,
+- **51:14.92** na edição número três da Ether. Então,
+- **51:17.68** se você já for assinante, eh, acessa lá.
+- **51:20.36** Se você ainda não for assinante, tá aqui
+- **51:22.32** o link para você ah preencher o seu
+- **51:25.00** formulário de aplicação. E caso a gente
+- **51:26.68** acredite que você tem primeiro
+- **51:28.84** inteligência suficiente e depois eh
+- **51:31.64** valores alinhados com a gente, a gente
+- **51:33.28** deixa você entrar, tá? Eter funciona
+- **51:35.00** assim. Agora a gente só aceita gente que
+- **51:37.16** é não é burra e que tá alinhada com os
+- **51:41.68** nossos valores aqui dentro. A gente não
+- **51:43.40** quer sujar a nossa comunidade com gente
+- **51:45.72** com excesso de humildade intelectual,
+- **51:47.44** porque senão fodeu, entendeu? Hã?
+- **51:51.12** vai descer muito o nível do debate. É um
+- **51:53.76** fim trágico, né, pro Brasil, no fundo.
+- **51:56.16** Aí, então, que legal aqui. Isso aqui é a
+- **51:57.92** é a revista Éter, né? Então, essa
+- **52:01.24** primeira edição, inclusive, ela tá
+- **52:02.92** disponível para vocês nos comentários
+- **52:06.08** aqui, tá? Na no link da descrição. Vocês
+- **52:08.76** podem acessar gratuitamente essa
+- **52:10.28** primeira edição, tá? Vocês podem acessar
+- **52:12.80** gratuitamente a primeira edição clicando
+- **52:14.68** aqui no primeiro link da descrição. Aí
+- **52:17.48** tem o estudo de caso muito [ __ ] Miss,
+- **52:19.44** que é uma marca [ __ ] do Brasil que fez
+- **52:21.56** aqui o que a gente tá explicando, [ __ ]
+- **52:23.20** é quatro, você pode ler o estudo de
+- **52:24.88** caso, mas o que eu queria principalmente
+- **52:28.52** provocá-los
+- **52:30.16** é isso aqui, ó. É isso aqui. É sobre
+- **52:32.80** esse artigo aqui, né? o último artigo
+- **52:35.52** que eu acho que ele meio que consolida o
+- **52:37.28** que que a gente tá fazendo aqui na ET,
+- **52:39.08** porque esse ponto todo vocês entenderam,
+- **52:40.84** vocês entenderam o problema do Brasil.
+- **52:42.24** Então, gente, o meu diagnóstico sobre o
+- **52:44.12** problema do Brasil qual é, né? É que a
+- **52:46.28** gente vive hoje um problema cultural,
+- **52:48.00** entendeu? E eu vou explicar esse
+- **52:50.08** problema cultural mais profundamente
+- **52:51.80** para vocês e vocês vão entender mais
+- **52:53.68** profundamente qual é o grande projeto da
+- **52:56.08** Éter, qual o grande que que a Etter tá
+- **52:58.04** fazendo, qual movimento a Ether quer
+- **53:00.68** criar no Brasil. E eu tô fazendo essas
+- **53:02.80** lives para criar, qual movimento, né,
+- **53:05.28** você ao assinar éter faz passa a fazer
+- **53:07.92** parte, né? Eu sou maluco, beleza? Vocês
+- **53:10.32** já devem ter percebido pelos meus três
+- **53:12.12** jeitos, meu jeito de me movimentar e a
+- **53:14.44** minha forma de falar, vocês percebem que
+- **53:16.32** falta um tico e um teco aqui, né? E aí,
+- **53:18.68** por faltar um tico e o Teco, eu tenho um
+- **53:20.80** problema na minha vida que eu realmente
+- **53:22.80** acredito que o ser humano tem capacidade
+- **53:25.04** de agência para mudar suas próprias
+- **53:26.84** circunstâncias e seres humanos em
+- **53:29.12** coletivo conseguem mudar circunstâncias
+- **53:31.12** maiores. Eu não sou um sujeito realista,
+- **53:33.84** tá? Eu sou um sujeito otimista. Eu sou
+- **53:36.76** um sujeito que acredita que as coisas
+- **53:38.24** podem ser melhores e que elas tendem a
+- **53:40.12** ser melhores se nós trabalharmos por
+- **53:42.48** isso. Então, eu acho que eu posso mudar
+- **53:44.96** as coisas. Eu acho que eu tenho essa
+- **53:46.12** capacidade de verdade. Então, eu tô
+- **53:48.92** sentindo que tá faltando no Brasil uma
+- **53:51.08** elite cultural, intelectual e econômica,
+- **53:53.20** que seja uma elite cultural, intelectual
+- **53:55.20** e econômica ao mesmo tempo. Ou seja, a
+- **53:57.68** gente não tem que ter só empreendedores,
+- **53:59.40** a gente não tem que ter só a gente não
+- **54:00.80** tem que ter só empreendedores ricos, a
+- **54:02.36** gente não tem que ter só intelectuais
+- **54:03.80** [ __ ] e nem só artistas [ __ ] A gente
+- **54:06.32** tem que ter um grupo muito [ __ ] de
+- **54:07.88** empreendedores muito ricos que são
+- **54:09.40** intelectuais e artistas muito [ __ ]
+- **54:13.00** É isso, entendeu? É isso que a gente
+- **54:14.68** precisa para resolver o Brasil. Quem
+- **54:15.96** resolve o Brasil é esse grupo de
+- **54:17.28** pessoas. São é uma elite cultural que
+- **54:20.72** seja ao mesmo tempo a elite econômica e
+- **54:22.52** ao mesmo tempo a elite intelectual. Se a
+- **54:24.32** gente tem produção intelectual, produção
+- **54:26.00** cultural e produção econômica num mesmo
+- **54:28.52** eixo, no mesmo grupo de pessoas, eh
+- **54:33.48** a gente resolve o Brasil, entendeu? Em
+- **54:35.00** em pouquíssimos pouquíssimos
+- **54:36.32** pouquíssimos pouquíssimos anos. Então
+- **54:39.32** que que a gente precisa aqui, né? A
+- **54:40.32** gente precisa dessa galera, a gente
+- **54:41.40** precisa formar essa galera. E aí que que
+- **54:43.24** eu falei? Veli, tô novo, né? Tô, tô
+- **54:45.28** novo, [ __ ] Ã, vou fazer o quê? Vou
+- **54:47.84** dedicar os próximos 50 anos da minha
+- **54:49.44** vida aqui a tentar fazer isso aí. Então,
+- **54:51.20** o que que a gente tá tentando fazer na
+- **54:52.40** éter? A gente tá tentando formar, né?
+- **54:53.96** Nós estamos buscando formar, nós estamos
+- **54:55.80** formando concretamente a nova vanguarda
+- **54:58.64** criativa brasileira da nova economia. A
+- **55:01.00** vanguarda criativa brasileira da nova
+- **55:02.96** economia. E aí tem esse artigo na última
+- **55:05.56** edição que vocês podem ler, que eu acho
+- **55:07.72** que vocês vão gostar. E essa edição tá
+- **55:09.36** gratuita para vocês aqui no link da
+- **55:11.04** descrição que explica um pouco dessa
+- **55:13.16** tese da éter que é a tese da vanguarda
+- **55:15.12** criativa brasileira, né? Quer dizer,
+- **55:16.76** vanguarda vem do francês, avangard, que
+- **55:19.40** é a guarda frontal, a guarda avançada
+- **55:22.20** que rompe as barreiras
+- **55:26.52** inimigas e abre o caminho para uma nova
+- **55:29.76** era e abre o caminho para para vencer.
+- **55:31.88** Então é quem vai na frente, é quem lança
+- **55:34.24** a tendência. Eu sempre gostei de
+- **55:36.32** vanguardas e me considero um sujeito
+- **55:38.04** vanguardista. Eu tenho um problema. Eu
+- **55:39.64** acho que talvez quem me siga tenha esse
+- **55:41.76** problema também e se identifique com
+- **55:43.20** ele, né? Qual é o problema que eu tenho,
+- **55:45.20** galera? Eu gosto de inventar coisa nova,
+- **55:48.04** entendeu? Tem um monte de gente que
+- **55:50.12** fala: "Ah, Davi, mas copie o que dá
+- **55:52.80** certo? A melhor forma de ter resultado é
+- **55:54.52** copiar o que já dá certo". É mesmo, a
+- **55:56.56** melhor forma de ter resultado é copiar o
+- **55:58.08** que já dá certo. Mas eu não quero só ter
+- **55:59.84** resultado, eu quero deixar esse mundo um
+- **56:01.60** pouco melhor do que ele tava antes de eu
+- **56:03.16** passar por ele. Então, obviamente, eu
+- **56:05.24** tenho que aprender com o que deu certo,
+- **56:06.96** eu tenho que fazer engenharia reversa,
+- **56:09.08** eu tenho que aprender com tudo aquilo
+- **56:10.44** que já foi feito para que eu possa assim
+- **56:12.68** construir as minhas a minha forma de
+- **56:14.92** fazer as coisas a partir de pessoas que
+- **56:16.80** já percorreram caminhos parecidos com o
+- **56:19.52** que eu tô percorrendo. Mas eu também
+- **56:21.20** acredito que a gente tem que inventar
+- **56:22.52** coisas novas, que a gente tem que fazer
+- **56:23.72** coisas diferentes, que a gente tem que
+- **56:26.04** agregar pro mundo criações que aqui
+- **56:29.04** antes não existiam. Então eu me
+- **56:30.88** considero e acredito que todos os nossos
+- **56:32.68** membros da éter se considerem
+- **56:34.48** vanguardistas, né?
+- **56:36.88** E esse nome ele passou então a partir do
+- **56:38.48** século XIX a ser usado para definir
+- **56:40.72** artistas intelectuais, mas tá à frente
+- **56:43.00** do tempo. É no fundo a coisa da
+- **56:46.88** vanguarda. A vanguarda são aqueles que
+- **56:48.96** conversam de maneira mais íntima com o
+- **56:51.84** espírito do tempo. São os amigos íntimos
+- **56:54.68** do Z Geist. Eu eu eu definiria assim.
+- **56:57.52** Então são aqueles que têm capacidade de
+- **56:59.24** ler o espírito do tempo, igual a gente
+- **57:00.68** tá fazendo aqui, né? O que a gente tá
+- **57:01.80** fazendo aqui no fundo, né? Nessa nessa
+- **57:03.32** live a gente tá lendo o espírito do
+- **57:05.64** tempo e a partir dessa leitura do
+- **57:07.96** espírito do tempo, a gente tá
+- **57:09.40** entendendo, tá? Existe uma janela de
+- **57:10.96** convergência pro Brasil. Nós
+- **57:13.16** empreendedores brasileiros, de forma
+- **57:14.64** quase profética, estamos numa certa
+- **57:17.80** sinergia com essa convergência,
+- **57:21.08** né? E, portanto, dá para fazer alguma
+- **57:23.56** coisa, dá para se criar concretamente
+- **57:25.20** uma nova elite intelectual, cultural e
+- **57:27.08** econômica no Brasil, né?
+- **57:30.20** Só que tem um detalhe, vanguardistas
+- **57:32.04** como Vanangog, como Nicolas Tela, como
+- **57:34.16** João Gurgel no Brasil morreram pobres,
+- **57:37.20** não porque não fossem gênios, mas olha
+- **57:39.32** que interessante, porque até o fim do
+- **57:41.16** século XX
+- **57:43.44** meios de comunicação eram
+- **57:44.72** descentralizados. E para conquistar
+- **57:46.68** espaço no mercado, você precisava de
+- **57:48.84** muito dinheiro ou ser apadrinhado pela
+- **57:51.12** grande mídia. Então não era possível
+- **57:53.00** antes construir uma nova vanguarda
+- **57:54.60** criativa brasileira assim. Essa
+- **57:57.00** vanguarda precisaria ser comprada pela
+- **57:59.16** mídia, precisaria ter lobby para ganhar
+- **58:01.68** espaço econômico.
+- **58:04.12** E por mais que conseguisse fazer isso
+- **58:05.88** por outros meios, ela ia estar sempre
+- **58:08.28** refém daquela cartilha, como ficou ao
+- **58:10.36** longo do tempo. Mas agora que o modelo
+- **58:12.92** de distribuição não favorece mais os
+- **58:15.08** monopólios, agora que a inteligência
+- **58:17.56** artificial e as redes sociais zeraram as
+- **58:21.16** barreiras de produção e de distribuição,
+- **58:26.88** naturalmente tudo que é distribuído em
+- **58:28.76** massa tende a perder valor, mas quem é
+- **58:31.64** autêntico, original, diferente,
+- **58:35.00** né, eh,
+- **58:39.28** ganha muito valor. Então, na nova
+- **58:41.28** economia, a disputa pelo mercado, ela é
+- **58:44.16** uma guerra cultural. Por que que ela é
+- **58:46.24** uma guerra cultural? Porque todo desejo
+- **58:49.00** de compra, né, todo desejo de compra,
+- **58:53.64** que que ele faz no fundo, né?
+- **58:56.20** Ele financia uma visão de mundo. Toda
+- **58:58.40** transação comercial financia uma visão
+- **59:00.36** de mundo. Então, quando você compra um
+- **59:01.92** óculos da Gist, a nossa marca de óculos,
+- **59:04.96** que ainda não tem link na descrição,
+- **59:06.72** porque eu ainda estou resolvendo os BOS
+- **59:08.68** industriais, afinal, como eu mencionei
+- **59:10.40** anteriormente, ter indústria no Brasil
+- **59:12.20** não é uma coisa simples. Então, não é
+- **59:14.04** assim que você pega e faz uma marca de
+- **59:15.92** óculos do jeito que você quiser, tem que
+- **59:17.40** fazer negócio com a China, enfim, várias
+- **59:19.28** coisas, né? Então, hã,
+- **59:22.36** quando você compra um óculos guist, por
+- **59:24.96** exemplo, o que você faz? Você financia
+- **59:27.40** uma determinada visão de mundo. Você faz
+- **59:29.72** parte daqueles que enxergam à frente do
+- **59:31.84** tempo, que enxergam além do tempo, que é
+- **59:33.96** a ideia da marca, né? Então, você
+- **59:36.04** financia uma visão de mundo quando você
+- **59:37.76** deseja um determinado produto que tem
+- **59:39.32** uma determinada estética. Então, a
+- **59:41.08** pergunta que a gente tem que se fazer é
+- **59:43.20** a seguinte: tá com base no que as
+- **59:45.92** pessoas compram e vendem no mercado,
+- **59:52.40** quais são valores que estão sendo
+- **59:53.72** financiados?
+- **59:57.76** Quais valores estão sendo financiados?
+- **59:59.80** Quando uma Virgínia é famosa, quando um
+- **01:00:01.60** Vini Júnior é famoso, quando um Neymar é
+- **01:00:04.12** uma figura idolatrada, quando Bats são
+- **01:00:07.16** vendidas e compradas, quando as músicas
+- **01:00:10.04** mais escutadas eh do Brasil são
+- **01:00:12.60** sertanejo universitário,
+- **01:00:15.44** né?
+- **01:00:17.88** A gente pode depois numa outra live
+- **01:00:19.40** entrar numa discussão estética aqui. Eu
+- **01:00:21.16** vou adorar essa discussão estética
+- **01:00:22.76** porque eu tenho provas de que sim,
+- **01:00:24.56** existem estilos musicais que são
+- **01:00:26.12** superiores a outros do ponto de vista de
+- **01:00:28.68** poética. Tá, dá para fazer sertanejo de
+- **01:00:31.64** universário? Bom, claro que dá, mas não
+- **01:00:34.56** fazem.
+- **01:00:36.16** Então, a gente tem que criticar. Então,
+- **01:00:38.76** no fundo, que que a gente tem que
+- **01:00:40.60** pensar, cara? Que esses novos senhores
+- **01:00:42.84** feudais que estão aí, quais novos
+- **01:00:44.72** senhores feudais? Você vai ver a aula de
+- **01:00:46.28** ontem. Vou explicar de novo não. Ontem
+- **01:00:48.76** eu expliquei tecnofeudalismo bonitinho,
+- **01:00:51.56** cada detalhe de como o tecnofeudalismo
+- **01:00:54.24** superou o capitalismo e no momento que a
+- **01:00:55.76** gente tá vivendo, a gente tá no
+- **01:00:56.52** tecnofeudalismo e por aí vai. Então você
+- **01:00:58.48** vai lá assistir a primeira aula quando
+- **01:01:00.60** terminar e aí você vai entender. Mas os
+- **01:01:03.56** novos senhores feudais, se você não sabe
+- **01:01:05.04** quem são, assista a aula de ontem. Eh,
+- **01:01:08.72** na visão desses filha da [ __ ] a
+- **01:01:10.12** singularidade humana é um ruído que
+- **01:01:11.80** atrapalha a perfeição da máquina, pô.
+- **01:01:14.84** É o que o Peter falou, não sou eu que tô
+- **01:01:16.92** falando, é o que o Alex Carp falou, não
+- **01:01:20.40** que culturas que são plurais demais,
+- **01:01:22.96** elas são ruins pra ordem. Você acha que
+- **01:01:24.88** eles estão falando de quem? Vocês não
+- **01:01:27.08** entenderam a mensagem da Palantir? Não,
+- **01:01:29.16** galera. A mensagem da Palantir é assim,
+- **01:01:30.84** ó. A gente sabe que o Brasil é o maior
+- **01:01:32.72** obstáculo pra gente conseguir implantar
+- **01:01:34.40** o nosso governo global de
+- **01:01:35.52** hipervigilância e vencer a China na base
+- **01:01:37.72** da tecnologia militar fundida com a o
+- **01:01:40.04** Vale do Silício. Que que nós precisamos
+- **01:01:41.80** fazer? Precisamos homogeneizar culturas
+- **01:01:44.88** mais plurais para que essas culturas
+- **01:01:46.96** percam a pluralidade perdendo a a
+- **01:01:51.52** [ __ ] perdendo a pluralidade. Elas
+- **01:01:54.36** perdem, elas têm a sua linguagem
+- **01:01:57.24** degradada. Exatamente. Ou troca esse
+- **01:01:59.48** nome aí, papacu. Vai se [ __ ] cara.
+- **01:02:01.36** [ __ ] bota um nome decente, uma foto de
+- **01:02:04.00** perfil, pelo amor de Deus. Mas tudo bem.
+- **01:02:06.16** Vamos lá. [risadas]
+- **01:02:07.96** Tataku, vai se [ __ ] cara. [suspirando]
+- **01:02:10.04** Eh, sim. Exatamente. É uma degradação
+- **01:02:13.24** linguística. Quer dizer, eu vou produzir
+- **01:02:15.12** uma degradação linguística para que esse
+- **01:02:16.80** povo perca a sua multiplicidade
+- **01:02:18.60** subjetiva e a partir da perda dessa
+- **01:02:21.04** multiplicidade subjetiva, passe então a
+- **01:02:24.12** vender o seu mundo subjetivo aos meus
+- **01:02:27.20** valores e a minha tecnologia que é
+- **01:02:29.16** pensada para destruí-lo.
+- **01:02:31.84** É do Brasil que eles estão falando. E o
+- **01:02:34.36** Brasil tem valores diferentes, né? O
+- **01:02:36.56** Brasil tem valores diferentes. Os
+- **01:02:38.80** valores mais nobres, como a liberdade, a
+- **01:02:40.52** justiça, por exemplo, eles são
+- **01:02:41.96** complexos.
+- **01:02:43.72** Eles são impossíveis de serem
+- **01:02:45.00** codificados em escala. E eles querem
+- **01:02:47.20** codificar em escala valores complexos.
+- **01:02:49.40** Então eles têm que simplificar os nossos
+- **01:02:51.44** valores, mas nossos valores, porque só
+- **01:02:54.80** simplificando e massificando os nossos
+- **01:02:57.52** valores, eles conseguem tornar a gente
+- **01:02:59.72** humanos mais instintivos e padronizados.
+- **01:03:07.20** Tá ligado?
+- **01:03:11.28** Instintivos e padronizados. É isso que
+- **01:03:13.20** eles estão fazendo com a gente no fundo,
+- **01:03:14.76** tornando a gente animalesco, refém da
+- **01:03:17.56** dopamina rápida
+- **01:03:21.84** [ __ ] Rels e [ __ ] e pornô e bet.
+- **01:03:25.24** H, [grito]
+- **01:03:26.80** isso vai animalizando o sujeito, vai
+- **01:03:29.12** deixando ele mais, né, mais simples,
+- **01:03:32.24** menos complexo, com menos mundo
+- **01:03:33.80** subjetivo. E aí ele não consegue mais
+- **01:03:35.92** compreender valores nobres como a
+- **01:03:38.04** beleza. A beleza é um valor complexo que
+- **01:03:41.72** necessita do desenvolvimento de certas
+- **01:03:44.16** faculdades intelectuais para ser
+- **01:03:46.64** percebida. A justiça é um valor complexo
+- **01:03:50.28** que precisa do desenvolvimento de uma
+- **01:03:53.04** discussão sobre ética e sobre o direito
+- **01:03:55.92** e sobre a humanidade. Muito importante.
+- **01:03:58.44** Tem um cliente nosso, grande parceiro,
+- **01:04:01.24** Márcio Nogueira, que tá levantando esse
+- **01:04:03.00** movimento no Brasil de voltar à justiça
+- **01:04:05.44** pra humanidade, porque é muito perigoso
+- **01:04:07.24** essa merda que eles estão fazendo de
+- **01:04:08.80** automatizar o sistema judicial do Brasil
+- **01:04:10.96** com IA, entende? E tem empresa ficando
+- **01:04:13.76** bilionária. O o o o aquele ministro lá,
+- **01:04:17.12** o Barroso, tá recebendo muito dinheiro.
+- **01:04:19.52** Ele deve est recebendo muito dinheiro
+- **01:04:21.36** para falar bem daquela empresa. Mas
+- **01:04:23.04** aquela empresa é um perigo. Não a
+- **01:04:24.92** empresa em si, né? Chama, chama,
+- **01:04:28.92** esqueci o nome da empresa, não empresa
+- **01:04:30.40** em si, não os empresários em si. Não é
+- **01:04:32.00** esse o problema, mas o problema é o tipo
+- **01:04:34.28** de e valores aos quais aquilo ali em
+- **01:04:38.88** lato senso serve, que é uma coisa meio
+- **01:04:41.28** assim, olha, eh a gente vai automatizar
+- **01:04:45.00** a ideia de justiça,
+- **01:04:47.64** né? Quer dizer, a Iá tem que ser
+- **01:04:50.28** utilizada na justiça, mas até certo
+- **01:04:53.40** ponto, né?
+- **01:04:56.24** Liberdade também são valores que são
+- **01:04:58.36** complexos. E a compreensão de valores
+- **01:05:00.60** complexos, ela precisa de um
+- **01:05:01.80** desenvolvimento intelectual, ela precisa
+- **01:05:03.52** do desenvolvimento de certas faculdades
+- **01:05:06.48** cognitivas superiores,
+- **01:05:09.20** né, que são maiores do que essa coisa
+- **01:05:12.08** simples, 1 + 1 igtif,
+- **01:05:16.76** né? Então, no fundo, o nome do que eles
+- **01:05:19.24** fazem para isso acontecer é
+- **01:05:24.04** massificação.
+- **01:05:25.64** Que que é massificação? Que que é esse
+- **01:05:27.60** projeto de massificação? É um projeto
+- **01:05:29.96** para limpar o terreno no Brasil,
+- **01:05:32.28** anulando a singularidade humana para que
+- **01:05:35.00** os nossos dados subjetivos, porque o que
+- **01:05:37.96** que a inteligência artificial e a rede
+- **01:05:40.12** social fazem, né? No fundo, o que elas
+- **01:05:42.12** estão fazendo é colonizando a
+- **01:05:44.00** subjetividade do ser humano. Não se
+- **01:05:46.20** trata mais de um feudalismo baseado na
+- **01:05:48.68** colonização da Terra. Quer dizer, a
+- **01:05:50.48** Terra tá completamente colonizada.
+- **01:05:52.60** Então, o próximo território a ser
+- **01:05:55.04** colonizado e a ser mercantilizado, ele é
+- **01:05:57.64** o território subjetivo humano. Os nossos
+- **01:06:00.72** impulsos, os nossos desejos, as nossas
+- **01:06:03.32** paixões, as nossas o nosso imaginário,
+- **01:06:06.00** nossa imaginação,
+- **01:06:07.96** né? Eh, para quê? Porque quanto menos
+- **01:06:11.68** imaginação e multiplicidade um ser
+- **01:06:13.36** humano tem, mais os dados dele são
+- **01:06:15.60** processáveis em escala e aí mais
+- **01:06:18.08** naturalmente o valuation dessas bigtechs
+- **01:06:20.80** aumenta. É por isso no fundo, entende?
+- **01:06:24.80** Ou seja, nesse cenário, o processo de
+- **01:06:26.72** massificação global que tá acontecendo,
+- **01:06:28.92** ele é um projeto inimigo do Brasil e
+- **01:06:30.84** inimigo do brasileiro. Ele tem que
+- **01:06:32.36** destruir o Brasil.
+- **01:06:34.56** É imprescindível massificar a cultura
+- **01:06:36.92** brasileira para que eles possam extrair
+- **01:06:38.56** nossa riqueza.
+- **01:06:40.40** A prosperidade do empreendedor
+- **01:06:42.40** brasileiro,
+- **01:06:44.44** genuinamente brasileiro, que acredita no
+- **01:06:46.52** Brasil, é uma prosperidade de um tipo de
+- **01:06:49.28** humanidade, de um projeto de humanidade
+- **01:06:52.52** diferente do projeto de humanidade que
+- **01:06:55.00** esses caras estão apresentando. É uma
+- **01:06:57.36** humanidade criativa, cheia de alma,
+- **01:06:59.40** cheia de verdade, cheia de vida, cheia
+- **01:07:01.32** de beleza.
+- **01:07:04.36** é uma humanidade mais bela, a humanidade
+- **01:07:06.60** brasileira em sua em sua em sua,
+- **01:07:10.40** né, ontologia, digamos assim,
+- **01:07:13.20** ontologicamente, a humanidade que se
+- **01:07:16.16** propõe o Brasil é uma humanidade mais
+- **01:07:18.96** bela, né?
+- **01:07:21.80** Eh,
+- **01:07:23.88** então, de fato, o empreendedor criativo
+- **01:07:26.48** no Brasil, ele é, cara, o o bicho mais
+- **01:07:28.92** importante do momento. Porque a simples
+- **01:07:31.96** prosperidade de um empreendedor
+- **01:07:33.60** brasileiro
+- **01:07:35.12** construindo uma marca e representando
+- **01:07:37.28** valores nobres e complexos na sua marca,
+- **01:07:40.20** no seu negócio, ao mesmo tempo ajuda ele
+- **01:07:44.08** a vencer o sequestro financeiro, porque
+- **01:07:46.08** pessoas como essas ganham valor
+- **01:07:48.40** econômico e aos poucos pode haver uma
+- **01:07:50.32** transição econômica no Brasil que tire o
+- **01:07:52.88** dinheiro dos banqueiros internacionais e
+- **01:07:54.48** coloque esse dinheiro no bolso do
+- **01:07:55.80** empreendedor brasileiro para ele
+- **01:07:57.48** produzir riqueza aqui. a riqueza que a
+- **01:07:59.28** gente produz de enriquecer a gente. Eu
+- **01:08:01.48** quero ser credor final da minha própria
+- **01:08:03.36** riqueza, né? Que que é? Ah, Davi, você
+- **01:08:05.76** se considera o quê? Um eh nacional
+- **01:08:08.00** renascentista, Davi. E e o que isso
+- **01:08:10.72** significa? Que eu quero ser credor final
+- **01:08:12.88** das minhas próprias riquezas, [ __ ] Que
+- **01:08:14.40** eu quero que o dinheiro que eu produzo,
+- **01:08:15.68** a riqueza que eu produzo volte pro meu
+- **01:08:17.00** bolso. É pedir muito, né? né? Pedir
+- **01:08:19.04** muito. Então, a gente consegue vencer,
+- **01:08:22.12** sendo essa vanguarda criativa
+- **01:08:23.60** brasileira, os dois problemas ao mesmo
+- **01:08:25.60** tempo. Se esse tipo de empreendedor eh
+- **01:08:28.44** prospera, ele ao mesmo tempo tá vencendo
+- **01:08:30.72** a guerra cultural contra a massificação
+- **01:08:33.12** e vencendo a batalha econômica contra o
+- **01:08:36.12** rentismo internacional,
+- **01:08:38.60** né? Eh, não à toa a gente tá hoje numa
+- **01:08:42.76** janela de convergência que abre espaço
+- **01:08:44.72** para isso, né? Ou seja, abre espaço pro
+- **01:08:47.48** Brasil se tornar essa esse esse Brasil
+- **01:08:50.76** capaz de produzir o seu renascimento
+- **01:08:52.96** cultural, que junto com a revolução
+- **01:08:55.20** tecnológica que tá acontecendo nos leve
+- **01:08:57.72** inevitavelmente à superpotência que nós
+- **01:08:59.92** já somos, mas nos esquecemos. O problema
+- **01:09:02.60** do Brasil, em termos de do Brasil ser
+- **01:09:04.96** superpotência, não é um problema
+- **01:09:06.12** político nem econômico, é um problema, é
+- **01:09:07.80** um problema de identidade no fundo,
+- **01:09:09.24** entendeu? Se você resolve a crise de
+- **01:09:11.28** identidade, você resolve a crise
+- **01:09:12.76** política e a crise econômica. E é isso
+- **01:09:15.24** que é a proposta da nova vanguarda
+- **01:09:18.20** criativa brasileira, né? A gente precisa
+- **01:09:20.60** criar as ideias mais disruptivas do
+- **01:09:22.44** nosso tempo e dar para elas
+- **01:09:23.76** distribuição,
+- **01:09:25.32** dá para elas combustível, dá para elas
+- **01:09:27.28** acesso, dá para elas eh eh recursos
+- **01:09:30.44** concretos, infraestrutura, fazer com que
+- **01:09:32.48** esses empreendedores prosperem.
+- **01:09:35.00** Você é esse tipo de empreendedor? Sim ou
+- **01:09:36.68** não? Escreve aí essa coisa que eu falo
+- **01:09:38.88** de ser vanguardista, de criar coisas
+- **01:09:40.40** originais, de fazer da prosperidade do
+- **01:09:42.80** seu negócio, a prosperidade de um outro
+- **01:09:44.40** projeto de Brasil, isso ressoa com você?
+- **01:09:48.04** Se ressoa com você, marca que tá fazendo
+- **01:09:50.88** live aqui comigo,
+- **01:09:53.24** faz o storyezinho,
+- **01:09:56.64** escreve lá assim, ó, Avante Vanguarda.
+- **01:10:01.00** Vou repostar todo mundo aqui, postar o
+- **01:10:02.76** storyezinho, botou lá Avante Vanguarda
+- **01:10:05.92** que tá assistindo minha aula meio e 12.
+- **01:10:08.04** Muito bom, muito bom, muito bom.
+- **01:10:11.84** Vocês se identificam, galera? Sim ou
+- **01:10:13.32** não? Escrevem aí nos comentários. Faz
+- **01:10:15.12** sentido o que eu tô dizendo?
+- **01:10:17.52** ou tô maluco. Se eu tiver maluco, vocês
+- **01:10:19.56** falam também. Fala, tá maluco?
+- **01:10:22.84** Eu não vou acreditar não. Eu vou achar
+- **01:10:24.92** que maluco são vocês. Qualquer pessoa
+- **01:10:27.28** com dois neurônios entende, né? Eu acho
+- **01:10:28.64** que é um é um é uma é uma é um conteúdo
+- **01:10:30.84** um pouquinho mais aprofundado. Eu acho
+- **01:10:32.72** que eu fui para uma camada um pouquinho
+- **01:10:34.80** mais aprofundada do conteúdo, mas nada
+- **01:10:37.24** que os neurões de vocês não aguentem
+- **01:10:38.56** não, né?
+- **01:10:40.24** Manda aí,
+- **01:10:42.00** galera. E para essa vanguarda criativa
+- **01:10:44.28** que tá se formando, para pessoas, se
+- **01:10:45.96** você que tá nessa live aqui, você se
+- **01:10:47.92** identificou com essa mensagem, você tá
+- **01:10:49.60** gostando do conteúdo, né? É isso que a
+- **01:10:51.84** gente faz dentro da éter. Então a missão
+- **01:10:54.72** da éter qual é? É reunir, preparar e
+- **01:10:57.40** amplificar essa vanguarda criativa
+- **01:10:59.28** brasileira, entregando repertório,
+- **01:11:01.56** ferramentas e o ambiente para que ela
+- **01:11:03.48** prospere. Então a gente entrega aqui
+- **01:11:05.44** leitura cultural. Você vai ter acesso à
+- **01:11:07.12** leitura cultural mais estratégica do
+- **01:11:09.08** Brasil, análises, estudos de caso,
+- **01:11:11.44** pesquisas aprofundadas, frameworks,
+- **01:11:13.80** ferramentas práticas, colunas e
+- **01:11:15.84** encontros com especialistas, uma
+- **01:11:18.24** comunidade de empreendedores criativos.
+- **01:11:21.68** É para isso que serve a essa é a Etter,
+- **01:11:23.64** né? Então tem aqui tanto no link da
+- **01:11:25.56** descrição quanto aqui no Qode ali em
+- **01:11:27.92** cima, a possibilidade de você preencher
+- **01:11:31.08** sua ficha de aplicação para fazer parte
+- **01:11:33.60** e assinar a Ether. Aqui tem um exercício
+- **01:11:35.84** muito legal de mapeamento de visão de
+- **01:11:37.64** futuro. Nessa edição tem a bibliografia
+- **01:11:40.16** aqui também para vocês estudarem depois
+- **01:11:42.48** todas as nossas fontes.
+- **01:11:45.28** E essa edição da revista aqui, inclusive
+- **01:11:48.16** ela tá disponível para todos os teles
+- **01:11:51.68** que estão aqui presentes com a gente, tá
+- **01:11:54.52** bom? Ah, também no primeiro link da
+- **01:11:57.12** descrição. Então, assina a ter aí,
+- **01:11:58.80** galera. Vocês que são, vocês que se
+- **01:12:00.56** identificaram com essa parada aqui, que
+- **01:12:01.88** que você faz? Você clica no QRCode aqui
+- **01:12:03.44** em cima, eh, preenche o formulário de
+- **01:12:05.52** aplicação. Se a gente acreditar que faz
+- **01:12:07.32** sentido ter você na nossa comunidade,
+- **01:12:08.92** ter acesso a esse conteúdo fechado, uma
+- **01:12:11.00** nova edição toda semana, um novo
+- **01:12:12.56** encontro ao vivo, toda semana, né, uma
+- **01:12:14.44** comunidade de empreendedores
+- **01:12:15.76** extremamente qualificada, fica aí o
+- **01:12:17.68** convite para você, tá bom, meu povo?
+- **01:12:20.80** Encerrando por aqui, hoje já deu minha
+- **01:12:22.84** hora. Na segunda-feira nós voltamos.
+- **01:12:25.72** Perfeito. Então você que tá ao vivo aqui
+- **01:12:27.20** comigo, saiba. Na segunda-feira às 12,
+- **01:12:30.96** né, ao meiodia e 12, nós voltamos para
+- **01:12:33.92** mais uma live ao vivo, mais uma live
+- **01:12:35.48** diária aqui no nosso YouTube. E as
+- **01:12:37.32** nossas lives estão ficando salvas porque
+- **01:12:38.88** a ideia é ser um cursão de formação
+- **01:12:40.72** mesmo, entendeu? Eh, preparem-se para
+- **01:12:43.40** estar comigo na aula 200, beleza? Porque
+- **01:12:45.88** o que eu tô fazendo aqui no YouTube é
+- **01:12:47.08** isso. Eu quero fazer um curso de
+- **01:12:48.32** formação sobre as minhas ideias. Que o
+- **01:12:50.68** que que eu penso sobre o mundo, sobre o
+- **01:12:52.04** Brasil, sobre negócio, sobre marca,
+- **01:12:53.52** sobre marketing, sobre comunicação, né?
+- **01:12:56.04** Eu vou deixar aqui para vocês que acho
+- **01:12:57.68** que fica pra posteridade também. O
+- **01:12:59.32** pessoal pode assistir depois, conhecer
+- **01:13:00.60** um pouco do nosso trabalho e assinar
+- **01:13:01.80** éter com certeza, né? Se você gosta de
+- **01:13:03.44** mim, bote dinheiro no meu bolso, que se
+- **01:13:05.28** você não botar dinheiro no meu bolso, eu
+- **01:13:06.76** vou ter que arrumar dinheiro com outra
+- **01:13:07.92** coisa e naturalmente não vou entregar
+- **01:13:09.84** tão facilmente tanto conteúdo bom assim
+- **01:13:12.28** como eu entrego. Beleza? É, nós tamos
+- **01:13:14.52** junto. Tchau tchau. Até segunda-feira.
+<!-- TRANSCRIPT-END -->

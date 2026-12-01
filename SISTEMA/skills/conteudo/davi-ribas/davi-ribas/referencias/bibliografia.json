@@ -1,0 +1,121 @@
+[
+  {
+    "id": "book:marketing-ideologico",
+    "title": "Marketing Ideológico: Como liderar seu mercado e transformar seus clientes em defensores da sua marca",
+    "author": "Davi Ribas",
+    "publisher": "Editora Gente",
+    "year": 2024,
+    "pages": 192,
+    "isbn_print": "9786555445091",
+    "url": "https://www.editoragente.com.br/marketing-ideologico/p",
+    "status": "publisher_metadata_and_synopsis_only",
+    "full_text_included": false
+  },
+  {
+    "id": "book:encontre-sua-marca-3",
+    "title": "Encontre sua marca - volume 3: branding empresarial",
+    "author": "Davi Ribas entre os autores de uma obra coletiva",
+    "publisher": "Academia do Saber Editora",
+    "publication_date": "2023-11-01",
+    "pages": 350,
+    "url": "https://books.apple.com/pt/book/encontre-sua-marca-volume-3/id6453992893",
+    "status": "official_store_metadata_only_contribution_not_read",
+    "full_text_included": false
+  },
+  {
+    "id": "eter:012",
+    "title": "Os Odiados Serão Exaltados",
+    "url": "https://eterbrasil.com/revista/",
+    "catalog_url": "https://eterbrasil.com/revista/edicoes.json",
+    "status": "official_catalog_metadata_only",
+    "full_text_included": false
+  },
+  {
+    "id": "eter:011",
+    "title": "Micro-hegemonias",
+    "url": "https://eterbrasil.com/revista/",
+    "catalog_url": "https://eterbrasil.com/revista/edicoes.json",
+    "status": "official_catalog_metadata_only",
+    "full_text_included": false
+  },
+  {
+    "id": "eter:010",
+    "title": "Gosto se Discute",
+    "url": "https://eterbrasil.com/revista/",
+    "catalog_url": "https://eterbrasil.com/revista/edicoes.json",
+    "status": "official_catalog_metadata_only",
+    "full_text_included": false
+  },
+  {
+    "id": "eter:009",
+    "title": "O Futuro Simples",
+    "url": "https://eterbrasil.com/revista/",
+    "catalog_url": "https://eterbrasil.com/revista/edicoes.json",
+    "status": "official_catalog_metadata_only",
+    "full_text_included": false
+  },
+  {
+    "id": "eter:008",
+    "title": "Versos & Trovas",
+    "url": "https://eterbrasil.com/revista/",
+    "catalog_url": "https://eterbrasil.com/revista/edicoes.json",
+    "status": "official_catalog_metadata_only",
+    "full_text_included": false
+  },
+  {
+    "id": "eter:007",
+    "title": "O Baile de Máscaras",
+    "url": "https://eterbrasil.com/revista/",
+    "catalog_url": "https://eterbrasil.com/revista/edicoes.json",
+    "status": "official_catalog_metadata_only",
+    "full_text_included": false
+  },
+  {
+    "id": "eter:006",
+    "title": "Fascinar Multidões",
+    "url": "https://eterbrasil.com/revista/",
+    "catalog_url": "https://eterbrasil.com/revista/edicoes.json",
+    "status": "official_catalog_metadata_only",
+    "full_text_included": false
+  },
+  {
+    "id": "eter:005",
+    "title": "Venda como um Brasileiro",
+    "url": "https://eterbrasil.com/revista/",
+    "catalog_url": "https://eterbrasil.com/revista/edicoes.json",
+    "status": "official_catalog_metadata_only",
+    "full_text_included": false
+  },
+  {
+    "id": "eter:004",
+    "title": "Corações Miméticos",
+    "url": "https://eterbrasil.com/revista/",
+    "catalog_url": "https://eterbrasil.com/revista/edicoes.json",
+    "status": "official_catalog_metadata_only",
+    "full_text_included": false
+  },
+  {
+    "id": "eter:003",
+    "title": "O Verbo e a Máquina",
+    "url": "https://eterbrasil.com/revista/",
+    "catalog_url": "https://eterbrasil.com/revista/edicoes.json",
+    "status": "official_catalog_metadata_only",
+    "full_text_included": false
+  },
+  {
+    "id": "eter:002",
+    "title": "Torna-te Quem Tu És",
+    "url": "https://eterbrasil.com/revista/",
+    "catalog_url": "https://eterbrasil.com/revista/edicoes.json",
+    "status": "official_catalog_metadata_only",
+    "full_text_included": false
+  },
+  {
+    "id": "eter:001",
+    "title": "A Década do Brasil",
+    "url": "https://eterbrasil.com/revista/",
+    "catalog_url": "https://eterbrasil.com/revista/edicoes.json",
+    "status": "official_catalog_metadata_only",
+    "full_text_included": false
+  }
+]

@@ -1,0 +1,1058 @@
+---
+id: "dr-tratados-transcricoes-yt-sokdizrrety"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/SokdIzRRETY.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=SokdIzRRETY"
+source_path: "brutos/davi/youtube_native/SokdIzRRETY.json"
+captured_at: "2026-10-21T18:59:31-03:00"
+sha256: "c4d916d900a4d748cd2d100e7609b1198498fa37d044516ea07e6af60aa674b6"
+trust_status: "unreviewed"
+source_id: "yt:SokdIzRRETY"
+source_date: "2024-10-30"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2732
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #30: O principal erro que te impede de vender mais
+
+Fonte: [Hora Idealista #30: O principal erro que te impede de vender mais](https://www.youtube.com/watch?v=SokdIzRRETY). Publicação: 2024-10-30. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/SokdIzRRETY.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/narrativa-e-storytelling|Narrativa e storytelling]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:04.88** Fala meu povo como é que vocês estão
+- **00:07.36** sejam bem-vindos a mais uma live
+- **00:10.44** obviamente ao vivo e obviamente diária
+- **00:14.24** aqui nesse nosso
+- **00:16.80** YouTube como é que vocês estão
+- **00:20.84** Beleza deixa eu mandar aqui a mensagem
+- **00:23.56** no nosso canal que eu já estou ao vivo
+- **00:26.64** Inclusive tem uma surpresa
+- **00:30.32** para mandar para vocês que estão no meu
+- **00:32.44** canal fechado do
+- **00:35.20** Instagram uma surpresa bem legal para
+- **00:37.68** mandar para vocês uma surpresa bem legal
+- **00:41.04** bem legal bem legal a gente fala sobre
+- **00:44.28** ela um pouco mais daqui a
+- **00:48.76** pouco Opa silêncio como é que vocês
+- **00:52.24** estão minha gente
+- **00:54.00** tranquilo e aí vamos falar sobre o
+- **00:56.96** principal erro que te impede de vender
+- **00:59.00** mais sobre o principal erro que impede
+- **01:01.00** vocês como um todo de venderem mais tá E
+- **01:04.76** esse erro ele é cometido por pela maior
+- **01:08.80** parte dos experts disparado e ele
+- **01:11.76** acontece principalmente por causa de uma
+- **01:13.76** lógica que foi a lógica do mercado
+- **01:15.72** digital foi uma lógica errada que foi
+- **01:18.44** ensinada para vocês desde o começo desde
+- **01:21.16** o começo vocês aprenderam a lógica que é
+- **01:23.04** a lógica do conteúdo de valor né Quem já
+- **01:25.44** quem é que já ouviu falar do conteúdo de
+- **01:27.32** valor olha preciso gerar conteúdo de
+- **01:29.96** valor quanto mais eu gerar conteúdo de
+- **01:31.96** valor mais eu vou conseguir vender mais
+- **01:34.28** eu vou conseguir construir audiência
+- **01:36.32** conteúdo de valor Gere conteúdo de valor
+- **01:38.72** todos os dias crie conteúdo de valor que
+- **01:41.36** diabos é conteúdo de valor onde mora
+- **01:43.64** onde vive
+- **01:45.08** né O que come esse tal de conteúdo de
+- **01:48.32** valor Qual é a lógica primordial do
+- **01:51.40** conteúdo de valor a lógica primordial do
+- **01:53.56** conteúdo de valor é eu Gero um conteúdo
+- **01:56.80** que te entrega dicas
+- **01:58.84** desorganizadas sobre um determinado tema
+- **02:01.64** ele é um conteúdo que ensina a mesma
+- **02:04.24** coisa que tem dentro do meu produto mas
+- **02:06.68** de maneira desorganizada Não é esse essa
+- **02:09.40** é a lógica do conteúdo de valor lógica
+- **02:11.72** básica do mercado digital então [ __ ] eu
+- **02:13.84** vou criar conteúdo ensinando pras
+- **02:16.44** pessoas tudo que tem dentro no meu
+- **02:18.36** produto sem esconder nada a única
+- **02:21.04** diferença é que eu
+- **02:23.12** vou entregar de maneira desorganizada e
+- **02:25.96** desordenada para essas pessoas para que
+- **02:27.88** em algum momento elas queiram o conteúdo
+- **02:29.96** ordenado e portanto comprem não é essa é
+- **02:33.28** essa é a princípio a ideia do conteúdo
+- **02:35.44** de valor Só que essa ideia ela é
+- **02:36.84** extremamente falha ela extremamente
+- **02:38.88** falha por três principais motivos o
+- **02:41.24** primeiro motivo é que a sua comunicação
+- **02:43.64** ela fica uma comunicação de um professor
+- **02:45.96** Genérico porque afinal eu entro no teu
+- **02:48.24** Instagram eu entro no teu YouTube O que
+- **02:49.76** eu vejo são dicas e dicas e dicas e
+- **02:52.12** dicas você fica com um conteúdo de
+- **02:53.88** diquinha n conteúdo informativo você é
+- **02:57.36** quase um quase um um chat chpt volante
+- **03:00.20** assim né e o e o conteúdo informativo
+- **03:02.56** ele tende a ter muito menos
+- **03:03.80** personalidade ele tende a ter muito
+- **03:05.44** menos força Ele tende a fazer com que as
+- **03:07.92** pessoas [ __ ] gostem muito menos e e e e
+- **03:11.20** engajem muito menos com ele porque a
+- **03:13.48** mecânica do engajamento ela é a mecânica
+- **03:16.20** contrária a mecânica da informação iso é
+- **03:19.56** uma ideia completamente contraintuitiva
+- **03:21.28** mas que a gente se a gente olhar os
+- **03:23.40** processos mentais pelos quais as pessoas
+- **03:26.00** engajam e os processos mentais pelos
+- **03:28.68** quais as pessoas
+- **03:30.32** aprendem são processos completamente
+- **03:33.04** diferentes cara são processos
+- **03:35.12** completamente diferentes ol olha pro
+- **03:37.32** processo psicológico de aprendizado e
+- **03:40.56** olha pro processo psicológico de geração
+- **03:43.20** de desejo e de engajamento são processos
+- **03:47.40** completamente diferentes então se eu
+- **03:50.96** oriento o meu conteúdo gratuito a minha
+- **03:54.16** distribuição de conteúdo a ser uma
+- **03:56.64** parada que precisa gerar necessariamente
+- **03:59.28** em ensino que precisa informar a pessoa
+- **04:02.52** que precisa gerar um processo de
+- **04:03.76** aprendizado eu perco o combustível
+- **04:08.08** principal do engajamento e da geração de
+- **04:11.84** desejo então É contraintuitivo mas a
+- **04:14.76** verdade é que quanto menos você ensinar
+- **04:17.12** gratuitamente quanto menos energia eu
+- **04:20.08** gasto entregando conteúdo prático e
+- **04:24.00** quanto menos energia eu gasto ensinando
+- **04:27.40** as pessoas mais eu vendo e mais elas
+- **04:31.00** querem comprar o que eu vendo e aprender
+- **04:33.76** o que eu ensino quanto menos eu ensinar
+- **04:36.76** Amanhã eu vou fazer uma análise sobre
+- **04:38.92** isso eu vou analisar um lançamento
+- **04:40.36** mostrando para vocês isso essa ideia de
+- **04:42.36** uma forma um pouco mais prática então A
+- **04:44.88** grande questão que vocês tem que pensar
+- **04:46.04** é a seguinte cara o que que eu preciso
+- **04:48.92** para vender uma passagem para São Paulo
+- **04:51.16** vamos lá imagina que todo produto de
+- **04:53.72** vocês seja uma passagem para São Paulo
+- **04:56.72** que que eu preciso que que eu preciso
+- **04:59.96** uma passagem para São Paulo me responde
+- **05:02.60** aí se você fosse vender uma passagem
+- **05:05.36** para São Paulo como você venderia uma
+- **05:07.28** passagem para São Paulo que que eu
+- **05:09.36** preciso fazer que que eu preciso falar
+- **05:12.36** para ter uma para você comprar uma
+- **05:15.28** passagem para São
+- **05:17.08** Paulo te vender agora uma passagem para
+- **05:19.28** Floripa Ah você vai para Floripa que que
+- **05:21.04** eu preciso te falar PR você comprar uma
+- **05:22.32** passagem para Floripa como é que vocês
+- **05:24.28** venderiam uma passagem para Floripa
+- **05:26.16** vocês falari da
+- **05:27.80** passagem não vocês não falariam da
+- **05:30.44** passagem vocês gastariam a maior parte
+- **05:32.56** do tempo me mostrando o quanto Floripa é
+- **05:35.00** legal e o quanto a minha vida é uma
+- **05:36.88** merda se eu não for paraa Floripa o
+- **05:38.76** quanto eu tô perdendo se eu não conhecer
+- **05:41.96** Floripa
+- **05:43.68** percebe então eu tô gastando muito mais
+- **05:46.56** tempo te convencendo de Floripa e do
+- **05:50.20** quanto Floripa é legal do que
+- **05:52.92** necessariamente te convencendo da
+- **05:55.44** passagem que especificamente é uma
+- **05:57.76** passagem de avião le
+- **06:00.64** que que é uma passagem de avião leito
+- **06:02.52** essa passagem de avião leito ela seria o
+- **06:04.60** qu ela seria o mecanismo único que que é
+- **06:06.80** o mecanismo único mecanismo único é a
+- **06:08.68** forma diferente que eu tenho de fazer a
+- **06:10.36** mesma coisa então tem lâminas de barbear
+- **06:13.20** e tem gilete Mac 3 tem [ __ ] qualquer
+- **06:17.12** outra estratégia de marketing tem
+- **06:19.04** criação de movimento Tem qualquer outro
+- **06:22.56** tipo de passagem para São Paulo e tem a
+- **06:24.60** passagem leito tem a passagem em
+- **06:27.12** primeira classe Isso é o que na Cia a
+- **06:29.64** gente vai chamar de mecanismo único que
+- **06:31.24** que é o mecanismo único é esse esse algo
+- **06:34.20** diferente que faz a mesma coisa né você
+- **06:36.68** tem lá o targe for você tem o targe for
+- **06:39.68** três em um que tem também arginina e
+- **06:42.24** cafeína você tem também né Você tem o
+- **06:45.88** copy Você tem o copy Deep copy ou copy
+- **06:49.00** Light copy Você tem o tráfego ou tráfego
+- **06:51.36** orgânico é sempre um né um uma forma
+- **06:54.20** diferente de fazer a mesma coisa
+- **06:57.12** beleza só que eu não vou gastar maior
+- **07:00.00** parte da minha energia falando do meu
+- **07:01.60** mecanismo único que é Portanto o meu
+- **07:03.48** método que é o que eu vendo é meu
+- **07:05.16** serviço meu produto não vou gastar maior
+- **07:06.64** parte do tempo disso porque se eu gasto
+- **07:09.36** a maior parte do tempo falando disso eu
+- **07:10.68** tô tentando te convencer de uma
+- **07:11.92** ferramenta Mas o que eu menos tenho que
+- **07:13.76** fazer é tentar te convencer de uma
+- **07:15.12** ferramenta e sim da Promessa associada a
+- **07:18.68** essa ferramenta e do problema que ela
+- **07:21.00** resolve que você nem sabia que resolvia
+- **07:22.96** então tem uma forma legal de pensar isso
+- **07:24.88** aqui imagina que vamos
+- **07:27.00** lá você tá doente Beleza você tá com dor
+- **07:32.32** de garganta você tá com tosse Você tá
+- **07:35.24** com né febre e você chega no médico a
+- **07:38.32** primeira coisa que o médico faz não é
+- **07:39.92** virar para você e falar olha a melhor
+- **07:41.48** coisa é você tomar uma Dipirona três em
+- **07:43.88** um n não é o médico não vai falar isso
+- **07:47.36** para você o médico vai dizer olha e
+- **07:49.40** Deixa eu te explicar o que aconteceu o
+- **07:50.76** que aconteceu foi o seguinte você se
+- **07:52.68** alimentou mal isso gerou uma Extra uma
+- **07:57.56** força extra
+- **08:00.28** no seu
+- **08:01.24** intestino prejudicou a sua digestão
+- **08:04.44** ficaram toxinas no seu corpo essas
+- **08:06.80** toxinas geraram bactérias que criaram
+- **08:09.60** uma infecção e essa infecção subiu pra
+- **08:12.92** sua garganta por isso que você tá com
+- **08:15.12** dor de garganta e é por isso que você tá
+- **08:20.40** tá tá sentindo todos esses sintomas
+- **08:23.64** então o sintoma o sintoma a gente vai
+- **08:26.36** chamar ele deixa eu puxar o iPad aqui
+- **08:28.48** isso aqui vai ser legal
+- **08:31.44** faz uma aula de Top básica para vocês
+- **08:34.84** mas é que vocês erram muito nisso aqui
+- **08:36.56** cara vocês erram muito nisso aqui vamos
+- **08:39.24** lá dear o nosso iPad
+- **08:42.92** aqui explicar um negócio para
+- **08:45.80** vocês
+- **08:47.88** beleza esperar ele carregar divide assim
+- **08:50.88** ó escreve assim no teu no teu caderno aí
+- **08:55.28** frustração ou dor é o sintoma
+- **09:00.84** frustração ou dor é o
+- **09:03.24** sintoma problema é a
+- **09:08.08** doença solução é a
+- **09:12.04** cura mecanismo único é o
+- **09:16.56** remédio Então sempre que eu falar dor ou
+- **09:19.72** frustração eu estou me referindo ao
+- **09:22.40** sintoma não a
+- **09:24.80** doença beleza ao
+- **09:27.72** sintoma depois isso eu
+- **09:31.12** tenho o problema que é a doença é a
+- **09:34.68** causa daquele sintoma depois eu tenho a
+- **09:38.92** solução que é a
+- **09:41.28** cura e por último eu tenho o mecanismo
+- **09:44.88** ou o método ou a
+- **09:47.92** ferramenta que é o
+- **09:51.16** remédio o conteúdo de vocês tem que
+- **09:53.96** passar a maior parte do tempo
+- **09:56.40** falando do sintoma
+- **09:59.64** da doença e da
+- **10:01.88** cura e é isso que vai gerar desejo da
+- **10:06.12** pessoa querer comprar o remédio e o
+- **10:08.88** problema é que o maior erro que impede
+- **10:11.12** vocês de venderem é que vocês gastam a
+- **10:13.76** maior parte do tempo de vocês falando
+- **10:16.40** sobre o
+- **10:21.08** remédio só que aí eu tô fazendo uma
+- **10:23.52** propaganda de dipirona sem mostrar pras
+- **10:25.96** pessoas que na verdade o que a pessoa
+- **10:27.48** tem é dor de cabeça
+- **10:31.68** Tô fazendo uma propaganda de creatina
+- **10:33.88** sem explicar para que que uma creatina
+- **10:35.72** funciona então naturalmente eu tô com
+- **10:39.00** produto digital não é diferente não dá
+- **10:41.00** para fazer uma propaganda de uma coisa
+- **10:42.48** que o meu cliente não conhece o
+- **10:43.76** funcionamento nem sabe como exatamente
+- **10:45.64** ajuda ele entendeu botar para carregar
+- **10:48.04** ali porque senão não vai não vai puxar o
+- **10:49.64** iPad não Então essa é a primeira coisa
+- **10:51.92** Cara essa é a primeira coisa é você
+- **10:54.12** entender que o conteúdo gratuito
+- **11:01.40** e a função do conteúdo em si é fazer
+- **11:03.60** duas coisas a primeira
+- **11:05.24** coisa tocar na frustração e nos
+- **11:09.20** sonhos
+- **11:11.36** beleza dar consciência de
+- **11:15.24** problema mostrar pra pessoa um problema
+- **11:17.80** que ela não sabia que existia implantar
+- **11:20.60** crenças na cabeça dela que fazem ela
+- **11:23.76** ficar indignada com aquele problema e
+- **11:25.96** acreditar que tu tem o caminho dessa
+- **11:27.84** solução e acreditar que você você tem um
+- **11:30.24** caminho para resolver esse
+- **11:33.44** problema
+- **11:35.12** percebe e não falar de como resolver
+- **11:39.48** esse problema eu vendo como resolver
+- **11:42.00** esse problema eu não falo de como vender
+- **11:44.48** eu não fico a maior parte do meu tempo
+- **11:46.04** explicando como se resolve o problema eu
+- **11:47.72** vendo a resolução do problema depois de
+- **11:49.80** ter te convencido que o problema existe
+- **11:51.68** então a maior parte das pessoas que
+- **11:53.68** talvez não comprem de você essas pessoas
+- **11:56.88** por mais que elas te sigam no Instagram
+- **11:59.32** não é que elas não querem comprar não é
+- **12:01.84** que o mecanismo não foi interessante
+- **12:03.88** para ela não é que o seu conteúdo não
+- **12:05.56** foi profundo o suficiente é que faltou
+- **12:07.44** só consciência de problema você tá
+- **12:09.84** querendo
+- **12:10.72** ah vender pra pessoa vitamina
+- **12:14.64** C sendo que ela tá com dor de
+- **12:17.64** cabeça só que você não relacionou a dor
+- **12:20.44** de cabeça à imunidade e diz que se ela
+- **12:22.84** melhorar a imunidade dela Ela poderia
+- **12:27.40** então não ter mais a dor de cabeça
+- **12:30.00** porque ela não percebeu que é uma dor de
+- **12:31.72** cabeça associada à imunidade Ou seja eu
+- **12:34.48** não fui capaz de conscientizar ela sobre
+- **12:36.76** o problema que ela não sabia que tinha
+- **12:39.64** Vocês estão entendendo vocês estão
+- **12:42.76** entendendo boa parte das minhas lives
+- **12:45.04** aqui no YouTube É contando para vocês
+- **12:46.64** que o Real problema de vocês tá na
+- **12:48.12** comunicação que qual que é a dor de
+- **12:50.16** vocês vocês querem vender mais e não
+- **12:51.68** conseguem Essa é a dor de vocês Ah eu
+- **12:53.72** quero vender mais e não consigo Davi eu
+- **12:55.68** não atraio o cliente certo Davi eu Gero
+- **12:58.64** conteúdo as pessoas não compram eu tô
+- **13:00.24** frustrado no dia tal esse é o teu Essa é
+- **13:02.04** tua dor Essa é a tua frustração você tá
+- **13:04.60** indignado com essa frustração aí eu vou
+- **13:06.24** lá e digo o seguinte para você olha isso
+- **13:08.88** acontece porque você olhou para todos os
+- **13:11.00** lugares menos o mais importante que é a
+- **13:12.80** maneira com que você se comunica com a
+- **13:14.28** sua audiência você tentou olhar pra
+- **13:16.12** estrutura rzinho de venda funil e não
+- **13:18.24** aprendeu princípios de como conduzir o
+- **13:20.36** comportamento humano e é isso que eu te
+- **13:23.12** ensino criação de movimento é uma
+- **13:25.48** metodologia baseada em princípios do
+- **13:27.32** comportamento humano só que antes eu
+- **13:29.36** tive que te contar que para onde você
+- **13:31.60** não tava olhando era pros princípios do
+- **13:33.44** comportamento humano
+- **13:35.20** portanto portanto você tem necessidade
+- **13:38.52** do
+- **13:40.20** como você tem necessidade do como você
+- **13:43.56** quer o como você só que você só passa a
+- **13:45.84** querer porque eu te disse que ele existe
+- **13:48.68** mas não te dizendo isoladamente da
+- **13:50.72** existência dele mas enfiando ele num
+- **13:53.48** contexto onde a compra disso faz
+- **13:57.00** sentido então te mostrei o quanto a
+- **14:00.12** cidade que você tá tá uma merda te
+- **14:02.20** mostrei os motivos pelo qual ela tá uma
+- **14:04.28** merda e te mostrei os motivos pelos
+- **14:06.32** quais São Paulo é muito melhor do que a
+- **14:08.52** cidade que você tá para que em seguida
+- **14:10.76** eu te vendo a
+- **14:12.84** passagem e aí a gente entra naquela
+- **14:15.28** lógica que eu falei no dia de análise de
+- **14:17.04** perfil que é a lógica do 60 30 10 que é
+- **14:19.64** o quê 60% do meu conteúdo eu gasto
+- **14:23.40** falando do porquê eu gasto dando motivos
+- **14:26.32** para você acreditar em mim eu gasto
+- **14:28.12** implantando CR eu gasto dando
+- **14:30.00** consciência de problema eu gasto tocando
+- **14:32.20** em frustrações
+- **14:33.40** 30% do conteúdo eu gasto no Ok
+- **14:36.92** explicando a minha promessa mostrando o
+- **14:38.84** que que eu prometo para você e só 10% eu
+- **14:42.32** gasto falando de produto só 10% eu eu
+- **14:45.28** gasto falando de mecanismo único porque
+- **14:46.72** eu não vou ter que gastar energia quanto
+- **14:48.92** mais energia você gasta doutrinando
+- **14:51.16** menos energia você precisa gastar
+- **14:52.32** vendendo essa é a realidade quanto mais
+- **14:55.24** energia você gasta doutrinando menos
+- **14:57.72** energia você precisa gastar
+- **15:04.40** vendendo percebe
+- **15:07.04** ó olha a Neila dizendo foi assim que eu
+- **15:10.16** comprei de você não conheci o produto
+- **15:12.28** mas entendi que a forma que eu tava
+- **15:13.76** fazendo tava errada consciência de
+- **15:16.96** problema e aí eu só disse para ela eu
+- **15:19.56** tenho a forma certa ela tá bom deixa eu
+- **15:21.64** te pagar Então você me mostrar a forma
+- **15:23.92** certa eu não sei explicar gratuitamente
+- **15:26.64** Qual era essa forma certa entendeu é aí
+- **15:29.68** que vocês erram só que vocês ficam
+- **15:31.04** querendo dar aula na
+- **15:36.64** internet então é troque o conteúdo que
+- **15:39.76** ensina pelo conteúdo que
+- **15:42.12** doutrina troque o conteúdo que ensina
+- **15:44.48** pelo conteúdo que doutrina Isso muda
+- **15:46.44** tudo cara isso muda tudo dá uma olhada
+- **15:49.08** aqui
+- **15:51.20** no no iPad dá uma olhada aqui no iPad
+- **15:55.00** Vamos separar assim ó Vamos separar
+- **15:57.92** assim círculos Ok três
+- **16:01.32** embalagens uma coisa embala a outra
+- **16:04.36** Beleza então eu tenho o produto aqui no
+- **16:08.48** centro e o produto ele tem valor em si
+- **16:11.88** próprio
+- **16:12.92** não produto pelo produto ele não é
+- **16:15.40** diferente de nenhum outro produto que
+- **16:17.08** que eu preciso ter alguma coisa que
+- **16:19.40** deixe esse produto mais sexy que que é
+- **16:21.88** isso ISS é a
+- **16:24.72** promea Então o que diferencia e deixa o
+- **16:28.36** produto
+- **16:29.76** é a
+- **16:31.24** promessa é o que eu prometo é o que esse
+- **16:34.00** produto vai me entregar no final só que
+- **16:36.20** a pergunta que fica é que que deixa
+- **16:38.28** promessa sex o que deixa a promessa sex
+- **16:41.28** é o
+- **16:46.64** movimento portanto 60% da minha energia
+- **16:50.24** tá aqui 30% da minha energia tá aqui 10%
+- **16:55.60** da minha energia tá aqui porque se eu
+- **16:57.60** fizer isso aqui bem feito eu vou dar
+- **17:01.24** motivos
+- **17:05.88** emocionais pro meu cliente desejar a
+- **17:09.36** promessa não para ele desejar o produto
+- **17:12.56** eu não preciso fazer o meu cliente
+- **17:14.64** desejar o produto eu preciso fazer ele
+- **17:16.72** desejar a
+- **17:19.44** promessa se eu quero gastar tempo
+- **17:22.12** convencendo minha audiência de alguma
+- **17:24.40** coisa eu preciso convencê-la da Promessa
+- **17:27.68** assim como uma
+- **17:29.96** uma religião gasta mais tempo você gasta
+- **17:33.84** mais tempo convencendo você do quê do
+- **17:36.08** céu ou da
+- **17:37.96** Bíblia a religião vai gastar a maior
+- **17:40.84** parte da energia convencendo você da
+- **17:43.88** existência do céu e do quanto o céu é
+- **17:47.60** bom e o inferno é ruim para que assim
+- **17:50.48** você Deseje a promessa que a
+- **17:54.08** salvação e portanto compre o produto que
+- **17:57.56** é a religião
+- **18:00.56** que é ir à igreja que é ler a bíblia por
+- **18:03.16** aí
+- **18:05.00** vai percebe eles passam a maior parte do
+- **18:08.92** tempo convencendo as pessoas do céu
+- **18:10.96** então a pergunta que você tem que se
+- **18:12.68** fazer é qual é o meu
+- **18:14.68** céu essa é a pergunta que você tem que
+- **18:17.20** fazer Qual é o meu céu qual é o meu céu
+- **18:20.68** porque se eu sei qual é o meu céu
+- **18:23.08** facilmente eu consigo projetar ele PR as
+- **18:25.76** pessoas
+- **18:29.60** mostrar ele pras
+- **18:32.64** pessoas e naturalmente por eu mostrar o
+- **18:35.96** céu pras pessoas elas percebem Caramba
+- **18:38.32** você é maneiro para caramba quero tá lá
+- **18:40.08** quer tá lá junto comigo quero tá lá
+- **18:41.56** junto contigo então arrasta para cima e
+- **18:42.88** clica em qualquer lugar dessa tela
+- **18:44.12** pronto endeu é quer ir pro céu quero foi
+- **18:47.92** convencido de que o céu existe fui
+- **18:49.48** convencido então clica aqui em qualquer
+- **18:50.88** lugar dessa tela e arrasta para cima vem
+- **18:52.44** comigo vou fazer uma aula te mostrando
+- **18:54.32** como chegar no
+- **18:55.52** céu e aí na aula eu revelo que o o
+- **18:58.92** processo para chegar no céu é a
+- **19:01.80** salvação e digo que para conseguir a
+- **19:04.64** salvação Então você tem que fazer parte
+- **19:06.32** da minha religião por isso todos os dias
+- **19:08.80** ter a missa você vai e vai dar o teu
+- **19:11.44** dízimo o projeto o processo é o
+- **19:13.84** mesmo o processo é o
+- **19:18.48** mesmo é esse que ganha eleições por
+- **19:21.72** exemplo vocês viram agora a eleição de
+- **19:23.72** São Paulo cara a eleição de São Paulo
+- **19:25.88** não foi ganha em cima de método não se
+- **19:28.40** ganha eleição em cima de método não é
+- **19:30.36** político que sobe lá e fala para você
+- **19:32.72** olha o meu plano de governo Nal
+- **19:34.68** Inclusive eu vou falar para vocês tá eu
+- **19:37.08** que sou marqueteiro eu que sou
+- **19:38.88** marqueteiro que sou um cara que ensina
+- **19:41.12** marketing que escreveu livro que foi
+- **19:43.76** primeiro lugar bestseller na publisher
+- **19:45.96** News de marketing sou contra o marketing
+- **19:50.08** político eu sou contra a propaganda
+- **19:52.76** política Cara sou contra propaganda
+- **19:55.36** política eu acho que não deveria se usar
+- **19:58.20** cri de movimento nem marketing em
+- **20:01.24** propaganda política sabe por sabe por
+- **20:05.04** Sabe por que eu sou inclusive contra
+- **20:07.60** votar em
+- **20:10.12** político tá ligado eu sou contra votar
+- **20:12.60** em político para mim o processo
+- **20:14.28** eleitoral perfeito pra democracia
+- **20:17.60** realmente funcionar teria que ser mais
+- **20:20.68** ou menos assim ó a cada 10 ou 20 anos tá
+- **20:25.00** a cada 10 ou 20
+- **20:27.64** anos
+- **20:30.04** plebiscito onde se elege um plano de
+- **20:34.40** governo de 50 anos e aí a cada e a cada
+- **20:38.92** 10 anos pode ter uma revisão mas sei lá
+- **20:40.88** a cada 50 anos tem um plebiscito que
+- **20:43.32** elege um plano de
+- **20:45.68** governo ou seja o que vai ser feito Qual
+- **20:49.32** o nosso projeto Qual é a agenda do nosso
+- **20:51.96** país uma vez Eleita essa agenda e uma
+- **20:55.80** agenda briga racionalmente contra a
+- **20:57.76** outra então deixa Deixa de ser uma briga
+- **20:59.28** emocional criação de movimento
+- **21:01.48** comunidade engajamento narrativa e vira
+- **21:04.16** uma briga lógica qual Queremos que seja
+- **21:06.56** a agenda política do nosso país a gente
+- **21:08.36** vota numa agenda uma vez que a agenda
+- **21:11.20** foi Eleita nós vamos eleger gestores
+- **21:13.80** para essa agenda e os gestores dessa
+- **21:16.48** agenda são as porras dos per
+- **21:19.16** rpad são os políticos os caras vão morar
+- **21:21.92** em moradia Popular os caras vão vai ser
+- **21:24.92** quase um cargo pro bono ser gestor de
+- **21:27.24** agenda política entendeu tem que ser
+- **21:29.36** ruim ser político tem gó Que
+- **21:32.04** professor sem narrativa sem publicidade
+- **21:34.92** devia ser proibido ter Instagram ter
+- **21:37.44** rede social ter YouTube ter narrativa P
+- **21:41.20** porque senão se confundem as
+- **21:43.48** coisas o movimento e a o marketing a
+- **21:47.88** propaganda em si ele é todo pautado em
+- **21:51.00** criar nas pessoas uma necessidade
+- **21:53.80** imaginativa uma necessidade emocional e
+- **21:57.24** uma necessidade encial e ideológica isso
+- **22:00.36** não pode ser assim na política
+- **22:02.20** percebe onde é que quero eu quero chegar
+- **22:04.96** com tudo isso que hoje por não ser dessa
+- **22:07.64** forma eleições São vencidas assim elas
+- **22:10.04** não são vencidas na base do projeto de
+- **22:12.12** governo elas são vencidas na base da
+- **22:14.28** narrativa ideológica e quanto mais
+- **22:17.32** intangível é esse sonho quanto mais
+- **22:20.04** distante o Brasil Próspero das famílias
+- **22:23.56** e a mudança e a hora da mudança nunca se
+- **22:27.32** dá especificidade ao alguma sobre que
+- **22:29.48** mudança essa e nem precisa porque a
+- **22:31.80** conexão da audiência é completamente
+- **22:34.76** existencial E é isso que tem que entrar
+- **22:37.36** na cabeça de vocês a capacidade de criar
+- **22:39.84** conexão existencial com a audiência
+- **22:42.20** porque se eu sou bom em criar conexão
+- **22:43.92** existencial ou com a audiência eu Gero
+- **22:46.64** desejo essas pessoas passam a querer
+- **22:49.12** existir em comunidade perto de mim elas
+- **22:51.80** passam a a a a ver a promessa que eu
+- **22:55.40** apresento para elas Como de fato um
+- **22:57.40** Norte a se alcan sado mesmo que depois
+- **22:59.44** de muito tempo e o mecanismo se torna um
+- **23:01.92** detalhe no meio do processo que eu digo
+- **23:03.60** Olha se você acreditou que essa mudança
+- **23:06.88** é possível essa mudança só vai ser
+- **23:09.36** possível através de tal método através
+- **23:13.40** de tal mecanismo a pessoa Ah tá beleza
+- **23:15.76** eu tenho que ir lá e e comprar esse
+- **23:17.52** mecanismo então então não gasto tempo
+- **23:20.16** convencendo a pessoa do mecanismo eu
+- **23:22.80** menciono o mecanismo eu não gasta tempo
+- **23:24.64** convencendo a pessoa do mecanismo eu
+- **23:26.48** gasto tempo convencendo a pessoa da tela
+- **23:29.40** mental do print mental de como é que é o
+- **23:31.52** outro lado depois da mudança depois da
+- **23:36.00** Promessa tá fazendo sentido ou
+- **23:42.88** não tá fazendo sentido ou
+- **23:48.56** não Então essa é a parada é dividir
+- **23:52.76** façam esse Golden Circle de vocês aqui
+- **23:55.00** isso aqui é é a mesma metodologia do
+- **23:57.48** Golden circle lá do do Simon cyc Então
+- **24:02.00** você vai vai criar uma uma lógica assim
+- **24:04.16** ó você pega o que você vende aí você
+- **24:05.96** começa e bota assim ó
+- **24:08.16** como como é o seu
+- **24:13.44** produto aí depois você cria aqui ó porqu
+- **24:17.40** né você cria aqui quer dizer o A
+- **24:19.84** Promessa
+- **24:20.96** né que é o
+- **24:23.72** qu que
+- **24:25.56** é a sua promessa e por fora o movimento
+- **24:28.88** que é porquê então você tem que pensar
+- **24:31.56** porque o que e come são três camadas
+- **24:33.84** diferentes da mesma coisa você tem que
+- **24:35.92** saber comunicar na camada do porquê
+- **24:38.28** saber comunicar na camada do o que e
+- **24:40.48** saber comunicar na camada do como senão
+- **24:42.88** você nunca consegue ter um processo de
+- **24:44.88** elevação de consciência forte o
+- **24:46.52** suficiente você fica para sempre nessa
+- **24:47.84** frustração que você tá e é frustrante
+- **24:50.24** porque você começa a produzir um monte
+- **24:51.64** de conteúdo e começa a criar um monte de
+- **24:53.80** coisa e fazer E aí é doido porque vocês
+- **24:56.12** pulam de guruz em guruz ó fulaninho
+- **24:59.28** falou que tem que ter o áudio viral vou
+- **25:00.56** lá e faço o áudio viral fulaninho falou
+- **25:02.72** que tem que ter a copy Zip copy ou Light
+- **25:05.12** copy beleza vamos lá fulan falou que tem
+- **25:07.00** que ter a criação de movimento só que eu
+- **25:09.56** não entendo principi Qual é o eixo
+- **25:13.04** central por trás da minha comunicação em
+- **25:14.96** termos do que eu quero
+- **25:16.40** dizer eu não sei o que que eu quero
+- **25:18.56** dizer eu não sei a promessa por trás que
+- **25:21.44** eu quero dizer e eu não tenho clareza
+- **25:22.96** nem da minha própria comunicação como é
+- **25:25.16** que você espera entregar essa clareza
+- **25:26.88** pro teu cliente não dá você não vai
+- **25:29.32** conseguir entregar para o outro Uma
+- **25:31.16** clareza que você não
+- **25:34.56** tem percebe você nunca vai conseguir
+- **25:38.08** entregar para o outro Uma clareza que
+- **25:40.56** você não tem E aí você pode usar o
+- **25:42.80** método de de conteúdo do guru que for na
+- **25:46.04** Essência tá sem recheio imagina que os
+- **25:49.40** métodos todos de comunicação e de
+- **25:51.16** conteúdo que existem na internet eles
+- **25:53.44** são
+- **25:54.24** massas são massas você pode fazer a
+- **25:57.04** massa folhada você pode fazer a massa de
+- **25:59.64** pastel frita você pode fazer a massa de
+- **26:01.96** pastel assada você pode fazer a massa de
+- **26:04.36** pastel vegana a massa de pastel integral
+- **26:06.84** beleza são n formas de fazer uma massa
+- **26:09.08** de pastel concorda mas
+- **26:11.76** [ __ ] concorda comigo se o pastel não
+- **26:14.40** tiver recheio de nada adianta a massa
+- **26:16.84** você pode ter a massa que for o que
+- **26:18.96** importa é o recheio do Pastel a massa
+- **26:22.60** muda a massa a gente ajusta só que e o
+- **26:25.52** recheio do Pastel que que de fato você
+- **26:27.28** tem para dizer Qual que é o recheio do
+- **26:29.40** teu pastel problema é que a maior parte
+- **26:31.08** do digital é pastel de vento a maior
+- **26:33.56** parte do digital tem um conteúdo pastel
+- **26:35.60** de vento é o que é muita embalagem muita
+- **26:38.20** massa e nenhum
+- **26:39.64** recheio e as pessoas no dia tal passam
+- **26:42.76** tempo bando de burro discutindo a massa
+- **26:46.04** qual massa é melhor [ __ ] qual massa é
+- **26:48.68** melhor a massa ela é secundária se o
+- **26:51.80** recheio não for gostoso Não importa eu
+- **26:54.16** ter massa um ou massa dois qual massa eu
+- **26:57.28** tenho especificamente não é o que mais
+- **26:59.28** faz
+- **27:00.84** diferença o que importa é o recheio ser
+- **27:03.84** bom passem mais tempo meditando sobre o
+- **27:06.88** recheio do que sobre a massa e vocês vão
+- **27:08.56** ver a vida de vocês no dital mudar da
+- **27:11.08** água pro vinho Cara vocês vão ver a vida
+- **27:14.32** de vocês no dital mudar da água para o
+- **27:20.08** vinho
+- **27:21.92** entendeu medita sobre o recheio tenta
+- **27:24.92** melhorar o
+- **27:27.16** recheio não a
+- **27:29.08** massa a massa é mais
+- **27:32.36** fácil tá
+- **27:35.16** ou deixa eu perguntar Deixa eu perguntar
+- **27:37.44** um negócio para
+- **27:38.72** vocês vocês ficaram
+- **27:41.24** sabendo que eu abri ingressos pro e
+- **27:44.80** summit quem é que já tá sabendo escreve
+- **27:47.68** eu e quem é que não tá sabendo escreve
+- **27:50.08** assim
+- **27:50.92** não quem já tá sabendo escreve eu quem
+- **27:53.76** não tá sabendo escreve não
+- **28:06.60** cara ó vocês não estão sabendo
+- **28:09.52** né 7:08 de dezembro aqui em Floripa tá
+- **28:13.32** 7:8 de dezembro aqui em Floripa eu vou
+- **28:15.56** contar para vocês o que que vai
+- **28:16.48** acontecer eu decidi fazer uma coisa
+- **28:19.20** diferente esse ano todos os anos eu
+- **28:22.16** fazia só imersões pequenas e toda
+- **28:25.08** imersão presencial que eu fazia ela
+- **28:27.44** custava r 18.000 o ingresso tá toda a
+- **28:30.80** imersão presencial que eu fazia custava
+- **28:33.28** r 18.000 o ingresso beleza era tipo
+- **28:38.08** parte do meu programa mais avançado e
+- **28:40.08** tal e eu vendia Fechado só para alunos
+- **28:45.28** não fazer eventos presenciais maiores
+- **28:47.92** mais abertos só que eu comecei a ver os
+- **28:50.68** eventos presenciais de marketing digital
+- **28:52.76** que aconteceu no Brasil e eu vou ser
+- **28:54.68** muito sincero com vocês cara eu fiquei
+- **28:57.04** assustado eu fiquei assustado eu fiquei
+- **28:59.56** assustado porque ninguém entrega nada
+- **29:02.92** prático bicho é muito impressionante
+- **29:06.32** como assim tipo cara você vai nos
+- **29:08.44** eventos de marketing digital e talvez
+- **29:10.04** vocês sintam a mesma coisa ó escreve sim
+- **29:13.52** aí se alguém já foi num mar num evento
+- **29:15.52** de marketing digital assim você vai no
+- **29:16.80** evento aí começa com a música
+- **29:19.28** motivacional aí o cara passa o evento
+- **29:21.96** todo te Enchendo Linguiça falando um
+- **29:24.00** monte de lorota contando história triste
+- **29:27.40** jornadinha do Herói e como ele passava
+- **29:29.92** fome e faturou tantos milhões e história
+- **29:32.56** triste de novo e jornadinha do Herói e
+- **29:34.68** traz um monte de palestrante aleatório
+- **29:37.00** se a menor organização de conteúdo se a
+- **29:40.36** menor
+- **29:42.16** prática tá se a menor preocupação em
+- **29:45.84** você aprender alguma coisa e no final te
+- **29:48.28** faz um pit que não é um pit para um
+- **29:50.16** programa que vai te ensinar mais ou vai
+- **29:52.64** te trazer mais conhecimento de fato é um
+- **29:54.56** programa que eles te vendem assim ó ó ó
+- **29:57.04** é você vai est no ambiente com pessoas
+- **29:59.80** de alta frequência Então você quer estar
+- **30:01.92** no ambiente com pessoas de alta
+- **30:03.52** frequência clica aqui escreve aí se
+- **30:06.48** inscreve aí te vendo um negócio
+- **30:07.92** caríssimo para tá num ambiente com
+- **30:10.04** pessoas de alta frequência vai lá e c
+- **30:11.76** Cara eu fiquei bolado com isso eu fui em
+- **30:14.32** vários desses grandes eventos eu vi que
+- **30:16.28** todos eram a mesma merda eu vi que todos
+- **30:18.64** eram exatamente iguais tinha a mesma
+- **30:22.04** coisa e a mesma estrutura e a mesma cara
+- **30:25.60** vamos fazer um negócio diferente então
+- **30:28.36** eu decidi com 70 dias de antecedência
+- **30:31.84** fazer um evento presencial grande vai
+- **30:34.40** ser o meu primeiro evento presencial
+- **30:36.20** Grandão mesmo vai ser o encontro oficial
+- **30:38.88** da nossa tribo de idealistas todo mundo
+- **30:41.24** que já é nosso aluno já tem ingresso
+- **30:43.24** Garantido e quem não é nosso aluno tem
+- **30:45.56** oferta extremamente especial tá Baratão
+- **30:48.88** o ingresso Baratão Baratão
+- **30:52.44** acessível dois dias de imersão prática
+- **30:54.92** nos dias 7 e 8 de dezembro comigo he em
+- **30:58.48** Florianópolis tá você vai ter
+- **31:00.76** literalmente um monte de palestrante
+- **31:02.44** brabo e todos eles eu combinei ó só para
+- **31:05.16** vocês terem noção de quem vem vem André
+- **31:07.60** diamand do sexy Canvas vem Hana Franklin
+- **31:10.60** do conteúdo vem Alan ncolas das
+- **31:12.96** inteligências artificiais vem a Milena
+- **31:15.24** Xavier que pouca gente conhece mas é uma
+- **31:17.76** menina menor de idade deve deve ter uns
+- **31:20.32** 16 ou 17 anos quase ganhou Nobel
+- **31:23.60** estudantil tá foi forbs under e ganhou
+- **31:27.12** Nobel estudant infantil vai ter Rafa
+- **31:29.80** Medeiros criou uma metodologia de vendas
+- **31:32.32** utilizando anagrama que é genial vai ter
+- **31:34.88** fermento dono do maior podcast do Sul do
+- **31:38.76** Brasil ou seja só gente que faz e eu
+- **31:42.40** combinei com todos eles tá vai ter guim
+- **31:45.40** Dornelas que é o produtor de evento que
+- **31:47.16** fez o carnaval da da Sapucaí e vai
+- **31:49.96** explicar a lógica de Marketing e criação
+- **31:51.76** de comunidade que ele usou então assim
+- **31:53.96** galera eu fiz um combinado com todos os
+- **31:56.72** palestrantes e um combinado comigo não
+- **31:59.16** vai ter
+- **32:00.68** motivacional não vai ter motivacional
+- **32:03.28** não vai ter firula não vai ter encheção
+- **32:05.32** de linguiça vão ser dois dias de
+- **32:07.44** conteúdo prático dias 7 e 8 de dezembro
+- **32:10.92** vai ser aqui em Floripa o primeiro lote
+- **32:13.48** de ingresso já tá aberto você que quer
+- **32:17.24** tá com a gente vai lá no meu Direct do
+- **32:19.48** Instagram e digita a palavra ingresso tá
+- **32:23.00** você pode ter a oportunidade de
+- **32:24.84** literalmente literalmente literalmente
+- **32:29.20** comprar no primeiro lote com uma oferta
+- **32:31.92** especialíssima e tá com a gente não
+- **32:34.12** perde esse evento é em Floripa é
+- **32:35.88** pertinho
+- **32:37.20** tá se organiza 7 e 8 de dezembro em
+- **32:42.88** Florianópolis tá Ah Davi não sou de
+- **32:45.28** Floripa dá teu jeito e vem confia dá teu
+- **32:47.88** jeito e vem vai ser o maior encontro de
+- **32:50.20** líderes de movimento desse país vai ser
+- **32:52.40** o evento de marketing digital mais
+- **32:54.40** diferente do tudo que você já viu uma
+- **32:56.68** experiência digna de um espetáculo dois
+- **32:59.84** dias de conteúdo prático vai ter
+- **33:02.24** workbook de implementação para todos os
+- **33:05.08** ingressos
+- **33:07.16** tá vai ter acesso online Rosan vai abrir
+- **33:10.36** só lá no final vai abrir só lá no final
+- **33:12.32** mas vai ter sim mas quem não mora na
+- **33:14.92** [ __ ] que pariu tá quem não mora na [ __ ]
+- **33:18.76** que pariu quem não mora na França venha
+- **33:22.64** presencialmente
+- **33:24.76** vai ser o evento que vai literalmente
+- **33:27.00** mudar teu 2025 Cara eu tenho uma
+- **33:30.12** promessa eu tenho uma promessa única com
+- **33:33.32** esse evento que é basicamente o seguinte
+- **33:36.36** que é basicamente o seguinte como é que
+- **33:38.36** você vai fazer para faturar três vezes
+- **33:41.40** mais nos próximos 90 dias e eu tenho um
+- **33:45.24** combinado com todo mundo que for no
+- **33:47.12** evento tá Se você pegar o conteúdo de
+- **33:49.88** todos os palestrantes e o meu que eu vou
+- **33:51.76** te entregar na prática no evento E você
+- **33:54.80** E você
+- **33:58.60** tudo me provar que aplicou tudo e não
+- **34:02.56** faturar três vezes mais em 90
+- **34:06.60** dias que é triplicar o teu faturamento
+- **34:09.48** em 3 meses eu vou te devolver o teu
+- **34:12.00** dinheiro ainda vou te fazer um pi com
+- **34:13.56** mesmo valor do ingresso só pelo teu
+- **34:15.12** tempo perdido
+- **34:16.60** tá esse é o combinado então você vai lá
+- **34:19.32** no meu Direct agora vai digitar a
+- **34:21.24** palavra ingresso no meu
+- **34:24.12** Direct coment em Qualquer postagem manda
+- **34:28.24** a palavra ingresso tá você mandar lá a
+- **34:31.60** palavra ingresso você vai ter a
+- **34:33.08** oportunidade de garantir teu ingresso no
+- **34:37.04** primeiro lote venham a esse evento
+- **34:39.36** venham a esse evento mesmo cara vai ser
+- **34:42.68** um negócio completamente diferente
+- **34:44.32** desses eventos motivacional que acontece
+- **34:46.76** aí no mercado digital aí você fala ué
+- **34:49.28** Davi Mas vai ser um evento maior é
+- **34:50.96** impossível ter método conteúdo
+- **34:53.00** implementação prática para uma porrada
+- **34:54.60** de gente nãoé não a gente já botou aqui
+- **34:57.76** organização inteira de conteúdo para que
+- **35:00.72** seja um evento que de fato faça
+- **35:02.48** diferença no teu resultado e no teu
+- **35:04.72** faturamento tá essa é a parada Então vai
+- **35:08.96** no meu Direct e digita a palavra
+- **35:10.80** ingresso que aí você vai poder receber
+- **35:13.28** aí a oferta especial de primeiro
+- **35:16.00** lote
+- **35:18.84** Beleza então galera Ó basicamente
+- **35:21.68** voltando aqui ao conteúdo o que que eu
+- **35:23.20** preciso
+- **35:24.40** entender que que eu preciso entender que
+- **35:28.92** ai parte Dote tem sobre o por vocês ent
+- **35:33.28** só tem umaa eu priso entender quí
+- **35:38.12** conscia eu
+- **35:39.92** fando exem aluns Nis de conscia eu poss
+- **35:44.28** ol is se eu mape aleg de plat que que
+- **35:49.00** conhe de plat como de plat uma história
+- **35:52.84** que Platão traz pra gente onde nessa
+- **35:55.72** hisória existe uma Caver
+- **35:58.16** Cadê o link manda a palavra ingresso no
+- **36:01.20** meu Direct do
+- **36:02.72** Instagram manda a palavra ingresso no
+- **36:06.60** meu Direct do Instagram vai no meu
+- **36:09.60** Direct do Instagram e manda a palavra
+- **36:13.04** ingresso para conseguir o link que aí
+- **36:15.84** vai disparar uma
+- **36:17.16** automação
+- **36:18.72** tá se não disparar automação meu time
+- **36:22.00** vai mandar mensagem para vocês e vai
+- **36:24.64** mandar o link para vocês conseguirem
+- **36:26.72** falar com meu time show Então olha só
+- **36:31.24** vamos lá Platão ele traz pra gente a
+- **36:34.36** alegoria da caverna que que é a alegoria
+- **36:36.44** da caverna imagina que existe uma
+- **36:38.68** caverna dividida em algumas fases tem
+- **36:41.88** uma primeira fase tem uma segunda fase
+- **36:44.68** tem uma terceira fase tem uma quarta
+- **36:48.00** fase e tem uma quinta fase OK cada uma
+- **36:52.00** dessas fases é um nível de consciência
+- **36:54.44** então na primeira fase você tem um
+- **36:56.28** morrinho assim e algumas pessoas elas
+- **36:58.96** estão
+- **36:59.88** Acorrentadas presas dentro da caverna
+- **37:02.72** sem conseguir sair tem uma fogueira aqui
+- **37:07.04** e algumas pessoas atrás dessa fogueira
+- **37:10.28** projetando algumas ilusões
+- **37:13.64** a luz dessa fogueira bate nessas imagens
+- **37:18.48** e projeta na parede
+- **37:21.36** sombras que que são sombras aqui para
+- **37:23.84** nós sombras são paradigmas
+- **37:29.00** sombras são paradigmas ou seja crenças
+- **37:31.84** erradas mentiras que a pessoa ouviu e
+- **37:34.60** que impedem ela de ter
+- **37:36.84** resultado perfeito essa é a primeira
+- **37:39.64** coisa essa é a primeira
+- **37:42.48** coisa qual é que é a segunda fase essa
+- **37:45.56** fase a gente chama de inconsciência
+- **37:48.60** e esse é o primeiro nível de consciência
+- **37:51.04** que teu cliente pode ter que é a fase
+- **37:53.52** inconsciente fase da inconsciência
+- **37:55.52** beleza
+- **37:57.84** a segunda fase é a consciência do
+- **38:01.92** problema o que que é a consciência do
+- **38:04.52** problema aqui Platão chama isso aqui de
+- **38:09.60** easia e chama esse segundo de
+- **38:13.20** pistis beleza que que é a consciência do
+- **38:16.56** problema é
+- **38:17.96** quando essa pessoa já
+- **38:21.44** passou dessa fogueira percebeu que as
+- **38:25.44** sombras projetadas na parede ilusões e
+- **38:29.48** agora
+- **38:30.64** Descobriu que era
+- **38:34.80** ilusão Então ela olhou a fogueira de
+- **38:37.64** trás então ele descobre a ilusão e
+- **38:40.36** percebe que tem um problema caramba eu
+- **38:41.92** tô preso na caverna aqui o cara não
+- **38:44.36** percebia que ele tava preso numa caverna
+- **38:46.44** Por que que ele não percebia que ele
+- **38:48.32** estava preso numa caverna porque ele
+- **38:50.04** tava vendo sombras na parede e achando
+- **38:52.68** que elas eram a realidade aí vai qu teu
+- **38:55.92** cliente é igual com teu cliente funciona
+- **38:59.20** exatamente igual exatamente igual não é
+- **39:02.80** que ele não quer comprar é que ele ainda
+- **39:04.84** tá vendo sombras na caverna que ele
+- **39:07.36** acredita que são a
+- **39:09.52** realidade e por ele acreditar que essas
+- **39:12.28** sombras na caverna são a realidade fica
+- **39:14.96** praticamente
+- **39:17.60** impossível fica praticamente impossível
+- **39:20.84** ele querer sair da caverna não é por mal
+- **39:24.04** que ele não quer sair da
+- **39:26.36** caverna não é por
+- **39:28.72** mal percebe ele não quer sair na caverna
+- **39:32.16** não é por
+- **39:33.48** mal é porque ele
+- **39:36.40** simplesmente
+- **39:38.12** não percebe a existência de uma outra
+- **39:41.84** saída ele não percebe que ele tem um
+- **39:43.48** problema problema esse é estar preso na
+- **39:45.56** caverna num segundo momento ele se torna
+- **39:48.08** consciente do problema que que isso quer
+- **39:49.72** dizer quando ele é consciente do
+- **39:50.92** problema ele sabe que tá na caverna e
+- **39:54.76** percebe que as sombras que existiam eram
+- **39:56.84** Ilusões
+- **39:59.68** até que existe um terceiro passo que é a
+- **40:03.16** necessidade de
+- **40:05.96** solução que que é a necessidade de
+- **40:09.88** solução que a gente chama de
+- **40:15.60** dianoia que que é a
+- **40:18.56** dianoia a dianoia é quando esse sujeito
+- **40:24.32** percebe que existe uma saí da cer
+- **40:29.40** então ele percebe que a caverna aqui ó
+- **40:31.48** tem uma
+- **40:33.76** saída e que lá fora tem um
+- **40:37.88** mundo então ele percebe que dá para sair
+- **40:40.84** da caverna ou seja ele tem a necessidade
+- **40:42.96** agora de sair da caverna antes ele não
+- **40:45.44** tinha a necessidade de sair da caverna
+- **40:47.72** então se eu vendesse para ele um método
+- **40:50.60** para sair da caverna ele não
+- **40:53.16** compraria Mas por que ele não compraria
+- **40:56.12** porque ele não quer sair da caverna não
+- **40:58.60** ou porque ele não percebeu que tá preso
+- **41:00.80** numa
+- **41:01.64** caverna ou porque ele não percebeu que
+- **41:06.20** existe uma saída ou seja percebeu aqui
+- **41:09.40** ele percebe que tá preso ele percebe o
+- **41:11.80** problema mas ele não compreende a
+- **41:13.36** existência de uma solução aqui não aqui
+- **41:16.20** ele compreende a existência da solução E
+- **41:20.16** aí existe a próxima fase que é a
+- **41:22.44** metanoia que que é a metanoia é quando
+- **41:25.08** ele é consciente da
+- **41:31.84** solução que que é consciente da Solução
+- **41:34.68** é quando ele vê a saída da caverna só
+- **41:37.32** não sabe como atravessar
+- **41:39.52** ela é nesse momento que ele
+- **41:42.76** compra se ele comprar ele vem para
+- **41:47.04** noesis que é o estado de Plenitude Qual
+- **41:50.44** é o estado de Plenitude é quando ele de
+- **41:52.16** fato consegue sair da caverna só que
+- **41:54.84** para sair da caverna ele vai precisar de
+- **41:56.76** um produto de um método de um caminho e
+- **42:00.76** é esse caminho que eu vendo para ele só
+- **42:03.20** que percebem quantas fases a gente tem
+- **42:05.96** aqui a gente tem uma fase duas fases
+- **42:09.60** três fases quatro fases até ele se
+- **42:12.76** tornar consciente do produto são cinco
+- **42:15.32** estágios de consciência e só depois
+- **42:18.04** disso aqui ele tá pronto para comprar o
+- **42:20.32** lance é vocês querem falar do produto
+- **42:23.24** pro cara que tá na primeira estágio você
+- **42:26.04** quer falar mano vou te na sair da
+- **42:27.80** caverna não cara qual caverna qual
+- **42:30.80** caverna mano tô tô assistindo aqui olha
+- **42:32.72** que bonito os animais ali brincando na
+- **42:34.64** natureza você quer anim maisis cara isso
+- **42:36.88** é um ilusão Como assim ilusão que ilusão
+- **42:39.20** cara olha que bonita você tem que contar
+- **42:40.56** para ele cara isso é um ilusão vem
+- **42:42.32** comigo aqui deixa eu te mostrar a o cara
+- **42:44.00** passa parou caramba Pode crer tio uma
+- **42:46.64** fogueira Aquilo é ilusão mesmo caramba
+- **42:48.84** tô preso aqui fodeu é você calma fodeu
+- **42:50.92** não eu posso te ajudar tem saída da
+- **42:53.44** caverna mentira tem nada tem sim deixa
+- **42:56.56** eu te mostrar Olha aqui eu saí da
+- **42:58.64** caverna é aqui que você comprova com o
+- **43:00.04** teu lifestyle Quem pegou pegou Quem
+- **43:02.20** pegou pegou é aqui que você comprova com
+- **43:04.32** teu lifestyle ó eu saí da caverna tá
+- **43:06.92** vendo ó tem saída assim o cara [ __ ] tem
+- **43:08.56** saída mas como é que eu saio tá vendo a
+- **43:10.68** saída tô
+- **43:12.20** vendo Dá para sair
+- **43:16.12** dá aqui ele visualiza a saída dá para
+- **43:19.08** sair Quero sair da caverna Então tá bom
+- **43:21.16** arrasta para
+- **43:22.60** cima que aula hein que aula hein
+- **43:28.08** ou ou seja a maior parte do teu conteúdo
+- **43:30.80** gratuito vem até aqui
+- **43:35.36** só é aqui daqui para cá daqui para cá
+- **43:40.48** aqui daqui para cá daqui para
+- **43:45.48** cá aqui é
+- **43:49.04** promessa aqui é
+- **43:54.56** produto que aula hein
+- **43:58.52** printa quem quiser printar Isso aqui é
+- **44:00.80** uma aulinha de mentoria Mas que bom é
+- **44:05.08** vocês entenderem o nível de conteúdo que
+- **44:06.68** eu vou estar entregando no
+- **44:09.40** summit o nível de
+- **44:12.20** conteúdo Beleza meu povo Tamo
+- **44:17.04** Junto Tamo Junto Tamo junto
+- **44:21.72** amanhã estamos junto novamente no mesmo
+- **44:24.28** horário mesmo canal cara sabe o que eu
+- **44:25.96** vou fazer amanhã eu acho que amanhã eu
+- **44:27.76** vou fazer uma análise tá eu acho que
+- **44:30.52** amanhã eu vou fazer uma análise que
+- **44:32.44** análise Cara eu acho que eu vou fazer
+- **44:34.12** uma
+- **44:36.08** análise eu acho que vou fazer uma
+- **44:42.48** análise vou analisar vou analisar o
+- **44:45.76** Thiago
+- **44:46.80** fint tem um monte de gente me pedindo
+- **44:49.56** para analisar o lançamento do Thiago
+- **44:51.16** fint e ele é um exemplo ele não é
+- **44:54.28** exemplo de muita coisa mas ele é exemplo
+- **44:56.52** de uma uma coisa Que coisa
+- **45:00.48** né de vender muito sem ensinar
+- **45:05.92** nada ele é exemplo disso ele é exemplo
+- **45:10.00** disso de como vender muito sem ensinar
+- **45:13.92** nada eu vou analisar como ele faz isso
+- **45:16.84** amanhã meio-dia aqui no YouTube fechou
+- **45:18.92** minha gente beijo para vocês tamo junto
+- **45:22.32** até amanhã manda ingresso no meu Direct
+- **45:25.16** e se inscreve no summit valeu le
+<!-- TRANSCRIPT-END -->

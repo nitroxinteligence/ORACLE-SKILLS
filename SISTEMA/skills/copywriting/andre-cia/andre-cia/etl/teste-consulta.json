@@ -1,0 +1,62 @@
+{
+  "checked_at": "2026-10-28T00:10:37-03:00",
+  "installed_path": "~/.codex/skills/andre-cia",
+  "canonical_base": "SISTEMA/skills/copywriting/andre-cia/andre-cia",
+  "passed": true,
+  "normal_query": {
+    "query": "promessa prova oferta VSL",
+    "result_count": 6,
+    "results": [
+      {
+        "path": "SISTEMA/skills/copywriting/andre-cia/andre-cia/q-a/qa-158.md",
+        "layer": "q-a"
+      },
+      {
+        "path": "SISTEMA/skills/copywriting/andre-cia/andre-cia/tratados/fontes/yt-ro-mtcxjz5i.md",
+        "layer": "tratados"
+      },
+      {
+        "path": "SISTEMA/skills/copywriting/andre-cia/andre-cia/q-a/qa-069.md",
+        "layer": "q-a"
+      },
+      {
+        "path": "SISTEMA/skills/copywriting/andre-cia/andre-cia/q-a/qa-129.md",
+        "layer": "q-a"
+      },
+      {
+        "path": "SISTEMA/skills/copywriting/andre-cia/andre-cia/q-a/qa-071.md",
+        "layer": "q-a"
+      },
+      {
+        "path": "SISTEMA/skills/copywriting/andre-cia/andre-cia/q-a/qa-090.md",
+        "layer": "q-a"
+      }
+    ]
+  },
+  "raw_query": {
+    "query": "oferta vendas",
+    "result_count": 4,
+    "results": [
+      {
+        "path": "SISTEMA/skills/copywriting/andre-cia/andre-cia/brutos/fontes/yt-8zknxa64jfk.md",
+        "layer": "brutos"
+      },
+      {
+        "path": "SISTEMA/skills/copywriting/andre-cia/andre-cia/brutos/fontes/web-005.md",
+        "layer": "brutos"
+      },
+      {
+        "path": "SISTEMA/skills/copywriting/andre-cia/andre-cia/brutos/fontes/yt-f-iue-jci4g.md",
+        "layer": "brutos"
+      },
+      {
+        "path": "SISTEMA/skills/copywriting/andre-cia/andre-cia/brutos/fontes/yt-avtg2bbzgc4.md",
+        "layer": "brutos"
+      }
+    ]
+  },
+  "expanded_vault_search": "partial-timeout-in-earlier-test",
+  "skill_structure_validation": "passed",
+  "ui_discovery_tested": false,
+  "audio_visual_fidelity_proven": false
+}

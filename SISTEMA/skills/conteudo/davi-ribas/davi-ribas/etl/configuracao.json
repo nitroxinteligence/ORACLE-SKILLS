@@ -1,0 +1,29 @@
+{
+  "canonical_root": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas",
+  "installed_skill": "~/.agents/skills/davi-ribas",
+  "raw_mapping": {
+    "work/davi": "brutos/davi",
+    "work/research": "brutos/pesquisa",
+    "outputs/agente-davi-ribas": "brutos/entrega-original"
+  },
+  "author_knowledge": [
+    "Q&A",
+    "tratados/transcricoes",
+    "tratados/fichas",
+    "tratados/sinteses"
+  ],
+  "external_research": [
+    "pesquisa",
+    "brutos/pesquisa"
+  ],
+  "search": "SQLite FTS5 lexical retrieval with accent normalization and aliases; no model training or embeddings",
+  "exclusions": [
+    "ASR model weights",
+    "incomplete downloads",
+    "temporary files",
+    "Python bytecode"
+  ],
+  "source_qa_manifest": "etl/qa-por-fonte.json",
+  "integrity_manifest": "etl/manifesto-extracao.json",
+  "version": 1
+}

@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-7940860402bfd6dfbaf5
+name: onboarding-entrega
 description: "Reduzir time-to-value e definir ativação inicial. Use em Entrega / Onboarding."
 metadata:
   departamento: entrega
   especialista: donna-weber
   skill-id: ENT-ONB-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # onboarding
 
 ## Especialista e contexto

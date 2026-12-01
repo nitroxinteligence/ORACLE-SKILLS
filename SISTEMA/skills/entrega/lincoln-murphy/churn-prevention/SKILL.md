@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-3f9960ababb0a157bf82
+name: churn-prevention-entrega
 description: "Diagnosticar churn, cancelamento, dunning e retenção. Use em Entrega / Sucesso do cliente."
 metadata:
   departamento: entrega
   especialista: lincoln-murphy
   skill-id: ENT-CS-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # churn-prevention
 
 ## Especialista e contexto

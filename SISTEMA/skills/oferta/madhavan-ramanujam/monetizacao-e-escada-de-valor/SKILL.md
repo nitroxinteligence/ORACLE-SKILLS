@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-b285a6e67e51b5c6be6a
+name: monetizacao-e-escada-de-valor
 description: "Projetar portfólio coerente, LTV, custos de entrega e transições entre ofertas. Use em Oferta / Produto e preço."
 metadata:
   departamento: oferta
   especialista: madhavan-ramanujam
   skill-id: OFE-PRC-03
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # monetizacao-e-escada-de-valor
 
 ## Especialista e contexto

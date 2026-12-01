@@ -1,0 +1,1165 @@
+---
+id: "dr-tratados-transcricoes-yt-v6llxpnrk5m"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/v6LlxPNRK5M.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=v6LlxPNRK5M"
+source_path: "brutos/davi/youtube_native/v6LlxPNRK5M.json"
+captured_at: "2026-10-21T18:59:33-03:00"
+sha256: "68c5de51e707efd36e4995b2b5ea2c6c3188d14595471f47255380692f845bc4"
+trust_status: "unreviewed"
+source_id: "yt:v6LlxPNRK5M"
+source_date: "2024-10-31"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2875
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #31: Análise de Comunicação - Último Lançamento do Thiago Finch
+
+Fonte: [Hora Idealista #31: Análise de Comunicação - Último Lançamento do Thiago Finch](https://www.youtube.com/watch?v=v6LlxPNRK5M). Publicação: 2024-10-31. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/v6LlxPNRK5M.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/vendas-e-confianca|Vendas e confiança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/funis-de-doutrinacao|Funis de doutrinação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.28** como é que vocês estão sejam muito
+- **00:02.40** bem-vindos a mais uma live obviamente ao
+- **00:05.48** vivo e obviamente diária aqui nesse
+- **00:08.00** nosso YouTube maravilhoso de meu Deus
+- **00:10.60** como é que vocês estão beleza
+- **00:12.96** demais
+- **00:15.28** tranquilo e aí vamos de análise hoje
+- **00:18.48** então hoje é
+- **00:20.72** quarta-feira quarta-feira Jabes meu Deus
+- **00:23.72** do céu vamos de análise vamos de análise
+- **00:27.72** vamos de análise vamos de análise e hoje
+- **00:30.72** seguindo o nosso fluxo e os nossos
+- **00:34.08** pedidos de análise nós vamos analisar um
+- **00:36.24** cara que muitos questionam se eu gosto
+- **00:40.08** se eu não gosto o que que eu acho Ah e
+- **00:42.96** assim né H Eu sempre tive minhas
+- **00:45.72** críticas ao ao Thiago Fin tá sempre tive
+- **00:48.36** minhas críticas severas ao Thiago Fin só
+- **00:51.76** que essas críticas não são da
+- **00:54.20** comunicação dele ou daquilo que ele
+- **00:56.40** constrói como especialista minhas
+- **00:59.36** críticas ao F sempre foram muito mais
+- **01:02.04** voltadas à forma que ele enriqueceu e e
+- **01:04.88** as e as coisas que ele defendia de se
+- **01:08.00** vender na internet né é um caminho que
+- **01:11.04** eu não concordo nunca fez nada ilegal
+- **01:13.28** que eu saiba ouvi muito bem ouvi pessoas
+- **01:15.68** falarem muito bem dele pessoas amigas
+- **01:17.52** pessoas que eu confio pessoas são
+- **01:18.84** próximas a mim falam muito bem dele mas
+- **01:21.80** eu não tô aqui para fazer juízo de valor
+- **01:23.56** eu não tô aqui para falar se eu gosto ou
+- **01:25.52** não do Thiago Fin eu tô aqui para
+- **01:27.00** analisar a comunicação dele porque se
+- **01:29.08** tem uma coisa
+- **01:31.16** sujeit sa é vender ens [ __ ] nenuma Uma
+- **01:35.96** das coisas que eu gosto de ensinar vocês
+- **01:37.68** das Quero ensinar vocês uma dasis quo
+- **01:40.32** vocês aprendam é isso como é que eu faço
+- **01:42.08** para vender mais falando mais do por e
+- **01:45.12** do que do do como E se a gente analisar
+- **01:47.84** a útima campanha Doo foi a mecanismo
+- **01:51.20** invisível
+- **01:56.72** NS mais digit
+- **02:00.40** de uma comunicação que foca em uma
+- **02:03.96** promessa e foca em uma comunicação e
+- **02:06.40** foca num discurso mais intangível e
+- **02:09.92** menos focado no mecanismo No método no
+- **02:12.20** produto Fin foi um cara que fez centenas
+- **02:14.56** de milhões nos seus lançamentos E essas
+- **02:17.04** centenas de milhões muito pouco dessas
+- **02:19.64** centenas de milhões vieram diretamente
+- **02:22.56** de conteúdo gratuito que ele produziu
+- **02:25.16** ensinando alguma coisa pelo contrário
+- **02:27.24** eles nos ele nos convenceu de um
+- **02:29.08** movimento do movimento outlier de como
+- **02:31.68** você vai se tornar um outlier outlier é
+- **02:34.48** a identidade da Tribo do Thiago Fin ele
+- **02:37.88** implementa na comunicação dele vários
+- **02:40.12** elementos de criação de movimento e é
+- **02:42.40** exatamente isso que eu quero analisar
+- **02:44.96** com vocês aqui hoje beleza então vamos
+- **02:47.68** dar uma olhada aqui deixa eu abrir o
+- **02:50.04** Instagram do nosso querido Thiago Fin tá
+- **02:55.56** E vamos entender que que ele vem
+- **02:57.28** comunicando para conseguir construir
+- **03:00.12** essa comunidade forte para conseguir
+- **03:02.52** vender o tanto que ele vende fazer os
+- **03:04.16** lançamentos gigantes que ele faz com
+- **03:05.68** muito pouco conteúdo gratuito e muito
+- **03:08.96** mais foco no discurso muito mais foco na
+- **03:11.84** ideologia muito mais foco no estilo de
+- **03:14.72** vida vamos entender algumas coisas aqui
+- **03:17.08** então olhando pro Instagram a gente
+- **03:19.20** percebe que tem um foco absurdo no
+- **03:22.28** lifestyle obviamente cara ass vamos lá
+- **03:25.08** que que é o público desse cara o público
+- **03:27.32** desse cara é a classe C é a classe D é a
+- **03:31.56** classe talvez B dificilmente o cara que
+- **03:34.40** vai comprar do Thiago Fin é um cara que
+- **03:36.32** já é um empresário é o cara que já é um
+- **03:38.88** grande Player do digital é um cara que
+- **03:41.48** tá acostumado com Ferrari que tá
+- **03:43.16** acostumado com viagem né quem
+- **03:46.08** naturalmente viaja
+- **03:49.04** internacionalmente sempre não se
+- **03:51.12** impressiona E não enche os olhos com
+- **03:53.00** isso aqui mas quem para quem essa
+- **03:56.20** estrutura que ainda é distante para quem
+- **03:58.16** essa vida ainda é distante é muit muito
+- **04:00.04** impressionante ele modela muito James
+- **04:02.08** Bond né ele modela muito essa essa
+- **04:04.32** Persona do agente secreto do milionário
+- **04:06.72** do Christian Grey e se você perceber a
+- **04:09.60** maior parte dos conteúdos dele são
+- **04:12.88** conteúdos que não ensinam nada ou seja
+- **04:15.48** são fotos lifestyle e vídeos de
+- **04:18.24** lifestyle onde ele mostra o que é ser um
+- **04:20.84** outlier ou seja ele ele ele apresenta
+- **04:22.92** pra gente se a primeira coisa central da
+- **04:25.52** Estratégia do Thiago Fin que todos vocês
+- **04:27.60** tem que aprender essa [ __ ] porque ele é
+- **04:29.20** muito bom em fazer isso aqui que é ele
+- **04:32.00** te apresenta uma tela
+- **04:34.16** mental e uma ideologia então ele te
+- **04:36.76** apresenta uma ideologia Qual é a
+- **04:38.04** ideologia do Thiago finint a ideologia
+- **04:39.64** dele é a ideologia outlier e ele te
+- **04:42.28** apresenta essa ideologia esse movimento
+- **04:44.64** essa visão de mundo
+- **04:46.40** outlier nós somos outliers você se
+- **04:49.44** quiser ser como eu sou se quiser viver o
+- **04:51.48** que eu vivo tem que se tornar um outlier
+- **04:53.36** e ele é muito bom em transmitir pra
+- **04:56.92** gente através do feed dele uma tela
+- **04:59.80** mental de como é a vida de um
+- **05:03.04** outlier como é a vida de um
+- **05:05.72** outlier um
+- **05:07.76** outlier viaja internacionalmente Sempre
+- **05:10.76** acompanhado de uma bela mulher e aí Olha
+- **05:12.60** só olha os conteúdos dele Olha como
+- **05:14.96** muito pouco ele te ensina alguma
+- **05:17.60** coisa percebe um deserto pode chegar a
+- **05:21.40** ter 100 sextilhões de grãos de areia e
+- **05:24.24** sabe o que isso significa nada Pare de
+- **05:27.08** perder dinheiro com coisas irrelevantes
+- **05:29.80** se Coloque mais de R 10.000 no seu bolso
+- **05:32.36** ou seja caramba ele usa do plano de
+- **05:35.72** fundo da vida do
+- **05:38.44** outlier
+- **05:40.96** para fortalecer essa ideologia na sua
+- **05:43.80** cabeça se você é um milionário eu tem
+- **05:45.44** zer na conta mas mesmo assim tá
+- **05:47.84** satisfeito com isso Parabéns você é
+- **05:50.04** acomodado do mesmo jeito eu sonhei eu já
+- **05:52.68** sonhei em ter um Camaro mas eu nunca
+- **05:55.00** aceitei ter só isso se você você tá
+- **05:57.48** satisfeito com a sua primeira Conquista
+- **05:59.08** você nem nem entrou no jogo de novo
+- **06:05.08** ideologia grandes mudanças sempre
+- **06:07.60** começam de forma
+- **06:11.35** [Música]
+- **06:15.28** silenciosa graças ao que eu chamo de
+- **06:17.64** mecanismo invisível eu atingi os maiores
+- **06:20.28** patamares financeiros do mercado
+- **06:22.97** [Música]
+- **06:24.92** digital Usando o mecanismo eu subi a
+- **06:27.68** régua do mercado e fui aclamado maiores
+- **06:30.88** do
+- **06:32.03** [Música]
+- **06:37.64** mundo e arquitetei as minhas maiores
+- **06:40.68** façanhas usando apenas a força da
+- **06:43.24** internet e um
+- **06:46.68** computador mas que eu consiga manter o
+- **06:49.44** me e assim eu não t falando sobre o
+- **06:51.84** audiovisual audiovisual dele é muito bom
+- **06:53.60** o Dudu que é o diretor de branding dele
+- **06:55.48** é um cara genial O Dudu é genial
+- **06:59.76** Eles são muito bons de audiovisual e o
+- **07:02.20** audiovisual do fint é um grande
+- **07:03.84** diferencial mas não é o grande
+- **07:06.36** diferencial o grande diferencial é que
+- **07:08.92** ele gasta e gastou durante toda a vida
+- **07:11.60** dele muito mais tempo te convencendo de
+- **07:14.84** um ideal que é a vida do outlier do que
+- **07:17.68** te convencendo de um mecanismo único que
+- **07:20.44** é o marketing digital afinal se eu olho
+- **07:23.76** pro ideal da vida de um outlier e eu me
+- **07:25.92** conecto com isso eu falo cara eu queria
+- **07:27.88** ser esse cara mano eu queria ser esse
+- **07:30.52** cara [ __ ] naturalmente eu conecto com a
+- **07:33.08** ideia do marketing digital e o marketing
+- **07:35.24** digital vira só o
+- **07:37.16** como por por ser um outlier o que ficar
+- **07:40.84** rico como marketing digital então
+- **07:43.12** naquela lógica de por o que como a borda
+- **07:47.32** a borda das camadas que é o porquê é o
+- **07:52.00** que
+- **07:53.56** atrai o meio das camadas que a promessa
+- **07:58.88** é o que
+- **08:00.64** convence e o centro que é o produto
+- **08:03.48** monetiza só que ele gasta a maior menor
+- **08:06.24** parte do tempo aqui falando de produto e
+- **08:09.28** é por isso que ele vende tanto é porque
+- **08:11.24** a maior parte da energia que ele colocou
+- **08:13.12** durante a vida dele inteira e lógico
+- **08:14.64** Isso é uma construção de anos anos são
+- **08:17.48** anos convencendo as pessoas da ideia do
+- **08:19.60** que é ser um outlier são anos
+- **08:22.00** convencendo as pessoas da ideia do que é
+- **08:24.88** sair da Média ser mais ambicioso que
+- **08:27.64** todo mundo ser mais livre que todo mundo
+- **08:31.12** ser mais obstinado que todo mundo ó o
+- **08:33.28** que a vida de CLT não te proporciona que
+- **08:35.36** ele tá batendo claramente no inimigo o
+- **08:37.64** inimigo é a vida CLT ele bate claramente
+- **08:40.64** no inimigo ameaçador que é a vida
+- **08:43.16** CLT tão
+- **08:46.44** percebendo Então isso é a primeira coisa
+- **08:48.92** vamos vamos aqui pro iPad para vocês
+- **08:52.68** conseguirem
+- **08:54.56** observar com um pouco mais de
+- **08:57.04** clareza o que eu tô falando para você
+- **09:00.04** Beleza então vamos lá olha
+- **09:03.80** só existem três
+- **09:06.80** grandes
+- **09:08.36** fases Ok três grandes fases e três
+- **09:12.72** grandes Ué não foi tem que ser com outro
+- **09:14.68** cabo não foi
+- **09:15.68** sim três grandes fases e três
+- **09:19.68** grandes camadas da comunicação no
+- **09:23.32** digital a gente tem a camada do centro
+- **09:26.08** que é a camada do produto
+- **09:32.04** a gente tem a camada do meio que é a
+- **09:35.36** camada da
+- **09:38.16** promessa e a gente tem a borda que é a
+- **09:42.24** camada do
+- **09:43.88** movimento isso aqui remonta aquele
+- **09:47.28** Golden Circle do Simon CIC né Ou seja a
+- **09:50.40** gente tem aqui né
+- **09:54.44** como a gente tem aqui o
+- **09:57.76** qu e a tem aqui
+- **10:01.68** porquê Qual é o porquê do Thiago finint
+- **10:04.84** o porqu do Thiago finint é a
+- **10:08.56** filosofia
+- **10:10.96** outlier Ou seja a filosofia outlier é o
+- **10:14.76** porqu por trás disso é a atmosfera
+- **10:17.96** simbólica que é criada em volta da
+- **10:20.32** comunicação dele que torna sexi a
+- **10:22.92** promessa Qual é a promessa o qu ficar
+- **10:27.24** rico ficar rico sendo
+- **10:32.72** livre então primeiro ele te convence de
+- **10:36.36** da vida outlier depois ele te promete e
+- **10:40.28** te convence de que você pode ficar rico
+- **10:42.80** sendo livre para depois te apresentar o
+- **10:47.08** marketing
+- **10:52.28** digital e por que que o Thiago Fin fez
+- **10:54.60** 100 milhões naquele lançamento porque
+- **10:56.32** ele gastou 2 anos da vida dele
+- **10:59.64** te convencendo disso e disso aí foi só
+- **11:03.08** ele fazer uma oferta e tá o que eu fiz
+- **11:05.44** foi PLR compra aí PLR
+- **11:09.16** então percebe então o motivo Central que
+- **11:13.76** vai gerar a atração das pessoas é o
+- **11:17.76** movimento é a parte de fora para depois
+- **11:21.84** ele conscientizar as
+- **11:26.64** pessoas e depois aquecê-las por uma
+- **11:31.28** oferta E aí ele faz a oferta mas a maior
+- **11:35.48** parte do tempo ele gasta
+- **11:38.84** aqui então se a gente olha lá pro
+- **11:41.60** Instagram do Thiago Fin a gente percebe
+- **11:43.12** isso claramente Vocês conseguem perceber
+- **11:44.56** claramente o que eu tô
+- **11:46.76** falando que um dos fatores que fazem ele
+- **11:49.56** vender tanto é o fato de que ele não
+- **11:52.48** gasta tempo demais tentando convencer as
+- **11:55.80** pessoas de um método tentando convencer
+- **11:58.88** as pessoas pessoas de vender PLR
+- **12:00.88** tentando convencer as pessoas de vender
+- **12:02.72** info produto de construir funil de
+- **12:07.48** vendas não a maior parte do tempo dele
+- **12:10.56** não gasta com isso ele gasta a maior
+- **12:11.88** parte do tempo convencendo as pessoas da
+- **12:13.44** filosofia
+- **12:16.16** outlier da vida de um outlier como é um
+- **12:18.88** outlier como um outlier vive é o que ele
+- **12:22.08** mostra no não verbal e no verbal ele
+- **12:24.64** mostra como um outlier pensa
+- **12:27.28** ó então é como um outlier
+- **12:30.84** vive e como um outlier pensar e aí ele
+- **12:35.44** tá implantando o quê crenças na sua
+- **12:37.76** cabeça então ele tá te fazendo
+- **12:39.40** literalmente pensar como um
+- **12:42.80** outlier se você achar que pode percebe
+- **12:45.72** Ele tá te fazendo literalmente pensar
+- **12:47.16** como um outlier você começa a pensar
+- **12:49.52** dessa forma algumas pessoas desistem de
+- **12:51.96** ser empregadas mas não fazem nada
+- **12:53.60** diferente de quem trabalha de 8 a G8 se
+- **12:55.92** seu objetivo é conseguir a menor
+- **12:57.28** quantidade de trabalho proporcion a
+- **12:58.64** maior quantidade de tempo caso contrário
+- **13:01.04** você tá apenas colecionando papel é a
+- **13:03.44** mentalidade do outlier não é só sobre
+- **13:06.24** ficar rico é sobre ficar rico sendo
+- **13:08.96** livre fazendo seu negócio trabalhar para
+- **13:11.92** você com a menor quantidade de trabalho
+- **13:15.40** e a maior quantidade de
+- **13:18.88** tempo e se a gente for olhar pra
+- **13:21.36** promessa da aula um
+- **13:23.16** dele a promessa da aula 1 do mecanismo
+- **13:26.04** invisível Olha o nome
+- **13:29.92** Olha o
+- **13:31.68** nome teve uma outra que ele fez que era
+- **13:35.76** como ganhar como um médico e trabalhar
+- **13:38.64** como um
+- **13:40.00** estagiário então a maior parte do tempo
+- **13:42.76** é gasta convencendo as pessoas de uma
+- **13:44.48** ideia e não de um produto ó vamos dar
+- **13:47.16** uma olhada nesse vídeo
+- **13:51.74** [Música]
+- **14:00.24** Ok eu sei que você deve estar se coando
+- **14:01.96** para saber o que é exatamente esse tal
+- **14:03.28** de mecanismo invisível é por isso que
+- **14:05.20** durante os próximos minutos eu vou te
+- **14:06.88** dar três três pistas só para ver quem
+- **14:09.24** vai acertar e no final dessa aula eu
+- **14:10.56** finalmente irei revelar como você vai
+- **14:12.52** usar deste mesmo mecanismo para faturar
+- **14:14.20** ainda essa semana pela primeira vez os
+- **14:16.04** meus 11 anos de marketing digital eu vou
+- **14:17.36** falar sobre isso esse mecanismo colocou
+- **14:18.60** mais de R 280 milhões reais no meu bolso
+- **14:20.24** e esta Live terá aproximadamente uma
+- **14:22.32** grande promess cada segundo que passa
+- **14:23.64** partir de agora então percebe o cpl né
+- **14:25.28** ele faz uma grande promessa mas ele não
+- **14:27.48** vai dar aula sobre o mecanismo ele vai
+- **14:29.16** te vender o mecanismo então ele faz a
+- **14:31.92** ele promete o quê através do como ele
+- **14:34.44** promete só que ele não vai te entregar
+- **14:36.64** isso na aula ele não vai te entregar
+- **14:39.04** isso na aula ele não vai começar Então
+- **14:40.52** vamos lá primeiro passo do mecanismo ele
+- **14:42.40** não vai fazer isso olha o que ele vai
+- **14:44.36** fazer ele te promete o quê ganhar
+- **14:46.36** dinheiro da internet através do
+- **14:47.80** mecanismo invisível que é o tal do
+- **14:49.72** método só que ele não vai te contar como
+- **14:53.44** Vale aproximadamente r$ 16.000 por isso
+- **14:56.28** grude o olho na tela agora sabe o que é
+- **14:58.72** engraçado mesmo assim eu tenho certeza
+- **14:59.96** que muitos não vão chegar nem ao final
+- **15:00.80** do evento eu quero você preste atenção
+- **15:01.84** no número de quantas pessoas nós temos
+- **15:02.84** aqui na aula hoje aqui e agora amanhã o
+- **15:04.96** número dessas pessoas Será menor e
+- **15:06.28** depois de amanhã menor ainda a coisa
+- **15:08.32** mais triste do mundo é ver pouco
+- **15:09.84** comprometimento ó crença ele não começa
+- **15:13.80** Donaldo ele começa batendo em crença vai
+- **15:16.16** ter cada vez menos gente mas você pode
+- **15:18.28** fazer parte dessa minoria
+- **15:20.12** comprometimento que as pessoas tem com
+- **15:21.16** seus sonhos por isso eu eu quero firmar
+- **15:22.60** um acordo com você aqui hoje agora eu
+- **15:24.32** quero que você Se comprometa a aparecer
+- **15:25.64** nas três aulas assista cada segundo faça
+- **15:27.64** anotações e resista ao impulso de trocar
+- **15:30.16** de Abas de mexer no celular o que
+- **15:31.72** acontece se você sair para mim nada Você
+- **15:33.64** vai continuar com a vida que tem e eu
+- **15:34.72** vou continuar com a conta bancária
+- **15:35.64** aparecendo o número do CF nós estamos
+- **15:37.24** falando apen eletrifica inveja na e com
+- **15:41.44** crença de comprometimento de um conteúdo
+- **15:44.48** que pode sim transformar sua vida essa
+- **15:46.56** Pode parecer uma live muito bonita que
+- **15:47.72** inclusive muitas pessoas tentaram copiar
+- **15:48.88** assim como Copi uma regua que eu souo
+- **15:49.80** nos últimos trê anos mas por trás dessa
+- **15:50.92** tela existe algo que ninguém consegue
+- **15:52.16** copiar Então seja parte dos que
+- **15:53.64** valorizam isso seja parte dos que
+- **15:54.80** estarão aqui não apenas hoje dentro para
+- **15:56.32** você além desse conhecimento eu vou te
+- **15:58.44** dar uma arma secreta aqui poucas ol ele
+- **16:00.44** passa 17 minutos quer dizer começou aqui
+- **16:02.92** né então começou no 10 ele passa seis ou
+- **16:06.08** 7 minutos
+- **16:08.12** prometendo percebe ele não ensinou nada
+- **16:11.68** passa 7 minutos prometendo o
+- **16:14.56** quê pessoas no mercado possuem mas eu já
+- **16:17.40** te adianto a maior democratização de
+- **16:19.32** conhecimento que o marketing digital já
+- **16:20.64** viu tá prestes a acontecer mas mas
+- **16:22.20** pinche onde que tá a pegadinha Será que
+- **16:24.48** tem uma tem tem mesmo tá pensando o que
+- **16:26.24** eu não sou mre Teresa nem o Robin Hood a
+- **16:27.56** minha consciência não tá pesadinha por
+- **16:28.60** ganhar muito dinheiro para vir aqui com
+- **16:29.48** o famoso blá BL BL anticapitalist coloc
+- **16:31.96** nosos por favor dizer comprar os Car me
+- **16:33.88** sonhos aposentar os me não saiba ó aí no
+- **16:37.48** minuto 19 depois que ele passou 10
+- **16:41.04** minutos fortalecendo
+- **16:43.08** comprometimento enfiando crença na sua
+- **16:45.48** cabeça de que isso vai dar muito
+- **16:47.04** resultado te convencendo de uma promessa
+- **16:49.52** sem te ensinar nada aula de hora Qual
+- **16:53.40** que é a primeira coisa que ele faz
+- **16:55.32** jornada do Herói jornada do líder
+- **17:00.80** um audiovisual muito
+- **17:06.32** bonito eu não vi de família rica nem sou
+- **17:08.84** herdeiro muito pelo contrário minha
+- **17:10.28** pequena cidade onde eu nasci chamada
+- **17:11.48** João as coisas que eu mais queria os
+- **17:13.44** meus pais não podiam me dar na escola
+- **17:14.88** minhas notas eram se s mas de uma coisa
+- **17:16.76** eu sabia não queria ser como os meus
+- **17:17.72** colegas de classe quer seguir o caminho
+- **17:19.00** para qual for programados desde crian
+- **17:20.44** faz faculdade de qu ou 6 anos entr no
+- **17:21.84** sistema das 8 à 5 queal Liber sair dmir
+- **17:24.88** de casa tocando nas frustrações da
+- **17:27.84** Comunidade como eu falei ele vai vender
+- **17:29.84** para quem pro cara que é o funcionário
+- **17:31.36** pro cara que tá frustrado com a vida
+- **17:33.52** financeira pro cara que quer essa vida
+- **17:35.12** de liberdade Ferrari o cara que se
+- **17:36.60** impressiona com isso o cara que se
+- **17:38.20** impressiona com isso não é
+- **17:39.84** rico você não vê quem vende para rico
+- **17:42.32** postando Ferrari porque cara o cara que
+- **17:43.84** tem dinheiro ele não se impressiona
+- **17:45.68** tanto com isso
+- **17:46.96** percebe mas aqui ele claramente tá
+- **17:50.60** batendo nas frustrações da tribo e
+- **17:52.60** tentando gerar gerar indignação nessa
+- **17:54.96** comunidade colocando a jornada do líder
+- **17:57.36** dele com uma prova
+- **18:00.24** de que eu passei por essa jornada Eu
+- **18:02.52** Venci essas frustrações
+- **18:04.48** antes do dia 20 eu queria liberdade e
+- **18:07.36** liberdade com l maiúsculo do taman do
+- **18:08.96** meus sonhos eu queria Liberdade ele não
+- **18:11.72** falou eu queria trabalhar com marketing
+- **18:13.52** digital [ __ ] o marketing digital eu
+- **18:16.56** queria
+- **18:18.60** Liberdade como era sair um dia recebi um
+- **18:21.88** e-mail eil americano aar fui levado para
+- **18:24.04** uma página onde ele queria vender um
+- **18:25.16** produto de informação eu não entendia
+- **18:26.44** nem 10% daquilo que ele dizia mas eu
+- **18:27.92** sabia intenção eu fiz uma conta rápida e
+- **18:29.88** descobri que se ele vendesse pelo menos
+- **18:31.04** cinco produtos por dia no final do mês
+- **18:32.52** ganharia mais do que os meus coleguinhas
+- **18:33.76** depois de formados a minha indignação
+- **18:35.08** era tamanha eu não me conformava como
+- **18:36.28** nenhum deles enxergava a mesma
+- **18:37.20** oportunidade eu fui provar para todos
+- **18:38.48** eles que eu tinha razão e que era mesmo
+- **18:40.08** real dentro do meu quarto sei meus pais
+- **18:41.64** e meus amigos entenderam O que estava
+- **18:42.64** fazendo eu comecei a estudar dia e noite
+- **18:44.00** tudo que os gringos fazam até chegar ao
+- **18:45.36** ponto de me tornar praticamente
+- **18:47.16** fluente eu peguei prestado do cartão de
+- **18:49.12** crédito de amigo e comecei a fazer as
+- **18:50.20** minhas primeiras vendas eu tive um
+- **18:51.52** ensaio e entendi que pessoas do Brasil
+- **18:53.24** poderiam ser impactadas de forma
+- **18:54.24** diferente das pessoas de outros países e
+- **18:55.80** depois de 205 finais de semana meus
+- **18:57.68** resultados Se mostraram cada vez mais
+- **18:58.88** estratosféricos e alcancei o tão sonhado
+- **19:00.52** Primeiro Milhão de Reais na conta aos 21
+- **19:02.24** anos eu comecei a chamar atenção de
+- **19:03.40** empresários que ouviam minhas ideias me
+- **19:04.76** pediam conselhos e Cram seus próprios
+- **19:06.08** negócios na velocidade de foguete
+- **19:07.08** aplicando tudo o que aprendiam comigo e
+- **19:08.60** aí meu caro meu celular nunca mais parou
+- **19:10.40** de tocar a sinfonia mais bela que meus
+- **19:11.64** ouvidos já ouviram a das notificações de
+- **19:13.44** vendas de novo e aí outlier você quer
+- **19:17.44** liberdade ó ele reforça a tribo não
+- **19:20.20** ensina nada aprendam cara aprendam
+- **19:22.80** aprendam é bom r80 milhões deais depois
+- **19:25.60** eu realizei todos os meus sonhos
+- **19:31.20** aposentei os meus
+- **19:32.84** pais e agora aqui vem sua frente revelar
+- **19:35.92** o mecanismo invisível Mou a
+- **19:38.44** minha milhões
+- **19:41.80** fado
+- **19:43.44** 87 pessoas minha pró famía e amigos não
+- **19:46.92** entendiam o que eu estava fazendo Óbvio
+- **19:49.32** eu estou injetando dopamina no seu
+- **19:50.68** cérebro sem parar enquanto você me vê
+- **19:52.72** ouve a minha voz
+- **19:54.12** eel os brigadeiros que você comeu na sua
+- **19:57.64** s isso aqui é caro só consciência de
+- **20:00.68** solução deixa ver se ess Brigade tá
+- **20:01.88** provado só consciência sem técnica olha
+- **20:05.24** vamos falando mais de chocolates estamos
+- **20:07.00** falando de marketing se você conseguir
+- **20:09.00** injetar essa mesma sensação em algum
+- **20:10.76** produto ou serviço é impossível não
+- **20:11.92** fazer vendas A Grande Virada de chave
+- **20:13.08** que eu quero trazer para você aqui é que
+- **20:14.68** você deve continuar injetando dopamina
+- **20:15.84** no cérebro das pessoas a todo momento
+- **20:17.60** para que elas continuem comprando e
+- **20:18.80** comprando de novo de novo e de novo eu
+- **20:21.12** chamo isso de engenharia de desejo e não
+- **20:22.96** isso não significa que você precisa
+- **20:24.04** aprender engenharia Um Bom exemplo disso
+- **20:25.72** é o Shopping da sua cidade na maioria
+- **20:27.32** das vezes você vai o shopping com um bom
+- **20:29.60** estamos falando de marketing dopamina e
+- **20:31.72** um bom exemplo disso é o Shopping da sua
+- **20:36.08** cidade percebe é um shot Shopping da sua
+- **20:39.40** ele volta pro pra realidade concreta do
+- **20:42.36** lid percebe as mulheres Talvez
+- **20:45.20** desfilaram um pouco de ir ao cinema ele
+- **20:47.08** faz uma grande promessa um grande setup
+- **20:50.00** sua vida vai mudar
+- **20:52.88** completamente justifica com a filosofia
+- **20:55.64** outlier aplicada à jornada do líder dele
+- **20:59.20** e agora explica a promessa o que ele tá
+- **21:03.00** fazendo não é ensinar como fazer
+- **21:04.76** dinheiro ele tá justificando a promessa
+- **21:07.56** de como o cara vai ganhar dinheiro para
+- **21:09.48** tornar tangível dando exemplos da vida
+- **21:13.00** cotidiana e concreta do sujeito gerando
+- **21:15.52** a famosa identificação a famosa
+- **21:18.28** representatividade mas no final você
+- **21:20.72** acaba sempre saindo com as mãos cheias
+- **21:22.36** de sacolas Olha eu acho que sou
+- **21:24.92** diferente da maioria porque sinceramente
+- **21:26.72** não aguento ficar ouvindo tanto tantos
+- **21:28.60** minutos de Promessa é que você é fundo
+- **21:30.36** de funil Luciana você não é topo de
+- **21:32.12** funil você tem que entender que a pessoa
+- **21:34.12** que o thgo tá vendendo aqui não é uma
+- **21:36.60** pessoa altamente intelectualizada não é
+- **21:38.60** uma pessoa com resultado financeiro não
+- **21:40.40** é uma pessoa com com satisfação
+- **21:43.72** profissional não é é um CLT que vai no
+- **21:46.36** shopping da cidade e não sabe como é que
+- **21:47.96** ele compra as coisas então só do Thiago
+- **21:50.24** tá explicando essa pequena curva de
+- **21:52.72** consciência de como as pessoas compram
+- **21:54.96** as coisas pro cara já é genial tá isso
+- **21:58.28** porque Em algum momento você acaba
+- **21:59.32** fazendo compras mesmo que não se
+- **22:01.20** comparem com público dos outros importa
+- **22:03.80** você não é o público falei antes depois
+- **22:05.44** que abrir a porta a boiada sai correndo
+- **22:07.84** as luzes no seu cérebro acendem e nesse
+- **22:09.64** ponto você já não está mais agindo
+- **22:11.32** racionalmente não 65.000 pessoas fala no
+- **22:13.76** digital é absurdo conteúdo para mim
+- **22:15.72** agora se vira Eu Me virei quando eu
+- **22:17.20** comecei provavelmente tirei menos notas
+- **22:18.44** na escola do que você Então tira senta a
+- **22:19.72** bunda nessa cadeira e vai aprender [ __ ]
+- **22:21.12** ó de novo crença crença crença crença
+- **22:23.36** crença crença crença crença promessa
+- **22:25.24** crença promessa crença promessa crença e
+- **22:27.32** vai ficar assim o lança orçamento
+- **22:29.24** inteiro a segunda pista do mecanismo
+- **22:31.44** invisível é não deixar que todo esse
+- **22:33.08** estímulo que foi dado para as pessoas
+- **22:34.24** todos os brigadeiros se tornem algo
+- **22:35.40** comum que você faz quando tenta entrar
+- **22:36.52** na internet se é que você já tentou
+- **22:37.72** entrar eu sei exatamente que digo isso
+- **22:39.00** com 99% certeza você faz o todo mundo
+- **22:40.32** faz e é por isa todo mundo não tem até o
+- **22:42.36** final dessa ó ó primeira segunda pista
+- **22:44.72** do mecanismo invisível você faz o que
+- **22:46.44** todo mundo faz é por isso que você não
+- **22:47.76** tem resultado crença ser de três aulas
+- **22:50.68** você vai aprender a se diferenciar no
+- **22:51.72** nível finche senão o cérebro se acostuma
+- **22:54.08** com estímulo ele deixa de ser novo se
+- **22:56.04** você comer comida japonesa todos os dias
+- **22:57.36** você vai enjoar não é mesmo você precisa
+- **22:58.48** de variedade você precisa de comer
+- **22:59.76** japonesa brasileira americana russa
+- **23:01.92** essas injeções de dopamina fazem com que
+- **23:03.84** a pessoa nunca se sinta satisfeita
+- **23:04.96** porque ele está recebendo sempre novos
+- **23:06.04** estímulos um atrás do outro sem parar
+- **23:07.92** agora nós vamos falar da terceira pista
+- **23:09.72** continua comigo seu cérebro vai começar
+- **23:10.80** a juntar esses quebra-cabeças a terceira
+- **23:12.00** pista do mecanismo invisível é que ele
+- **23:13.20** pode ser colocado em prática por
+- **23:14.84** qualquer pessoa mesmo que ela não tem as
+- **23:17.40** três pistas são três crenças que quebram
+- **23:20.00** paradigmas vamos de novo vamos de novo ó
+- **23:21.84** senh brigadeiro Agora me diga você quer
+- **23:24.64** experimentar sensação em algum produto
+- **23:26.76** ou serviço é impossível não fazer vendas
+- **23:28.00** na M as vezes vai shopping com intenção
+- **23:29.60** ofensiva de passear perfeitas e antes
+- **23:31.72** que você me pergunte Sim Isso aqui é
+- **23:34.72** caro página para a próxima página para
+- **23:37.56** entra continue acompanhando OK agora
+- **23:40.28** chegou todo esse estímulo que foi dado
+- **23:42.32** paraas pessoas mas eu tive os resultados
+- **23:43.88** que eu tenho tá achando fácil e
+- **23:46.96** rápido pessoas Então você percebe as
+- **23:49.16** pistas que ele dá é o que primeira pista
+- **23:51.72** ele deve ter falado Ah tem que chamar
+- **23:53.52** atenção segunda
+- **23:55.44** pista não faça o que todo mundo faz
+- **23:58.44** terceira pista isso pode ser aplicado
+- **24:00.36** por qualquer pessoa são quebras de
+- **24:02.60** paradigma que instalam crenças por quê
+- **24:04.72** Porque a função de um cpl não é a
+- **24:09.32** informação e sim a doutrinação eu
+- **24:12.48** preciso fortalecer na cabeça das pessoas
+- **24:15.20** e trazer vários argumentos que
+- **24:17.24** justificam um único conceito que é o
+- **24:20.12** conceito que dá vazão ao meu
+- **24:22.08** movimento é o conceito que traz pra
+- **24:24.52** pessoa a necessidade de seguir sendo
+- **24:26.20** liderado por mim e de comprar o meu
+- **24:27.68** produto pessoas que hoje constróem esses
+- **24:29.56** mecanismos e fazem muita grana depois de
+- **24:31.68** criar essa máquina eu fiz tanto dinheiro
+- **24:33.04** que hoje eu moro numa manção de 68
+- **24:34.12** Milhões de Dólares em frente à
+- **24:35.12** celebridades como oan musk ele me viho
+- **24:37.52** se S na vand para tomar café de manhã eu
+- **24:38.68** estou literalmente olhando para casa
+- **24:39.72** doan musk eu tenho na G das marcas de
+- **24:41.04** carros mais famosos de caras do mundo eu
+- **24:41.96** viajo para onde eu quiser e blá blá blá
+- **24:43.56** mas eu fiz questão de trazera pra Live
+- **24:45.24** para me lembrar que o mecanismo seja de
+- **24:46.88** fato revelado de uma vez por todas você
+- **24:48.48** poderá cobrar para ser engenheiro de
+- **24:50.24** desejos de empresas já estabelecidas no
+- **24:52.28** mercado ó ó ó ó ó ó ó ó ó 44 minutos ele
+- **24:57.08** não revelou o mecanismo
+- **24:59.68** aprendam e também para fazer Pequenas
+- **25:02.04** Empresas faturarem muito mais no
+- **25:03.36** conforto da sua casa tanto na internet
+- **25:05.20** quanto fora dela no caso dessas empresas
+- **25:06.72** adivinha existem mais de 21 milhões de
+- **25:08.56** empresas precisando de um profissional
+- **25:09.80** como esse não apenas no Brasil nesse
+- **25:11.28** exato momento sendo
+- **25:13.00** inaugurada Live e eu já tinha visto todo
+- **25:15.20** esse que você terá ideia até o final
+- **25:16.60** dessas três lives receber e a partir de
+- **25:18.64** amanhã o mecanismo invisível para você
+- **25:20.96** vai deixar de ser tão invisível assim
+- **25:23.92** por mais de você entende Que
+- **25:26.84** ótimo no dia de de amanhã vocês
+- **25:28.88** entenderão na prática o que esse Mega
+- **25:30.40** símbolo funciona com todos esses
+- **25:31.72** rabiscos aqui atrás pela primeira vez no
+- **25:33.12** mercado de mar brasileiro ele vai
+- **25:34.24** revelar o que é um funil de vendas ponto
+- **25:37.04** tá ele vai revelar o que é um funil de
+- **25:41.00** vendas ponto ele vai revelar o que é um
+- **25:43.52** funil de
+- **25:50.00** vendas
+- **25:53.08** percebe então ele fez uma hora de Live
+- **25:57.20** uma hora vem pra tela ah Ó Vanessa eu
+- **25:59.92** sinto vontade de comprar seus produtos
+- **26:02.08** mas acho que também faço parte da
+- **26:03.60** minoria exato a Luciana por exemplo é
+- **26:05.96** minha aluna Ô Vanessa se você me Assiste
+- **26:08.52** é porque você é minoria cara os
+- **26:10.52** idealistas são líderes de movimento eles
+- **26:12.76** são 1% você não vai comprar o produto do
+- **26:14.96** Thiago fint você vai aprender a fazer o
+- **26:16.20** que o Fin faz para vender o teu produto
+- **26:18.64** é por isso que o Fin estava com 87.000
+- **26:21.00** pessoas na Live e eu tô com 64 é que eu
+- **26:24.88** vendo pro fint e eu vendo pros próximos
+- **26:27.64** fint e você não precisa ter o carro do
+- **26:29.92** que ele tem as mansões que ele tem a
+- **26:31.56** ostentação que ele tem ele usa esses
+- **26:33.52** carros essas mansões e essa ostentação
+- **26:35.36** porque é o tipo de pessoa que ele vende
+- **26:37.36** é o tipo de coisa que ele tá vendendo é
+- **26:38.72** o estilo dele é o estilo que eu não
+- **26:40.56** gosto mas o tipo de pessoa que eu ajudo
+- **26:43.56** é quem quer ser o Thiago Fin não em
+- **26:45.80** termos de ter o carro dele mas em saber
+- **26:48.56** construir a comunicação dele e a
+- **26:51.64** comunicação para cativar audiência é
+- **26:53.72** isso que eu te ensino aqui eu vendo pra
+- **26:55.36** minoria os líderes de movimento são 1%
+- **26:57.80** do mercado
+- **27:02.48** percebe eles são 1% do mercado você é
+- **27:06.48** menor parcela do mercado só que vocês
+- **27:09.76** são a menor parcela do mercado que mais
+- **27:11.64** vai fazer
+- **27:12.80** dinheiro beleza então vamos entender uma
+- **27:15.24** coisa aqui vamos entender uma coisa
+- **27:17.68** aqui nós temos as três camadas que eu já
+- **27:21.44** mostrei para vocês e vocês percebem que
+- **27:24.60** durante todo o processo
+- **27:28.76** de um
+- **27:29.72** cpl que que ele faz ele gasta 60% do
+- **27:35.16** tempo convencendo as pessoas do
+- **27:41.52** porquê 30% do
+- **27:45.48** tempo convencendo as pessoas do
+- **27:50.48** o e só lá no final dos três
+- **27:56.56** cpls ele vai vai gastar 10% do tempo
+- **28:02.08** convencendo as pessoas do como e vai
+- **28:05.32** dizer que ele vai ensinar esse como
+- **28:07.44** dentro do
+- **28:08.80** produto e é aqui que ele vai
+- **28:12.64** vender
+- **28:15.40** beleza Qual é a função de um cpl um cpl
+- **28:18.76** é isso cpl 1 fala do por qu
+- **28:24.32** cpl2 fala do o que cpl TR fala do
+- **28:40.08** como
+- **28:43.36** percebe então o que que é um lançamento
+- **28:45.84** um lançamento é um caminho de
+- **28:47.36** consciência dessas três
+- **28:49.68** coisas eu te convenço do Por que é o
+- **28:53.08** motivo então a primeira Live não é
+- **28:55.68** conteúdo é o motivo
+- **28:58.64** a segunda Live não é conteúdo é o
+- **29:02.24** objetivo e a terceira Live é o
+- **29:06.16** método e eu dou uma pincelada de leve no
+- **29:09.88** método e vendo ele para
+- **29:14.32** você tá essa é a lógica de um lançamento
+- **29:18.76** com Live 1 Live 2 e Live 3 a lógica de
+- **29:22.68** um lançamento com Live 1 Live 2 Live 3
+- **29:24.88** não é três dias de conteúdo prático
+- **29:29.72** quanto mais e quanto mais pro topo do
+- **29:31.60** Funil você vai mais isso aqui é
+- **29:35.48** realidade porque 60% do seu tempo tem
+- **29:38.68** que ser convencendo as pessoas do motivo
+- **29:41.64** reason tem uma técnica método na C chama
+- **29:45.68** reason que é o motivo por trás Então
+- **29:49.04** existe uma promessa correto essa
+- **29:51.68** promessa ela é essa camada aqui só que
+- **29:54.56** qualquer pessoa no mercado pode prometer
+- **29:56.84** o que que deixa promessa interessante o
+- **29:59.08** que deixa a promessa interessante é o
+- **30:00.72** movimento por qu porque o movimento ele
+- **30:03.00** é o
+- **30:05.00** reason
+- **30:07.52** why da Promessa ou seja ele é o motivo
+- **30:11.84** por
+- **30:14.32** trás lembra o que eu tô falando para
+- **30:16.84** vocês aqui não é pro topo do Funil minha
+- **30:19.12** aula não é pro topo do Funil ué Davi Mas
+- **30:21.48** você fala para todo mundo faz vocês
+- **30:23.08** fazerem isso com o público de vocês ok
+- **30:25.96** meu público são vocês são os líderes são
+- **30:30.16** os idealistas que tem que aprender a
+- **30:31.80** usar esse mecanismo aqui tem que
+- **30:33.24** aprender a usar essa ferramenta então só
+- **30:34.92** olha para isso entende que quanto mais
+- **30:37.48** na
+- **30:39.24** borda maior o número de
+- **30:44.04** pessoas Então como ele sabe que ele tem
+- **30:47.20** lá
+- **30:48.56** 87.000 pessoas ao vivo se ele tentar dar
+- **30:52.24** uma aula de funil de vendas para 87.000
+- **30:55.72** pessoas ele vai ter 7.000 pessoas 3.000
+- **30:59.40** pessoas e ele não vai conseguir fazer a
+- **31:01.68** quantidade de dinheiro que ele faria
+- **31:03.44** então o que que ele faz ele
+- **31:06.44** explica no C1 o reason why e ele gasta a
+- **31:12.20** maior parte do tempo trazendo o motivo
+- **31:15.44** por trás da
+- **31:17.44** promessa e o movimento Ele sempre vai
+- **31:20.56** trabalhar no motivo por trás da promessa
+- **31:23.56** na atmosfera ideológica por trás da
+- **31:26.28** Promessa para que seguida no dia
+- **31:30.36** 2 onde ele vai ter aqui a princípio
+- **31:34.36** 70.000
+- **31:38.76** pessoas aí sim aí sim o que que ele vai
+- **31:42.80** fazer aí ele vai explicar a promessa e
+- **31:47.16** vai tangibilizar essa promessa vai te
+- **31:50.00** conscientizar o que então você tem que
+- **31:52.44** fazer para ganhar dinheiro na internet e
+- **31:54.44** aí no terceiro dia quando ele tem tem lá
+- **31:59.28** 5.000 pessoas 30.000
+- **32:03.64** pessoas
+- **32:05.48** ele revela o
+- **32:07.92** como E aí nesse dia que elela o Como é o
+- **32:11.16** dia quee abre carrinho a lógica de TR
+- **32:14.12** cpl é sempre essa tá só isso aqui já
+- **32:16.04** valeu o curso inteiro
+- **32:17.56** Doo junto não mentira é brincadeir mas
+- **32:20.52** assim cara Essa é a lógica que todo
+- **32:22.24** mundo usa Então sempre que você for
+- **32:23.64** chamado para um evento 100% online 100%
+- **32:26.48** gratuito é isso aqui tá é isso aqui
+- **32:29.48** primeiro dia motivo por trás segundo dia
+- **32:32.88** vende o céu terceiro dia revela o
+- **32:36.52** caminho pro céu e se oferece para
+- **32:38.28** trilhar junto com as
+- **32:40.12** pessoas isso poderia ser feito em uma
+- **32:42.28** única Live também Ah tem que ser três
+- **32:44.48** lives não se fosse uma única Live Seria
+- **32:46.44** a mesma coisa no primeiro bloco da Live
+- **32:49.24** eu explico o motivo por trás no segundo
+- **32:52.04** bloco Eu apresento PR as pessoas um céu
+- **32:55.12** no terceiro bloco eu mostro o caminho
+- **32:57.20** pro céu e me ofereço para trilhar junto
+- **32:59.40** com você esse é o processo de venda
+- **33:01.64** normal no ato final você Não seguiu essa
+- **33:04.44** estrutura porque o seu público é
+- **33:05.80** extremamente qualificado Inclusive eu
+- **33:07.56** para mim foi melhor o lançamento que eu
+- **33:09.00** já participei exatamente Igão Mas é
+- **33:11.48** porque eu sou exceção Ok eu sou exceção
+- **33:15.84** porque eu sou o médico que vende pro
+- **33:18.84** médico entendeu e não pro paciente vocês
+- **33:22.20** no digital todo mundo normalmente sempre
+- **33:25.24** vai ser o médico vendendo para o
+- **33:27.12** paciente
+- **33:28.84** No meu caso eu sou o
+- **33:32.36** contrário beleza eu formo
+- **33:36.00** médicos Beleza então eu faço o meu
+- **33:39.40** conteúdo partindo do princípio que vocês
+- **33:41.20** já são ou querem ser
+- **33:47.16** médicos pode ser em palestra também
+- **33:49.72** gente isso é uma estrutura comunic
+- **33:51.28** lógica ela se adapta a qualquer lugar
+- **33:52.92** que tenha
+- **33:54.84** plateia entendeu
+- **34:01.40** não tem a questão do motivo por trás não
+- **34:03.56** tem a ver com qualificação de público
+- **34:05.24** tem nada a ver nada a ver não viaja é
+- **34:07.48** só a estrutura é sempre a mesma a
+- **34:10.52** estrutura é sempre a mesma sempre a
+- **34:12.72** mesma sempre a mesma até para vocês o
+- **34:15.72** lance Ô Igor é que eu faço isso de
+- **34:18.44** maneira mais Sutil ou seja o meu reason
+- **34:21.28** Why eu não preciso gastar tanto tempo
+- **34:25.04** trazendo um reason why muito emocional A
+- **34:30.28** não ser se eu quiser abrir a boca do
+- **34:31.88** Funil então ah Davi se eu tiver fazendo
+- **34:35.00** um lançamento uma campanha abrindo mais
+- **34:37.72** o reason why e a boca do Funil um
+- **34:40.96** lançamento mais emocional é que o ato
+- **34:44.60** final não foi um lançamento emocional
+- **34:47.32** primeiro que o ato final foi um
+- **34:48.60** lançamento pago Começa por aí o cpes
+- **34:51.96** eram pagos Então você tinha que comprar
+- **34:53.96** mas por exemplo o fim do conteúdo seguiu
+- **34:55.92** Exatamente Essa estrutura
+- **34:58.24** né lá no meu lançamento o Igor que
+- **35:00.60** perguntou aí o fim do conteúdo que eu
+- **35:02.56** fiz Ele seguiu Exatamente Essa estrutura
+- **35:04.96** como é que foi o meu lançamento de julho
+- **35:07.52** né que Acredito que muitos dos meus
+- **35:09.56** alunos que hoje são meus alunos do
+- **35:11.40** Academy participaram foi basicamente
+- **35:13.72** assim eu fiz uma campanha chamada o
+- **35:16.96** fim do
+- **35:20.08** conteúdo e nessa campanha o fim do
+- **35:22.92** conteúdo eu usei Exatamente Essa
+- **35:24.92** estrutura 60%
+- **35:30.20** movimento
+- **35:32.04** 30%
+- **35:34.72** promessa
+- **35:36.76** 10% método barra
+- **35:40.28** produto eu usei Exatamente Essa
+- **35:42.64** estrutura que é a estrutura que eu
+- **35:44.00** ensino e faço aí lá eu abri carrinho que
+- **35:47.12** que eu fiz eu abri carrinho para uma
+- **35:48.56** imersão chamada o ato
+- **35:52.92** final essa imersão custava R 97 para
+- **35:56.72** participar
+- **35:58.84** beleza e naquele dia tinham 1200 pessoas
+- **36:03.60** na Live eu fiz 40% de conversão da Live
+- **36:06.88** inteira tá que é um uma conversão que
+- **36:09.00** não existe no mercado digital
+- **36:10.32** normalmente é bem difícil as pessoas
+- **36:12.20** fazem essa conversão f 40% de conversão
+- **36:15.00** da Live inteira então tinham
+- **36:19.20** 1200
+- **36:21.60** pessoas eu fiz mais ou menos mais ou
+- **36:24.40** menos umas
+- **36:28.80** umas Ah não sei fazer a conta 50% seria
+- **36:32.64** 600 é eu fiz umas 500 vendas lá vai fiz
+- **36:36.24** umas 500 vendas ao vivo depois rodei no
+- **36:40.04** tráfego e Deu 1000 pessoas no final do
+- **36:42.36** ato final beleza aí eu vendi fiz 1000
+- **36:45.76** vendas a r 97 entendeu E lá eu abri o
+- **36:49.48** ether Academy de
+- **36:52.48** 5000
+- **36:55.00** beleza aí o lançamento deve ter feito no
+- **36:58.28** final de tudo uma meia milha tá cque
+- **37:01.64** zero o objetivo desse lançamento não era
+- **37:04.08** faturar milhão tá até foi durante um
+- **37:06.72** tempo mas a gente errou em várias coisas
+- **37:08.92** tiveram vários atrasos e tal o objetivo
+- **37:11.80** desse lançamento principal foi ser Cac
+- **37:14.32** zero Ou seja eu não gastei nada por quê
+- **37:17.40** Porque aqui eu empatei eu tinha botado
+- **37:19.68** 100.000 de tráfego no fim do conteúdo
+- **37:22.44** até menos tinha botado 50.000 de tráfego
+- **37:25.28** no fim do conteúdo entendeu tinha botado
+- **37:28.00** 50.000 de tráfego no fim do
+- **37:31.88** conteúdo só quando eu vendi as 1000
+- **37:34.44** vendas de 97 eu faturei R 100.000 então
+- **37:37.40** eu tava 50k positivo aqui eu reinvestir
+- **37:40.28** essa [ __ ] legal e faturei depois uma
+- **37:44.00** meia milha mais ou
+- **37:46.56** menos contando tudo os upsells Até o
+- **37:49.52** Final cque Zero Ou seja eu não gastei
+- **37:52.56** nada foi um dinheiro que entrou lucro no
+- **37:54.84** meu caixa
+- **37:58.96** beleza foi um dinheiro que entrou de
+- **38:01.44** lucro no meu cxa Ou seja a lógica aqui
+- **38:03.96** era ser cak zero mas é uma estratégia
+- **38:06.44** diferente em janeiro agora eu vou fazer
+- **38:08.64** um lançamento tradicional Zinho o cpl 1
+- **38:10.76** 2 e 3 aí vai ser bem a lógica que eu tô
+- **38:13.76** mostrando para vocês quem já é meu aluno
+- **38:15.92** E participar vai ter o debriefing depois
+- **38:17.88** quem não é meu aluno vai ser uma
+- **38:19.08** oportunidade de se tornar tá
+- **38:20.92** bom como seria vender autenticidade
+- **38:24.32** através de uma mentoria online focar
+- **38:26.12** mais nas crenças você sempre foca mais
+- **38:28.68** nas crenças 60% da comunicação é crença
+- **38:32.28** entendeu movimento é basicamente
+- **38:37.76** crença entendeu movimento é crença e
+- **38:41.72** consciência crença sentimento e
+- **38:47.08** consciência Promessa é o céu é Roma é o
+- **38:52.28** outro lado é o que a pessoa vai
+- **38:53.96** conseguir o como é só 10% do tempo na
+- **38:57.88** linha Editorial de conteúdo gratuito A
+- **39:00.28** lógica é a mesma também 60 30 10 então
+- **39:04.16** 60% do meu conteúdo gratuito também
+- **39:07.44** sempre vai ser sobre crença 30% vai ser
+- **39:11.32** promessa 10% vai ser conteúdo mesmo
+- **39:15.56** técnico quanto menos técnico e mais
+- **39:18.20** intangível mais desejo gera entendeu tá
+- **39:21.88** Bassa essa aula
+- **39:24.16** hein seu livro fala sobre isso fala
+- **39:28.00** fala sobre Meu método como um todo
+- **39:30.92** beleza Vamos ver que mais página de
+- **39:33.32** vendas Ah não página de vendas é de
+- **39:34.92** vendas né então aqui ele já aqui já é
+- **39:38.56** promessa e Oferta Já tem aqui preço mas
+- **39:41.48** mesmo assim mesmo no momento onde é um
+- **39:44.32** monte de
+- **39:45.40** preço olha
+- **39:49.48** só tem também a jornadinha do Herói como
+- **39:53.16** ele começou e
+- **39:55.00** tal o que ele tá fazendo aqui chama
+- **39:58.12** linkp tá que que é linkp que que é linkp
+- **40:02.16** tá o qu ele tá fazendo aqui é não vender
+- **40:04.80** um conteúdo que ele tá vendendo aqui é
+- **40:06.64** um software
+- **40:08.32** tá então ó deixa eu botar aqui
+- **40:12.72** chalau xal
+- **40:16.52** @gmail.com xal
+- **40:20.44** beleza
+- **40:22.60** ó ele vai vender essa formação funnel
+- **40:25.76** builder Mas o que ele tá querendo vender
+- **40:27.16** de de verdade é esse Click Max aqui que
+- **40:29.00** é um software dele onde ele tem equity
+- **40:31.64** qual que é a lógica por trás do lance do
+- **40:33.48** fint aqui é o seguinte tem estratégia
+- **40:35.56** que o Russell bron ensina chamada
+- **40:39.84** lpin que é uma estratégia de como ter
+- **40:42.32** equity com mercado digital que é você
+- **40:44.32** criar uma
+- **40:45.72** Startup que no caso do Thiago fint é o
+- **40:48.40** click Max tá no caso do Thiago é o click
+- **40:54.00** Max aí ao invés dele fazer um dessa
+- **40:58.08** Startup ele faz o lançamento de um
+- **41:02.76** infoproduto que tem a Startup como um
+- **41:05.48** dos entregáveis só que na verdade o
+- **41:08.12** preço que ele cobra no infoproduto é o
+- **41:10.28** preço do anual da Startup entendeu sacou
+- **41:14.12** não seria o preço da assinatura anual
+- **41:16.92** desse software aí o que que ele faz ele
+- **41:20.60** vende o software e d um monte de
+- **41:23.60** conteúdo de bônus como um pacotão mas na
+- **41:26.12** verdade que ele tá criando é
+- **41:29.32** recorrência e cpfs
+- **41:33.00** cadastrados nesse software o que
+- **41:35.68** portanto aumenta uma coisa chamada
+- **41:38.04** valuation que é o valor de mercado que
+- **41:40.68** essa empresa dele tem então ele consegue
+- **41:43.00** ter uma carga de valuation e de equity
+- **41:45.16** muito rápida para conseguir vender
+- **41:46.72** empresa num ritmo acelerado
+- **41:48.96** tá na verdade a a o o verdadeiro
+- **41:52.80** mecanismo invisível por trás do
+- **41:54.56** mecanismo invisível é esse né se Thiago
+- **41:57.24** falou que ia entregar um mecanismo
+- **41:58.40** invisível Acabei de explicar para vocês
+- **42:00.40** Qual é que é o mecanismo invisível por
+- **42:02.44** trás do mecanismo invisível
+- **42:05.92** beleza Qual o mecanismo invisível por
+- **42:08.52** trás do mecanismo invisível aí você fala
+- **42:10.52** Davi Como é que você sabe porque o meu
+- **42:13.16** mentor que me ensinou a criar Startup
+- **42:15.04** foi o mesmo que ensinou o Thiago finint
+- **42:17.48** ele é um brabo o nome dele é Guilherme
+- **42:20.16** Junqueira tá podem seguir esse brabo aí
+- **42:23.60** Guilherme Junqueira foi o mesmo cara que
+- **42:25.48** me ensinou a fazer isso aqui e que é o
+- **42:28.52** que eu estou fazendo querendo ou não um
+- **42:30.52** pouco com ether Flow a gente vai começar
+- **42:32.60** a fazer com ether Flow agora então o
+- **42:35.28** Senor Guilherme
+- **42:36.60** Junqueira também foi um dos caras que
+- **42:39.68** ajudou o fint a a construir isso aqui o
+- **42:42.76** cara é genial vendeu a própria empresa e
+- **42:44.72** tal e a lógica é essa aqui tá Então esse
+- **42:47.88** é o verdadeiro mecanismo invisível por
+- **42:50.28** trás do mecanismo invisível chama lint
+- **42:52.96** que é o qu eu vou fazer um lançamento de
+- **42:56.36** infoproduto
+- **42:58.68** mas na verdade o que eu tô vendendo por
+- **43:00.32** trás dos panos é um software e você
+- **43:02.64** precisa desse software para aplicar o
+- **43:04.56** conteúdo de todas as aulas então naquela
+- **43:06.84** formação funnel builder por exemplo lá
+- **43:09.12** do thago V Possivelmente em todas as
+- **43:11.84** coisas que o cara precisa fazer ele
+- **43:13.04** precisa usar o tal do Click Max que é a
+- **43:15.84** a o software do Fin é a o aplicativo do
+- **43:20.24** F entendeu o cara é obrigado a usar o
+- **43:22.60** click Max só como ele já comprou Ele já
+- **43:24.44** tem a assinatura do Click Max só que
+- **43:26.12** mesmo que o cara termine o no curso ele
+- **43:27.56** tem que continuar assinando o click Max
+- **43:29.44** aí gera recorrência o valuation dele
+- **43:31.64** sobe ele fica com equity grande e vende
+- **43:33.40** a empresa por centenas de milhões ou até
+- **43:36.00** bilhões de reais entenderam a o
+- **43:39.32** mecanismo P isso aqui é bem mais
+- **43:40.88** avançado né mas quem pegou pegou
+- **43:44.64** beleza Vocês entenderam gente então cara
+- **43:48.20** isso aqui já valeu a aula tá tá pago ou
+- **43:54.44** não Tá pago ou não escreve aí Tá pago
+- **43:57.92** você fala Davi Mas você entrega conteúdo
+- **44:00.16** de verdade é que eu sou rebelde vocês
+- **44:01.80** não perceberam que eu sou Idealista não
+- **44:04.68** eu sou Idealista gosto de fazer as
+- **44:06.60** coisas diferentes e faz parte da minha
+- **44:10.00** estratégia dos reason why
+- **44:13.04** também
+- **44:14.72** ficar mostrando a minha metodologia
+- **44:17.56** aplicada em outras pessoas por que que
+- **44:19.36** eu tô aqui fazendo essa Live eu tô
+- **44:21.48** fazendo essa live por um único motivo as
+- **44:23.60** pessoas ainda não entenderam o que é
+- **44:25.32** movimento e como movimento funciona
+- **44:27.72** então o que que eu faço eu vou lá
+- **44:29.56** explico a mesma coisa que eu já
+- **44:31.08** expliquei em todas as lives para vocês
+- **44:33.12** só que de um jeito diferente aplicando
+- **44:34.88** em algum grande Player para vocês
+- **44:36.40** falarem funciona posso comprar do Davi
+- **44:39.24** então então eu tô fazendo exatamente o
+- **44:41.12** que eu ensino vocês a fazerem Só que
+- **44:42.76** essa é uma live a Live ela tem são tem
+- **44:45.84** momentos diferentes tem um momento mais
+- **44:47.52** de consciência e tem um momento de mais
+- **44:50.68** doutrinação ai
+- **44:54.04** ai e tudo isso que eu tô fazendo é para
+- **44:56.52** no final vocês comprarem o meu produto
+- **44:58.36** Ou melhor não comprarem meu produto
+- **45:00.52** virem ao meu evento presencial se você
+- **45:03.08** quer est comigo durante dois dias aqui
+- **45:05.12** em Florianópolis para aprender a criar e
+- **45:07.80** liderar o seu movimento tá junto com
+- **45:09.80** grandes players como hann Franklin Alan
+- **45:12.00** ncolas André diaman Milena Xavier que
+- **45:14.80** ganhou quase ganhou o Nobel é forbs
+- **45:16.96** Under 30 Adam
+- **45:21.12** Pessanha né
+- **45:29.76** você quiser estar comigo com os meus
+- **45:31.40** mentorados que inclusive serão premiados
+- **45:33.80** no palco você quer tá lá acessar vai ser
+- **45:36.08** o meu melhor e maior evento até hoje
+- **45:38.88** você quer tá no meu melhor e maior
+- **45:40.76** evento até hoje você vai lá no meu
+- **45:42.24** Direct vai digitar a palavra ingresso
+- **45:45.00** vai lá no meu Direct vai lá no meu
+- **45:47.56** Direct e digita a palavra ingresso para
+- **45:50.56** garantir o seu ingresso no primeiro lote
+- **45:52.16** pro e summit dias 7 e 8 de dezembro em
+- **45:55.12** Floripa vai ser o evento que vai de fato
+- **45:58.00** fazer teu 20225 ser um ano de explosão
+- **46:00.80** no digital e eu me asseguro pessoalmente
+- **46:02.52** disso tá então vai lá no meu dir e
+- **46:05.28** digita a palavra
+- **46:07.44** ingresso pronto que que eu fiz nessa
+- **46:09.88** Live que que eu acabei de fazer eu
+- **46:11.32** acabei de te conscientizar da existência
+- **46:14.20** de uma promessa te florear ao
+- **46:17.48** funcionamento de um mecanismo sem te
+- **46:20.32** ensinar como
+- **46:23.40** e te vender
+- **46:28.56** vou lá para receber premiação de 100k BR
+- **46:31.08** não com certeza mano vai lá vai lá
+- **46:35.16** receber o trofeuzinho vai ganhar teu
+- **46:36.80** trofeuzinho de 100k no palco e ó Brunão
+- **46:40.72** tu se prepara tá porque os maiores quees
+- **46:42.76** de 2025 vão ser palestrantes do e summit
+- **46:45.96** 2025 é do summit 2025 tá prepara porque
+- **46:50.16** ass ó 90% dos palestrantes são meus
+- **46:53.64** mentorados tá
+- **46:55.84** bom pessoas que eu mentore de agora ou
+- **46:59.04** mentore de um tempo atrás O Alan eu
+- **47:01.68** ajudei faz muito tempo o Adam eu ajudei
+- **47:04.24** faz muito tempo
+- **47:06.52** o diaman eu mentore faz muito tempo a
+- **47:10.28** Hana entrou agora
+- **47:12.52** na na consultoria eu ajudei ela também
+- **47:15.32** então assim cara a maior parte da Galera
+- **47:17.84** ali tem dedo meu se tem dedo meu eu tô
+- **47:21.44** querendo que em 2025 os maior os
+- **47:23.96** palestrantes de 2025 sejam meus maiores
+- **47:27.24** de 2025 provavelmente no summit só vai
+- **47:30.40** palestrar no
+- **47:32.00** meu então assim já prepara Já prepara
+- **47:35.76** quem aí tiver afim de ser meu case tem
+- **47:37.84** que est no summit de 2024 tá então vai
+- **47:41.40** lá no meu Direct e digita a palavra
+- **47:43.40** ingresso vai no meu dir digita ingresso
+- **47:46.56** e estamos junto amanhã a gente se vê
+- **47:49.80** mais um momento em mais uma live
+- **47:51.96** obviamente ao vivo e obviamente diária
+- **47:54.20** por aqui
+<!-- TRANSCRIPT-END -->

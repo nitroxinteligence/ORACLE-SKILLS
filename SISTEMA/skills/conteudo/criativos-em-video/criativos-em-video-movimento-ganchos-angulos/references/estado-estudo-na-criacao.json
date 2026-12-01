@@ -1,0 +1,39 @@
+{
+  "updated": "2026-10-22",
+  "status": "estudo-parcial",
+  "creation_authorized": true,
+  "semantic_study_complete": false,
+  "production_authorized_after": "concluir estudo, respostas e validação do diagnóstico",
+  "videos_created": 0,
+  "scripts_created": 0,
+  "lessons_identified": 7,
+  "transcripts_from_platform_captions": 7,
+  "captions_human_audio_review": false,
+  "lessons_text_read_integrally": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "lessons_text_read_partially": {
+    "5": [
+      "00:56:00",
+      "01:02:00"
+    ],
+    "7": [
+      "00:00:03.450",
+      "00:08:00"
+    ]
+  },
+  "lessons_text_read_pending": [
+    6
+  ],
+  "attached_pdfs_identified": 7,
+  "attached_pdfs_text_read_integrally": 7,
+  "attached_pdfs_pages": 38,
+  "angles_read": 78,
+  "hooks_read": 40,
+  "davi_full_study": "pendente",
+  "movement_full_study": "pendente",
+  "gary_source_scope": "8 skills pertinentes e referências locais; não alegar leitura das páginas externas completas"
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "FV01",
+    "source_number": 1,
+    "model": "Espero não ser a primeira pessoa a te dizer isso, mas...",
+    "condition": "Não fabricar fala anterior ou história pessoal.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV02",
+    "source_number": 2,
+    "model": "Eu amo [assunto], mas [ação chata] pode ser bem frustrante. Aqui estão [X] coisas que eu faço pra tornar isso muito mais fácil.",
+    "condition": "Prática cotidiana de Mateus deve ser real e autorizada.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV03",
+    "source_number": 3,
+    "model": "Eu fiz [ação] todos os dias durante [X] dias. Olha o que aconteceu.",
+    "condition": "Exige período e registros reais do teste.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV04",
+    "source_number": 4,
+    "model": "Se eu acordasse [em um estado indesejado] amanhã e quisesse [alcançar resultado] em [tempo], é exatamente isso que eu faria.",
+    "condition": "Marcar hipótese; não garantir resultado no prazo.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV05",
+    "source_number": 5,
+    "model": "Veja como transformar [número pequeno] em [número maior].",
+    "condition": "Transformação numérica exige demonstração e base.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV06",
+    "source_number": 6,
+    "model": "Levei [X] anos pra dominar [uma habilidade]. Essas são as lições mais valiosas que aprendi.",
+    "condition": "Anos e domínio da habilidade precisam ser confirmados.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV07",
+    "source_number": 7,
+    "model": "Passei [X] horas testando métodos diferentes. Economiza seu tempo, aqui estão os [X] que realmente funcionaram.",
+    "condition": "Horas de testes e seleção precisam de registro.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV08",
+    "source_number": 8,
+    "model": "Já [ouvi/li/vi] mais de [X] [tipos de conteúdo] sobre [assunto]. A maioria não valia nada, mas esses aqui mudaram completamente como eu penso.",
+    "condition": "Contagem de leituras e mudança de visão precisam de declaração real.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV09",
+    "source_number": 9,
+    "model": "As pessoas fazem [assunto] parecer muito mais complicado do que realmente é. Aqui está a versão simples.",
+    "condition": "Mostrar simplicidade e condições; não omitir revisão.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV10",
+    "source_number": 10,
+    "model": "Se você não consegue [alcançar resultado], talvez o problema não seja falta de [característica positiva]. Pode ser que você não saiba como [fazer a ação].",
+    "condition": "Propor causa como hipótese delimitada, não diagnóstico universal.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV11",
+    "source_number": 11,
+    "model": "Você não precisa [fazer ação comum] todos os dias.",
+    "condition": "Dispensar ação somente com alternativa e responsabilidade claras.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV12",
+    "source_number": 12,
+    "model": "Se você está tentando alcançar seu primeiro [resultado], [método popular] pode não ser o caminho certo pra chegar lá.",
+    "condition": "Método alternativo sustentado para o público e objetivo.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV13",
+    "source_number": 13,
+    "model": "Alguém precisa ouvir isso: seu [algo] pode não estar funcionando porque seu [algo] precisa melhorar.",
+    "condition": "Esclarecer o vínculo causal; não culpar o público.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV14",
+    "source_number": 14,
+    "model": "Uma das formas mais fáceis de chegar em [resultado negativo] é [fazendo essa ação].",
+    "condition": "Consequência real delimitada; sem medo inventado.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV15",
+    "source_number": 15,
+    "model": "Você não precisa necessariamente de [característica positiva] pra [alcançar resultado].",
+    "condition": "Preservar requisitos reais de conhecimento e trabalho.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV16",
+    "source_number": 16,
+    "model": "Um dos maiores mitos sobre [nicho] é [algo popular].",
+    "condition": "Crença questionada deve corresponder à oposição aprovada.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV17",
+    "source_number": 17,
+    "model": "Esse [tipo de conteúdo] tem mais conhecimento útil do que muitos cursos de [área].",
+    "condition": "Superioridade sobre cursos exige comparação inexistente nesta etapa.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV18",
+    "source_number": 18,
+    "model": "Um novo estudo revelou [estatística chocante], mas tem muito mais nessa história.",
+    "condition": "Estudo e estatística precisam de fonte primária verificada.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV19",
+    "source_number": 19,
+    "model": "Eu sou [profissão]. Me dá [X] segundos e eu te ensino [habilidade].",
+    "condition": "Profissão verdadeira, tempo e ensino realmente entregues.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV20",
+    "source_number": 20,
+    "model": "Aqui estão 10 anos de aprendizado sobre [nicho] resumidos em 60 segundos.",
+    "condition": "Não atribuir dez anos de aprendizado sem declaração e evidência.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV21",
+    "source_number": 21,
+    "model": "Todo mundo te diz pra [conselho popular], mas quase ninguém explica como fazer isso na prática.",
+    "condition": "Não alegar que todo mundo repete um conselho; identificar orientação concreta.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV22",
+    "source_number": 22,
+    "model": "Essa é uma coisa que as pessoas de sucesso fazem diferente, sempre.",
+    "condition": "Evitar regra absoluta sobre pessoas de sucesso.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV23",
+    "source_number": 23,
+    "model": "Só [X] horas por semana podem mudar completamente seu [resultado]. Deixa eu te explicar por quê.",
+    "condition": "Horas por semana e mudança de resultado exigem prova.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV24",
+    "source_number": 24,
+    "model": "Aqui está um método de [X] passos criado pra te levar de iniciante a expert.",
+    "condition": "Não garantir passagem de iniciante a expert em passos fixos.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV25",
+    "source_number": 25,
+    "model": "Existe uma mudança que pode melhorar seu [resultado] em [X] vezes.",
+    "condition": "Multiplicador de resultado exige evidência real.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV26",
+    "source_number": 26,
+    "model": "Esse hábito de [X] minutos pode melhorar bastante seu [resultado].",
+    "condition": "Duração do hábito e efeito precisam de sustentação.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV27",
+    "source_number": 27,
+    "model": "Esse único fator pode determinar a maior parte do seu sucesso.",
+    "condition": "Não atribuir a um fator a maior parte do sucesso sem demonstração.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV28",
+    "source_number": 28,
+    "model": "Um hábito pode estar prejudicando seu [resultado] sem você perceber.",
+    "condition": "Explicar possibilidade e condição do prejuízo, sem diagnóstico do espectador.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV29",
+    "source_number": 29,
+    "model": "Veja como eu faço meu [produto acessível] parecer um [produto caro].",
+    "condition": "Comparação de produtos e preços deve ser honesta e verificável.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV30",
+    "source_number": 30,
+    "model": "Nos próximos 60 segundos, vou te mostrar como descobrir [informação escondida].",
+    "condition": "A informação precisa ser entregue no tempo falado.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV31",
+    "source_number": 31,
+    "model": "E se eu te dissesse que isso pode te ajudar a alcançar [resultado mensurável]?",
+    "condition": "Resultado mensurável requer premissas e limites.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV32",
+    "source_number": 32,
+    "model": "Lembra desse [conceito simples] antes da sua próxima [ação].",
+    "condition": "Conceito deve orientar uma ação concreta e ser explicado no corpo.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV33",
+    "source_number": 33,
+    "model": "Se você é [tipo de pessoa] e está lutando com [problema], isso é pra você.",
+    "condition": "Público confirmado; situação reconhecível sem pressupor diagnóstico individual.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV34",
+    "source_number": 34,
+    "model": "Um dos maiores sinais de que você vai [alcançar resultado] é estar focado nisso.",
+    "condition": "Foco em uma prática não comprova resultado futuro.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV35",
+    "source_number": 35,
+    "model": "Se você pular essa etapa extra, pode prejudicar seu [resultado].",
+    "condition": "Etapa necessária precisa de justificativa; sem ameaça genérica.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV36",
+    "source_number": 36,
+    "model": "Aqui estão as top [X] coisas que você pode estar deixando passar.",
+    "condition": "Lista precisa de critérios e substância, sem itens de preenchimento.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV37",
+    "source_number": 37,
+    "model": "Não me venha com [desculpa comum].",
+    "condition": "Tom incisivo depende da voz de Mateus; não importar agressividade de autor.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV38",
+    "source_number": 38,
+    "model": "Nada representa [resultado desejado] melhor do que [fazer essa ação].",
+    "condition": "Comparação como posição editorial, sem universalizar.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV39",
+    "source_number": 39,
+    "model": "Faça o que fizer, não esqueça de [tática desconhecida].",
+    "condition": "Não fingir segredo ou novidade de tática conhecida.",
+    "approved_for_video": false
+  },
+  {
+    "id": "FV40",
+    "source_number": 40,
+    "model": "Você realmente quer [desejo popular], ou você quer [desejo verdadeiro]?",
+    "condition": "Distinguir desejos com base no público, sem fabricar dicotomia.",
+    "approved_for_video": false
+  }
+]

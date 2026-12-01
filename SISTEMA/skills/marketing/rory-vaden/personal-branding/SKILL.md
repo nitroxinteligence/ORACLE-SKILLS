@@ -1,5 +1,5 @@
 ---
-name: oracle-skill-d72ef16fbcf5f1d19179
+name: personal-branding
 description: Consultar o acervo atribuído de Rory Vaden para analisar posicionamento, público, conteúdo, histórias, reputação, oferta e uso de IA em marca pessoal. Use quando uma decisão de personal branding precisar dos modelos e das fontes do especialista, com aplicação contextualizada e rastreável.
 ---
 <!-- Modified for Oracle distribution; exact input/output digests and reasons are in the signed distribution manifest. -->

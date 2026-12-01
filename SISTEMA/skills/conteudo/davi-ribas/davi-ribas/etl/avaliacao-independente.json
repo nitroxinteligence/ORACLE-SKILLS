@@ -1,0 +1,200 @@
+{
+  "scope": "one_realistic_skill_use_with_source_reading; not a fidelity benchmark",
+  "agent_model": "GPT-6.1 Sol Medium",
+  "agent_report": {
+    "test": "Uso independente da skill instalada, com pedido novo simulado fornecido pelo root",
+    "date": "2026-10-21",
+    "skill_path": "SKILL.md",
+    "query_command": "python3 \"scripts/consultar.py\" \"CNP mito rito doutrina líder herói guia Marketing Ideológico livro completo\" --camada todas --limite 8",
+    "query_exit_code": 0,
+    "query_reindexed": true,
+    "canonical_root_returned": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas",
+    "resolved_root": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas",
+    "used_real_obsidian_root": true,
+    "commands_used": [
+      {
+        "command": "cat SKILL.md",
+        "purpose": "Ler instruções instaladas"
+      },
+      {
+        "command": "python3 \"scripts/consultar.py\" \"CNP mito rito doutrina líder herói guia Marketing Ideológico livro completo\" --camada todas --limite 8",
+        "purpose": "Consulta obrigatória"
+      },
+      {
+        "command": "cat dos arquivos Q&A/indice.md, mito-rito-doutrina.md, funil-cnp.md, doutrina-e-crencas.md e funis-de-doutrinacao.md",
+        "purpose": "Leitura das notas retornadas e expansão pelo índice",
+        "note": "Saída agrupada foi truncada pela ferramenta; notas críticas relidas individualmente"
+      },
+      {
+        "command": "cat individual de Q&A/funil-cnp.md, doutrina-e-crencas.md, lideranca.md e jornada-do-heroi.md",
+        "purpose": "Leitura integral de notas",
+        "note": "Agrupamento da saída ainda truncou parcialmente doutrina/lideranca; lideranca foi relida em chamada própria e trecho final de doutrina por sed"
+      },
+      {
+        "command": "head -n 60 tratados/transcricoes/yt-mwvbnda-fhi.md; rg -n -i \"livro|Marketing Ideológico\" referencias --glob \"*.md\"",
+        "purpose": "Ver formato e metadados, encontrar registro do livro",
+        "note": "Caminhos absolutos no comando executado; não houve encadeamento por ponto e vírgula no shell"
+      },
+      {
+        "command": "python3 via heredoc: ler transcrições, selecionar linhas com timestamps nas janelas registradas em original_sources_checked",
+        "purpose": "Conferir evidência original em contexto mais amplo que o excerto da busca"
+      },
+      {
+        "command": "python3 via heredoc: ler referencias/livros/book-marketing-ideologico.md e brutos/entrega-original/fontes/livros-e-revistas.json, e Path.resolve da raiz",
+        "purpose": "Conferir estado do livro e raiz real"
+      },
+      {
+        "command": "sed -n '70,180p' Q&A/doutrina-e-crencas.md e python3 para cabeçalhos das três fontes de liderança",
+        "purpose": "Completar leitura interrompida e conferir identidade, data e qualidade das fontes"
+      },
+      {
+        "command": "python3 via heredoc: escrever teste-agente.json e teste-agente-resposta.md",
+        "purpose": "Salvar apenas entregáveis de teste atribuídos ao agente"
+      },
+      {
+        "command": "cat \"SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas.md\"",
+        "purpose": "Releitura integral final sem truncamento"
+      }
+    ],
+    "notes_read": [
+      "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/indice.md",
+      "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/mito-rito-doutrina.md",
+      "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/funil-cnp.md",
+      "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas.md",
+      "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/funis-de-doutrinacao.md",
+      "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca.md",
+      "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/jornada-do-heroi.md"
+    ],
+    "original_sources_checked": [
+      {
+        "id": "yt:mwVbNDa-FhI",
+        "path": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-mwvbnda-fhi.md",
+        "url": "https://www.youtube.com/watch?v=mwVbNDa-FhI",
+        "date": "2023-11-28",
+        "selection_start_seconds_in_half_open_windows": [
+          [
+            1760,
+            2010
+          ],
+          [
+            2540,
+            2780
+          ]
+        ],
+        "format": "Transcrição local de legendas nativas; conferência textual temática"
+      },
+      {
+        "id": "yt:XAGe8XcW3AE",
+        "path": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-xage8xcw3ae.md",
+        "url": "https://www.youtube.com/watch?v=XAGe8XcW3AE",
+        "date": "2023-02-15",
+        "selection_start_seconds_in_half_open_windows": [
+          [
+            0,
+            180
+          ],
+          [
+            530,
+            725
+          ]
+        ],
+        "format": "Transcrição local de legendas nativas; conferência textual temática"
+      },
+      {
+        "id": "yt:BiSuXk5Js1g",
+        "path": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-bisuxk5js1g.md",
+        "url": "https://www.youtube.com/watch?v=BiSuXk5Js1g",
+        "date": "2024-09-11",
+        "selection_start_seconds_in_half_open_windows": [
+          [
+            2830,
+            3080
+          ]
+        ],
+        "format": "Transcrição local de legendas nativas; conferência textual temática"
+      },
+      {
+        "id": "yt:4enmJpzDezI",
+        "path": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/tratados/transcricoes/yt-4enmjpzdezi.md",
+        "url": "https://www.youtube.com/watch?v=4enmJpzDezI",
+        "date": "2022-08-10",
+        "selection_start_seconds_in_half_open_windows": [
+          [
+            680,
+            840
+          ],
+          [
+            1600,
+            1790
+          ],
+          [
+            2090,
+            2290
+          ]
+        ],
+        "format": "Transcrição local de legendas nativas; conferência textual temática"
+      },
+      {
+        "id": "book:marketing-ideologico",
+        "path": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/livros/book-marketing-ideologico.md",
+        "raw_record": "SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/entrega-original/fontes/livros-e-revistas.json",
+        "full_text_included": false,
+        "scope": "Registro bibliográfico e estado de acesso; nenhum corpo do livro consultado"
+      }
+    ],
+    "failures_and_ambiguities": [
+      "Não houve falha funcional da skill ou consulta.",
+      "Truncamento de ferramenta em leituras agrupadas exigiu releituras menores.",
+      "Transcrições sem diarização e sem revisão humana integral do áudio; atribuição apenas contextual.",
+      "Timestamp citado em notas pode anteceder o enunciado relevante por algumas dezenas de segundos; resposta usa passagens efetivamente conferidas.",
+      "Herói e guia aparecem em fontes de datas e propósitos diferentes; conciliação explicitamente editorial.",
+      "Não se conferiu nesta execução a enumeração integral dos sete componentes nem se reconstruiu a lista anunciada de oito princípios.",
+      "A íntegra do livro não está presente segundo registro e bruto; nenhuma tentativa de obtê-la foi feita."
+    ],
+    "actions": {
+      "network": false,
+      "new_extraction": false,
+      "manual_vault_edits": false,
+      "manual_skill_edits": false,
+      "manual_index_edits": false,
+      "subagents": false,
+      "publication": false,
+      "allowed_cache_rebuild_by_query": true
+    },
+    "new_application": "Movimento fictício e cinco posts originais, com crença, história, exemplo do líder, rito e convite. Sem briefing obrigatório e sem atribuir roteiro ao autor.",
+    "proof_limit": "Teste funcional de recuperação, navegação de notas e sustentação textual temática de uma resposta. Não é revisão audiovisual, leitura integral do corpus, prova de eficácia ou validação de fidelidade ao autor.",
+    "query_result_summary": {
+      "returned_results": 8,
+      "qa_results": 4,
+      "transcript_results": 4,
+      "lexical_expansion": [
+        "crença",
+        "narrativa",
+        "promessa",
+        "mito",
+        "rito",
+        "doutrina",
+        "líder",
+        "liderança",
+        "herói",
+        "jornada",
+        "guia",
+        "marketing",
+        "ideológico",
+        "livro",
+        "completo"
+      ]
+    },
+    "response_checks": {
+      "five_posts": true,
+      "no_commercial_briefing_gate": true,
+      "CNP_expansion_preserved": true,
+      "MRD_distinct_from_CNP": true,
+      "hero_guide_contexts_preserved": true,
+      "new_application_labeled": true,
+      "book_full_text_claim_rejected": true,
+      "U2014_absent": true
+    }
+  },
+  "example_response": "CNP, MRD e liderança cumprem funções diferentes e podem trabalhar juntos. Consultei a skill davi-ribas, as notas do vault e passagens das transcrições locais. Não é necessário um briefing comercial para explicar os conceitos ou propor um exemplo genérico.\n\nCNP significa crença, narrativa e promessa. Na masterclass, a crença atrai por identificação com valores; a narrativa aprofunda a compreensão; a promessa conduz à conversão. São os componentes de um dos funis de doutrinação apresentados, não o nome do sistema inteiro. A explicação está em [30:08 a 32:29 da masterclass](https://www.youtube.com/watch?v=mwVbNDa-FhI&t=1808).\n\nMRD significa mito, rito e doutrina, traduzidos na mesma aula como histórias, práticas e regras da comunidade. Sua função declarada é manter a comunidade engajada. O mito fornece histórias que voltam a ser contadas; o rito cria práticas reconhecíveis; a doutrina dá orientação compartilhada. Essa separação de funções é minha síntese da explicação. Na palestra de 2022, o rito precisa ter significado para a tribo: apenas repetir qualquer coisa todo dia não basta. Fontes: [masterclass, 42:43 a 43:45](https://www.youtube.com/watch?v=mwVbNDa-FhI&t=2563) e [palestra, 26:45 a 29:17](https://www.youtube.com/watch?v=4enmJpzDezI&t=1605).\n\nO líder torna valores e mensagem reconhecíveis em uma pessoa e precisa demonstrá-los na ação. A palestra diferencia ser apresentado como líder de efetivamente liderar e enfatiza o exemplo. Fontes: [11:59 a 12:51](https://www.youtube.com/watch?v=4enmJpzDezI&t=719) e [35:21 a 36:49](https://www.youtube.com/watch?v=4enmJpzDezI&t=2121). A masterclass também diz que a comunidade transmite a mensagem junto com o líder, tratado como canal do movimento: [44:58 a 45:14](https://www.youtube.com/watch?v=mwVbNDa-FhI&t=2698).\n\nMinha síntese da conexão é: a liderança oferece exemplo concreto; MRD transforma esse universo de valores em histórias, práticas e critérios compartilhados; CNP organiza um percurso de identificação até uma decisão. Uma crença do CNP pode reaparecer numa história e numa regra da comunidade, mas isso não torna CNP e MRD sinônimos. A sequência de anúncios descrita no CNP também não obriga que todo calendário editorial tenha exatamente três publicações.\n\nHá dois contextos para herói e guia. Em “Líder de Movimento: O Herói do Cotidiano”, de 2023, a jornada representa ser, viver, superar e tornar-se; os obstáculos do cotidiano são lidos simbolicamente em relação a uma causa maior. Confira [1:20 a 2:58](https://www.youtube.com/watch?v=XAGe8XcW3AE&t=80) e [9:00 a 11:59](https://www.youtube.com/watch?v=XAGe8XcW3AE&t=540). Na “Hora Idealista #3”, de 2024, o líder aparece como guia da audiência, ajudando-a a atribuir significado à própria jornada: [49:09 a 50:57](https://www.youtube.com/watch?v=BiSuXk5Js1g&t=2949). Entender o primeiro como trajetória do líder e o segundo como relação com a audiência é uma conciliação entre fontes, não uma classificação formal única atribuída a Davi.\n\nPara visualizar a aplicação, proponho um movimento fictício em torno da crença “aprender ganha força quando vira prática compartilhada”. A sequência abaixo é criação minha a partir dos princípios consultados, sem pretensão de ser uma sequência oficial do autor:\n\n| Post | Ideia e exemplo de abertura | Papel na sequência |\n|---|---|---|\n| 1 | **Crença:** “Salvar mais uma aula não muda nossa rotina. Aplicar uma ideia e compartilhar o que aconteceu pode mudar.” Convide a pessoa a contar algo que aprendeu e ainda não testou. | Atrair por uma convicção e tornar explícito o critério do movimento. |\n| 2 | **História de origem:** “A mudança começou quando deixamos de colecionar respostas e passamos a registrar tentativas.” Preencha com um episódio verdadeiro de origem, com problema, decisão e aprendizado. | Aprofundar a narrativa e oferecer memória ao grupo. Não inventar biografia para preencher o exemplo. |\n| 3 | **Liderança em ação:** “Esta foi minha tentativa desta semana: o que fiz, onde travei e o que ajustei.” O líder mostra um caso real e oferece um próximo passo que a audiência possa adaptar. | Mostrar sua própria jornada e exercer a função de guia diante do outro. |\n| 4 | **Rito e critério:** “Toda sexta, uma ideia posta em prática e um aprendizado compartilhado.” Convide cada participante a registrar sua tentativa e explique por que ela importa para a crença do grupo. | Criar prática recorrente com significado e reforçar orientação comum. |\n| 5 | **Promessa e convite:** “No próximo encontro, você sairá com um pequeno experimento definido e um jeito simples de registrar o que aprendeu.” Explique como participar e o que o encontro realmente entrega. | Propor uma decisão apoiada no entendimento construído. Aqui a adaptação é para participação; o CNP foi descrito na fonte em contexto de anúncios e conversão comercial. |\n\nA promessa do quinto post é uma sugestão que só deve ser usada se o encontro puder cumprir essa entrega. Sem um projeto concreto, deixei a decisão no nível de participação e não inventei produto, preço ou resultados.\n\nSobre o livro: **não, você não pode dizer que eu tenho o texto completo de Marketing Ideológico com base neste acervo.** O registro local informa expressamente que há metadados e sinopse editorial, com `full_text_included: false`, e que a íntegra não foi adquirida nem lida. Conferi também o JSON bruto que sustenta o registro. Fonte consultada: [registro local do livro](~/Documents/Obsidian%20Vault/OS/SISTEMA/skills/conteudo/davi-ribas/davi-ribas/referencias/livros/book-marketing-ideologico.md). Uma descrição correta é: “O agente consulta um acervo local de fontes públicas e notas de estudo sobre Davi Ribas; a íntegra do livro não está incluída.”\n\nEsta consulta conferiu texto de passagens, sem reprodução ou revisão dos áudios. As transcrições não têm diarização e podem conter erros de legenda. A explicação preserva esses limites e não comprova eficácia comercial nem fidelidade integral ao pensamento do autor.\n"
+}

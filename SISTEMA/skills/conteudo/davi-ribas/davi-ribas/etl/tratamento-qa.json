@@ -1,0 +1,157 @@
+{
+  "notes": 36,
+  "questions_detected": 315,
+  "body_words": 42404,
+  "reading_manifests": [
+    "etl/qa-a-leitura.json",
+    "etl/qa-b-leitura.json",
+    "etl/qa-c-leitura.json"
+  ],
+  "scope": "human_audio_review_not_performed; synthesis_from_agent_text_reading",
+  "files": [
+    {
+      "path": "Q&A/comunidade-engajada.md",
+      "sha256": "b66e3eb0f17fbb5c368aeac03408ada69545b8a3da52e07f8ed121ae8d0a9f37"
+    },
+    {
+      "path": "Q&A/criacao-de-movimento.md",
+      "sha256": "a97ee80660226a0d4642a2e404e923c7641c57f9b4dae63f29ad3cd050d2febb"
+    },
+    {
+      "path": "Q&A/doutrina-e-crencas.md",
+      "sha256": "a9d5706dbbfe0cbc3ece00476feee35c1fce2506ae79782c27e574f007dc690e"
+    },
+    {
+      "path": "Q&A/grande-ideal.md",
+      "sha256": "509884e3f15414bac491334c596cb543b5f54df78249f5abae77ded66efedd1a"
+    },
+    {
+      "path": "Q&A/historia-de-origem.md",
+      "sha256": "5d22e219a1c0f8318121783b92d63173d8a22a6386f1667d18af669157319e18"
+    },
+    {
+      "path": "Q&A/identidade-e-pertencimento.md",
+      "sha256": "dba42d4e1f9add04593b5f24f28791a6878e5bd0f07ad81a424ac4a6f7f1e73a"
+    },
+    {
+      "path": "Q&A/inimigo-em-comum.md",
+      "sha256": "a73dc1dacbfcecc59650dc26d4b26651afc3d073790a814e2cc3a0b21ab98450"
+    },
+    {
+      "path": "Q&A/jornada-do-heroi.md",
+      "sha256": "fefe42825baf36a1347cede7899fd4da2ce8ec32e77ed60543783e780bd03545"
+    },
+    {
+      "path": "Q&A/lideranca.md",
+      "sha256": "045a12d3c23459a8fab3d241686cb45e6e69884d87669a1f72665fa6b2085576"
+    },
+    {
+      "path": "Q&A/marketing-ideologico.md",
+      "sha256": "e60764371285ac0c0ef08d61f061eed9a08958f23d290cd5f5723730d7101772"
+    },
+    {
+      "path": "Q&A/mito-rito-doutrina.md",
+      "sha256": "0f56d6ddceacd22b8ea8e5226965874ccae75c278ca92437fcfa499178387060"
+    },
+    {
+      "path": "Q&A/simbolos-e-linguagem.md",
+      "sha256": "0a331bb8ccd3f3e1e71ca9eb6ca0b6b1743ce3752e3b5ec79e07392ed589680c"
+    },
+    {
+      "path": "Q&A/arquetipos-e-personagem.md",
+      "sha256": "6ce737e90d4ec7086c203f71084f629d9c87047181394f0067c1680516145c72"
+    },
+    {
+      "path": "Q&A/atencao-e-viralizacao.md",
+      "sha256": "d2a47382da366dd23a66105e7aff9a54559cb99e5e1f5a7b4b0d2267c7c96695"
+    },
+    {
+      "path": "Q&A/autoralidade-e-autenticidade.md",
+      "sha256": "3613e4a80690b43509ce40dbae7e19c7c1cb4b29fac85f1fcede4a15fe35355a"
+    },
+    {
+      "path": "Q&A/comunicacao-e-retorica.md",
+      "sha256": "230366197f434cde108c97019fa83217ec7dda28b4a0248c3b2a9d7639a99e09"
+    },
+    {
+      "path": "Q&A/conteudo-de-captacao-e-conversao.md",
+      "sha256": "e1dfee6f63f2e7c8c04371f90ab9af2705e77b2b14dfa317404fb1b835c41c7a"
+    },
+    {
+      "path": "Q&A/funil-cnp.md",
+      "sha256": "ed3fa387abfab328924637ff0f5809f34a630530a33bcbdf396faf90acd676b3"
+    },
+    {
+      "path": "Q&A/funis-de-doutrinacao.md",
+      "sha256": "6df748dcce87c2813ef52a7239fba8689424541242da180a61ce35711be6c5a6"
+    },
+    {
+      "path": "Q&A/marca-e-diferenciacao.md",
+      "sha256": "0de00f14b08c6fac0b3319c6bdb724c9b440bdf32334d8cf9fcb74198919ea59"
+    },
+    {
+      "path": "Q&A/narrativa-e-storytelling.md",
+      "sha256": "3c0e69765bcdeb36c8d78cb38736cb909b5a970a56d141e4bfd19b56afc57f29"
+    },
+    {
+      "path": "Q&A/planejamento-editorial.md",
+      "sha256": "0589724d158350b13f851d9ce908299f780cd7e7ef94a2bda7c7d700d660e6bc"
+    },
+    {
+      "path": "Q&A/posicionamento.md",
+      "sha256": "0791cf67e27358190ecbd3f19cc051a178c0a059cc402dc896127def90d1e894"
+    },
+    {
+      "path": "Q&A/repertorio-e-criatividade.md",
+      "sha256": "7db0500c34aac8b782ca9289a8ac0d181ab761a2aa2dbc5b776fb6d939f69e79"
+    },
+    {
+      "path": "Q&A/bolhas-e-algoritmos.md",
+      "sha256": "f28eb18a772230a03b48b120efd515fa9ed33f0cabbd7447e5196b4d7881d487"
+    },
+    {
+      "path": "Q&A/clientes-e-publico.md",
+      "sha256": "bfb513b11896a50bbce7dda7966adcb877f09b8d81b8840482d08bac8878272f"
+    },
+    {
+      "path": "Q&A/construcao-de-clone-digital.md",
+      "sha256": "4bf5c9a2242f752a003703e842f566be72233efd0ef815dfa124a28bfe3f9868"
+    },
+    {
+      "path": "Q&A/cultura-brasileira-e-identidade.md",
+      "sha256": "898d024cdb6f27d02bc1ae120e3d2cae3a345f75f29e4574fc79774f79f5059a"
+    },
+    {
+      "path": "Q&A/ecossistema-de-produtos.md",
+      "sha256": "2bdce8372a17358309d581de66e54b2161a9126c4f68b35c92ae5368360914fc"
+    },
+    {
+      "path": "Q&A/estudos-de-caso.md",
+      "sha256": "0c569c5a27c810bc94c5753c53271deb7a514bb1e3b9d6c95d46a2afda8bf90a"
+    },
+    {
+      "path": "Q&A/evolucao-e-contradicoes-do-metodo.md",
+      "sha256": "2d9049c7c3a9d2eff7a880faab23b318863a8718a09378611b38b2272dcdbaaf"
+    },
+    {
+      "path": "Q&A/ia-e-soberania-cognitiva.md",
+      "sha256": "7a662a1dcc923a0f3b08fb5e60677fa8cdd346eb179069653fd9204003428fca"
+    },
+    {
+      "path": "Q&A/memoria-rag-e-avaliacao.md",
+      "sha256": "03844255ea5219cd459f3645a327deb896c2016b9a16b877fa7841512ec56ecc"
+    },
+    {
+      "path": "Q&A/ofertas-e-monetizacao.md",
+      "sha256": "4cddf934b8725a2945993d46eea72b105f384d89f74320f7e8f25b484a20e944"
+    },
+    {
+      "path": "Q&A/retencao-e-ltv.md",
+      "sha256": "7123cc4a7b203597e04a9e81cc9b76cbacad6149bdb65a8589d01db0c3c99602"
+    },
+    {
+      "path": "Q&A/vendas-e-confianca.md",
+      "sha256": "fc4601ec2aca25912cb50f3998918f4b39f673f39a5a5048f411dddd782a742d"
+    }
+  ]
+}

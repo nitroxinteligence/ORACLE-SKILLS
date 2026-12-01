@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-r_mjHxT9QCY",
+  "video_id": "r_mjHxT9QCY",
+  "url": "https://www.youtube.com/watch?v=r_mjHxT9QCY",
+  "title": "Aula Completa: Criando recompensas [Ebooks] em poucos minutos.",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 1683,
+  "priority": 17,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20171007",
+  "caption_files": [
+    "r_mjHxT9QCY.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:06Z",
+  "platform": "YouTube",
+  "caption_sha256": "a032ace1132fd012781bbd972472257662e257173ce200bb029d44b46d1f614e",
+  "transcript_word_count": 3232,
+  "raw_path": "brutos/fontes/yt-r-mjhxt9qcy.md",
+  "treated_path": "tratados/fontes/yt-r-mjhxt9qcy.md",
+  "metadata_path": "brutos/metadados/yt-r-mjhxt9qcy.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

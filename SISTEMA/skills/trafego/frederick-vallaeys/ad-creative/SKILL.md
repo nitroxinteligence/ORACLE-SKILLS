@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-bdda5de2b8e9d7d32f6f
+name: ad-creative-trafego
 description: "Produzir e revisar variações de criativo orientadas por hipótese. Use em Tráfego / Mídia paga."
 metadata:
   departamento: trafego
   especialista: frederick-vallaeys
   skill-id: TRF-MID-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # ad-creative
 
 ## Especialista e contexto

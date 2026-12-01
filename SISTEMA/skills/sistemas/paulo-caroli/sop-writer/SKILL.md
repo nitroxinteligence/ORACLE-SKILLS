@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-7407022907d3940cd2f3
+name: sop-writer
 description: "Documentar SOP com entrada, saída, owner, exceções e controle. Use em Sistemas / Processos."
 metadata:
   departamento: sistemas
   especialista: paulo-caroli
   skill-id: SIS-PRO-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # sop-writer
 
 ## Especialista e contexto

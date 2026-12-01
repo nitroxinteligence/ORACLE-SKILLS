@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-b2e737fa51c06db52463
+name: copy-editing-conversao
 description: "Revisar copy em passes de clareza, especificidade, prova e risco. Use em Conversão / Copy."
 metadata:
   departamento: conversao
   especialista: joanna-wiebe
   skill-id: CNV-COP-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # copy-editing
 
 ## Especialista e contexto

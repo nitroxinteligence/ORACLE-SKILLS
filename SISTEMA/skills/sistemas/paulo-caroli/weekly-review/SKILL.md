@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-5962f92e4f6f6b617a7e
+name: weekly-review
 description: "Executar revisão semanal de decisões, métricas, bloqueios e capacidade. Use em Sistemas / Processos."
 metadata:
   departamento: sistemas
   especialista: paulo-caroli
   skill-id: SIS-PRO-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # weekly-review
 
 ## Especialista e contexto

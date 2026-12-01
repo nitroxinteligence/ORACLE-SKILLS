@@ -1,0 +1,15 @@
+{
+  "source_id": "book-003",
+  "url": "https://paulomaccedo.com/livro-copywriting/",
+  "title": "Copywriting, contribuição de André Cia no prefácio",
+  "author": "Paulo Maccedo, com prefácio de André Cia",
+  "platform": "Site oficial do autor do livro",
+  "status": "official_excerpt_read",
+  "captured_at": "2026-10-27",
+  "published_date": null,
+  "locator": "Seção Aqui está uma amostra grátis, referência ao prefácio pág. 9",
+  "raw_path": "brutos/fontes/book-003.md",
+  "metadata_path": "brutos/metadados/book-003.json",
+  "content_use": "bibliografia-ou-evidencia-textual-limitada-sem-QA-neste-lote",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Research Report"
+  short_description: "Summarize deep research results into markdown report, cover all fields, skip uncertain values."

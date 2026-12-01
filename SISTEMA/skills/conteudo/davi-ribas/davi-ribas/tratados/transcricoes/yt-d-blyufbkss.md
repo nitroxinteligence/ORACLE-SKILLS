@@ -1,0 +1,1238 @@
+---
+id: "dr-tratados-transcricoes-yt-d-blyufbkss"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/D-bLyufBKss.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=D-bLyufBKss"
+source_path: "brutos/davi/youtube_native/D-bLyufBKss.json"
+captured_at: "2026-10-21T18:59:30-03:00"
+sha256: "8c9d5a457a09c442102a0ad8c5c330e7145f8e3e2dd67732fe19d2875c2e704e"
+trust_status: "unreviewed"
+source_id: "yt:D-bLyufBKss"
+source_date: "2025-02-12"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 2938
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Como criar e liderar seu Movimento para escalar no Digital | Hora Idealista #41
+
+Fonte: [Como criar e liderar seu Movimento para escalar no Digital | Hora Idealista #41](https://www.youtube.com/watch?v=D-bLyufBKss). Publicação: 2025-02-12. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/D-bLyufBKss.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunidade-engajada|Comunidade engajada]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:02.12** estamos ao vivo E aí minha gente como é
+- **00:04.44** que vocês estão sejam bem-vindos a mais
+- **00:08.00** uma hora Idealista Nossa Live diária que
+- **00:10.96** obviamente é ao vivo e obviamente também
+- **00:13.12** é diária hoje quero trazer um conteúdo
+- **00:15.24** muito interessante aqui para vocês uma
+- **00:17.32** introdução um pouco maior e um pouco
+- **00:19.04** mais densa do que é criação de movimento
+- **00:22.76** e de Como você consegue utilizar criação
+- **00:25.12** de movimento para liderar o seu mercado
+- **00:28.20** e escalar no mercado digital e eu ouso
+- **00:30.68** dizer o seguinte criação de movimento
+- **00:32.60** não é a melhor forma de escalar no
+- **00:34.36** digital vai se tornar em pouco tempo a
+- **00:36.40** única forma de escalar no digital Porque
+- **00:38.20** o mercado ele muda e conforme o mercado
+- **00:41.04** muda conforme as novas ondas do mercado
+- **00:43.12** aparecem a gente precisa se adaptar a
+- **00:45.60** isso tô meio desfocado né Deixa eu fazer
+- **00:48.12** essa câmera focar em mim aqui ó olha
+- **00:50.36** olha a mágica de como ela do nada foca
+- **00:52.28** em
+- **00:53.40** mim se salabim vai focar em Mim bota no
+- **00:57.72** manual Se pá que acho que no automático
+- **01:00.84** se eu me mexer ela vai ela vai desfocar
+- **01:03.12** vocês estão me vendo bem Vocês estão me
+- **01:04.84** ouvindo bem me digam aí através dos
+- **01:07.16** comentários dá oi para mim aí no chat
+- **01:09.92** quero falar com vocês tão bem gente cara
+- **01:12.56** que que vocês T que entender galera que
+- **01:14.60** criar movimento não é e repito criar
+- **01:18.04** movimento não
+- **01:19.72** é uma
+- **01:21.72** certa um certo luxo de quem já é muito
+- **01:25.00** grande no digital na verdade quando você
+- **01:27.72** cria um movimento é como se você hacke
+- **01:29.52** Asse o o sistema é como se você haasse a
+- **01:31.60** Matrix do mercado digital porque você
+- **01:33.76** consegue gerar audiência muito rápido
+- **01:35.60** você consegue atrair clientes
+- **01:36.84** qualificados muito rápido você consegue
+- **01:38.88** criar uma comunidade muito rápida e você
+- **01:40.72** consegue vender mais muito mais rápido
+- **01:43.48** porque você não depende de funis
+- **01:45.64** extremamente complexos você não depende
+- **01:47.48** de estruturas extremamente sofisticadas
+- **01:49.60** você não depende de uma empresa muito
+- **01:51.20** grande para criar um movimento pelo
+- **01:52.76** contrário criar um movimento te faz
+- **01:54.60** construir uma empresa muito grande criar
+- **01:55.96** um movimento faz você fazer tua
+- **01:57.24** companhia ir muito mais longe tua marca
+- **01:59.04** ir muito mais longe se os clientes se
+- **02:00.52** tornarem muito mais fiéis Mas você não
+- **02:02.48** precisa ter isso previamente para
+- **02:04.24** conseguir criar um movimento na verdade
+- **02:05.88** é o movimento que vai te entregar tudo
+- **02:07.28** isso porque ele é o que toca o teu
+- **02:08.64** cliente no coração e faz as pessoas
+- **02:10.64** prestarem mais atenção em você faz as
+- **02:12.48** pessoas comprarem mais de você faz elas
+- **02:14.60** estarem dispostas a pagar mais pelo que
+- **02:16.40** você vende mesmo que você cobre muito
+- **02:18.52** mais caro que o seu concorrente por
+- **02:19.88** exemplo E aí se a gente tem que entender
+- **02:22.36** uma tese básica aqui para entender o que
+- **02:25.64** que significa criação de movimento e
+- **02:27.88** como que esse troço funciona escreve
+- **02:30.72** aqui para mim nos comentários o negócio
+- **02:32.20** todos vocês já estão familiarizados com
+- **02:34.32** o que é criação de movimento sim ou não
+- **02:36.32** escreve aí escreve sim se você já tá
+- **02:39.72** familiarizado com o que que é criação de
+- **02:41.36** movimento escreve não se você ainda não
+- **02:43.32** tá se isso ainda não é a claridade para
+- **02:45.12** você esse esse conceito ele ainda não tá
+- **02:47.28** claro na sua cabeça escreve aí sim ou
+- **02:51.36** não que que os senhores precisam
+- **02:54.28** entender vamos lá que que vocês precisam
+- **02:56.88** entender quando a gente fala sobre Eita
+- **02:59.60** aqui que eu sumi aqui agora sim quando a
+- **03:02.16** gente fala sobre criação de movimento a
+- **03:04.44** gente tem que entender que toda empresa
+- **03:06.48** toda a marca todo
+- **03:08.00** negócio existe dentro de uma pirâmide de
+- **03:11.44** quatro níveis que a gente chama de os
+- **03:13.16** quatro níveis da
+- **03:15.08** comunicação e nesses quatro níveis de
+- **03:17.48** comunicação tão os quatro tipos de
+- **03:19.72** comunicação que um negócio pode ter no
+- **03:21.68** mercado digital e obviamente quanto mais
+- **03:24.60** para cima dessa pirâmide eu tô mais eu
+- **03:27.16** me diferencio no mercado mais fácil é o
+- **03:29.36** geral audiência eu tenho mais lucro eu
+- **03:32.28** tenho menos Cac e eu tenho mais
+- **03:34.96** LTV Então eu tenho menos custo de
+- **03:37.72** aquisição eu tenho mais lucro que
+- **03:40.04** significa literalmente dinheiro no meu
+- **03:44.76** bolso e eu tenho mais LTV Lifetime value
+- **03:48.68** que é justamente o tempo que o cliente
+- **03:50.92** fica comigo Quais são esses quatro
+- **03:53.12** níveis são quatro tipos de comunicação
+- **03:55.48** são quatro níveis que a comunicação pode
+- **03:57.96** ter a gente tem o primeiro nível que é o
+- **04:00.16** nível empresa comum né e as empresas
+- **04:03.52** comuns Elas costumam ter uma comunicação
+- **04:05.56** que a gente chama de comunicação
+- **04:06.92** utilitária então o que que é uma empresa
+- **04:09.16** comum e uma comunicação utilitária é
+- **04:11.76** aquela comunicação que ela é baseada
+- **04:14.36** simplesmente simplesmente na utilidade
+- **04:17.52** prática do produto Então ela é uma
+- **04:19.72** comunicação que coloca o produto como
+- **04:21.68** foco a rede social do cara coloca o
+- **04:23.52** produto no centro o conteúdo do cara
+- **04:25.64** coloca o produto no centro todas as
+- **04:27.56** ações que ele faz são num geral para
+- **04:30.40** vender o produto E qual o problema disso
+- **04:32.72** aqui tem problema nisso Davi tem
+- **04:34.72** problema nisso e o principal problema
+- **04:36.44** disso é o seguinte quando eu coloco a
+- **04:38.56** minha comunicação centralmente para
+- **04:41.12** falar do meu produto eu per o motivo
+- **04:43.88** princípio lógico por trás esse produto
+- **04:45.76** se tornar interessante pra audiência
+- **04:47.92** porque as pessoas elas não estão
+- **04:49.64** comprando a utilidade das coisas no
+- **04:51.64** geral no geral a gente não compra
+- **04:53.88** utilidade da coisa a gente nem compra
+- **04:55.72** coisa porque coisa pro cérebro humano
+- **04:58.20** não existe vocês têm noção disso o
+- **05:01.16** cérebro humano ele não consegue
+- **05:02.60** compreender coisa o que ele consegue
+- **05:04.24** compreender é significado e aí galera do
+- **05:05.88** Instagram beleza ó se vocês quiserem ver
+- **05:07.96** o que eu tô Desenhando no iPad vem pro
+- **05:09.52** YouTube tá Davi Ribas no YouTube você
+- **05:11.68** pode ir lá pro YouTube agora e ver o que
+- **05:13.08** eu tô desenhando aqui no Instagram Então
+- **05:14.40** vamos lá o nosso cérebro ele não tem a
+- **05:17.56** capacidade de compreender coisa o que
+- **05:20.36** ele compreende é significado o que que é
+- **05:24.12** significado é a história inconsciente
+- **05:27.84** contada por trás de um uma coisa toda
+- **05:31.08** coisa tem uma história e essa história
+- **05:33.60** que existe por trás da coisa é o que faz
+- **05:35.88** eu perceber valor naquilo que eu tô
+- **05:37.40** comprando faz sentido is é a primeira
+- **05:40.84** coisa então vamos lá se se
+- **05:44.68** se
+- **05:46.44** se as pessoas não compram coisa ter a
+- **05:50.32** comunicação do meu negócio simplesmente
+- **05:53.24** focada no produto tem uma comunicação de
+- **05:55.76** empresa comum que comunica produto
+- **05:58.52** produto produto produto produto faz com
+- **06:01.76** que o meu cliente Entenda coisa coisa
+- **06:04.76** coisa coisa coisa se ele entende coisa
+- **06:07.24** ele não entende significado se ele não
+- **06:09.16** entende significado ele não atribui
+- **06:11.72** valor então a pessoa que ela tem a
+- **06:14.24** comunicação utilitária Qual que é o
+- **06:16.24** problema desse nível de comunicação aqui
+- **06:19.00** num geral o problema das pessoas que
+- **06:21.52** estão nesse nível normalmente é qual
+- **06:23.84** normalmente é que esse cara vive a
+- **06:25.52** famosa guerra de preço
+- **06:31.12** então a venda desse F da mãe ela é
+- **06:33.04** baseada em desconto irmão a venda desse
+- **06:34.76** F da mãe é baseada em eu cobro mais
+- **06:37.00** barato eu te dou mais desconto eu te dou
+- **06:39.60** mais bônus por favor compra dificilmente
+- **06:41.96** o cara que tá nesse nível consegue gerar
+- **06:43.64** valor consegue aumentar preço consegue
+- **06:45.24** criar produto novo porque ele Vicia o
+- **06:48.44** cliente dele em seu mais barato porque
+- **06:50.76** você compra uma coisa e esse cara ele
+- **06:53.04** meio que faz alusão a um comportamento
+- **06:54.96** de consumo que é um comportamento de
+- **06:57.12** consumo antigo Como assim Davi um
+- **06:58.84** comportamento de consumo antigo a
+- **07:01.04** geração da sua mãe a geração da tua avó
+- **07:04.12** elas compravam de fato coisa compravam
+- **07:07.36** de fato coisa por que que elas compravam
+- **07:09.40** de fato coisa porque não existia um
+- **07:13.04** processo na publicidade que fazia com
+- **07:16.32** que o marketing fosse um marketing
+- **07:18.48** existencial hoje em dia o marketing ele
+- **07:20.84** é muito mais existencial do que
+- **07:24.76** utilitário Então as pessoas Elas compram
+- **07:27.44** para expressar a própria personalidade
+- **07:29.52** através do consumo Essa é a base a tese
+- **07:32.52** central do capitalismo na geração z nas
+- **07:35.36** gerações antigas na geração x na geração
+- **07:37.72** Alfa isso não acontecia Porque como a
+- **07:40.72** publicidade não era extremamente
+- **07:44.60** massificada como nem todo mundo tinha
+- **07:46.60** televisão como nem todo mundo tinha
+- **07:48.20** rádio como a rede social ela não era uma
+- **07:51.24** coisa que tá no bolso de todo mundo
+- **07:53.12** percebe que não existia nenhum motivo
+- **07:56.24** muito profundo para eu me identificar
+- **07:58.28** com o produto eu não ia me identificar
+- **08:00.72** com a geladeira eu não ia me identificar
+- **08:02.72** com micro-ondas eu não ia me identificar
+- **08:04.64** com sapato eu comprava um sapato porque
+- **08:07.32** eu precisava andar eu comprava um sapato
+- **08:09.80** porque eu precisava andar na rua e na
+- **08:11.48** rua tinha que andar de sapato não tinha
+- **08:13.00** muito essa né quando a televisão
+- **08:15.28** nasce quando a internet nasce
+- **08:18.40** principalmente a publicidade ela toma um
+- **08:21.84** viés existencial o que que isso quer
+- **08:24.16** dizer as pessoas Elas começam a
+- **08:26.00** expressar a própria personalidade
+- **08:28.48** através do consumo e é aqui que a coisa
+- **08:30.60** muda porque a partir do momento que as
+- **08:32.40** pessoas começam a expressar a própria
+- **08:35.28** personalidade através do consumo elas
+- **08:37.76** param de comprar de empresas comuns e
+- **08:41.16** Elas começam a comprar de marcas que é o
+- **08:44.28** segundo nível o que que a marca tem a
+- **08:47.28** marca ela tem uma comunicação que é uma
+- **08:49.28** comunicação emocional que que é
+- **08:52.04** comunicação emocional é quando eu paro
+- **08:54.24** de simplesmente vender um produto falar
+- **08:56.92** da utilidade do produto e eu começo a
+- **08:59.44** vender o significado emocional por trás
+- **09:02.60** desse produto faz sentido se ou não esse
+- **09:06.04** é o segundo nível da comunicação só que
+- **09:10.28** conforme o capitalismo vai crescendo
+- **09:13.88** conforme a televisão vai ficando mais
+- **09:15.60** acessível E conforme as mídias digitais
+- **09:19.16** nascem agora simplesmente ter uma marca
+- **09:22.12** forte também não é mais suficiente isso
+- **09:24.08** aqui entra num nível de saturação alto
+- **09:26.40** por que que entra no nível de saturação
+- **09:27.96** alto cara é só você pensar com comigo
+- **09:29.92** antigamente as marcas elas dominavam
+- **09:32.12** porque elas estavam na televisão ou na
+- **09:34.28** rádio e quem tava na televisão ou na
+- **09:36.24** rádio quem tinha milhões na conta eu
+- **09:38.96** tinha que ter milhões no caixa da minha
+- **09:40.52** empresa para conseguir comprar um
+- **09:41.84** anúncio na televisão eu tinha que ter
+- **09:43.48** milhões no caixa da minha empresa para
+- **09:44.76** conseguir comprar o anúncio na Rádio só
+- **09:46.40** que olha que doideira que aconteceu as
+- **09:48.24** redes sociais chegaram e com a chegada
+- **09:50.20** das redes sociais as marcas começaram a
+- **09:52.80** competir comigo contigo você tem noção
+- **09:55.84** você que tá aqui no Instagram Você tem
+- **09:57.52** noção que essa ferramenta que você tem
+- **09:58.76** na mão que é o seu Instagram compete
+- **10:00.76** diretamente com a coca-cola compete
+- **10:02.96** diretamente com a Dove compete
+- **10:04.88** diretamente com a Harley Davidson
+- **10:06.60** compete diretamente com a Apple compete
+- **10:08.40** diretamente com a Tesla do Elon musk com
+- **10:10.28** a Nvidia por meu irmão Por que que
+- **10:12.76** compete diretamente é só você pensar a
+- **10:15.52** moeda deixou de ser oiro e virou a
+- **10:19.28** atenção quando a Moa virar atenção das
+- **10:22.00** pessoas qualquer pessoa que tem a
+- **10:23.84** atenção das pessoas compete entre si
+- **10:25.96** então ganha o jogo quem consegue criar
+- **10:28.04** uma comunidade
+- **10:29.84** que é o terceiro nível da comunicação
+- **10:31.88** que a gente chama de comunicação
+- **10:34.04** identitária que que é comunicação
+- **10:36.28** identitária a comunicação identitária é
+- **10:38.76** aquela capaz de gerar umais chada
+- **10:42.96** pertencimento então você não tá mais
+- **10:45.00** comprando aquela marca especificamente
+- **10:47.48** Mas você tá comprando a comunidade que
+- **10:49.80** aquela marca representa a tribo que
+- **10:52.68** aquela marca representa tá fazendo parte
+- **10:54.48** da tribo que a marca representa e por
+- **10:56.64** fazer parte da tribo que a marca
+- **10:58.12** representa você compra marca
+- **11:00.36** Então você compra Nike porque você faz
+- **11:02.24** parte da tribo dos esportistas que
+- **11:03.96** querem vencer e não simplesmente porque
+- **11:06.68** você quer um
+- **11:07.64** tênis porque se você quisesse um tênis
+- **11:10.04** teria um tênis mais baratos concorda Por
+- **11:12.24** que que eu preciso comprar Nike se tem
+- **11:14.52** tênis mais barato do que o Nike que que
+- **11:17.00** o Nike tem de
+- **11:18.36** diferente utilitari nada emocionalmente
+- **11:22.48** Talvez Mas identitariamente ele tem
+- **11:25.56** muito diferente porque ele representa
+- **11:27.08** uma tribo ele representa uma comunidade
+- **11:29.60** só que o que que é movimento então Davi
+- **11:31.56** que seria o segundo
+- **11:33.00** nível o o último nível no caso né onde a
+- **11:36.52** comunicação é ideológica o que dá origem
+- **11:39.72** ao nome do meu livro né marketing
+- **11:42.12** ideológico que que que que tem de
+- **11:44.76** diferente aqui que que é um movimento
+- **11:46.80** qual é a diferença de comunidade para
+- **11:49.00** movimento todo movimento tem uma
+- **11:51.20** comunidade dentro Mas nem toda
+- **11:52.76** comunidade tem um movimento porque o que
+- **11:54.80** que acontece quando a minha comunicação
+- **11:56.96** ela é identitária Ou seja eu só tô
+- **11:59.64** focando em criar uma comunidade o jeito
+- **12:01.84** mais rápido de fazer isso é simplesmente
+- **12:04.12** chamar a atenção de uma comunidade já
+- **12:10.08** existente então o que que eu vou fazer
+- **12:12.40** ao invés de criar minha própria
+- **12:14.32** comunidade eu vou servir aos interesses
+- **12:16.60** de uma comunidade já existente por
+- **12:18.72** exemplo as marcas que querem falar com a
+- **12:21.40** galera
+- **12:22.92** LGBT as marcas que querem falar com a
+- **12:25.68** galera mulher as marcas que querem falar
+- **12:28.76** com Os Pretos as marcas que querem falar
+- **12:31.88** só com os gordos as marcas que querem
+- **12:34.80** falar só com os
+- **12:38.36** empresários então eu escolho uma
+- **12:40.72** comunidade já existente e sirvo com a
+- **12:43.92** minha marca aos interesses
+- **12:46.44** dela isso funciona para caramba isso dá
+- **12:50.12** resultado para caramba isso dá dinheiro
+- **12:52.36** para caramba só que tem uma coisa aqui
+- **12:54.24** por trás que as pessoas não falam e eu
+- **12:57.20** quero que vocês que tão aqui
+- **12:59.72** assistindo essa Live digam para mim o
+- **13:01.84** que que é quero que vocês meus alunos
+- **13:04.00** digam para mim o que que é qual é o
+- **13:07.12** problema desse nível de comunicação aqui
+- **13:10.20** qual é o problema de servir aos
+- **13:12.16** interesses de comunidades que já existem
+- **13:14.68** de paltar a minha estratégia de
+- **13:16.32** comunicação a servir os interesses de
+- **13:18.64** comunidades que já existem Qual é que é
+- **13:21.76** o problema disso
+- **13:24.28** aqui vamos ver se vocês sabem escreve aí
+- **13:27.64** nos comentários galera do Instagram
+- **13:29.72** quiser ver o iPad tá no YouTube tá só
+- **13:31.64** jogar dav Rivers no YouTube
+- **13:33.92** lá fechou escreve aí nos
+- **13:38.80** comentários preço é o problema não é
+- **13:41.48** esse o problema eu vou explicar o
+- **13:43.16** problema sabe qual é o problema o
+- **13:45.88** problema é que eu perco a minha
+- **13:48.16** identidade Esse é o problema o problema
+- **13:51.76** é que toda a minha estratégia de
+- **13:53.28** comunicação ela se torna
+- **13:55.36** pautada em cima de servir os interesses
+- **13:58.28** de uma comunidade
+- **14:00.32** então eu viro uma marca que serve os
+- **14:02.68** interesses de uma comunidade já
+- **14:04.88** existente e tento me moldar ao que essa
+- **14:08.44** comunidade é vai chamar atenção vai
+- **14:10.96** chamar atenção vai dar resultado vai dar
+- **14:12.92** resultado vai dar dinheiro vai dar
+- **14:14.44** dinheiro mas eu não consigo dominar
+- **14:16.16** mercado Eu só consigo dominar mercado
+- **14:19.00** quando eu chego no nível de cima que é o
+- **14:20.84** nível movimento que que é movimento é
+- **14:23.96** quando eu crio o meu discurso
+- **14:29.96** para a minha
+- **14:32.40** tribo então é quando essa marca ou esse
+- **14:35.40** Líder ele cria a própria comunidade que
+- **14:39.80** se identifica com um discurso Já
+- **14:42.80** pré-existente que é um discurso que eu
+- **14:45.16** defino então eu defino a cultura da
+- **14:47.24** tribo sacou eu defino o que a tribo
+- **14:49.60** acredita eu defino o que a tribo faz eu
+- **14:52.28** defino Quem somos nós eu defino a
+- **14:54.56** identidade dessa
+- **14:56.68** comunidade então comunidade ou
+- **14:59.60** comunicação
+- **15:01.32** identitária é quando a marca ou o líder
+- **15:05.32** ele escolhe uma tribo que já existe e
+- **15:08.56** serve aos interesses dessa tribo que já
+- **15:10.76** existe isso funciona sim só que você tem
+- **15:14.40** muito grande risco de perder a sua
+- **15:16.24** identidade É um risco enorme de perder a
+- **15:17.96** sua identidade por que que é um risco
+- **15:19.60** enorme de perder a sua identidade porque
+- **15:21.48** imagina se essas pessoas mudam de
+- **15:23.16** opinião e passam a querer uma outra
+- **15:25.04** coisa que não é essa coisa que você
+- **15:26.44** entrega aí acontece como a Jaguar por
+- **15:28.56** exemplo
+- **15:30.84** que precisa mudar todo o seu eixo de
+- **15:33.12** comunicação para servir a uma outra
+- **15:35.24** comunidade e aí e aí você perde a
+- **15:38.44** consistência de longo prazo você perde o
+- **15:41.08** norte você perde aquele eixo narrativo
+- **15:43.36** lembra que a gente falou na Live de
+- **15:44.56** ontem sobre o eixo narrativo vocês
+- **15:46.48** lembram ou não a gente falou ontem eixo
+- **15:48.84** narrativo o meio do caminho discurso
+- **15:50.96** Central aquela tese que eu sempre
+- **15:52.52** defendo se eu sirvo as o interesse de
+- **15:54.96** uma comunidade que já existe a chance de
+- **15:57.40** eu perder essa é muito grande
+- **15:59.00** entendeu então o que que eu vou
+- **16:01.32** fazer eu vou criar o meu movimento e vou
+- **16:04.76** adotar o que a gente chama de
+- **16:09.32** comunicação
+- **16:13.08** ideológica que é justamente eu definir
+- **16:16.92** eu como marca eu como líder definir o
+- **16:23.40** discurso uma vez que eu defino o
+- **16:25.60** discurso esse discurso ele vai chamar a
+- **16:27.84** atenção de uma tribo e eu como
+- **16:32.28** líder passo aar então desejo nessa tribo
+- **16:36.80** através dess
+- **16:41.20** discurso que engaja essa tribo e faz ela
+- **16:44.36** conectar comigo como líder e por conscia
+- **16:46.76** comprar o
+- **16:48.28** Meo
+- **16:49.84** entam então eu faço o processoo em vez
+- **16:53.52** de eu encontrar uma comunidade que já
+- **16:55.52** existe e falar com ela
+- **17:00.52** eu falo uma parada que atrai pessoas que
+- **17:02.84** precisam disso e crio a minha comunidade
+- **17:05.20** conforme a minha cultura aí eu tenho
+- **17:08.24** domínio do longo
+- **17:10.00** prazo Total domínio do longo prazo
+- **17:12.76** porque a cultura que vai ser criada na
+- **17:14.36** comunidade é a minha cultura porque o
+- **17:17.16** pensamento da comunidade é o meu
+- **17:18.64** pensamento porque o desejo da comunidade
+- **17:20.92** é o desejo que eu criei em cima do meu
+- **17:23.00** produto em cima daquilo que a minha
+- **17:25.12** marca pretende entregar pro mundo então
+- **17:28.12** eu tenho facilidade muito maior de ser
+- **17:31.40** consistente porque eu sou consistente na
+- **17:33.84** contagem dessa mesma história porque um
+- **17:36.52** movimento nada mais é que isso o
+- **17:38.44** movimento nada mais é do que um
+- **17:41.52** líder esse Líder comunica pro mundo um
+- **17:46.72** discurso esse discurso
+- **17:49.68** atrai uma
+- **17:53.88** comunidade né uma audiência e essa
+- **17:57.12** audiência a partir do momento que ela
+- **17:58.96** adere à cultura desse Líder adere à
+- **18:02.68** cultura dessa marca né quando eu falo
+- **18:05.16** Líder pode ser líder ou marca Dá no
+- **18:08.12** mesmo ela se forma em uma tribo só que a
+- **18:11.68** tribo a diferença aqui ela é que ela se
+- **18:13.68** formou em cima desse discurso e não o
+- **18:15.76** discurso foi adaptado a ela entendeu o
+- **18:18.12** discurso não foi adaptado para agradar a
+- **18:20.00** tribo a tribo é que se formou em volta
+- **18:21.64** do discurso aí irmão eu consigo dominar
+- **18:24.44** meu mercado aí dificilmente eu consigo
+- **18:27.36** ter concorrente aí o que eu tenho se
+- **18:29.72** torna replicável
+- **18:32.88** entendeu Essa é a grande parada caiu a
+- **18:36.88** Live não apareceu aqui
+- **18:44.20** caiu não caiu não foi merda no meu iPad
+- **18:48.88** faz sentido galera faz sentido galera
+- **18:51.56** Vocês entenderam isso Então essa é a
+- **18:53.64** diferença entre ter uma comunidade
+- **18:55.76** engajada simplesmente e ser líder de
+- **18:59.68** todo líder de movimento tem uma
+- **19:01.52** comunidade engajada Mas nem todo mundo
+- **19:03.64** que tem uma comunidade engajada é líder
+- **19:05.48** de movimento a diferença é o princípio
+- **19:08.04** de onde nasce a coisa a diferença tá na
+- **19:10.92** substância entendeu ou eu criei uma
+- **19:13.88** comunidade em volta do meu discurso e
+- **19:17.16** daquilo que eu tenho para entregar pro
+- **19:18.52** mundo e agora essa comunidade é fiel a
+- **19:20.36** essa comunicação ou eu faço o contrário
+- **19:22.92** eu escolho uma comunidade que já tá
+- **19:24.48** formada e tento agradar ela e eu vou ser
+- **19:26.64** para sempre escravo dos Desejos das
+- **19:28.28** pessoas Só que essa não é a função da
+- **19:30.16** minha empresa Essa não é a função da
+- **19:31.52** minha marca Essa não é a função do meu
+- **19:33.28** conteúdo se a função do meu conteúdo é
+- **19:35.36** educar as pessoas eu preciso que elas
+- **19:37.84** Sigam o meu eixo de comunicação eu
+- **19:40.32** preciso que elas vão pra direção que eu
+- **19:41.88** direciono não eu tentar seguir elas pra
+- **19:43.88** direção que elas estão indo Senão eu
+- **19:45.44** nunca sou um líder e se eu não sou líder
+- **19:48.08** da minha audiência como é que eu quero
+- **19:49.32** ser líder do
+- **19:50.56** mercado Vocês estão entendendo é simples
+- **19:53.92** de entender mas é uma ficha que não cai
+- **19:55.84** pra galera e aí a galera cai numa coisa
+- **19:58.04** vou dar um exemplo para vocês que é
+- **19:59.52** muito prático
+- **20:01.52** né
+- **20:03.32** cara galera do High ticket o High ticket
+- **20:07.24** ele foi uma febre no mercado digital não
+- **20:09.80** ele foi uma febre no mercado
+- **20:12.48** digital como é que essa febre aconteceu
+- **20:15.56** surgiram algumas pessoas vendendo
+- **20:17.36** mentorias caras na internet o que não
+- **20:19.32** tem nada de errado High ticket em si
+- **20:21.08** como produto existe a milênios milênios
+- **20:23.68** É porque a internet existe há
+- **20:25.44** 20 anos mas beleza existe desde que o
+- **20:27.68** mundo é mundo entendeu produto muito
+- **20:28.88** caro consultoria mentoria essa
+- **20:30.32** existe no mundo corporativo desde que o
+- **20:31.96** mundo é mundo tem nada de novo nisso aí
+- **20:33.48** vender coisa cara com reunião de venda
+- **20:35.40** na verdade é o modelo de venda mais
+- **20:36.88** antigo que existe só que uma galera aqui
+- **20:39.40** na internet específico um nicho
+- **20:41.00** específico pensou assim cara e se eu
+- **20:44.56** adotar uma comunicação mais luxuosa isso
+- **20:47.92** eu adotar uma comunicação mais clássica
+- **20:50.00** uma comunicação mais luxury né uma
+- **20:52.32** comunicação mais elegante Será que eu
+- **20:54.52** atraio clientes que compram coisas mais
+- **20:56.64** caras Óbvio porque pessoas mais
+- **20:59.60** ricas
+- **21:01.12** geograficamente sociologicamente
+- **21:03.40** costumam se atrair por uma identidade de
+- **21:07.28** linguagem uma identidade visual uma
+- **21:09.48** identidade verbal de maior elegância
+- **21:11.64** é óbvio né compram marcas de luxo
+- **21:13.92** então se eu tentar replicar essa
+- **21:16.80** comunicação das marcas de luxo na minha
+- **21:19.80** identidade visual na minha identidade
+- **21:21.68** verbal na minha identidade linguística e
+- **21:23.96** qual for Teoricamente eu vou
+- **21:26.64** chamar a atenção dessas pessoas sim e
+- **21:29.96** algumas pessoas conseguiram fazer isso
+- **21:32.12** só que quem que conseguiu fazer isso
+- **21:33.88** Atenção atenção nisso aqui por
+- **21:36.36** favor quem conseguiu fazer isso com
+- **21:38.56** maestria é quem já tinha uma
+- **21:40.44** predisposição a esse tipo de estética
+- **21:43.68** Então quem que funciona tendo uma
+- **21:45.84** estética mais elegante quem que funciona
+- **21:48.40** tendo uma estética mais clássica Quem já
+- **21:50.84** tem em sua própria personalidade e na
+- **21:53.56** personalidade da sua própria Marca essa
+- **21:56.40** estética onde é que acontece merda aí
+- **21:59.56** vamos lá onde é que acontece a merda a
+- **22:01.16** merda acontece no seguinte essa estética
+- **22:03.84** ela começa a ficar
+- **22:06.36** estereotipada então ao invés de eu
+- **22:08.96** ajudar as pessoas a construírem uma
+- **22:11.32** estética e a construírem um padrão de
+- **22:13.64** linguagem e a construirem no geral uma
+- **22:15.68** Vibe né porque o segredo de construir
+- **22:18.28** movimento é construir uma Vibe eu
+- **22:19.84** preciso construir a minha vibe beleza ao
+- **22:23.24** invés de eu construir a minha vibe de
+- **22:25.72** acordo com a personalidade que é subst
+- **22:28.80** da minha marca quer dizer que é da
+- **22:30.80** Essência que é minha mesmo que que eu
+- **22:33.28** faço eu vou lá e compro um estereótipo
+- **22:37.44** de estética elegante E aí fica aquele
+- **22:40.68** monte de adolescente cheio de espinho
+- **22:42.44** usando um terno que parece o terno do
+- **22:44.80** pai num num fundo do século 30 do século
+- **22:48.92** 30 do século X
+- **22:51.48** entendeu tocando violino fumando charuto
+- **22:55.16** dizendo que é católico e falando não
+- **22:56.96** agora eu sou clássico portanto eu vendo
+- **22:58.84** High ticket s qual que é o problema
+- **23:01.28** disso Que que é isso isso é justamente é
+- **23:03.76** essas pessoas que que elas estão fazendo
+- **23:05.72** elas estão tentando fazer uma
+- **23:07.12** comunicação utilitária elas estão
+- **23:09.80** tentando pegar essa
+- **23:11.60** comunidade entre aspas clássica e
+- **23:14.56** conservadora e criar uma imagem
+- **23:16.72** estereotipada para tentar ass servir os
+- **23:18.96** interesses dessa comunidade só que onde
+- **23:21.08** é que dá a merda aí a merda é que o cara
+- **23:22.96** não é assim irmão ele nunca foi
+- **23:26.40** assim você não é assim de verdade você
+- **23:30.44** tá tentando Reproduzir uma cultura que
+- **23:32.20** não é a sua cultura você tá tentando
+- **23:34.48** Reproduzir uma história que não é a sua
+- **23:36.00** história você tá tentando Reproduzir uma
+- **23:38.32** estética que não é a sua estética então
+- **23:40.24** fica feio fica estereotipado fica fica
+- **23:43.48** fica
+- **23:44.96** caricato
+- **23:48.68** percebe sendo que não precisa disso para
+- **23:52.00** vender algo caro porque o processo de
+- **23:53.80** vender uma coisa cara tem muito mais a
+- **23:55.84** ver com uma noção mercadológica de você
+- **23:57.92** ter algo com uma pequena oferta e uma
+- **24:01.56** alta demanda e por isso pode ser caro ou
+- **24:04.68** seja é e tem pouco se é e tem
+- **24:07.12** pouco pode ser caro é mais isso
+- **24:09.52** entendeu a lógica da venda do produto
+- **24:12.32** caro é mais essa e mais o tipo de
+- **24:13.92** público também nem todo mundo tem que
+- **24:16.08** vender caro saiam dessa
+- **24:18.64** esquizofrenia Entendeu essa
+- **24:21.00** esquizofrenia clássica as pessoas vivem
+- **24:23.96** no digital agora uma esquizofrenia cara
+- **24:27.04** e são várias tribos esquizofrênicas e a
+- **24:29.56** maior parte das pessoas Quer tentar
+- **24:31.60** agradar Alguma delas vamos listar aqui
+- **24:34.76** junto Quais são as tribos
+- **24:37.28** esquizofrênicas do digital eu conheço
+- **24:39.76** alguns Alguns
+- **24:41.28** esquizofrênicos vocês conhecem vamos lá
+- **24:43.88** ó primeira Tribo esquizofrênica do
+- **24:46.36** digital que existe tá a bolha católica
+- **24:51.08** conservadora
+- **24:52.84** clássica século XIX violino Tem uma
+- **24:56.64** galera que eu conheço que realmente é
+- **24:58.00** assim Beleza e que essas pessoas que
+- **25:00.48** realmente são assim que aquilo faz parte
+- **25:02.76** da autenticidade delas cara tá tudo
+- **25:04.40** certo eu acho maravilhoso eu gosto eu
+- **25:06.92** não tô criticando quem é assim de
+- **25:08.44** verdade eu tô criticando os
+- **25:11.28** esquizofrênicos a galera a galera que
+- **25:14.40** que tenta replicar uma estética que não
+- **25:16.08** é a própria estética que tenta replicar
+- **25:17.80** uma estética que não é a própria
+- **25:19.80** entendeu tenta replicar uma história que
+- **25:21.92** não é a sua E aí fica caricato para
+- **25:23.80** diabo entendeu então vamos lá primeira
+- **25:26.12** galera a bolha católica conservadora
+- **25:29.72** elegante clássica do século X né a casa
+- **25:33.28** toda de madeira o charuto a barba né
+- **25:37.52** todo mundo fez uma mistura um sambar
+- **25:40.24** Love meio louco de Ítalo marcile com
+- **25:42.32** Olavo de Carvalho entendeu e retrato do
+- **25:45.64** João Mena aí o cara faz ess essa mistura
+- **25:48.28** ele pega umas do olab de Carvalho
+- **25:50.56** um do Italo
+- **25:52.08** marcile
+- **25:53.88** né Faz um retrato assim ó fazendo uma
+- **25:56.60** cara de peido
+- **26:01.68** n fuma um cigarro e pronto pronto
+- **26:05.60** conservador né conservador de
+- **26:08.32** nenhuma entendeu conservador de
+- **26:11.20** nenhuma eu tenho aula com Italo marcile
+- **26:14.08** tá gente eu faço parte lá do do clube
+- **26:16.88** Atlântico dele que é um clube fechado da
+- **26:18.76** faculdade dele ontem à tarde eu tava
+- **26:20.44** tendo aula com ele e o próprio Ítalo
+- **26:23.00** quer quem essa galera copia não tem nada
+- **26:24.72** dessa o cara é um cara normal ele
+- **26:26.68** acha que todo mundo tem que virar
+- **26:27.84** católico acha mas é a crença dele
+- **26:29.56** tá tudo massa o cara é um cara incrível
+- **26:31.72** tem uma uma um coração do tamanho do
+- **26:34.32** mundo é um sujeito do bem
+- **26:39.08** entendeu ele tem as convicções dele tem
+- **26:41.56** as convicções dele ele tem a estética
+- **26:42.96** dele tem a estética dele mas é a
+- **26:44.52** estética dele dele
+- **26:47.20** dele Davi você adora o Ítalo adora Então
+- **26:49.84** por que que você não reproduz a estética
+- **26:51.24** dele porque eu tenho a minha
+- **26:52.16** estética porque eu tenho as minhas
+- **26:54.24** convicções Muitas delas são exatamente
+- **26:56.64** iguais a do Ítalo exatamente iguais
+- **26:59.52** exatamente iguais Muitas delas são muito
+- **27:01.64** parecidas com as do Mena outras não Eu
+- **27:04.40** discordo do Mena discordo do do do do do
+- **27:07.40** Ítalo discorda desses caras em outras 1
+- **27:09.56** milhão de coisas e concordo em outras 1
+- **27:11.24** milhão de coisas é assim que o ser
+- **27:12.60** humano funciona bicho Por que que
+- **27:14.80** deveria ser
+- **27:16.44** diferente por que que deveria ser
+- **27:18.56** diferente por que que eu tenho que ter
+- **27:20.00** uma compatibilidade
+- **27:22.40** né exata com uma pessoa tem que ser
+- **27:25.08** exatamente igual aí essa galera reproduz
+- **27:27.52** então o cara ele Não era nem católico
+- **27:29.68** Não era nem conservador e não era nem
+- **27:31.36** clássico do nada ele vai lá tira um
+- **27:33.36** retrato meia boca fazendo uma cara de
+- **27:35.36** peido né fazendo a cara de mal mete um
+- **27:39.68** cigarro um monte de livro que ele nunca
+- **27:42.12** leu atrás da da do negócio dele começa a
+- **27:46.36** falar com a mãozinha assim o que é o que
+- **27:49.64** é High
+- **27:51.16** ticket como atrair clientes
+- **27:54.96** qualificados O que são os valores da
+- **27:57.56** família Ah tomar no cu meu irmão tava
+- **27:59.68** tocando PR pornografia três
+- **28:01.72** semanas atrás velho que valores que
+- **28:04.44** família entendeu me ppe me ppe ó tua
+- **28:09.12** cara de irmão dá para ver
+- **28:10.60** irmão dá para ver cara família o quê que
+- **28:13.64** valores o que sabe nem que que é valores
+- **28:16.00** entendeu Aí o cara vem não por qu
+- **28:18.68** por São Tomás de Aquino Tu leu São Tomás
+- **28:21.72** dequino não leu São Tomás de Aquino você
+- **28:24.00** não leu São Tomás de Aquino que eu sei
+- **28:25.76** não leu não leu São Tomás de Aquino Tu
+- **28:28.24** não entende São Tomás aquilo tu lê
+- **28:29.76** Segredo da Mente Milionária irmão você
+- **28:31.20** lê Pai Rico Pai Pobre entendeu Essa é a
+- **28:33.72** verdade essa é a verdade então vá ser
+- **28:36.12** clássico no meu ovo vida intelectual é
+- **28:38.80** meu ovo entendeu Não Adianta De nada
+- **28:41.12** falar vida intelectual Tu não entende
+- **28:43.16** meu irmão tu não é capaz de entender
+- **28:45.12** sabe
+- **28:47.92** Aristóteles tu não é capaz de ler livro
+- **28:50.28** de estoicismo Tu leu Marco Aurélio e não
+- **28:52.84** entendeu sacou ou seja esse cara não é
+- **28:56.80** isso de verdade tem um coisa de errada
+- **28:58.72** nisso nada de errado nisso nada de
+- **29:00.88** errado nisso tá tudo bem ele só não é
+- **29:02.80** clássico nem vida intelectual nem
+- **29:05.52** conservador e nem família o que tá tudo
+- **29:08.48** bem Eu discordo de um monte de coisa
+- **29:10.48** discordo de um monte de coisa eu sou
+- **29:11.76** assim não sou assim eu sou de outro
+- **29:13.04** jeito mas tá tudo bem Se o cara quer
+- **29:15.00** criar uma estética é muito mais valioso
+- **29:17.56** e muito mais bonito que ele cria uma
+- **29:19.20** estética que é dele se o cara quer criar
+- **29:22.24** uma cultura é muito mais valioso que ele
+- **29:23.76** cria a cultura que é dele se o cara quer
+- **29:26.04** expressar alguma coisa Quer comunicar
+- **29:27.52** alguma coisa a é muito mais bonito
+- **29:29.12** que ele comunique do jeito dele Vocês já
+- **29:31.52** viram por exemplo o Instagram do Rafa
+- **29:33.56** Brito Vocês já viram o Instagram do Rafa
+- **29:36.12** Brito cara o Rafa Brito é um cara que eu
+- **29:37.84** adoro mano o cara faz um vídeo com
+- **29:40.52** aquela barriguinha de chope dele Aquela
+- **29:43.28** camisa de time de futebol entendeu
+- **29:45.24** Aquela camisa de cara comum com a
+- **29:47.52** geladeira dele atrás e faz uns conteúdos
+- **29:50.88** bons para o cara é competente
+- **29:53.08** para tem uma empresa maneira
+- **29:56.08** e vende mais High ticket do que que
+- **29:58.20** todos esses caras dos valores e da
+- **29:59.80** família e da vida intelectual do Brasil
+- **30:02.68** todos esses garotos novos novos
+- **30:05.64** conservadores aí que que de
+- **30:07.52** conservadores não tem nada entendeu que
+- **30:09.56** na verdade não conservam nada são um
+- **30:12.28** bando de hipócritas não S entendeu a
+- **30:14.56** autenticidade é a coisa mais bonita do
+- **30:16.00** mundo galera você entender isso entendeu
+- **30:17.76** autenticidade é a coisa mais bonita do
+- **30:19.60** mundo não tem nada mais bonito nesse
+- **30:22.20** mundo do que ver alguém manifestando por
+- **30:24.88** inteiro a sua mais por Essência tem nada
+- **30:28.32** mais bonito nesse mundo você vê o cara
+- **30:30.36** comunicando você vê o cara
+- **30:33.92** criando entendeu Você vê o cara fazendo
+- **30:36.80** o conteúdo dele sem elegância porque ele
+- **30:40.12** não é um cara elegante tá tudo bem velho
+- **30:42.36** nem todo mundo precisa ser elegante e se
+- **30:44.08** ele for elegante se ele for elegante que
+- **30:45.88** ele seja mas que ele seja o que ele é é
+- **30:48.08** por isso a minha frase torna-te quem tu
+- **30:50.28** és entendeu eu não tenho nada contra a
+- **30:53.00** estética clássica e elegante eu gosto eu
+- **30:55.40** gosto de usar social eu gosto de ler
+- **30:57.48** filosof
+- **30:58.52** eu gosto de Grécia antiga eu gosto de
+- **31:00.88** manter coisas clássicas e tradicionais
+- **31:03.72** eu sou um cara que conserva as tradições
+- **31:06.84** eu Davi Ribas eu Davi
+- **31:09.48** Ribas eu admiro a elegância eu acho
+- **31:12.96** bonito eu adora a estética clássica eu
+- **31:15.48** acho
+- **31:16.96** bonito entendeu mas eu acho bonito se eu
+- **31:21.24** acho bonito eu uso o que eu tô
+- **31:23.76** dizendo não é que isso é ruim entendam o
+- **31:25.48** que eu tô dizendo é o problema e o Feio
+- **31:28.56** é você ser o que você não é esse é o
+- **31:31.24** Feio sacou Esse é o ridículo é o cara se
+- **31:34.52** fingir de clássico conservador e tananã
+- **31:37.04** sendo que ele não é aí o cara vira uma
+- **31:38.60** de um estereótipo de arquétipo do
+- **31:40.40** governante só que no final das contas no
+- **31:42.28** final das contas o cara olha é um
+- **31:43.88** do é um moleque que não tem
+- **31:46.08** nada de valores não tem nada de família
+- **31:47.68** não tem nada de nada que ele prega lê
+- **31:49.84** segredos da mente milionária e fica
+- **31:51.36** pagando de intelectual sacou Essa é a
+- **31:54.56** primeira bolha beleza essa é a primeira
+- **31:56.48** bolha do digital que eu ao acho
+- **31:58.16** engraçada a segunda bolha que eu acho
+- **32:00.12** engraçada galera é é é é o Worship é o
+- **32:03.72** Worship digital Boy Vocês já viram
+- **32:06.04** Worship digital Boy que é outra bolha né
+- **32:08.56** é outra bolha é a galera da igreja da
+- **32:11.60** parede preta é a galera do do Worship
+- **32:14.56** digital boy é a galera do do meios
+- **32:18.32** espirituais para conseguir vantagens
+- **32:21.52** materiais Rolex em nome de Jesus
+- **32:24.88** né que no fundo no fundo também não tem
+- **32:27.64** nada n de errado vamos lá também não tem
+- **32:31.04** nada de errado nenhuma dessas coisas que
+- **32:32.96** eu tô citando para vocês eu desgosto
+- **32:35.52** algumas eu não me identifico algumas
+- **32:37.84** dessas culturas algumas dessas estéticas
+- **32:39.84** alguns desses macr movimentos porque tem
+- **32:42.84** vários movimentos dentro desses macr
+- **32:44.92** movimentos vários deles eu não me
+- **32:47.12** conecto vários deles eu não concordo
+- **32:49.88** vários deles eu não sigo mas eu não
+- **32:55.28** desgosto eu não acho eles errados pelo
+- **32:58.20** contrário cara se a pessoa tá feliz se
+- **32:59.44** ela tá fazendo um negócio que faz bem
+- **33:00.60** para ela ela que faça Qual é o
+- **33:03.84** problema o problema é que no digital
+- **33:07.92** todo mundo virou especialista em Jesus
+- **33:10.08** Cristo e todo mundo ficou especialista
+- **33:12.56** em Teologia e todo mundo ou é vida
+- **33:15.80** intelectual ou é o rei do Worship e é o
+- **33:18.96** rei da teologia e sabe todos os
+- **33:20.84** princípios bíblicos irmão tu leu o café
+- **33:22.84** com Deus Pai
+- **33:28.00** que é a mesma coisa que Segredo da Mente
+- **33:29.44** Milionária só que do outro lado entendeu
+- **33:31.76** É é é o é o trabalho 4 horas por semana
+- **33:34.16** da espiritualidade
+- **33:36.44** entendeu bicho tá tudo bem Tá tudo bem
+- **33:39.52** mas assim essa não é a sua estética tu
+- **33:43.32** não é isso tem um monte de gente que não
+- **33:46.64** é isso e fica tentando
+- **33:48.40** ser E aí eu falo isso e ele fala não
+- **33:51.16** então eu tem que ser o qu eu tem que ser
+- **33:52.44** o Pati mama aí ele vai para uma outra
+- **33:55.60** parada né ele vai para uma outra da
+- **33:57.96** parada que beleza Ou ele é católico dos
+- **34:01.52** valores e das tradições e aí é uma
+- **34:03.92** bolinha ou não ou agora ele começa todo
+- **34:07.56** o cpl dele fazendo um culto e tudo é
+- **34:11.80** Jesus e tudo é Cristo e Cristo quer que
+- **34:14.20** você compre irmão tudo bem você vender
+- **34:16.48** seu produto na internet eu vendo meu
+- **34:17.92** produto na internet mas Jesus tem nada a
+- **34:19.48** ver com isso
+- **34:20.80** brother Jesus tem nada a ver com isso
+- **34:24.56** nada a ver com isso Ah mas eu sou sou
+- **34:27.88** crente Tudo bem tu ser crente irmão
+- **34:29.80** crente é
+- **34:30.96** massa que legal tem uma pessoa do bem
+- **34:33.36** Tem uma pessoa de coração tem uma pessoa
+- **34:35.00** que cuida das pessoas que segue os
+- **34:37.08** princípios de Cristo sou uma pessoa boa
+- **34:39.88** que cuida das pessoas que faz caridade
+- **34:41.64** que caramba sabe tá sempre com sorriso
+- **34:44.88** no rosto que ama oo próximo que
+- **34:46.80** maravilha mano vai pra igreja é legal
+- **34:50.44** vai lá entendeu Só não vai no rachal
+- **34:53.32** marará tá bom aí é também
+- **34:55.56** Pentecostal é sacanagem beleza aí o
+- **34:57.76** desgosto mesmo aí eu desgosto mesmo
+- **34:59.72** entendeu ah respeito a parede preta
+- **35:02.36** respeito o católico respeito o Pati mama
+- **35:04.88** respeito o macumbeiro mas racha é
+- **35:07.88** sacanagem Aí é que aí já vira
+- **35:10.48** manipulação mas esse é outro papo o
+- **35:11.92** ponto não é esse
+- **35:13.28** cara o ponto não é esse o ponto é se o
+- **35:17.20** cara não vai pro warship ele vai pro
+- **35:18.88** Pati mama e aí vai pro aí vira o aí vira
+- **35:21.48** o esquis noté né viro jovem Místico
+- **35:24.80** Esotérico que tudo são as energias e
+- **35:27.84** tudo é a vibração e tudo são os
+- **35:29.76** obsessores e o cara só quer uma da
+- **35:31.88** desculpa para fumar maconha entendeu
+- **35:34.16** Essa é a realidade o cara quer uma
+- **35:36.20** desculpa ficar chapado Quer fumar
+- **35:37.48** maconha fuma maconha mano mas não não
+- **35:39.60** diz que você tá dentro do astral e não
+- **35:42.80** sei o qu e é o seu Eu superior falando
+- **35:45.64** com você cara não é é uma planta que dá
+- **35:47.60** um
+- **35:48.68** barato o que eu tô tentando dizer gente
+- **35:52.56** é torna-te quem tu és sejam o que vocês
+- **35:56.96** são
+- **35:58.24** não tentem ser uma outra coisa a não ser
+- **36:01.44** aquilo que vocês Realmente são e o jeito
+- **36:04.88** mais autêntico o jeito mais magnético e
+- **36:08.44** o jeito mais vendedor de high ticket ou
+- **36:11.80** De low ticket ou do que seja o seu jeito
+- **36:15.68** mais magnético para a audiência sempre
+- **36:18.72** vai ser o jeito que você é mesmo sempre
+- **36:21.80** forçar nada sempr precisa tentar ser
+- **36:24.28** alguma coisa Ah agora eu vou tentar ser
+- **36:27.36** do Worship porque eu acho que a minha
+- **36:29.36** audiência é Worship então eu vou tentar
+- **36:30.96** ser crente porque eu acho que a minha
+- **36:32.00** audiência é crente se fodeu irmão tua
+- **36:34.12** audiência não vai conectar com você por
+- **36:37.28** quê Porque tu não é isso se tu for de
+- **36:39.76** verdade tudo bem aí tu é mas se tu não
+- **36:42.00** for não tenta ser ah Davi Mas eu sou
+- **36:44.64** jovem Místico beleza tu é de verdade sou
+- **36:47.16** Então seja mas não tenta ser tentar ser
+- **36:51.24** que é a merda a parade é ser aquilo que
+- **36:53.72** é natural para você aquilo que você
+- **36:55.52** realmente se identifica e e não tô
+- **36:57.88** falando só de
+- **36:58.92** religião falando de qualquer coisa
+- **37:01.40** falando a nível de espiritualidade a
+- **37:03.68** nível estético no caso de o tipo de foto
+- **37:06.40** o tipo de cor o tipo de estilo entendeu
+- **37:08.88** tenha o seu estilo aprenda a a a
+- **37:12.44** construir um estilo próprio essa é a
+- **37:15.84** coisa mais bonita que
+- **37:17.88** tem tá fazendo sentido galera ou ou
+- **37:20.60** ficou confuso entendam eu não tô
+- **37:22.72** criticando nenhuma dessas partes
+- **37:24.48** entendeu o que eu tô criticando são os
+- **37:26.36** estereótipos
+- **37:29.84** Beleza beleza que fique claro o que eu
+- **37:33.48** tô criticando são os falsos estereótipos
+- **37:36.36** essa necessidade identitária que o cara
+- **37:38.80** tem de entrar num estereótipo que não é
+- **37:41.32** dele entendeu E aí tem vários tem a
+- **37:43.28** galera do todis tem a galera do Worship
+- **37:47.00** tem a galera da Macumba tem a galera
+- **37:50.64** da jovem Místico tem o católico
+- **37:53.64** tradicional dos valores Entendeu essa
+- **37:56.36** toda
+- **37:58.56** entendeu tem vários tem vários tem
+- **38:00.68** vários tem vários tem vários Mas o
+- **38:03.84** problema não é esse se você realmente
+- **38:06.84** faz parte de uma dessas tribos mostre
+- **38:09.56** você não tem que se esconder para
+- **38:11.32** agradar a sua audiência acho que esse é
+- **38:12.96** o grande ponto você não precisa se
+- **38:15.80** esconder ou tentar ficar se moldando
+- **38:18.56** para agradar tribos que não são as suas
+- **38:20.60** para agradar culturas que não são as
+- **38:22.28** suas a coisa mais bonita que tem a coisa
+- **38:24.40** mais legal que tem é você criar tua
+- **38:27.52** cultura e atrair as pessoas que
+- **38:28.80** naturalmente se conectam com
+- **38:31.16** isso as pessoas que naturalmente fazem
+- **38:33.84** parte desse mesmo
+- **38:35.88** meio estético e desse mesmo meio
+- **38:38.40** semiótico que você faz parte essa é a
+- **38:40.84** coisa mais maneira entendeu é a coisa
+- **38:42.56** mais legal é é a parada mais leve é o
+- **38:45.16** jeito mais simples de fazer porque dá
+- **38:47.48** muito menos trabalho e a hora que vocês
+- **38:49.76** entenderem que tentar fingir um uma
+- **38:52.28** coisa que vocês não
+- **38:54.64** são é muito mais difícil a hora que
+- **38:58.00** vocês entenderem que a máscara ela é
+- **39:00.08** muito mais
+- **39:01.80** pesada a coisa muda na tua cabeça a
+- **39:05.60** coisa muda verdadeiramente na sua cabeça
+- **39:07.72** e você começa a ter uma outra um outro
+- **39:09.56** estilo um outro gosto um outro jeito de
+- **39:11.76** lidar com o seu posicionamento e com a
+- **39:14.48** sua comunicação porque ela se torna uma
+- **39:16.44** comunicação
+- **39:17.52** autoral Ou seja você tá parando de
+- **39:19.80** reproduzir mensagens que não são suas
+- **39:22.04** você tá parando de tentar Honrar tribos
+- **39:24.08** que não são suas você tá parando de de
+- **39:26.24** de tentar fazer parte da Patotinha
+- **39:28.36** porque percebe se o teu desejo for um
+- **39:31.36** desejo de pertencimento absoluto você
+- **39:34.32** nunca vai conseguir liderar o movimento
+- **39:36.88** porque o líder de movimento Ele é aquele
+- **39:38.68** que
+- **39:40.36** manipula o
+- **39:42.36** pertencimento a seu favor ele cria
+- **39:45.20** pertencimento na sua comunidade mas ele
+- **39:47.68** em si é ausente de pertencimento ele
+- **39:49.72** pertence a si próprio é bonito isso mas
+- **39:53.36** é como se o líder de movimento ele fosse
+- **39:55.64** sempre um antídoto de si mesmo porque eu
+- **39:58.88** crio um movimento e Gero nas pessoas nos
+- **40:01.48** meus clientes e na minha audiência
+- **40:03.40** pertencimento à comunicação da minha
+- **40:05.60** marca pertencimento à cultura da minha
+- **40:07.12** marca pertencimento aos valores da minha
+- **40:08.68** marca aos princípios da minha marca a a
+- **40:10.92** a a a toda a identidade de linguagem que
+- **40:12.88** eu tô
+- **40:14.20** construindo mas eu não pertenço a outro
+- **40:17.52** eu pertenço ao meu próprio movimento eu
+- **40:19.16** pertenço a essa mesma identidade essa
+- **40:20.96** mesma cultura essa mesma visão que é a
+- **40:23.36** minha não que é a de outro que eu tento
+- **40:25.92** reproduzir é a minha
+- **40:29.72** entendeu é a minha então eu pertenço à
+- **40:32.16** minha cultura eu pertenço à minha
+- **40:34.48** tribo só que bicho sabe qual é a merda
+- **40:37.68** aqui vocês querem saber qual é a merda
+- **40:40.24** aqui a merda aqui é uma só você tem que
+- **40:44.72** ter a capacidade de produzir suas
+- **40:46.32** próprias ideias e é aqui que é a coisa
+- **40:48.04** mais difícil aí eu faço uma pergunta
+- **40:50.16** para vocês que é uma pergunta sincera
+- **40:52.12** mesmo e autêntica para vocês das suas
+- **40:55.24** ideias hoje das ideias que você
+- **40:58.64** reproduz quantas são realmente
+- **41:01.44** suas quantas das coisas que você ensina
+- **41:04.24** você realmente
+- **41:05.76** pensou quantas das opiniões que você dá
+- **41:08.56** você você foi quem formulou na sua
+- **41:11.40** cabeça essas opiniões você questionou e
+- **41:14.84** você formulou você
+- **41:17.12** pensou é o que você
+- **41:21.56** acha
+- **41:25.28** quantas muitos de vocês não crescem na
+- **41:28.00** internet digo mais a maioria de
+- **41:30.56** vocês continua
+- **41:32.68** estagnado os que estão estagnados os que
+- **41:35.24** não estão estagnados simplesmente não se
+- **41:37.24** identifiquem com isso mas os que estão
+- **41:39.92** estagnados
+- **41:41.60** escutem Tu é um Frankenstein mano tem é
+- **41:46.00** uma de um Frankenstein de um monte
+- **41:47.84** de gente e tem tudo menos você aí aí não
+- **41:52.52** vai aí não vai aí não vai aí não vai não
+- **41:54.44** vai nunca não vai nunca não vai nunca
+- **41:55.96** não vai nunca
+- **41:58.84** Ah mas o Fulano tem esse estilo e
+- **42:00.80** explodiu é óbvio que o Fulano tem esse
+- **42:02.44** estilo e explodiu é porque é o estilo
+- **42:04.16** dele Ah mas o Fulano deu essa opinião e
+- **42:07.00** explodiu é óbvio que Fulano explodiu
+- **42:08.56** Essa é a opinião dele Fulano é assim de
+- **42:11.68** verdade ele não tá forçando Então isso é
+- **42:14.56** ser líder de movimento isso é liderar um
+- **42:17.60** movimento isso é a comunicação
+- **42:18.92** ideológica é quando eu sou capaz de
+- **42:20.64** construir um estilo uma cosmovisão e uma
+- **42:24.44** visão de mundo num geral que é própria
+- **42:26.64** que é minha e eu transmito essa visão
+- **42:30.08** para gerar pertencimento e desejo numa
+- **42:32.08** comunidade para que ela compre o meu
+- **42:35.40** produto beleza essa é a parada Essa é a
+- **42:39.36** parada e aí fica fácil criar um
+- **42:41.04** movimento por que que fica fácil criar
+- **42:43.28** um movimento porque eu me
+- **42:45.60** diferencio eu conecto com as pessoas
+- **42:48.24** certas eu atraio uma audiência muito
+- **42:50.72** mais
+- **42:51.64** qualificada e o principal e o principal
+- **42:55.96** eu não preciso criar
+- **43:00.40** nada não preciso criar nada como assim
+- **43:03.92** não preciso criar nada Davi qual vai ser
+- **43:05.84** o meu discurso o que já é seu você só
+- **43:07.64** precisa organizar dentro da metodologia
+- **43:09.80** qual vai ser o meu posicionamento o que
+- **43:11.32** já é seu só que você vai deixar o que tu
+- **43:13.76** é
+- **43:16.76** intencional
+- **43:20.16** entendeu É muito mais sobre deixar o que
+- **43:23.96** tu é intencional
+- **43:27.52** para atrair quem você quer falar do que
+- **43:29.52** tentar ser uma coisa que você não
+- **43:31.80** é é pegar do que eu sou aquilo que
+- **43:34.44** conecta com meu público é pegar daquilo
+- **43:36.16** que eu realmente tenho o que faz mais
+- **43:37.96** sentido PR minha agenda de campanha não
+- **43:42.16** contrário faz
+- **43:44.28** sentido Esse é o primeiro passo para
+- **43:46.92** liderar o seu movimento o primeiro passo
+- **43:49.28** para liderar o seu movimento é ser
+- **43:51.56** essencialmente convicto da sua
+- **43:54.00** visão essencialmente convicto da sua
+- **43:56.28** visão o que eu tô dizendo preciso saber
+- **43:58.16** o que eu quero dizer eu preciso saber
+- **43:59.44** com quem eu quero falar e acima de tudo
+- **44:02.16** eu preciso saber quem eu
+- **44:04.12** sou ah Davi mas eu não sei quem eu sou
+- **44:07.48** então vá pra terapia meu irmão então vá
+- **44:10.24** pra terapia
+- **44:12.56** entendeu não é
+- **44:14.96** comigo eu não tenho como te dizer quem
+- **44:17.64** você é Davi quem eu sou não sei
+- **44:21.00** Se tu não sabe Tu acha que eu vou
+- **44:22.88** saber eu sei quem eu sou eu sei o que eu
+- **44:27.16** tenho a dizer eu sei o que a minha
+- **44:28.80** empresa faz eu sei o tipo de pessoa que
+- **44:31.88** eu ajudo eu sei os problemas que eu
+- **44:33.88** resolvo tu tem que saber também e ter
+- **44:35.52** convicção disso o suficiente para
+- **44:37.20** conseguir ter
+- **44:39.28** congruência e conseguir ser
+- **44:42.20** consistente porque a Frankenstein iação
+- **44:45.16** da personalidade ela cria uma
+- **44:46.88** inconsistência de linguagem e essa
+- **44:49.64** inconsistência de linguagem é o que
+- **44:51.56** torna volátil seu resultado entenderam
+- **44:55.84** ou não vou repetir
+- **44:57.88** escrevam se Vocês entenderam aqui
+- **44:59.96** embaixo quando
+- **45:02.08** eu não consigo clarear uma única
+- **45:05.96** mensagem um único discurso central e eu
+- **45:08.52** consigo entender quem sou eu o que que
+- **45:10.72** eu tenho para entregar pro mundo e
+- **45:12.16** porque as pessoas deveriam ouvir isso
+- **45:14.28** aqui eu não consigo ser consistente eu
+- **45:17.16** Gero uma inconsistência de linguagem eu
+- **45:19.32** mudo muito e conforme eu fico mudando
+- **45:22.48** muito eu não consigo gerar marca eu não
+- **45:25.88** consigo gerar lembrança
+- **45:27.80** no que eu não consigo gerar lembrança as
+- **45:29.88** pessoas vão ter uma dificuldade muito
+- **45:31.16** maior de prestar
+- **45:33.60** atenção de lembrar de mim e meu
+- **45:36.28** resultado fica tão volátil quanto a
+- **45:38.12** minha Crise
+- **45:42.36** existencial meu resultado ele é tão
+- **45:44.32** volátil quanto a minha Crise
+- **45:46.24** existencial ele é tão imprevisível
+- **45:48.64** quanto a minha própria cabeça quant a
+- **45:51.28** minha própria
+- **45:52.36** personalidade contra a minha própria
+- **45:54.52** certeza do que eu quero
+- **45:55.92** falar pro mercado pro cliente isso faz
+- **46:01.24** sentido gente ressoa com
+- **46:04.08** vocês diz aí sim ou não escreve aí nos
+- **46:07.48** comentários torna-te quem tu
+- **46:09.56** és torna ter quem tu és essa é uma frase
+- **46:12.80** interessante porque ela é meio ambígua
+- **46:14.32** né como é que eu vou me tornar aquilo
+- **46:16.68** que eu
+- **46:18.20** sou é porque tornar-te quem tu é
+- **46:21.36** justamente o processo de tomar
+- **46:23.16** consciência
+- **46:28.00** essas perguntas como ter uma
+- **46:29.44** personalidade já tem uma
+- **46:31.32** personalidade como criar um estilo você
+- **46:33.68** já tem um
+- **46:35.40** estilo Como criar uma mensagem se não
+- **46:38.28** criar uma mensagem o seu negócio já tem
+- **46:40.36** uma mensagem só que ele tá embutido
+- **46:42.88** Possivelmente nas Entrelinhas daquilo
+- **46:44.60** que você
+- **46:45.76** faz e você precisa deixar mais
+- **46:48.64** intencional você precisa deixar mais
+- **46:50.00** claro intencionalidade é o nome da
+- **46:51.52** parada você não ganha o jogo sem
+- **46:53.08** intencionalidade intencionalidade é o
+- **46:55.16** que ganha o jogo intencionalidade é é o
+- **46:57.08** que muda a parada intencionalidade é o
+- **46:58.76** que faz tudo acontecer Beleza então
+- **47:01.76** escreve aí embaixo escreve aí nos
+- **47:03.28** comentários do YouTube escreve aí nos
+- **47:04.72** comentários do Instagram torna-te
+- **47:07.36** quinto torna-te quinto por escrever Davi
+- **47:11.72** para você firmar na tua cabeça Essa
+- **47:14.80** frase tornar-te quem tu és é o processo
+- **47:17.72** de tornar consciente principalmente tá
+- **47:21.08** tornar
+- **47:22.16** intencional tornar intencional sua
+- **47:24.96** personalidade tornar in
+- **47:27.36** seu doing tornar intencional teu dia a
+- **47:30.32** dia tornar
+- **47:32.44** intencional seu conteúdo e sua
+- **47:34.60** comunicação de forma que você atrai as
+- **47:36.76** pessoas certas porque você atrai as
+- **47:38.72** pessoas certas quando tu é a pessoa
+- **47:40.36** certa para essas
+- **47:43.12** pessoas Então como é que eu faço para
+- **47:45.32** atrair as pessoas certas eu tenho que
+- **47:46.84** ser a pessoa certa para essas
+- **47:49.48** pessoas como é que eu vou saber se eu
+- **47:51.48** sou a pessoa certa para essas pessoas se
+- **47:53.56** eu sei quem eu sou e eu sei que tipo de
+- **47:55.44** pessoa eu quero falar então pera aí será
+- **47:57.40** que eu sou a pessoa certa para essas
+- **48:01.16** pessoas reflitam amanhã meio-dia ao vivo
+- **48:06.04** novamente Estamos aqui no mesmo bate
+- **48:08.88** horário no mesmo bate canal meio dia
+- **48:10.88** ponto no YouTube meio dia em ponto no
+- **48:13.84** Instagram para entregar mais um dia de
+- **48:16.40** conteúdo maravilhoso para vocês Beleza
+- **48:20.00** amanhã vai ter análise de grande marca
+- **48:22.08** vai ser do que que do que que vai ser a
+- **48:23.68** análise amanhã
+- **48:25.00** Cris ah Amanhã nós vamos analisar o
+- **48:28.24** prefeito de Sorocaba Vocês já viram o
+- **48:30.80** prefeito de Sorocaba baita líder de
+- **48:32.68** movimento tá esse cara ainda vai ser
+- **48:34.48** presidente do Brasil amanhã a gente vai
+- **48:37.24** fazer uma análise aqui do do do do
+- **48:39.52** conteúdo do prefeito de Sorocaba vocês
+- **48:41.40** vão gostar demais disso aqui fechou
+- **48:43.28** minha gente amanhã meio-dia estejam aqui
+- **48:45.40** novamente comigo beijo grande para vocês
+- **48:48.40** e torna ter quem tu és lembra disso
+- **48:51.52** porque existem pessoas esperando por
+- **48:53.08** você fechou minha gente valeu tchau
+- **48:55.96** tchau bom almoço para todo mundo boa
+- **48:57.44** tarde até
+<!-- TRANSCRIPT-END -->

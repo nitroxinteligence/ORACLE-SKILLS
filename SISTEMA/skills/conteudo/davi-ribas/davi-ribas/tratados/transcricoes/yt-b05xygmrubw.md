@@ -1,0 +1,1968 @@
+---
+id: "dr-tratados-transcricoes-yt-b05xygmrubw"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/b05XygmRUbw.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=b05XygmRUbw"
+source_path: "brutos/davi/youtube_native/b05XygmRUbw.json"
+captured_at: "2026-10-21T18:59:32-03:00"
+sha256: "c1e80693caaa8de2236897576871e94578539b79bc990002fd9214c8f03e644d"
+trust_status: "unreviewed"
+source_id: "yt:b05XygmRUbw"
+source_date: "2024-09-12"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 5113
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #4: Como atrair os clientes certos? (Análise de Perfil)
+
+Fonte: [Hora Idealista #4: Como atrair os clientes certos? (Análise de Perfil)](https://www.youtube.com/watch?v=b05XygmRUbw). Publicação: 2024-09-12. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/b05XygmRUbw.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marketing-ideologico|Marketing ideológico]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/comunicacao-e-retorica|Comunicação e retórica]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/doutrina-e-crencas|Doutrina e crenças]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:02.40** estamos ao vivo a princípio Brasil
+- **00:05.16** estamos ao vivo a princípio Brasil mas
+- **00:07.68** estamos ao vivo no YouTube se você
+- **00:09.24** quiser ver os perfis analisados você que
+- **00:11.00** tá aí no Instagram vai pro YouTube
+- **00:13.16** digita YouTube aqui embaixo Você vai vir
+- **00:15.40** pro YouTube a gente aqui ah no YouTube
+- **00:18.88** vai fazer as análises de perfil vocês
+- **00:21.80** pediram ontem a gente falou que i ser
+- **00:24.28** análise de perfil então estamos ao vivo
+- **00:26.64** para fazer essa análise de perfil vão
+- **00:28.80** ser dois perfis analisados estes dois
+- **00:31.72** perfis analisados foram selecionados
+- **00:34.76** dentro do nosso canal fechado a gente
+- **00:36.80** tem um canal fechado no Instagram né o
+- **00:39.80** diário Idealista onde eu tô sempre
+- **00:41.40** entregando conteúdos mandando alguns
+- **00:43.12** áudios resumos alguns entregáveis exra
+- **00:46.68** extremamente especiais e é também nesse
+- **00:49.40** canal onde
+- **00:50.88** acontecem as seletivas para análise de
+- **00:54.64** perfil que é um formato que eu vou
+- **00:56.20** começar a trazer um pouco mais aqui no
+- **00:58.72** nosso canal nas nossas lives diárias na
+- **01:01.88** nossa hora Idealista do YouTube como é
+- **01:04.16** que vocês estão escreve aí minha gente
+- **01:06.28** boa tarde manda o seu Boa tarde aqui
+- **01:08.68** para mim escreve assim presente que eu
+- **01:11.20** tô vendo a Live aqui só pelo OBS então
+- **01:13.32** eu não consigo ver quem tá aí escreve
+- **01:15.20** aqui nos comentários presente se você já
+- **01:18.12** chegou já senta já pega papel e caneta
+- **01:21.12** já vai ser uma delícia essa Live aqui
+- **01:22.96** principalmente porque análise de perfil
+- **01:25.56** é algo extremamente forte algo
+- **01:28.12** extremamente poderoso eu escolhi as duas
+- **01:30.52** pessoas que vão ser analisadas ao vivo
+- **01:32.80** tá eu escolhi as duas pessoas que vão
+- **01:35.32** ser analisadas ao vivo lá no meu grupo
+- **01:38.48** fechado do Instagram lá no Diário
+- **01:40.60** Idealista beleza foram duas pessoas que
+- **01:42.84** M mandaram lá beleza e a gente vai
+- **01:46.72** analisar elas aqui fechou como é que vai
+- **01:49.24** funcionar essa análise eu vou abrir os
+- **01:50.64** dois Instagram aqui né vocês vão ver
+- **01:53.00** eles no iPad ó já tô até com um aqui
+- **01:55.16** aberto beleza Qual foi o critério de
+- **01:58.32** avaliação eu escolhi dois que eu achei
+- **02:00.36** que daria conteúdo tá Foi uma dav cracia
+- **02:04.16** beleza então foi uma dav cracia que
+- **02:06.20** significa eu achei massa Achei que ia
+- **02:09.72** ser legal achei que ia dar conteúdo bom
+- **02:11.64** era gente que já tinha coisa postada e
+- **02:13.48** já tinha audiência tá Não Adianta De
+- **02:14.88** nada tou ser um completo do iniciante
+- **02:17.12** falar Analisa meu perfil [ __ ] tu tem
+- **02:19.32** 500 pessoas no teu perfil né você tem
+- **02:22.80** quatro publicações eu vou analisar o quê
+- **02:25.84** Nada eu vou ler né o nada que você
+- **02:29.04** postou e vou dizer tá bom ou ruim não
+- **02:31.32** faz sentido então o critério foi foi
+- **02:34.48** esse tá o critério foi escolher baseado
+- **02:37.04** em conteúdos que já tinham ali pessoas
+- **02:39.96** que já tinham conteúdo postado que já
+- **02:41.52** tinham um conteúdo bom para ser
+- **02:43.56** analisado coisa que eu pudesse dar aula
+- **02:46.28** mesmo aqui para vocês e aí vai funcionar
+- **02:48.64** basicamente o seguinte ó eu vou abrir
+- **02:50.28** aqui com vocês os perfis Ó que bonito né
+- **02:53.44** eu vou abrir com vocês aqui os perfis no
+- **02:55.80** iPad vou olhar cada um desses perfis e
+- **02:59.00** vou dar a algumas explicações para vocês
+- **03:02.72** aqui no bloco de notas Então vou ficar
+- **03:04.96** alternando entre o perfil do analisado
+- **03:07.72** da nossa cobaia ao vivo e o meu bloco de
+- **03:11.40** notas Chegamos na Live 30 do desafio de
+- **03:14.28** Live diárias Parabéns Douglas que massa
+- **03:18.36** meu querido que massa 30 lives diárias
+- **03:21.28** seguidas agora vamos para
+- **03:25.28** 90 vamos para 90 vamos para 90 beleza
+- **03:30.40** 90 lives diárias você vai ganhar
+- **03:32.00** premiação no nosso evento presencial do
+- **03:33.88** final do ano ether summit é um evento
+- **03:36.88** para mais de 1000 pessoas que faremos
+- **03:38.64** ali no final do ano muito massa E aí
+- **03:41.36** minha gente estão presentees pega papel
+- **03:43.52** e caneta desliga as coisas em volta é
+- **03:45.96** uma aula uma coisa importante tá uma
+- **03:48.12** coisa importante essas lives análise de
+- **03:50.96** perfil quem já assistia minhas análises
+- **03:52.88** de perfil através do Instagram vai saber
+- **03:55.88** Beleza o pessoal que já assisti no
+- **03:57.52** Instagram vai saber você que tá
+- **03:59.12** começando a assistir aqui no YouTube
+- **04:00.64** também vai saber eu sou um sujeito que
+- **04:03.24** em análise de perfil eu ligo um botão
+- **04:05.96** aqui que é o botão do
+- **04:07.88** sincericídio Beleza então eu quero que
+- **04:10.84** vocês entendam que é uma análise sincera
+- **04:13.04** eu não tô aqui para passar mão na cabeça
+- **04:14.96** de marmanjo tá vocês são adultos vocês
+- **04:17.96** são empresários vocês estão aqui
+- **04:20.44** buscando ter resultado Então o meu foco
+- **04:22.80** não vai ser ser carinhoso se tiver aluma
+- **04:25.24** coisa ruim eu vou falar que tá ruim se
+- **04:27.08** tiver bom eu vou falar que tá bom e eu
+- **04:28.88** vou explicar exatamente o que tem que
+- **04:30.84** melhorar vai ser uma aula densa uma aula
+- **04:33.40** de conteúdo uma análise realmente
+- **04:35.96** técnica da situação só que sem sem
+- **04:40.00** floreios tá sem Olha eu acho que não não
+- **04:44.04** está muito bom e eu acho que poderia
+- **04:45.44** melhorar eu sou o cara que se tiver uma
+- **04:47.92** merda eu vou lá e vou dizer olha isso
+- **04:49.36** aqui está uma merda beleza eu acredito
+- **04:51.48** que gente
+- **04:53.16** afetadas Idealista não é
+- **04:55.52** afetadas não consegue sabe lidar com
+- **04:59.00** gente demais afet não lidera [ __ ]
+- **05:02.40** nenhuma entendeu Essa é a realidade
+- **05:04.64** ninguém que é afet lidera nada beleza
+- **05:07.40** então você que tá aí no Instagram aqui
+- **05:09.32** aí no Instagram você não vai conseguir
+- **05:11.04** ver a pessoa analisada a pessoa
+- **05:12.88** analisada vai est no YouTube e essa
+- **05:14.92** caneca aí bonita né é um tigre chinês ó
+- **05:19.04** vamos ver se bate no foco é um tigre
+- **05:21.32** chinês tô tomando um chá verde
+- **05:25.04** aqui qu eu faço essa live com vocês
+- **05:28.08** então mais começar em ordem dos perfis
+- **05:31.92** que eu falei que seriam analisados aqui
+- **05:33.92** vamos começar pelo teacher Igor e depois
+- **05:36.88** pela TR ster que foram os dois que eu
+- **05:40.28** analisei de lá que eu puxei da nossa do
+- **05:42.96** nosso espaço lá vamos dar uma olhada
+- **05:45.04** aqui no perfil do tal do teacher Igor
+- **05:47.28** beleza lembrando beleza primeiro eu vou
+- **05:50.52** dar uma analisada depois eu vou explicar
+- **05:52.68** para vocês a lógica de análise tá vou
+- **05:56.20** sempre alternar entre aula conteúdo aula
+- **05:59.80** aula análise aula análise aula análise
+- **06:02.12** Vocês conseguem ver bem o perfil dele eu
+- **06:04.12** acho que eu vou me colocar aqui embaixo
+- **06:06.16** ó aqui embaixo ou do lado desse símbolo
+- **06:10.00** do Instagram na real Vou colocar aqui ó
+- **06:11.92** que aí Vocês conseguem me ver bem E ao
+- **06:14.48** mesmo tempo Vocês conseguem ver também o
+- **06:16.48** perfil do sujeito analisado perfeito
+- **06:19.68** Então vamos embora vamos entender o
+- **06:21.20** negócio aqui teacher Igor
+- **06:24.04** AMS que que significa MS deve ser o
+- **06:26.96** método dele né método assent é isso deve
+- **06:29.28** ser
+- **06:30.76** provavelmente detestei tua foto de
+- **06:32.92** perfil
+- **06:33.96** bicho não gostei da foto de perfil por
+- **06:36.92** dois motivos tá primeiro por causa desse
+- **06:39.96** monte de esse monte de design aqui eu
+- **06:43.44** não gosto do estilo eu acho feio eu acho
+- **06:47.00** cara
+- **06:48.08** muito muito Cafona essa coisa de você
+- **06:51.16** encher de encher de design aí tem uma
+- **06:53.92** estátua da liberdade tem um Londres uma
+- **06:55.76** ampulheta e você meio com um capuz de
+- **06:58.76** mágua uma coisa parece uma capa de filme
+- **07:01.64** só que é uma capa de filme que não tá
+- **07:03.32** bem feita se isso aqui fosse se isso
+- **07:05.16** aqui fosse a capa de uma campanha então
+- **07:08.28** por exemplo você tá fazendo um
+- **07:09.52** lançamento específico você tá fazendo
+- **07:11.64** uma grande campanha específica um evento
+- **07:13.84** específico onde esse é a temática faria
+- **07:16.56** sentido você colocar essa imagem aqui e
+- **07:19.04** por exemplo aqui ó a datinha do evento
+- **07:22.00** né a data do evento sabe quando o
+- **07:24.68** pessoal bota data do evento aqui na foto
+- **07:26.52** de de de perfil nesse nesse espaço is
+- **07:29.68** aqui né Então aí faria sentido mas agora
+- **07:32.04** isso se a sua foto de perfil fixa é
+- **07:34.36** muito ruim primeiro porque infantiliza
+- **07:36.68** demais a sua
+- **07:38.04** comunicação entendeu E a pessoa bate o
+- **07:40.56** olho em você ela ela acha que é
+- **07:41.96** brincadeira tem cara de brincadeira
+- **07:44.60** segundo porque fica muito sujo cara se
+- **07:47.36** eu olho de fora assim o primeira a
+- **07:49.04** primeira coisa que eu bato o olho é
+- **07:50.40** sempre a foto de perfil e detalhe gente
+- **07:52.56** foto de perfil não quer dizer que você
+- **07:53.92** tem que tirar uma foto com cara de ma tá
+- **07:56.92** não quer dizer que você tem que tirar
+- **07:58.04** uma foto com cara de quem tá segurando o
+- **07:59.88** peido né de de cara de cólica Aqua co
+- **08:03.72** assim né com cara de de
+- **08:06.48** governante né fingindo um arquétipo ou
+- **08:10.72** forgando uma certa identidade para
+- **08:13.72** atrair uma Persona que se identifica com
+- **08:16.20** esse com essa identidade imaginária isso
+- **08:18.72** é coisa de gente esquizofrênica o que
+- **08:20.96** você precisa de verdade na sua foto de
+- **08:23.76** perfil é uma coisa muito simples é
+- **08:25.92** comunicar claramente a sua personalidade
+- **08:28.52** só que o que que aconteceu aqui
+- **08:30.76** teacher a quantidade de design que você
+- **08:34.00** colocou a quantidade de poluição visual
+- **08:37.04** que você colocou ela acabou Escondendo a
+- **08:40.60** sua
+- **08:41.56** personalidade percebe Então ela esconde
+- **08:44.12** a sua personalidade eu não consigo bater
+- **08:46.20** o olho em você e entender o que a gente
+- **08:48.48** chama de presença simbólica o que que é
+- **08:50.60** presença simbólica todo mundo é presença
+- **08:53.08** de alguma coisa todo mundo quando eu
+- **08:55.32** bato o olho na pessoa a pessoa ela ela
+- **08:57.00** representa alguma coisa né Por que o que
+- **08:59.52** o Caetano Veloso quando ele faz aquela
+- **09:01.72** música um filhote de leão raio da manhã
+- **09:06.60** né um filhote de leão raio da manhã o
+- **09:10.12** que que ele tá dizendo ali que um
+- **09:11.80** filhote de leão muito parece com o
+- **09:15.48** nascer do
+- **09:16.72** sol entende ele tá pegando que o que o
+- **09:21.00** que o filhote de leão Ele parece o
+- **09:23.64** nascer do sol por quê Porque o filhote
+- **09:26.12** de leão ele tem presença de Alvorada ele
+- **09:28.68** ele não gera esse sentimento aqui por
+- **09:31.72** causa da quantidade de design você não
+- **09:34.48** conseguiu passar a seriedade que você
+- **09:37.52** gostaria ficou uma seriedade caricata né
+- **09:40.48** ficou um negócio caricato ficou um
+- **09:41.80** negócio meio brincalhão e ao mesmo né né
+- **09:44.24** você tentou forjar um mágoa aqui uma
+- **09:46.20** coisa que se eu ver teus vídeos não tem
+- **09:47.92** nada a ver com você né a aí gera um
+- **09:51.12** ruído [ __ ] porque eu bato o olho na
+- **09:53.52** tua foto eu vejo uma coisa que não é a
+- **09:55.56** identidade de uma campanha ver o que
+- **09:57.64** você tá batendo na foto de de perfil e
+- **10:00.12** além disso eu não consigo entender
+- **10:01.92** claramente a sua personalidade só que a
+- **10:04.68** única
+- **10:09.52** função a única função a única função da
+- **10:14.84** a única função da foto de perfil é que
+- **10:17.48** eu consiga ver claramente a sua
+- **10:19.72** personalidade a única função da foto de
+- **10:22.08** perfil é essa é eu conseguir entender
+- **10:24.28** claramente quem é você o que você é do
+- **10:26.80** que você é presença né você como líder
+- **10:29.92** de movimento todo movimento ele tem uma
+- **10:31.48** Vibe o que a foto de perfil tem que
+- **10:33.80** passar essa coisa que a gente pode
+- **10:35.88** chamar numa linguagem mais técnica de
+- **10:38.60** presença simbólica né ou de presença
+- **10:42.20** presença imagética ou assim traduzindo
+- **10:45.28** para vocês Vibe cada pessoa ela tem uma
+- **10:47.84** Vibe beleza e aqui eu não consigo
+- **10:50.28** entender a sua Vibe não consigo entender
+- **10:52.60** a sua Vibe As coisas elas estão
+- **10:54.08** desconexas e é meio poluído demais então
+- **10:56.56** o que que eu que que eu te recomendo
+- **10:58.44** cara Tira uma foto que apareça mais a
+- **11:01.40** sua cara e que o fundo seja o mais
+- **11:03.16** neutro e limpo possível tá Tira uma foto
+- **11:07.08** que apareça mais a sua cara e que o
+- **11:09.24** fundo ele seja o máximo neutro e limpo
+- **11:12.52** que você puder para valorizar o teu
+- **11:14.44** rosto foto de capuz também é horrível
+- **11:17.12** entendeu porque cria uma coisa meio meio
+- **11:19.20** caricata que não faz muito sentido
+- **11:23.28** entendeu Faz Sentido ou não galera
+- **11:25.84** escreve aí tá fazendo sentido o que eu
+- **11:27.40** tô falando
+- **11:29.36** função da foto de perfil é muito simples
+- **11:31.88** é comunicar claramente o seu principal
+- **11:34.48** atributo de personalidade a sua
+- **11:36.60** principal presença eu quero que você
+- **11:39.36** faça o seguinte exercício que que eu vim
+- **11:41.48** trazer pro mercado então o exercício da
+- **11:44.76** foto de perfil é assim ó o que eu vim
+- **11:47.16** trazer o que eu vim trazer para o
+- **11:49.56** mercado tenta resumir em uma palavra
+- **11:52.16** esse o que eu vim
+- **11:53.84** trazer tá Por quê Porque essa é a
+- **11:57.20** palavra que é a palavra que Você Vai
+- **12:00.60** representar é a palavra da sua presença
+- **12:03.72** percebe então ass o que que eu vim
+- **12:05.32** trazer Sei lá eu vim trazer coragem
+- **12:07.48** então você tem que ter cara de coragem
+- **12:09.84** que que eu vim trazer Sei lá eu vim
+- **12:11.52** trazer clareza você tem que ter Clara de
+- **12:14.32** clareza que que eu vim trazer eu vim
+- **12:16.36** trazer liberdade que que você tem que
+- **12:17.96** ter você tem que ter cara de
+- **12:20.64** liberdade isso Obviamente você conectado
+- **12:24.32** com seu discurso Então você tem o seu
+- **12:26.88** discurso né e a foto de perfil ela
+- **12:30.08** precisa ser obviamente conectada com
+- **12:32.24** esse discurso Então se o meu discurso é
+- **12:34.56** sobre
+- **12:36.28** liberdade a minha foto de perfil ela tem
+- **12:38.68** que ter cara de liberdade a pessoa tem
+- **12:40.20** que bater o olho e entender tá Liberdade
+- **12:42.52** esse cara ele tem presença de liberdade
+- **12:44.68** ele é um sujeito livre e eu quero ser
+- **12:46.72** livre também faz sentido Beleza então
+- **12:49.64** isso é o que eu falo sobre a foto de
+- **12:51.00** perfil neutraliza o fundo tira essa
+- **12:52.52** [ __ ] desse capu
+- **12:55.36** né e e e e coloca
+- **12:59.56** sabe uma roupa mais usual cara eu tô
+- **13:01.24** vendo que você tá sempre de camisa
+- **13:02.48** normal aqui tipo Então por que que você
+- **13:04.76** veio e tirou uma foto com esse capuz
+- **13:06.36** ficou uma coisa personagem uma coisa
+- **13:08.20** caricata uma coisa feia tá vamos lá seu
+- **13:11.56** último teacher gosto disso gosto disso
+- **13:15.36** acho provocativo acho legal tudo que
+- **13:17.96** provoca tudo que chama atenção
+- **13:19.68** principalmente aqui no seu nome
+- **13:21.72** é é importante mas eu Tiraria esse
+- **13:24.68** método ascend aqui né eu Tiraria esse
+- **13:28.64** método assent beleza e eu colocaria o
+- **13:32.76** seu
+- **13:34.40** nome
+- **13:37.44** antes e tá travando galera pera aí pera
+- **13:41.72** aí vai
+- **13:46.52** voltar vê se
+- **13:49.84** voltou tá dizendo que tá travando para
+- **13:52.92** [ __ ] tá
+- **13:57.12** normal voltou galera Voltou ao vivo É
+- **14:00.04** isso
+- **14:02.24** aí
+- **14:03.96** é vocês estão mandando que tá travando
+- **14:06.08** mas meu time tá falando que tá normal
+- **14:08.32** aqui o o Luiz tá assistindo aqui na
+- **14:11.60** frente não tá
+- **14:13.00** travando tá normal então beleza então
+- **14:17.08** beleza Show
+- **14:18.24** Ah Live né gente [ __ ] se der umas
+- **14:20.84** travadinhas normal tá mas se travou
+- **14:23.52** travou deu uma travadinha e e volta
+- **14:26.24** continua Segue o baile entendeu uma
+- **14:28.52** travadinha não vai cair a Live entendeu
+- **14:30.92** vamos lá voltando faltou o seu nome aqui
+- **14:35.52** bichão
+- **14:38.12** tá faltou o seu nome aqui
+- **14:42.16** ó faltou o seu nome aqui tit Igor AMS
+- **14:47.16** não dá para entender que seu nome é Igor
+- **14:51.52** faltou o seu nome aqui então eu
+- **14:53.80** colocaria Igor o qu é Igor o qu escreve
+- **14:56.76** aí teu sobrenome nos comentários mano
+- **14:59.76** é Igor o quê como é que eu te apresento
+- **15:04.04** né Igor quê E aí do lado seu último
+- **15:07.84** teacher então Igor Amaral traço teu
+- **15:10.52** último teacher porque essa ideia de seu
+- **15:12.56** último teacher é legal eu acho maneiro
+- **15:14.76** acho provocativo dá uma ideia de Olha
+- **15:16.76** você vai aprender inglês definitivamente
+- **15:19.68** comigo Gosto gosto mesmo gosto mesmo
+- **15:24.56** entendeu gosto
+- **15:26.84** mesmo mas esse método assente [ __ ]
+- **15:30.64** tio [ __ ] muito o nome do seu método
+- **15:32.48** mas assim ó [ __ ] com uma força
+- **15:34.44** violenta o nome do seu método não
+- **15:36.20** importa nesse caso nesse caso vale mais
+- **15:38.76** a pena colocar aqui Igor Amaral seu
+- **15:42.28** último teacher galera eu tô eu escolhi
+- **15:45.20** baseado no meu no Diário Idealista
+- **15:48.00** tá que é a nossa nosso canal fechado lá
+- **15:51.36** dentro do Instagram eu mandei lá dentro
+- **15:53.60** uma caixinha Porque eu deveria analisar
+- **15:55.56** você e eu escolhi as duas melhores
+- **15:57.28** respostas as duas pessoas que deram as
+- **15:59.64** duas melhores respostas lá no meu canal
+- **16:01.84** fechado do Instagram beleza
+- **16:05.24** eu eu escolhi para essa Live aqui para
+- **16:08.20** serem analisados vão ser dois analisados
+- **16:10.24** hoje para eu poder fazer uma análise
+- **16:12.08** detalhada
+- **16:13.96** tá
+- **16:16.52** beleza você está a um método de
+- **16:19.36** conseguir a vida que merece aquela
+- **16:21.56** promoção aquela viagem falta uma coisa
+- **16:24.12** só meu irmão aqui tu escreveu coisa para
+- **16:26.76** diabo e tu não falou nada nada você
+- **16:30.08** conseguiu não falar [ __ ] nenhuma e uma
+- **16:31.92** bi inteira de Instagram
+- **16:34.20** impressionante você está a um
+- **16:37.12** método de conseguir a vida que você
+- **16:40.80** merece aquela promoção aquela
+- **16:43.88** viagem
+- **16:47.00** não só falta uma
+- **16:49.36** coisa não gera curiosidade não gera
+- **16:52.68** desejo tá não faz sentido isso aqui não
+- **16:56.36** faz sentido isso aqui vamos lá vou dar
+- **16:58.00** uma aula para você rápida tá umaa rápida
+- **17:00.84** que vai ser até mais fácil vocês
+- **17:02.20** entenderem a próxima analisada depois
+- **17:04.32** sobre essa primeira dobra do perfil aqui
+- **17:06.52** tá sobre a primeira dobra do perfil
+- **17:10.24** vamos lá vamos entender umaa aqui sobre
+- **17:12.32** a primeira dobra do perfil vamos
+- **17:14.32** lá que que vocês precisam entender gente
+- **17:17.84** que quando eu desenho essa criatura
+- **17:20.92** chamada perfil do
+- **17:22.44** Instagram que que eu preciso levar em
+- **17:25.08** consideração nessa criação tá
+- **17:29.12** que que eu preciso levar em consideração
+- **17:30.40** nessa
+- **17:32.64** criação vamos
+- **17:34.48** lá é o seguinte imagina o feed aqui
+- **17:39.00** correto existe uma teoria já
+- **17:41.68** cientificamente comprovada de que o viés
+- **17:44.60** cognitivo do olho humano no digital ele
+- **17:49.36** faz um z não é o viés cognitivo do olho
+- **17:55.28** humano no digital ele vai sempre
+- **17:57.60** desenhar um Z Então são dois ZS o
+- **18:01.88** primeiro Z é esse aqui o cara começa a
+- **18:04.60** olhar pelo canto superior
+- **18:08.12** esquerdo então ele olha a foto de perfil
+- **18:11.04** Ele lê a
+- **18:15.44** bio ele não clica nos
+- **18:19.44** destaques e passa
+- **18:22.36** direto
+- **18:25.64** paraa os três primeiros posts fixados
+- **18:31.00** mudei a sabio recentemente depois de um
+- **18:33.12** estudo de Persona que é uma Persona que
+- **18:35.00** quer um emprego melhor irmão Persona é a
+- **18:37.72** coisa mais idiota que você pode fazer na
+- **18:39.20** tua vida eu vou fazer um post sobre isso
+- **18:40.96** hoje à tarde eu vou explicar porque que
+- **18:43.96** Persona é a coisa mais idiota que você
+- **18:46.24** pode fazer na sua vida Persona é o
+- **18:48.44** conceito mais imbecil que o marketing já
+- **18:50.68** inventou tanto Persona quanto nicho são
+- **18:53.20** coisas que nicho um pouco mesmo mas
+- **18:55.44** Persona meu irmão não faz sentido que
+- **18:57.04** Persona o que que é mapear Persona map
+- **18:59.40** Persona é o seguinte eu vou lá e eu crio
+- **19:02.16** da minha cabeça uma pessoa imaginária
+- **19:05.36** não é que não
+- **19:09.52** necessariamente é o tipo de pessoa que
+- **19:11.88** eu atraí baseado no que eu quero dizer
+- **19:14.12** então eu faço o processo de construção
+- **19:16.04** de discurso invertido eu penso pera aí
+- **19:18.88** deixa eu pensar numa pessoa aqui o que
+- **19:21.00** ela quer aí eu vou lá e eu vou comunicar
+- **19:22.88** o que ela quer mas no final das contas
+- **19:25.16** ela é uma pessoa imaginária porque a sua
+- **19:27.12** comunicação ainda não atraiu ela então
+- **19:29.52** se você não tem essa audiência você não
+- **19:31.44** tem métrica de que essa de fato é a sua
+- **19:34.60** entre aspas comunidade a sua Persona
+- **19:37.24** como é que se constrói discurso para
+- **19:39.48** depois a gente pensar em posicionamento
+- **19:41.72** eu digo o que eu tenho a dizer que que
+- **19:43.88** tu tem a dizer eu primeiro digo o que eu
+- **19:46.84** tenho a dizer tu tem que ter alguma
+- **19:48.08** coisa a dizer senão você não vai liderar
+- **19:50.28** ninguém você não vai vender para ninguém
+- **19:51.88** o que você tem de fato a dizer Eu
+- **19:54.16** comunico o que eu tenho a dizer e de
+- **19:56.36** acordo com a própria teoria geral da
+- **19:58.12** comunicação o que que é teoria geral da
+- **20:00.00** comunicação existe um
+- **20:02.56** emissor existe um
+- **20:05.16** emissor que emite uma
+- **20:08.64** mensagem e quando ele emite essa
+- **20:11.00** mensagem é como se ele emitisse um sinal
+- **20:13.84** que um receptor vai
+- **20:16.12** receber para toda emissão existe um
+- **20:20.00** receptor só Que mensagem é uma coisa que
+- **20:22.96** se constrói baseado no emissor o que eu
+- **20:25.40** tenho a dizer realmente pro mercado é aí
+- **20:28.72** só aí que você consegue desbloquear uma
+- **20:30.68** camada de um negócio chamado
+- **20:32.92** autenticidade não existe autenticidade
+- **20:35.56** se você tá se baseando no outro eu
+- **20:38.52** preciso entender o que eu tenho a dizer
+- **20:40.52** mas que que eu quero falar eu tenho que
+- **20:42.32** falar o que eu quero falar e vai ter
+- **20:44.24** público para isso então primeiro eu falo
+- **20:45.92** o que eu quero falar eu vejo quem eu
+- **20:48.20** atraí e depois eu pesquiso essas pessoas
+- **20:50.64** que eu já atraí para melhorar promesso e
+- **20:53.08** oferta mas não para mudar discurso
+- **20:54.76** porque o meu discurso ele tem que ser
+- **20:56.60** uma coisa que eu sei eu tem que dar
+- **20:58.60** nascer do meu coração ele tem que nascer
+- **21:01.08** daquilo que eu acredito do que eu
+- **21:02.72** acredito porque eu sou o especialista eu
+- **21:04.76** sou o líder eu sou quem vai liderar
+- **21:07.44** essas pessoas eu sou quem vai guiar
+- **21:09.40** essas pessoas Então sou eu que defino o
+- **21:11.88** que eu tenho a dizer ah Davi mas is Se
+- **21:14.60** as pessoas não quiserem isso Eu convenço
+- **21:16.56** as a querer afinal eu sou o especialista
+- **21:18.88** eu sou o líder eu sei o que elas
+- **21:20.52** precisam melhor do que elas muitas vezes
+- **21:22.96** muitas vezes a sua audiência ela não
+- **21:25.80** sabe o que ela quer e você precisa
+- **21:29.08** contar para ela não é à toa que existe
+- **21:30.72** uma uma um conceito dentro da C que é o
+- **21:33.56** público
+- **21:35.84** inconsciente e muitas vezes vocês
+- **21:38.64** confundem público inconsciente com
+- **21:41.04** público
+- **21:45.32** desqualificado são coisas
+- **21:48.56** diferentes a pessoa ela pode ser
+- **21:52.04** qualificada Mas ela é
+- **21:54.60** inconsciente E aí o meu trabalho como
+- **21:57.20** especialista
+- **21:58.76** o nível de consciência dela ou seja
+- **22:00.60** mostrar para ela algo que ela nem sabia
+- **22:03.32** que precisava Tá então não se não se
+- **22:07.00** constrói discurso baseado em Persona
+- **22:09.16** porque a Persona ela é imaginária é um
+- **22:11.72** negócio devaneio é Persona é um devaneio
+- **22:15.44** cara não se constrói comunicação baseada
+- **22:17.52** em Persona se constrói baseada em
+- **22:19.80** comunicação baseada em você você é sua
+- **22:22.16** Persona e você é o seu nicho escreve aí
+- **22:24.76** embaixo isso para eu voltar à análise
+- **22:26.44** aqui você é sua Persona e você é o seu
+- **22:29.96** nicho você é sua Persona você é o seu
+- **22:32.68** nicho escreve aí então olha só eu tenho
+- **22:36.80** aqui a primeira coisa que a pessoal Olha
+- **22:38.76** é a foto de perfil essa foto de perfil
+- **22:40.92** ela tem que ter uma presença Clara Ou
+- **22:43.84** seja eu preciso mostrar claramente o que
+- **22:47.12** eu vim trazer pro mercado sem falar nada
+- **22:49.32** sem abrir a
+- **22:53.24** boca
+- **22:56.72** percebe e a foto e a bio Davi qual que é
+- **22:59.84** a estrutura que a bio tem que ter
+- **23:02.36** autoridade é a primeira linha da
+- **23:06.08** Bio
+- **23:08.32** Promessa é a segunda linha da
+- **23:12.32** Bio CTA é a terceira linha da Bio você
+- **23:17.96** sempre constrói assim o CTA é
+- **23:21.92** opcional Mas ou você vai trabalhar só
+- **23:24.80** autoridade ou você vai trabalhar
+- **23:27.04** autoridade e promessa
+- **23:30.20** beleza na primeira linha da Bio
+- **23:32.68** autoridade promessa Action então a
+- **23:35.00** pessoa olha a foto de perfil lê Bio e
+- **23:37.08** vem pros posts 1 2 e 3 eu vou dar uma
+- **23:39.92** aula daqui a pouco para vocês sobre o
+- **23:41.44** post 1 2 e
+- **23:43.88** 3 Beleza então vamos lá vamos voltar pro
+- **23:47.08** Igor aqui então Igor Isso é o que você
+- **23:49.80** realmente quer dizer isso é o que você
+- **23:52.20** realmente tem a dizer isso aqui é o que
+- **23:53.72** você realment
+- **23:55.36** acredita faz sentido você visão não
+- **23:59.80** baseada em Persona esquece Persona pensa
+- **24:01.88** assim ó o que eu tenho a dizer o que
+- **24:04.00** você tem a dizer é isso
+- **24:06.00** aqui é que o inglês vai me dar a
+- **24:08.84** promoção e a
+- **24:10.76** viagem é isso que você realmente tem a
+- **24:13.28** dizer escreve aí o que você realmente
+- **24:16.16** tem a dizer esquece Persona esquece
+- **24:19.24** público esquece tudo só eu vou lá eu vou
+- **24:21.96** dizer alguma coisa pro mercado Isso é o
+- **24:24.28** que você realmente quer dizer Beleza
+- **24:26.76** então se você realmente quer dizer isso
+- **24:29.08** aqui desconecta isso aqui
+- **24:32.28** é de um método específico ou ou você
+- **24:35.92** está um método de distância Qual método
+- **24:39.00** aqui não tem que falar de método aqui
+- **24:40.80** precisa falar de autoridade então assim
+- **24:42.96** ó por que você é autoridade para falar
+- **24:44.80** do que você fala isso é o que falta na
+- **24:46.36** primeira linha falta na primeira linha
+- **24:48.88** da sua Bio isso porque você é uma
+- **24:51.96** autoridade para falar do que você
+- **24:55.92** fala por exemplo professor de inglês né
+- **24:59.60** Professor estudei fora morei fora
+- **25:02.56** dominei o inglês Baseado Em tal coisa eu
+- **25:04.76** preciso deixar
+- **25:06.60** claro
+- **25:08.40** beleza eu consigo deixar claro Qual é a
+- **25:11.36** sua autoridade me dá algum argumento de
+- **25:14.20** autoridade Professor com tantos alunos
+- **25:16.88** com mais de 1000 alunos sei lá quantos
+- **25:18.76** alunos você
+- **25:21.84** tiver beleza falta algum argumento de
+- **25:24.68** autoridade aqui e na segunda linha você
+- **25:27.44** está um método de conseguir a vida que
+- **25:29.20** merece aquela promoção aquela viagem
+- **25:31.64** então aí você bota Professor com mais de
+- **25:33.80** 15.000 alunos Beleza se você tem 15.000
+- **25:35.92** alunos aí você tá dizendo você bota aí
+- **25:38.00** professor com mais de 15.000
+- **25:41.28** alunos professor de inglês com mais de
+- **25:43.80** 15.000 alunos primeira linha já pau na
+- **25:45.96** mesa Ah entendi o nome dele é Igor
+- **25:49.56** Amaral ele tá se posicionando como meu
+- **25:52.28** último teacher e ele é um professor de
+- **25:54.60** inglês com mais de 15.000 alunos aí eu
+- **25:57.84** não dessa coisa você está um método de
+- **26:00.32** distância de ter a vida que merece
+- **26:01.88** falando de cop mesmo que é genérico eu
+- **26:04.64** focaria na promoção ou na viagem tá diz
+- **26:09.64** uma coisa só por vez entendeu tudo bem
+- **26:11.84** ter a viagem inclusa Mas vida que merece
+- **26:14.80** promoção viagem é
+- **26:16.80** confuso é
+- **26:18.92** confuso
+- **26:20.52** entendeu então que que eu colocaria aqui
+- **26:24.00** se eu fosse você né Eu iria ali
+- **26:25.84** colocaria o seguinte Olha a a sua defesa
+- **26:28.68** não é que o cara tá um método de
+- **26:30.04** distância você mesmo disse aqui para mim
+- **26:31.84** no comentário eu digo que com método
+- **26:33.84** eficiente você consegue chegar a
+- **26:35.24** afluência muito mais rápido e muito mais
+- **26:38.24** fácil ou seja o seu discurso ideológico
+- **26:41.28** a sua crença é o inglês é muito mais
+- **26:43.68** fácil do que você
+- **26:47.08** imagina o inglês é muito mais fácil de
+- **26:50.28** que você
+- **26:52.28** imagina aí imagina se você bota
+- **26:54.96** professor de inglês com mais de 15.000
+- **26:57.80** alunos embaixo você escreve um texto
+- **27:01.48** como saber inglês não deveria ser um
+- **27:05.36** obstáculo na sua carreira e eu vou te
+- **27:08.44** provar setinha para baixo olha como é
+- **27:12.56** Tem mais cara de último teacher Olha
+- **27:15.72** como tem muito mais cara de último
+- **27:18.20** teacher saber inglês não deveria ser um
+- **27:22.08** obstáculo na sua carreira e eu vou te
+- **27:24.12** provar ou
+- **27:29.04** ou falar inglês é muito mais fácil do
+- **27:31.96** que te contaram e eu vou te provar [ __ ]
+- **27:34.92** é uma B que traz muito mais curiosidade
+- **27:37.56** traz muito mais vontade de ver o
+- **27:40.00** negócio traz muito mais desejo de
+- **27:42.92** assistir D vontade de
+- **27:45.52** descer no feed tá D vontade de descer no
+- **27:50.76** feed Então arruma
+- **27:53.76** isso eu gostei desse desse desse
+- **27:56.40** primeiro mais do que segundo
+- **27:59.48** quer dizer do segundo mais do que o
+- **28:01.80** primeiro falar inglês é muito mais fácil
+- **28:04.84** do que te contaram eu vou te
+- **28:07.52** provar ou do que te contaram na escola
+- **28:10.52** do que te contaram na faculdade Na
+- **28:12.12** faculdade é bom porque você pega público
+- **28:14.44** profissional
+- **28:16.12** né falar inglês é muito mais fácil do
+- **28:18.88** que te contaram na faculdade sei lá
+- **28:20.36** falar inglês te contaram por aí três
+- **28:22.52** pontinhos eu vou te provar
+- **28:24.68** Beleza agora vamos falar do próximo
+- **28:27.64** lugar que o olho da pessoa vai que são
+- **28:30.04** esses três posts fixados aqui não é
+- **28:34.88** alguém aí que é meu seguidor mais antigo
+- **28:36.88** sabe a lógica dos três posts fixados Eu
+- **28:39.04** Já ensinei isso aqui em algumas lives do
+- **28:40.80** Instagram quem aí
+- **28:46.96** sabe a lógica dos três posts
+- **28:51.28** fixados vamos
+- **28:53.60** ver todo mundo sabe que a gente usa o
+- **28:56.04** Detro auxiliar D passado e o doas pro
+- **28:59.04** presente beleza ruim
+- **29:02.00** demais você vai começar finalmente
+- **29:04.00** entender as séries em inglês se você tá
+- **29:05.64** começando a aprender
+- **29:08.28** inglês você quer parar de esquecer as
+- **29:10.60** palavras em inglês siga esses dois
+- **29:12.36** passos você já deve ter ouid você fez
+- **29:14.60** você pegou os teus três vídeos mais
+- **29:16.20** virais e
+- **29:18.36** fixou só que isso é ruim isso é ruim
+- **29:21.40** isso não é certo de fazer como eu tava
+- **29:24.08** te explicando mais
+- **29:25.60** cedo a próxima ordem
+- **29:28.56** que o cara faz aqui é o seguinte ele ele
+- **29:30.96** vê a foto de
+- **29:32.72** perfil lê a Bill e decide se ele vai
+- **29:36.04** assistir os fixados ou não os fixados
+- **29:40.04** eles TM uma lógica essa lógica a gente
+- **29:43.48** chama de
+- **29:46.12** autoridade tá essa lógica a gente chama
+- **29:48.64** de
+- **29:49.44** autoridade
+- **29:52.76** instantânea que que é a lógica da
+- **29:54.80** autoridade instantânea tem uma uma
+- **29:57.40** narrativa
+- **29:58.56** prisa ser
+- **29:59.96** Constru PR gerar autoridade instantânea
+- **30:03.92** tem uma narrativa que precisa ser
+- **30:05.72** construída para gerar autoridade
+- **30:07.20** instantânea O pessoal já mandou
+- **30:10.00** aí pessoal já mandou aí só que eu só vou
+- **30:13.20** explicar essa narrativa no próximo
+- **30:15.08** perfil que eu for analisar tá então Igor
+- **30:17.16** fica até o final vocês todos Fiquem até
+- **30:19.12** o final no segundo perfil que eu for
+- **30:21.20** analisar eu vou explicar essa lógica tá
+- **30:23.24** eu expliquei no perfil do Igor a
+- **30:25.04** primeira dobra que é essa aqui foto de
+- **30:27.64** perf tem que deixar claro o que você
+- **30:29.40** veio
+- **30:31.68** trazer beleza e a bio ela precisa ter
+- **30:35.32** essa estrutura
+- **30:37.44** autoridade
+- **30:40.60** primeiro autoridade
+- **30:43.80** primeiro depois promessa depois chamada
+- **30:48.48** para ação né famoso Call to
+- **30:54.04** Action tá fazendo sentido sim ou não
+- **30:56.72** meus queridos tá fazendo sentido sim ou
+- **30:59.40** não escreve aí até aqui Vocês entenderam
+- **31:02.92** então é autoridade promessa chamada para
+- **31:05.64** ação e a foto de perfil só precisa fazer
+- **31:08.16** uma coisa ela só tem uma única função
+- **31:10.40** comunicar claramente a sua personalidade
+- **31:12.48** se ela fizer isso Tá certo tá
+- **31:15.24** bom
+- **31:18.20** beleza perfeito perfeito
+- **31:20.96** perfeito agora vamos lá mais uma coisa
+- **31:24.24** aqui teacher
+- **31:25.92** Igor teus destaques no não tão bonitos
+- **31:28.96** cara por quê Porque tem muita coisa
+- **31:31.56** desorganizada aqui para mim o destaque
+- **31:33.76** ele não tem que ter aquela coisa também
+- **31:35.64** não pode ir pro extremo né que é aquele
+- **31:37.88** destaque é aquele destaque que um monte
+- **31:41.16** de coisinha de canva né de designz de
+- **31:43.76** camp Aquilo é horrível Cafona 2010 é
+- **31:46.76** interessante que o destaque ele conte
+- **31:48.28** uma história então tenho várias imagens
+- **31:52.40** diferentes que deem vontade do cara
+- **31:55.84** assistir entendeu várias imagens
+- **31:58.60** diferentes que deem vontade do cara
+- **32:00.24** assistir a gente aqui vende muito muito
+- **32:03.32** muito através de destaque muito a gente
+- **32:06.16** gera muito Lead gera muita demanda
+- **32:08.64** através dos destaques Por que que a
+- **32:10.56** gente gera muita demanda através do
+- **32:12.76** destaque vou mostrar para vocês olha
+- **32:15.48** só olha
+- **32:19.60** só por que que a gente gera muita
+- **32:22.12** demanda através dos destaques
+- **32:24.56** tá você percebe que os meus destaques
+- **32:27.16** aqui eles conta uma história
+- **32:29.76** ó destaque são micronarrativas as
+- **32:32.84** micronarrativas do seu
+- **32:34.88** movimento pequenas histórias pequenos
+- **32:37.28** Arcos narrativos que as imagens chamem
+- **32:40.44** atenção entendeu então você vai lá no
+- **32:42.64** Pinterest da vida e bota uma capinha
+- **32:45.52** bicho que represente o que você tá
+- **32:47.24** falando naquele destaque entendeu e aqui
+- **32:50.36** você percebe o seguinte cara o destaque
+- **32:52.24** Qual é o objetivo dele nesse caso é
+- **32:54.72** contar uma história então tem a análise
+- **32:56.92** da campanha a política do Pablo Marçal
+- **33:00.00** né onde eu fui lá e fiz uma análise da
+- **33:02.12** campanha do Pablo uma análise mais densa
+- **33:04.60** uma análise mais técnica pessoal me
+- **33:06.72** pergunta que [ __ ] é essa de miçanga e
+- **33:09.64** de bracelete que eu uso do outro lado do
+- **33:11.80** relógio brabo eu vim aqui e expliquei né
+- **33:16.08** Qual o símbolo da pulseira que é uma
+- **33:18.68** honra a ancestralidade indígena do
+- **33:20.92** Brasil né quem me me me apresentou para
+- **33:23.96** essa pulseira foi esse sujeito aqui o
+- **33:25.60** rassu que tocou com alok lá fora Ó tem
+- **33:28.64** storytelling eu tô contando uma tô
+- **33:30.68** contando histórias que fortalecem a
+- **33:33.00** minha crença e o meu discurso percebe aí
+- **33:35.68** tem a sequência de Story falando mal dos
+- **33:37.52** gurus do mercado tem uma sequência de
+- **33:39.96** Stories falando de
+- **33:43.52** cristianismo
+- **33:45.48** Beleza tem uma sequência de Stories
+- **33:48.24** analisando o movimento do Ícaro de
+- **33:49.96** Carvalho tem algumas caixinhas boas de
+- **33:52.36** pergunta que eu respondi beleza então
+- **33:55.24** são histórias a função dos destaques né
+- **33:58.80** vamos lá vamos lá que que significa
+- **34:02.32** Stories né O que que significa Stories
+- **34:06.12** stories significa na prática histórias
+- **34:09.44** correto são pequenas histórias então a
+- **34:12.00** função do Stories chama Stories né são
+- **34:15.12** Stories a função dos Stories é gerar
+- **34:17.76** pequenas histórias Qual a função do
+- **34:19.88** destaque [ __ ] é só pensar são pequenas
+- **34:22.68** histórias que eu quero deixar em
+- **34:24.88** destaque para que novas pessoas que
+- **34:27.12** estão chegando no meu perfil consigam
+- **34:29.44** ouvir essas histórias e elevar o nível
+- **34:31.80** de consciência Então são pequenos arcos
+- **34:33.68** de
+- **34:34.92** doutrinação a função do destaque é esse
+- **34:37.96** são pequenos arcos de doutrinação
+- **34:40.52** pequenas narrativas que são construídas
+- **34:42.60** a chama de micronarrativas né são
+- **34:44.88** pequenas narrativas da causa que servem
+- **34:48.04** paraa pessoa chegar ter uma elevação de
+- **34:50.88** consciência e engajar com aquilo ali e
+- **34:53.92** conectar com aquilo ali a gente aqui
+- **34:55.36** vende muito através de destaque que
+- **34:57.32** pessoa chega no meu perfil os destaques
+- **34:59.60** eles aparentam estar contando uma
+- **35:02.04** história então a pessoa ela ela abre o
+- **35:04.28** destaque lê até o final e normalmente no
+- **35:06.76** destaque ele tem uma estrutura Aida né
+- **35:08.92** então ele chama a atenção desenvolve a
+- **35:11.56** consciência né aquece a pessoa gera o
+- **35:14.96** desejo e traz a pessoa para uma ação
+- **35:17.20** seja um Men chat seja uma live alguma
+- **35:18.88** coisa do tipo isso mantém as pessoas ali
+- **35:21.68** eleva rápido o nível de consciência
+- **35:23.44** entendeu Essa é a função do destaque é
+- **35:25.32** elevação rápida de nível de consciência
+- **35:29.40** micar que o teu destaque aqui Igor não D
+- **35:32.32** vontade de clicar teu destaque não D
+- **35:34.92** vontade de clicar não dá nenhuma vontade
+- **35:37.56** de clicar porque parece desorganizado
+- **35:40.24** parece você botou qualquer coisa parece
+- **35:41.72** que não tem linha narrativa as imagens
+- **35:44.96** são feias entendeu Não chama muita
+- **35:48.28** atenção
+- **35:50.68** tá davia interessante naer
+- **35:54.88** maisar suu
+- **35:57.96** em menos de um ano não gosto não gosto
+- **36:00.16** tem muita cara de
+- **36:01.80** Pit Instagram de primeira não pode ter
+- **36:04.72** cara de Pit entendeu Pit é depois você
+- **36:07.68** primeiro atrai a
+- **36:09.52** pessoa você primeiro atrai a pessoa
+- **36:12.52** depois você conscientiza a pessoa depois
+- **36:16.40** você Aquece e gera o desejo depois você
+- **36:19.60** vende a venda ela só acontece facilmente
+- **36:23.36** se ela é feita depois de um processo de
+- **36:25.56** doutrinação se eu bato o olho no teu
+- **36:27.96** perfil e tem cara de Pit você não vai
+- **36:30.24** atrair gente com cara de pix por quê
+- **36:31.92** Porque a sua Comunicação tá utilitária
+- **36:33.96** Davi o que é uma comunicação utilitária
+- **36:36.68** você vai na live dois vai na aula dois
+- **36:39.96** da das das aulas aqui no YouTube eu tô
+- **36:41.88** dando aula todo dia aqui no YouTube e
+- **36:43.84** tem uma aula que é aula dois nessa aula
+- **36:47.00** dois eu falei sobre os quatro níveis de
+- **36:50.60** comunicação os quatro níveis da pirâmide
+- **36:53.40** se eu direto te vendo um produto um
+- **36:55.40** método fico utilitário demais não tem
+- **36:57.16** cara de líder de movimento e aí
+- **36:59.12** naturalmente você não vai atrair pessoas
+- **37:00.80** tão qualificadas Quanto poderia Porque
+- **37:02.72** Você só atrai quem tá altamente
+- **37:04.56** consciente da solução e quer comprar
+- **37:06.36** alguma coisa mas aí não gera
+- **37:08.08** diferenciação nenhuma entendeu não gera
+- **37:10.32** diferenciação nenhuma é só mais um
+- **37:11.84** produto com mais uma promessa ou seja o
+- **37:13.88** mercado digital inteiro faz sentido ou
+- **37:16.28** não aí vamos lá dos teus posts em si tá
+- **37:20.72** dos teus postes em si depois eu vou
+- **37:22.76** explicar a lógica dos do dos dos três
+- **37:25.96** fixados aqui quando analisar a
+- **37:29.04** próxima vamos ver teus vídeos que é o
+- **37:31.20** que
+- **37:32.28** importa sabe como é que fala cebola em
+- **37:34.56** espanhol não
+- **37:36.68** sei fada conteúdo
+- **37:40.16** técnico porque o segredo para Você cons
+- **37:43.24** conteúdo
+- **37:44.36** técnico tô aqui no carrefu para te
+- **37:47.12** ensinar o nome de algumas rutas
+- **37:50.72** he como dizer onde você tá em inglês aí
+- **37:53.88** você vê o comentário cortou o cabelo
+- **37:58.20** me responde no
+- **37:59.99** [Música]
+- **38:01.24** dir como dizer onde você tá em inglês
+- **38:04.28** tem a menor identificação tem menor
+- **38:06.84** pertencimento rede social é rede social
+- **38:10.88** por ser uma rede social com a função de
+- **38:14.00** uma rede social gerar pertencimento ela
+- **38:17.24** é social Então ela é regida pela
+- **38:19.92** disciplina Universal da
+- **38:21.88** sociologia soci Logos discurso coletivo
+- **38:26.28** a função da rede social é a criação de
+- **38:28.96** um discurso coletivo a criação de uma
+- **38:31.88** identidade comunic lógica de uma tribo
+- **38:34.96** que segue um líder em direção a um
+- **38:36.96** propósito isso que engaja na rede social
+- **38:39.32** isso que atrai gente interessada de
+- **38:41.92** verdade gente qualificada de verdade
+- **38:43.68** gente que vai de fato comprar entendeu
+- **38:45.88** Você vê tu foi lá Entregou um conteúdo
+- **38:47.60** técnico de uma ainha calona você recebeu
+- **38:53.00** OC no Direct cortou o cabelo n
+- **38:57.76** E se a gente olhar
+- **38:59.32** o mensag você
+- **39:02.96** Professor
+- **39:04.80** Man uma
+- **39:07.96** perun gramática é importante Sim passei
+- **39:10.52** anos
+- **39:11.64** estudando finalmente Ou
+- **39:14.56** seja você percebe que tem pouca
+- **39:16.76** interação PR você pronunciar f f
+- **39:19.52** corretamente tem que se ligar em
+- **39:22.08** entendendo que você falando porque se
+- **39:24.36** você olis de
+- **39:27.80** não estão prestando atenção nos seus
+- **39:29.32** conteúdos até o
+- **39:30.56** final e assim visualizações tem [ __ ]
+- **39:33.92** tá visualizações
+- **39:35.40** [ __ ] tem duas métricas que importam
+- **39:37.88** No Instagram só a primeir três na
+- **39:40.44** verdade a primeira é
+- **39:43.12** compartilhamento a terceira a segunda é
+- **39:46.48** retenção e a terceira é poder de CTA
+- **39:49.20** todos os restos são secundários todo
+- **39:50.92** resto é secundário o que importa é
+- **39:53.12** retenção então quanto você consegue
+- **39:55.60** manter as pessoas Prest atenção não é
+- **39:58.28** sobre quantas pessoas assistem é sobre
+- **40:00.60** quantas pessoas assistem até o
+- **40:03.16** final e sobre o quanto você tem poder de
+- **40:06.20** CTA Call to Action chamada para ação
+- **40:09.20** você faz uma chamada para ação as
+- **40:10.80** pessoas seguem sua chamada para ação é
+- **40:12.84** isso que define engajamento o resto é
+- **40:14.68** métrica de ego tá repito o que importa é
+- **40:17.92** retenção poder de CTA e propagação
+- **40:21.24** compartilhamento Então você percebe que
+- **40:23.56** você não tem interações interessantes aí
+- **40:25.68** depois me perguntam por que
+- **40:28.08** respondo por quê Porque o seu conteúdo
+- **40:31.20** ou tá brincalhão ou tá utilitário o que
+- **40:33.60** que é utilitário Você tá só dando aula
+- **40:36.40** só que as pessoas não estão no Instagram
+- **40:38.32** para dar aula elas estão no Instagram
+- **40:40.16** para ver aula elas estão no Instagram
+- **40:42.08** para se identificar e pertencer para
+- **40:44.84** criar diálogos unidade de linguagem
+- **40:48.08** entre grupos pertencentes Essa é a
+- **40:50.64** função da rede social uma rede social é
+- **40:52.92** só pensar né Pensa medita um pouco sobre
+- **40:56.20** a da palavra rede social é uma
+- **41:00.76** rede social ou seja conversas
+- **41:03.88** multidimensionais
+- **41:05.36** pertencimento identificação a gente
+- **41:07.88** segue a gente compra de quem a gente se
+- **41:10.00** identifica só que para identificar o
+- **41:12.32** discurso ele não pode ser utilitário ele
+- **41:14.80** não pode falar só de um método de um
+- **41:16.52** produto E lá e da aula precisa ver suas
+- **41:19.32** opiniões aqui vamos lá deixa eu dar uma
+- **41:21.32** aulinha para vocês rápida aqui só tem
+- **41:24.28** uma função do conteúdo gente conteúdo
+- **41:27.48** conteúdo só tem uma função beleza
+- **41:30.84** conteúdo só tem uma função Qual é a
+- **41:34.04** função do
+- **41:37.60** conteúdo a única função do
+- **41:41.64** conteúdo é servir como
+- **41:44.88** ponte colocar o conteúdo aqui embaixo a
+- **41:47.20** única função do
+- **41:50.80** conteúdo é servir como ponte de
+- **41:53.76** entendimento
+- **41:58.40** de um discurso
+- **42:01.80** ideológico ou você poderia chamar também
+- **42:04.76** de
+- **42:07.88** cosmovisão uma visão de
+- **42:11.36** mundo quando eu falo em criar um
+- **42:16.36** movimento um movimento nada mais é do
+- **42:19.64** que uma
+- **42:21.16** tribo que segue um
+- **42:23.84** líder Em ambos em direção a um mesmo
+- **42:27.80** propósito
+- **42:30.20** maior uma grande transformação uma
+- **42:33.12** grande revolução na vida dessas pessoas
+- **42:35.52** que toca no emocional que toca no no
+- **42:37.68** viceral eu eu expliquei isso na aula de
+- **42:40.16** ontem o conceito de epicidade
+- **42:42.36** né epicidade a pessoa tem que se sentir
+- **42:45.80** numa história Épica numa jornada Épica
+- **42:48.28** junto com você sendo assim o conteúdo
+- **42:51.28** técnico ele é só uma ponte de
+- **42:53.16** entendimento de uma Filosofia de vida
+- **42:55.88** ele é só a ponte de entendimento que
+- **42:58.00** leva à conclusão de uma
+- **42:59.76** cosmovisão o conteúdo pelo conteúdo não
+- **43:02.84** tem função final o único objetivo do
+- **43:05.44** conteúdo é a
+- **43:07.96** doutrinação que que é a doutrinação é um
+- **43:10.76** conteúdo muitas vezes técnico mas a
+- **43:13.52** função dele no mundo é convencer as
+- **43:15.68** pessoas de uma
+- **43:17.92** visão beleza Qual o principal problema
+- **43:21.36** estrutural do seu conteúdo Você tá só
+- **43:23.72** dando
+- **43:24.76** dica só dando diquinha dando diquinha
+- **43:27.40** dando diquinha dando diquinha dando
+- **43:28.76** diquinha eu não consigo captar aqui a
+- **43:30.68** sua visão de mundo eu não consigo captar
+- **43:32.28** aqui as suas crenças eu não consigo
+- **43:34.08** captar aqui quem é você sua
+- **43:35.44** personalidade o que você acredita quem é
+- **43:37.72** sua tribo não tem pertencimento não tem
+- **43:40.36** identificação Então vai engajar muito
+- **43:42.60** pouco vai vender muito pouco e as
+- **43:44.72** pessoas que vão interagir vão falar
+- **43:46.68** muito
+- **43:47.48** maneirinho mas muito dificilmente Elas
+- **43:49.80** compram porque elas não conseguem te ver
+- **43:52.12** como um objeto de
+- **43:53.76** desejo elas dificilmente vão conseguir
+- **43:56.60** te ver como objeto de desejo se não
+- **43:58.76** houver identificação se não houver
+- **44:00.80** pertencimento se não houver uma
+- **44:02.40** aspiração a te seguir em direção a uma
+- **44:04.80** grande transformação na vida delas você
+- **44:07.32** tá falando muito mais do como e muito
+- **44:09.04** menos do porquê eu preciso a rede social
+- **44:11.72** no Fronte ela precisa falar mais do
+- **44:13.88** porquê Ou seja se é
+- **44:16.48** sobre crescer na carreira o teu conteúdo
+- **44:20.60** tem que ser sobre crescer na carreira
+- **44:23.52** através do
+- **44:26.04** inglês através do inglês o problema de
+- **44:29.56** vocês é que vocês dissociam conteúdo de
+- **44:32.60** visão de mundo as duas coisas são a
+- **44:35.56** mesma coisa o conteúdo ele é uma
+- **44:37.60** ferramenta para propagação da sua
+- **44:40.52** ideologia da sua visão de mundo daquilo
+- **44:42.92** que você visceralmente acredita e tem
+- **44:45.04** como finalidade na realidade você tá
+- **44:47.68** separando as duas coisas ainda você tá
+- **44:49.60** colocando conteúdo como uma coisa e sua
+- **44:52.36** visão de mundo suas crenças Para onde tu
+- **44:54.68** quer levar a humanidade eu quero que o
+- **44:56.44** mundo inteiro saiba inglês eu quero que
+- **44:58.56** a
+- **44:59.60** profissão que as pessoas cresçam na
+- **45:01.72** profissão porque o inglês vai ser eu
+- **45:03.72** falei isso na aula ontem cara eu falei
+- **45:05.80** na aula ontem eu disse o seguinte na
+- **45:07.04** aula ontem eu falei o seguinte como é
+- **45:09.16** que eu venderia em inglês eu diria eu
+- **45:11.12** vim para democratizar a habilidade mais
+- **45:13.68** importante do mundo para você
+- **45:16.16** enriquecer Olha a força disso eu vim
+- **45:19.20** democratizar a habilidade mais
+- **45:21.28** importante do mundo para você enriquecer
+- **45:23.52** meus conteúdos seriam Por que o sistema
+- **45:25.76** não ensina a gente a fazer a saber
+- **45:27.40** inglês de verdade ia dizer olha é porque
+- **45:29.48** as pessoas querem que você continue
+- **45:31.36** travado em profissões de segundo nível
+- **45:33.80** ia falar sobre isso sobre carreira sobre
+- **45:36.84** as dificuldades de uma pessoa de
+- **45:38.44** conseguir um emprego
+- **45:40.40** melhor eu ia perder muito menos tempo
+- **45:43.56** ensinando inglês e muito mais tempo
+- **45:45.80** falando sobre os motivos pelos quais as
+- **45:47.76** pessoas deveriam querer aprender inglês
+- **45:50.12** resumindo é isso resumindo é isso
+- **45:52.96** resumindo é
+- **45:53.74** [Música]
+- **45:55.04** isso resumindo é isso
+- **45:59.32** passaria Muito menos tempo ensinando
+- **46:01.16** inglês e muito mais tempo explicando
+- **46:03.76** paraas pessoas o porque elas deveriam
+- **46:07.28** agora parar tudo que elas estão fazendo
+- **46:09.40** e investir em ter a habilidade mais
+- **46:11.48** importante do mundo e eu teria cara de
+- **46:13.64** habilidade mais importante do mundo eu
+- **46:15.48** criaria uma campanha a habilidade mais
+- **46:17.92** importante do mundo eu traria nota de
+- **46:19.84** jornal dizendo olha as pessoas que
+- **46:21.40** aprendem inglês são aquelas mais bem
+- **46:23.84** pagas você vai ser bem pago vai ser mais
+- **46:25.96** valorizado e você não precisa estudar
+- **46:28.12** anos num cursinho para
+- **46:30.08** isso torna uma coisa mais viceral torna
+- **46:32.84** uma coisa mais bonita Deixa de ser
+- **46:34.56** conteúdo de dica e já que a sua visão é
+- **46:37.72** já que a sua visão é o inglês vai dar
+- **46:40.68** pra pessoa a vida que merece Seu
+- **46:43.16** conteúdo tem que ser sobre a vida que a
+- **46:45.08** pessoa merece não sobre o inglês o
+- **46:46.64** inglês é só uma
+- **46:48.08** ferramenta você fez sentido galera é
+- **46:51.88** isso que aumenta exponencialmente taxa
+- **46:54.56** de conversão é isso que aumenta
+- **46:57.24** exponencialmente a atração das pessoas
+- **46:58.92** certas anota uma coisa aí pr eu poder
+- **47:01.24** analisar o próximo anota uma coisa aí
+- **47:04.12** anota uma coisa
+- **47:06.40** aí as pessoas certas são atraídas pelo
+- **47:09.84** por não pelo como as pessoas certas não
+- **47:13.68** compram o método compram o motivo
+- **47:16.44** movimento não é criado em cima de método
+- **47:18.60** é criado em cima de motivo o motivo
+- **47:21.64** atrai o método transforma o que vende é
+- **47:24.80** o motivo não o método
+- **47:27.40** guarda isso essa palavra
+- **47:30.16** motivo muitas vezes vocês vendem muito
+- **47:32.68** menos do que vocês gostariam
+- **47:33.88** simplesmente porque vocês dão pouco
+- **47:35.36** motivo pra pessoa comprar o motivo de
+- **47:37.36** compra é o motivo só utilitário Ah vou
+- **47:39.72** comprar dele porque eu quero aprender
+- **47:40.96** inglês quantas pessoas ensinou inglês
+- **47:43.92** que que você tem de diferente dos
+- **47:46.20** maiores do
+- **47:47.72** mercado sua visão de mundo é a única
+- **47:50.24** coisa que você realmente tem de
+- **47:52.12** diferente a maneira que você enxerga a
+- **47:54.32** realidade a maneira que você enxerga o
+- **47:55.72** inglês o signicado cados que você dá
+- **47:57.60** para
+- **47:58.40** isso
+- **48:00.24** percebe é a única coisa que você
+- **48:02.36** realmente tem de diferente o resto é
+- **48:04.92** copiável visão de mundo conjunto de
+- **48:08.96** crenças sabe um propósito verdadeiro por
+- **48:11.96** trás do que você faz é uma coisa que
+- **48:13.48** ninguém consegue copiar Davi mas eu não
+- **48:15.36** tenho um propósito verdadeiro por trás
+- **48:17.04** do que eu faço então seu lugar não é no
+- **48:18.80** topo
+- **48:20.24** desculpa porque as pessoas que lideram
+- **48:23.36** para para exercer esse lugar de
+- **48:25.00** liderança de serer Ah dav eu quero ser
+- **48:28.12** referência no mercado mas o que é ser
+- **48:30.40** referência filho de
+- **48:31.88** Deus o que significa esse negócio de ser
+- **48:35.60** referência ser referência significa o
+- **48:38.36** seguinte eu vou ser referência as
+- **48:41.36** pessoas vão olhar para mim como
+- **48:43.04** referência como alguém que elas querem
+- **48:45.08** ser elas vão ver a minha vida elas vão
+- **48:47.44** ver a minha visão elas vão ver o meu
+- **48:49.24** conhecimento elas vão observar meus
+- **48:52.36** resultados elas vão observar minhas
+- **48:54.32** atitudes elas vão observar a maneira com
+- **48:56.80** que eu enxergo vejo me
+- **48:59.16** comporto trato a vida e elas vão olhar
+- **49:02.84** como ponto de bússola Isso é ser um
+- **49:05.60** referencial eu sou um
+- **49:07.64** exemplo
+- **49:09.48** percebe então se você não se vê como um
+- **49:12.16** líder se você não acredita de fato que
+- **49:14.56** você tem algo a mais a
+- **49:16.40** dizer você não vai conseguir ser
+- **49:18.52** referência porque para ser
+- **49:21.64** referencial necessita que você esteja
+- **49:23.80** indo para algum lugar para que as
+- **49:25.28** pessoas possam te seguir direção a esse
+- **49:27.44** lugar isso é o princípio base da
+- **49:30.60** liderança de movimento entendeu isso é o
+- **49:33.40** princípio base da liderança de movimento
+- **49:35.12** é isso aí eu preciso estar indo para
+- **49:37.60** algum lugar se eu estou indo para esse
+- **49:40.12** lugar sigam meos bons para qual lugar eu
+- **49:42.16** estou indo para um Brasil onde o inglês
+- **49:45.68** é
+- **49:47.00** tão aprendido quanto o português toda a
+- **49:50.80** escola do Brasil deveria ser bilíngues e
+- **49:52.88** eu vou lutar até o último dia da minha
+- **49:54.28** vida para que isso aconteça pronto você
+- **49:56.00** se diferencia na hora do
+- **49:58.16** mercado porque propósito vende mais que
+- **50:01.72** produto faz sentido sen ou não faz
+- **50:04.68** sentido isso ou não
+- **50:06.88** Igor Gostou meu irmão claro que
+- **50:10.28** obviamente eu poderia dar uma análise
+- **50:13.32** muito mais detalhada mas para isso faz
+- **50:15.40** mais sentido você preencher a aplicação
+- **50:18.24** para falar com o nosso time e receber
+- **50:20.00** uma análise de comunicação mais
+- **50:21.56** detalhada
+- **50:23.60** tá beleza aí manda um dir quem quiser A
+- **50:27.48** análise de comunicação é feita pelo meu
+- **50:30.84** time vai lá e manda no Direct assim
+- **50:33.36** quero a análise que aí se você for o
+- **50:36.32** tipo de negócio que a gente pode ajudar
+- **50:38.76** meu time vai entrar em contato com você
+- **50:40.48** vai agendar uma análise de comunicação
+- **50:43.40** para entender os ruídos de comunicação
+- **50:45.08** que estão impedindo você de
+- **50:49.68** conseguir escalar né de conseguir atrair
+- **50:52.36** a galera certa vai entender
+- **50:54.44** as as dissonâncias
+- **50:57.08** né porque na verdade não é nem ruído
+- **50:58.84** ruído não é uma boa palavra a melhor
+- **51:01.52** palavra é dissonância quando a gente
+- **51:03.48** fala de movimento de comunicação tudo
+- **51:05.52** tem que ser consonante Ou seja é igual
+- **51:07.96** na música né O que é consonante quando
+- **51:09.80** as as notas elas conversam entre si
+- **51:13.76** percebe sua comunicação como um todo ela
+- **51:16.16** precisa ser consonante para funcionar
+- **51:18.24** Mas vamos lá sem mais delongas a trac
+- **51:24.36** trister Guio você transformar meu Deus
+- **51:28.36** horrível Guio você para transformar né
+- **51:31.36** ou Guio você a transformar Guio você
+- **51:34.12** transformar é [ __ ] né uma coisa meio
+- **51:37.48** meio meio eu sei que não foi de
+- **51:39.44** propósito tá querida mas tá meio
+- **51:40.84** analfabeta essa Bio
+- **51:43.36** aqui transformar sua relação com
+- **51:45.88** dinheiro e desbloquear sua
+- **51:48.00** prosperidade mais de 6 Milhões
+- **51:51.76** faturados em quanto tempo você faturou
+- **51:54.40** esses 6 milhões eu escreveria aqui
+- **51:57.76** né eu escreveria aqui mas falta algum
+- **52:00.96** argumento de autoridade né Tipo você é o
+- **52:02.96** quê tu é especialista em qu tu é tu é
+- **52:06.88** dominante de qualquer de qual disciplina
+- **52:09.16** tu é líder do qu senão fica vago né
+- **52:11.88** então tá massa aqui tá massa a foto de
+- **52:14.32** perfil tá legal tá
+- **52:18.04** comunicando uma presença o que que ela
+- **52:20.24** me o que que ela me traz aqui ela me
+- **52:22.12** traz um pouco de medo na verdade Eita
+- **52:25.76** pera aí
+- **52:27.48** a eu cliquei para abrir os teus Stories
+- **52:29.52** sem
+- **52:30.76** querer me traz um pouco de medo na
+- **52:33.28** verdade né se eu olha o fundo do teu
+- **52:35.20** olho o fundo do teu olho ele ele tá um
+- **52:37.88** pouco um pouco Assustado assim não sei
+- **52:41.12** por mas mas me me veio isso mas enfim no
+- **52:44.56** geral isso é um detalhezinho bem
+- **52:46.68** detalhezinho a foto ela ela comunica uma
+- **52:50.24** uma presença de sedução né uma presença
+- **52:53.44** de de mundo me veja ela ela comunica uma
+- **52:57.44** presença de de autovalorização ela tem
+- **53:00.96** uma coisa
+- **53:02.24** né me parece que você veio trazer uma
+- **53:05.00** certa autoestima a cara tu tem cara de
+- **53:08.12** autoestima tem cara de autoconfiança né
+- **53:10.68** se é isso que você veio trazer se é isso
+- **53:12.72** seu discurso
+- **53:14.52** ah ótimo porque a única função da foto
+- **53:17.44** de perfil é essa tá gente é comunicar o
+- **53:19.68** discurso sem abrir a boca
+- **53:22.24** Beleza então assim ó eu inverteria esses
+- **53:24.96** 6 milhões faturados beleza e colocaria
+- **53:27.92** em tanto tempo e colocaria também o que
+- **53:30.20** você é qual a sua profissão o que que tu
+- **53:31.76** faz da vida né Tu é marqueteira você é é
+- **53:34.80** psicóloga você é terapeuta você é o quê
+- **53:36.80** nã eu colocaria aqui o especialista em
+- **53:39.84** qu criadora do método qu você é o qu
+- **53:43.12** né traz uma pessoalidade um pouco maior
+- **53:46.04** para isso aqui e bota 6 milhões lá em
+- **53:48.32** cima porque é um argumento de autoridade
+- **53:50.08** E aí eu não gosto desse Guio você
+- **53:52.08** transformar eu colocaria mais imperativo
+- **53:55.16** transforme sua com dinheiro e
+- **53:57.44** desbloqueie sua
+- **53:58.96** prosperidade só que eu
+- **54:01.20** inverteria desbloqueie sua prosperidade
+- **54:04.04** transformando sua relação com o dinheiro
+- **54:05.92** fica claro para caramba ou seja isso é
+- **54:08.16** que você fala você muda a relação das
+- **54:10.36** pessoas com o dinheiro eu vou mudar tua
+- **54:11.96** relação com dinheiro sua relação com
+- **54:13.92** dinheiro tá errada e eu vou te mostrar
+- **54:15.64** vou te mostrar que você se relaciona com
+- **54:17.28** dinheiro do jeito não
+- **54:18.80** deveria você se relaciona do jeito
+- **54:21.72** incorreto com o dinheiro eu vou te
+- **54:23.20** mostrar como você deveria se relacionar
+- **54:25.60** com o dinheiro como você deveria
+- **54:27.36** enxergar o dinheiro percebe então
+- **54:30.32** transforme né Eu
+- **54:32.76** trocaria transforme desbloqueie sua
+- **54:37.04** prosperidade transformando sua relação
+- **54:39.56** com o dinheiro fica melhor né clique
+- **54:42.68** abaixo
+- **54:44.40** beleza mesma coisa dos destaques que eu
+- **54:47.00** falei pro pro nosso amigo Igor não tá
+- **54:50.80** dando vontade de clicar não tá dando
+- **54:53.52** vontade de clicar é importante que dê
+- **54:55.28** mais vontade de clicar
+- **54:58.80** tá investe nas capinhas investe em
+- **55:01.68** deixar bonitinho não faz aquela coisa
+- **55:03.68** canv horrorosa de ter tudo a mesma cor e
+- **55:05.92** só emoj zinhos diferentes Aquilo é feio
+- **55:08.72** demais coloca imagens diferentes vai num
+- **55:10.76** Pinterest da vida mas deixa o negócio
+- **55:13.04** harmônico negócio com com vontade de
+- **55:15.12** clicar tá Mas no geral tá legal essa tua
+- **55:18.16** primeira
+- **55:20.40** dobra ai você não tem fixados né vou
+- **55:25.04** ensinar para vocês os fixados vocês
+- **55:26.64** querem aprender os fixados sim ou não
+- **55:29.00** vou ensinar a lógica dos fixados cara
+- **55:31.56** vou ensinar a lógica dos fixados qual é
+- **55:33.36** que é a lógica dos fixados vamos lá
+- **55:35.56** lembra que o olho humano ele faz um z
+- **55:39.20** correto então ele vai começar a olhar
+- **55:41.20** por aqui pela foto de perfil ele vai ler
+- **55:42.96** a b ele vai descer direto pros Três
+- **55:45.84** posts fixados tá ele vai descer direto
+- **55:49.56** para os três posts fixados como tem que
+- **55:53.40** ser os três posts fixados os três post
+- **55:55.84** fixados eles pris contar uma história
+- **55:58.76** Qual é essa história eu chamo essa
+- **56:01.00** história de
+- **56:04.68** autoridade
+- **56:07.28** imediata só que para eu explicar para
+- **56:09.64** vocês como gerar autoridade imediata
+- **56:11.72** Vocês precisam entender o que significa
+- **56:15.88** autoridade autoridade vem do latim
+- **56:20.84** aitas
+- **56:23.24** ates que significa
+- **56:26.80** autor de um
+- **56:29.72** ato ou seja gente qual é a [ __ ] qual é
+- **56:34.76** a a a a a o método Supremo secreto e
+- **56:39.00** oculto para você desbloquear
+- **56:41.68** imediatamente a sua autoridade É só tu
+- **56:44.96** se o que tu vende acabou assim você vai
+- **56:47.12** ter autoridade seja o que você promete
+- **56:49.32** tá resolvida a tua vida não precisa mais
+- **56:51.88** ter medo de não gerar autoridade se você
+- **56:53.52** é né mas como é que eu mostro que eu sou
+- **56:55.64** tem uma lógica A lógica é a
+- **56:58.72** seguinte doutrinação
+- **57:03.60** rápida ou em outras palavras eu gosto de
+- **57:06.44** chamar isso aqui também de muro
+- **57:11.80** ideológico muro
+- **57:13.68** ideológico é o primeiro post
+- **57:16.84** fixado o segundo post fixado é uma prova
+- **57:20.84** de
+- **57:25.16** autoridade e o terceiro post fixado é um
+- **57:29.76** post de
+- **57:32.12** conexão
+- **57:36.80** pessoal muro ideológico prova de
+- **57:40.16** autoridade conexão
+- **57:42.92** pessoal beleza ó vou dar um exemplo para
+- **57:46.08** vocês
+- **57:46.96** aqui de
+- **57:49.16** uma de uma mentorada Nossa
+- **57:55.12** tá de uma né uma pessoa que faz parte do
+- **57:58.76** nosso programa de mentoria que o dela tá
+- **58:01.72** Tá legal
+- **58:03.28** assim o primeiro post os dois ela tem
+- **58:06.52** que colocar ainda olha
+- **58:09.24** só muro ideológico normalmente
+- **58:12.92** muro somos transformação somos revolução
+- **58:16.96** Deu quantos comentários deu 46
+- **58:20.16** comentários de 5000 curtidas ela tem
+- **58:22.48** 30.000 seguidores teve 5.000 curtidas no
+- **58:26.28** vida somos transforma somos
+- **58:29.32** revolução viemos ao mundo para guiar e
+- **58:32.32** libertar vios para Obrigado Carol por
+- **58:35.08** liderar esse movimento le ou seja Qual é
+- **58:38.00** o objetivo Olha o meu aqui tem o meu
+- **58:40.44** também que que é muro ideológico é isso
+- **58:43.08** aqui ó é normalmente uma carta Manifesto
+- **58:46.72** do os que pensam
+- **58:49.76** diferentea Idealista ol pesso escrevendo
+- **58:52.84** idealist IDE
+- **58:56.16** com o futuro somos movidos pela visão de
+- **58:58.92** um Brasil Líder no mundo que só pode ser
+- **59:01.52** alcançado através de empresas líderes de
+- **59:03.84** mercado guiadas por líderes de movimento
+- **59:07.16** mensageiros que escolheram não aceitar
+- **59:09.04** como as coisas são mas
+- **59:11.60** tornaras sou
+- **59:14.88** 1os que movem multides não temos apenas
+- **59:18.20** negóci consu traduzir incomoda no mar
+- **59:22.28** digital que é o muro
+- **59:24.80** ideológico é muro ideológico esse
+- **59:27.16** primeiro post fixado a função do Muro
+- **59:30.28** ideológico é criar um muro mesmo entre
+- **59:33.56** quem
+- **59:36.48** acredita e quem não acredita no que você
+- **59:40.24** faz no que você acredita então eu crio
+- **59:44.60** um negócio chamado
+- **59:46.56** manifesto que é uma carta bonita uma
+- **59:49.36** narrativa bonita que expressa através de
+- **59:53.12** medo ou através de esperança né então é
+- **59:56.04** é uma declaração dos meus valores é uma
+- **59:58.76** declaração da minha visão viceral de
+- **01:00:00.76** mundo baseada em
+- **01:00:04.64** medo ou baseada em Esperança não é e eu
+- **01:00:09.36** crio essa esse vídeo essa narração
+- **01:00:15.20** inspiradora onde as pessoas batem o olho
+- **01:00:17.80** e que que isso faz é um ã que repele as
+- **01:00:20.76** pessoas erradas quer dizer que atrai é
+- **01:00:23.20** repele as pessoas erradas e atrai as
+- **01:00:24.88** pessoas certas baseada em qu em método
+- **01:00:27.08** em mentoria não em crença porque a
+- **01:00:29.88** primeira captação ela é sempre pela
+- **01:00:31.92** crença pela identificação de crença
+- **01:00:34.60** então o primeiro post do perfil Eu
+- **01:00:37.12** recomendo que ele seja um Manifesto o
+- **01:00:39.32** que que é um Manifesto é isso que a
+- **01:00:41.12** gente chama de muro ideológico ele é uma
+- **01:00:44.28** carta que declara abertamente o seu
+- **01:00:46.80** discurso ideológico a sua visão viceral
+- **01:00:49.04** de
+- **01:00:50.60** mundo
+- **01:00:53.52** beleza eu digo claramente aqu que eu
+- **01:00:56.40** acredito Aquilo em que eu creio aquilo
+- **01:00:58.12** que é uma verdade para
+- **01:01:01.08** mim
+- **01:01:03.56** percebe E aí baseado nisso as pessoas
+- **01:01:06.28** vão chegar vão ver e vão dizer me
+- **01:01:08.40** identifico de primeira elas já me
+- **01:01:11.36** compram normalmente a pessoa ela vai
+- **01:01:13.68** demorar para seguir essa lógica aqui 60
+- **01:01:16.28** segundos né ela vai ficar 20 segundos
+- **01:01:19.12** num post 20 segundos em outro 20
+- **01:01:21.56** segundos em outro então com esses três
+- **01:01:23.96** posts em 60 segundos eu eu consigo
+- **01:01:26.44** convencer alguém a me seguir eu consigo
+- **01:01:29.24** convencer alguém a a a fazer parte da
+- **01:01:31.80** minha tribo então a pessoa já se sente
+- **01:01:34.16** identificada com a Tribo do zero ela já
+- **01:01:37.88** se sente identificada com a tribo quando
+- **01:01:39.52** ela chega que que é isso é um muro
+- **01:01:41.88** ideológico é o primeiro post ou que a
+- **01:01:44.12** gente pode chamar também de
+- **01:01:47.44** Manifesto Manifesto do
+- **01:01:51.76** movimento aí o segundo post eu gosto de
+- **01:01:55.52** chamar ele de prova de
+- **01:01:58.04** autoridade beleza prova de autoridade
+- **01:02:01.32** vou dar outro exemplo aqui também
+- **01:02:03.60** baseado em mentorado nosso
+- **01:02:09.28** ó vou dar outro exemplo aqui
+- **01:02:12.08** ó Isso aqui é prova de
+- **01:02:16.80** autoridade Isso aqui é uma prova de
+- **01:02:19.60** autoridade ele tá mostrando ó os
+- **01:02:22.04** mentorados dele com plaquinha no caso
+- **01:02:23.64** dele ele vem de dinheiro então faz
+- **01:02:24.96** sentido
+- **01:02:26.40** no meu caso mesmo eu vendendo dinheiro
+- **01:02:28.04** não é foto com plaquinha eu coloquei
+- **01:02:30.24** aqui a matéria que a estu fez sobre
+- **01:02:33.12** mim tem mais de 500 comentários desse
+- **01:02:35.56** post aqui tem mais comentário que like a
+- **01:02:37.68** galera engajou para [ __ ]
+- **01:02:39.36** né tem a matéria que
+- **01:02:42.00** é dizendo que eu era um marqueteiro
+- **01:02:45.72** Revelação no Brasil a galera toda avante
+- **01:02:48.32** avante avante avante
+- **01:02:51.88** avante percebe
+- **01:02:56.40** Ou seja eu provo a Minha autoridade eu
+- **01:02:58.88** provo que eu sou aquilo que eu tô
+- **01:03:00.20** dizendo que eu sou aqui pode ser
+- **01:03:02.64** resultado que você conseguiu placa de
+- **01:03:04.84** faturamento matéria que saiu sobre você
+- **01:03:06.92** no jornal
+- **01:03:08.32** eh você foto sua com seus alunos foto
+- **01:03:11.88** sua foto do do zoom lotado com várias
+- **01:03:16.00** cabecinhas ou sei lá um bem material que
+- **01:03:18.96** você que você conquistou o objetivo da
+- **01:03:21.56** prova de autoridade é um só cara o
+- **01:03:23.20** objetivo da prova de autoridade é um só
+- **01:03:25.16** é provar para as pessoas que eu
+- **01:03:28.40** realmente sou aquilo que eu tô
+- **01:03:29.72** prometendo porque tem muito mentiroso no
+- **01:03:31.76** digital Então esse post ela é a prova de
+- **01:03:34.36** autoridade que é o segundo post tá e o
+- **01:03:37.88** terceiro poderia ser esse mesmo Tracey
+- **01:03:40.48** só que aqui você deveria ter escrito um
+- **01:03:42.24** texto vocês tem que parar de fazer as
+- **01:03:44.24** coisas sem contexto vocês são líderes de
+- **01:03:46.40** movimento a função de vocês é narrar o
+- **01:03:49.28** mundo a sua forma pra sua audiência
+- **01:03:51.44** Então tudo tem que ter lição de moral
+- **01:03:53.40** tudo tem que ter lição de moral tudo tem
+- **01:03:55.08** que ter conteúdo lifestyle e conteúdo
+- **01:03:57.40** não são coisas separadas então por
+- **01:03:59.88** exemplo aqui eu fiz ó esse terceiro
+- **01:04:01.76** fixado que é o de conexão pessoal onde
+- **01:04:04.96** tem aqui foto com a minha
+- **01:04:07.76** família foto minha no
+- **01:04:10.76** bastidor n pá Davi CPF ó eu na época da
+- **01:04:16.44** política
+- **01:04:19.96** percebe
+- **01:04:23.32** percebe só que olha que coisa
+- **01:04:26.04** maravilhosa que acontece aqui tem uma
+- **01:04:29.16** lição de moral tem uma
+- **01:04:32.96** história tem uma história com uma moral
+- **01:04:35.84** da história Então guarda isso cara um
+- **01:04:38.92** perfil de líder de movimento tudo tem
+- **01:04:40.76** uma lição de moral porque ele ensina a
+- **01:04:42.52** viver pras
+- **01:04:44.76** pessoas percebe então eu vou lá e aqui ó
+- **01:04:48.04** você perdeu uma baita oportunidade de
+- **01:04:50.16** aqui ir lá e dizer para sua prosperidade
+- **01:04:53.76** cuidar da sua família é uma das coisas
+- **01:04:55.36** mais importantes que existem porque a
+- **01:04:57.36** família é o centro da Felicidade da
+- **01:04:59.40** mulher e se você não tem uma boa relação
+- **01:05:01.48** com a sua família você nunca vai ter uma
+- **01:05:02.96** relação boa com dinheiro o que mais tem
+- **01:05:04.72** é mulher brigada com o marido que
+- **01:05:06.28** precisa ficar rico mas o seu lar é o
+- **01:05:08.20** primeiro lugar que você precisa
+- **01:05:10.08** empreender para que você consiga
+- **01:05:13.56** prosperar Escreve Aqui Você tem ingerido
+- **01:05:16.16** bem a sua família pronto eu tô dando uma
+- **01:05:18.60** lição de moral e isso aqui é baseado é
+- **01:05:23.36** baseado no no perfil de no num post de
+- **01:05:27.44** prova de conexão né de conexão pessoal
+- **01:05:29.60** que é o terceiro post Então eu tenho
+- **01:05:31.80** manifesto que é o primeiro eu tenho
+- **01:05:34.24** prova de
+- **01:05:36.52** autoridade
+- **01:05:38.40** beleza e o terceiro é conexão pessoal
+- **01:05:41.16** uma coisa que venda o teu CPF beleza
+- **01:05:44.08** Trace o que que vai acontecer se eu
+- **01:05:46.24** fizer essa estrutura a pessoa
+- **01:05:48.80** vai se conectar
+- **01:05:51.68** ideologicamente eu vou provar para ela
+- **01:05:53.68** que eu realmente sou uma autoridade e em
+- **01:05:55.80** seguida eu vendo a minha pessoa o meu
+- **01:05:57.88** CPF que que isso faz faz ela me
+- **01:06:01.24** comprar e tu a pior coisa que você pode
+- **01:06:04.68** fazer é botar nos fixados como funciona
+- **01:06:07.52** a minha mentoria [ __ ] bicho [ __ ] [ __ ]
+- **01:06:12.80** estourar o ouvido de vocês ou seja você
+- **01:06:14.84** tá Você tá virando para uma pessoa
+- **01:06:16.44** quando você vai lá no fixado e você bota
+- **01:06:18.12** assim como funciona a minha mentoria
+- **01:06:20.00** sabe o que você tá fazendo É como se
+- **01:06:21.76** você chegasse para uma mulher é como se
+- **01:06:23.64** você chegasse para um homem e falasse
+- **01:06:25.00** assim ó tira as calças que eu tô com
+- **01:06:26.72** pressa ou seja vamos direto ao ponto não
+- **01:06:29.20** é isso cara não pode ser assim você
+- **01:06:30.92** precisa ha uma conexão anterior
+- **01:06:33.56** concordam
+- **01:06:34.64** comigo precis haver uma conexão
+- **01:06:38.64** anterior antes do tirar as calças antes
+- **01:06:41.80** do tirar roupa
+- **01:06:44.12** né Então essa é a lógica dos fixados eu
+- **01:06:48.12** tenho uma declaração ideológica eu tenho
+- **01:06:50.96** uma prova de que eu realmente sou aquilo
+- **01:06:53.12** que eu tô te prometendo que você vai ser
+- **01:06:55.92** que eu realmente tenho aquilo que eu tô
+- **01:06:57.48** prometendo que você vai ter que eu
+- **01:06:59.76** realmente consegui o que eu tô
+- **01:07:01.20** prometendo que você vai
+- **01:07:02.88** conseguir e por
+- **01:07:05.28** último uma conexão
+- **01:07:07.88** pessoal que mostre o meu lado vulnerável
+- **01:07:11.52** que mostre o meu lado humano para ver
+- **01:07:15.28** uma identificação humana aqui ah Davi eu
+- **01:07:18.56** não tenho autoridade não existe não ter
+- **01:07:20.80** autoridade cara se você é o que você
+- **01:07:22.88** vende você tem autoridade eu não sou o
+- **01:07:25.16** que eu vendo Então tu não tem que vender
+- **01:07:26.92** [ __ ] nenhuma Você tá entendendo Então
+- **01:07:29.36** você não tem que vender ponto entendeu
+- **01:07:31.44** ou você é o que você vende ou você
+- **01:07:34.84** realmente sabe o que você tá falando ou
+- **01:07:36.92** você é realmente um especialista no
+- **01:07:38.64** assunto ou você realmente já chegou em
+- **01:07:40.80** algum lugar que outras pessoas não
+- **01:07:42.52** chegaram e portanto você pode guiá-las
+- **01:07:45.28** até lá ou tu tá fazendo o que no
+- **01:07:47.16** Instagram bicho tá perdendo tempo tá
+- **01:07:50.36** beleza então essa é a lógica dos fixados
+- **01:07:53.36** show Trace vamos lá
+- **01:07:56.48** Gostei do seu
+- **01:07:57.87** [Música]
+- **01:08:01.88** lifestyle digita eu
+- **01:08:03.94** [Música]
+- **01:08:08.44** CR Mas
+- **01:08:10.48** [Música]
+- **01:08:14.88** pelo Então tudo
+- **01:08:16.80** [Música]
+- **01:08:21.36** bem funciona
+- **01:08:23.48** [Música]
+- **01:08:25.76** esse negócio de siga
+- **01:08:27.84** aqui horrível se eu creio deveria
+- **01:08:33.29** [Música]
+- **01:08:35.08** ser esse eu creio deveria ser um
+- **01:08:40.00** menat tirei o áudio aqui Tirei o áudio
+- **01:08:42.68** aqui estourou aí
+- **01:08:45.12** né então aqui esse eu creio deveria ser
+- **01:08:48.12** um many chat que jogava para uma
+- **01:08:49.92** automação que jogava para alguma isca
+- **01:08:52.28** para alguma Live para alguma coisa
+- **01:08:53.92** entendeu E a aqui ó combo da
+- **01:08:56.92** prosperidade por apenas 47 link na bio
+- **01:09:00.00** coisa horrível você estragou teu post
+- **01:09:02.76** aqui era para ter um texto bonito sobre
+- **01:09:04.88** o poder de crer o quanto crer é
+- **01:09:07.64** importante o quanto eu preciso crer para
+- **01:09:10.08** ver e não ver para
+- **01:09:20.80** crer eu gosto ISO isso aqui é legalzinho
+- **01:09:23.72** mas faltava você falando as capas estão
+- **01:09:26.44** bem legais o teu feed Ele é bem mais
+- **01:09:28.20** bonito ele ele ele gera uma um lifestyle
+- **01:09:31.04** né Dá para ver que você é uma pessoa
+- **01:09:33.32** Próspera que você vive uma família
+- **01:09:35.00** Próspera que você tem né mas você dizer
+- **01:09:38.00** me siga para mais é horrível escreve uma
+- **01:09:41.80** legenda que complemente aquilo que você
+- **01:09:43.72** tá dizendo no vídeo para de fazer esses
+- **01:09:46.28** negócios sem a sua voz sabe bota sua voz
+- **01:09:49.00** para fora
+- **01:09:51.20** cara bota tua voz para fora para de
+- **01:09:53.88** fazer esse negócio com cena no fundo
+- **01:09:56.16** fala realmente pra câmera ó aqui tu
+- **01:09:59.08** perdeu uma baita oportunidade de fazer
+- **01:10:00.76** um vídeo esquiando você tava esquiando
+- **01:10:03.80** Tu podia parar de esquiar e com a roupa
+- **01:10:06.08** de esqui falar Olha vou te dar uma uma
+- **01:10:08.64** coisa se você acha que você não consegue
+- **01:10:10.24** viajar o mundo eu vou te falar que não
+- **01:10:12.64** entendeu usa o seu lifestyle para servir
+- **01:10:15.64** de cenário pro seu
+- **01:10:17.64** conteúdo conteúdo e lifestyle não tem
+- **01:10:20.20** que ser coisas separadas entendeu usa o
+- **01:10:22.68** seu lifestyle como um cenário pro seu
+- **01:10:24.68** conteúdo
+- **01:10:27.60** ó férias em família perdeu uma baita
+- **01:10:29.92** oportunidade de dar uma lição de moral
+- **01:10:33.00** aqui férias em família de novo cadê o
+- **01:10:36.36** que você acredita Cadê você cagando
+- **01:10:39.28** regra Cadê você dizendo o que que eu
+- **01:10:41.28** preciso fazer da minha vida você é uma
+- **01:10:44.40** líder me guia para algum
+- **01:10:47.52** lugar
+- **01:10:50.32** linda [ __ ] entendeu esse esse linda
+- **01:10:55.64** esse linda deixa eu tirar o áudio do
+- **01:10:58.52** iPad pera aí esse linda esse comentário
+- **01:11:01.88** de linda sabe o que que ele é cara esse
+- **01:11:04.60** comentário de linda ele na prática
+- **01:11:06.56** significa [ __ ] Ou seja você tá me
+- **01:11:09.60** guiando para
+- **01:11:12.96** onde lei a
+- **01:11:16.88** legenda legal legal legal a
+- **01:11:23.36** legenda lei legenda se quiser de fato
+- **01:11:26.32** saber prosperar acesse o combo da
+- **01:11:27.80** prosperidade no link da Bio Para de me
+- **01:11:30.28** vender todo tempo vende no momento certo
+- **01:11:33.72** tem o momento certo de vender gente tem
+- **01:11:36.84** tem a hora certa de vender né tem a hora
+- **01:11:40.16** certa de
+- **01:11:43.04** vender leia a
+- **01:11:50.84** legenda não não faz isso cara não faz
+- **01:11:53.52** isso não faz isso
+- **01:11:55.64** ó vamos lá essa tua parte de cima do
+- **01:11:57.36** feed aqui é bonita só que você você tá
+- **01:11:59.40** fazendo uma coisa assim você tá fazendo
+- **01:12:00.68** o seguinte onde é que tá o teu erro aqui
+- **01:12:02.40** tá V se faz sentido para
+- **01:12:06.04** você seguinte você tá dissociando três
+- **01:12:09.52** coisas beleza você está separando três
+- **01:12:12.52** coisas que não são separadas você tá
+- **01:12:15.04** pegando
+- **01:12:21.76** lifestyle visão de mundo
+- **01:12:27.36** e
+- **01:12:29.76** conteúdo e você está separando as três
+- **01:12:32.96** coisas essas três cois estilo de vida
+- **01:12:36.36** visão de mundo e conteúdo não são
+- **01:12:39.60** separas o que é lifestyle lifestyle é
+- **01:12:43.64** viver essas duas
+- **01:12:47.92** coisas lifestyle é mostrar que eu vivo a
+- **01:12:51.04** minha visão de
+- **01:12:52.36** mundo e como eu te mostro mostrando eu
+- **01:12:56.04** vivendo a minha visão de mundo e através
+- **01:12:58.40** do meu conteúdo te ensinando a viver
+- **01:13:00.52** essa visão de mundo
+- **01:13:02.24** também você é uma
+- **01:13:04.80** líder líder é o seguinte é
+- **01:13:08.80** guiar e
+- **01:13:12.20** desenvolver Essa é a função de um líder
+- **01:13:14.64** é só tem uma função de um líder guiar e
+- **01:13:18.48** desenvolver se eu chego num post E você
+- **01:13:21.84** não está me guiando nem me desenvolvendo
+- **01:13:23.88** para lugar nenhum eu
+- **01:13:26.16** fico Não eu vou lá e comento linda que
+- **01:13:30.52** em outras palavras significa caguei para
+- **01:13:33.24** você
+- **01:13:35.84** né ou seja todo conteúdo seu todo o
+- **01:13:40.24** conteúdo seu ele tem que ser a mesclagem
+- **01:13:44.24** dessas três
+- **01:13:47.04** coisas visão de mundo ou
+- **01:13:52.68** ideologia método
+- **01:13:55.80** e
+- **01:13:58.36** lifestyle quando eu Uno visão de mundo
+- **01:14:01.32** método e
+- **01:14:03.12** lifestyle no centro aqui eu tenho uma
+- **01:14:05.72** coisa chamada
+- **01:14:08.60** conteúdo conteúdo que atrai as pessoas
+- **01:14:11.84** certas conteúdo
+- **01:14:15.00** ideológico ué Davi mas é é sobre não
+- **01:14:18.84** ensinar Não não é sobre não ensinar é
+- **01:14:21.16** sobre não mostrar lifestyle Não não é
+- **01:14:22.80** sobre não mostrar lifestyle Ah é só
+- **01:14:24.24** mostrar lifestyle não é só mostrar
+- **01:14:25.76** lifestyle é os três
+- **01:14:28.32** juntos o meu método ele é um veículo ele
+- **01:14:33.56** é um
+- **01:14:35.96** veículo para que você entenda a minha
+- **01:14:39.60** visão de
+- **01:14:40.80** mundo e o meu lifestyle é um veículo
+- **01:14:44.40** para provar essa visão de mundo para
+- **01:14:46.24** você então no lifestyle eu mostro que eu
+- **01:14:49.32** vivo a minha visão de mundo
+- **01:14:57.64** percebe e através do meu método eu te
+- **01:15:00.28** mostro como viver também o que essa
+- **01:15:02.48** visão de mundo porque você é uma Líder
+- **01:15:05.24** então se você é uma Líder a única função
+- **01:15:07.28** do líder é guiar e desenvolver uma tribo
+- **01:15:10.24** guiar e desenvolver um grupo em direção
+- **01:15:13.28** a um
+- **01:15:17.12** propósito como eu falei no começo não é
+- **01:15:19.64** para se afetar Tracy não é que tá ruim
+- **01:15:21.56** não é que tá uma bosta é só mudar beleza
+- **01:15:24.24** faz o que tô falando que vai dar bom faz
+- **01:15:26.88** o que eu tô falando que vai dar bom não
+- **01:15:27.96** tá uma bosta tá o lance é tá faltando
+- **01:15:32.44** isso esteticamente é bonito
+- **01:15:35.00** esteticamente é legal tem algumas coisas
+- **01:15:37.12** são meio cafonas né tipo a tua tua coisa
+- **01:15:39.80** na na na isso aqui é cafona isso aqui é
+- **01:15:41.76** cafona para [ __ ] ass isso aqui é
+- **01:15:44.36** cafona para [ __ ] demais demais demais
+- **01:15:47.96** demais né digite Amém e siga
+- **01:15:52.88** tracer [ __ ] né é cafona é ruim mas ó
+- **01:15:57.12** que lindo Cadê
+- **01:15:58.60** aqui cadê você contando pras pessoas
+- **01:16:01.48** narrando pras pessoas um líder ele é um
+- **01:16:04.28** cronista da
+- **01:16:06.36** vida percebe ele é um cronista da
+- **01:16:10.76** vida então o o principal problema do seu
+- **01:16:13.84** perfil é esse entendeu o principal
+- **01:16:15.48** problema do seu perfil é esse é que ele
+- **01:16:18.08** não me conta nada ele não me leva a
+- **01:16:20.04** lugar nenhum ele tem fim em si próprio
+- **01:16:22.36** ele claramente só você só tá aqui para
+- **01:16:25.52** vender ele ele ele é uma propaganda ele
+- **01:16:28.40** é ele é um lifestyle desconectado do
+- **01:16:30.88** conteúdo então tem lifestyle viagem
+- **01:16:34.04** internacional e vestido bonito mas isso
+- **01:16:36.88** é desconectado do seu
+- **01:16:39.08** conteúdo são os negócios genéricos assim
+- **01:16:41.96** feitos só para engajar que não isso aqui
+- **01:16:44.00** não é tua casa mostra tua casa cara
+- **01:16:48.76** sabe então são umas coisas ou desconexas
+- **01:16:52.04** feitas para engajar assim que isso aqui
+- **01:16:54.40** só só só traz gente curiosa e e zoada
+- **01:16:58.32** Sabe os negócio fica fana tipo esse
+- **01:17:00.48** negócio e olha o dinheiro diga Amém
+- **01:17:02.16** parece é uma coisa meio meio populista
+- **01:17:04.52** né uma coisa meio olha nota de 200 diz
+- **01:17:08.00** Amém para você ganhar só atrai gente que
+- **01:17:10.00** não compra isso aqui só que só vai falar
+- **01:17:12.96** com gente perdida
+- **01:17:14.64** entendeu E outra né E aí E aí por outro
+- **01:17:18.36** lado então primeira coisa lifestyle
+- **01:17:21.16** desconectado né lifestyle
+- **01:17:25.64** Doo que não faz sentido nenhum e
+- **01:17:28.48** conteúdo desconectado da visão de mundo
+- **01:17:31.48** então as cois elão perdidas Apesar dessa
+- **01:17:34.40** primeira coisa ser em algum nível até
+- **01:17:36.44** bonitinho por causa ali da viagem eal da
+- **01:17:39.40** família um lifestyle legal isso
+- **01:17:42.56** desconectado sendo que não deveria
+- **01:17:45.08** desconectado gostaram da frase faz
+- **01:17:48.28** sentido aust fando
+- **01:17:53.84** que vocês não se enxergam como líderes
+- **01:17:56.32** de fato isso é um problema porque não dá
+- **01:17:59.04** para você ser um líder de movimento se
+- **01:18:01.12** você não é um líder e qual é qual é que
+- **01:18:03.40** é a função de um líder no mundo um líder
+- **01:18:06.40** de movimento o que que ele é ele é um
+- **01:18:08.92** cronista da vida ele é um cronista da
+- **01:18:11.88** Vida Qual que é a função dele no mundo é
+- **01:18:13.84** guiar e desenvolver as pessoas em
+- **01:18:15.80** direção a uma visão que ele teve em
+- **01:18:18.56** direção a um grande sonho que essa tribo
+- **01:18:20.80** tem então ele não pode separar se você
+- **01:18:24.24** quer engaje muito se você quer atrair as
+- **01:18:26.16** pessoas certas quer vender de fato não
+- **01:18:29.16** pode haver uma separação entre conteúdo
+- **01:18:33.88** técnico tá visão de mundo e estilo de
+- **01:18:38.12** vida eles são a mesma cois eles são
+- **01:18:41.16** completamente conectados E você só não
+- **01:18:44.16** consegue conectar se você não vive o que
+- **01:18:46.28** você ensina é o único motivo só existe
+- **01:18:50.32** um motivo de você não conseguir conectar
+- **01:18:52.24** as três coisas dav não consigo conectar
+- **01:18:55.16** as três coisas é porque talvez você
+- **01:18:57.48** esteja vivendo de um mal chamado
+- **01:18:59.72** hipocrisia né que muita gente no mercado
+- **01:19:02.20** digital vem viv de fato muita gente do
+- **01:19:05.72** mercado digital vive isso essa coisa
+- **01:19:08.20** chamada hipocrisia que é cara eu não
+- **01:19:10.08** vivo aquilo que eu ensino então eu não
+- **01:19:12.12** consigo conectar conteúdo técnico com
+- **01:19:14.60** visão de mundo e estilo de vida porque a
+- **01:19:17.00** minha visão de mundo e o meu estilo de
+- **01:19:18.56** vida são dissonantes do meu conteúdo
+- **01:19:20.48** técnico ou seja não faz sentido mas
+- **01:19:24.16** quando eu eu de fato sou aquilo que eu
+- **01:19:26.44** prometo que é uma questão de congruência
+- **01:19:28.56** básica o que que eu preciso fazer unir
+- **01:19:31.00** no conteúdo Então escreve assim imagina
+- **01:19:34.36** que fosse um filme tá imagina que o teu
+- **01:19:36.56** Instagram seja um
+- **01:19:38.40** filme Imagina que o Instagram seja um
+- **01:19:42.36** filme A ideologia a cosmovisão da
+- **01:19:46.20** realidade A ideologia o discurso do
+- **01:19:49.96** movimento ele é o tema do filme
+- **01:19:54.76** o discurso do movimento é o tema do
+- **01:19:58.04** filme
+- **01:20:01.72** Beleza os conteúdos que você posta são
+- **01:20:04.72** as cenas desse filme que levam a uma
+- **01:20:07.44** grande história contada que é a temática
+- **01:20:10.32** desse filme então é sobre o quê é Por
+- **01:20:13.52** quê Qual o motivo disso existir isso é o
+- **01:20:16.68** movimento isso é o
+- **01:20:18.80** discurso os conteúdos são pequenas
+- **01:20:22.36** crônicas pequenas crônicas que a
+- **01:20:24.76** apresentam uma grande visão de
+- **01:20:27.64** mundo beleza pequenas crônicas que
+- **01:20:30.44** apresentam uma grande visão de mundo que
+- **01:20:32.76** fazem parte de um grande todo de um
+- **01:20:34.60** grande
+- **01:20:36.32** macro Davi e o lifestyle e o estilo de
+- **01:20:39.64** vida o estilo de vida é um cenário são
+- **01:20:44.28** escenas Então os diálogos dos
+- **01:20:46.88** personagens são o conteúdo o diálogo do
+- **01:20:50.20** personagem é o
+- **01:20:52.72** conteúdo o tema desses
+- **01:20:56.12** diálogos o objetivo desses diálogos é a
+- **01:20:59.12** causa é o movimento é o discurso e a
+- **01:21:02.76** fotografia os cenários são estilo de
+- **01:21:05.48** vida então a sua visão de mundo ela é
+- **01:21:08.12** passada paraa audiência dentro do seu
+- **01:21:10.08** estilo de vida através do seu
+- **01:21:13.48** conteúdo faz sentido sim ou não faz
+- **01:21:17.28** sentido sim ou
+- **01:21:21.00** não escreve aí sim você tá fazendo
+- **01:21:23.92** sentido escreve
+- **01:21:32.28** entendi
+- **01:21:34.52** entenderam não se desconecta as coisas
+- **01:21:38.12** desconexão das coisas gera dissonância
+- **01:21:40.88** dissonância repele
+- **01:21:43.72** dissonância confunde dissonância não
+- **01:21:46.64** cria pertencimento não cria
+- **01:21:48.20** identificação não cria comunidade não
+- **01:21:50.44** cria conversão precisa haver uma
+- **01:21:53.20** consonância
+- **01:21:54.88** entre principalmente essas três coisas
+- **01:21:58.24** discurso vivência e conteúdo seu
+- **01:22:02.24** conteúdo é uma ferramenta para levar
+- **01:22:04.28** pras pessoas o seu discurso porque o que
+- **01:22:06.64** vai transformar a vida delas não é o seu
+- **01:22:08.32** conteúdo o conteúdo chat PT tem o que
+- **01:22:10.76** vai transformar a vida das pessoas é a
+- **01:22:12.28** sua visão de mundo é as pessoas
+- **01:22:13.56** enxergarem o mundo como você essa é a
+- **01:22:15.64** função de um líder de guiar e
+- **01:22:17.36** desenvolver as pessoas para que elas
+- **01:22:18.72** tenham vida própria para que elas tenham
+- **01:22:21.32** que elas por conta própria consigam
+- **01:22:23.44** perceber o mundo de uma uma forma
+- **01:22:26.48** específica e o seu estilo de vida ele é
+- **01:22:28.96** o cenário onde isso acontece ele é o
+- **01:22:31.52** cenário onde o filme acontece o cenário
+- **01:22:33.48** onde a história é contada Então as
+- **01:22:34.80** coisas não são desconectadas elas são
+- **01:22:37.76** complementares se você faz isso teu
+- **01:22:40.72** Instagram
+- **01:22:43.16** explode se você faz isso teu Instagram
+- **01:22:48.20** explode sense minha gente faz sentido
+- **01:22:50.60** sim ou
+- **01:22:52.64** não um beijo para vocês est junto amanhã
+- **01:22:56.04** mesmo horário mesmo bate canal meiodia
+- **01:22:59.24** estamos aqui para mais uma live
+- **01:23:00.76** obviamente ao vivo obviamente diária
+- **01:23:03.00** mais uma
+- **01:23:04.24** aula amanhã a gente vai
+- **01:23:07.00** falar sugere um tema aí sugere um tema
+- **01:23:09.76** aí manda aí vou escolher agora Dos
+- **01:23:12.52** comentários o tema de
+- **01:23:15.16** amanhã vou escolher agora Dos
+- **01:23:17.60** comentários o tema de
+- **01:23:19.36** amanhã vou escolher Dos comentários e
+- **01:23:21.80** vou escolher lá do meu diário também
+- **01:23:28.68** vou escolher os comentários e vou
+- **01:23:30.12** escolher no meu diário também tá Manda
+- **01:23:33.12** aí manda uma sugestão de
+- **01:23:39.64** tema acho que tem um delayzinho
+- **01:23:45.20** vou mandar lá no meu diário Idealista
+- **01:23:48.48** também que é lá o canal fechado do
+- **01:23:51.60** Instagram
+- **01:24:02.56** tá pra
+- **01:24:05.20** gente falar de coisa boa falar de coisa
+- **01:24:09.60** profunda como escrever Manifesto não tem
+- **01:24:12.40** regra para escrever Manifesto não
+- **01:24:13.96** Manifesto é
+- **01:24:15.08** uma é
+- **01:24:18.00** uma Peça poética produto prévio ao
+- **01:24:21.84** movimento ter ou não Sim
+- **01:24:25.16** tem que ter algum lugar que é o lugar
+- **01:24:27.20** onde você de fato vai ajudar essas
+- **01:24:30.56** pessoas construção de narrativa tá tá
+- **01:24:34.68** amanhã eu vou vou mandar no no Diário
+- **01:24:36.88** Idealista também tá aí baseado do que a
+- **01:24:40.84** gente conversar lá
+- **01:24:42.72** dentro manda lá quem não tá no Diário
+- **01:24:45.40** entra no Diário Davi como é que eu faço
+- **01:24:46.96** para entrar no Diário É só você ir lá no
+- **01:24:48.96** no meu Instagram embaixo do meu perfil
+- **01:24:51.32** tem um negócio lá canal a entra no
+- **01:24:54.96** beleza entra no
+- **01:24:57.72** canal que lá dentro do canal a gente vai
+- **01:25:00.40** conversar sobre próximos
+- **01:25:03.20** temas beleza beijo para vocês estamos
+- **01:25:06.88** junto contem comigo servi ser visto ser
+- **01:25:09.20** lembrado até amanhã
+<!-- TRANSCRIPT-END -->

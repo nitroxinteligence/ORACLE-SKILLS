@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-a35d232d491b18005daa
+name: call-debrief
 description: "Debrief estruturado de reunião e próximos passos. Use em Vendas / Fechamento."
 metadata:
   departamento: vendas
   especialista: neil-rackham
   skill-id: VEN-FEC-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # call-debrief
 
 ## Especialista e contexto

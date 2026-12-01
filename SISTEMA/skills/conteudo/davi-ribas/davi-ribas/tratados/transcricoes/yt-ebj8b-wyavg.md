@@ -1,0 +1,1352 @@
+---
+id: "dr-tratados-transcricoes-yt-ebj8b-wyavg"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/ebJ8b_wyAvg.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=ebJ8b_wyAvg"
+source_path: "brutos/davi/youtube_native/ebJ8b_wyAvg.json"
+captured_at: "2026-10-21T18:59:32-03:00"
+sha256: "3faa4e0c65c1519b5c897b02b235ab4130ea27f5f77b2513f60177087ecb524d"
+trust_status: "unreviewed"
+source_id: "yt:ebJ8b_wyAvg"
+source_date: "2023-03-09"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3610
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# A Crise na Cultura e a Personalidade dos Líderes
+
+Fonte: [A Crise na Cultura e a Personalidade dos Líderes](https://www.youtube.com/watch?v=ebJ8b_wyAvg). Publicação: 2023-03-09. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/ebJ8b_wyAvg.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/cultura-brasileira-e-identidade|Cultura brasileira e identidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/criacao-de-movimento|Criação de movimento]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/grande-ideal|Grande ideal]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/jornada-do-heroi|Jornada do herói]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/posicionamento|Posicionamento]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.14** plataformas simultâneas Gostei dessa
+- **00:03.00** história é eu já estou já pedi para o
+- **00:05.34** pessoal da minha equipe comprar um outro
+- **00:06.66** iphone desse aqui para
+- **00:09.20** a gente fazendo o Instagram eu já tô
+- **00:12.12** entrando com um processo assim com o
+- **00:13.38** Instagram lá meus advogados também
+- **00:14.88** ajudando a gente vai que focar e
+- **00:18.30** conseguir a Live no Instagram de volta e
+- **00:20.64** teremos Instagram Tik Tok YouTube ao
+- **00:23.52** mesmo tempo tá para já conseguir cara
+- **00:27.50** atingir o máximo de pessoas com essa
+- **00:29.58** mensagem hoje eu quero continuar um
+- **00:32.10** pouco da aula de ontem e aprofundar em
+- **00:34.08** outros temas tá trazer mais daquilo que
+- **00:37.80** é o entendimento do qual a crise na
+- **00:40.56** cultura o entendimento do que a gente
+- **00:42.36** vive aqui nos manipula E que nos faz não
+- **00:44.70** prosperar o que faz nossos negócios não
+- **00:47.64** terem sentido o que faz nossas vidas de
+- **00:50.16** uma forma ou de outra para serem vazias
+- **00:52.74** Quais são os fatores que nos levam a
+- **00:55.92** culpa Quais são os fatores que nos levam
+- **00:57.60** a entender que na verdade a escala
+- **01:00.00** que na verdade um milhão que na verdade
+- **01:02.16** toda essa busca pela pelo crescimento
+- **01:04.62** enquanto o negócio deve estar aliada com
+- **01:07.74** uma busca
+- **01:09.00** pelo crescimento enquanto seres humanos
+- **01:10.88** e principalmente alinhada com uma busca
+- **01:14.70** enquanto indivíduos sociais que geram
+- **01:18.00** valor para o mundo que geram valor para
+- **01:19.80** a história inclusive já quero comunicar
+- **01:23.04** aqui tem livro meu no forno agora
+- **01:25.98** realmente no forno de lucro para a
+- **01:28.56** história vai ser o nome do livro eu tava
+- **01:30.24** muito muito realmente
+- **01:32.60** pensativo sobre o nome deveria ser o
+- **01:35.10** impactante mas de lucro para a história
+- **01:37.38** me tocou de verdade certo então Vamos lá
+- **01:40.26** minha gente ó
+- **01:42.00** por que que eu falo tanta essa história
+- **01:43.56** de dar lucro para a história e por que
+- **01:46.32** que eu falo tanto de crise na cultura o
+- **01:48.66** que que eu bato tanto na palavra cultura
+- **01:51.00** cultura cultura cultura e aponto isso
+- **01:54.12** diferente de muita gente no mercado como
+- **01:56.22** realmente um fator de prosperidade como
+- **01:59.16** realmente um fator de crescimento como
+- **02:00.90** uma coisa que ajuda você enriquecer
+- **02:02.58** ajuda o seu negócio a crescer ajuda você
+- **02:04.98** ter mais Liberdade o que a cultura tem a
+- **02:07.02** ver com isso por que que eu sou o cara
+- **02:08.64** que vem para o Tik Tok que vem para o
+- **02:11.88** Instagram e posta um vídeo dizendo que o
+- **02:14.52** Brasil continua um país de terceiro
+- **02:16.26** mundo muito porque ele escuta sertanejo
+- **02:18.54** e sertanejo a música de pobre de corno
+- **02:20.88** então já que é música de pobre corno
+- **02:23.22** então o Brasil acaba virando um país
+- **02:26.10** pobre corno eu digo que o Brasil escutar
+- **02:28.94** dança do acasalamento enquanto vive a
+- **02:32.70** sua vida normalmente
+- **02:34.52** desativa e descompassa a nossa libido e
+- **02:38.82** por descompassar nossa libido faz a
+- **02:40.74** gente ser menos produtivo eu sou cara
+- **02:42.00** que defender essas Bandeiras e por
+- **02:43.92** defender essas Bandeiras brother né Eu
+- **02:45.84** sou completamente linchado e [ __ ] eu
+- **02:48.48** não sou um político não sou um cara da
+- **02:51.90** Cultura eu sou o marqueteiro hoje apesar
+- **02:54.72** de eu ter vindo do teatro Apesar de eu
+- **02:56.88** ter vindo da política hoje eu sou um
+- **03:00.12** marqueteiro hoje eu sou um criador de
+- **03:03.66** narrativas eu sou um conselheiro de
+- **03:05.28** empresários e olha que coisa
+- **03:06.60** interessante aqui né O que que isso tem
+- **03:09.12** a ver com a empresa que que isso tem a
+- **03:11.40** ver com Marlon digital que que isso tem
+- **03:14.04** a ver com prosperidade tudo
+- **03:17.70** tudo a ver com prosperidade
+- **03:22.04** existe um fator no ser humano
+- **03:27.44** virtude
+- **03:29.34** existe um fator no ser humano chamado
+- **03:31.14** virtude
+- **03:34.08** e esse
+- **03:35.66** fator do ser humano
+- **03:40.62** virtude
+- **03:42.90** ele nos dá o norte
+- **03:47.34** do para onde ir do para onde não ir o
+- **03:50.10** norte do que fazer do que não fazer é um
+- **03:53.22** fator no ser humano que chama-se virtude
+- **03:56.54** virtude virtude famosa
+- **04:01.08** atitude então ela é o ponto cardeal da
+- **04:05.58** vida escreve assim a virtude é o ponto
+- **04:07.50** cardeal da vida o que que é ponto
+- **04:09.00** cardeal pode você tá lá na aula de
+- **04:10.56** geografia
+- **04:11.30** tô lá e ponto cardeal que Norte sul
+- **04:14.28** leste oeste para onde eu tô indo eu tô
+- **04:17.70** indo para o norte
+- **04:21.56** isso é um ponto cardeal no mapa você tem
+- **04:24.18** pontos cardeais que vão dizer para onde
+- **04:26.82** você deve ou para onde você não deve ir
+- **04:29.58** certo então a virtude ela é o ponto
+- **04:35.12** cardeal da vida ela é o que dá ponto
+- **04:38.58** cardeal a vida é o que dá Norte a vida o
+- **04:40.98** que da sua vida o que dá Leste a vida
+- **04:42.96** Leste a vida então eu sei para onde eu
+- **04:46.02** tô indo porque eu tenho
+- **04:48.36** a caralha da virtude se eu não tiver a
+- **04:51.48** cara né da virtude eu não sei para onde
+- **04:53.04** eu tô indo
+- **04:54.18** eu não sei o que que eu tô fazendo nessa
+- **04:55.68** terra
+- **04:57.24** eu não sei o que eu tô fazendo aqui
+- **04:59.64** se não houver a virtude ou não sei o que
+- **05:01.56** eu tô fazendo aqui percebe Então esse é
+- **05:04.92** o caminho que a gente tem que começar a
+- **05:05.94** olhar
+- **05:07.08** a virtude é o ponto cardeal da vida e o
+- **05:09.42** que é virtude
+- **05:11.60** ela é o conjunto
+- **05:14.64** de tudo aquilo que edifica o ser humano
+- **05:18.44** ela é o conjunto de tudo aquilo que
+- **05:21.12** torna o ser humano um ser humano melhor
+- **05:25.32** tudo que torna a pessoa uma pessoa
+- **05:27.36** melhor
+- **05:29.52** tudo isso a gente chama virtude então
+- **05:32.34** por exemplo Aristóteles tem as quatro
+- **05:35.04** virtudes cardeais
+- **05:37.20** a justiça a prudência Que injustiça
+- **05:43.32** que que é prudência o que que é
+- **05:46.14** temperança entende isso
+- **05:50.82** e a verdade
+- **05:53.46** que acontece com a gente
+- **05:55.98** é que quanto mais a tal da cultura
+- **05:58.40** globalização
+- **05:59.96** quanto mais a gente deixa a cultura nas
+- **06:03.72** mãos da massa
+- **06:05.88** quanto mais a gente perde a essência das
+- **06:10.68** coisas
+- **06:15.32** mas essas virtudes vão sendo corrompidas
+- **06:21.30** e coisas por exemplo como a beleza é uma
+- **06:24.30** coisa básica da vida humana
+- **06:26.36** admirar a beleza é uma coisa básica da
+- **06:29.52** vida humana nada demais pô eu não sou um
+- **06:32.52** cara extremamente interessante porque eu
+- **06:35.04** admiro a beleza eu não tenho que ser
+- **06:37.08** visto como intelectual porque eu tenho
+- **06:39.36** uma visão simbólica para admirar beleza
+- **06:41.04** Hoje você olha o cara que tem visão
+- **06:42.78** simbólica para admirar Beleza te chama
+- **06:44.34** de intelectual
+- **06:46.38** meu amigo esse cara não é intelectual
+- **06:50.16** Ele só tá sendo humano a diferença é
+- **06:52.62** como a maior parte dos humanos
+- **06:54.20** mas amebas flutuantes na terra ai
+- **06:59.70** Olha ela aqui [ __ ] mínima
+- **07:04.74** cara realidade então [ __ ] até o cara
+- **07:08.58** que é um simples de um cara que sabe
+- **07:11.52** admirar a beleza
+- **07:14.34** que sabe viver pela verdade que sabe ser
+- **07:16.74** bom sabe ser Justo ele vai ser chamado
+- **07:19.02** de intelectual
+- **07:21.36** ele vai ser chamado de fora da curva de
+- **07:23.82** Acima da Média
+- **07:26.88** essa essa recorte da nossa sociedade
+- **07:29.46** Esse é o recorte do empreendedorismo
+- **07:31.80** brasileiro que tem empreendedor de palco
+- **07:34.04** tanto cara que sabe constrói [ __ ]
+- **07:36.84** nenhuma de interessante mas vai para o
+- **07:37.98** palco falar É simples porque
+- **07:41.54** é
+- **07:43.46** porque até
+- **07:46.44** o imbecil vai ser chamado de intelectual
+- **07:50.04** em uma sociedade em que perdeu-se a
+- **07:53.04** virtude enquanto o ponto cardeal da vida
+- **07:55.92** Então não é óbvio ser justo Então não é
+- **07:59.04** óbvio ser temperado
+- **08:02.82** então é óbvio ser funcional não é óbvio
+- **08:05.16** servir não é óbvio admira beleza nada
+- **08:07.38** disso é mais Óbvio então isso não é
+- **08:09.96** óbvio [ __ ] então nosso Davi Ele é um
+- **08:13.14** intelectual
+- **08:14.18** [ __ ] ele fala difícil tem esperança que
+- **08:18.12** que isso significa mas não é que eu sou
+- **08:19.92** interesseiro que tu que imbecil cara
+- **08:21.30** entendeu
+- **08:24.36** não por ódio dizendo isso falando isso
+- **08:26.70** com amor mesmo pô cara são coisas
+- **08:29.58** básicas então assim onde é que eu quero
+- **08:31.98** chegar tudo isso entenda
+- **08:37.44** quando a gente
+- **08:40.44** olha para o recorte do mundo atual
+- **08:44.16** em que o que deveria ser óbvio não é
+- **08:47.64** em que a virtude não é o ponto cardeal
+- **08:49.62** da Vida em que a busca da sabedoria não
+- **08:51.96** é a busca maior do ser humano
+- **08:55.16** nasce aí
+- **08:59.64** um câncer cultural
+- **09:03.42** que abre espaço
+- **09:06.78** para sublimação do ser humano
+- **09:10.08** que abre espaço para o que abaixa o ser
+- **09:13.98** humano enquanto o ser humano abre espaço
+- **09:16.44** para o que diminui o ser humano só que
+- **09:19.44** esse ser humano ele vai ver o que
+- **09:20.88** diminui ele como algo que aumenta porque
+- **09:23.16** afinal como ele não sabe o que é virtude
+- **09:25.02** como ele não sabe o que é verdade como
+- **09:27.24** ele não sabe o que é beleza
+- **09:29.84** ele vai estar na [ __ ] da caverna de
+- **09:33.06** Platão é de volta esse mesmo né essa
+- **09:36.18** mesma história lá da República de Platão
+- **09:37.92** ele vai estar olhando as sombras na
+- **09:39.72** caverna e pensando isso aqui é a
+- **09:41.58** realidade
+- **09:43.08** ele vai estar olhando as sombras na
+- **09:44.82** caverna e pensando se era realidade não
+- **09:46.98** porque
+- **09:48.90** Ele
+- **09:50.24** Escolheu estar vendo esse homem na
+- **09:52.74** caverna mas porque ele não conhece a luz
+- **09:56.10** fora da caverna
+- **09:58.02** Então como eu não conheço a beleza
+- **10:02.10** eu acho o feio Belo
+- **10:05.94** como eu não entendo a verdade eu acho a
+- **10:09.78** mentira verídica
+- **10:11.00** como eu não conheço a sabedoria a
+- **10:14.82** ignorância me basta
+- **10:16.86** então devemos ter até certo empatia com
+- **10:19.50** esse tipo de pessoa
+- **10:21.24** o tipo pessoa que olha para a música
+- **10:22.92** sertaneja e diz isso é muito bom pô
+- **10:25.86** caraca coitada
+- **10:28.14** cara deixa eu te ajudar vai ser muito
+- **10:31.08** bom deixa eu te ajudar porque Evidente
+- **10:34.38** aquela pessoa ela não sabe o que é muito
+- **10:36.24** bom
+- **10:37.56** Você tá entendendo onde eu quero chegar
+- **10:39.18** eu tô vindo do profundo pra pra gente
+- **10:42.06** poder chegar aonde eu quero chegar a
+- **10:43.86** aula não começou ainda eu tô fazendo
+- **10:45.00** toda introdução pra gente chegar lá
+- **10:46.46** sacou entende isso sim ou não gente
+- **10:50.18** consegue entender
+- **10:52.32** Olha como
+- **10:54.48** agora
+- **10:56.40** eu olho preto que tá na minha frente
+- **11:00.54** e começa a olhar para ele pera aí cara
+- **11:02.10** essa pessoa ela só não sabe o que é
+- **11:04.26** beleza
+- **11:05.76** ela não sabe o que é verdade ela não
+- **11:08.58** sabe o que é virtude
+- **11:10.56** então De que adianta eu falar de beleza
+- **11:12.78** de verdade ela não sabe o que que é cara
+- **11:14.84** ela vai ver Mc pipoquinha aquela merda
+- **11:18.06** aquele capeta encarnado parece um sem
+- **11:21.24** coisa horrorosa
+- **11:22.52** ela vai olhar para aquilo eu falo
+- **11:24.48** cultura brasileira né mas porque ela não
+- **11:27.30** sabe cara ela nunca viu
+- **11:30.54** e se viu achou chato então ela vai dizer
+- **11:33.42** música clássica
+- **11:36.50** MTV temos que de velho Davi seja música
+- **11:39.00** difícil a gente fala difícil Ai que
+- **11:42.42** difícil você ficar calma chato meu amor
+- **11:47.24** E isso não jovem não tá eu sou uma
+- **11:49.98** pessoa velha uma pessoa de 40 Porque na
+- **11:51.30** minha voz aí quero rebolar a bunda Mas
+- **11:54.60** por que então ela não entende ela não
+- **11:57.12** tem entendimento do que é
+- **12:01.02** ela não entende o que é entendeu
+- **12:06.36** E aí beleza aí nasceu a necessidade dos
+- **12:08.76** líderes E aí que eu queria chegar
+- **12:11.78** quando a humanidade tem uma crise
+- **12:14.34** cultural tão forte que eles nem sabem o
+- **12:16.80** que é verdade eles nem imaginam o que é
+- **12:19.26** beleza eles não tem nem na cabeça o que
+- **12:22.02** pode ser uma virtude Cardeal nasce a
+- **12:24.60** necessidade de um líder
+- **12:26.70** porque o que é um líder
+- **12:28.98** em base em base um líder é um exemplo
+- **12:33.12** um exemplo do que é virtude o exemplo do
+- **12:36.54** que a sabedoria um exemplo do que a
+- **12:38.22** beleza um exemplo do que é verdade
+- **12:41.52** entende
+- **12:42.56** o líder de movimento ele nasce a
+- **12:47.58** necessidade do líder de movimento nasce
+- **12:49.32** aí
+- **12:51.12** no lugar em que pera aí
+- **12:53.94** a gente está vivendo um mundo um recorte
+- **12:56.76** de estrutura social em que não se sabe
+- **13:00.18** mais o que é a verdade em que perdeu-se
+- **13:03.48** a visão do que é a beleza em que
+- **13:05.34** perdeu-se a visão do que a sabedoria
+- **13:07.40** tá todo mundo olhando a sombra da
+- **13:10.14** caverna achando que a realidade Então eu
+- **13:12.48** preciso de alguém que já saiu da caverna
+- **13:14.24** já se libertou disso e essa pessoa invés
+- **13:17.82** de libertar sozinha ela tem empatia para
+- **13:20.16** com o outro então mesmo já fora da
+- **13:22.44** caverna ela toma decisão de voltar para
+- **13:24.78** dentro olha olha essa simbólica eu já
+- **13:27.00** saí da caverna
+- **13:29.34** eu já passei pela caverna já saí da
+- **13:31.62** caverna
+- **13:33.18** só que mesmo já tendo saído da caverna
+- **13:35.48** eu vou lá para fora
+- **13:38.28** óleo a realidade
+- **13:41.00** minuto da sabedoria e escolho voltar
+- **13:44.16** para dentro da caverna para buscar a
+- **13:46.32** humanidade
+- **13:48.12** escolho voltar para dentro da caverna
+- **13:50.34** para buscar Quem tá lá dentro
+- **13:54.18** e dizer
+- **13:56.88** eu sei que você tá procurando uma coisa
+- **13:59.28** que você nem sabe que tava procurando
+- **14:01.04** deixa eu te contar o que você nem sabia
+- **14:04.32** que deveria saber
+- **14:05.84** eu começo a levar as pessoas junto
+- **14:08.58** comigo para fora da caverna
+- **14:11.76** isso é o líder de movimento
+- **14:14.34** ele vai ser a referência o referencial
+- **14:19.74** porque se a humanidade não tem os pontos
+- **14:21.60** cardeais corretos eu tenho que ser o
+- **14:23.76** ponto cardeal tendo meu lugar cada um
+- **14:26.76** dentro do seu lugar
+- **14:29.10** então se você é da Beleza massa
+- **14:32.04** seja a referência do que a beleza se
+- **14:33.84** você é espiritualidade seja referência
+- **14:35.34** do que é espiritualidade se você é da
+- **14:37.38** educação seja referência do que a
+- **14:38.88** educação
+- **14:40.38** fazendo o português seria referência do
+- **14:42.30** que o português se você é da gestão
+- **14:44.28** empresarial seja a referência do que a
+- **14:46.08** gestão que as pessoas não sabem
+- **14:48.24** nós não sabem então líder de movimento
+- **14:51.06** ele ocupa esse papel na sociedade
+- **14:59.64** ele ocupa esse papel
+- **15:02.58** Já que as pessoas simplesmente não sabem
+- **15:05.54** o que é
+- **15:09.54** então [ __ ] eu tenho que dizer para elas
+- **15:13.02** e o que eu tô fazendo não é ser
+- **15:14.82** autoritário que tô fazendo essa empático
+- **15:17.18** o auge da empatia é o DC do meu pódio do
+- **15:21.84** meu mundo de Sabedoria em que eu já faço
+- **15:24.00** grana para [ __ ] em que eu já tenho
+- **15:25.98** networking para [ __ ] e que eu já tô
+- **15:27.96** lá no caminho mais de lado clicar
+- **15:30.92** eu resolvo voltar
+- **15:34.14** e dizer assim pera aí brother vamos lá
+- **15:37.94** acordar esse pessoal vamos fazer Live 8
+- **15:40.98** horas da manhã
+- **15:43.08** é a jornada de ontem vocês lembram da
+- **15:45.18** jornada de ontem que o cara nasce o
+- **15:47.52** Homem Comum aí ele vira os explorador
+- **15:49.38** ele vira o Rebelde
+- **15:54.36** aí no que ele vira o Rebelde ele tomou
+- **15:56.10** um soco na cara do Mago
+- **15:57.74** virou inocente virou a mãe virou herói
+- **16:00.30** aí virou mago é tu se mago que volta
+- **16:03.48** para dar o soco na cara do Rebelde na
+- **16:05.28** hora certa
+- **16:06.78** O problema é que a maior parte do
+- **16:08.34** mercado digital tá preso no explorador e
+- **16:10.74** no amante lembra da aula de ontem quem
+- **16:13.20** lembra quem tava aqui
+- **16:14.90** a jornada
+- **16:25.20** o mercado digital numa parte do mercado
+- **16:28.50** de marketing ele está
+- **16:33.96** ele está
+- **16:36.60** preso no amante
+- **16:39.12** ele está preso no
+- **16:41.18** explorador quero comer todo mundo
+- **16:44.40** explorador né comer todo mundo vou
+- **16:46.62** curtir a vida uh viajar liberdade agora
+- **16:50.34** sou livre vou alugar o carro a hora que
+- **16:52.26** eu quiser vou comprar o que eu quiser
+- **16:54.56** chupa cisterna uh eu tenho uma
+- **16:58.68** Lamborghini aos 15 anos ah uau aí ele
+- **17:02.88** vai crescer crescer
+- **17:04.40** [ __ ] que pariu essa [ __ ] é só um carro
+- **17:09.54** onde é que eu vou
+- **17:11.52** entendeu
+- **17:15.02** quanto o explorador ele já é mais
+- **17:18.12** persuasivo mas intencional sabe vender
+- **17:19.92** bem para caramba cresce assim tem certa
+- **17:22.02** autoridade mas ele é preso
+- **17:24.62** Naquela vida pelo prazer ele é preso
+- **17:28.74** Naquela vida baseada em gozadinha ele é
+- **17:32.40** preso Naquela vida baseada em sabe
+- **17:34.20** pequenos
+- **17:40.74** e o que acontece sabe acontece que ele
+- **17:44.40** nunca vai para frente porque ele olha
+- **17:46.26** para o dragão na frente dele Em vez dele
+- **17:48.60** virar o herói e lutar contra o dragão
+- **17:50.34** não ele zomba de quem luta contra o
+- **17:52.62** dragão
+- **17:54.00** e a questão é que o dragão não é ganhar
+- **17:55.74** dinheiro
+- **18:00.30** o dragão não é virtude o dragão É
+- **18:03.84** verdade o dragão é contracultura
+- **18:08.04** então é esse caminho que a gente tem que
+- **18:10.26** começar a fazer
+- **18:12.72** o caminho de olhar para o mundo e
+- **18:15.60** perceber
+- **18:17.16** que as pessoas não sabem o que é a
+- **18:19.86** realidade é por isso que eu comecei a
+- **18:21.84** fazer Live no Tik Tok essa rede social
+- **18:23.64** que eu tenho pavor
+- **18:25.86** tá o detesto Tik Tok
+- **18:29.58** porque vocês sabem que o Tik Tok ele tem
+- **18:32.04** um algoritmo que ele é segmentado por
+- **18:34.50** região né Alguém já contou isso para
+- **18:35.82** vocês que na China na Coreia do Norte o
+- **18:38.58** Tik Tok só mostra o desenvolvimento
+- **18:39.66** pessoal cara sendo forte mulher sendo
+- **18:42.42** feminina
+- **18:44.40** gente crescendo gente enriquecendo gente
+- **18:46.80** se superando cara quebrando osso com a
+- **18:49.50** mão madeira com a mão lutando com full
+- **18:51.98** na China é assim
+- **18:55.02** você se tu fizer o hackzinho de
+- **18:57.12** segmentar o Tik Tok para China só vai
+- **18:59.40** receber chinês se superando chinês
+- **19:01.74** crescendo chinês fazendo coisa forte
+- **19:05.52** chinês se tornando melhor
+- **19:09.00** e no Brasil é bunda e no Brasil é
+- **19:11.40** pipoquinha aí no Brasil é pega aqui eu
+- **19:14.46** queria ser uma abelha e sentar na sua
+- **19:16.26** [ __ ] é isso que tem no Brasil porque
+- **19:19.20** porque é segmentado por região de
+- **19:21.42** propósito
+- **19:27.96** entende
+- **19:30.72** é segmentado por região de propósito
+- **19:34.98** é feito
+- **19:37.38** para que na China
+- **19:39.60** a galera aprenda trabalho
+- **19:42.50** Fica forte homem masculino mulher
+- **19:46.20** feminina
+- **19:47.72** virtude porrada o cara se superando
+- **19:50.34** quebrando osso com a mão e no Brasil o
+- **19:53.22** que o homem fazendo você corpo suado e
+- **19:55.98** não sei o que é claro que é assim é
+- **19:58.50** porque é vidente
+- **20:00.56** evidente que vai ser assim
+- **20:03.72** entende
+- **20:06.18** ele entende que é assim
+- **20:08.76** é evidente que é assim porque um povo
+- **20:11.76** que não sabe o que é verdade um povo que
+- **20:14.76** não sabe o que é virtude o povo que não
+- **20:16.98** sabe o que é a beleza ele é muito mais
+- **20:18.54** facilmente manipulado
+- **20:23.88** ele é muito mais facilmente manipulava
+- **20:26.10** não é o que a gabriele Falou cara o
+- **20:29.16** século level tem do Tik Tok é você
+- **20:30.90** segmentar por interesse
+- **20:33.42** entendeu o próximo nível é você ficar lá
+- **20:36.42** no Tik Tok curtindo só coisas que você
+- **20:39.12** gosta e coisas que você pode aprender
+- **20:41.42** porque aí se você vai lá e faz esse
+- **20:43.86** trabalho aí realmente ele vai te
+- **20:46.50** entregar o que você quer mas no
+- **20:48.12** automático o cara que não sabe que dá
+- **20:49.50** para fazer isso o meu também cara meu
+- **20:51.72** Tik Tok é só coisa de física quântica e
+- **20:53.52** espiritualidade e filosofia Tá
+- **20:56.24** Nova Acrópole para [ __ ] só que cara
+- **21:00.02** qual que é o rolê Isso já é um século
+- **21:03.48** Isso é pessoas que já entenderam que dá
+- **21:06.00** para fazer isso e você já tá muito acima
+- **21:07.68** da média vamos parte do brasileiro
+- **21:10.10** entra e consome igual um [ __ ] então
+- **21:12.90** assim entenda existe esse plano
+- **21:15.84** é isso que eu quero chegar existe esse
+- **21:18.18** plano
+- **21:19.80** de manter as pessoas perdidas de manter
+- **21:24.06** as pessoas
+- **21:25.10** escravas da religião sem saber o que é
+- **21:27.54** espiritualidade
+- **21:28.76** escravas da mentira sem saber o que é
+- **21:30.96** verdade
+- **21:31.58** escravas da feiura sem saber o que é a
+- **21:33.96** beleza porque essas coisas libertam
+- **21:40.26** porque essas coisas liberam
+- **21:43.20** o ser humano
+- **21:44.54** libertam liberam crescem edificam e como
+- **21:49.08** é que eu vou deixar que as pessoas
+- **21:50.34** assistam uma coisa que edifica elas
+- **21:56.88** Por que que você acha
+- **21:58.98** que
+- **22:00.66** o meu conteúdo ele é tão censurado no
+- **22:04.14** Instagram
+- **22:07.32** no Tik Tok também
+- **22:12.30** Porque que o meu conteúdo é tão
+- **22:14.46** censurado
+- **22:16.62** porque eu não sou um gurizinho de mídias
+- **22:18.84** social
+- **22:20.88** você não fica vendo vídeozinho meu de
+- **22:23.04** diquinha [ __ ] eu venho aqui para
+- **22:24.78** trazer o papo reto eu venho aqui para
+- **22:26.10** trazer a visão
+- **22:32.82** entendeu
+- **22:38.34** é aqui a parada
+- **22:40.74** então eu não paro
+- **22:43.38** para ficar preso
+- **22:46.20** a coisas que não levam o ser humano a
+- **22:48.54** melhorar e assim cara é um lado
+- **22:54.30** é um lado
+- **22:58.56** que no final das contas e no final da
+- **23:01.92** vida
+- **23:05.22** é o único lado que importa
+- **23:12.42** entende é o único lado que importa
+- **23:18.24** a única coisa o único caminho aquele
+- **23:20.76** único caminho que realmente traz a
+- **23:22.98** felicidade o único caminho que realmente
+- **23:25.20** traz a tal da realização
+- **23:27.08** o único caminho que traz realmente
+- **23:29.04** aquela coisa que a gente olha e fala
+- **23:30.48** Caraca velho valeu a pena é esse caminho
+- **23:33.78** de sair da caverna e voltar para buscar
+- **23:36.30** a humanidade se eu não volto buscar a
+- **23:39.06** humanidade eu sou uma egoísta
+- **23:41.88** eu sou egoísta
+- **23:44.88** eu sou um cara que eu pego elixir para
+- **23:47.82** mim só que ele se ele Shirley
+- **23:50.48** porque no fundo eu sei que eu preciso
+- **23:52.62** fazer com que outras famílias também tem
+- **23:54.54** a capacidade de se libertar eu preciso
+- **23:56.46** fazer com que as minhas ideias fluam
+- **23:58.92** como vento pelo mundo e permeia de
+- **24:03.12** oxigênio todos aqueles que se sentem sem
+- **24:05.16** ar
+- **24:06.24** porque a gente vive uma humanidade que
+- **24:08.22** se sente Sem Ar um digital que se sente
+- **24:10.32** Sem Ar um Brasil que se sente sem ar é
+- **24:14.28** um Brasil asfixiado pela contracultura
+- **24:17.94** é um Brasil asfixiado
+- **24:20.00** pela falta da Beleza pela falta da
+- **24:22.38** virtude pela falta da espiritualidade
+- **24:25.86** então que as nossas ideias de nós
+- **24:27.96** líderes de movimento vão como oxigênio
+- **24:30.42** para essas pessoas para que elas possam
+- **24:32.88** esperar
+- **24:36.66** respirar
+- **24:47.10** você é um oxigênio na vida das pessoas
+- **24:49.14** pode ser
+- **24:54.42** Mas qual o caminho
+- **24:57.24** levar o elixir para as pessoas
+- **25:02.52** através do seu movimento
+- **25:06.60** ser
+- **25:08.70** motivo de transformação da sociedade da
+- **25:12.48** sua vida e das pessoas em volta
+- **25:15.84** viver para dar lucro para a história
+- **25:22.10** porque o que realmente importa no final
+- **25:25.10** na ponta final da coisa
+- **25:28.98** é o lucro que você dá para a história
+- **25:33.36** e só entende isso quem já tem um nível
+- **25:35.34** alto de maturidade porque se você ainda
+- **25:37.14** está preso na criança
+- **25:40.82** tá preso na criancinha no primeiro
+- **25:45.48** segundo Setembro inconsciente
+- **25:48.72** vai acontecer que você não vai conseguir
+- **25:53.22** cara
+- **25:55.38** perceber anúncio disso eu nem quero
+- **25:57.60** falar para você
+- **26:00.78** eu vou esperar você se [ __ ] no
+- **26:02.40** explorador virar o Rebelde você é o mago
+- **26:04.14** que vai dar o soco na sua cara entendeu
+- **26:06.84** porque
+- **26:09.72** uma vez Perguntaram para Sócrates
+- **26:12.20** Sócrates aquele filósofo inclusive ele
+- **26:15.60** não tem nada escrito Platão escreveu
+- **26:17.22** tudo que só Acredite já Fez na Vida
+- **26:19.22** Perguntaram para Sócrates assim Sócrates
+- **26:23.52** se eu coloco um tirano na sua frente só
+- **26:26.58** que a ti se eu coloco tirando na sua
+- **26:28.20** frente amarro ele na cadeira e descer
+- **26:31.20** falando para ele por dias ele não sabe
+- **26:35.24** Sócrates dá uma certa risada e diz que
+- **26:38.40** não e diz assim olha minha mãe era uma
+- **26:41.22** Parteira Sócrates era filho de uma
+- **26:42.72** Parteira
+- **26:43.98** minha mãe era uma Parteira uma ótima
+- **26:46.74** parceira uma parte incrível
+- **26:48.20** Mas sabe uma coisa que mesmo sendo uma
+- **26:51.12** incrível Parteira minha mãe não
+- **26:52.32** conseguia fazer
+- **26:55.32** minha mãe não conseguia tirar um bebê do
+- **26:58.98** ventre de uma mulher que não estava
+- **27:00.42** grávida
+- **27:07.32** O que é tirar um bebê
+- **27:11.46** de uma mulher que não estava grávida é
+- **27:13.98** tentar tornar um tirano não sabe é
+- **27:16.44** tentar extrair de você sem você tá
+- **27:18.60** grávida da sabedoria
+- **27:21.66** você precisa estar grávida da sabedoria
+- **27:24.44** e o perfil comportamental do líder
+- **27:26.82** quando que eu olho um cara que eu chupa
+- **27:29.94** a mentoria vem levantaria vem para cima
+- **27:32.82** vem para evento quem que eu quem que é
+- **27:34.86** esse cara que eu olhe e fala para você
+- **27:36.12** ajudar essa pessoa a liderar esse cara
+- **27:38.34** criar movimento é esse cara que você vê
+- **27:40.08** que ele tá grávida da sabedoria ele tá
+- **27:42.18** grávida da causa tá grávida da causa ele
+- **27:45.24** tá grávida chama ele até chama
+- **27:48.32** liderar é acender uma chama no outro
+- **27:52.56** liderar é acender uma chama no outro só
+- **27:56.04** que ele tem que estar com a chama acesa
+- **27:57.36** aqui então ele olha para o mundo que ele
+- **28:00.42** vê o mundo no futuro que que Jesus
+- **28:02.60** Martin Luther King Gandhi
+- **28:05.82** Steve Jobs que todos esses caras tinham
+- **28:10.20** eles tinham a capacidade
+- **28:12.50** de ver o mundo projetado no futuro eles
+- **28:16.62** não viam o mundo no presente
+- **28:18.44** o Cristo veio à terra para fazer da
+- **28:22.20** terra o reino de seu pai
+- **28:24.30** para fazer da terra o que a terra
+- **28:26.16** deveria ser e ele morre pela Humanidade
+- **28:28.50** para fazer da humanidade que a
+- **28:30.24** humanidade deveria ser então ele anda
+- **28:32.58** aqui para fazer acontecer lá ele não tá
+- **28:37.32** pensando aqui agora ele tá pensando no
+- **28:39.66** lar
+- **28:40.80** percebe
+- **28:43.44** todo grande líder via o mundo no futuro
+- **28:46.40** viam o mundo num sonho compartilhado a
+- **28:49.20** frente e vivia cada momento da própria
+- **28:53.10** vida para construir esse futuro Esse é o
+- **28:55.56** cara que tá grávida da liderança
+- **28:59.46** falando um pouco seu perfil
+- **29:00.90** comportamental cada vez normalmente ele
+- **29:02.76** vai ser um colega ou sanguíneo talvez
+- **29:05.64** Mas isso não define nada que você pode
+- **29:07.74** ser um melancólico e aprender traços
+- **29:10.86** coléricos que te ajudam a liderar assim
+- **29:13.80** como você nasceu falando português e
+- **29:15.36** pode aprender francês isso invalida o
+- **29:17.52** teu português
+- **29:25.98** Ah ele vai ter traços de ir né do diz
+- **29:28.68** que ele vai ser dominante sim
+- **29:31.44** mas ele pode ser um conforme muito bem
+- **29:33.42** treinado que aprende a ser um
+- **29:34.86** comunicador influente então [ __ ] na
+- **29:36.42** real o que mais importa no final das
+- **29:39.48** contas no perfil do líder
+- **29:42.06** essa gravidez essa chama acesa esse
+- **29:45.48** vídeo lombra do mundo no futuro
+- **29:48.90** essa vontade de levar OLX para a
+- **29:53.40** humanidade
+- **29:56.96** é isso que a gente tem que começar a
+- **29:58.98** valorizar
+- **30:02.46** é esse tipo de gente que a gente precisa
+- **30:04.14** começar a ouvir
+- **30:06.78** é esse professor que o Brasil precisa
+- **30:09.74** Qual que é a visão aqui a visão simples
+- **30:13.04** vamos voltar para o Platão Platão ele
+- **30:15.90** traz é o seguinte
+- **30:18.60** quem é o sábio
+- **30:20.70** que se torna o sábio e volta para dentro
+- **30:23.70** da caverna para ajudar as pessoas a irem
+- **30:25.92** para ajudar a sociedade a evoluir é o
+- **30:29.46** político
+- **30:31.20** esse seria
+- **30:33.24** realmente
+- **30:35.28** o que deveria ser o político
+- **30:43.32** é o Polis
+- **30:46.62** é aquele que ele saiu da caverna mas ele
+- **30:49.20** volta para buscar a humanidade então
+- **30:50.70** todo o ato de liderança é um ato
+- **30:52.68** político todo ato de Filosofia é um ato
+- **30:55.38** político todo o ato em prol da Verdade é
+- **30:57.54** um ato político mesmo que você fale que
+- **30:59.34** não tem nada a ver com política tem é
+- **31:01.38** por isso que eu falo que a minha causa
+- **31:02.64** na internet é uma causa política Porque
+- **31:04.86** todo o ato de rebeldia com causa é um
+- **31:07.26** ato político
+- **31:08.60** todo alto de Magia é um ato político
+- **31:17.04** a questão é que no Brasil hoje os
+- **31:18.60** políticos não são políticos os políticos
+- **31:21.18** são amantes exploradores não são Magos
+- **31:25.32** não são sábios não são governantes
+- **31:28.98** a República é clara com a gente quando a
+- **31:31.14** gente coloca o mais sábio no poder
+- **31:34.62** só que [ __ ] olha olha olha como tudo se
+- **31:37.08** conecta com o que eu falei no início da
+- **31:38.34** Live coloco mais sabe no poder Ok Davi
+- **31:41.52** Mas e se o povo nem sabe o que é a
+- **31:43.62** sabedoria
+- **31:46.26** ele vai colocar qualquer pessoa no poder
+- **31:47.82** e aí você entende o sentido político não
+- **31:50.64** faz você entende por que que a política
+- **31:53.24** acontece do jeito que acontece lembra
+- **31:55.92** que eu falei no início da Live e que a
+- **31:57.84** gente tem aqui até ter certa empatia com
+- **32:00.78** a pessoa que gosta de sertanejo com a
+- **32:02.82** pessoa que vota no político e diz ai meu
+- **32:05.28** Deus ele vai mudar na minha vida que vê
+- **32:08.22** a cultura hoje e acha que isso é cultura
+- **32:09.96** porque essa pessoa nem sabe o que ela
+- **32:11.76** beleza essa pessoa nem sabe o que é a
+- **32:13.98** verdade
+- **32:18.36** essa pessoa nem sabe o que é a virtude
+- **32:20.46** ela nem imagina tem que ter empatia com
+- **32:22.68** essa pessoa tem que ter pelinha dela tem
+- **32:24.24** cuidado essa pessoa tem que ajudar Tem
+- **32:26.10** que ajudar essa pessoa
+- **32:28.26** Tem que ajudar essa pessoa
+- **32:33.60** como é que a gente vai colocar o mais
+- **32:35.40** sábio no poder se a gente nem sabe o que
+- **32:37.56** é a sabedoria
+- **32:39.18** então é por isso que o Brasil precisa de
+- **32:41.34** novos líderes de pessoas que vão
+- **32:43.86** representar o que é a sabedoria porque o
+- **32:46.38** líder é esse cara o líder de movimento
+- **32:48.48** ele ocupa esse lugar
+- **32:51.24** o lugar do líder de movimento é pera aí
+- **32:53.28** eu vou ser a referência do que é é por
+- **32:55.32** isso que o líder de movimento ele lidera
+- **32:56.58** por duas coisas Life Style e causa
+- **33:00.54** causa em live Style Porque causa em live
+- **33:02.88** Style é porque eu vou ter que
+- **33:05.04** representar aquilo que eu acredito
+- **33:12.48** eu vou ter que representar o que é
+- **33:14.64** sabedoria eu vou ter que representar o
+- **33:16.86** que a verdade eu vou ter que representar
+- **33:18.30** o que é a virtude só isso vai me trazer
+- **33:20.58** de certa forma
+- **33:23.52** um caminho de um pouco mais de elevação
+- **33:32.04** percebe
+- **33:33.14** só isso vai trazer de certa forma um
+- **33:36.60** caminho de um pouco mais de elevação
+- **33:47.22** eu ser a referência do que é
+- **33:50.04** Então se o povo não conhece a beleza
+- **33:51.60** mostrarei a beleza
+- **33:54.60** se o povo não conhece a verdade
+- **33:56.66** mostrarei a verdade isso é e tem a ver
+- **33:59.70** com a oração de São Francisco que eu
+- **34:02.34** canto todo dia
+- **34:04.20** eu canto todos os dias a oração de São
+- **34:07.26** Francisco de Assis
+- **34:09.78** que diz senhor fazei-me um instrumento
+- **34:11.88** de vossa paz onde houver ódio que eu
+- **34:14.70** leve o amor onde houver ofensas que eu
+- **34:17.22** leve o perdão onde houver discórdia que
+- **34:19.62** eu leve a união onde houver dúvidas que
+- **34:21.72** eu leve a fé onde eu verei erros que eu
+- **34:23.88** leve a verdade onde houver desespero que
+- **34:26.22** eu leve a esperança onde houver tristeza
+- **34:28.62** que eu leve alegria onde houver trevas
+- **34:31.08** que eu leve a luz essa primeira estrofe
+- **34:32.64** o que que ela tá dizendo pra gente o
+- **34:34.68** povo não sabe o que é luz as pessoas não
+- **34:37.56** sabem o que é alegria
+- **34:39.78** as pessoas não sabem o que é a verdade
+- **34:41.72** as pessoas não sabem o que a esperança
+- **34:44.16** então onde só há trevas eu preciso levar
+- **34:46.74** a luz
+- **34:47.66** liderança de movimento [ __ ] eu
+- **34:49.62** preciso saber o que é a luz dentro de
+- **34:52.62** mim e levar a luz para onde só existe
+- **34:54.66** Trevas
+- **35:00.00** eu preciso saber o que é a verdade e
+- **35:01.92** levar a verdade para onde só existe
+- **35:03.78** loucura
+- **35:06.66** só erros
+- **35:09.18** da segunda parte mestre fazer com que eu
+- **35:13.62** procure mais consolar do que ser
+- **35:15.96** consolado
+- **35:17.24** compreender do que ser compreendido amar
+- **35:20.76** do que ser amado Pois é dando que é que
+- **35:24.12** se recebe é perdoando que se é perdoado
+- **35:26.76** E é morrendo que se vive para a vida
+- **35:29.04** eterna
+- **35:30.66** e você como você não tem visão simbólica
+- **35:32.52** você olha para isso é a musiquinha de
+- **35:34.02** igreja percebe
+- **35:35.48** o que são Francisco de Assis diz nessas
+- **35:39.00** frases
+- **35:42.54** percebe
+- **35:44.76** o que é oração de São Francisco de Assis
+- **35:46.76** a oração de São Francisco ela é
+- **35:51.18** uma
+- **35:52.28** puxada de dentro da caverna para a
+- **35:56.28** liderança
+- **35:57.66** para um lugar em que eu sirvo para
+- **35:59.52** receber
+- **36:01.86** para um lugar onde eu levo a luz para
+- **36:04.08** onde há Trevas
+- **36:06.12** para um lugar onde eu levo a verdade
+- **36:08.58** para onde é erro
+- **36:12.78** para um lugar onde eu levo a esperança
+- **36:15.30** para onde há desespero
+- **36:18.90** para onde eu entendo que é morrendo que
+- **36:20.94** se vive para a vida eterna O que é
+- **36:22.98** morrendo que se vive para a vida eterna
+- **36:24.48** ele tá falando de um processo alquímico
+- **36:28.14** porque o que é alquimia a obra em negro
+- **36:31.56** que a primeira fase da Alquimia da
+- **36:33.30** transmutação é quando eu vou ao inferno
+- **36:36.62** morro no inferno e renasço para o céu
+- **36:47.52** então eu morro para que se viva para a
+- **36:50.46** vida eterna
+- **36:52.44** é a troca de pele daquilo que era contra
+- **36:55.74** cultural é a troca de pele daquilo que
+- **36:58.26** era materialista
+- **37:00.48** porque se só existe o que é eterno Só
+- **37:04.20** existe o que é a prova do tempo igual
+- **37:05.52** naquela Live que eu falei sobre Cronos
+- **37:08.30** e zeus Por que que Zeus derrotou o
+- **37:11.34** Cronos porque o que está entre o céu e a
+- **37:13.68** terra o que vai do céu a terra o raio né
+- **37:15.66** o raio vai do céu a terra se ele vai do
+- **37:18.72** céu a terra ele é a prova do tempo que
+- **37:20.04** que vai no céu da terra é esse lugar da
+- **37:22.20** obra em negro a obra em negro que vai
+- **37:24.90** para a obra em branco e só Deus do céu
+- **37:28.32** para um dia se tornar a obra em vermelho
+- **37:30.36** a Pedra Filosofal que transforma
+- **37:31.98** qualquer material em Ouro Só que o que a
+- **37:34.56** alquimia não te falou é que eles não
+- **37:35.70** queriam transformar chumbo chumbo em
+- **37:38.16** ouro
+- **37:39.24** eles queriam transformar homens de
+- **37:41.10** chumbo em homens de ouro na verdade toda
+- **37:43.08** aquela coisa química no fundo era só uma
+- **37:45.24** fachada para o desenvolvimento pessoal
+- **37:46.56** que era proibido por conta da Inquisição
+- **37:49.68** então é morrendo que se vive para a vida
+- **37:51.96** eterna é esse caminho
+- **37:54.96** de deixar para trás o que não te
+- **37:57.00** pertence mais eu já saí da caverna e Eu
+- **38:00.66** me permito voltar para dentro da caverna
+- **38:03.00** eu me refaço para agora servir
+- **38:08.22** porque aí só assim encontro a vida
+- **38:09.84** eterna a vida eterna é o que tá louco
+- **38:12.12** para a história a vida eterna é o que se
+- **38:14.58** conecta com Deus a vida eterna é o que
+- **38:16.80** tá acima do tempo O que que está acima
+- **38:19.80** do tempo tudo que não é materialista
+- **38:21.50** porque o materialismo está abaixo do
+- **38:24.30** tempo o tempo devora todos os seus
+- **38:25.86** filhos mas a sabedoria mãe do tempo
+- **38:31.68** a sabedoria Não é dessa terra só existe
+- **38:34.32** tempo na terra porque a Terra é regida
+- **38:37.20** pela pelo poder de Crono
+- **38:42.96** Mas acima do tempo
+- **38:46.50** o tempo não chega acima da terra o tempo
+- **38:50.28** não chega
+- **38:52.62** percebe a sabedoria é a prova do tempo o
+- **38:55.50** movimento é a prova do tempo a causa é a
+- **38:57.24** prova do tempo tudo isso é eterno
+- **39:00.90** ou seja verdadeiramente existe
+- **39:05.90** não tem
+- **39:10.74** é aí que tá a coisa
+- **39:14.94** e não vai entender
+- **39:17.52** quem não tem interpretação simbólica
+- **39:21.66** tudo que eu falei agora não vai entender
+- **39:23.58** quem não tem interpretação simbólica
+- **39:26.42** capacidade de visão simbólica de
+- **39:30.30** interpretar simbologia simbolismo
+- **39:35.58** Deus se comunica através de símbolos
+- **39:41.28** e é por isso que quem tem visão sim quem
+- **39:43.26** não tem visão simbólica não prospera na
+- **39:45.18** vida
+- **39:47.34** entende
+- **39:49.14** por que quem não tem visão simbólica não
+- **39:51.12** prosperar na vida porque Deus se
+- **39:52.44** comunica pela
+- **39:56.34** você acha que Deus fala português
+- **39:59.66** Deus fala português com jiren inclusive
+- **40:02.22** É com certeza
+- **40:04.38** vai ser a luz minha irmã [ __ ] meu amigo
+- **40:07.02** acorda né
+- **40:15.12** entendi
+- **40:17.10** é por isso que eu canto a oração de São
+- **40:19.02** Francisco todo dia é que para mim a
+- **40:21.18** oração de São Francisco de Assis
+- **40:24.96** ela é
+- **40:30.54** essa Âncora de liderança de movimento
+- **40:33.08** ela é essa Âncora que ativa esse lugar
+- **40:37.80** o lugar de fazer com que eu procure mais
+- **40:40.14** consolar que ser consolado
+- **40:42.32** compreender que ser compreendido amar
+- **40:45.30** que ser amado
+- **40:47.46** Ou seja eu já tenho elixir
+- **40:51.18** Agora eu preciso levar para o outro
+- **40:53.82** eu preciso levar para terra eu preciso
+- **40:56.28** compartilhar Pois é dando que se recebe
+- **40:58.16** é perdoando que você é perdoado é
+- **41:01.14** morrendo que se vive para a vida eterna
+- **41:02.76** E aí isso tem a ver com uma um desenho
+- **41:05.70** animado que você pode assistir Tati
+- **41:07.08** chama de depois assistam
+- **41:13.28** é um ovo né É um desenho um documentário
+- **41:18.20** um mini um curta-metragem no YouTube e
+- **41:24.18** para mim até hoje foi a melhor
+- **41:25.50** explicação sobre o que é Deus o que é o
+- **41:28.26** fim do mundo que é a morte que eu já vi
+- **41:30.48** tá me surpreendi muito me arrepender da
+- **41:33.36** cabeça aos pés quando eu vi
+- **41:35.52** em que basicamente eles dizem assim
+- **41:37.50** espera aí cara todo mundo é a gente
+- **41:40.92** vocês são eu
+- **41:42.90** nós somos nós todos somos você e todos
+- **41:45.24** são eu ou seja o mundo inteiro o
+- **41:47.46** universo inteiro foi criado para que
+- **41:48.60** você evolua você para que você um dia se
+- **41:52.20** encontra com Deus e se torna o que ele é
+- **41:53.76** porque você é fruto dele então o que a
+- **41:56.10** gente fala a gente é a imagem e
+- **41:57.78** semelhança de Deus quem está dizendo a
+- **42:00.12** gente fala quando a gente a imagem e
+- **42:01.38** semelhança de Deus é que a gente já é
+- **42:03.48** Deus
+- **42:05.64** Deus está no centro da tua alma
+- **42:10.02** é isso toda religião diz Deus está no
+- **42:12.42** centro da sua alma ou seja você o mundo
+- **42:14.64** inteiro é feito para que você evolua
+- **42:15.90** quando eu sirvo o outro eu sirvo a mim
+- **42:18.06** eu me prospero
+- **42:23.22** São Francisco é muito claro É dando que
+- **42:25.86** se recebe é perdoando que se é perdoado
+- **42:28.20** e morrendo que se vive para a vida
+- **42:30.00** eterna
+- **42:32.94** não vou aprofundar nisso hoje talvez no
+- **42:34.86** outro dia mas enfim percebe que caso
+- **42:37.20** você tenha a visão simbólica tudo isso
+- **42:39.54** se torna Claro
+- **42:43.92** Mas claro que a luz do sol se torna
+- **42:46.86** aquela luz na caverna que arde os olhos
+- **42:48.78** de quem estava dentro da caverna
+- **42:51.72** que eu saio da caverna eu olho para lá e
+- **42:54.42** tá meus olhos ardem
+- **42:56.22** só que uma hora eu percebo que a luz do
+- **42:58.02** sol não vai me matar ela só tá ali pra
+- **42:59.82** mim iluminar
+- **43:04.44** ela só tá ali pra mim iluminar
+- **43:07.38** aí eu encontro a luz da sabedoria e aí
+- **43:09.84** eu tenho que me tornar líder de
+- **43:10.92** movimento porque afinal agora eu já que
+- **43:13.68** eu sei o que é sabedoria o mínimo que eu
+- **43:15.66** faço é deixa ela e ajudar a galera
+- **43:18.06** eu preciso ser a referência do que a
+- **43:19.98** sabedoria já que a maior parte das
+- **43:21.48** pessoas não sabe e nem vai saber se eu
+- **43:23.58** não for lá ajudar
+- **43:26.16** percebe
+- **43:28.38** alguma pergunta
+- **43:31.44** perguntas perguntas perguntas perguntas
+- **43:41.21** [Música]
+- **43:43.08** hoje foi bom hein
+- **43:45.90** estou ao vivo aqui todos os dias a
+- **43:47.76** partir de ontem galera eu tinha feito
+- **43:49.44** mais de 100 lives quase aí fui bloqueado
+- **43:52.32** pelo Instagram dei uma pausa tava
+- **43:53.94** montando um novo cenário na sala aqui do
+- **43:55.86** lado da sala escritório ali só que aqui
+- **43:59.04** eu resolvi começar antes foi dessa sala
+- **44:01.08** fazer aqui mesmo depois eu monto lá o
+- **44:03.84** cenário vim aqui do lado vai ficar
+- **44:09.24** Davi terminei o homem e seu símbolo que
+- **44:11.76** me indicaria agora
+- **44:14.88** a república de Platão
+- **44:19.86** perguntas perguntas perguntas Davi como
+- **44:22.74** entrego essa mensagem digital
+- **44:28.02** melhor forma
+- **44:29.88** imagina cara se os líderes da humanidade
+- **44:32.04** antes da gente tivessem live com quanta
+- **44:34.92** gente eles poderiam falar todos os dias
+- **44:36.62** tráfego pago
+- **44:39.42** digital você vai se posicionar como
+- **44:42.12** líder de movimento vai ensinar o que
+- **44:43.50** você sabe vai entregar a sabedoria que
+- **44:45.84** você tem para fazer o que eu faço o que
+- **44:47.88** que eu faço
+- **44:49.86** o que que eu faço eu sou pago para
+- **44:51.66** ajudar as pessoas
+- **44:53.58** eu sou pago para libertar as pessoas
+- **44:56.94** eu sou pago para levar OLX
+- **45:00.06** onde não há
+- **45:03.66** referência Então seja pago para ser
+- **45:06.78** referência
+- **45:09.30** se posiciona nas redes sociais
+- **45:13.02** transforma em um produto a sabedoria que
+- **45:16.26** você tem
+- **45:18.84** e vem para as pessoas
+- **45:23.94** ajuda elas a te ajudarem
+- **45:28.26** Deixa elas te ajudarem a ajudar elas
+- **45:33.54** entende
+- **45:37.56** m a maior parte das pessoas não
+- **45:38.82** conseguem expor as ideias porque tem
+- **45:40.32** medo do julgamento mas eu vou te contar
+- **45:42.36** um segredo do julgamento medo julgamento
+- **45:44.76** no final das contas
+- **45:48.78** chama-se egoísmo
+- **45:52.02** que está achando que as pessoas se
+- **45:53.88** importam muito com você
+- **45:55.86** mas no final das contas você não tem
+- **45:57.84** medo do julgamento você tem medo do teu
+- **46:00.48** alto julgamento porque você se acha tão
+- **46:02.34** merda que você tem medo que as pessoas
+- **46:03.42** descubram que você se acham merda e seu
+- **46:06.12** medo você seja tão inferior você tem
+- **46:08.46** medo das pessoas vejam que você acha
+- **46:09.60** inferior isso é medo
+- **46:17.58** pensar que é Deus talvez não acabe
+- **46:20.34** Deixando as pessoas egocêntricas potente
+- **46:22.50** pelo contrário Deus é justo não é Deus é
+- **46:25.38** bom não é Deus é a verdade não é Deus é
+- **46:28.02** a sabedoria não é
+- **46:31.14** é que as pessoas estão na visão errada
+- **46:32.40** de Deus achando que ser Deus é ser
+- **46:34.16** poderosão mandador em tudo Deus é amor
+- **46:38.42** Deus é sabedoria Deus é verdade
+- **46:42.24** Deus é tudo
+- **46:44.58** quanto mais você se aproxima disso
+- **46:46.08** melhor meu amigo
+- **46:49.38** quanto mais se aproxima disso melhor
+- **46:52.02** quanto mais longe se você tiver disso
+- **46:53.34** não é problema você vai ter na vida
+- **46:54.32** antes de começar a qualquer movimento
+- **46:56.22** líder deve entregar sua vida a Deus
+- **46:57.78** senão o movimento não é guiado para a
+- **46:59.16** luz não é feito corretamente cara tu
+- **47:01.62** deve entregar a tua vida a Deus porque
+- **47:02.82** tu existe brother
+- **47:05.70** mas primeiro você tem que se questionar
+- **47:07.14** O que é Deus quer que a maior parte das
+- **47:09.54** pessoas não fazem entende a maior parte
+- **47:12.18** das pessoas não
+- **47:13.46** se pensam não questionam o que é Deus
+- **47:20.28** porque se elas pararem para pensar
+- **47:23.46** elas acabam andando reto na vida é por
+- **47:25.98** isso que não querem que você pensa assim
+- **47:26.94** porque se você começar a questionar tu
+- **47:28.92** vai começar a andar reto na vida
+- **47:31.34** que que eu tô fazendo aqui [ __ ]
+- **47:35.40** como fazer a transmutação
+- **47:38.82** para a personalidade de líder não
+- **47:40.56** precisa fazer transmutação personalidade
+- **47:42.12** eu aprendi técnica brother eu vou lançar
+- **47:44.46** um treinamento já já vai chamar a arte
+- **47:46.32** de
+- **47:48.00** arte de fascinar Multidões onde eu vou
+- **47:50.34** ensinar minhas estratégias de
+- **47:51.84** comunicação oratória
+- **47:53.36** e
+- **47:55.16** posicionamento para encantar as pessoas
+- **48:00.80** em live que eu uso em lançamento
+- **48:06.54** só quem disse Não precisa ser um
+- **48:08.22** colérico sanguíneo dominante influente
+- **48:09.96** você só pode ser quem você é
+- **48:14.28** só que
+- **48:19.38** por exemplo eu sou extremamente
+- **48:21.12** antissocial porque a gente sabe mas eu
+- **48:23.64** não gosto muito de gente
+- **48:25.80** eu sou meio autista Mas eu sou bem
+- **48:29.94** treinado e quero servir as pessoas eu
+- **48:31.80** aprendo [ __ ] tu é imbecil que não
+- **48:33.78** consegue aprender nada
+- **48:37.74** não tem transmutação aqui é só técnica
+- **48:40.08** mesmo
+- **48:41.40** ou na macho É isso aí
+- **48:43.98** poucos entendem essa mensagem profunda
+- **48:45.72** como entregar essa mensagem para a
+- **48:47.22** maioria das pessoas já que a maioria tá
+- **48:48.96** aprofundada em Tik Tok BBB bom eu não
+- **48:52.56** falo para quem está afundado no Tik Tok
+- **48:54.06** BBB E se eu falar eu quero que se [ __ ]
+- **48:55.62** também
+- **49:01.50** entende
+- **49:05.76** nem todo mundo tá afundado em ti que top
+- **49:07.92** BBB tem um monte de gente que só tá
+- **49:09.60** esperando pela sua mensagem você tem que
+- **49:11.22** botar isso na cabeça
+- **49:12.98** existem pessoas esperando pela sua
+- **49:15.78** mensagem
+- **49:17.52** existem pessoas esperando pela sua
+- **49:20.58** verdade
+- **49:21.74** existem pessoas esperando por seu
+- **49:24.12** movimento e você não vai fazer isso só
+- **49:25.86** através de cursos online mentoria né só
+- **49:27.96** marketing digital você usa o digital
+- **49:29.76** como estratégia
+- **49:33.38** de potencialização da sua marca
+- **49:35.96** potencialização da sua verdade a sua
+- **49:38.16** empresa o seu negócio ele no fundo é uma
+- **49:41.76** ferramenta de potencialização da sua
+- **49:44.70** mensagem o seu negócio ele é uma
+- **49:46.56** ferramenta de potencialização da sua
+- **49:48.54** causa é uma ferramenta de fazer do mundo
+- **49:51.24** a sua visão de mundo
+- **49:52.98** então a mesma estratégia para vender um
+- **49:55.02** curso ou mentoria funciona para vender
+- **49:56.58** um serviço funciona para construir uma
+- **49:58.62** marca que gera um movimento no mundo com
+- **50:01.02** um produto diferentão que realmente gera
+- **50:03.66** Impacto necessário na sociedade
+- **50:05.84** é o mesmo processo Porque o processo é
+- **50:08.52** um só é ideal Líder comunidade mito
+- **50:10.74** doutrina é estudar a criação de momento
+- **50:13.32** é entender isso como narrativa
+- **50:16.02** entende entender de
+- **50:21.36** o digital é a ferramenta de escala ele
+- **50:24.30** não é o fim
+- **50:27.72** é por isso que eu não gosto do termo
+- **50:29.04** marketing digital porque eu tenho mais
+- **50:30.66** Digital parece que todo mundo vai vender
+- **50:31.98** curso mentoria não
+- **50:34.32** tava atendendo outro dia cara um cara
+- **50:36.30** que tem uma marca de roupa entendeu é
+- **50:40.02** que traz a mensagem porque a roupa sem a
+- **50:42.54** mensagem a sua roupa é só pano então o
+- **50:45.84** movimento ele dá valor ao produto também
+- **50:47.82** percebe Felipe
+- **50:50.70** é o mesmo processo
+- **50:53.70** o movimento ele dá valor ao produto
+- **50:55.50** também
+- **50:58.26** não tenho
+- **51:02.24** [Música]
+- **51:05.94** indica algum líderes de movimento
+- **51:08.82** brasileiros
+- **51:11.34** eu estou levando as pessoas
+- **51:16.32** qual a recomendação de livro Hoje vocês
+- **51:19.68** querem recomendação de livro
+- **51:22.33** [Música]
+- **51:28.14** Arte da Guerra
+- **51:33.18** só que não interpretam como guerra
+- **51:34.50** interpretem ou como Negócio ou como o
+- **51:37.02** desenvolvimento pessoal que vocês vão
+- **51:38.88** ver a mágica acontecer
+- **51:44.58** agora
+- **51:48.60** marketing é meio não é fim
+- **51:54.80** lendo duas indicações do Davi meu amigo
+- **51:57.48** você pedindo indicação para mim você tá
+- **51:59.34** [ __ ] velho o herói de meio fácil e
+- **52:02.16** muito bom então
+- **52:12.48** marketing de guerrilha olhei para trás
+- **52:15.24** dele na estante
+- **52:16.94** de guerrilha
+- **52:22.26** e depois do marketing de guerrilha
+- **52:25.26** você vai para o
+- **52:31.32** República de Platão se não tiver lido
+- **52:33.72** ainda
+- **52:36.12** a República é um livro Deveras
+- **52:37.92** interessante comprei o mapa da alma e o
+- **52:40.50** livro de Cinco Anéis cara eu sou eu acho
+- **52:42.90** que eu vou abrir uma livraria inclusive
+- **52:44.22** Tá vindo um livro meu aí galera já já tá
+- **52:46.86** já já vai sair livro aí
+- **53:00.72** o herói meu fácil falar muito sobre a
+- **53:02.64** jornada da sua vida é muito [ __ ]
+- **53:06.30** bom minha gente
+- **53:07.76** por hoje é tudo isso amanhã mesmo bate
+- **53:11.58** horário mesmo bate canal
+- **53:19.74** tá estaremos aqui novamente
+- **53:23.16** estejam junto comigo para mais uma aula
+- **53:25.26** dessas e eu tô fazendo as aulas galera
+- **53:27.42** meio sequenciais não sei se vocês estão
+- **53:29.28** percebendo né mas a cada aula que eu
+- **53:33.60** faço eu trago uma coisa a mais da aula
+- **53:37.68** passada por exemplo ontem eu falei sobre
+- **53:39.18** a lâmina do Mago do tarô expliquei um
+- **53:42.00** pouco dela em relação a tudo isso que eu
+- **53:44.10** tô falando
+- **53:47.70** e amanhã
+- **53:50.76** a gente vai dar mais uma aprofundada
+- **53:52.38** nesse lugar
+- **53:56.40** sacou aquela Live que a gente faz aqui
+- **53:58.08** eu também vou um pouco mais
+- **54:00.32** vou um pouco mais vou um pouco mais vou
+- **54:02.76** um pouco mais vamos um pouco mais é que
+- **54:04.08** tem que ir devagarinho senão você não
+- **54:05.52** aguento vai ter dois ou três aqui que
+- **54:07.92** vão entender se eu for mesmo deixar eu
+- **54:10.62** ir é que eu não tô indo tá eu eu faço
+- **54:13.26** Live no modo professor ensinando criança
+- **54:16.08** não que vocês estejam crianças mas a
+- **54:18.54** gente precisa ter uma comunicação meio
+- **54:20.22** pedagógica aqui na na rede social se eu
+- **54:25.08** vou muito para o lado simbólico
+- **54:26.58** interpretativo filosófico saio muito da
+- **54:31.08** tangibilidade da coisa meu amigo dá
+- **54:33.12** treta velho ninguém entende nada
+- **54:38.30** mitologia grega aí ontem eu falei sobre
+- **54:40.86** a carta do Mago aí hoje eu já falei
+- **54:43.08** sobre oração São Francisco e tudo isso
+- **54:45.18** segue mas não é minha
+- **54:48.24** entende tudo segue a mesma linha
+- **54:52.32** tendo conteúdo Pago sim cara de vez em
+- **54:54.48** quando eu falo que você tem noção
+- **54:55.20** querida
+- **54:56.18** nessa semana agora atrás Ah é umas 8
+- **55:01.44** semanas atrás eu fui dar uma aula de
+- **55:03.12** posicionamento arquetípico para os meus
+- **55:05.34** clientes da mentoria Infinity e a aula
+- **55:08.34** foi de história do teatro
+- **55:11.88** história do teatro misturado com o Jung
+- **55:14.24** misturado com com
+- **55:17.78** coisas bíblicas fazendeira velho Nossa
+- **55:20.52** foi uma aula [ __ ] assim eu falei de
+- **55:23.52** tênis lábios que falei da visão do que é
+- **55:26.88** o teatro segundo a Grécia e trouxe
+- **55:32.06** eu quase que um quase que uma né
+- **55:36.36** uma
+- **55:38.22** porção
+- **55:39.68** associa isso a arquétipos assim e a
+- **55:42.90** posicionamento digital lá dentro é [ __ ]
+- **55:45.60** a coisa
+- **55:46.70** como é que eu acesso isso o link da Bio
+- **55:55.50** rapidamente a minha história Tá bom
+- **55:57.18** vamos lá já que eu tô aqui interagindo
+- **55:58.74** eu não gosto de interagir muito não mas
+- **56:00.00** às vezes é bom vamos lá rapidamente a
+- **56:02.22** minha história eu sou filho de uma atriz
+- **56:04.20** de um Palhaço eu
+- **56:06.74** sempre fui meio desconectado da vida não
+- **56:10.32** me prendia na escola não dava certo na
+- **56:14.60** no sisteminha né
+- **56:17.64** sempre vivia em um mundo extremamente
+- **56:19.44** artístico e cultural Então essa minha
+- **56:22.92** base cultural ela vem de família tá essa
+- **56:26.46** base cultural ela vem de família a minha
+- **56:28.08** família é extremamente culta
+- **56:32.04** extremamente culta tem uma coisa que eu
+- **56:34.32** recebi de riqueza não sou herdeiro de
+- **56:37.02** grana não sou herdeira de grana Que bom
+- **56:39.84** que eu sou herdeiro de Grande até porque
+- **56:41.46** eu sou contra herança financeira Mas
+- **56:43.20** enfim isso é outro papo Mas eu sou
+- **56:45.36** herdeiro de muita cultura perder muita
+- **56:47.46** cultura da minha família e aí
+- **56:50.58** desde o começo eu sempre fui muito
+- **56:52.20** questionador por causa dessa base
+- **56:53.58** cultural ali no meio da adolescência eu
+- **56:56.46** comecei a me engajar muito politicamente
+- **56:58.10** acabei pela minha capacidade que eu já
+- **57:00.60** havia ganhado no teatro
+- **57:02.54** 10 anos de teatro cinema acabei indo
+- **57:05.76** para os bastidores da política ajudar um
+- **57:08.16** pouco na construção das campanhas fiquei
+- **57:09.90** um tempo com isso mexi com política
+- **57:12.30** bastante e depois eu
+- **57:17.88** eu
+- **57:21.24** larguei o ensino médio fiquei na
+- **57:23.22** pandemia trancado em casa um dia vi um
+- **57:26.40** vídeo de um cara chamado Rayan Santos
+- **57:28.26** meu brother que ele virou e falou assim
+- **57:30.30** olha só você vai ganhar dinheiro com a
+- **57:33.00** internet ou não adolescente maluco olhei
+- **57:35.22** nossa
+- **57:36.96** senhora em casa aí descobriu o Marlon
+- **57:42.36** pequei
+- **57:44.70** mas depois de um tempo me encontrei
+- **57:46.32** nesse caminho nos Bastidores também de
+- **57:49.50** bastidores de monstros oito dígitos de
+- **57:51.96** faturamento tá batendo nove agora
+- **57:56.28** e desenvolvi a estratégia criação de
+- **57:59.34** movimentos essa metodologia que eu vos
+- **58:01.50** ensino grande ideal Líder inimigo
+- **58:03.84** Comunidade Bom
+- **58:08.64** e você não vai encontrar em livro nenhum
+- **58:11.82** bom acho que é isso né
+- **58:14.10** Davi mas aí cadê a sua história não
+- **58:17.16** não conto com calma que ia demorar 15 20
+- **58:20.82** minutos para contar com detalhes a coisa
+- **58:22.74** então eu prefiro
+- **58:26.70** só passar rapidamente por ela só para
+- **58:29.10** quem tá me conhecendo agora ter uma
+- **58:30.66** noção eu até digo Davi darte da arte e a
+- **58:34.44** política da política ao marketing eu não
+- **58:36.00** sou do marketing eu sou da arte da arte
+- **58:40.34** trapolitica e da política o marketing
+- **58:43.68** Então essa carga que eu trago é muito
+- **58:46.20** mais artística e política do que
+- **58:48.74** marqueteira só que as pessoas não
+- **58:50.94** entenderam que marketing é sobre
+- **58:52.44** sociologia
+- **58:54.60** Como assim
+- **58:56.36** o ser humano sociologicamente falando
+- **58:58.74** ele é fruto do meio em que ele está
+- **59:00.72** inserido e não de si mesmo tá então a
+- **59:04.14** gente tem essa mania no Marketing de
+- **59:05.64** mapear Persona porque é uma burrice
+- **59:08.22** porque o ser humano é fruto do meio em
+- **59:10.74** que ele está inserido Então a gente tem
+- **59:12.48** que aprender a dominar e entender a
+- **59:14.04** consciência coletiva mas se é outro papo
+- **59:15.78** mentor Infinite da Bio tá quem quiser
+- **59:18.60** aprofundar em criação de movimentos para
+- **59:20.82** transformar seu negócio e uma ferramenta
+- **59:22.86** para transformação que você quer fazer
+- **59:24.24** no mundo enquanto faz milhões fechado
+- **59:28.46** e já para deixar claro é r$ 15.000 para
+- **59:31.68** entrar tá então se você está começando
+- **59:34.28** se você ainda vem eu quero um curso para
+- **59:37.02** saber como é que eu vendo o curso saia
+- **59:38.82** daqui eu hoje não vendo para iniciantes
+- **59:41.70** só para empresários de verdade fechou
+- **59:44.90** tamo junto Minha gente é só o Começo
+- **59:49.14** amanhã mesmo bate horário mesmo bate
+- **59:52.32** canal continuaremos aqui a nossa Saga
+- **59:57.00** das lives diárias
+- **01:00:01.44** o movimento constrói o lucro melhor
+- **01:00:04.32** lucro de todos é o lucro para a história
+<!-- TRANSCRIPT-END -->

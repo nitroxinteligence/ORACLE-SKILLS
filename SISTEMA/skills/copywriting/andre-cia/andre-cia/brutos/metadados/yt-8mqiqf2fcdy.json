@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-8mQiqf2FcdY",
+  "video_id": "8mQiqf2FcdY",
+  "url": "https://www.youtube.com/watch?v=8mQiqf2FcdY",
+  "title": "O futuro do Copywriting com Inteligência Artificial – com André Cia",
+  "channel": "Felipe Gobbi",
+  "channel_id": "UC6JTou7SyruHSK1fuVbegUQ",
+  "duration_seconds": 6360,
+  "priority": 5,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20241031",
+  "caption_files": [
+    "8mQiqf2FcdY.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:34:53Z",
+  "platform": "YouTube",
+  "caption_sha256": "5b1c48555b7b9554a0e4bc2f2bf5c9195568f8961ac51f658b4f971b35b53955",
+  "transcript_word_count": 19690,
+  "raw_path": "brutos/fontes/yt-8mqiqf2fcdy.md",
+  "treated_path": "tratados/fontes/yt-8mqiqf2fcdy.md",
+  "metadata_path": "brutos/metadados/yt-8mqiqf2fcdy.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-OcA_s6b77rc",
+  "video_id": "OcA_s6b77rc",
+  "url": "https://www.youtube.com/watch?v=OcA_s6b77rc",
+  "title": "Ofertas que vendem: segredos do Copywriting com André Cia no FIRE FESTIVAL 2019",
+  "channel": "Hotmart",
+  "channel_id": "UCtHpJ-e56w6ATVUeoEBJWDg",
+  "duration_seconds": 2965,
+  "priority": 10,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20200221",
+  "caption_files": [
+    "OcA_s6b77rc.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:34:58Z",
+  "platform": "YouTube",
+  "caption_sha256": "2bc2a7ef485733ef8c83c09e0ba631bd9680599c1ef103b2b722d83fd9ae153d",
+  "transcript_word_count": 7259,
+  "raw_path": "brutos/fontes/yt-oca-s6b77rc.md",
+  "treated_path": "tratados/fontes/yt-oca-s6b77rc.md",
+  "metadata_path": "brutos/metadados/yt-oca-s6b77rc.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

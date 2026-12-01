@@ -1,0 +1,1435 @@
+---
+id: "dr-tratados-transcricoes-yt-brbhbn8cll0"
+type: "source"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: ["Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/bRBHbN8cLl0.json`)"]
+confidence: "medium"
+review_after: null
+source_kind: "transcript"
+source_url: "https://www.youtube.com/watch?v=bRBHbN8cLl0"
+source_path: "brutos/davi/youtube_native/bRBHbN8cLl0.json"
+captured_at: "2026-10-21T18:59:32-03:00"
+sha256: "7cb676acf14a406a3235dc3c8a1ca1848939032c8a39bb09e163c4afda4653a4"
+trust_status: "unreviewed"
+source_id: "yt:bRBHbN8cLl0"
+source_date: "2024-09-13"
+capture_method: "native_youtube_captions_json3"
+search_status: "indexed"
+duration_seconds: 3796
+quality_flags: []
+normalization_changes: []
+human_audio_review: false
+speaker_identification: "not_diarized"
+---
+# Hora Idealista #5: Como construir uma MARCA PESSOAL autêntica? E o que Diabos é AUTENTICIDADE?
+
+Fonte: [Hora Idealista #5: Como construir uma MARCA PESSOAL autêntica? E o que Diabos é AUTENTICIDADE?](https://www.youtube.com/watch?v=bRBHbN8cLl0). Publicação: 2024-09-13. Método: native_youtube_captions_json3. Estado de busca: indexed.
+
+Autoria: material sem diarização; conferir a voz e o contexto antes de atribuir uma passagem a Davi. Revisão humana integral do áudio: não realizada.
+
+Captura bruta (`SISTEMA/skills/conteudo/davi-ribas/davi-ribas/brutos/davi/youtube_native/bRBHbN8cLl0.json`)
+
+Navegação temática automática, a conferir no contexto: [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/autoralidade-e-autenticidade|Autoralidade e autenticidade]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/arquetipos-e-personagem|Arquétipos e personagem]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/evolucao-e-contradicoes-do-metodo|Evolução e contradições do método]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/clientes-e-publico|Clientes e público]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/marca-e-diferenciacao|Marca e diferenciação]], [[SISTEMA/skills/conteudo/davi-ribas/davi-ribas/Q&A/lideranca|Liderança]].
+
+## Transcrição tratada
+
+<!-- TRANSCRIPT-BEGIN -->
+- **00:00.16** meus queridos como é que vocês estão
+- **00:02.16** sejam muito bem-vindos a mais uma live
+- **00:05.16** obviamente ao vivo mais uma live
+- **00:07.32** obviamente diária aqui nesse nosso
+- **00:09.88** querido YouTube e hoje falando de um
+- **00:12.44** tema muito especial um tema que vocês me
+- **00:14.32** pedem muito um tema que vocês falam
+- **00:17.04** muita merda e quem tá falando na
+- **00:18.68** internet fala muita besteira e quem não
+- **00:21.00** tá falando deveria falar o tema é
+- **00:23.84** autenticidade que diabos é esse troço né
+- **00:26.48** como é que você faz para de fato
+- **00:28.40** construir um posicionamento para de fato
+- **00:30.44** construir uma comunicação autêntica e
+- **00:32.64** que Car Eita que [ __ ] é esse negócio
+- **00:35.72** de autenticidade que as pessoas de fato
+- **00:38.24** não conseguem entender o que é de fato
+- **00:40.08** então assim ó nós vamos fazer duas
+- **00:42.16** coisas nessa aula aqui nessa Live a
+- **00:44.64** primeira a gente vai trazer uma reflexão
+- **00:46.36** tanto filosófica sobre esse assunto
+- **00:48.64** sobre o que que significa de fato
+- **00:50.56** autenticidade sobre o que que é ser
+- **00:52.60** autêntico não é e e como você faz para
+- **00:55.64** isso de fato como é que eu faço Davi
+- **00:57.24** para construir uma marca pessoal
+- **00:58.64** autêntica como é que eu faço Davi para
+- **01:00.76** ter um posicionamento autêntico O que
+- **01:02.56** que tem que fazer para isso acontecer
+- **01:04.00** primeiro a gente tem que entender uma
+- **01:05.84** visão um pouco mais filosófica e e e
+- **01:08.92** assim vocês tem que começar a entender
+- **01:10.64** gente teve uma um sujeito que ele
+- **01:12.28** reclamou para mim outro dia assim ó Davi
+- **01:14.52** as suas lives elas são muito filosóficas
+- **01:17.08** você fala filosófico é me dar preguiça e
+- **01:19.60** é justamente por você não se interessar
+- **01:22.44** por temas filosóficos que você continua
+- **01:25.08** tendo uma dificuldade tão grande de ter
+- **01:27.12** resultado porque a filosofia o o amor a
+- **01:30.56** sabedoria e o entendimento do que que o
+- **01:33.36** ser humano tá fazendo aqui nãoé é a
+- **01:35.36** coisa mais importante que a gente tem
+- **01:36.92** que estudar quando a gente quer falar de
+- **01:38.88** seres humanos Davi Mas eu não quero
+- **01:40.44** falar de seres humanos eu tô aqui para
+- **01:42.12** aprender marketing e marketing É sobre o
+- **01:44.20** qu filho de Deus marketing É sobre o quê
+- **01:47.44** marketing é sobre uma coisa só seres
+- **01:50.08** humanos é sobre isso que é marketing ó
+- **01:53.36** você que tá aí no Instagram digita
+- **01:54.96** YouTube e vem pra Live no YouTube que
+- **01:56.48** ela tá mais bonita tá então isso é
+- **01:59.00** marketing isso é marketing marketing é o
+- **02:01.32** entendimento do comportamento dos
+- **02:03.92** desejos e do sentido da vida do ser
+- **02:07.16** humano então marketing é uma ciência
+- **02:10.40** filosófica marketing é uma ciência que
+- **02:12.76** Supre desejos filosóficos Eu já falei
+- **02:15.04** sobre isso da diferença do desejo
+- **02:17.00** prático pro desejo
+- **02:18.84** filosófico mas os melhores clientes as
+- **02:22.28** marcas mais poderosas os líderes mais
+- **02:24.76** poderosos do mercado são aqueles também
+- **02:26.76** que conseguem suprir desejos e anseios
+- **02:28.84** filosóficos das pessoas hoje mas enfim a
+- **02:30.76** Live de hoje não é sobre isso aqui o
+- **02:32.44** ponto que eu quero chegar é o seguinte
+- **02:33.72** como é que eu faço para construir uma
+- **02:36.00** comunicação autêntica primeiro eu
+- **02:37.96** precisa entender no campo simbólico que
+- **02:40.96** que significa autenticidade E para isso
+- **02:43.44** a gente vai ter que entrar numa
+- **02:45.16** discussão aqui a gente vai ter que
+- **02:46.52** entrar numa discussão
+- **02:47.88** interessante existe ou não um eu um eu
+- **02:53.88** eem uma espécie
+- **02:56.12** de uma espécie de planta baixa né ou
+- **02:58.96** seja existe uma planta daquilo que é o
+- **03:01.04** eu ou não ou o eu ele é
+- **03:04.00** construído de forma livre ao longo do da
+- **03:07.08** vida né ao longo da da vida na realidade
+- **03:09.20** por que que eu tô perguntando isso
+- **03:10.76** porque para chegar em autenticidade Eu
+- **03:13.44** preciso chegar numa conclusão que é a
+- **03:15.20** conclusão de quem sou eu porque
+- **03:17.92** autenticidade é o quê autenticidade é
+- **03:19.96** ser aquilo que eu sou autenticidade é me
+- **03:22.20** manifestar é me comportar é agir no
+- **03:24.36** mundo é tomar decisões é me expressar é
+- **03:28.08** ensinar é dizer aquilo que eu sou mas o
+- **03:32.32** que que eu sou aí vem a pergunta existe
+- **03:35.68** um eu fixo ou a gente escolhe o que a
+- **03:37.96** gente é que que vocês acham escreve aí
+- **03:40.48** escreve aí essa é a primeira grande
+- **03:42.84** Pergunta da Live de hoje porque se a
+- **03:45.12** gente assume a existência de um eu fixo
+- **03:47.28** ou seja a gente tá dizendo o seguinte
+- **03:48.64** olha não existe livre
+- **03:50.84** arbítrio simbolicamente existe um
+- **03:53.04** negócio chamado
+- **03:54.28** destino todo ser humano que vem pro
+- **03:56.84** mundo ele vem para ser alguma coisa
+- **03:58.48** pré-definida
+- **04:00.40** não é num visão teológica por Deus ou se
+- **04:03.68** não por Deus por qualquer outra coisa Ah
+- **04:06.04** Deus o destino universo mais macrocosmo
+- **04:09.00** Bud lá cristos espíritos [ __ ] na
+- **04:12.00** prática existe uma coisa chamada destino
+- **04:15.12** ou seja todo mundo vem pro mundo ser
+- **04:18.72** alguma coisa fixa você já tem meio
+- **04:21.88** pré-determinado O que que você veio
+- **04:23.16** fazer aqui isso é uma abordagem beleza
+- **04:26.24** Isso é uma
+- **04:27.52** abordagem outra abordagem outra
+- **04:30.36** abordagem completamente
+- **04:31.88** diferente é abordagem que vai ver o eu
+- **04:35.20** como um ser formado pelas experiências
+- **04:37.36** que ele tem ao longo da vida então isso
+- **04:40.64** que a gente é né isso que a gente é esse
+- **04:44.92** esse pedaço de de
+- **04:47.40** consciência ele é formado ao longo da
+- **04:50.68** vida formado pelas experiências que a
+- **04:53.28** gente tem formado pelas coisas que a
+- **04:55.24** gente aprende formado pelas histórias
+- **04:58.12** que a gente
+- **05:01.08** escuta ao longo da nossa vida então a
+- **05:03.40** gente nasceria uma folha em branco só
+- **05:05.12** que ao mesmo tempo tem uma outra
+- **05:06.84** variável levada em consideração que é
+- **05:09.40** uma coisa chamada inconsciente
+- **05:11.28** coletivo então existem símbolos existem
+- **05:15.84** hisas existem imagens existem memórias
+- **05:19.80** referenciais que são memórias do mundo
+- **05:22.40** São coisas que não são nossas são da
+- **05:24.32** civilização como um todo e elas também
+- **05:26.72** influenciam naquilo que a gente chama de
+- **05:28.48** eu
+- **05:30.32** porque [ __ ] Gente para entender sobre
+- **05:31.88** autenticidade e sobre como me comunicar
+- **05:34.24** de forma autêntica estamos falando sobre
+- **05:35.96** marketing aqui ok nós estamos falando
+- **05:38.56** ativamente sobre marketing mas para
+- **05:40.40** falar ativamente sobre marketing e sobre
+- **05:42.56** esse assunto tão poderoso que é marca
+- **05:45.68** pessoal o que que é uma marca pessoal é
+- **05:48.52** uma marca pessoal ou seja é como o eu
+- **05:52.00** marca o mundo não é como o eu marca o
+- **05:57.76** mundo como o eu marca o mundo o eu essa
+- **06:01.48** coisa que eu sou que é pessoal marca o
+- **06:04.44** mundo como é que eu me expresso no mundo
+- **06:07.96** isso forma uma coisa chamada marca
+- **06:09.80** pessoal Beleza se eu quero construir uma
+- **06:12.56** marca pessoal autêntica E se eu quero
+- **06:15.20** atingir esse lugar que a gente chama de
+- **06:17.56** autenticidade né a gente precisa Então
+- **06:21.24** entender o que é essa [ __ ] desse eu
+- **06:23.36** então de duas uma eu quero ver qual é a
+- **06:25.44** opinião de vocês sobre o fato de duas
+- **06:27.92** uma ou ou ser humano ele é um ser já
+- **06:32.16** pré-determinado a ser alguma coisa então
+- **06:34.96** todo mundo vem pra Terra já sendo algo
+- **06:37.44** todo mundo vem pra Terra com destino
+- **06:39.72** todo mundo vem pra Terra pronto para ser
+- **06:42.28** alguma coisa e o seu trabalho é buscar
+- **06:44.40** ao longo da vida esse eu é se tornar ao
+- **06:47.44** longo da vida esse
+- **06:49.68** eu ou não ou o ser humano ele é uma
+- **06:52.52** folha em branco ou o ser humano ele é um
+- **06:54.44** sujeito não é que se molda ao longo das
+- **06:57.80** suas vivências no mundo e isso molda o
+- **07:00.32** que a gente chama de eu isso molda o que
+- **07:03.36** a gente chama de o que a gente é são
+- **07:06.04** essas duas
+- **07:07.24** opções são essas duas opções beleza
+- **07:10.12** vocês que estão aqui no YouTube escreve
+- **07:12.16** para mim que que é então de fato esse eu
+- **07:14.60** para vocês quando eu falo assim você
+- **07:17.32** quando eu falo para você você você
+- **07:18.80** lembra do qu você sente o qu você sente
+- **07:21.76** o qu né quando eu falo você você sente o
+- **07:24.16** quê isso é a primeira coisa pra gente
+- **07:26.36** pensar no fato de existir essa coisa
+- **07:28.20** chamada autenticidade eu preciso olhar e
+- **07:30.24** pensar cara que que é o
+- **07:32.44** eu Beleza então nasce um questionamento
+- **07:36.04** aqui como é que a gente resolve esse
+- **07:37.76** questionamento na prática como é que a
+- **07:39.64** gente resolve esse questionamento tem um
+- **07:41.92** jeito de resolver esse questionamento
+- **07:43.16** Qual que é a minha visão sobre isso O
+- **07:45.92** que é
+- **07:48.64** autenticidade que que é essa noção do eu
+- **07:53.44** beleza que que é essa noção do
+- **07:57.20** eu o ele fala em um dado momento da da
+- **08:01.80** da da comunicação dele que o livre
+- **08:04.56** arbítrio não é e que a e que a essa
+- **08:08.00** noção da autenticidade do agir no mundo
+- **08:10.84** de forma autêntica do ser eu
+- **08:13.68** mesmo seria você ter a
+- **08:16.52** capacidade de manifestar sua vida
+- **08:19.88** conforme as suas próprias opiniões
+- **08:21.88** conforme o seu próprio caminho conforme
+- **08:24.44** as suas próprias ideias então a gente
+- **08:26.80** consegue pensar que existem dois tipos
+- **08:29.04** de pesso pessoas no mundo os de ideias
+- **08:32.08** próprias e os de ideias
+- **08:34.20** emprestadas Ok existem ideias que são
+- **08:38.04** emprestadas naturalmente existe uma
+- **08:40.12** coisa chamada consciência coletiva
+- **08:42.04** existe uma outra coisa chamada
+- **08:43.24** inconsciente coletivo que o que que são
+- **08:46.20** são ideias emprestadas pra gente são
+- **08:49.36** ideias emprestadas a gente nasce e o
+- **08:52.60** nosso DNA já carrega essas ideias já
+- **08:54.76** carrega essas memórias do mundo já
+- **08:56.24** carrega essas histórias que no campo
+- **08:58.04** simbólico no campo metafísico
+- **09:01.04** a gente tem como inconsci do mundo uma
+- **09:03.20** alma do mundo inconsciente coletivo
+- **09:06.08** existem essas ideias emprestadas a única
+- **09:08.44** diferença é que existe existem alguns
+- **09:10.72** seres humanos que eles de fato vivem a
+- **09:13.36** vida deles
+- **09:14.68** inteira direcionada por essas ideias
+- **09:18.72** emprestadas eles não chegam a pegar
+- **09:21.40** partes dessas ideias emprestadas digerir
+- **09:24.80** essas partes dessas ideias
+- **09:28.36** emprestadas né e tirar as suas próprias
+- **09:32.52** conclusões
+- **09:33.80** criar dar dar parir as próprias ideias
+- **09:37.36** no
+- **09:38.36** mundo beleza então pera aí a gente tá
+- **09:41.36** falando o seguinte tá na minha visão
+- **09:43.24** aqui só existe esse negócio chamado
+- **09:46.16** autenticidade quando você tem a
+- **09:48.16** capacidade de parir as suas próprias
+- **09:50.76** ideias no
+- **09:53.68** mundo Ou seja quando você não vira
+- **09:57.64** cuidador de filho dos outros você você
+- **09:59.68** vê os filhos dos outros você né absorve
+- **10:03.08** ideias do mundo mas você tem a
+- **10:05.12** capacidade de digerir e produzir suas
+- **10:07.60** próprias ideias você direciona a sua
+- **10:11.48** vida conforme o seu caminho que é um
+- **10:13.40** caminho
+- **10:14.80** consciente você é um ser humano que não
+- **10:17.12** age de maneira automática que não
+- **10:19.36** reproduz
+- **10:21.00** narrativas que cria as próprias
+- **10:23.64** narrativas que é capaz de produzir o
+- **10:26.64** próprio pensamento é capaz de produzir a
+- **10:28.60** própria opinião
+- **10:30.48** é capaz de produzir a própria forma de
+- **10:32.60** enxergar e essa forma de enxergar que
+- **10:35.00** depois vai se tornar o que a gente chama
+- **10:36.80** aqui dentro da metodologia de de né
+- **10:41.64** discurso ideológico Então tem que ter
+- **10:43.68** uma visão própria sobre as coisas se eu
+- **10:45.72** não tenho visão própria sobre as coisas
+- **10:47.44** é impossível atingir esse lugar chamado
+- **10:49.48** autenticidade porque a autenticidade ela
+- **10:52.56** necessita uma consciência sobre o
+- **10:55.32** eu então para que eu possa ser autêntico
+- **10:59.36** necessária essa coisa que é a
+- **11:01.32** consciência sobre quem sou eu só que aí
+- **11:04.84** Afinal eu vou perguntar para vocês de
+- **11:06.44** novo o que que é o eu o eu é um conjunto
+- **11:10.40** o eu é um conjunto de coisas prontas ou
+- **11:14.32** eu é determinado pela sua conduta em
+- **11:17.56** vida é uma pergunta uma pergunta mesmo
+- **11:20.24** por quando eu respondo essa pergunta aí
+- **11:23.40** eu consigo entender o que que é
+- **11:24.56** autenticidade então vamos lá vou ajudar
+- **11:26.68** vocês a responder essa pergunta vou
+- **11:28.52** ajudar vocês a responder essa pergunta e
+- **11:30.56** a resposta é os
+- **11:32.52** dois a resposta é as duas coisas as duas
+- **11:36.52** visões elas estão absolutamente certas o
+- **11:39.76** ser humano ele é um ser de
+- **11:42.64** destino então Existe sim uma coisa
+- **11:45.04** chamada destino Existe sim uma coisa
+- **11:47.92** chamada predisposição né Acho que
+- **11:50.68** destino talvez fosse forte demais mas
+- **11:52.72** chamar de predisposição faz um pouco
+- **11:55.00** mais de
+- **11:56.80** sentido você que tá no Instagram digita
+- **11:59.64** YouTube aqui e vem pro YouTube eu vou
+- **12:01.20** mutar a Live
+- **12:03.48** aqui tá então existe essa coisa chamada
+- **12:09.28** predisposição mas também existe uma
+- **12:12.20** capacidade de formação das suas próprias
+- **12:14.28** ideias baseado nas suas experiências as
+- **12:17.28** duas coisas são verdadeiras tem um
+- **12:19.72** filósofo chamado Ortega e GAC que ele
+- **12:22.84** falava assim ó eu sou eu em minhas
+- **12:24.84** circunstâncias eu gosto dessa visão eu
+- **12:27.36** sou eu em minhas circunstâncias que isso
+- **12:29.40** quer dizer que eu sou eu mais uma coisa
+- **12:31.76** chamada mundo mais uma coisa chamada
+- **12:34.12** onde é que eu tô mais uma coisa chamada
+- **12:36.08** o que que eu tô fazendo aqui quais são
+- **12:37.68** as circunstâncias porque as
+- **12:39.36** circunstâncias modam o homem o ambiente
+- **12:41.52** ele moda o homem então sim o homem Ele é
+- **12:45.48** moldado pelo ambiente sim o homem Ele é
+- **12:48.72** moldado pelo ambiente Issa é a primeira
+- **12:50.52** coisa ele é moldado pelo ambiente
+- **12:52.88** ponto dois
+- **12:55.96** dois sim o ser humano nasce
+- **13:00.08** pré disposto a algo sim o ser humano
+- **13:04.12** nasce com uma coisa chamada destino e
+- **13:06.64** essa coisa chamada des estino tem uma
+- **13:08.60** visão um pouco mais tangível sobre essa
+- **13:11.24** coisa chamada de estino essa coisa
+- **13:13.24** chamada des estino ela ela ela vai ter
+- **13:15.48** pra gente aqui
+- **13:17.16** uma um entendimento um pouco mais
+- **13:20.12** prático que é o entendimento de uma
+- **13:22.36** coisa chamada
+- **13:23.72** ancestralidade Então vamos lá vamos
+- **13:25.56** entender uma coisa aqui a própria
+- **13:28.08** ciência ela comprova pra gente que
+- **13:30.52** existe um negócio chamado DNA sim ou
+- **13:34.12** não existe um negócio chamado
+- **13:38.40** DNA que que é o DNA DNA nada mais é do
+- **13:43.16** que uma brincadeira do que um negócio
+- **13:44.68** chamado
+- **13:46.16** código né é o
+- **13:49.72** código
+- **13:53.20** genético então o DNA é o nosso código
+- **13:56.84** genético
+- **14:00.08** ele
+- **14:02.20** né determina a nossa
+- **14:06.16** programação todo ser humano vem no mundo
+- **14:11.08** com esse negócio chamado
+- **14:14.24** DNA aí vamos lá o ser humano ele tem
+- **14:16.84** livre arbítrio ou ele é produto do Meio
+- **14:18.80** os dois a partir do produto do meio ele
+- **14:21.08** tem livre arbítrio mas ele não deixa de
+- **14:22.64** ser produto do Meio vou explicar vocês
+- **14:24.60** vão pirar o cabeção vocês vão pirar o
+- **14:28.04** cabeção existe um negócio chamado DNA e
+- **14:31.72** esse DNA ele é um conjunto de algumas
+- **14:34.40** coisas né Ele é um conjunto de uma coisa
+- **14:38.12** chamada
+- **14:41.12** genótipo uma coisa chamada
+- **14:45.36** fenótipo esses dois juntos vão formar
+- **14:48.28** uma coisa chamada
+- **14:52.68** estereótipo Só que tem uma outra camada
+- **14:55.76** mais profunda ainda que é a camada do
+- **14:57.96** que a gente vai chamar de
+- **15:00.24** arquétipo tá isso aqui não tem nada a
+- **15:03.84** ver com marca pessoal ainda eu não vou
+- **15:06.16** vir aqui falar de 12 arquétipos da Carol
+- **15:08.44** pearson que são uma ferramentinha legal
+- **15:10.64** mas a gente vai mais profundo a gente
+- **15:13.00** vai mais fundo podemos ir mais fundo
+- **15:14.36** escreve aí chat escreve aí se podemos ir
+- **15:17.24** mais
+- **15:18.20** fundo podemos escreve aí
+- **15:21.20** podemos que que é o arquétipo Né o
+- **15:23.80** arquétipo é o conjunto de memórias
+- **15:26.56** inconscientes do mundo então o mundo
+- **15:29.64** como um todo a civilização como um todo
+- **15:32.20** ela tem memórias inconscientes símbolos
+- **15:34.52** prontos coisas já histórias que são
+- **15:37.24** naturalmente contadas na cabeça de todo
+- **15:39.88** mundo e que são compartilhadas entre a
+- **15:43.00** maior parte das
+- **15:45.48** pessoas essas coisas né ou seja genótipo
+- **15:48.64** que são os seus genes a sua forma de ser
+- **15:51.44** interna fenótipo a sua forma de ser
+- **15:54.16** externa ambas as coisas formam o teu
+- **15:56.84** estereótipo que é a forma que você
+- **15:59.16** aparece pro
+- **16:01.52** mundo e todas essas coisas também estão
+- **16:04.20** direcionadas por uma outra chamada
+- **16:05.68** arquétipo que é a maneira
+- **16:08.88** inconsciente as histórias inconscientes
+- **16:11.32** os símbolos inconscientes as memórias do
+- **16:13.44** mundo né a gente chama de inconsciente
+- **16:15.92** coletivo de memórias do mundo é mais
+- **16:17.84** fácil de pensar
+- **16:19.80** assim Beleza então o ser humano ele já
+- **16:23.24** nasce ele já nasce o seguinte ele já
+- **16:26.28** nasce com as memórias no mundo
+- **16:30.96** ele já nasce com essa coisa chamada
+- **16:32.68** inconsciente
+- **16:34.48** coletivo porque isso vem do DNA essas
+- **16:38.08** coisas são passadas de geração em
+- **16:40.36** geração assim como né Assim como se o
+- **16:43.72** teu pai ou tua mãe tinha olho verde o
+- **16:45.60** teu pai ou tua mãe tinha olho castanho
+- **16:48.20** você naturalmente teve olho verde ou
+- **16:50.16** castanho tu acha o quê que as crenças
+- **16:53.28** limitantes que a maneira de enxergar as
+- **16:55.48** coisas que um conjunto específico de
+- **16:57.48** sensações sentiment e percepções diante
+- **17:00.52** do mundo também não vem no DNA você acha
+- **17:03.12** mesmo tudo de físico vem do DNA o
+- **17:05.96** metafísico não Ou seja [ __ ] é burr
+- **17:08.20** achar isso né É burr achar isso então
+- **17:11.64** para falar de autenticidade a gente
+- **17:14.40** precisa levar em consideração essa coisa
+- **17:17.04** chamada
+- **17:20.24** ancestralidade essa coisa chamada
+- **17:22.44** ancestralidade
+- **17:29.92** porque essa coisa chamada
+- **17:32.88** ancestralidade que direciona as coisas
+- **17:36.04** que a gente já vem pro mundo
+- **17:38.92** tendo tem um conjunto de premissas sobre
+- **17:41.64** a vida tem um conjunto de premissas
+- **17:43.80** sobre a realidade um conjunto de
+- **17:45.92** sentimentos um conjunto de histórias
+- **17:47.68** inconscientes um conjunto de memórias um
+- **17:50.08** conjunto de traumas uma maneira
+- **17:51.92** específica de agir do eu
+- **17:55.12** né que metafisicamente falando
+- **18:00.48** já vem
+- **18:01.64** contigo ou não Ou senão você é um é um
+- **18:04.68** tremendo materialista né senão você tá
+- **18:07.48** se assumindo materialista você tá
+- **18:08.76** dizendo não Davi no DNA só se passa
+- **18:10.68** coisas da carne no DNA só se passa
+- **18:13.88** célula só se passa fenótipo
+- **18:18.28** corporal só se passa né cor dos olhos
+- **18:22.32** formato do cabelo você tá dizendo isso
+- **18:24.48** tá dizendo Olha a vida é só carne que
+- **18:27.44** pode ser uma opinião também
+- **18:30.92** Mas aí o que que é autenticidade então
+- **18:32.56** não existe autenticidade é todo mundo
+- **18:34.32** bicho macaco chimpanzé não existe
+- **18:37.00** personalidade logo não existe marca
+- **18:40.44** pessoal então vocês vão cair nessa
+- **18:42.80** pegadinha para sempre só existe essa
+- **18:45.16** coisa chamada marca pessoal se eu sou
+- **18:47.84** capaz de observar no mundo presenças
+- **18:50.96** simbólicas nas
+- **18:53.00** coisas é a única única existência né
+- **18:57.84** único caminho existência de uma marca
+- **18:59.60** pessoal é essa é eu conseguir observar
+- **19:01.72** presenças simbólicas nas coisas fazer as
+- **19:04.16** coisas significarem mais do que
+- **19:05.88** realmente elas parecem ser é atribuir
+- **19:09.20** significado à coisas se eu sou um
+- **19:10.92** sujeito materialista que não não ah
+- **19:15.36** permito e não concebo a existência de um
+- **19:17.92** mundo das ideias de um mundo né do
+- **19:21.04** imaginário de um mundo inconsciente esse
+- **19:24.40** plano metafísico eu autenticidade marca
+- **19:27.72** pessoal história essas merdas todas nada
+- **19:30.12** se para nada você vai ser um ser humano
+- **19:32.48** exclusivamente materialista beleza mas
+- **19:34.84** eu não sou e nós aqui como idealistas
+- **19:37.28** também não somos ok Um Idealista Não é
+- **19:40.36** materialista porque própria né Por que
+- **19:42.88** que eu chamo a minha comunidade por que
+- **19:44.28** que eu chamo vocês idealistas isso vem
+- **19:46.12** de Platão também porque o Platão quem é
+- **19:50.12** Platão Platão é o sujeito que né
+- **19:52.92** desenvolveu na sua filosofia a ideia de
+- **19:56.68** um plano das ideias de um plano perfeito
+- **19:59.32** de um mundo
+- **20:01.48** perfeito justo moral bom certo amoroso
+- **20:05.80** onde as ideias eram infinitas um campo
+- **20:08.48** metafísico daquilo que é eterno o Platão
+- **20:10.72** ele ele foi lá e ele falou sobre isso e
+- **20:13.52** ele faz essa essa separação entre né o
+- **20:17.40** idealismo e o
+- **20:20.44** materialismo que que é O Idealista O
+- **20:22.76** Idealista é o sujeito que não se apega
+- **20:24.44** ao materialismo ou seja São pessoas que
+- **20:27.72** não atribu a realidade o peso daquilo
+- **20:30.00** que ela é a gente não olha pra realidade
+- **20:31.44** e fala Olha o mundo é o que ele é o
+- **20:33.60** mundo é o que ele é a não ser que a
+- **20:34.92** gente
+- **20:37.08** mude porque assim como as circunstâncias
+- **20:39.72** T poder sobre o eu o Eu também tem o
+- **20:42.36** poder sobre as circunstâncias
+- **20:45.84** então o eu o que que é esse eu ele é uma
+- **20:49.92** soma de
+- **20:53.00** ancestralidade
+- **20:57.60** mais experiência ou
+- **21:00.44** referências
+- **21:02.60** né ancestralidade mais
+- **21:07.48** experiência quando eu somo essas duas
+- **21:10.20** coisas ancestralidade e experiência eu
+- **21:13.36** chego numa coisa chamada eu eu sou a
+- **21:17.00** soma do que então eu sou a soma de onde
+- **21:20.72** eu vim e pelo que eu
+- **21:24.24** passei eu sou a soma da minha
+- **21:26.56** ancestralidade com as minhas
+- **21:27.96** experiências
+- **21:30.04** eu sou um produto dessas duas coisas eu
+- **21:32.96** sou um produto do de onde eu
+- **21:35.00** vim e das experiências que eu passei ao
+- **21:38.24** longo da vida a soma dessas duas coisas
+- **21:40.88** forma de forma bem simplificada esse
+- **21:43.80** essa coisinha chamada
+- **21:46.12** eu então tudo aqui foi introdução PR
+- **21:49.12** gente começar a falar de marca pessoal e
+- **21:50.68** autenticidade tá até aqui tá claro até
+- **21:53.60** aqui tá fazendo
+- **21:55.36** sentido então eu sou o sou metafísico ou
+- **21:59.80** eu sou só fruto das minhas
+- **22:02.08** experiências terrenas as duas coisas
+- **22:04.60** você é as duas
+- **22:06.04** coisas você é de onde você veio o seu
+- **22:09.36** DNA e o inconsciente coletivo que é
+- **22:12.40** tanto a sua ancestralidade pessoal
+- **22:14.08** quanto a ancestralidade do mundo as
+- **22:16.56** circunstâncias da realidade que também
+- **22:19.00** tem que ser levadas em consideração
+- **22:21.32** somadas a
+- **22:23.80** quê somadas a minha experiência
+- **22:29.40** e eu só encontro essa coisa chamada
+- **22:33.16** autenticidade quando eu
+- **22:36.00** consigo fazer a integração e a soma das
+- **22:38.96** duas coisas quem é o ser humano que não
+- **22:41.04** consegue ser autêntico o ser humano que
+- **22:43.32** não consegue ser autêntico é aquele que
+- **22:45.32** não consegue fazer a integração entre
+- **22:47.92** essas duas
+- **22:49.00** coisas então ele separa a ancestralidade
+- **22:52.56** da experiência e do eu atual Ele separa
+- **22:56.36** ele se coloca como se ele não fosse
+- **22:58.08** fruto de ancestralidade nem experiência
+- **23:00.68** então ele é um ser humano mimético ou
+- **23:02.60** seja é um sujeito que ele vai ficar
+- **23:04.40** copiando o
+- **23:05.80** mundo ele vai ficar seguindo narrativas
+- **23:09.08** Ele vai tentar pertencer ele vai buscar
+- **23:12.08** por pertencimento
+- **23:16.28** entendeu ele vai buscar por
+- **23:18.68** pertencimento ele vai ficar o tempo todo
+- **23:21.08** quais grupos eu posso dizer que eu sou
+- **23:22.84** Qual time de futebol qual religião qual
+- **23:24.88** partido político ele tem que est em
+- **23:26.72** grupos ele ele desenvolve uma um
+- **23:29.08** orfanato inconsciente né uma necessidade
+- **23:31.68** de se unir ao meio ele não vai ser um
+- **23:35.28** líder de de tribo ele não vai ser um
+- **23:37.00** líder de movimento ele vai ser um membro
+- **23:39.20** de tribo entendeu você só consegue
+- **23:41.96** desenvolver essa coisa chamada liderança
+- **23:44.52** a partir do momento que você de fato se
+- **23:46.80** reconhece como alguém que tem um caminho
+- **23:48.68** a dar pras
+- **23:50.36** pessoas só que para isso você tem que
+- **23:52.80** ter uma noção do eu muito grande e essa
+- **23:56.12** noção do eu ela vem do quê na prática
+- **23:58.84** fazer as pazes com a sua biografia e com
+- **24:02.48** a sua
+- **24:03.72** ancestralidade senão você para sempre
+- **24:05.92** vai ser grande massa Porque quem sou eu
+- **24:09.24** ah aí o cara fala assim ó imagem e
+- **24:11.80** semelhança de Deus né Essa essa é a
+- **24:14.40** resposta a resposta preguiçosa do ser
+- **24:17.08** humano sobre isso quem sou eu ah eu sou
+- **24:19.32** imagem e semelhança de Deus esse que eu
+- **24:21.04** sou Ok mas o que é ser imagem e
+- **24:23.48** semelhança de Deus Filho de Deus que que
+- **24:26.04** é ser imagem e semelhança de Deus que
+- **24:27.96** que é isso
+- **24:30.56** um resumo é cara eu sou fruto das
+- **24:34.00** memórias do mundo mais as minhas
+- **24:35.80** memórias pessoais e a união dessas duas
+- **24:39.36** coisas vai formar aquilo que eu chamo de
+- **24:41.16** eu aquilo que a gente vai chamar de
+- **24:43.72** identidade né então não adianta eu vir
+- **24:46.80** aqui falar ative sua identidade grite aí
+- **24:49.52** Não pera aí vamos vamos pensar Vamos
+- **24:51.44** aprender a pensar não é eu então essa
+- **24:55.12** coisa chamada identidade ela é um
+- **24:57.80** produto
+- **24:59.52** ela é um produto dessas duas coisas
+- **25:02.40** então A
+- **25:04.60** ancestralidade a
+- **25:09.20** ancestralidade mas a
+- **25:14.44** experiência formam isso que a gente
+- **25:16.92** chama de
+- **25:20.88** identidade Beleza então
+- **25:23.96** é antes de eu estar na terra o que já
+- **25:27.08** havia no meu campo metafísico e também
+- **25:29.36** no Meu DNA Eu sou filho de quem eu vim
+- **25:32.36** de onde eu sou neto de quem Qual é a
+- **25:34.08** história da minha família tem alguém na
+- **25:36.88** história da minha família que fez algo
+- **25:39.84** importante no mundo tem alguém na
+- **25:43.60** história da da da minha história tem
+- **25:46.36** alguém cujo DNA eu carrego que tinha né
+- **25:49.72** boas coisas né todo mundo Teve boa esco
+- **25:53.36** você não conhece metade da história da
+- **25:54.76** tua ancestralidade se eu não conheço
+- **25:56.76** metade da história da minha
+- **25:57.68** ancestralidade como é que eu consigo
+- **25:59.56** entender quem eu sou porque Qual que é a
+- **26:02.24** função da história gente da disciplina
+- **26:05.12** história a função da disciplina história
+- **26:07.88** é uma só a função dessa disciplina que a
+- **26:10.84** gente aprende chamada história é uma só
+- **26:14.28** prever o
+- **26:18.40** futuro a partir da
+- **26:21.40** análise do
+- **26:25.20** passado então a única função da história
+- **26:27.72** é essa eu prevê o futuro a partir da
+- **26:30.84** análise do
+- **26:32.08** passado como é que eu vou entender o meu
+- **26:34.52** momento atual ou aquilo que eu chamo de
+- **26:36.52** eu se eu não conheço o meu passado e se
+- **26:39.84** eu não conheço o passado das pessoas que
+- **26:42.12** estão no meu passado n é Então qual é a
+- **26:45.40** forma de entender o seu passado Qual é a
+- **26:47.32** forma de entender os seus sentimentos
+- **26:48.92** hoje seus seus anseios
+- **26:53.24** hoje suas tretas hoje suas suas né crise
+- **26:57.56** zinhas de ID entidade que vocês têm hoje
+- **27:00.28** a forma de entender isso é estudando o
+- **27:02.28** seu passado de onde eu vim antes mesmo
+- **27:06.44** de existir Quem eram meus pais quem eram
+- **27:09.20** meus avós Quem eram [ __ ] sabe meus
+- **27:12.64** bisavós meus tataravós mesmo que eu não
+- **27:15.08** tenha conhecido mesmo que né sejam
+- **27:17.92** pessoas simples que virtudes essas
+- **27:20.08** pessoas tinham que por que coisas elas
+- **27:22.40** passaram Porque tudo que eles passaram
+- **27:24.84** eu carrego comigo existe um negócio
+- **27:27.68** chamado DNA o ser humano ele ele né é o
+- **27:31.48** o o o piru do homem ele vai na vagina da
+- **27:34.80** mulher e aí sai o negócio chamado semen
+- **27:38.00** que é o quê semen na prática ele é o quê
+- **27:40.72** o semen na prática ele é um conjunto
+- **27:43.88** específico de código genético que estava
+- **27:47.04** armazenado dentro do seu corpo e aí há
+- **27:49.40** uma união dessas duas pessoas H uma
+- **27:52.64** cruza dessas duas pessoas onde um né um
+- **27:56.28** semem fecunda um óvulo e vira um ser
+- **28:00.00** humano
+- **28:01.64** né é assim que funciona correto é assim
+- **28:05.24** que funciona né seus pais foram lá
+- **28:07.48** transaram né fizeram amor nesse momento
+- **28:10.80** nasceu
+- **28:12.36** você seu pai e a sua mãe carregavam um
+- **28:15.16** código genético com eles eles foram lá e
+- **28:17.20** misturaram isso assim como seus avós
+- **28:20.08** fizeram o mesmo assim como seus bisavós
+- **28:21.84** fizeram o mesmo então tudo que você é
+- **28:24.64** hoje foi passado de geração em geração
+- **28:27.36** para você hoje para você ser o que você
+- **28:29.60** é então se eu reconheço esse passado eu
+- **28:33.40** sou capaz de reconhecer o seguinte o que
+- **28:36.48** me foi passado de geração em
+- **28:39.88** geração o que me foi passado de geração
+- **28:42.52** em
+- **28:43.40** geração que coisas os meus ancestrais
+- **28:46.36** tinham em termos de virtudes então eu
+- **28:48.76** vou olhar pra minha ancestralidade
+- **28:50.60** buscando por
+- **28:54.72** virtudes buscando por virtudes
+- **28:58.68** e também por pecados também por erros
+- **29:02.88** por é melhor eu aprender com os erros e
+- **29:05.08** quem já passou por isso afinal meus
+- **29:06.88** ancestrais e as famílias que passaram
+- **29:08.96** por esse mundo tiveram que se [ __ ] para
+- **29:10.72** caramba para que eu tivesse essa vida
+- **29:12.08** confortável com internet ar condicionado
+- **29:13.84** né então assim ó pelo que essas pessoas
+- **29:16.92** passaram que eu carrego comigo
+- **29:23.04** né Que coisas eu carrego comigo is é a
+- **29:27.48** primeira coisa
+- **29:29.76** ancestralidade E aí a gente tem uma
+- **29:32.00** segunda coisa aqui também que chama
+- **29:35.08** experiência que agora sim é a sua
+- **29:40.68** bio
+- **29:43.80** biografia que que é biografia é a
+- **29:46.48** escrita da sua vida a narrativa da sua
+- **29:52.56** vida beleza por quê Porque é com a união
+- **29:56.56** dessas duas coisas que eu consigo
+- **29:58.72** entender uma coisa chamada zona de
+- **30:05.00** genialidade e não dá para falar de
+- **30:08.12** autenticidade sem falar de zona de
+- **30:13.96** genialidade porque o que que é zona que
+- **30:16.68** que é propósito né propósito é é o
+- **30:20.36** seguinte propósito é colocar minha zona
+- **30:23.84** de
+- **30:24.96** genialidade minha singularidade
+- **30:28.08** em função de manifestar um conjunto
+- **30:31.08** específico de valores valores esses que
+- **30:34.52** só podem vir de dois lugares os meus
+- **30:36.80** valores a minha forma de enxergar o
+- **30:38.44** mundo ela só pode vir de dois lugares ou
+- **30:41.24** ela vem da ancestralidade ou de uma
+- **30:43.64** coisa chamada tradição que que é a
+- **30:46.00** tradição a tradição é a manifestação da
+- **30:49.04** ancestralidade na nossa vida
+- **30:54.12** cotidiana percebe isso é tradição
+- **30:59.56** ou de uma outra coisa chamada
+- **31:01.04** experiência ou se as coisas que eu vivi
+- **31:02.72** ao longo da vida que formaram os meus
+- **31:04.40** valores ou seja valores e visão de mundo
+- **31:08.24** só vem por tradição ou por vivência
+- **31:11.96** Então eu preciso mapear essas duas
+- **31:14.48** coisas eu preciso pesquisar essas duas
+- **31:17.12** coisas então são três coisas aqui a
+- **31:19.80** primeira conhecer minha
+- **31:23.88** ancestralidade conhecer meu passado
+- **31:29.84** ou minha
+- **31:33.44** ancestralidade dois segunda coisa
+- **31:37.16** segunda
+- **31:39.08** coisa fazer as
+- **31:41.84** pazes com a minha biografia
+- **31:48.28** pessoal porque essas duas coisas elas
+- **31:51.96** formam
+- **31:54.00** formam uma coisa chamada autoimagem
+- **32:00.24** Ou seja a maneira que eu me enxergo e a
+- **32:02.40** função que eu me dou no
+- **32:07.32** mundo e aí só aí quando eu somo essas
+- **32:11.36** duas coisas eu chego numa coisa chamada
+- **32:14.56** eu ou numa coisa chamada
+- **32:17.96** identidade que é aquilo que eu sou hoje
+- **32:20.64** mas eu ainda não chego em outra coisa
+- **32:23.12** que se chama
+- **32:26.16** finalidade ou
+- **32:29.88** propósito que aí é uma outra coisa é uma
+- **32:32.96** outra coisa a gente vai chegar
+- **32:35.20** lá então o que que é o eu o eu é a soma
+- **32:38.64** dessas duas
+- **32:40.68** coisas ancestralidade mais biografia
+- **32:44.52** ancestralidade mais experiência o que
+- **32:47.16** você trouxe com você quando você nasceu
+- **32:49.32** e o que você viveu durante a vida que
+- **32:51.16** obviamente formou quem você
+- **32:53.44** é beleza isso é o eu isso é o eu
+- **32:59.04** se é o
+- **33:00.76** eu só dá para falar de autenticidade
+- **33:03.68** quando existe essa noção a noção do Eu a
+- **33:06.72** noção de
+- **33:08.68** quem eu
+- **33:12.80** sou quem eu sou É a soma dessas duas
+- **33:17.48** coisas alguém discorda é isso não é eu
+- **33:21.24** sou a soma dessas duas
+- **33:23.44** coisas então ambos estão
+- **33:26.24** certos a minha ancestralidade forma uma
+- **33:29.60** coisa chamada
+- **33:32.24** predisposição ou seja vou dar um exemplo
+- **33:34.56** prático para vocês tá prático para
+- **33:37.76** vocês Qual é a teoria base Qual é a
+- **33:40.76** teoria base dessa coisa que a gente
+- **33:42.28** chama de zona de genialidade é a
+- **33:44.40** seguinte cara meus pais por exemplo
+- **33:47.40** Ambos são atores eu tenho uma mãe atriz
+- **33:50.56** e diretora de teatro eu tenho um pai
+- **33:53.00** palhaço e professor de circo que que
+- **33:55.24** isso significa que para mim
+- **33:59.04** comunicação plateia falar em
+- **34:02.64** público
+- **34:05.12** expressão naturalmente vão ser
+- **34:10.64** fáceis por qu porque os meus pais
+- **34:13.76** aprenderam essas coisas e dominaram
+- **34:16.36** essas
+- **34:17.84** coisas antes de trans
+- **34:21.16** MT em algum nível se aquilo estava
+- **34:23.92** calcificado no corpo
+- **34:26.72** deles passaram um pedacinho daquilo ali
+- **34:29.60** e eu os vi além com a minha experiência
+- **34:32.00** então assim ó na minha ancestralidade
+- **34:33.64** isso existe ok isso existe eu tenho uma
+- **34:37.72** família enorme de artistas é muito
+- **34:39.96** artista na família Beleza então na minha
+- **34:42.52** ancestralidade isso existe isso
+- **34:46.80** existe E além disso existir na minha
+- **34:49.84** ancestralidade Além disso existindo na
+- **34:52.08** minha ancestralidade eu observei quando
+- **34:54.40** eu era criança meus pais falando em
+- **34:56.72** público eo em palco divulgando palestra
+- **35:00.28** divulgando espetáculo lotando plateia
+- **35:03.28** então aquilo ali calcificou em quem eu
+- **35:05.00** sou B paraa mim tudo relacionado à arte
+- **35:07.68** é fácil é bom eu sou músico eu sou poeta
+- **35:11.08** eu sou filósofo Eu trabalho com a minha
+- **35:15.28** comunicação eu trago esses elementos do
+- **35:17.76** teatro ó comecei a fazer aula de teatro
+- **35:19.92** por causa del as pessoas começam a fazer
+- **35:21.72** duas coisas por causa de mim teatro e
+- **35:23.48** arte marcial que eu digo que são as as
+- **35:25.24** coisas mais importantes você tem que
+- **35:26.36** desenvolver você tem duas coisas que
+- **35:28.08** você pode desenvolver na tua vida que
+- **35:29.88** vão te fazer ser um líder [ __ ] é teatro
+- **35:32.04** e arte marcial teatro e arte marcial
+- **35:35.04** quando eu dou aula de oratória Ou dou
+- **35:37.08** aula de retórica eu dou muito aula de
+- **35:38.68** teatro porque na verdade essa é a
+- **35:40.68** capacidade é atuar como si
+- **35:43.00** mesmo é atuar dentro do próprio
+- **35:45.48** personagem isso é liderança personagem
+- **35:48.16** né muita
+- **35:50.08** gente atribui essa coisa de de ó verdade
+- **35:53.72** comecei a fazer teatro eu influencio as
+- **35:56.40** pessoas a isso
+- **35:59.48** a influenci as pessoas é isso a fazerem
+- **36:01.68** teatro ou arte marcial e de preferência
+- **36:03.84** e né que você desenvolve fazendo arte
+- **36:07.40** marcial um negócio chamado serviço
+- **36:09.72** passem parabellum né ou seja se você
+- **36:12.00** quer paz prepare-se pra guerra melhor um
+- **36:14.56** guerreiro num jardim do que o jardineiro
+- **36:16.08** numa guerra você ganha postura de
+- **36:17.68** enfrentamento você ganha coragem você
+- **36:19.72** ganha resiliência e no teatro você ganha
+- **36:22.24** um profundo domínio da linguagem que
+- **36:24.12** para todo líder de movimento é
+- **36:25.60** importante porque líderes de movimento
+- **36:27.64** tem que ter domínio da linguagem mas
+- **36:28.96** esse é outro papo então beleza A gente
+- **36:31.08** chegou aqui nisso aqui chamado
+- **36:33.72** autenticidade quem sou
+- **36:36.72** eu correto quem sou
+- **36:39.64** eu ótimo isso é a primeira coisa su a
+- **36:44.72** soma dessas duas coisas aí a gente vai
+- **36:46.88** para uma segunda camada agora que é o
+- **36:50.16** que eu
+- **36:54.88** represento o que eu represento
+- **37:00.48** ou seja do que eu sou
+- **37:05.24** presença isso aqui em algum nível eu
+- **37:07.84** escolho Ou seja eu vou pegar vou pegar
+- **37:11.76** da minha história pessoal e da minha
+- **37:14.96** ancestralidade os principais elementos
+- **37:18.48** que eu acredito que são centrais e que
+- **37:20.76** eu mais me identifico e que eu mais me
+- **37:23.60** sinto confortável sendo e que eu mais
+- **37:26.00** sou feliz sendo e que mais fazem sentido
+- **37:28.92** pro meu
+- **37:30.80** momento e eu vou fazer um exercício que
+- **37:33.92** é o exercício da teoria das interceções
+- **37:36.96** né então por exemplo olha que doideira a
+- **37:40.12** minha teoria das interceções Olha que
+- **37:42.16** doideira olha que doideira eu tenho
+- **37:45.32** aqui
+- **37:47.76** arte eu tenho
+- **37:50.80** aqui
+- **37:53.32** política eu tenho aqui
+- **38:00.40** e eu tenho
+- **38:03.84** aqui
+- **38:11.88** espiritualidade percebe Eu tenho isso
+- **38:15.04** tenho arte eu tenho
+- **38:18.44** política eu tenho a filosofia e eu tenho
+- **38:22.24** a
+- **38:24.08** espiritualidade são coisas que fazem
+- **38:26.12** parte da minha Ade e da minha vivência
+- **38:29.20** pessoal eu venho de uma família de
+- **38:33.64** artistas eu trabalhei com
+- **38:38.48** política e dois assuntos dos que eu mais
+- **38:41.72** estudei na minha
+- **38:43.24** vida foram filosofia e
+- **38:46.16** espiritualidade Davi Mas você é
+- **38:48.12** marqueteiro Sim esse é o meu
+- **38:51.40** trabalho
+- **38:53.56** marketing só que o que criou essa teoria
+- **38:56.56** essa base do marketing
+- **39:00.84** ideológico nada mais foi do que a união
+- **39:03.60** disso aqui colocada em função da
+- **39:06.72** publicidade do marketing paraa educação
+- **39:10.20** que eu acredito que é a ferramenta maior
+- **39:12.00** de transformação dessa sociedade ou seja
+- **39:14.44** isso forma criação de movimento isso
+- **39:16.32** forma marketing
+- **39:18.60** ideológico Beleza então como é que eu
+- **39:21.16** encontro essa coisa chamada como é que
+- **39:23.24** eu encontro essa coisa chamada
+- **39:25.92** autenticidade na minha visão tá eu pego
+- **39:30.48** da minha ancestralidade da minha
+- **39:32.12** biografia
+- **39:34.40** pessoal
+- **39:37.80** Ok elementos quatro a cin elementos
+- **39:42.40** Beleza então peguem aí ó quatro a cinco
+- **39:46.64** elementos da história pessoal da
+- **39:49.36** biografia de
+- **39:50.92** vocês
+- **39:54.24** ok tanto da ancestralidade quanto
+- **39:56.92** biograf podem ser de qu a c elementos
+- **39:59.44** poderia ser assim também ó não teria
+- **40:02.44** problema
+- **40:06.32** nenhum se o áudio tiver falhando sai e
+- **40:09.16** entra da Live porque a princípio tá
+- **40:11.76** normal princípio tá normal tá Men aqui
+- **40:15.20** para mim tá normal
+- **40:19.00** Beleza então pega qu a c palavras Então
+- **40:23.16** vai colocar aqui por exemplo um exemplo
+- **40:24.64** a força
+- **40:31.60** coragem Liberdade sei
+- **40:35.92** lá
+- **40:37.56** né
+- **40:39.76** coisas que você extraiu da tua história
+- **40:43.04** pessoal tanto da história da sua
+- **40:45.28** ancestralidade coisas da sua
+- **40:47.20** ancestralidade com as quais você se
+- **40:49.20** identifica no presente quanto coisas da
+- **40:51.72** sua história pessoal mesmo da sua
+- **40:53.40** biografia e tira coisas positivas
+- **40:55.92** procura virtudes
+- **40:58.40** procura
+- **40:59.76** virtudes
+- **41:01.88** ali
+- **41:05.08** beleza porque quando eu encontro essas
+- **41:08.00** virtudes
+- **41:09.88** ali que que eu vou
+- **41:12.68** fazer eu vou encontrar uma
+- **41:15.72** interseção quando eu encontro essa
+- **41:18.68** interceção eu encontro uma coisa chamada
+- **41:21.76** personalidade
+- **41:35.00** percebe percebe como é
+- **41:37.36** simples percebe como é simples então da
+- **41:41.56** minha história
+- **41:43.64** pessoal e da minha
+- **41:46.96** ancestralidade eu estudo e procuro
+- **41:49.72** virtudes valores coisas
+- **41:53.16** positivas
+- **41:54.88** percebe encontro a interceção S entre
+- **41:57.64** elas que que todas elas TM em comum o
+- **42:00.00** que todas elas TM em comum é o que a
+- **42:01.92** gente vai chamar de personalidade que é
+- **42:04.48** a maneira com que você se expressa e age
+- **42:06.44** no mundo e é isso que você vai
+- **42:09.00** representar dentro do teu conteúdo e da
+- **42:10.88** tua cosmovisão isso que cria uma marca
+- **42:12.84** pessoal autêntica que que faz isso virar
+- **42:15.28** uma marca pessoal autêntica é você se
+- **42:17.20** tornar presença disso então você se
+- **42:19.48** torna a presença de você mesmo você se
+- **42:21.80** torna presença dessas duas coisas
+- **42:24.00** presença da tua autenticidade da tua da
+- **42:26.44** sua an idade presença da sua biografia
+- **42:29.80** presença desses valores que são dali
+- **42:32.84** extraídos isso aqui é a técnica galera
+- **42:34.32** de extração do seus valores pessoais tá
+- **42:37.32** isso aqui é uma técnica de extração dos
+- **42:39.64** seus valores pessoais mas se você já
+- **42:41.52** sabe os seus valores pessoais liste-os e
+- **42:44.20** seja presença deles mas reflita Será que
+- **42:47.76** os meus valores pessoais eles Realmente
+- **42:49.92** são meus ou os meus valores pessoais são
+- **42:53.00** narrativas que eu estou mimetizando são
+- **42:55.84** ideias de outras pessoas que eu t
+- **42:57.80** colocando dentro de mim será que eles
+- **42:59.52** Realmente são meus Será que são coisas
+- **43:01.36** que eu verdadeiramente Concordo porque
+- **43:03.76** tudo bem outra pessoa ter falado eu
+- **43:05.24** concordo com de Platão eu concordo com a
+- **43:07.24** maior parte das coisas de
+- **43:09.44** Jesus muitos dos meus valores 90% deles
+- **43:12.88** são valores cristãos eu concordo com os
+- **43:15.84** valores de Cristo mas eu concordo com os
+- **43:17.84** valores de Cristo eu acredito que eles
+- **43:20.12** são o melhor caminho a ser seguido a
+- **43:22.12** nível
+- **43:24.28** moral eu acredito
+- **43:27.96** não acredito que porque alguém me
+- **43:29.92** disse eu eu já questionei fui ateu por
+- **43:33.04** um tempo por causa disso
+- **43:34.68** né eu fui ateu durante anos da minha
+- **43:37.12** vida por causa disso porque eu
+- **43:39.52** questionava até o momento que eu cheguei
+- **43:41.76** est falei beleza isso aqui é
+- **43:42.84** inquestionável
+- **43:44.24** se eu chego nas falas de Jesus Cristo se
+- **43:48.20** eu chego na base do que ele nos ensinava
+- **43:51.88** do que ele vivia do que ele era presença
+- **43:53.88** como ser santo eu observo tá beleza isso
+- **43:56.64** aqui é inquestionável [ __ ] Amai a Deus
+- **43:58.80** acima de tudo e o próximo como a ti
+- **44:00.60** mesmo [ __ ]
+- **44:02.32** né é inquestionável que é verdade é que
+- **44:06.88** é verdade percebe Não não se questiona
+- **44:10.12** Não não quero amar a Deus acima de
+- **44:13.04** tudo não vou amar a criação amar a
+- **44:15.72** natureza amar o que o que foi nos dado
+- **44:18.00** como a dádiva chamada vida não vou amar
+- **44:20.80** Isso acima de tudo [ __ ] não faz sentido
+- **44:22.92** nenhum nãoé não faz sentido nenhum e não
+- **44:25.96** vou amar ao próximo
+- **44:28.00** como a mim mesmo é uma coisa básica
+- **44:29.92** entendeu Uma coisa
+- **44:32.08** básica
+- **44:34.28** não uma coisa Claro que tem todo um
+- **44:37.52** campo simbólico aí mas enfim não é o
+- **44:39.32** papo Vocês estão entendendo Vocês
+- **44:41.64** entenderam o que que é autenticidade
+- **44:43.32** conseguiu trazer clareza ou confundir
+- **44:45.20** vocês não é possível cara que vocês se
+- **44:47.44** confundem por causa disso O Idealista
+- **44:50.60** ele é
+- **44:52.32** questionador tá autenticidade versus
+- **44:55.60** arquétipo Nossa muito boa essa pergunta
+- **44:57.60** então é porque na verdade o que que é o
+- **44:58.88** arquétipo tá um arquétipo nada mais é na
+- **45:02.48** prática do que um nomezinho que foi dado
+- **45:06.16** para memórias específicas do
+- **45:08.52** inconsciente coletivo que que é
+- **45:10.88** arquétipo né arquétipo é um troço
+- **45:13.16** simples gente arquétipo é o seguinte
+- **45:15.52** chegou alguém né primeiro Platão depois
+- **45:20.68** Jung depois uma moça chamada Carol
+- **45:23.44** pearson Eles foram lá e eles mapearam
+- **45:27.04** que existiam memórias inconscientes do
+- **45:29.16** mundo e personagens que existem dentro
+- **45:31.52** de todos
+- **45:32.88** nós personagens que existem dentro de
+- **45:35.60** todos nós então todos nós em algum nível
+- **45:39.16** temos todos os arquétipos nós somos
+- **45:41.44** todos
+- **45:42.28** eles nós somos todos eles né se a gente
+- **45:45.92** pegar lá os 12 da Carol Pierson que é
+- **45:48.16** uma ela simplificou a brincadeira né se
+- **45:51.24** a gente pegar lá os 12 dela ah o amante
+- **45:53.68** o o prestativo o sábio o
+- **45:57.60** o Herói O governante O Homem Comum E por
+- **46:00.48** aí vai
+- **46:01.72** cara o que que eu tô fazendo ali eu tô
+- **46:04.72** só dando
+- **46:06.28** nomes dando nomes e criando um conjunto
+- **46:09.56** específico de regras para fragmentos do
+- **46:12.56** que é o
+- **46:13.96** eu o problema é que tem gente que quer
+- **46:16.88** tornar o eu o fragmento Esse é o
+- **46:18.76** problema de arquétipos nesse papo de
+- **46:21.20** autenticidade entendeu É porque a pessoa
+- **46:23.72** sem uma noção de eu ela não pode lidar
+- **46:26.24** com esse negócio de arquétipo arquétipo
+- **46:28.04** é uma ferramenta terapêutica é uma
+- **46:30.20** ferramenta terapêutica que tem a função
+- **46:33.08** de entender simbolicamente os desejos e
+- **46:36.64** as predisposições do comportamento
+- **46:39.12** humano eu não posso me prender esse
+- **46:42.16** negócio de arquétipo se eu não tenho uma
+- **46:44.20** noção muito clara do que é o meu eu ou
+- **46:46.76** seja de onde eu vim por quais coisas eu
+- **46:49.04** passei e o que isso
+- **46:51.20** formou da minha ancestralidade e da
+- **46:54.32** minha biografia pessoal que coisas na a
+- **46:57.08** soma disso formaram o que hoje eu chamo
+- **46:59.12** de eu eu tenho que ter uma clareza
+- **47:01.28** absoluta disso para poder falar de
+- **47:03.12** arquétipo porque senão que acontece é o
+- **47:05.84** todo querendo virar fragmento você é um
+- **47:08.80** todo você é uma vida você é um conjunto
+- **47:11.04** de histórias você é um conjunto de
+- **47:13.12** Visões você é uma coisa bonita você é
+- **47:15.04** uma arte você é uma né o ser humano ele
+- **47:17.68** ele é
+- **47:19.88** complexo ele tem um conjunto grande de
+- **47:22.64** coisas dentro dele que encontrando as
+- **47:24.48** interseções entre esse conjunto de
+- **47:26.20** coisas a gente chama chega numa coisa
+- **47:28.36** chamada personalidade a gente chega numa
+- **47:30.48** coisa chamada autenticidade que é
+- **47:32.64** tornar-se a si mesmo interpretar a si
+- **47:35.44** mesmo né eu vou eu vou chegar nisso
+- **47:37.52** ainda nessa aula só que o problema é
+- **47:39.88** quando eu vou lá e eu digo assim eu sou
+- **47:41.52** o mago eu sou o herói tu não é o mago tu
+- **47:45.36** não é o herói tu é tu e talvez você
+- **47:48.12** tenha
+- **47:49.32** predominantemente símbolos daquilo que a
+- **47:51.96** gente chama de mago ou talvez você tenha
+- **47:55.12** predominantemente símbolos daquilo que a
+- **47:57.32** gente chama de
+- **47:59.24** herói só que o arquétipo ele não é uma
+- **48:02.16** coisa escolhida num catálogo Ai eu acho
+- **48:05.60** que se eu for o governante eu vou atrair
+- **48:07.68** gente High ticket não tem nada a ver
+- **48:10.32** cara tem nada a ver tem nada a ver isso
+- **48:13.20** é um papo de maluco entendeu papo de
+- **48:14.96** maluco a quantidade de gente
+- **48:16.56** esquizofrênica que tá saindo desses
+- **48:18.44** cursinhos de posicionamento E arquétipos
+- **48:20.20** aí do mercado digital gente que não tem
+- **48:22.96** bagagem terapêutica nenhuma tem gente
+- **48:25.32** séria falando Tem gente séria falando
+- **48:27.68** Tem gente séria falando conheço
+- **48:29.72** pessoalmente gente séria mas tem gente
+- **48:31.88** que não é séria A maior parte não é
+- **48:33.68** séria A maior parte vai lá e te ensina
+- **48:36.04** assim ó escolha um público né uma
+- **48:38.16** Persona imaginária Persona já é um
+- **48:41.04** conceito idiota o caraf arquétipo qual o
+- **48:43.72** arquétipo do meu público aí o meu
+- **48:45.56** público é arquétipo do governante Então
+- **48:47.72** tem que ser arquétipo do governante
+- **48:49.28** também aí é o
+- **48:50.92** todo é o todo querendo fingir ser pedaço
+- **48:57.40** né é o todo querendo se vestir dentro do
+- **49:02.44** Pedaço percebe Então ela quer a pessoa
+- **49:04.96** que é um manual de instrução para ser
+- **49:07.00** ela aí fodeu tudo aí deu merda entendeu
+- **49:09.96** Aí dá merda onde que dá merda é quando
+- **49:12.04** você não quer pensar é quando você não
+- **49:14.16** quer olhar metafisicamente para dentro
+- **49:15.96** de você você vai lá vê um personagem que
+- **49:18.72** você acha bonitinho v a máscara dele e
+- **49:21.24** chama de eu ah é isso que eu sou eu sou
+- **49:23.60** o governante entendi você é todos
+- **49:27.56** com a sua esposa você é o amante com
+- **49:29.52** teus amigos você é o homem comum com uma
+- **49:32.08** senhora que precisa na rua você é o
+- **49:33.64** prestativo no seu momento de criação e
+- **49:35.84** profundidade e espiritualidade você é o
+- **49:40.08** mago ao buscar uma coisa nova você é o
+- **49:43.60** explorador ao governar sua empresa ou
+- **49:46.32** sua família você é o governante ao
+- **49:48.84** ajudar alguém que precisa você é o herói
+- **49:51.04** ao estudar Você é o sábio ao criar você
+- **49:53.40** é o criativo
+- **50:01.28** percebe percebe ou
+- **50:04.60** não nas muitas nuances do que é esse meu
+- **50:08.76** esse meu
+- **50:10.00** eu a todo momento eu estou
+- **50:13.68** vivendo símbolos diferentes e eu tô
+- **50:17.52** incorporando símbolos
+- **50:21.56** diferentes né claro que ao longo da vida
+- **50:25.16** Alguns vão fazendo mais outos vão
+- **50:27.56** fazendo menos
+- **50:30.00** sentido mas ao discordar eu sou um
+- **50:34.60** rebelde sempre Então eu tenho eu tenho
+- **50:37.88** tudo isso dentro de mim tudo isso faz
+- **50:40.20** faz parte daquilo que você chama de
+- **50:42.60** eu começa a ver a parte como parte de um
+- **50:45.80** todo qual todo qual
+- **50:48.88** todo esse todo que é pegar a sua
+- **50:53.72** ancestralidade somar com a tua biografia
+- **50:56.64** fazendo as pes com a sua biografia
+- **50:58.52** pessoal e realmente se vendo como alguém
+- **51:01.00** capaz de ser exemplo de alguma coisa
+- **51:04.80** então baseado na sua biografia pessoal e
+- **51:08.60** baseado na sua biografia de
+- **51:10.64** ancestralidade na sua biografia
+- **51:13.72** ancestral você é Exemplo do
+- **51:18.08** quê que que você é sem fazer
+- **51:23.68** força percebe que que é natural
+- **51:27.96** natural que o que nasce de dentro de
+- **51:31.48** você da forma mais espontânea é
+- **51:33.72** entusiasta possível que te dá brilho no
+- **51:36.32** olho de fato no fundo você
+- **51:39.48** escolhe marca pessoal nada mais é do que
+- **51:42.76** tornar-se presença
+- **51:44.68** disso E aí a gente chega no campo do
+- **51:48.76** teatro que é um dos assuntos que eu mais
+- **51:51.40** gosto quando a gente fala de marca
+- **51:54.04** pessoal uma coisa que eu aprendi com a
+- **51:56.20** minha mãe que é uma diretora de teatro
+- **51:58.00** muito boa foi o seguinte quando eu vou
+- **52:02.04** atuar muita gente vê atuar como mentira
+- **52:05.12** né muita gente vê o atuar como mentira
+- **52:08.36** ou seja eu tô atuando é uma atriz ou
+- **52:10.72** seja o cara ele tá fingindo mas atuar
+- **52:13.24** não é fingir Vocês já viram aquela
+- **52:15.36** história do Jared letto né do Jared Leto
+- **52:19.84** que ficou doido ou do hit Ledger que se
+- **52:22.96** matou depois de fazer o
+- **52:24.72** coringa já viram essa história Sabe por
+- **52:27.92** que que isso acontece Sabe por que que
+- **52:30.40** isso acontece isso acontece por um
+- **52:32.60** motivo muito
+- **52:36.12** simples só acontece por um motivo muito
+- **52:40.60** simples Qual é o motivo simples Quando
+- **52:44.04** você vai atuar em um personagem você tem
+- **52:46.52** que de fato se tornar aquilo que é o
+- **52:49.72** personagem então por exemplo eh quando
+- **52:53.72** eu fazia teatro eu uma vez fiz uma peça
+- **52:56.92** do Ariano Suassuna chamada o santo e a
+- **52:59.52** Porca né e eu era o euricão eu com 17
+- **53:02.44** anos lá eu era o euricão que era um
+- **53:04.68** velho
+- **53:05.60** mesquinho que representava puramente o
+- **53:08.60** pecado da avareza assim o arian Suassuna
+- **53:10.72** pergou o pecado da
+- **53:12.44** avareza arquetipo o percado da avareza e
+- **53:15.52** transformou naquele velho gordo chato
+- **53:18.04** reclamão é o euricão é um personagem do
+- **53:22.36** Ariano Suassuna né no momento em que eu
+- **53:26.24** tava no palco e que eu representava o
+- **53:29.24** euricão não é que eu atuava como euricão
+- **53:34.68** eu era o
+- **53:36.28** euricão naquele momento eu de fato era o
+- **53:39.32** euricão eu não tava ali forjando não era
+- **53:42.80** o Davi fingindo ser o euricão eu de fato
+- **53:46.04** naquele momento era o euricão por
+- **53:49.72** inteiro e aí cheguei a ganhar prêmio de
+- **53:52.24** melhor ator com essa com essa com essa
+- **53:55.48** atuação na época
+- **53:57.12** E aí qual que é a parada aqui qual é a
+- **54:00.20** parada da autenticidade Davi é atuar
+- **54:02.44** como si mesmo é atuar sendo si mesmo a
+- **54:06.52** si mesmo como personagem Você já fez
+- **54:08.92** esse exercício de ser a si mesmo como
+- **54:11.64** personagem acas assim o que a minha
+- **54:13.96** melhor versão faria né como a minha
+- **54:17.64** melhor versão agiria se eu fosse o
+- **54:19.72** personagem de um filme como seria esse
+- **54:22.64** personagem como esse personagem se
+- **54:24.68** vestiria que virtudes representaria que
+- **54:27.60** pessoas ele ia liderar quais seriam as
+- **54:29.76** suas
+- **54:31.12** ideias Se eu me desenhasse como
+- **54:33.52** personagem de um filme Se Eu Me
+- **54:35.04** desenhasse como personagem de uma série
+- **54:37.28** [ __ ] ótimo atue como esse personagem é é
+- **54:40.84** aquela coisa maravilhosa do niet do
+- **54:42.60** torna te quento
+- **54:44.24** é torna-te quento é qual é a lógica do
+- **54:47.72** torna te quento é torna-te quem tu és
+- **54:50.88** quer dizer o seguinte olha atuar em si
+- **54:53.40** mesmo como um personagem buscar essa as
+- **54:56.68** coisas dentro da sua ancestralidade ou
+- **54:59.20** seja tem duas coisas aqui uma chamada
+- **55:01.56** biografia pessoal que são suas
+- **55:04.92** experiências e outra chamada biografia
+- **55:07.72** ancestral que são a é a união das coisas
+- **55:10.88** do seu
+- **55:11.84** passado a soma das duas coisas forma uma
+- **55:14.48** coisa chamada eu o que é autenticidade é
+- **55:17.88** o ato de atuar dentro desse
+- **55:22.48** eu é o ato de atuar de autoridade é isso
+- **55:27.40** é o autor de um ato ou seja um ator é
+- **55:30.48** aquele que atua dentro de si
+- **55:33.40** mesmo o atuar dentro de mim é um ato de
+- **55:37.24** autenticidade é a fidelidade com aquilo
+- **55:40.24** que eu sou o que é algo autêntico é o
+- **55:42.72** que nasce da fidelidade com aquilo que
+- **55:45.60** eu considero eu o que não é autêntico é
+- **55:48.28** quando eu tento moldar o eu pelo meio e
+- **55:51.80** não o contrário essa crença do do do
+- **55:55.16** niet né is ó só existe autenticidade se
+- **55:57.88** gente Partio desse princípio tá de que o
+- **55:59.52** ser humano ele também tem poder sobre o
+- **56:02.12** meio então o ser humano ele é moldado
+- **56:05.12** pelo meio até que ele se tor Consciente
+- **56:07.72** e se Taz de moldar o meio quando eu me
+- **56:11.00** torno capaz de moldar o meio conforme a
+- **56:13.76** minha então aí de fato eu aprendo a ser
+- **56:16.80** imagem e semelhança de Deus e de acordo
+- **56:19.20** com o que tem escrito na própria Bíblia
+- **56:21.24** subjulgar o
+- **56:23.24** mundo abaixo de mim nãoé então eu me
+- **56:27.36** torno essa presença Divina Aí sim nesse
+- **56:30.68** momento eu tenho a capacidade de tá
+- **56:33.56** agindo de forma
+- **56:35.24** autêntica só aí eu tenho essa capacidade
+- **56:38.64** de tá agindo de forma
+- **56:43.04** autêntica por que que eu tô agindo de
+- **56:45.40** forma autêntica porque eu tô
+- **56:47.56** atuando dentro do daquilo que sou eu eu
+- **56:50.96** tô sendo 100% fiel na minha conduta na
+- **56:54.52** minha Comunicação na minha pressão a
+- **56:57.24** aquilo que eu chamo de E aí Pedrão
+- **57:00.04** beleza terminando a Live aqui tá eu tô
+- **57:04.96** sendo totalmente fiel eu tô sendo
+- **57:06.72** totalmente conectado Eu tô sendo
+- **57:08.32** totalmente direcionado para aquilo que
+- **57:10.36** eu escolhi chamar de eu eu tô atuando em
+- **57:12.92** mim mesmo e aí é que nasce um negócio
+- **57:14.96** chamado
+- **57:16.36** autoralidade
+- **57:18.12** que que é autoralidade
+- **57:20.76** a autoralidade ela é a a a irmã gêmea da
+- **57:25.20** autoridade
+- **57:27.40** porque ambos vem do latim
+- **57:29.72** auctoritas que é o
+- **57:32.28** autor de um ato autoridade é o autor de
+- **57:36.16** um ato autoritas
+- **57:38.96** attis que que é autoralidade é aquele
+- **57:43.12** que cria que cria o que a partir do eu
+- **57:45.96** então o que que é um sujeito que ele tem
+- **57:48.04** um conteúdo que é
+- **57:49.32** autoral que que tem que que é um sujeito
+- **57:51.60** que ele tem um um perfil de Instagram
+- **57:53.72** autoral que ele tem uma personalidade
+- **57:56.36** oral e portanto ele se torna muito mais
+- **57:57.72** magnético ele é o sujeito que ele tem a
+- **58:00.00** capacidade de criar a partir do eu ou
+- **58:02.88** seja eu tenho uma noção Clara do que eu
+- **58:04.84** chamo de
+- **58:06.28** eu e essa noção Clara do que eu chamo de
+- **58:09.40** eu ela começa a ativamente criar no
+- **58:11.92** mundo agir no
+- **58:14.96** mundo as coisas elas passam a nascer
+- **58:17.52** desse lugar no momento em que eu
+- **58:19.28** incorporo a mim mesmo e e me torno eu
+- **58:23.16** mesmo e eu começo a criar
+- **58:26.80** a partir desse
+- **58:28.64** eu então aí nesse momento eu acabo com a
+- **58:32.72** dissociação entre visão de mundo e
+- **58:35.32** valores né que é visão ideológica
+- **58:38.92** conteúdo técnico e estilo de vida que
+- **58:41.96** foi o que eu falei ontem percebe Foi o
+- **58:44.60** que eu falei ontem ou seja agora eu Uno
+- **58:47.72** as três coisas visão de mundo e valores
+- **58:51.28** e
+- **58:53.44** Virtudes estilo de vida e conteúdo
+- **58:56.72** técnico todas fazem parte de uma coisa
+- **58:59.24** que eu chamo de eu e quando há essa
+- **59:01.80** noção e essa consciência do eu eu ganho
+- **59:04.40** a capacidade de liderar o outro porque a
+- **59:07.48** maior parte das pessoas elas vão buscar
+- **59:10.24** naturalmente e elas vão querer
+- **59:11.80** naturalmente alguém com essa noção forte
+- **59:14.20** de eu que possa dizer para elas para
+- **59:16.36** onde elas têm que ir que possa ajudá-las
+- **59:18.12** a trilhar um melhor caminho então é aí
+- **59:20.36** que eu desenvolvo
+- **59:22.16** liderança e consequentemente liderança
+- **59:24.92** de movimento
+- **59:32.52** percebe só aí só aí só aí eu consigo
+- **59:37.80** desenvolver liderança quando a noção do
+- **59:40.08** eu e de como eu posso ativamente
+- **59:43.52** resolver problemas concretos do mundo e
+- **59:46.52** de como eu posso ativamente criar coisas
+- **59:49.36** novas criar soluções melhores e produzir
+- **59:53.28** ideias e produzir ideias o o ser humano
+- **59:56.48** autoral o ser humano autêntico ele é
+- **59:58.60** acima de tudo o ser o sujeito que tem a
+- **01:00:01.92** capacidade de produção das próprias
+- **01:00:06.96** ideias de forma que essa ideiaa de
+- **01:00:10.56** inspiração pros anios e pros desejos e
+- **01:00:13.64** pras indignações de outras
+- **01:00:16.32** pessoas ou seja existem pessoas
+- **01:00:19.76** esperando por você mas você o que é você
+- **01:00:24.08** a gente volta essa Live E aí que essa
+- **01:00:27.32** Live inteira ela dá origem à frase que
+- **01:00:30.00** eu falo muito onde eu complemento
+- **01:00:31.76** Frederick niet né se a ideia de niet
+- **01:00:34.44** trouxe torna-te quem tu és eu
+- **01:00:36.68** complemento digo torna-te quem tu és
+- **01:00:38.80** pois existem pessoas esperando por
+- **01:00:41.88** você torna-te quem tu és pois existem
+- **01:00:45.00** pessoas esperando por você só que esse
+- **01:00:47.92** você ele tem uma
+- **01:00:50.72** necessidade
+- **01:00:53.64** necessidade de ser claro para você então
+- **01:00:57.08** o quem eu sou e o que eu represento tem
+- **01:00:59.72** que est claro senão nada
+- **01:01:01.48** funciona você vai ser para sempre um um
+- **01:01:04.20** um um pedaço de manada né uma massa cinz
+- **01:01:07.52** cinzenta em vigília constante que fica
+- **01:01:11.08** procurando o tempo todo e buscando por
+- **01:01:13.76** grupos para se
+- **01:01:16.08** misturar porque não tem ideias de
+- **01:01:18.60** autoria própria o ser humano ele só se
+- **01:01:21.56** torna verdadeiramente ele quando ele tem
+- **01:01:23.88** capacidade de produzir uma coisa chamada
+- **01:01:25.52** opinião
+- **01:01:26.76** própria antes disso ele é massa antes
+- **01:01:29.56** disso ele é macaco tá ele é macaco ele é
+- **01:01:32.40** ele é ele é ele é
+- **01:01:34.84** bicho faz sentido sim ou não minha
+- **01:01:38.24** gente faz sentido sim ou
+- **01:01:41.24** não deu para entender o que é a
+- **01:01:43.68** autenticidade Como construir uma marca
+- **01:01:45.44** pessoal autêntica então eu respondo a
+- **01:01:47.32** pergunta eu respondo a pergunta como
+- **01:01:50.00** construir uma marca pessoal
+- **01:01:54.00** autêntica como eu faço isso construir
+- **01:01:57.40** uma marca pessoal
+- **01:02:00.00** autêntica basta
+- **01:02:04.48** vestir
+- **01:02:06.40** falar
+- **01:02:08.00** agir e criar a partir de uma noção
+- **01:02:13.36** consciente do
+- **01:02:14.68** eu é a fidelidade
+- **01:02:17.40** imagética e a
+- **01:02:19.48** fidelidade comportamental ao que eu de
+- **01:02:22.96** fato sou mas o que eu de fato sou a
+- **01:02:26.16** referência dessas duas coisas biografia
+- **01:02:27.92** ancestral e
+- **01:02:29.24** biografia pessoal a soma do que eu
+- **01:02:31.72** escolho disso beleza a soma do que eu
+- **01:02:34.28** escolho dentro
+- **01:02:37.16** disso boa um líder que não tem isso não
+- **01:02:41.08** é um líder é um chimpanzé entendeu ele é
+- **01:02:44.20** um macaco pedaço de de massa de
+- **01:02:47.72** manobra beleza minha gente beijo para
+- **01:02:51.32** vocês tamo
+- **01:02:52.92** junto muito bom fazer essas lives
+- **01:02:55.32** diariamente com menos gente mas com
+- **01:02:57.16** gente inteligente de verdade que tem
+- **01:02:59.20** vontade de ouvir esse tipo de coisa
+- **01:03:01.60** espero que essa noção do que de fato
+- **01:03:03.40** significa autenticidade tenha ficado
+- **01:03:05.32** muito mais clara para vocês contem
+- **01:03:07.76** comigo tamo junto até amanhã amanhã
+- **01:03:11.00** mesmo bate horário mesmo bate canal ao
+- **01:03:14.04** vivo aqui no YouTube beijo para vocês
+<!-- TRANSCRIPT-END -->

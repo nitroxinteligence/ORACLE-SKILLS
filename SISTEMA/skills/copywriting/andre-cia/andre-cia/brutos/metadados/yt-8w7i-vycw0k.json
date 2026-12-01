@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-8w7I_vyCW0k",
+  "video_id": "8w7I_vyCW0k",
+  "url": "https://www.youtube.com/watch?v=8w7I_vyCW0k",
+  "title": "Copywriting na prática- Roteiro Explicado Passo a Passo",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 282,
+  "priority": 29,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160519",
+  "caption_files": [
+    "8w7I_vyCW0k.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:18Z",
+  "platform": "YouTube",
+  "caption_sha256": "6e11d825c12f44664df989524075d44515ff9104320f862879e545cb98537656",
+  "transcript_word_count": 763,
+  "raw_path": "brutos/fontes/yt-8w7i-vycw0k.md",
+  "treated_path": "tratados/fontes/yt-8w7i-vycw0k.md",
+  "metadata_path": "brutos/metadados/yt-8w7i-vycw0k.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-LaTPHc2mqCs",
+  "video_id": "LaTPHc2mqCs",
+  "url": "https://www.youtube.com/watch?v=LaTPHc2mqCs",
+  "title": "Como Fazer um Vídeo de Vendas na Prática - André Cia - Palestra -  How to Do 2017",
+  "channel": "André Cia",
+  "channel_id": "UCnz_Ii_zBRZGbZYyKozLc0A",
+  "duration_seconds": 821,
+  "priority": 14,
+  "format": "podcast-ou-palestra",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20170525",
+  "caption_files": [
+    "LaTPHc2mqCs.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:02Z",
+  "platform": "YouTube",
+  "caption_sha256": "c07a6da17a496bb218144380b1fb2d5b0b0466bed6dee1f27fc66e3f136386cd",
+  "transcript_word_count": 2000,
+  "raw_path": "brutos/fontes/yt-latphc2mqcs.md",
+  "treated_path": "tratados/fontes/yt-latphc2mqcs.md",
+  "metadata_path": "brutos/metadados/yt-latphc2mqcs.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

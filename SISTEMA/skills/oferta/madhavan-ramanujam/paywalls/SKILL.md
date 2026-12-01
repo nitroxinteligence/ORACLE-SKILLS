@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-318903d0ea00dcbde561
+name: paywalls-oferta
 description: "Desenhar paywalls, upgrades, upsells e feature gates. Use em Oferta / Produto e preço."
 metadata:
   departamento: oferta
   especialista: madhavan-ramanujam
   skill-id: OFE-PRC-02
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # paywalls
 
 ## Especialista e contexto

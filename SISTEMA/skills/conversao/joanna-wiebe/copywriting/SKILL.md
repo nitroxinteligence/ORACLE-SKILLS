@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-5d63f1dff3d63e8a6db8
+name: copywriting-conversao
 description: "Escrever copy baseada em pesquisa para páginas e campanhas. Use em Conversão / Copy."
 metadata:
   departamento: conversao
   especialista: joanna-wiebe
   skill-id: CNV-COP-01
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # copywriting
 
 ## Especialista e contexto

@@ -1,12 +1,11 @@
 ---
-name: oracle-skill-c9e4285e0d5cabef111c
+name: negotiation
 description: "Preparar objetivos, concessões, BATNA, objeções e próximos passos. Use em Vendas / Negociação."
 metadata:
   departamento: vendas
   especialista: chris-voss
   skill-id: VEN-NEG-03
 ---
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # negotiation
 
 ## Especialista e contexto

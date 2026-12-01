@@ -1,0 +1,19 @@
+{
+  "source_id": "yt-vu09yn_WJlo",
+  "video_id": "vu09yn_WJlo",
+  "url": "https://www.youtube.com/watch?v=vu09yn_WJlo",
+  "title": "Não venda Chibling -Não dá lucro-",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 178,
+  "priority": 19,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160627",
+  "caption_files": [
+    "vu09yn_WJlo.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:08Z"
+}

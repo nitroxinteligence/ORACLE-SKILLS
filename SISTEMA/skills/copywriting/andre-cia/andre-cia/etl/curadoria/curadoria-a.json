@@ -1,0 +1,701 @@
+{
+  "sources": [
+    {
+      "source_id": "yt-Jbp5wm_SkA4",
+      "video_id": "Jbp5wm_SkA4",
+      "title": "Criando Copies Milionárias Com IA | André CIA - Segredos da Escala #060",
+      "reading_scope": "integral-textual",
+      "summary": "A conversa apresenta copywriting como encadeamento de raciocínio que combina empatia, curiosidade e prática com feedback. André descreve uma biblioteca pessoal de conhecimentos aplicáveis e explica como escolhe formatos de venda considerando desempenho do expert, preço, consciência e contexto. Discute objeções, ajuste entre avatar e produto, concorrência e diferença entre dores urgentes e recorrentes. A parte de inteligência artificial detalha documentos de orientação, variáveis de projeto, exemplos, prompts, perguntas e revisão por etapas. O julgamento humano permanece responsável pela personalização. Também aparecem anúncios montados com demonstrações de aulas e testes de diferentes ângulos. Resultados financeiros e estimativas de produtividade são relatos pessoais, enquanto publicidade do anfitrião e sua própria estrutura psicológica de vendas precisam permanecer separados dos ensinamentos atribuídos ao convidado.",
+      "topics": [
+        "pesquisa",
+        "oferta",
+        "objeções",
+        "webinário",
+        "IA",
+        "anúncios",
+        "estratégia"
+      ],
+      "limitations": [
+        "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal.",
+        "Dados de ferramentas, mercado, preços e previsões pertencem ao momento da gravação; não foram atualizados."
+      ]
+    },
+    {
+      "source_id": "yt-mlBES0qXUJY",
+      "video_id": "mlBES0qXUJY",
+      "title": "ANDRÉ CIA | Hotmart Cast #20",
+      "reading_scope": "integral-textual",
+      "summary": "André relaciona comunicação persuasiva ao entendimento dos interesses de quem recebe a proposta. Usa negociação de aumento salarial para explicar pesquisa, construção de solução e compromisso. Relatos de projetos malsucedidos sustentam a necessidade de conhecer público, produto e contexto, reservar tempo de criação e ajustar o roteiro à pessoa que apresentará. A discussão de ofertas inclui bônus que antecipam resultados, promessas compatíveis com entrega e relacionamento que continua depois da compra. André alerta que perguntas recebidas nas redes refletem o conteúdo publicado recentemente e podem enviesar a pesquisa. Há ainda reflexões sobre prática acompanhada de feedback e sobre contato com alunos em diferentes estágios. Casos financeiros, depoimentos dos anfitriões e características comerciais dos produtos são alegações do episódio, sem auditoria independente.",
+      "topics": [
+        "briefing",
+        "pesquisa",
+        "promessa",
+        "oferta",
+        "entrega",
+        "roteiro"
+      ],
+      "limitations": [
+        "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal.",
+        "Dados de ferramentas, mercado, preços e previsões pertencem ao momento da gravação; não foram atualizados."
+      ]
+    },
+    {
+      "source_id": "yt-n3vywamZ2tM",
+      "video_id": "n3vywamZ2tM",
+      "title": "Inteligência Artificial para Copywriting - André Cia | EduzzCast Seven Summit 2024",
+      "reading_scope": "integral-textual",
+      "summary": "Na entrevista, André interpreta mudanças do mercado digital como aumento da competição e necessidade de reposicionamento. Recorre à sofisticação de mercado atribuída a Eugene Schwartz para discutir expansão de promessas, mecanismos e diferenciação de nicho, acrescentando sua leitura sobre influência pessoal. Distingue princípios persuasivos de formas de apresentação, que precisam acompanhar hábitos de consumo. Usa a abertura de anúncios como exemplo e comenta o impacto percebido dos vídeos curtos. Sua adoção de IA aparece ligada à responsabilidade com alunos e à necessidade de revisar o que ensina. Também defende manter experiência prática para continuar ensinando e registrar a própria trajetória. As previsões de mercado e percentuais sobre produtividade são opiniões situadas em 2024, não fatos atuais comprovados.",
+      "topics": [
+        "sofisticação de mercado",
+        "mecanismo",
+        "posicionamento",
+        "anúncios",
+        "IA"
+      ],
+      "limitations": [
+        "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal.",
+        "Dados de ferramentas, mercado, preços e previsões pertencem ao momento da gravação; não foram atualizados."
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "id": "a-01",
+      "question": "Como empatia e curiosidade contribuem para uma ideia de copy?",
+      "answer": "Na explicação de André, empatia ajuda a considerar a experiência da pessoa que receberá a mensagem, enquanto curiosidade evita encerrar a busca na primeira ideia disponível. Pesquisar outros assuntos e conectar pontos amplia os caminhos para uma ideia central. A copy precisa transformar essas conexões em uma linha de raciocínio compreensível até a proposta de compra. O trecho oferece critérios de trabalho e desenvolvimento profissional, sem apresentar uma fórmula que assegure uma grande ideia.",
+      "topics": [
+        "pesquisa",
+        "big idea",
+        "narrativa"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 346.56,
+          "end_seconds": 531.12,
+          "evidence_paraphrase": "André relaciona empatia, curiosidade, pesquisa e conexão lógica de ideias à construção de copy."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-02",
+      "question": "Como transformar estudo de copy em uma biblioteca prática?",
+      "answer": "André descreve um processo em que cada leitura ou vídeo gera um registro de conhecimento e uma pergunta sobre aplicação. O registro fica organizado para recuperação posterior, por exemplo em um procedimento para aquecer pessoas antes de um lançamento. A utilidade está em reencontrar o aprendizado no momento de executar e em conectar conteúdos a problemas reais. A ferramenta pode mudar; o método combina registrar, pensar no uso e consultar novamente quando surge uma tarefa concreta.",
+      "topics": [
+        "aprendizagem",
+        "biblioteca prática"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 1116.12,
+          "end_seconds": 1384.0,
+          "evidence_paraphrase": "O convidado descreve notas aplicáveis e procedimentos consultáveis, usando sua organização no Notion como exemplo."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-03",
+      "question": "Por que o tempo até receber feedback interfere na evolução do copywriter?",
+      "answer": "André compara a velocidade de feedback da gestão de tráfego com a de uma peça que ainda precisa ser escrita, gravada e publicada. Quanto maior esse intervalo, menos oportunidades existem para observar a resposta do mercado e ajustar a hipótese. A implicação para o trabalho é considerar produção e veiculação como partes do ciclo de aprendizagem. A comparação não estabelece superioridade entre profissões; explica por que a frequência das iterações pode ser diferente em cada operação.",
+      "topics": [
+        "testes",
+        "feedback",
+        "processo"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 1919.639,
+          "end_seconds": 2055.28,
+          "evidence_paraphrase": "Ele contrasta campanhas com dados rápidos e roteiros que dependem de gravação antes de serem testados."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-04",
+      "question": "O que deve orientar a escolha entre lançamento, webinário e venda direta?",
+      "answer": "André avalia o desempenho do expert, o preço, a consciência necessária para a compra e o contexto. Um expert forte ao vivo pode favorecer uma experiência ao vivo; uma apresentação gravada permite edição. Produtos que exigem mais explicações podem precisar de uma comunicação mais longa. Uma base que já entende a oferta ou um assunto com interesse presente pode aceitar um caminho mais direto. O formato resulta dessas condições combinadas e precisa ser escolhido para o projeto específico.",
+      "topics": [
+        "estratégia",
+        "webinário",
+        "VSL",
+        "lançamento"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 2533.359,
+          "end_seconds": 2700.88,
+          "evidence_paraphrase": "O convidado apresenta expert, preço, consciência e contexto como fatores de decisão."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-05",
+      "question": "Como adaptar o formato de venda às limitações do expert?",
+      "answer": "O exemplo de André envolve um expert cuja fala lenta e cheia de pausas prejudicaria um lançamento ao vivo de ritmo intenso. Ele prefere uma versão gravada, na qual é possível cortar desvios e ajustar o ritmo. A orientação prática é observar a apresentação real antes de selecionar a estratégia. O roteiro e o formato precisam oferecer condições para aquela pessoa comunicar bem, em vez de exigir uma performance que ainda não consegue sustentar.",
+      "topics": [
+        "expert",
+        "roteiro",
+        "formato"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 2936.119,
+          "end_seconds": 3068.0,
+          "evidence_paraphrase": "Ele relata ter desaconselhado um lançamento ao vivo e escolhido gravação editável pela maneira de falar do expert."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-06",
+      "question": "Quais objeções André procura lembrar ao revisar uma oferta?",
+      "answer": "André resume perguntas que uma oferta precisa responder: pertinência ao problema da pessoa, motivo para agir agora, possibilidade de alcançar o resultado, confiança no expert e percepção de bom negócio. O valor dessa lembrança está em examinar se a mensagem esclarece por que aquela solução serve ao comprador. Demonstrar resultados anteriores pode apoiar confiança, mas precisa fazer sentido para o caso apresentado. O trecho não autoriza criar urgência, prova ou condições comerciais que não existam.",
+      "topics": [
+        "objeções",
+        "prova",
+        "oferta"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 3419.28,
+          "end_seconds": 3530.4,
+          "evidence_paraphrase": "O convidado enumera objeções relacionadas a adequação, urgência, funcionamento, confiança e valor."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-07",
+      "question": "Como André desenvolveu processos de copy com IA?",
+      "answer": "André descreve estudo de materiais técnicos acompanhado de experimentação com tarefas que já conhecia como copywriter. Escolhia um objetivo, como escrever uma carta de vendas, formulava hipóteses e testava instruções até entender o que funcionava naquele contexto. Os testes malsucedidos também ajudavam a eliminar caminhos. O processo combina conhecimento da tarefa e observação das respostas; não se resume a coletar prompts. Limitações de contexto e exemplos de ferramentas citados pertencem ao período do episódio.",
+      "topics": [
+        "IA",
+        "processo",
+        "experimentação"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 6480.84,
+          "end_seconds": 6708.44,
+          "evidence_paraphrase": "Ele relata leitura de papers e ciclos de hipótese, teste e conclusão aplicados à elaboração de cartas."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-08",
+      "question": "Que informações uma instrução simples para IA deve esclarecer?",
+      "answer": "A analogia de André é contratar alguém para executar uma função: essa pessoa precisa entender o papel esperado, a tarefa e como deve apresentar a conclusão. Quando a atividade é complexa, exemplos podem tornar a expectativa mais clara. Antes de instruir a IA, o próprio autor precisa conseguir explicar como realiza o trabalho. Isso ajuda a especificar a saída desejada e reduz ambiguidades, sem eliminar a necessidade de avaliar se o resultado realmente atende ao projeto.",
+      "topics": [
+        "IA",
+        "prompt",
+        "briefing"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 6758.239,
+          "end_seconds": 6899.199,
+          "evidence_paraphrase": "Ele usa a analogia do estagiário para explicar perfil, tarefa, apresentação da resposta e exemplos."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-09",
+      "question": "Como é organizado o documento de orientação para um webinário com IA?",
+      "answer": "No processo relatado, André prepara um documento que explica sua finalidade, define variáveis de personalização, descreve a estrutura de copy e inclui o prompt de execução. O documento funciona como referência durante a produção. O prompt também é usado no chat para iniciar o trabalho. Sua proposta é tornar o caminho de escrita explícito e recuperável, em vez de depender de informações dispersas. Trata-se de um arranjo experimentado por ele, sujeito ao comportamento da ferramenta utilizada.",
+      "topics": [
+        "IA",
+        "webinário",
+        "arquitetura de instruções"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 6919.719,
+          "end_seconds": 7074.0,
+          "evidence_paraphrase": "O convidado explica as quatro características do documento e a repetição do prompt no chat."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-10",
+      "question": "O que deve virar variável ao preparar um roteiro reutilizável?",
+      "answer": "André trata como variáveis os elementos que mudam entre projetos e que precisam de personalização. Entre os exemplos estão nome do produto, expert, autoridade, benefício, promessa da aula e recompensa para quem acompanha até o fim. O roteiro geral descreve etapas e tópicos, com explicações e exemplos. Assim, é possível reutilizar uma orientação de escrita enquanto o conteúdo específico muda. A seleção das variáveis exige julgamento de copy para identificar o que realmente altera a mensagem.",
+      "topics": [
+        "IA",
+        "variáveis",
+        "webinário",
+        "briefing"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 7352.599,
+          "end_seconds": 7537.84,
+          "evidence_paraphrase": "Ele separa elementos personalizáveis da estrutura e exemplifica campos de produto, expert, autoridade e benefício."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-11",
+      "question": "Para que serve um resumo de projeto ao distribuir tarefas entre chats?",
+      "answer": "André descreve um chat encarregado de fazer perguntas e consolidar um resumo do projeto. Esse documento pode ser levado a outros chats preparados para tarefas específicas, como anúncios ou abertura de vídeo de vendas. Cada executor recebe a orientação da tarefa e o mesmo contexto de projeto. A função do resumo é manter uma base comum de informações durante a divisão do trabalho. O episódio apresenta o processo como uma solução usada antes de mudanças recentes da ferramenta.",
+      "topics": [
+        "IA",
+        "briefing",
+        "modularidade"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 7188.76,
+          "end_seconds": 7320.96,
+          "evidence_paraphrase": "O convidado explica um gestor de projeto que pergunta, resume e alimenta chats especializados."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-12",
+      "question": "O que permanece sob responsabilidade humana depois do primeiro rascunho com IA?",
+      "answer": "André diz que a saída da IA ainda precisa de edição, percepção e personalização para se aproximar da voz do expert. A pessoa deve conhecer copy para orientar a estrutura e julgar o que foi escrito, além de conhecer a ferramenta para instruí-la. Sua divisão aproximada entre trabalho automatizado e humano é uma maneira de descrever essa experiência. Não é uma medição universal de produtividade nem garantia de que todo roteiro ficará quase pronto no mesmo tempo.",
+      "topics": [
+        "IA",
+        "voz do expert",
+        "revisão"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 7537.84,
+          "end_seconds": 7676.84,
+          "evidence_paraphrase": "Ele ressalta edição humana e conhecimento combinado de copy e IA, mesmo ao relatar forte ganho de velocidade."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-13",
+      "question": "Como revisar por etapas sem perder a congruência de uma copy longa?",
+      "answer": "André instrui a IA a consultar o documento, as respostas sobre variáveis e o que já escreveu antes de produzir a próxima parte. Ao fim de cada etapa, permite aprovar ou pedir revisão com observações. A revisão de uma parte inicial passa a orientar o restante quando a ferramenta recupera o texto aceito. A ideia é preservar continuidade de raciocínio e direção emocional. Esse procedimento reproduz a natureza iterativa da copy e continua exigindo avaliação humana das transições.",
+      "topics": [
+        "IA",
+        "revisão",
+        "congruência",
+        "narrativa"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 7968.44,
+          "end_seconds": 8284.76,
+          "evidence_paraphrase": "Ele descreve consultas ao contexto anterior e comandos de aprovação ou revisão para cada etapa."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-14",
+      "question": "Como transformar uma aula em anúncio demonstrativo?",
+      "answer": "André relata aproveitar um trecho de aula como corpo do anúncio, acrescentando uma introdução e um encerramento gravados para a peça. A aula permite mostrar parte da experiência oferecida, em vez de sustentar toda a mensagem apenas em uma promessa. Também facilita variar introduções e trechos centrais nos testes. A escolha final depende de edição e avaliação. O exemplo descreve reaproveitamento de material existente, sem demonstrar que qualquer recorte terá boa resposta ou conversão.",
+      "topics": [
+        "anúncios",
+        "prova",
+        "demonstração"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 8637.6,
+          "end_seconds": 8704.56,
+          "evidence_paraphrase": "Ele explica recortar aula e gravar aberturas e finais para gerar variações de anúncios."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-15",
+      "question": "Como testar ângulos de interesse antes de ampliar uma campanha?",
+      "answer": "André conta que preparava um webinário capaz de atender dores diferentes e criava páginas parecidas, cada uma destacando uma dessas dores. Anúncios levavam à inscrição, permitindo comparar os assuntos que despertavam maior interesse sem desperdiçar a captura de leads. Depois, ampliava a comunicação que havia respondido melhor. O relato ajuda a desenhar uma comparação de ângulos, mas o episódio não informa desenho experimental, amostra ou critério estatístico para atribuir causalidade aos resultados observados.",
+      "topics": [
+        "pesquisa",
+        "testes",
+        "anúncios",
+        "ângulos"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 8834.72,
+          "end_seconds": 8905.960000000001,
+          "evidence_paraphrase": "Ele descreve páginas e anúncios com destaques de dores diferentes, convergindo para inscrição no webinário."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-16",
+      "question": "Como usar avatar, produto e concorrência na definição da oferta?",
+      "answer": "André propõe olhar para quem compra, a solução oferecida e as alternativas existentes. Um público muito amplo pode esconder um segmento com maior afinidade com um produto de preço elevado. A análise da concorrência ajuda a escolher entre competir numa demanda já estabelecida e construir uma diferenciação. A decisão exige observar tamanho e adequação do público, sem presumir que um mercado concorrido ou vazio seja automaticamente melhor. A oferta precisa aproximar a solução dos interesses de quem compra.",
+      "topics": [
+        "avatar",
+        "oferta",
+        "concorrência"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 9384.359,
+          "end_seconds": 9516.359,
+          "evidence_paraphrase": "Ele apresenta a relação avatar, produto e concorrência e exemplifica mudança de público para aumentar adequação."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-17",
+      "question": "Como bônus e promessa podem melhorar o ajuste da oferta ao público?",
+      "answer": "No raciocínio de André, quando o produto já está pronto, bônus podem aproximar sua proposta do que o público quer. Ele também diferencia superar uma oferta existente de apresentar uma solução por outro caminho. Ao falar de promessas mais fortes, coloca a condição de o produto entregar aquilo que está sendo anunciado. Portanto, não basta tornar a chamada mais agressiva: é preciso ajustar solução, complemento e promessa ao comprador e à capacidade real de entrega.",
+      "topics": [
+        "oferta",
+        "bônus",
+        "promessa",
+        "diferenciação"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 9547.08,
+          "end_seconds": 9633.16,
+          "evidence_paraphrase": "Ele descreve bônus para aumentar adequação e condiciona promessas mais fortes à entrega real do produto."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-18",
+      "question": "Como a comunicação muda entre uma dor urgente e uma dor recorrente?",
+      "answer": "André distingue a dor que exige mudança imediata daquela com que a pessoa já aprendeu a conviver. Para a primeira, sugere abordar diretamente o problema na promessa. Para a segunda, descreve começar pelos sintomas reconhecíveis e construir a percepção de que existe algo a tratar. Os exemplos odontológicos servem à explicação da comunicação. O princípio é considerar a urgência percebida pelo público, sem converter um problema tolerável em emergência artificial ou afirmar diagnósticos a partir de sintomas.",
+      "topics": [
+        "pesquisa",
+        "dor",
+        "promessa",
+        "consciência"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-Jbp5wm_SkA4",
+          "start_seconds": 9712.6,
+          "end_seconds": 9818.24,
+          "evidence_paraphrase": "Ele diferencia dores urgentes e recorrentes e propõe abordar problema direto ou sintomas conforme a situação."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-19",
+      "question": "Por que escrever com frequência precisa de feedback?",
+      "answer": "André associa prática frequente ao ganho de habilidade e velocidade, mas faz uma ressalva: praticar sem feedback também pode consolidar vícios. O desempenho rápido de um profissional experiente reflete anos de trabalho acumulado, como ilustra ao comentar um pitch que produziu em poucos minutos. A aplicação é observar a resposta ao que se escreve e ajustar a execução ao longo do tempo. O trecho não estabelece escrever diariamente como condição suficiente para alavancar uma carreira.",
+      "topics": [
+        "aprendizagem",
+        "feedback",
+        "prática"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-mlBES0qXUJY",
+          "start_seconds": 375.84,
+          "end_seconds": 477.47900000000004,
+          "evidence_paraphrase": "Ele distingue frequência de prática e prática com feedback, relacionando velocidade ao acúmulo de experiência."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-20",
+      "question": "Como começar uma proposta a partir do interesse do comprador?",
+      "answer": "André orienta identificar o interesse de quem receberá a comunicação antes de apresentar a solução. Na analogia de negociar um aumento, a pessoa pergunta sobre os objetivos do chefe, pensa em como contribuir e organiza uma proposta com responsabilidades e contrapartida. A persuasão envolve ligar o que uma parte oferece ao que a outra deseja. O processo inclui pesquisa e construção da solução, além de escolher palavras. A aplicação depende de uma contribuição que possa ser realmente entregue.",
+      "topics": [
+        "pesquisa",
+        "oferta",
+        "negociação"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-mlBES0qXUJY",
+          "start_seconds": 847.92,
+          "end_seconds": 1097.88,
+          "evidence_paraphrase": "O convidado usa uma negociação salarial para explicar pesquisa de interesses, conexão e empacotamento de proposta."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-21",
+      "question": "Por que o nome de uma oferta deve refletir o que o público procura?",
+      "answer": "Ao relatar uma imersão, André diferencia o instrumento que ensinava do resultado que a audiência buscava. As pessoas queriam vender, ainda que não procurassem especificamente uma formação em copywriting. Ele observou necessidades e concorrentes antes de nomear a experiência como sequência de vendas. O aprendizado é apresentar a oferta numa linguagem que torne reconhecível a utilidade para aquele público. O nome funciona dentro de uma construção de consciência e entrega; sozinho não comprova adequação ou resultado comercial.",
+      "topics": [
+        "oferta",
+        "pesquisa",
+        "naming",
+        "consciência"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-mlBES0qXUJY",
+          "start_seconds": 1195.1,
+          "end_seconds": 1336.9399999999998,
+          "evidence_paraphrase": "Ele explica por que não chamou a imersão de copywriting e escolheu uma formulação ligada a vendas."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-22",
+      "question": "Como um bônus pode enfrentar a demora até o primeiro resultado?",
+      "answer": "André identifica uma objeção temporal: a pessoa pode precisar resolver algo agora, enquanto a formação principal acontecerá depois ou exigirá consumo prolongado. Seu exemplo é oferecer antes da imersão uma campanha que o participante já consiga aplicar. O bônus funciona como parte da solução para essa espera e pode antecipar uma experiência útil. A lógica exige coerência com o problema e capacidade de entrega, sem transformar o caso relatado em promessa de retorno financeiro para todo comprador.",
+      "topics": [
+        "bônus",
+        "objeções",
+        "oferta"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-mlBES0qXUJY",
+          "start_seconds": 1304.76,
+          "end_seconds": 1419.72,
+          "evidence_paraphrase": "Ele descreve bônus anterior à imersão e comenta resultados iniciais quando o produto principal demora a ser consumido."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-23",
+      "question": "Como relacionar força da promessa e qualidade da entrega?",
+      "answer": "André defende promessas atraentes acompanhadas de produtos e entregas fortes, em contraste com prometer algo que não se pode cumprir. Sua visão de longo prazo coloca a experiência depois da compra como parte central da venda: cumprir o anunciado e satisfazer o comprador permite que o relacionamento continue. A recompra aparece como um sinal desse vínculo. O trecho sustenta coerência entre comunicação e experiência, sem afirmar que uma boa entrega, isoladamente, garanta retenção ou recompra.",
+      "topics": [
+        "promessa",
+        "entrega",
+        "retenção"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-mlBES0qXUJY",
+          "start_seconds": 1848.24,
+          "end_seconds": 2039.519,
+          "evidence_paraphrase": "Ele relaciona promessas fortes a entregas fortes e afirma que a venda se completa na entrega ao aluno."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-24",
+      "question": "O que o fracasso de um roteiro ensina sobre briefing?",
+      "answer": "André relata ter aceitado um vídeo de vendas com prazo curto, sem acompanhar o conteúdo nem pesquisar adequadamente o público. O roteiro ainda foi interpretado por outra pessoa, para cuja linguagem não havia sido escrito. Ele assume a responsabilidade por aceitar essas condições e usa o caso para defender estudo do projeto, entendimento do produto, análise da audiência e tempo para criar. A lição é alinhar essas condições antes da produção, sem tratar a copy como uma intervenção isolada que salva qualquer operação.",
+      "topics": [
+        "briefing",
+        "pesquisa",
+        "roteiro"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-mlBES0qXUJY",
+          "start_seconds": 2361.839,
+          "end_seconds": 2605.1400000000003,
+          "evidence_paraphrase": "O relato do projeto inclui prazo curto, falta de pesquisa e troca de apresentador, seguidos da revisão das condições de trabalho."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-25",
+      "question": "Para que serve a leitura de afinamento com o expert?",
+      "answer": "André recomenda combinar momentos de alinhamento com o produtor e a equipe, incluindo uma leitura em que o copywriter escuta o expert interpretar o roteiro. Essa leitura revela frases difíceis, problemas de respiração e expressões que soam inadequadas naquela voz. O texto pode então ser encurtado ou reescrito antes da gravação. A qualidade da mensagem depende também da execução oral. O episódio relata sua convicção de que esses detalhes ajudam a conversão, sem apresentar comparação controlada de resultados.",
+      "topics": [
+        "briefing",
+        "voz do expert",
+        "roteiro",
+        "revisão"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-mlBES0qXUJY",
+          "start_seconds": 2631.359,
+          "end_seconds": 2817.359,
+          "evidence_paraphrase": "Ele descreve reunião de afinamento para ouvir a leitura, identificar trava-línguas e ajustar comprimento de frases."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-26",
+      "question": "Qual é o risco de usar somente caixinhas e DMs como pesquisa de público?",
+      "answer": "André observa que as perguntas recebidas são influenciadas pelos assuntos que publicou nos dias anteriores. Se o conteúdo se concentra num tema, a audiência tende a perguntar sobre esse mesmo tema. Assim, as mensagens podem revelar interesse presente e dúvidas reais, mas também refletem o estímulo criado pelo próprio produtor. Ao interpretar esses dados, é necessário considerar o contexto da coleta. O episódio não apresenta DMs ou caixinhas como amostra representativa de todas as necessidades do mercado.",
+      "topics": [
+        "pesquisa",
+        "viés",
+        "audiência"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-mlBES0qXUJY",
+          "start_seconds": 3522.42,
+          "end_seconds": 3614.16,
+          "evidence_paraphrase": "Ele afirma que conteúdos recentes condicionam perguntas na caixinha e nas mensagens, exemplificando repetição de assunto."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-27",
+      "question": "Como a sofisticação do mercado afeta promessa e mecanismo?",
+      "answer": "André recorre à tese de sofisticação de mercado atribuída a Eugene Schwartz para descrever uma progressão percebida na competição. Promessas inicialmente diretas passam a ser ampliadas; depois ganha espaço explicar um mecanismo e desenvolver esse mecanismo na comunicação. Na parte mais concorrida, ele considera reposicionar ou personalizar o nicho e acrescenta sua leitura sobre influência pessoal. O uso prático é observar o que o público já viu antes de repetir uma abordagem. A passagem não demonstra que todo mercado percorra essa sequência uniformemente.",
+      "topics": [
+        "sofisticação de mercado",
+        "mecanismo",
+        "promessa",
+        "posicionamento"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-n3vywamZ2tM",
+          "start_seconds": 266.24,
+          "end_seconds": 350.08000000000004,
+          "evidence_paraphrase": "Ele resume níveis de sofisticação e conecta concorrência a mecanismos, diferenciação de nicho e influência."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal. A interpretação é a exposição de André sobre Schwartz; a obra original não foi confrontada nesta tarefa."
+    },
+    {
+      "id": "a-28",
+      "question": "Por que uma abordagem de marketing pode perder o efeito de novidade?",
+      "answer": "Na leitura de André, quando uma ação começa a funcionar, outros participantes do mercado a reproduzem e ela deixa de parecer nova. Uma mudança em algo já conhecido, ou ocasionalmente uma criação diferente, pode renovar a atenção. A implicação para copy é estudar repetição e saturação no contexto concreto, em vez de presumir que uma campanha antiga continuará atraente com a mesma apresentação. Trata-se de uma interpretação do convidado sobre ciclos de marketing, não de uma lei validada no episódio.",
+      "topics": [
+        "pesquisa",
+        "novidade",
+        "concorrência"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-n3vywamZ2tM",
+          "start_seconds": 177.879,
+          "end_seconds": 238.28,
+          "evidence_paraphrase": "O convidado relaciona replicação de ações bem-sucedidas à perda de novidade e à necessidade de mudanças."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-29",
+      "question": "O que muda na copy quando os hábitos de consumo mudam?",
+      "answer": "André afirma que os princípios de copy permanecem, mas a forma de apresentá-los precisa acompanhar o consumo. Compara anúncios de uma década antes com a necessidade percebida em 2024 de chamar atenção logo no início, associando isso à influência dos vídeos curtos. A orientação é observar mudanças nas plataformas e no comportamento da audiência para ajustar a abertura e a entrega. A menção aos primeiros segundos é sua referência contextual, sem estabelecer um limite universal de atenção ou regra atual de plataforma.",
+      "topics": [
+        "anúncios",
+        "atenção",
+        "narrativa"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-n3vywamZ2tM",
+          "start_seconds": 377.319,
+          "end_seconds": 454.67999999999995,
+          "evidence_paraphrase": "Ele distingue princípios e apresentação e usa a abertura dos anúncios como exemplo de adaptação aos vídeos curtos."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    },
+    {
+      "id": "a-30",
+      "question": "Por que manter contato com a execução ajuda quem ensina copy?",
+      "answer": "André relata ter escolhido continuar próximo da prática para não perder contato com o que estava acontecendo no mercado. A preocupação era conseguir ensinar assuntos atuais nos anos seguintes, apoiado em experiência de execução. Para uma biblioteca de copy, isso sugere distinguir conhecimento reproduzido de aprendizado que recebe novas observações de campo. O trecho descreve sua escolha profissional e sua justificativa. Não significa que todo professor precise assumir o mesmo volume de operação ou adotar a mesma estrutura de equipe.",
+      "topics": [
+        "prática",
+        "aprendizagem",
+        "atualização"
+      ],
+      "kind": "ensino-documentado",
+      "sources": [
+        {
+          "source_id": "yt-n3vywamZ2tM",
+          "start_seconds": 779.399,
+          "end_seconds": 860.399,
+          "evidence_paraphrase": "Ele explica a escolha de permanecer no campo de batalha para continuar sabendo coisas atuais para ensinar."
+        }
+      ],
+      "confidence": "medium",
+      "limits": "Legenda automática, sem diarização. Atribuição a André inferida pelo contexto textual; áudio e vídeo não revisados. Relato não comprova eficácia causal."
+    }
+  ]
+}

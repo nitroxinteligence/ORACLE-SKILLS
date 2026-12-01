@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-dHplwXaRlwQ",
+  "video_id": "dHplwXaRlwQ",
+  "url": "https://www.youtube.com/watch?v=dHplwXaRlwQ",
+  "title": "Como produzir 30 dias de conteúdo em menos de 5 minutos usando a Inteligência Artificial (ChatGPT)",
+  "channel": "André Cia",
+  "channel_id": "UCnz_Ii_zBRZGbZYyKozLc0A",
+  "duration_seconds": 330,
+  "priority": 83,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20230330",
+  "caption_files": [
+    "dHplwXaRlwQ.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:36:13Z",
+  "platform": "YouTube",
+  "caption_sha256": "ea6a76d7be22617b22f43e711528e04c74678c51ebaf59e285dc97f99157c31c",
+  "transcript_word_count": 1032,
+  "raw_path": "brutos/fontes/yt-dhplwxarlwq.md",
+  "treated_path": "tratados/fontes/yt-dhplwxarlwq.md",
+  "metadata_path": "brutos/metadados/yt-dhplwxarlwq.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-LBaFIZJXM_8",
+  "video_id": "LBaFIZJXM_8",
+  "url": "https://www.youtube.com/watch?v=LBaFIZJXM_8",
+  "title": "Marketing Digital 3: Como Fazer Um Lançamento de Sucesso",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 259,
+  "priority": 48,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160502",
+  "caption_files": [
+    "LBaFIZJXM_8.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:37Z",
+  "platform": "YouTube",
+  "caption_sha256": "e0dbc1d6e84918a61545f82262c60725dd0be015f23ad543dc1802406222aaf1",
+  "transcript_word_count": 686,
+  "raw_path": "brutos/fontes/yt-lbafizjxm-8.md",
+  "treated_path": "tratados/fontes/yt-lbafizjxm-8.md",
+  "metadata_path": "brutos/metadados/yt-lbafizjxm-8.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

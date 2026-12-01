@@ -1,0 +1,19 @@
+{
+  "source_id": "yt-v4nxKvMIaHc",
+  "video_id": "v4nxKvMIaHc",
+  "url": "https://www.youtube.com/watch?v=v4nxKvMIaHc",
+  "title": "Gatilhos Mentais   Você está usando do jeito certo ou do jeito errado?",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 248,
+  "priority": 60,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160417",
+  "caption_files": [
+    "v4nxKvMIaHc.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:50Z"
+}

@@ -1,0 +1,26 @@
+{
+  "source_id": "yt-ihTtTuboNjM",
+  "video_id": "ihTtTuboNjM",
+  "url": "https://www.youtube.com/watch?v=ihTtTuboNjM",
+  "title": "Clichês no Copywriting",
+  "channel": "André Cia - CopyHacks",
+  "channel_id": "UCeHM_qtzASeU84lc7mf3Y6Q",
+  "duration_seconds": 220,
+  "priority": 32,
+  "format": "aula-ou-video-autoral",
+  "status": "legenda-extraida",
+  "discovery_backend": "Agent Reach / yt-dlp",
+  "published_date": "20160511",
+  "caption_files": [
+    "ihTtTuboNjM.pt-orig.json3"
+  ],
+  "metadata_acquired": true,
+  "captured_at": "2026-10-28T02:35:20Z",
+  "platform": "YouTube",
+  "caption_sha256": "912e5c55fd174ba9b1c8cac5c758044af661418339ef1d954597b4ca6e734794",
+  "transcript_word_count": 657,
+  "raw_path": "brutos/fontes/yt-ihtttubonjm.md",
+  "treated_path": "tratados/fontes/yt-ihtttubonjm.md",
+  "metadata_path": "brutos/metadados/yt-ihtttubonjm.json",
+  "capture_note": "Metadados sanitizados; URLs de mídia assinadas, cookies e cabeçalhos privados não preservados."
+}

@@ -1,0 +1,26 @@
+# Conteúdo
+
+- ID / versão / estado:
+- Pedido, quantidade e formato de entrega:
+- Objetivo e aprendizado:
+- Público e consciência da situação:
+- Referência principal / ficha / cobertura:
+- Briefing e versão consultados / lacunas:
+- Tese e aplicação própria:
+- Relação com o movimento quando pertinente:
+- Ângulo / ID / categoria / fonte / como aparece na explicação:
+- Estrutura e sequência:
+- Prova / fonte / autorização / limite:
+- Objeção real / fonte / resposta, quando necessária:
+- Formato e recursos:
+- Gancho / modelo FV / adaptação / resposta entregue pelo corpo:
+- Fala:
+- Conclusão útil:
+- CTA e destino, quando solicitado:
+- Legenda:
+- Cenas e textos de tela separados da fala:
+- Duração estimada ou medida / método:
+- Aprovação: pessoa, data, versão e escopo:
+- Arquivos reais / conferência:
+- Publicação: não solicitada / autorizada / pendente / confirmada com permalink:
+- Próximo passo e pendências:
